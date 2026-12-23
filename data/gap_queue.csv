@@ -329,7 +329,7 @@ G-0327,AVAL,Grupo Aval Acciones Y Valores S.A.,banks,Banks,NYSE,"1,239",over $1B
 G-0328,SLN,Silence Therapeutics plc,pharma_biotech,Pharma and biotech,Nasdaq,"1,238",over $1B,0,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0329,TWFG,"TWFG, Inc.",insurance,Insurance brokers,Nasdaq,"1,234",over $1B,"1,301",yes,,,,,False,Duet (mid/small financials lane),done
 G-0330,NVAX,NOVAVAX INC,pharma_biotech,Pharma and biotech,Nasdaq,"1,232",over $1B,412,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0331,CCEC,Capital Clean Energy Carriers Corp.,transportation,Water transport,Nasdaq,"1,230",over $1B,428,yes,,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0331,CCEC,Capital Clean Energy Carriers Corp.,transportation,Water transport,Nasdaq,"1,230",over $1B,428,yes,,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0332,AMAL,Amalgamated Financial Corp.,banks,Banks,Nasdaq,"1,229",over $1B,378,yes,,,,,False,Duet (mid/small financials lane),done
 G-0333,ATEC,"Alphatec Holdings, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"1,229",over $1B,839,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0334,PGY,Pagaya Technologies Ltd.,banks,Specialty and consumer finance,Nasdaq,"1,225",over $1B,"1,432",yes,,,,,False,Duet (mid/small financials lane),done

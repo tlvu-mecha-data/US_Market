@@ -340,7 +340,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0328 | SLN | Silence Therapeutics plc | pharma_biotech | 1,238 | 0 | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0329 | ~~TWFG~~ | TWFG, Inc. | insurance | 1,234 | 1,301 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0330 | NVAX | NOVAVAX INC | pharma_biotech | 1,232 | 412 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0331 | CCEC | Capital Clean Energy Carriers Corp. | transportation | 1,230 | 428 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0331 | CCEC | Capital Clean Energy Carriers Corp. | transportation | 1,230 | 428 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0332 | ~~AMAL~~ | Amalgamated Financial Corp. | banks | 1,229 | 378 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0333 | ATEC | Alphatec Holdings, Inc. | medical_devices | 1,229 | 839 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0334 | ~~PGY~~ | Pagaya Technologies Ltd. | banks | 1,225 | 1,432 | yes |  |  |  |  | Duet (mid/small financials lane) | done |

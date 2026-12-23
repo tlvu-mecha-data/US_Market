@@ -1,0 +1,18 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: CCEC
+name: Capital Clean Energy Carriers Corp.
+industry: transportation
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: Greek LNG/gas carrier shipowner with $3.17B of debt against a ~$1.23B market value (30 Sep 2026); only ~7.8M of 60.4M shares trade freely, the rest held by the Marinakis-linked Capital group, which
+  also sells it ships (related-party risk) [Inference].'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull balance sheet 30 Sep 2026 and Dec 23 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit if debt falls well below 4x EBITDA.
+market:
+  price: 20.37
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 60.4
