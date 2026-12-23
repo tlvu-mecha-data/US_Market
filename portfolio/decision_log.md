@@ -3204,3 +3204,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — BGMS — Too hard (Duet tech large, gap queue micro-cap)
 - BGMS: Too hard (unpredictable cash flow). revenue about $2M on the gap list; gap list screen: losing money; thin trading ~$13K/day; losses (EPS TTM -2.3814); Webull market value only about $4.1M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — BTOC — Too hard (Duet tech large, gap queue micro-cap)
+- BTOC: Too hard (unpredictable cash flow). revenue about $173M on the gap list; gap list screen: losing money; thin trading ~$24K/day; losses (EPS TTM -6.5068); Webull market value only about $4.3M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
