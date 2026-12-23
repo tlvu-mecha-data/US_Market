@@ -2398,3 +2398,6 @@ Business-development lender with loan losses (last 12 months about -$3.29 a shar
 
 ## 2026-12-23 — SRG (Seritage Growth Properties): Too hard (Duet, gap queue financial micro-caps)
 Former Sears property company selling its assets; losing money; price $1.07 vs book $5.24. Value depends on asset sales. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — SLQT (SelectQuote): Too hard (Duet, gap queue financial micro-caps)
+Medicare insurance broker losing money with heavy debt; price $6.91, down from $35.20 in a year after a reverse split. Source: Webull snapshot and statements, Dec 23.
