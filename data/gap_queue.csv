@@ -1679,7 +1679,7 @@ G-1677,SDA,SunCar Technology Group Inc.,business_services,Auto services and rent
 G-1678,GROW,U S GLOBAL INVESTORS INC,asset_managers_brokers,Asset managers,Nasdaq,28,under $300M,11,yes,144082,,pass,buybacks -5%/yr; insiders 7%,False,Duet,open
 G-1679,ZONE,Zone Frontier Inc.,food_household,Household and personal products,NYSE,28,under $300M,4,no,351260,,,losing money,False,Duet,open
 G-1680,STI,Solidion Technology Inc.,tech_hardware,Electronic components,Nasdaq,28,under $300M,0,no,1026956,yes,,,False,Duet,open
-G-1681,BOSC,BOS BETTER ONLINE SOLUTIONS LTD,tech_hardware,Networking and peripherals,Nasdaq,28,under $300M,52,yes,262309,,pass,insiders 9%,True,Duet,open
+G-1681,BOSC,BOS BETTER ONLINE SOLUTIONS LTD,tech_hardware,Networking and peripherals,Nasdaq,28,under $300M,52,yes,262309,,pass,insiders 9%,True,Duet,claimed (mid/small tech lane)
 G-1682,KG,Kestrel Group Ltd,insurance,Property and casualty insurance,Nasdaq,28,under $300M,35,no,115503,,,losing money,False,Duet,open
 G-1683,NEXM,NexMetals Mining Corp.,materials,Metals mining,Nasdaq,27,under $300M,,no,90929,yes,,,False,Duet,open
 G-1684,JVA,COFFEE HOLDING CO INC,food_household,Packaged food,Nasdaq,27,under $300M,97,yes,225001,,pass,insiders 13%,False,Duet,claimed (HC large lane)
@@ -1863,7 +1863,7 @@ G-1861,CCM,Concord Medical Services Holdings Ltd,healthcare_services,Physician a
 G-1862,FOXX,Foxx Development Holdings Inc.,tech_hardware,Networking and peripherals,Nasdaq,16,under $300M,50,no,94941,,,losing money,False,Duet,open
 G-1863,ACRV,"Acrivon Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,15,under $300M,,no,427639,yes,,,False,Duet,open
 G-1864,EFOI,"ENERGY FOCUS, INC/DE",tech_hardware,Appliances and consumer electronics,Nasdaq,15,under $300M,10,no,44635,,,losing money; thin trading ~$45K/day,False,Duet,open
-G-1865,FENG,Phoenix New Media Ltd,media_entertainment,TV and radio broadcasting,NYSE,15,under $300M,126,yes,11603,,pass,data gaps: no insider holdings data; thin trading ~$12K/day,True,Duet,open
+G-1865,FENG,Phoenix New Media Ltd,media_entertainment,TV and radio broadcasting,NYSE,15,under $300M,126,yes,11603,,pass,data gaps: no insider holdings data; thin trading ~$12K/day,True,Duet,claimed (mid/small tech lane)
 G-1866,NCEL,NewcelX Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,15,under $300M,,no,28945,yes,,thin trading ~$29K/day,True,Duet,open
 G-1867,MRKR,"Marker Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,15,under $300M,1,no,267036,,,losing money,False,Duet,open
 G-1868,BRAG,Bragg Gaming Group Inc.,it_services,IT services and systems,Nasdaq,15,under $300M,110,no,52713,,,losing money,True,Duet,open
@@ -2013,8 +2013,8 @@ G-2011,AEMD,AETHLON MEDICAL INC,pharma_biotech,Pharma and biotech,Nasdaq,9,under
 G-2012,SINT,"Sintx Technologies, Inc.",medical_devices,Medical devices and supplies,Nasdaq,9,under $300M,4,no,24135,,,losing money; thin trading ~$24K/day,False,Duet,open
 G-2013,CHOW,ChowChow Cloud International Holdings Ltd,software,Software,NYSE,9,under $300M,70,no,125941,,,losing money,True,Duet,open
 G-2014,ZTG,Zenta Group Co Ltd,business_services,Management consulting and services,Nasdaq,9,under $300M,2,no,118266,,,losing money,True,Duet,open
-G-2015,TURB,"Turbo Energy, S.A.",tech_hardware,Electronic components,Nasdaq,9,under $300M,14,yes,33363,,pass,insiders 0%; data gaps: no balance sheet; EUR; thin trading ~$33K/day,True,Duet,open
-G-2016,LZMH,LZ Technology Holdings Ltd,it_services,IT services,Nasdaq,9,under $300M,35,yes,19118,,pass,data gaps: no balance sheet data; no insider holdings data; thin trading ~$19K/day,True,Duet,open
+G-2015,TURB,"Turbo Energy, S.A.",tech_hardware,Electronic components,Nasdaq,9,under $300M,14,yes,33363,,pass,insiders 0%; data gaps: no balance sheet; EUR; thin trading ~$33K/day,True,Duet,claimed (mid/small tech lane)
+G-2016,LZMH,LZ Technology Holdings Ltd,it_services,IT services,Nasdaq,9,under $300M,35,yes,19118,,pass,data gaps: no balance sheet data; no insider holdings data; thin trading ~$19K/day,True,Duet,claimed (mid/small tech lane)
 G-2017,GLXG,Galaxy Payroll Group Ltd,business_services,"Business services (payments, security, other)",Nasdaq,9,under $300M,4,no,1310385,,,losing money,True,Duet,open
 G-2018,MODD,"Modular Medical, Inc.",medical_devices,Medical devices and supplies,Nasdaq,9,under $300M,,no,129404,yes,,,False,Duet,open
 G-2019,SNSC,SunScout Holding Ltd,semiconductors,Semiconductors,NYSE,9,under $300M,5,,100146,,,losing money,True,Duet,open
@@ -2144,7 +2144,7 @@ G-2142,DUKR,DUKE Robotics Corp.,aerospace_defense,Aerospace,Nasdaq,5,under $300M
 G-2143,PHIO,Phio Pharmaceuticals Corp.,pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,0,no,33978,yes,,thin trading ~$34K/day,False,Duet,open
 G-2144,ARBB,ARB IOT Group Ltd,it_services,IT services and systems,Nasdaq,5,under $300M,58,no,23405,,,losing money; thin trading ~$23K/day,True,Duet,open
 G-2145,VNRX,VOLITIONRX LTD,pharma_biotech,Pharma and biotech,NYSE,5,under $300M,4,no,121965,,,losing money,False,Duet,open
-G-2146,CRE,Cre8 Enterprise Ltd,media_entertainment,Publishing and printing,Nasdaq,5,under $300M,14,yes,4239689,,pass,data gaps: no balance sheet data; no insider holdings data,True,Duet,open
+G-2146,CRE,Cre8 Enterprise Ltd,media_entertainment,Publishing and printing,Nasdaq,5,under $300M,14,yes,4239689,,pass,data gaps: no balance sheet data; no insider holdings data,True,Duet,claimed (mid/small tech lane)
 G-2147,NMTC,NEUROONE MEDICAL TECHNOLOGIES Corp,medical_devices,Medical devices and supplies,Nasdaq,5,under $300M,11,no,53576,,,losing money,False,Duet,open
 G-2148,AMOD,"ALPHA MODUS HOLDINGS, INC.",real_estate,REITs and investment vehicles,Nasdaq,5,under $300M,0,no,4356844,yes,,,False,Duet,open
 G-2149,FMST,Foremost Clean Energy Ltd.,materials,Metals mining,Nasdaq,5,under $300M,,no,42749,yes,,thin trading ~$43K/day,True,Duet,open
@@ -2233,7 +2233,7 @@ G-2231,ICCM,IceCure Medical Ltd.,medical_devices,Medical devices and supplies,Na
 G-2232,SILO,"Silo Pharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,0,no,134918,yes,,,False,Duet,open
 G-2233,AZI,Autozi Internet Technology (Global) Ltd.,business_services,Auto services and rental,Nasdaq,4,under $300M,593,no,784079,,,losing money,True,Duet,open
 G-2234,CELZ,"CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,0,no,29709,yes,,thin trading ~$30K/day,False,Duet,open
-G-2235,HTCR,"HeartCore Enterprises, Inc.",it_services,IT services and systems,Nasdaq,4,under $300M,4,yes,13662,,pass,insiders 49%; thin trading ~$14K/day,False,Duet,open
+G-2235,HTCR,"HeartCore Enterprises, Inc.",it_services,IT services and systems,Nasdaq,4,under $300M,4,yes,13662,,pass,insiders 49%; thin trading ~$14K/day,False,Duet,claimed (mid/small tech lane)
 G-2236,RVSN,Rail Vision Ltd.,aerospace_defense,"Defense, ships and missiles",Nasdaq,4,under $300M,1,no,34717,,,losing money; thin trading ~$35K/day,True,Duet,open
 G-2237,SNTI,"Senti Biosciences Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,0,no,52292,yes,,,False,Duet,open
 G-2238,BFRG,"BullFrog AI Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,0,no,1138265,yes,,,False,Duet,open
@@ -2404,7 +2404,7 @@ G-2402,ITP,"IT TECH PACKAGING, INC.",materials,Paper and packaging,NYSE,1,under 
 G-2403,ELAB,PMGC Holdings Inc.,pharma_biotech,Pharma and biotech,Nasdaq,1,under $300M,6,no,58532,,,losing money,False,Duet,open
 G-2404,ZCMD,Zhongchao Inc.,business_services,Education,Nasdaq,1,under $300M,497,no,1891188,,,losing money,True,Duet,open
 G-2405,ADGM,"Adagio Medical Holdings, Inc.",medical_devices,Medical devices and supplies,Nasdaq,1,under $300M,0,no,69970,yes,,,False,Duet,open
-G-2406,LGCL,Lucas GC Ltd,internet_platforms,Internet platforms and data processing,Nasdaq,1,under $300M,138,yes,101997,,pass,insiders 0%; data gaps: no balance sheet data,True,Duet,open
+G-2406,LGCL,Lucas GC Ltd,internet_platforms,Internet platforms and data processing,Nasdaq,1,under $300M,138,yes,101997,,pass,insiders 0%; data gaps: no balance sheet data,True,Duet,claimed (mid/small tech lane)
 G-2407,GSUN,Golden Sun Technology Group Ltd.,business_services,Education,Nasdaq,1,under $300M,22,no,247427,,,losing money,True,Duet,open
 G-2408,VBIO,"Valion Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,1,under $300M,2,no,5444898,,,losing money,False,Duet,open
 G-2409,ZYN,PTL Ltd,business_services,Industrial and other distribution,Nasdaq,1,under $300M,"1,271",no,4201106,,,losing money,True,Duet,open
