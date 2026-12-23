@@ -2962,3 +2962,4 @@ by the screening code; move one here when a person has looked at it.
 | STHO | real_estate | 2026-12-23 | unpredictable cash flow | Star Holdings: Spin-off holding Safehold shares and land; losing money; value depends on asset sales. Price $6.74 vs book $19.56. (Webull, Duet) | n/a |
 | SIEB | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Siebert Financial: Small retail broker; small losses in the last 12 months; only ~15M of 42M shares trade; trading ~$33K a day. (Webull, Duet) | n/a |
 | MAYS | real_estate | 2026-12-23 | unpredictable cash flow | J.W. Mays: Brooklyn commercial landlord with small losses; trading ~$39K a day. (Webull, Duet) | n/a |
+| ASRV | banks | 2026-12-23 | unpredictable cash flow | AmeriServ Financial: Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 2020-25; price $4.50 vs book $7.18. (Webull, Duet) | n/a |

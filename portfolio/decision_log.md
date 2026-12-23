@@ -2823,3 +2823,6 @@ Small retail broker; small losses in the last 12 months; only ~15M of 42M shares
 
 ## 2026-12-23 — MAYS (J.W. Mays): Too hard (Duet, gap queue financial micro-caps)
 Brooklyn commercial landlord with small losses; trading ~$39K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ASRV (AmeriServ Financial): Too hard (Duet, gap queue financial micro-caps)
+Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 2020-25; price $4.50 vs book $7.18. Source: Webull snapshot and statements, Dec 23.
