@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SHBI
+name: Shore Bancshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $2.05 (9.4x), book $18.59/share (1.04x; no preferred stock), dividend raised to $0.14 a quarter in May 2026 (~$0.56, 2.9%) with a $30m buyback plan. ROE 2.6-14.4% in 2016-25: 5.6-8.7% most
+  years, 2.6% in 2023 (merger costs and a $31m loan-loss provision), 10.5% in 2025, ~11% TTM. Sept 30, 2026: assets $6.45bn, goodwill and intangibles $87m (tangible book ~$15.97/share), unrealized bond
+  losses $11m, debt $89m. Diluted shares rose from 12.7m (2019) to 33.4m (2025), mostly from the all-stock merger with The Community Financial Corporation in 2023 [Reference]. 2018 EPS of $1.96 includes
+  $9.2m of extra items (sale of a business). Price is 22% below a 52-week high of $24.58. Risk screen: Webull news since Jan 2026 shows only earnings, analyst notes, the dividend rise and buyback; filings
+  list shows only routine 10-Q/10-K; no going-concern, delisting, auditor or regulator item seen; filing text and loan book not read.'
+market:
+  price: 19.28
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 33.31
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.76
+  dividends: 0.14
+  buybacks_net: null
+  equity_end: 12.18
+- year: 2017
+  revenue: null
+  net_income: 0.89
+  dividends: 0.22
+  buybacks_net: null
+  equity_end: 12.9
+- year: 2018
+  revenue: null
+  net_income: 1.96
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 14.37
+- year: 2019
+  revenue: null
+  net_income: 1.27
+  dividends: 0.42
+  buybacks_net: null
+  equity_end: 15.42
+- year: 2020
+  revenue: null
+  net_income: 1.27
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 16.55
+- year: 2021
+  revenue: null
+  net_income: 1.17
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 17.71
+- year: 2022
+  revenue: null
+  net_income: 1.57
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 18.35
+- year: 2023
+  revenue: null
+  net_income: 0.42
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 15.41
+- year: 2024
+  revenue: null
+  net_income: 1.32
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 16.23
+- year: 2025
+  revenue: null
+  net_income: 1.78
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 17.65
+financial:
+  bvps: 18.59
+  sustainable_roe: 0.105
+  retention: 0.72
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

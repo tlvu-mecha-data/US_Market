@@ -1,0 +1,77 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: NRIM
+name: Northrim BanCorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $2.48 (8.4x); 2025 EPS $2.87 was lifted by unusually high non-interest income ($77m vs $42m in 2024; Webull normalized EPS $2.38), and the last four quarters earned $0.55-0.68 each, Q3 2026
+  after a $7.7m loan-loss provision (vs about $1-2m a quarter before). Book $16.01/share (1.30x; no preferred stock shown); goodwill $50m and intangibles $33m, so tangible book ~$12.30/share (1.69x). Dividend
+  $0.17 a quarter (about 3.3%). ROE 6.9-8.0% in 2016-17, 10.0-16.3% in 2018-24, 21.8% in 2025; TTM about 16%. Webull''s per-share figures before 2019 are on about a quarter of today''s share count (diluted
+  shares 7.0m in 2018 vs 27.2m in 2019, likely a 4-for-1 split [Inference]), so 2016-18 are left out of the history; since 2019 diluted shares fell from 27.2m to 22.5m through buybacks. Sept 30, 2026: assets
+  $3.58bn, loans $2.37bn, deposits $3.05bn, no debt. Risk screen: Webull news showed a pending acquisition of PBCO Financial (People''s Bank of Commerce, Oregon), approved by both companies'' shareholders
+  on Oct 20, 2026 and expected to close about Jan 1, 2027 subject to regulators (price and stock/cash mix not checked), a Q3 2026 earnings miss and analyst target cuts; no going-concern, delisting, reverse
+  split, auditor change or regulator action seen; related-party deals and lawsuits in the 10-K were not checked.'
+market:
+  price: 20.82
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 22.24
+history:
+- year: 2019
+  revenue: null
+  net_income: 0.76
+  dividends: 0.315
+  buybacks_net: null
+  equity_end: 7.89
+- year: 2020
+  revenue: null
+  net_income: 1.28
+  dividends: 0.345
+  buybacks_net: null
+  equity_end: 8.86
+- year: 2021
+  revenue: null
+  net_income: 1.5
+  dividends: 0.375
+  buybacks_net: null
+  equity_end: 9.88
+- year: 2022
+  revenue: null
+  net_income: 1.32
+  dividends: 0.455
+  buybacks_net: null
+  equity_end: 9.59
+- year: 2023
+  revenue: null
+  net_income: 1.12
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 10.64
+- year: 2024
+  revenue: null
+  net_income: 1.66
+  dividends: 0.615
+  buybacks_net: null
+  equity_end: 12.1
+- year: 2025
+  revenue: null
+  net_income: 2.87
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 14.77
+financial:
+  bvps: 16.01
+  sustainable_roe: 0.13
+  retention: 0.73
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

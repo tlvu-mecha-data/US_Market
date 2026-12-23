@@ -3501,3 +3501,123 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 ## 2026-12-23 — ETS — Too hard (Duet, gap queue micro-cap)
 - ETS: Too hard. Losing money, tiny revenue, Nasdaq notice.
 - Revisit: after real revenue and a year of profit.
+
+## 2026-12-23 — ABX (Abacus Global Management, Inc.) — Too hard (Duet)
+- Price $5.94 (Webull, Dec 23). Life-settlement buyer and longevity fund manager (not a bank or insurer; filed under asset managers and brokers): cheap on its own adjusted EPS guidance (~$1.06) but GAAP results swing on policy fair-value marks, operating cash flow has been negative since 2023 and tangible book is ~$1.46/share; no expected return set. Write-up: industries/asset_managers_brokers/ABX/.
+
+## 2026-12-23 — ACNB (ACNB Corporation) — Watch, buy $32.53 (Duet)
+- Price $56.97 (Webull, Dec 23). Pennsylvania bank earning ~13% on book after the Traditions merger, but priced at 1.38x book and 1.72x tangible book. ~6%/yr at today's price. Write-up: industries/banks/ACNB/.
+
+## 2026-12-23 — AROW (Arrow Financial Corporation) — Watch, buy $21.41 (Duet)
+- Price $32.97 (Webull, Dec 23). Upstate New York bank at 1.19x book and a 3.6% yield; TTM EPS of $2.64 is held down by costs of the July 2026 Adirondack Bancorp deal, and ROE has been 11-14% in good years but 8% in 2023-24. ~9%/yr at today's price. Write-up: industries/banks/AROW/.
+
+## 2026-12-23 — BCAL (California BanCorp) — Watch, buy $12.05 (Duet)
+- Price $19.71 (Webull, Dec 23). California business bank formed by the 2024 merger, at 11x TTM EPS and 1.08x book with ROE ~10% and only five years of data; new dividend and buybacks. ~8%/yr at today's price. Write-up: industries/banks/BCAL/.
+
+## 2026-12-23 — BHB (Bar Harbor Bankshares) — Watch, buy $20.54 (Duet)
+- Price $34.53 (Webull, Dec 23). Northern New England bank with steady ~10% ROE and a 3.9% dividend at 1.08x book and 1.53x tangible book; fairly priced, not cheap. ~7%/yr at today's price. Write-up: industries/banks/BHB/.
+
+## 2026-12-23 — BSRR (Sierra Bancorp) — Watch, buy $23.10 (Duet)
+- Price $34.995 (Webull, Dec 23). Central California community bank with ROE of 8.5-12.4% every year for a decade, buying back shares and raising its dividend, at 9.0x TTM EPS and 1.25x book. ~10%/yr at today's price. Write-up: industries/banks/BSRR/.
+
+## 2026-12-23 — BSVN (Bank7 Corp.) — Watch, buy $33.39 (Duet)
+- Price $50.76 (Webull, Dec 23). Lean Oklahoma City lender with 18-24% ROE, at 1.77x book; it just bought New Mexico's Century Bank (about $1.2bn of deposits) for $70m cash plus 1.23m shares on Nov 1, 2026, so ROE was cut to 15% and a 30% margin of safety used. ~10%/yr at today's price. Write-up: industries/banks/BSVN/.
+
+## 2026-12-23 — BWB (Bridgewater Bancshares, Inc.) — Watch, buy $11.50 (Duet)
+- Price $18.89 (Webull, Dec 23). Twin Cities multifamily and commercial real estate lender at 1.11x common book, no common dividend; ROE fell from 13-15% to 7-10% in 2023-25 and is recovering to ~11%, with a $50m share-sale program open. ~9%/yr at today's price. Write-up: industries/banks/BWB/.
+
+## 2026-12-23 — BWFG (Bankwell Financial Group, Inc.) — Watch, buy $35.52 (Duet)
+- Price $61.70 (Webull, Dec 23). Connecticut commercial lender earning a record $1.58 a share in Q3 2026 at 1.47x book, but ROE has swung from 3% to 17% with lumpy real estate credit losses (2020, 2024). ~7%/yr at today's price. Write-up: industries/banks/BWFG/.
+
+## 2026-12-23 — CARE (Carter Bankshares, Inc.) — Watch, buy $11.93 (Duet)
+- Price $25.57 (Webull, Dec 23). Virginia bank whose TTM EPS of $5.92 is mostly one-off 2026 gains; adjusted EPS ~$1.69 (~7% on book) and a long record of low returns. ~3%/yr at today's price. Write-up: industries/banks/CARE/.
+
+## 2026-12-23 — CBAN (Colony Bankcorp, Inc.) — Watch, buy $10.67 (Duet)
+- Price $16.875 (Webull, Dec 23). Georgia community bank at 0.91x book with ROE stuck near 9% for a decade and growth funded by issuing shares, now adding First Reliance Bancshares. ~9%/yr at today's price. Write-up: industries/banks/CBAN/.
+
+## 2026-12-23 — CBNK (Capital Bancorp, Inc.) — Too hard (Duet)
+- Price $35.19 (Webull, Dec 23). Agreed to an all-stock sale to Peoples Bancorp (1.11 PEBO shares each, ~$43.75 when announced Sept 30, 2026, closing H1 2027); price tracks Peoples' stock. Write-up: industries/banks/CBNK/.
+
+## 2026-12-23 — CIVB (Civista Bancshares, Inc.) — Watch, buy $18.47 (Duet)
+- Price $24.33 (Webull, Dec 23). Ohio community bank at 0.91x book (1.22x tangible) and 8.7x earnings with ~10-11% ROE; shares nearly doubled since 2016 through deals and EPS has been flat since 2019, and a new CEO took over in Aug 2026. ~13%/yr at today's price. Write-up: industries/banks/CIVB/.
+
+## 2026-12-23 — COFS (ChoiceOne Financial Services, Inc.) — Watch, buy $23.72 (Duet)
+- Price $30.91 (Webull, Dec 23). Michigan community bank at 8.5x TTM EPS and 0.98x book (1.47x tangible) earning about 11-12% on equity after its 2025 share-funded merger, with a 3.8% dividend. ~13%/yr at today's price. Write-up: industries/banks/COFS/.
+
+## 2026-12-23 — CRD-A (Crawford & Company, Class A shares) — Watch, buy $2.47 (Duet)
+- Price $12.13 (Webull, Dec 23). Claims-management services firm (not an insurer) with flat revenue, thin margins and negative tangible book; ~21x owner earnings of ~$35m is too much. ~-4%/yr at today's price. Write-up: industries/insurance/CRD-A/.
+
+## 2026-12-23 — CWBC (Community West Bancshares) — Watch, buy $13.99 (Duet)
+- Price $21.77 (Webull, Dec 23). Central California bank just past its second share-funded merger in two years; merger costs hold TTM EPS at $1.58 against book of $22.19 and tangible book of ~$15.34, and ROE has been ~10% in normal years. ~9%/yr at today's price. Write-up: industries/banks/CWBC/.
+
+## 2026-12-23 — FBIZ (First Business Financial Services, Inc.) — Watch, buy $45.52 (Duet)
+- Price $64.30 (Webull, Dec 23). Madison, Wisconsin business bank with 13.5-16.6% ROE since 2021, a flat share count and 14 straight dividend rises, at 1.37x common book and 9.4x earnings. ~12%/yr at today's price. Write-up: industries/banks/FBIZ/.
+
+## 2026-12-23 — GCBC (Greene Bancorp, Inc., formerly Greene County Bancorp) — Watch, buy $17.83 (Duet)
+- Price $31.36 (Webull, Dec 23). Hudson Valley savings bank with 13-18% ROE every year for a decade and a flat share count, but it costs 1.87x book and a mutual holding company controls the majority. ~7%/yr at today's price. Write-up: industries/banks/GCBC/.
+
+## 2026-12-23 — GLRE (Greenlight Capital Re, Ltd.) — Too hard (Duet)
+- Price $14.98 (Webull, Dec 23). Cayman reinsurer at 0.70x book whose earnings swing with its Solasglas investment portfolio (Q2 2026 loss of $0.89 a share) and whose book per share is still below 2016, so normal earnings can't be pinned down. Write-up: industries/insurance/GLRE/.
+
+## 2026-12-23 — HTB (HomeTrust Bancshares, Inc.) — Watch, buy $23.65 (Duet)
+- Price $39.68 (Webull, Dec 23). North Carolina bank at 10x TTM EPS and 1.10x book, now at its 52-week low after an unexplained fall from ~$47; ROE improved to ~11% from 2-7% before 2022 and it is buying back ~5% of shares at a time. ~8%/yr at today's price. Write-up: industries/banks/HTB/.
+
+## 2026-12-23 — KRNY (Kearny Financial Corp.) — Rejected (Duet)
+- Price $7.445 (Webull, Dec 23). New Jersey thrift at 0.64x book with a 5.9% dividend, but ROE has stayed at 2-7% for ten years and book per share is lower than in 2017 despite large buybacks. Write-up: industries/banks/KRNY/.
+
+## 2026-12-23 — MSBI (Midland States Bancorp, Inc.) — Watch, buy $12.46 (Duet)
+- Price $25.95 (Webull, Dec 23). Illinois bank recovering from a 2025 loss of $6.12 a share; common book per share is no higher than in 2016, its 2024-25 reports were filed months late and the CFO was fired in March 2026, so high risk and a 35% margin of safety. ~2%/yr at today's price. Write-up: industries/banks/MSBI/.
+
+## 2026-12-23 — NCDL (Nuveen Churchill Direct Lending Corp.) — Watch, buy $8.75 (Duet)
+- Price $11.13 (Webull, Dec 23). Middle-market senior-loan BDC at 0.65x NAV of $17.13, with net investment income (~$0.38-0.41 a quarter) just covering a cut $0.38 payout; NAV per share down 6% since 2024 and only two years of listed history, so a 35% margin of safety. ~18%/yr at today's price. Write-up: industries/asset_managers_brokers/NCDL/.
+
+## 2026-12-23 — NPB (Northpointe Bancshares, Inc.) — Watch, buy $11.80 (Duet)
+- Price $13.50 (Webull, Dec 23). Michigan bank built on a mortgage purchase program, at 6.3x TTM EPS and 0.78x common book, but with only four years of figures, a Q3 2026 earnings dip and a pending sale of its mortgage origination channels. ~17%/yr at today's price. Write-up: industries/banks/NPB/.
+
+## 2026-12-23 — NRIM (Northrim BanCorp, Inc.) — Watch, buy $14.11 (Duet)
+- Price $20.82 (Webull, Dec 23). Alaska bank with mortgage and factoring arms earning 13-16% on equity at 8.4x TTM EPS and 1.30x book, now buying Oregon's PBCO Financial; loan-loss provisions rose in Q3 2026. ~11%/yr at today's price. Write-up: industries/banks/NRIM/.
+
+## 2026-12-23 — OPRT (Oportun Financial Corporation) — Too hard (Duet)
+- Price $10.49 (Webull, Dec 23). Personal-loan lender that lost money in 2020 and 2022-24 and halved its book per share; profitable again only since 2025 under a new CEO, so earnings power can't be pinned down. Write-up: industries/consumer_finance/OPRT/.
+
+## 2026-12-23 — PDLB (Ponce Financial Group, Inc.) — Too hard (Duet)
+- Price $19.39 (Webull, Dec 23). Bronx community bank at 1.33x common book (after $225m of Treasury ECIP preferred) whose earnings were near zero or negative before 2025; TTM EPS includes a one-time tax benefit and a possible preferred buyback could reshape common book, so earnings power can't be pinned down. Write-up: industries/banks/PDLB/.
+
+## 2026-12-23 — PFIS (Peoples Financial Services Corp.) — Watch, buy $39.94 (Duet)
+- Price $58.35 (Webull, Dec 23). Northeastern Pennsylvania bank at 9.7x TTM EPS and 1.10x book with a 4.3% dividend; ROE back to ~11-12% after the 2024 FNCB merger year. ~11%/yr at today's price. Write-up: industries/banks/PFIS/.
+
+## 2026-12-23 — RRBI (Red River Bancshares, Inc.) — Watch, buy $49.20 (Duet)
+- Price $89.97 (Webull, Dec 23). Conservative Louisiana bank with 10-13% ROE nearly every year, no borrowings and steady buybacks, but at 1.55x book and 12.5x TTM EPS the price already pays for that. ~6%/yr at today's price. Write-up: industries/banks/RRBI/.
+
+## 2026-12-23 — SFST (Southern First Bancshares, Inc.) — Watch, buy $31.51 (Duet)
+- Price $52.30 (Webull, Dec 23). Southeast business bank with no dividend whose ROE fell to 4-5% in 2023-24 and is back near 10%, at 1.07x book after an April 2026 stock offering. ~8%/yr at today's price. Write-up: industries/banks/SFST/.
+
+## 2026-12-23 — SHBI (Shore Bancshares, Inc.) — Watch, buy $12.61 (Duet)
+- Price $19.28 (Webull, Dec 23). Maryland bank at 9.4x TTM EPS and 1.04x book; ROE recovered to ~10.5-11% after the 2023 merger but was 6-9% in most past years, and per-share gains came with heavy share issuance. ~10%/yr at today's price. Write-up: industries/banks/SHBI/.
+
+## 2026-12-23 — SMBC (Southern Missouri Bancorp, Inc.) — Watch, buy $46.33 (Duet)
+- Price $58.36 (Webull, Dec 23). Rural Missouri bank with 10-17% ROE every year for a decade, now at 8.6x TTM EPS and 1.07x book after a 26% fall from its high that the news does not explain. ~14%/yr at today's price. Write-up: industries/banks/SMBC/.
+
+## 2026-12-23 — SUPV (Grupo Supervielle S.A.) — Too hard (Duet)
+- Price $5.61 (Webull, Dec 23). Argentine bank group at 0.57x book per ADR, but it lost money in 2025 and early 2026 as loan losses jumped, results are in inflation-restated pesos, and normal earnings in dollars can't be pinned down; no expected return set. Write-up: industries/banks/SUPV/.
+
+## 2026-12-23 — TCBX (Third Coast Bancshares, Inc.) — Watch, buy $24.61 (Duet)
+- Price $33.26 (Webull, Dec 23). Texas commercial bank at ~0.92x common book (preferred taken out) with ROE rising to 13%, but it is issuing ~33% more shares for Great Plains and foreclosed real estate rose to $27m. ~13%/yr at today's price. Write-up: industries/banks/TCBX/.
+
+## 2026-12-23 — UNTY (Unity Bancorp, Inc.) — Watch, buy $46.77 (Duet)
+- Price $52.80 (Webull, Dec 23). New Jersey community bank with 14-19% ROE every year since 2018, few shares issued and low costs, at 1.37x book and 8.8x earnings (Q3 2026 helped by a one-time tax-credit gain). ~17%/yr at today's price. Write-up: industries/banks/UNTY/.
+
+## 2026-12-23 — VEL (Velocity Financial, Inc.) — Too hard (Duet)
+- Price $14.84 (Webull, Dec 23). Non-bank investor-property lender (filed under consumer finance) at 0.78x book and 5.4x TTM EPS, but Q3 2026 profit leaned on a net ~$22.6m of fair-value gains, foreclosed property is rising, debt is ~9.7x equity and a platform purchase plus a $200m stock shelf are pending; no expected return set, worth a second look on core earnings. Write-up: industries/consumer_finance/VEL/.
+
+## 2026-12-23 — VINP (Vinci Compass Investments Ltd.) — Watch, buy $3.33 (Duet)
+- Price $8.86 (Webull, Dec 23). Brazilian alternative asset manager earning in reais; ~17x EV to owner earnings of ~$45m with debt counted and fund investments left out; now buying a reinsurer. ~4%/yr at today's price. Write-up: industries/asset_managers_brokers/VINP/.
+
+## 2026-12-23 — VRSA (Versa Bancorp, holding company of VersaBank) — Watch, buy $5.78 (Duet)
+- Price $19.45 (Webull, Dec 23). Fast-growing branchless Canadian-US bank funding point-of-sale lenders, but ROE has been 5-12% (about 6% now) and the price is 1.56x book and 26x TTM EPS, with a holding-company reorganization, a forced sale of its cyber unit and blockchain ventures adding risk. ~-3%/yr at today's price. Write-up: industries/banks/VRSA/.
+
+## 2026-12-23 — WCCB (West Coast Community Bancorp) — Watch, buy $33.77 (Duet)
+- Price $56.09 (Webull, Dec 23). Santa Cruz bank, newly on Nasdaq (Sept 2026), with ROE of 10.5-18% every year and no debt, but it trades at 1.47x book and 1.73x tangible book. ~8%/yr at today's price. Write-up: industries/banks/WCCB/.
+
+## 2026-12-23 — YB (Yuanbao Inc.) — Watch, buy $29.96 (Duet)
+- Price $12.00 (Webull, Dec 23). Chinese online insurance distributor (not an insurer) at 2.6x TTM earnings with net cash of ~$440m after current liabilities vs an ~$553m market value; numbers say very cheap, but China regulation, offshore-structure and US-listing risks were not checked and need reading before any buy. ~108%/yr at today's price. Write-up: industries/insurance/YB/.

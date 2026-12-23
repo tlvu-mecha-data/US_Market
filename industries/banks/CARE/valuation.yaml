@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CARE
+name: Carter Bankshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $5.92 (4.3x) is inflated by one-offs in the first half of 2026: a $65.0m gain on a loan sale transaction, a $35.9m gain on an insurance transaction and a ~$31.9m provision recovery, less
+  $12.5m of securities losses (Q3 10-Q). Adjusted EPS (Benzinga) was $0.41, $0.40, $0.53 and $0.35 for Q4 2025-Q3 2026, ~$1.69 (15x). Book $23.85/share (1.07x; no preferred stock; goodwill and intangibles
+  only $2.0m, so tangible book ~$23.76). Dividend restarted in 2026 at $0.10 a quarter (1.6%); Webull shows none for 2017-25 (2016 $0.30). ROE -10.0% (2020) to 13.6% (2022), 6.7-7.8% in 2023-25. Shares
+  cut from 26.3m (2016-21) to 22.1m by buybacks (182,752 bought in the first nine months of 2026). Q3 2026 provision $10.5m; loans $3.77bn with a $53.6m allowance; assets $4.73bn, deposits $4.12bn, no debt.
+  Started a dividend reinvestment and stock purchase plan of up to 1m shares (Aug 2026). Risk screen: Webull news shows earnings misses in Q1-Q3 2026 and downgrades by Hovde and Raymond James (June-July
+  2026), then a Freedom Broker upgrade (Dec 2026); no going-concern, delisting, reverse-split or auditor items; the Q3 10-Q excerpt did not name the borrower behind the 2026 gains, and nonaccrual loans,
+  regulatory agreements and litigation were not read.'
+market:
+  price: 25.57
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 22.09
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.6085
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: 16.5532
+- year: 2017
+  revenue: null
+  net_income: -0.0259
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.4571
+- year: 2018
+  revenue: null
+  net_income: 0.4534
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.6049
+- year: 2019
+  revenue: null
+  net_income: 1.0095
+  dividends: 0
+  buybacks_net: null
+  equity_end: 17.9656
+- year: 2020
+  revenue: null
+  net_income: -1.7384
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.6827
+- year: 2021
+  revenue: null
+  net_income: 1.1944
+  dividends: 0
+  buybacks_net: null
+  equity_end: 15.4212
+- year: 2022
+  revenue: null
+  net_income: 2.0257
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.7175
+- year: 2023
+  revenue: null
+  net_income: 0.9977
+  dividends: 0
+  buybacks_net: null
+  equity_end: 15.3005
+- year: 2024
+  revenue: null
+  net_income: 1.0639
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.6592
+- year: 2025
+  revenue: null
+  net_income: 1.3805
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.0054
+financial:
+  bvps: 23.85
+  sustainable_roe: 0.08
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.85
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

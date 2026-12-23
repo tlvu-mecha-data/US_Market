@@ -1,0 +1,98 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: VEL
+name: Velocity Financial, Inc.
+industry: consumer_finance
+type: financial
+status: too_hard
+too_hard_reason: 'Earnings are now driven largely by fair-value marks: in Q3 2026 it booked a -$64.8m unrealized loss on fair-value loans and a +$87.4m unrealized gain on fair-value securitized debt (net
+  about +$22.6m pre-tax) against net income of $27.2m, and real estate owned rose to $155m with a nonperforming-loan pool sold in June. With debt near 9.7x equity, a pending purchase of Toorak Capital''s
+  lending platform and a new $200m stock shelf, core earning power can''t be pinned down from the figures available. Cheap on paper (0.78x book, 5.4x TTM EPS), so worth a second look if core earnings excluding
+  marks can be read from its filings.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Not a bank: a non-bank real estate lender making business-purpose loans on 1-4 unit rental homes and small commercial property, funded by warehouse lines and securitizations; filed under consumer
+  finance as the closest allowed lender industry. TTM EPS $2.77 (5.4x), book $19.14/share (0.78x; Webull shows no preferred stock; $4.4m minority interest left out), no dividend. ROE 4.8-17.6% in 2016-25:
+  7.7-9.4% in 2020-22, 12.8% (2023), 14.3% (2024), 17.6% (2025), ~14.5% TTM. 2020 EPS of -$1.55 reflects a $49m charge to common holders on preferred stock at the January 2020 listing [Inference]; Webull''s
+  2020 book of $15.41 looks out of line with 2019 ($8.04) and 2021 ($10.56). Sept 30, 2026: assets $8.25bn, loans $7.85bn, debt $7.31bn (about 9.7x equity), cash $87m, goodwill $6.8m, allowance $5.3m, real
+  estate owned $154.6m (up from $118.3m at Dec 2025); fair-value loans held for investment $5.91bn. Diluted shares rose from 19.0m (2019) to 38.2m (2025). Price is 31% below a 52-week high of $21.40. Risk
+  screen: no going-concern, delisting, reverse split or covenant item seen in the Sept 2026 10-Q excerpt (legal, risk factor and controls sections not read); flags are fair-value mark swings, rising real
+  estate owned, a $6.0m write-off of advances on the nonperforming loan sale, the pending Toorak Capital platform purchase (terms not seen), a $200m common stock shelf filed in November 2026, and leverage.'
+market:
+  price: 14.84
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 39.35
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.36
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.81
+- year: 2017
+  revenue: null
+  net_income: 0.74
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.19
+- year: 2018
+  revenue: null
+  net_income: 0.4
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.59
+- year: 2019
+  revenue: null
+  net_income: 0.91
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.04
+- year: 2020
+  revenue: null
+  net_income: -1.55
+  dividends: 0
+  buybacks_net: null
+  equity_end: 15.41
+- year: 2021
+  revenue: null
+  net_income: 0.86
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.56
+- year: 2022
+  revenue: null
+  net_income: 0.94
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.6
+- year: 2023
+  revenue: null
+  net_income: 1.52
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.19
+- year: 2024
+  revenue: null
+  net_income: 1.91
+  dividends: 0
+  buybacks_net: null
+  equity_end: 15.41
+- year: 2025
+  revenue: null
+  net_income: 2.75
+  dividends: 0
+  buybacks_net: null
+  equity_end: 17.26
+financial:
+  bvps: 19.14
+  sustainable_roe: 0.1
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

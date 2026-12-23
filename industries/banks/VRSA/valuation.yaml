@@ -1,0 +1,97 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: VRSA
+name: Versa Bancorp (VersaBank)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Reports in Canadian dollars; fiscal year ends Oct 31. History rows are in CAD per share. Webull snapshot gives TTM EPS $0.75 (25.9x) and book $12.44/share in USD (1.56x); the July 31, 2026 balance
+  sheet gives C$565.6m equity over 32.42m shares, C$17.45/share (no preferred stock shown; preferred dividends were paid through 2024), so Webull''s implied rate is ~0.71 USD per CAD. Dividend C$0.10 a
+  year (~0.4%). ROE 4.7-11.6% in FY2016-25, 6.1% in FY2025 and ~6% TTM, held down by reorganization and other non-core costs (C$4.5m in Q2 and C$4.6m in Q3 2026 per Webull news). July 31, 2026: assets C$6.88bn,
+  net loans C$6.13bn, deposits C$5.91bn (raised through broker partners, no branches), goodwill and intangibles C$20m (tangible book ~C$16.84/share), debt C$107m. Diluted shares rose from 21.1m (FY2018-20)
+  to 31.5m (FY2025) after a 2021 US share sale and the 2022 US bank purchase [Reference]. Growth is fast: assets up ~25% a year for five years (company call, Webull news). Webull now lists it as Versa Bancorp,
+  a Delaware holding company over VersaBank, under ticker VRSA, so the Canada-to-US reorganization appears complete [Inference]; Canada''s finance minister approved it in October 2026, Fed approval and
+  completion not confirmed in a filing. Risk screen: no going-concern, delisting, auditor, reverse split or share-issue item seen in Webull news or the 6-K list; flags are the reorganization, a Fed deadline
+  of August 2027 to sell its cybersecurity unit (Digital Boundary Group), blockchain tokenized-deposit and stablecoin custody ventures, and reliance on a few point-of-sale finance partners; 6-K exhibits
+  mostly not readable from the stored copies.'
+market:
+  price: 19.45
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 32.42
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.32
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.25
+- year: 2017
+  revenue: null
+  net_income: 0.83
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.87
+- year: 2018
+  revenue: null
+  net_income: 0.75
+  dividends: 0.03
+  buybacks_net: null
+  equity_end: 10.58
+- year: 2019
+  revenue: null
+  net_income: 0.85
+  dividends: 0.06
+  buybacks_net: null
+  equity_end: 11.37
+- year: 2020
+  revenue: null
+  net_income: 0.82
+  dividends: 0.095
+  buybacks_net: null
+  equity_end: 12.09
+- year: 2021
+  revenue: null
+  net_income: 0.96
+  dividends: 0.1
+  buybacks_net: null
+  equity_end: 12.1
+- year: 2022
+  revenue: null
+  net_income: 0.79
+  dividends: 0.1
+  buybacks_net: null
+  equity_end: 12.87
+- year: 2023
+  revenue: null
+  net_income: 1.57
+  dividends: 0.125
+  buybacks_net: null
+  equity_end: 14.53
+- year: 2024
+  revenue: null
+  net_income: 1.49
+  dividends: 0.1
+  buybacks_net: null
+  equity_end: 15.35
+- year: 2025
+  revenue: null
+  net_income: 0.9
+  dividends: 0.1
+  buybacks_net: null
+  equity_end: 16.67
+financial:
+  bvps: 12.44
+  sustainable_roe: 0.08
+  retention: 0.9
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

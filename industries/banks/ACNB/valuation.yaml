@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ACNB
+name: ACNB Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $5.40 (10.6x); 2025 EPS $3.60 was cut by merger costs (Webull normalized $4.43); 2026 quarters $1.32, $1.49 and $1.55. Book $41.37/share (1.38x; no preferred stock), goodwill $64.4m and
+  intangibles $19.3m, so tangible book ~$33.12 (1.72x). Regular dividend $1.68 a year at the $0.42 quarterly rate (raised from $0.38 in April 2026; 2.9%) plus a $0.75 special declared Oct 28, 2026. ROE
+  7.1-13.8% in 2016-25 (10.3% in 2025, ~13% TTM). Diluted shares 6.05m (2016), 8.5-8.7m (2020-24) and 10.4m (2025) after share-funded deals, now 10.16m after buybacks. Sept 30, 2026: assets $3.30bn, loans
+  $2.38bn, deposits $2.51bn, debt $46.4m, unrealized bond losses $37.5m in equity. Risk screen: Webull news shows only the dividend raise and special dividend; filing list holds only routine 10-Q/10-K;
+  no going-concern, delisting, reverse-split, auditor or regulator items found; filings themselves not read.'
+market:
+  price: 56.965
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 10.16
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.7961
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 19.7985
+- year: 2017
+  revenue: null
+  net_income: 1.4958
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 21.9211
+- year: 2018
+  revenue: null
+  net_income: 3.091
+  dividends: 0.89
+  buybacks_net: null
+  equity_end: 23.8627
+- year: 2019
+  revenue: null
+  net_income: 3.3592
+  dividends: 0.98
+  buybacks_net: null
+  equity_end: 26.7702
+- year: 2020
+  revenue: null
+  net_income: 2.1293
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 29.62
+- year: 2021
+  revenue: null
+  net_income: 3.1938
+  dividends: 1.01
+  buybacks_net: null
+  equity_end: 31.3524
+- year: 2022
+  revenue: null
+  net_income: 4.15
+  dividends: 1.06
+  buybacks_net: null
+  equity_end: 28.7773
+- year: 2023
+  revenue: null
+  net_income: 3.7122
+  dividends: 1.14
+  buybacks_net: null
+  equity_end: 32.5986
+- year: 2024
+  revenue: null
+  net_income: 3.7304
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 35.4548
+- year: 2025
+  revenue: null
+  net_income: 3.6006
+  dividends: 1.38
+  buybacks_net: null
+  equity_end: 40.4902
+financial:
+  bvps: 41.37
+  sustainable_roe: 0.12
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

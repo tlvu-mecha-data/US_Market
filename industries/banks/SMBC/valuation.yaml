@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SMBC
+name: Southern Missouri Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Fiscal year ends June 30. TTM EPS $6.78 (8.6x), book $54.68/share (1.07x; no preferred stock), dividend $1.00 in FY2026 (~$1.08 run rate, 1.9%). ROE 10.2-17.4% every year FY2017-26 (12.7% in FY2026,
+  ~12.4% TTM). Sept 30, 2026: assets $5.31bn, deposits $4.47bn, goodwill and intangibles $70m (tangible book ~$48.32/share), AFS bond unrealized losses net ~$18m, allowance for credit losses $58.3m (up
+  $3.4m in the quarter). Diluted shares rose from 7.5m (FY2017) to 11.1m (FY2026) through share-funded bank deals; small buybacks since. Book per share rose from $20.15 to $53.64 over FY2017-26. Price is
+  26% below a 52-week high of $79.28 even as quarterly EPS rose 22% year on year; most of the fall came from mid-November (weekly close ~$71) to December; HomeTrust Bancshares fell over the same weeks,
+  so it may be a sector move [Inference]; Webull news gave no company reason. Risk screen: Webull news since Jan 2026 shows only earnings beats and analyst notes; filings list shows only routine 10-Q/10-K;
+  the Sept 2026 10-Q (stored copy, first 100k characters) showed no goodwill impairment and no credit-related bond losses; nonperforming loans, legal and regulatory sections were not read.'
+market:
+  price: 58.36
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 10.99
+history:
+- year: 2017
+  revenue: null
+  net_income: 2.07
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 20.15
+- year: 2018
+  revenue: null
+  net_income: 2.39
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 22.31
+- year: 2019
+  revenue: null
+  net_income: 3.14
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 25.66
+- year: 2020
+  revenue: null
+  net_income: 2.99
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 28.3
+- year: 2021
+  revenue: null
+  net_income: 5.22
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 31.83
+- year: 2022
+  revenue: null
+  net_income: 5.21
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 34.76
+- year: 2023
+  revenue: null
+  net_income: 3.85
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 39.37
+- year: 2024
+  revenue: null
+  net_income: 4.42
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 43.34
+- year: 2025
+  revenue: null
+  net_income: 5.2
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 48.21
+- year: 2026
+  revenue: null
+  net_income: 6.43
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 53.64
+financial:
+  bvps: 54.68
+  sustainable_roe: 0.12
+  retention: 0.84
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

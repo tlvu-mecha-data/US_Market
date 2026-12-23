@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BWB
+name: Bridgewater Bancshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.95 (9.7x), book $16.98/share on common (1.11x; $66.5m of preferred taken out of $541.4m equity, 27.96m shares); goodwill and intangibles $18.2m (tangible ~$16.33/share). No common dividend
+  (Webull shows none); the preferred dividend is about $4.1m a year. ROE 13-15% in 2016-22, 7.4-9.8% in 2023-25 as deposit costs rose; TTM ROE on common about 11.5% [Inference]. Webull book per share in
+  the table includes the preferred from 2021 on [Inference]. Unrealized securities losses $40.4m in equity. Diluted shares 29.1m (2016) to 28.2m (2025). Risk screen: $50m at-the-market common stock program
+  (Feb 2026, may dilute), new buyback of up to $30m (Dec 23, 2026, Benzinga), $7.3m of securities gains in Q1 2026; heavy multifamily and commercial real estate lending in the Twin Cities; no going-concern,
+  auditor or regulator items found in news; I did not read the 10-Q.'
+market:
+  price: 18.89
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 27.96
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.45
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.97
+- year: 2017
+  revenue: null
+  net_income: 0.58
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.72
+- year: 2018
+  revenue: null
+  net_income: 0.91
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.34
+- year: 2019
+  revenue: null
+  net_income: 1.05
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.45
+- year: 2020
+  revenue: null
+  net_income: 0.93
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.43
+- year: 2021
+  revenue: null
+  net_income: 1.54
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.45
+- year: 2022
+  revenue: null
+  net_income: 1.72
+  dividends: 0
+  buybacks_net: null
+  equity_end: 14.2
+- year: 2023
+  revenue: null
+  net_income: 1.27
+  dividends: 0
+  buybacks_net: null
+  equity_end: 15.33
+- year: 2024
+  revenue: null
+  net_income: 1.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.62
+- year: 2025
+  revenue: null
+  net_income: 1.49
+  dividends: 0
+  buybacks_net: null
+  equity_end: 18.63
+financial:
+  bvps: 16.98
+  sustainable_roe: 0.11
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: GCBC
+name: Greene Bancorp, Inc. (formerly Greene County Bancorp, Inc.)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Fiscal years end June 30. TTM EPS $2.62 (12.0x), book $16.80/share at Sept 30, 2026 (1.87x; equity $286.0m on 17.03m shares, no preferred, no goodwill shown), dividend $0.11 a quarter ($0.44 a year,
+  1.4%). ROE 12.7-18.2% every year FY2017-26 (15.9% in FY2026); EPS rose every year but FY2024. Q1 FY2027 (Sept 2026) EPS $0.73 vs $0.52 a year earlier. Unrealized securities losses of $15.0m in equity;
+  securities and other earning assets are $1.41bn of $3.24bn assets, and loans $1.75bn. Mutual holding company structure: Greene County Bancorp, MHC owns the majority; only about 7.81m shares are held by
+  the public (buyback news, April 2026), so the float is small and the MHC controls votes [Fact]. The diluted share count has stayed at 17.0m for ten years. Name: Webull''s profile calls it Greene Bancorp,
+  Inc., formerly Greene County Bancorp; SEC filings and news still use Greene County Bancorp [Fact]. Risk screen: news shows steady earnings rises, a 400,000-share buyback (April 2026) and a dividend rise
+  (July 2026); no going-concern, merger, auditor or regulator items found; I did not read the 10-K or 10-Q.'
+market:
+  price: 31.36
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 17.03
+history:
+- year: 2017
+  revenue: null
+  net_income: 0.66
+  dividends: 0.19
+  buybacks_net: null
+  equity_end: 4.91
+- year: 2018
+  revenue: null
+  net_income: 0.84
+  dividends: 0.195
+  buybacks_net: null
+  equity_end: 5.63
+- year: 2019
+  revenue: null
+  net_income: 1.02
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 6.58
+- year: 2020
+  revenue: null
+  net_income: 1.1
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 7.56
+- year: 2021
+  revenue: null
+  net_income: 1.41
+  dividends: 0.245
+  buybacks_net: null
+  equity_end: 8.79
+- year: 2022
+  revenue: null
+  net_income: 1.64
+  dividends: 0.265
+  buybacks_net: null
+  equity_end: 9.26
+- year: 2023
+  revenue: null
+  net_income: 1.81
+  dividends: 0.29
+  buybacks_net: null
+  equity_end: 10.76
+- year: 2024
+  revenue: null
+  net_income: 1.45
+  dividends: 0.33
+  buybacks_net: null
+  equity_end: 12.1
+- year: 2025
+  revenue: null
+  net_income: 1.83
+  dividends: 0.37
+  buybacks_net: null
+  equity_end: 14.03
+- year: 2026
+  revenue: null
+  net_income: 2.41
+  dividends: 0.41
+  buybacks_net: null
+  equity_end: 16.32
+financial:
+  bvps: 16.8
+  sustainable_roe: 0.14
+  retention: 0.83
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

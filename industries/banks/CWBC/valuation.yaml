@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CWBC
+name: Community West Bancshares
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.58 (13.8x) is held down by merger costs: Q2 2026 EPS $0.10 (noninterest income -$1.97m; $5.9m of securities losses in the first nine months) and Q3 $0.30 (other expense $25.5m vs $6.7m
+  a year earlier); Webull''s normalized Q3 EPS is $0.66 and pre-merger Q1 2026 EPS was $0.60. Book $22.19/share (0.98x; no preferred stock), goodwill $155.1m and intangibles $30.8m, so tangible book ~$15.34
+  (1.42x). Dividend $0.48 (2.2%). ROE 7.5-13.4% in 2016-25 except 2.7% in 2024 (merger year); 9.9% in 2025. Diluted shares rose from 11.4m (2016) to 19.1m (2025) and 27.1m in Q3 2026 after two all-stock
+  mergers; the United Security Bancshares merger closed April 1, 2026 with ~7.92m shares issued (10-Q). Sept 30, 2026: assets $5.01bn, loans $3.51bn, deposits $4.22bn, debt $74.9m, OREO of $8.2m came with
+  United Security. Price near its 52-week low ($21.19-27.91). Risk screen: no going-concern, delisting, reverse-split, auditor-change or regulator items in Webull news, the filing list or the Q3 10-Q excerpt
+  I read; COO Blaine Lauhon retires Dec 31, 2026; legal proceedings and nonperforming loans not read (10-Q text cut off).'
+market:
+  price: 21.77
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 27.13
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.3276
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 13.5075
+- year: 2017
+  revenue: null
+  net_income: 1.1025
+  dividends: 0.25
+  buybacks_net: null
+  equity_end: 15.2999
+- year: 2018
+  revenue: null
+  net_income: 1.5394
+  dividends: 0.34
+  buybacks_net: null
+  equity_end: 15.9752
+- year: 2019
+  revenue: null
+  net_income: 1.5868
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 17.4778
+- year: 2020
+  revenue: null
+  net_income: 1.6179
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 19.5862
+- year: 2021
+  revenue: null
+  net_income: 2.3124
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 20.7982
+- year: 2022
+  revenue: null
+  net_income: 2.2698
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 14.8833
+- year: 2023
+  revenue: null
+  net_income: 2.1727
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 17.521
+- year: 2024
+  revenue: null
+  net_income: 0.4462
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 19.1142
+- year: 2025
+  revenue: null
+  net_income: 2.0015
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 21.3734
+financial:
+  bvps: 22.19
+  sustainable_roe: 0.1
+  retention: 0.78
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.95
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

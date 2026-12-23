@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CBNK
+name: Capital Bancorp, Inc.
+industry: banks
+type: financial
+status: too_hard
+too_hard_reason: 'Pending all-stock sale to Peoples Bancorp (PEBO): 1.11 Peoples shares for each Capital share, valued at ~$43.75 a share when announced Sept 30, 2026, closing expected in the first half
+  of 2027; the price now tracks Peoples'' stock (1.11 x $32.24 = ~$35.79 vs $35.19, my calculation).'
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.31 (10.6x), book $26.42/share (1.33x; no preferred stock), goodwill $26.0m and intangibles $14.0m, so tangible book ~$23.98 (1.47x). Dividend $0.56 a year at the $0.14 quarterly rate
+  (1.6%). ROE 9.4-22.4% in 2016-25 (15.1% in 2025). Diluted shares 13.2m (2016) to 16.8m (2025) and 16.5m in Q3 2026. Sept 30, 2026: assets $3.80bn, loans $3.06bn, deposits $3.32bn, almost no debt. Includes
+  the OpenSky secured credit card, Windsor Advantage and Capital Bank Home Loans units (deal announcement). Agreed Sept 29, 2026 to sell its North Riverside, Illinois branch (~$123.9m of deposits). Risk
+  screen: pending merger is the main item; Stephens downgraded to equal-weight Oct 16, 2026; no going-concern, delisting, reverse-split, auditor or regulator items in Webull news or the filing list; filings
+  not read.'
+market:
+  price: 35.19
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 16.33
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.7173
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.3754
+- year: 2017
+  revenue: null
+  net_income: 0.5401
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.0874
+- year: 2018
+  revenue: null
+  net_income: 1.0245
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.3792
+- year: 2019
+  revenue: null
+  net_income: 1.2095
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.5957
+- year: 2020
+  revenue: null
+  net_income: 1.8712
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.5833
+- year: 2021
+  revenue: null
+  net_income: 2.8391
+  dividends: 0.15
+  buybacks_net: null
+  equity_end: 14.1741
+- year: 2022
+  revenue: null
+  net_income: 2.9107
+  dividends: 0.23
+  buybacks_net: null
+  equity_end: 15.844
+- year: 2023
+  revenue: null
+  net_income: 2.5476
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: 18.3056
+- year: 2024
+  revenue: null
+  net_income: 2.1155
+  dividends: 0.38
+  buybacks_net: null
+  equity_end: 21.3135
+- year: 2025
+  revenue: null
+  net_income: 3.4096
+  dividends: 0.46
+  buybacks_net: null
+  equity_end: 24.5373
+financial:
+  bvps: 26.42
+  sustainable_roe: 0.13
+  retention: 0.85
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

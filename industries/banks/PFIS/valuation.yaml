@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PFIS
+name: Peoples Financial Services Corp.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $6.04 (9.7x), book $52.87/share (1.10x; no preferred stock), dividend $0.625 a quarter from Q1 2026 ($2.50, 4.3%). ROE 7.1-13.3% in 2016-25 except 2.1% in 2024 (a $19.1m loan-loss provision
+  and costs in the year of the FNCB Bancorp merger [Reference]); 12.0% in 2025 and ~11.4% TTM. 2017 EPS of $2.50 is after a $22.4m extra charge (likely the tax-law deferred tax write-down [Inference]).
+  Sept 30, 2026: assets $5.56bn, deposits $4.67bn, goodwill and intangibles $100m (tangible book ~$42.83/share), unrealized bond losses $44m, debt $92m. Diluted shares rose from 7.15m (2023) to 10.07m (2025)
+  with the all-stock FNCB merger. Price is 23% below a 52-week high of $75.81. Risk screen: Webull news since Jan 2026 shows only a Q4 2025 earnings miss, a small dividend rise and the April 2026 retirement
+  of president Thomas Tulaney (CEO Gerard Champi to add the role); filings list shows only routine 10-Q/10-K; no going-concern, delisting, auditor or regulator item seen; filing text and credit quality
+  not read.'
+market:
+  price: 58.35
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 10.01
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.65
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 34.71
+- year: 2017
+  revenue: null
+  net_income: 2.5
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 35.82
+- year: 2018
+  revenue: null
+  net_income: 3.37
+  dividends: 1.31
+  buybacks_net: null
+  equity_end: 37.66
+- year: 2019
+  revenue: null
+  net_income: 3.48
+  dividends: 1.37
+  buybacks_net: null
+  equity_end: 40.47
+- year: 2020
+  revenue: null
+  net_income: 4.0
+  dividends: 1.44
+  buybacks_net: null
+  equity_end: 43.92
+- year: 2021
+  revenue: null
+  net_income: 6.01
+  dividends: 1.5
+  buybacks_net: null
+  equity_end: 47.44
+- year: 2022
+  revenue: null
+  net_income: 5.28
+  dividends: 1.58
+  buybacks_net: null
+  equity_end: 44.06
+- year: 2023
+  revenue: null
+  net_income: 3.83
+  dividends: 1.64
+  buybacks_net: null
+  equity_end: 48.35
+- year: 2024
+  revenue: null
+  net_income: 0.99
+  dividends: 2.055
+  buybacks_net: null
+  equity_end: 46.94
+- year: 2025
+  revenue: null
+  net_income: 5.88
+  dividends: 2.47
+  buybacks_net: null
+  equity_end: 52.01
+financial:
+  bvps: 52.87
+  sustainable_roe: 0.11
+  retention: 0.59
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: MSBI
+name: Midland States Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $2.27 (11.4x), including a Q4 2025 loss of $0.24; 2026 quarters $0.74, $0.82, $0.95. Book $20.23/share on common (1.28x; $110.5m of preferred taken out of $531.4m equity, 20.80m shares);
+  goodwill and intangibles $25.7m (tangible ~$18.99/share). Dividend $0.32-0.33 a quarter (5.1% snapshot yield). 2025 loss of $6.12/share: non-interest expense jumped to $380m from $208m and provisions
+  were $60m (Webull); goodwill fell to $7.9m, so a large goodwill write-off is likely [Inference, not checked]. ROE 3.5-14% in 2016-24, -19.5% in 2025. Common book per share is about where it was in 2016
+  ($20.78) after a decade of ~$1 a year dividends; Webull book per share in the table includes preferred from 2022 on [Inference]. Shares cut to 20.8m by buybacks (923,837 bought at $21.46 by May 2026;
+  plan raised to $45m). Risk screen: the 2024 10-K was filed July 1, 2025 and Q1-Q2 2025 10-Qs in Aug-Sept 2025, months late, cause not checked; CFO Eric Lemke was terminated March 5, 2026; it sold GreenSky
+  and LendingPoint consumer loan books in 2024-25 (2025 10-K); six branches being sold (Nov 2026); the stored 10-K excerpt showed no regulatory order or restatement box ticked; I could not read the legal
+  or controls sections.'
+market:
+  price: 25.95
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 20.8
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.17
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 20.78
+- year: 2017
+  revenue: null
+  net_income: 0.87
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 23.51
+- year: 2018
+  revenue: null
+  net_income: 1.66
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 25.62
+- year: 2019
+  revenue: null
+  net_income: 2.26
+  dividends: 0.97
+  buybacks_net: null
+  equity_end: 27.1
+- year: 2020
+  revenue: null
+  net_income: 0.95
+  dividends: 1.07
+  buybacks_net: null
+  equity_end: 27.83
+- year: 2021
+  revenue: null
+  net_income: 3.57
+  dividends: 1.12
+  buybacks_net: null
+  equity_end: 30.11
+- year: 2022
+  revenue: null
+  net_income: 4.28
+  dividends: 1.16
+  buybacks_net: null
+  equity_end: 34.15
+- year: 2023
+  revenue: null
+  net_income: 2.33
+  dividends: 0.9
+  buybacks_net: null
+  equity_end: 33.18
+- year: 2024
+  revenue: null
+  net_income: 1.32
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 33.07
+- year: 2025
+  revenue: null
+  net_income: -6.12
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 26.71
+financial:
+  bvps: 20.23
+  sustainable_roe: 0.1
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

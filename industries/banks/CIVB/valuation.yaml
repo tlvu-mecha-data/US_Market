@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CIVB
+name: Civista Bancshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $2.79 (8.7x), book $26.69/share (0.91x; equity $552.7m on 20.71m shares, no preferred); goodwill and intangibles $141.3m, so tangible book is ~$19.87/share (1.22x). Dividend $0.18 a quarter
+  (3.0%). ROE 9.5-13.1% in most years 2016-25 (9.9% in 2025), 5.9% in 2018 and 8.3% in 2024. 2026 quarters EPS $0.72, $0.69, $0.77. Shares rose from 15.4m (2024 average) to 20.7m after the 2025 purchase
+  of Farmers Savings Bank (systems converted Q1 2026, Q1 call) and other issuance; diluted shares were 11.0m in 2016, so growth came partly from share-funded deals. Unrealized securities losses $59.5m in
+  equity. Risk screen: CEO Dennis Shaffer retired Aug 2026, Chuck Parcher (bank president) took over; brokered funding cut by $276m over eight quarters (Q2 call); DA Davidson cut its target to $30 (Dec
+  15, 2026); no going-concern, merger, auditor or regulator items found in news; I did not read the 10-Q.'
+market:
+  price: 24.325
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 20.71
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.57
+  dividends: 0.22
+  buybacks_net: null
+  equity_end: 16.49
+- year: 2017
+  revenue: null
+  net_income: 1.28
+  dividends: 0.25
+  buybacks_net: null
+  equity_end: 18.09
+- year: 2018
+  revenue: null
+  net_income: 1.02
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 19.16
+- year: 2019
+  revenue: null
+  net_income: 2.01
+  dividends: 0.42
+  buybacks_net: null
+  equity_end: 19.78
+- year: 2020
+  revenue: null
+  net_income: 2.0
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 22.02
+- year: 2021
+  revenue: null
+  net_income: 2.63
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 23.75
+- year: 2022
+  revenue: null
+  net_income: 2.6
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 21.29
+- year: 2023
+  revenue: null
+  net_income: 2.73
+  dividends: 0.61
+  buybacks_net: null
+  equity_end: 23.7
+- year: 2024
+  revenue: null
+  net_income: 2.01
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 25.08
+- year: 2025
+  revenue: null
+  net_income: 2.64
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 26.2
+financial:
+  bvps: 26.69
+  sustainable_roe: 0.11
+  retention: 0.74
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BSVN
+name: Bank7 Corp.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $4.30 (11.8x), book $28.73/share at Sept 30, 2026 (1.77x; equity $273.7m on 9.53m shares, no preferred), dividend $0.30 a quarter (Q3 2026; 2.4% snapshot yield). ROE 18-24% each year 2020-25
+  (18.6% in 2025), 8.7% in 2019; 2016-17 show no income tax (taxed as an S-corp before its 2018 IPO [Inference]) and the 2018 DPS of $7.71 includes pre-IPO distributions [Inference]. Goodwill and intangibles
+  $11.9m (tangible book ~$27.49/share). No provisions in the last four quarters. Big change: on Nov 1, 2026 it closed the purchase of Century Financial (Century Bank, Santa Fe, New Mexico; about $1.2bn
+  of deposits, versus $1.72bn at Bank7) for $70.0m cash plus 1,232,657 shares (about $142.3m in all), after a court-supervised auction, and assumed ~$39.5m of junior debt (Q3 10-Q); shares out rose to 10,733,548
+  on Nov 9, 2026. Book and ROE above are before the deal; the deal adds goodwill and lowers ROE for a while [Inference]. Risk screen: Q3 10-Q describes the Century deal and the April 2026 sale of its oil
+  and gas properties (Giddings Production); a resale prospectus for up to 1,229,803 shares by selling shareholders was filed Dec 15, 2026 (Benzinga), which may weigh on the price; I could not read credit
+  quality, energy loan exposure or regulatory sections.'
+market:
+  price: 50.755
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 9.53
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.66
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.45
+- year: 2017
+  revenue: null
+  net_income: 2.35
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.84
+- year: 2018
+  revenue: null
+  net_income: 3.03
+  dividends: 7.71
+  buybacks_net: null
+  equity_end: 8.68
+- year: 2019
+  revenue: null
+  net_income: 0.81
+  dividends: 0.1
+  buybacks_net: null
+  equity_end: 9.96
+- year: 2020
+  revenue: null
+  net_income: 2.05
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 11.87
+- year: 2021
+  revenue: null
+  net_income: 2.55
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 14.05
+- year: 2022
+  revenue: null
+  net_income: 3.22
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 15.78
+- year: 2023
+  revenue: null
+  net_income: 3.05
+  dividends: 0.74
+  buybacks_net: null
+  equity_end: 18.52
+- year: 2024
+  revenue: null
+  net_income: 4.84
+  dividends: 0.9
+  buybacks_net: null
+  equity_end: 22.71
+- year: 2025
+  revenue: null
+  net_income: 4.5
+  dividends: 1.02
+  buybacks_net: null
+  equity_end: 26.52
+financial:
+  bvps: 28.73
+  sustainable_roe: 0.15
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: RRBI
+name: Red River Bancshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $7.22 (12.5x), book $58.05/share (1.55x; Webull shows $0 preferred stock), dividend raised from $0.15 to $0.25 a quarter in February 2026 (~$1.00, 1.1%). ROE 8.5-13.1% every year 2016-25
+  (12.5% in 2025, ~12.4% TTM). Sept 30, 2026: assets $3.37bn, deposits $2.96bn, no borrowings shown, intangibles only $1.5m (tangible book ~$57.81/share); other equity of -$58m is mostly unrealized bond
+  losses [Inference], so book before those losses would be ~$66.87/share. Diluted shares fell from 7.35m (2020) to 6.71m (2025) and 6.58m are out now, from buybacks. 2017-18 EPS include $2.2m of extra items
+  each year. Price is 18% below a 52-week high of $109.56. Risk screen: Webull news since Jan 2026 shows only earnings beats, analyst notes and the dividend rise; filings list shows only routine 10-Q/10-K;
+  no going-concern, delisting, auditor or regulator item seen; filing text and credit quality not read.'
+market:
+  price: 89.97
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 6.58
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.09
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.06
+- year: 2017
+  revenue: null
+  net_income: 1.94
+  dividends: 0
+  buybacks_net: null
+  equity_end: 24.7
+- year: 2018
+  revenue: null
+  net_income: 3.2
+  dividends: 0
+  buybacks_net: null
+  equity_end: 26.86
+- year: 2019
+  revenue: null
+  net_income: 3.49
+  dividends: 0
+  buybacks_net: null
+  equity_end: 34.48
+- year: 2020
+  revenue: null
+  net_income: 3.83
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 38.97
+- year: 2021
+  revenue: null
+  net_income: 4.51
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 41.52
+- year: 2022
+  revenue: null
+  net_income: 5.13
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 36.99
+- year: 2023
+  revenue: null
+  net_income: 4.86
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 42.85
+- year: 2024
+  revenue: null
+  net_income: 4.95
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 47.18
+- year: 2025
+  revenue: null
+  net_income: 6.38
+  dividends: 0.54
+  buybacks_net: null
+  equity_end: 55.52
+financial:
+  bvps: 58.05
+  sustainable_roe: 0.12
+  retention: 0.86
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

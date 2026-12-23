@@ -1,0 +1,89 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: OPRT
+name: Oportun Financial Corporation
+industry: consumer_finance
+type: financial
+status: too_hard
+too_hard_reason: Lost money in 2017, 2020, 2022, 2023 and 2024 (-$4.88 a share in 2023), and book per share fell from $18.87 (2021) to $8.78 (2025); only 2025 and the last four quarters are profitable,
+  under a new CEO since April 2026. Earnings power through a credit cycle can't be pinned down yet.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $0.74 (14.1x), 2025 EPS $0.53; book $9.41/share (1.11x; no preferred stock), intangibles $64m so tangible book ~$8.01/share; no dividend. ROE 43.8% (2018), 14.8% (2019), then -9.4% (2020),
+  8.9% (2021), -13.5% (2022), -37.8% (2023), -20.8% (2024), 6.8% (2025). EPS before 2019 is after large preferred-stock adjustments (pre-IPO), so it says little. Diluted shares rose from 27.0m (2019) to
+  47.9m (2025). Sept 30, 2026: assets $3.21bn, loans receivable $2.80bn, debt $2.70bn (asset-backed and corporate), cash $181m. Price is up from a 52-week low of $4.03 (high $13.34). Webull has no 2016
+  book figure, so 2016 is left out of the history. Risk screen: news showed CEO Raul Vazquez stepping down (Jan 2026), new CEO Doug Bland from April 20, 2026, new CFO Bill Franklin from Sept 2026, a $485m
+  asset-backed issue and $37.5m corporate debt repaid, and analyst target raises; 10-K/A amendments filed in April 2025 and April 2026 (contents not checked); no going-concern, delisting, reverse split
+  or auditor change seen; regulator actions and lawsuits were not checked.'
+market:
+  price: 10.49
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 46.08
+history:
+- year: 2017
+  revenue: null
+  net_income: -0.38
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.11
+- year: 2018
+  revenue: null
+  net_income: 0.62
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.97
+- year: 2019
+  revenue: null
+  net_income: 0.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 18.1
+- year: 2020
+  revenue: null
+  net_income: -1.65
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.85
+- year: 2021
+  revenue: null
+  net_income: 1.56
+  dividends: 0
+  buybacks_net: null
+  equity_end: 18.87
+- year: 2022
+  revenue: null
+  net_income: -2.37
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.42
+- year: 2023
+  revenue: null
+  net_income: -4.88
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.73
+- year: 2024
+  revenue: null
+  net_income: -1.95
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.8
+- year: 2025
+  revenue: null
+  net_income: 0.53
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.78
+financial:
+  bvps: 9.41
+  sustainable_roe: 0.07
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

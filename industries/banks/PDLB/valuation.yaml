@@ -1,0 +1,97 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PDLB
+name: Ponce Financial Group, Inc.
+industry: banks
+type: financial
+status: too_hard
+too_hard_reason: Lost money in 2017, 2019 and 2022 and earned under 6% on equity in every year but 2021 until 2025; normal earnings only appeared in 2025-26, TTM EPS is lifted by a one-time $10.5m tax benefit,
+  and a possible buyback of the $225m Treasury ECIP preferred (conditions met June 30, 2026, closing not assured) could change common book a lot, so earnings power per common share can't be pinned down
+  yet.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.89 (10.3x), but Q3 2026 included a one-time $10.5m tax benefit from releasing a New York deferred-tax valuation allowance (10-Q); without it TTM EPS is about $1.45 (13.4x). Common book
+  $14.60/share (1.33x) after taking out $225m of preferred stock sold to the US Treasury under the ECIP program in June 2022 (dividend rate 0.5%, 10-Q); Webull''s snapshot book of $23.91 and the 2022-25
+  history include that preferred. No goodwill shown. No dividend. ROE (Webull, on total equity) -8.8% to 14.6% in 2016-25, below 6% in every year but 2021; 2025 was 5.5%. Diluted shares 18.5m (2016), 16.7m
+  (2020), 23.1m (2025) after the 2022 second-step conversion. Sept 30, 2026: assets $3.69bn, loans $3.09bn, deposits $2.37bn, other borrowings $696m. The 10-Q says the company met the conditions to exercise
+  Treasury''s option to buy back the ECIP preferred as of June 30, 2026, but closing is not assured; the terms of such a buyback could change common book a lot and were not checked. Risk screen: Webull
+  stock news and news search were empty; the Sept 2026 10-Q (first 100k characters) showed no going concern, consent order, merger, auditor change or large share issuance; legal proceedings and related-party
+  deals were not in the part read.'
+market:
+  price: 19.39
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 24.19
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.08
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.04
+- year: 2017
+  revenue: null
+  net_income: -0.25
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.93
+- year: 2018
+  revenue: null
+  net_income: 0.15
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.16
+- year: 2019
+  revenue: null
+  net_income: -0.29
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.08
+- year: 2020
+  revenue: null
+  net_income: 0.23
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.32
+- year: 2021
+  revenue: null
+  net_income: 1.51
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.86
+- year: 2022
+  revenue: null
+  net_income: -1.32
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.82
+- year: 2023
+  revenue: null
+  net_income: 0.15
+  dividends: 0
+  buybacks_net: null
+  equity_end: 20.66
+- year: 2024
+  revenue: null
+  net_income: 0.46
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.1
+- year: 2025
+  revenue: null
+  net_income: 1.2
+  dividends: 0
+  buybacks_net: null
+  equity_end: 22.44
+financial:
+  bvps: 14.6
+  sustainable_roe: 0.09
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

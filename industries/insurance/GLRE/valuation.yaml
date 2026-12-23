@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: GLRE
+name: Greenlight Capital Re, Ltd.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: 'Results are ruled by the marks on its hedge-fund style investment portfolio (Solasglas): investment income swung from +$33.7m in Q1 2026 to -$27.9m in Q2 and -$15.1m in Q3, and in 2018
+  investment losses took 53% off equity. Book per share ($20.89 at end-2025) is still below 2016''s $23.40, so normal earnings can''t be pinned down.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.67 (8.9x), 2025 EPS $2.17; book $21.40/share (0.70x; Webull shows redeemable preferred of $0, so nothing taken out; no goodwill shown); no dividend. ROE 5.2% (2016), -5.2% (2017), -52.6%
+  (2018), -0.8% (2019), then 0.8-15.8% in 2020-25 (11.1% in 2025). Quarterly EPS: $1.43 (Q4 2025), $1.05, -$0.89, $0.10 (Q1-Q3 2026), the swings coming from investment results. Diluted shares fell from
+  37.3m (2016) to 34.5m (2025) and 33.2m in Q3 2026 through buybacks; common shares out 32.46m. Sept 30, 2026: assets $2.29bn, policy liabilities $1.54bn, debt $5m, cash $71m. Risk screen: Webull stock
+  news was empty; news search showed the Q2 2026 loss, a Q3 2026 earnings call (fully diluted book $20.78, a partnership with Hippo Holdings as preferred US fronting carrier, over 5% of shares bought back
+  in 2026); no going-concern, delisting, reverse split, auditor change or merger seen; related-party terms with the investment manager were not checked in the filings.'
+market:
+  price: 14.98
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 32.46
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.2
+  dividends: 0
+  buybacks_net: null
+  equity_end: 23.4
+- year: 2017
+  revenue: null
+  net_income: -1.21
+  dividends: 0
+  buybacks_net: null
+  equity_end: 22.25
+- year: 2018
+  revenue: null
+  net_income: -9.74
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.12
+- year: 2019
+  revenue: null
+  net_income: -0.11
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.9
+- year: 2020
+  revenue: null
+  net_income: 0.11
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.47
+- year: 2021
+  revenue: null
+  net_income: 0.51
+  dividends: 0
+  buybacks_net: null
+  equity_end: 14.05
+- year: 2022
+  revenue: null
+  net_income: 0.64
+  dividends: 0
+  buybacks_net: null
+  equity_end: 14.45
+- year: 2023
+  revenue: null
+  net_income: 2.5
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.87
+- year: 2024
+  revenue: null
+  net_income: 1.24
+  dividends: 0
+  buybacks_net: null
+  equity_end: 18.26
+- year: 2025
+  revenue: null
+  net_income: 2.17
+  dividends: 0
+  buybacks_net: null
+  equity_end: 20.89
+financial:
+  bvps: 21.4
+  sustainable_roe: 0.07
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.85
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

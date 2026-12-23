@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BWFG
+name: Bankwell Financial Group, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $5.66 (10.9x), book $41.91/share (1.47x; equity $334.1m on 7.97m shares, no preferred; goodwill $2.6m), dividend $0.20 a quarter (1.3%). ROE 8.9-17.0% in 2016-25 except 3.3% (2020) and 3.6%
+  (2024, $22.6m of provisions); 12.3% in 2025. 2026 quarters EPS $1.41, $1.53, $1.58; Q3 included about $3m of core-system conversion costs (operating EPS $1.86, Q3 call), with conversion costs of $0.4-0.5m
+  a quarter to continue. Nonperforming assets $7.1m (0.20% of assets) at Q3 2026 (call). Diluted shares 7.5m (2016) to 7.8m (2025). Price is down 17% from a 52-week high of $74.25. Risk screen: Webull stock
+  news was empty; search news shows steady results, rising analyst targets (KBW $79) and a new Brooklyn branch; 2024 credit losses show lumpy commercial real estate risk; no going-concern, merger, auditor
+  or regulator items found; I did not read the 10-Q.'
+market:
+  price: 61.695
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 7.97
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.62
+  dividends: 0.22
+  buybacks_net: null
+  equity_end: 19.14
+- year: 2017
+  revenue: null
+  net_income: 1.78
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 20.77
+- year: 2018
+  revenue: null
+  net_income: 2.21
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 22.21
+- year: 2019
+  revenue: null
+  net_income: 2.31
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 23.18
+- year: 2020
+  revenue: null
+  net_income: 0.75
+  dividends: 0.7
+  buybacks_net: null
+  equity_end: 22.3
+- year: 2021
+  revenue: null
+  net_income: 3.36
+  dividends: 0.7
+  buybacks_net: null
+  equity_end: 25.89
+- year: 2022
+  revenue: null
+  net_income: 4.79
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 30.85
+- year: 2023
+  revenue: null
+  net_income: 4.67
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 33.71
+- year: 2024
+  revenue: null
+  net_income: 1.23
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 34.42
+- year: 2025
+  revenue: null
+  net_income: 4.45
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 38.16
+financial:
+  bvps: 41.91
+  sustainable_roe: 0.12
+  retention: 0.86
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

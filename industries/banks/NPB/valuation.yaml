@@ -1,0 +1,59 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: NPB
+name: Northpointe Bancshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $2.14 (6.3x); common book $17.34/share (0.78x) after taking out $25m of Series B preferred (10-Q, Sept 30, 2026; Series A is gone and quarterly preferred dividends fell to $0.45m from much
+  larger amounts in 2025); intangibles $32m, so tangible common book ~$16.41/share. Dividend $0.025 a quarter in Q4 2025-Q3 2026, raised to $0.03 in Oct 2026 (~0.9%). Only four years of figures (2022-25,
+  listed 2025): ROE 8.0% (2023), 12.4% (2024), 16.2% (2025). Quarterly EPS $0.53, $0.62, $0.60, $0.39 (Q4 2025-Q3 2026); Q3 was hit by a $4.3m fair-value loss on rate-sensitive assets and a $3.1m deposit
+  fraud loss (call summary in news). Diluted shares steady at 33.9-35.4m. Sept 30, 2026: assets $7.67bn, loans $6.78bn (mostly the mortgage purchase program, about $3.9bn in mid-2026 per news), deposits
+  $5.44bn, borrowings $1.43bn, debt $117m. Webull''s 2025 book per share ($16.50) may include preferred; history left as Webull gives it. Risk screen: Webull stock news empty; news and the Sept 2026 10-Q
+  show a planned sale of its retail and consumer-direct mortgage origination channels to CMG (letter of intent, $6-7m restructuring charges mostly in Q4 2026, may not close), a $3.1m deposit fraud loss,
+  a $30m buyback approved Oct 2026; no going-concern, regulator action, auditor change or large share issuance seen in the first 100k characters of the 10-Q; lawsuits and related-party deals not checked.'
+market:
+  price: 13.5
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 34.58
+history:
+- year: 2022
+  revenue: null
+  net_income: 0.4
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.16
+- year: 2023
+  revenue: null
+  net_income: 0.7
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.55
+- year: 2024
+  revenue: null
+  net_income: 1.37
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.48
+- year: 2025
+  revenue: null
+  net_income: 2.11
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.5
+financial:
+  bvps: 17.34
+  sustainable_roe: 0.11
+  retention: 0.94
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

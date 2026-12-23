@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SFST
+name: Southern First Bancshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $4.85 (10.8x), book $48.68/share (1.07x; no preferred stock, no goodwill shown, so tangible book is about the same), no dividend. ROE 4.4-18.5% in 2016-25 (8.7% in 2025, 4.4-4.8% in 2023-24
+  when deposit costs jumped); the last four quarters earned $1.17-1.28 a quarter, about 10-11% on book. Diluted shares rose from 6.7m (2016) to 8.2m (2025), and common shares out are now 9.49m after an
+  underwritten stock offering in April 2026 (quarterly diluted average 8.29m in Q1 to 9.57m in Q3 2026). Sept 30, 2026: assets $4.88bn, loans $4.13bn, deposits $4.11bn, debt $13m. Price is down 20% from
+  a 52-week high of $65.09. Risk screen: Webull stock news was empty; news search showed the April 2026 underwritten common stock offering and a $125m mixed shelf filed in Feb 2026, and quarterly results
+  beats and misses; no going-concern, delisting, reverse split, auditor change or regulator action seen; related-party deals and lawsuits in the 10-K were not checked.'
+market:
+  price: 52.3
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 9.49
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.94
+  dividends: 0
+  buybacks_net: null
+  equity_end: 17.0
+- year: 2017
+  revenue: null
+  net_income: 1.76
+  dividends: 0
+  buybacks_net: null
+  equity_end: 20.37
+- year: 2018
+  revenue: null
+  net_income: 2.88
+  dividends: 0
+  buybacks_net: null
+  equity_end: 23.29
+- year: 2019
+  revenue: null
+  net_income: 3.58
+  dividends: 0
+  buybacks_net: null
+  equity_end: 26.83
+- year: 2020
+  revenue: null
+  net_income: 2.34
+  dividends: 0
+  buybacks_net: null
+  equity_end: 29.37
+- year: 2021
+  revenue: null
+  net_income: 5.85
+  dividends: 0
+  buybacks_net: null
+  equity_end: 35.06
+- year: 2022
+  revenue: null
+  net_income: 3.61
+  dividends: 0
+  buybacks_net: null
+  equity_end: 36.76
+- year: 2023
+  revenue: null
+  net_income: 1.66
+  dividends: 0
+  buybacks_net: null
+  equity_end: 38.63
+- year: 2024
+  revenue: null
+  net_income: 1.91
+  dividends: 0
+  buybacks_net: null
+  equity_end: 40.47
+- year: 2025
+  revenue: null
+  net_income: 3.72
+  dividends: 0
+  buybacks_net: null
+  equity_end: 44.89
+financial:
+  bvps: 48.68
+  sustainable_roe: 0.1
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

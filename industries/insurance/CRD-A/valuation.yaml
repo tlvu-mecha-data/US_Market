@@ -1,0 +1,111 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CRD-A
+name: Crawford & Company (Class A)
+industry: insurance
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'Not an insurer: Crawford is a claims-management and loss-adjusting services firm paid by insurers and self-insured companies, filed under insurance as the closest allowed industry. Shares 47.66m
+  = 28.75m Class A (this ticker, CRD-A) + 18.90m Class B (Oct 26, 2026, 10-Q); price is Class A. TTM EPS $0.54 (22.6x), 2025 EPS $0.39 after $17.1m of unusual charges (Q4 2025 lost $0.15), nine-month 2026
+  EPS $0.68. Book $3.90/share (3.1x); goodwill $76.4m and intangibles $171.1m exceed equity of $185.7m, so tangible book is negative; other equity -$191.3m [Inference: mostly pension and currency losses].
+  Dividend ~$0.32 (2.6%). Owner earnings build: operating cash flow minus capex was $23.4m (2021), -$7.0m (2022), $67.2m (2023), $10.0m (2024), $63.3m (2025), average ~$31m; net income $30.3m (2023), $26.5m
+  (2024), $19.7m (2025), $33.4m in the first nine months of 2026; I use $35m for all holders [Inference]. Revenue $1.18bn (2016) to $1.31bn (2025) with little growth; diluted shares cut from 56.2m to 48.5m.
+  Sept 30, 2026: debt $225.1m (incl. $74.5m short-term), cash $79.0m; minority interest -$1.9m left at 0; buybacks $22.5m in nine months. EV ~$724m is ~21x owner earnings. Risk screen: no going-concern,
+  delisting, reverse-split or auditor items in Webull news (none) or the filing list; a 10-K/A for 2025 was filed March 19, 2026 (reason not checked); Q3 10-Q excerpt showed no regulator or merger items,
+  but legal proceedings and pension funding were not read.'
+market:
+  price: 12.13
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 47.66
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.6397
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 2.7486
+- year: 2017
+  revenue: null
+  net_income: 0.4874
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 3.2591
+- year: 2018
+  revenue: null
+  net_income: 0.4649
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 3.0955
+- year: 2019
+  revenue: null
+  net_income: 0.2309
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 2.9901
+- year: 2020
+  revenue: null
+  net_income: 0.53
+  dividends: 0.17
+  buybacks_net: null
+  equity_end: 3.5036
+- year: 2021
+  revenue: null
+  net_income: 0.5686
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 4.0914
+- year: 2022
+  revenue: null
+  net_income: -0.3712
+  dividends: 0.18
+  buybacks_net: null
+  equity_end: 2.562
+- year: 2023
+  revenue: null
+  net_income: 0.6172
+  dividends: 0.26
+  buybacks_net: null
+  equity_end: 2.8855
+- year: 2024
+  revenue: null
+  net_income: 0.5347
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 3.1909
+- year: 2025
+  revenue: null
+  net_income: 0.3934
+  dividends: 0.29
+  buybacks_net: null
+  equity_end: 3.5416
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 225
+  lease_liabilities: 0
+  cash: 79
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 35
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

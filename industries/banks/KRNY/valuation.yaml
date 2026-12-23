@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: KRNY
+name: Kearny Financial Corp.
+industry: banks
+type: financial
+status: rejected
+too_hard_reason: 'Rejected: ROE has been 1.7-7.0% every year for a decade (a -10.7% loss in fiscal 2024), book per share fell from $12.53 (June 2017) to $11.87 (June 2026) even though buybacks cut diluted
+  shares by about a quarter, and operating cash flow per share is about where it was in 2017 ($0.46 to $0.58); the bank does not earn its cost of capital.'
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $0.58 (12.8x), fiscal-year (June) 2026 EPS $0.57; book $11.64/share (0.64x; preferred $0, nothing taken out); goodwill $114m and intangibles $1m, so tangible book ~$9.88/share; dividend
+  $0.44 (5.9%), which is about 77% of fiscal 2026 EPS. ROE 1.7-7.0% in fiscal 2017-26 except -10.7% in fiscal 2024, when non-interest expense jumped to $215m from ~$124m (likely a goodwill write-down [Inference],
+  not checked in the 10-K). Diluted shares fell from 91.1m (fiscal 2019) to 63.2m (fiscal 2026) through buybacks. Sept 30, 2026: assets $7.78bn, loans $5.93bn, deposits $5.83bn, other borrowings $1.14bn,
+  unrealized securities losses $91m in equity. Risk screen: Webull stock news was empty; news search showed only quarterly results that missed estimates and analyst target changes; no going-concern, delisting,
+  reverse split, auditor change, merger or regulator action seen; related-party deals and lawsuits in the 10-K were not checked.'
+market:
+  price: 7.445
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 64.93
+history:
+- year: 2017
+  revenue: null
+  net_income: 0.22
+  dividends: 0.1
+  buybacks_net: null
+  equity_end: 12.53
+- year: 2018
+  revenue: null
+  net_income: 0.24
+  dividends: 0.13
+  buybacks_net: null
+  equity_end: 12.74
+- year: 2019
+  revenue: null
+  net_income: 0.46
+  dividends: 0.21
+  buybacks_net: null
+  equity_end: 12.65
+- year: 2020
+  revenue: null
+  net_income: 0.55
+  dividends: 0.29
+  buybacks_net: null
+  equity_end: 12.96
+- year: 2021
+  revenue: null
+  net_income: 0.77
+  dividends: 0.35
+  buybacks_net: null
+  equity_end: 13.21
+- year: 2022
+  revenue: null
+  net_income: 0.95
+  dividends: 0.43
+  buybacks_net: null
+  equity_end: 13.1
+- year: 2023
+  revenue: null
+  net_income: 0.63
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 13.2
+- year: 2024
+  revenue: null
+  net_income: -1.39
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 11.7
+- year: 2025
+  revenue: null
+  net_income: 0.42
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 11.55
+- year: 2026
+  revenue: null
+  net_income: 0.57
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 11.87
+financial:
+  bvps: 11.64
+  sustainable_roe: 0.05
+  retention: 0.25
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

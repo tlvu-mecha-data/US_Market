@@ -1,0 +1,96 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SUPV
+name: Grupo Supervielle S.A. (ADR)
+industry: banks
+type: financial
+status: too_hard
+too_hard_reason: 'Argentine bank group reporting in inflation-adjusted pesos: it lost money in 2019, 2021, 2022, 2025 and Q4 2025-Q1 2026, earned only small profits in Q2-Q3 2026, and peso inflation and
+  devaluation make normal earnings in dollars unreadable.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Statements in Argentine pesos (ARS), price in USD per ADR. Webull snapshot: TTM EPS -$0.15, book $9.89 per ADR (0.57x), no dividend; shares 87.55m is Webull''s ADR-equivalent count (442.67m class
+  shares at Sept 30, 2026); Webull''s per-ADR indicator figures are five times its per-share figures (e.g., 2025 EPS ARS -554.93 vs -110.99), so one ADR is about five shares [Inference]. Sept 30, 2026:
+  equity ARS 1,250.5bn on 442.67m shares = ARS 2,825/share (no preferred; ARS 0.93bn minority interest left out), intangibles ARS 276bn, assets ARS 9,115bn, loans ARS 5,412bn. EPS per share ARS -110.99
+  (2025), 284.72 (2024), 116.02 (2023); quarters ARS -49.44 (Q4 2025), -38.98, 29.34, 15.53 (Q1-Q3 2026). Loan-loss provisions jumped to ARS 260.6bn in 2025 from 52.9bn in 2024. ROE (Webull) -16% to +27%
+  over 2016-25. Each year''s figures are in that year''s restated pesos, so the series is not comparable over time [Inference]. Price down from a 52-week high of $12.63 (low $4.23). Risk screen: a 20-F/A
+  for 2024 was filed Nov 26, 2025 (reason not read); 2025 20-F filed April 2026; Webull stock news was empty and I did not read the filings; the founding Supervielle family leads the group (CEO Julio Patricio
+  Supervielle, Webull).'
+market:
+  price: 5.61
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 87.55
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.6
+  dividends: 0
+  buybacks_net: null
+  equity_end: 18.46
+- year: 2017
+  revenue: null
+  net_income: 4.63
+  dividends: 0.18006
+  buybacks_net: null
+  equity_end: 31.46
+- year: 2018
+  revenue: null
+  net_income: 5.62
+  dividends: 0
+  buybacks_net: null
+  equity_end: 37.56
+- year: 2019
+  revenue: null
+  net_income: -8.74
+  dividends: 0.66342
+  buybacks_net: null
+  equity_end: 72.1
+- year: 2020
+  revenue: null
+  net_income: 10.53
+  dividends: 0
+  buybacks_net: null
+  equity_end: 120.09
+- year: 2021
+  revenue: null
+  net_income: -8.62
+  dividends: 0
+  buybacks_net: null
+  equity_end: 219.9
+- year: 2022
+  revenue: null
+  net_income: -9.66
+  dividends: 0
+  buybacks_net: null
+  equity_end: 203.28
+- year: 2023
+  revenue: null
+  net_income: 116.02
+  dividends: 0
+  buybacks_net: null
+  equity_end: 750.54
+- year: 2024
+  revenue: null
+  net_income: 284.72
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1801.11
+- year: 2025
+  revenue: null
+  net_income: -110.99
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2266.51
+financial:
+  bvps: 9.89
+  sustainable_roe: 0.08
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.6
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

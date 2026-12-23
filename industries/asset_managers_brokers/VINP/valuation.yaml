@@ -1,0 +1,100 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: VINP
+name: Vinci Compass Investments Ltd.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'Brazil-based alternative asset manager (private equity, real estate, credit, infrastructure, liquid funds, retirement services) reporting in reais (BRL); price in US dollars. Rate used ~5.17 reais
+  per dollar, implied by Webull''s USD snapshot book ($6.41) against reais book of R$33.12/share (my calculation). TTM EPS $1.02 (8.7x) per snapshot; in reais R$5.29, swollen by R$104.1m of financial income
+  in Q3 2026 (EPS R$2.48 that quarter vs R$0.61-1.49 in the other three). Dividend ~$0.68 (7.7%); Webull shows dividends per share of R$4.33 (2024) and R$3.29 (2025) and none for 2019-23, though the cash
+  flow shows R$211m and R$190m paid in 2022 and 2023. Diluted shares 55.4m (2021) to 67.8m (2025) and 70.8m in Q3 2026, after the 2024-25 combination with Compass [Inference from the name change and share
+  jump]. Owner earnings build: TTM operating income R$326.5m, taxed at 20% and less TTM minority share R$22.9m, is ~R$238m, close to 2025 operating cash flow minus capex of R$234m; I use R$235m, about $45m
+  [Inference]. Sept 30, 2026: debt R$1,012.7m incl. leases (~$196m), cash R$103.9m (~$20m), minority interest R$105.1m (~$20m); the valuation leaves out R$1,100.4m of long-term investments and R$1,093.5m
+  of other current assets (probably fund stakes, not checked), so it is conservative. Goodwill R$730.5m and intangibles R$674.0m. ROE 7.1-29.1% in 2021-25 (10.9% in 2025). Risk screen: no going-concern,
+  delisting, reverse-split or auditor items in Webull news; agreed Oct 21, 2026 to buy reinsurer Austral Resseguradora for R$336m and in April 2026 to combine its Argentine fund arm with BACS Asset Management;
+  UBS and JP Morgan cut price targets in Sept-Nov 2026; the Q3 6-K exhibits and 20-F were not read.'
+market:
+  price: 8.855
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 66.27
+history:
+- year: 2018
+  revenue: null
+  net_income: 0.9947
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.165
+- year: 2019
+  revenue: null
+  net_income: 2.6597
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.9001
+- year: 2020
+  revenue: null
+  net_income: 2.9905
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.3377
+- year: 2021
+  revenue: null
+  net_income: 3.7664
+  dividends: 0
+  buybacks_net: null
+  equity_end: 24.8593
+- year: 2022
+  revenue: null
+  net_income: 3.8394
+  dividends: 0
+  buybacks_net: null
+  equity_end: 24.9186
+- year: 2023
+  revenue: null
+  net_income: 3.9817
+  dividends: 0
+  buybacks_net: null
+  equity_end: 25.6404
+- year: 2024
+  revenue: null
+  net_income: 2.0765
+  dividends: 4.3288
+  buybacks_net: null
+  equity_end: 30.3282
+- year: 2025
+  revenue: null
+  net_income: 3.2113
+  dividends: 3.2862
+  buybacks_net: null
+  equity_end: 30.2463
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 196
+  lease_liabilities: 0
+  cash: 20
+  short_term_investments: 0
+  minority_interest: 20
+assumptions:
+  normalized_owner_earnings: 45
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: HTB
+name: HomeTrust Bancshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.97 (10.0x), book $36.05/share (1.10x; Webull shows $0 preferred stock), dividend ~$0.60 (1.5%). Fiscal year ended June until 2023, then moved to December; Webull''s 2023 row is the year
+  to June 2023 and the July-Dec 2023 stub is not shown. ROE 2.0-6.6% in 2016-21 (2018 hit by a $17.6m extra charge, likely the tax-law deferred tax write-down [Inference]), then 9.1-11.2% in 2022-25 and
+  ~11% TTM. Sept 30, 2026: assets $4.42bn, deposits $3.58bn, no debt shown, goodwill and intangibles $38m (tangible book ~$33.65/share). Shares fell from 18.7m diluted (2018) to 15.8m out now: two 5% buyback
+  programs completed in 2026 (870,000 shares at $44.49 and 832,000 at $47.70) and a new 790,000-share plan from October. Price fell from ~$47 in mid-November to $39.68, at the 52-week low ($39.39; high
+  $52.18); no company news explains it. Risk screen: Webull news since Jan 2026 shows only earnings beats, analyst notes and buybacks; filings list shows only routine 10-Q/10-K; no going-concern, delisting,
+  auditor or regulator item seen; filing text and credit quality not read.'
+market:
+  price: 39.68
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 15.82
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.64
+  dividends: 0
+  buybacks_net: null
+  equity_end: 20.0
+- year: 2017
+  revenue: null
+  net_income: 0.65
+  dividends: 0
+  buybacks_net: null
+  equity_end: 20.96
+- year: 2018
+  revenue: null
+  net_income: 0.44
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.49
+- year: 2019
+  revenue: null
+  net_income: 1.47
+  dividends: 0.18
+  buybacks_net: null
+  equity_end: 22.74
+- year: 2020
+  revenue: null
+  net_income: 1.31
+  dividends: 0.27
+  buybacks_net: null
+  equity_end: 23.99
+- year: 2021
+  revenue: null
+  net_income: 0.94
+  dividends: 0.31
+  buybacks_net: null
+  equity_end: 23.83
+- year: 2022
+  revenue: null
+  net_income: 2.24
+  dividends: 0.35
+  buybacks_net: null
+  equity_end: 24.94
+- year: 2023
+  revenue: null
+  net_income: 2.8
+  dividends: 0.39
+  buybacks_net: null
+  equity_end: 27.13
+- year: 2024
+  revenue: null
+  net_income: 3.2
+  dividends: 0.45
+  buybacks_net: null
+  equity_end: 31.48
+- year: 2025
+  revenue: null
+  net_income: 3.72
+  dividends: 0.49
+  buybacks_net: null
+  equity_end: 34.75
+financial:
+  bvps: 36.05
+  sustainable_roe: 0.1
+  retention: 0.85
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

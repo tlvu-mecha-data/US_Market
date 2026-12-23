@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BHB
+name: Bar Harbor Bankshares
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.37 (10.2x); 2025 EPS $2.31 was cut by merger costs (Webull normalized $3.30) and 2026 quarters were $0.81, $0.91 and $0.96. Book $31.95/share (1.08x; no preferred stock), goodwill $141.8m
+  and intangibles $14.7m, so tangible book ~$22.61 (1.53x). Dividend $1.36 a year at the $0.34 quarterly rate (3.9%). ROE 5.9-10.9% in 2016-25 (7.5% in 2025, ~10.5% TTM). Diluted shares 9.1m (2016), 15.3m
+  (2017-24, after a 2017 merger) and 16.8m (2026, after a 2025 merger). Sept 30, 2026: assets $4.70bn, loans $3.58bn, deposits $3.94bn, debt $34.0m, unrealized bond losses $55.1m in equity. Board approved
+  buying back up to 5% (~837k shares) in April 2026. Risk screen: Webull news shows only earnings and analyst notes (Piper Sandler overweight, KBW market perform) and the buyback; filing list holds only
+  routine 10-Q/10-K; no going-concern, delisting, reverse-split, auditor or regulator items found; filings themselves not read.'
+market:
+  price: 34.53
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 16.77
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.6333
+  dividends: 0.7267
+  buybacks_net: null
+  equity_end: 17.1948
+- year: 2017
+  revenue: null
+  net_income: 1.7
+  dividends: 0.7468
+  buybacks_net: null
+  equity_end: 22.9646
+- year: 2018
+  revenue: null
+  net_income: 2.1162
+  dividends: 0.7867
+  buybacks_net: null
+  equity_end: 23.8726
+- year: 2019
+  revenue: null
+  net_income: 1.4512
+  dividends: 0.86
+  buybacks_net: null
+  equity_end: 25.4791
+- year: 2020
+  revenue: null
+  net_income: 2.1768
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 27.2906
+- year: 2021
+  revenue: null
+  net_income: 2.6121
+  dividends: 0.94
+  buybacks_net: null
+  equity_end: 28.274
+- year: 2022
+  revenue: null
+  net_income: 2.8823
+  dividends: 1.02
+  buybacks_net: null
+  equity_end: 26.0862
+- year: 2023
+  revenue: null
+  net_income: 2.9518
+  dividends: 1.1
+  buybacks_net: null
+  equity_end: 28.4771
+- year: 2024
+  revenue: null
+  net_income: 2.844
+  dividends: 1.18
+  buybacks_net: null
+  equity_end: 30.0023
+- year: 2025
+  revenue: null
+  net_income: 2.3139
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 31.8848
+financial:
+  bvps: 31.95
+  sustainable_roe: 0.1
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.95
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

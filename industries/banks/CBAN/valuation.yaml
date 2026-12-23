@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CBAN
+name: Colony Bankcorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.81 (9.3x), book $18.46/share (0.91x; no preferred stock shown); goodwill $64m and intangibles $7m, so tangible book ~$15.16/share (1.11x); dividend $0.12 a quarter, $0.48 a year (2.8%).
+  ROE 8.4-12.8% in 2016-25, mostly 8.6-9.0% (8.6% in 2025). Diluted shares rose from 8.5m (2016) to 17.8m (2025) and 21.2m in 2026 through share-funded acquisitions; Webull''s snapshot now shows 27.3m total
+  shares, probably after the First Reliance Bancshares deal (stock and cash, ~$163m, shareholders approved Oct 2026), but closing was not confirmed in news, so the Sept 30 balance sheet (21.22m shares)
+  is used and book per share after the deal is not known. Sept 30, 2026: assets $3.65bn, loans $2.45bn, deposits $2.96bn, debt $63m, unrealized losses and other equity -$39m. Operating cash flow per share
+  was negative in 2025 (-$0.26) and 2020. Risk screen: Webull stock news was empty; news search showed the First Reliance merger agreement (June 2026) and shareholder approvals (Oct 2026), a dividend raise
+  and Q1 2026 results; no going-concern, delisting, reverse split, auditor change or regulator action seen; related-party deals and lawsuits in the 10-K were not checked.'
+market:
+  price: 16.875
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 21.22
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.84
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.07
+- year: 2017
+  revenue: null
+  net_income: 0.87
+  dividends: 0.1
+  buybacks_net: null
+  equity_end: 10.7
+- year: 2018
+  revenue: null
+  net_income: 1.4
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 11.33
+- year: 2019
+  revenue: null
+  net_income: 1.12
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: 13.74
+- year: 2020
+  revenue: null
+  net_income: 1.24
+  dividends: 0.5025
+  buybacks_net: null
+  equity_end: 15.21
+- year: 2021
+  revenue: null
+  net_income: 1.66
+  dividends: 0.415
+  buybacks_net: null
+  equity_end: 15.92
+- year: 2022
+  revenue: null
+  net_income: 1.14
+  dividends: 0.4325
+  buybacks_net: null
+  equity_end: 13.08
+- year: 2023
+  revenue: null
+  net_income: 1.24
+  dividends: 0.4425
+  buybacks_net: null
+  equity_end: 14.51
+- year: 2024
+  revenue: null
+  net_income: 1.36
+  dividends: 0.4525
+  buybacks_net: null
+  equity_end: 15.91
+- year: 2025
+  revenue: null
+  net_income: 1.59
+  dividends: 0.465
+  buybacks_net: null
+  equity_end: 17.69
+financial:
+  bvps: 18.46
+  sustainable_roe: 0.09
+  retention: 0.73
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
