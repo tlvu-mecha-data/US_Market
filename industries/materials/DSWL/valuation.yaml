@@ -1,0 +1,104 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: operating business only, FY2025-FY2026 operating income $3.3M and $2.0M, H1 FY2027 $0.9M -> ~$1.5M after tax; investment income excluded because the $77.1M of cash and securities is counted separately [Inference].
+ticker: DSWL
+name: Deswell Industries, Inc.
+industry: materials
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: 6-K half-year results filed Nov 12, 2026 (stored copy of the sec.gov file), Webull financial indicators FY2022-FY2026 and income statements FY2025-FY2026, Dec 23 snapshot.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Macau-based plastic injection molding and electronics contract manufacturer with plants in China.
+  Diluted EPS $0.51 (FY2022), $0.13, $0.48, $0.70, $0.67 (FY2026); TTM $0.51. ROE 9%, 2%, 8%, 11%, 10%. [Fact: 6-K Nov 12, 2026] At 30 Sep 2026: cash $22.4M, time deposits $14.5M, marketable securities $36.5M (cost $31.4M),
+  held-to-maturity $3.7M = $77.1M (~$4.85 a share); no borrowings; 15,885,239 shares. H1 FY2027 sales $33.0M (flat), operating income only $0.9M (prior year $2.5M), non-operating income $4.3M, net income $5.0M ($0.31). Most
+  profit comes from the investment pile, not the factories [Inference]. Price $2.83 is ~58% of cash and investments. Pays ~7% dividend. Founders control ~71%. Thin trading: ~7,000 shares a day (~$20K), below the ~$50K a day
+  line [Fact: Webull Dec 23 volume]. Dividend $0.10 for H1 paid Dec 23, 2026.'
+market:
+  price: 2.83
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 15.9
+balance_sheet:
+  period: H1 FY2027 (30 Sep 2026, 6-K filed Nov 12, 2026)
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 77.1
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2022
+  revenue: null
+  net_income: 8.1
+  dividends: null
+  buybacks_net: null
+  equity_end: 90.6
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2023
+  revenue: null
+  net_income: 2.0
+  dividends: null
+  buybacks_net: null
+  equity_end: 89.4
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: null
+  net_income: 7.7
+  dividends: null
+  buybacks_net: null
+  equity_end: 94.0
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: null
+  net_income: 11.1
+  dividends: null
+  buybacks_net: null
+  equity_end: 101.9
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2026
+  revenue: null
+  net_income: 10.6
+  dividends: null
+  buybacks_net: null
+  equity_end: 109.4
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 1.5
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
