@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet, gap queue financial micro-caps, 2026-12-23). Per-share history.
+ticker: QNBC
+name: "QNB Corp."
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: "Webull annual indicators and Dec 23 snapshot; Q3 2026 coverage (panabee, AI summary of the company release)"
+notes: "Micro-cap deep dive 2026-12-23 (Duet). Book per share from Webull snapshot ($36.37, after the Q3 2026 securities loss and share offering). Normal EPS $4.00 [Inference]: EPS $2.63-4.64 2020-25 (ROE 9.5-15%); adjusted Q3 2026 net income $7.2M after the bond repositioning."
+market:
+  price: 39.2
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 6.22
+history:
+- year: 2020
+  net_income: 3.4158
+  dividends: null
+  buybacks_net: 0
+  equity_end: 37.8023
+- year: 2021
+  net_income: 4.6402
+  dividends: null
+  buybacks_net: 0
+  equity_end: 38.4097
+- year: 2022
+  net_income: 4.4666
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.775
+- year: 2023
+  net_income: 2.6264
+  dividends: null
+  buybacks_net: 0
+  equity_end: 24.8612
+- year: 2024
+  net_income: 3.1162
+  dividends: null
+  buybacks_net: 0
+  equity_end: 27.9577
+- year: 2025
+  net_income: 3.7782
+  dividends: null
+  buybacks_net: 0
+  equity_end: 34.6529
+financial:
+  bvps: 36.37
+  sustainable_roe: 0.11
+  retention: 0.7
+  eps_normalized: 4.0
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

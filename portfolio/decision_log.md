@@ -3368,3 +3368,6 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - Slice total (Duet IMS lane): 49 screened profitable micro-caps, 20 Watch, 29 Too hard; none at a buy price. Other lanes took the rest of the sector rows as overflow.
 ## 2026-12-23 — FXNC (First National Corporation (Virginia)): Watch, buy $15.38 (Duet, gap queue financial micro-caps)
 Strasburg, Virginia bank holding company (First Bank, about $2.1B of assets) that bought Touchstone Bank in 2024 (the cause of the share-count jump). Profit every year, record results in 2026, few bad loans (0.26% of assets). At about 1.2x book and 10x earnings it is fairly priced. Price $25.78 (Dec 23); intrinsic about $25.63; about 8.8% a year at today's price. 
+
+## 2026-12-23 — QNBC (QNB Corp.): Watch, buy $25.25 (Duet, gap queue financial micro-caps)
+Quakertown, Pennsylvania bank holding company (QNB Bank) with profit every year 2020-25 (ROE 9.5-15%). In Q3 2026 it sold $251M of low-yield bonds at a $29M loss and sold 1.23M new shares ($48M) to rebuild capital, so the reported quarter was a $14.8M loss. At about 1.08x book it is fairly priced. Price $39.2 (Dec 23); intrinsic about $42.81; about 9.3% a year at today's price. 
