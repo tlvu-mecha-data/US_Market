@@ -701,7 +701,7 @@ G-0699,QNC,Quantum eMotion Corp,software,Software,NYSE,330,$300M-$1B,0,no,581009
 G-0700,FRPH,"FRP HOLDINGS, INC.",real_estate,Real estate services and developers,Nasdaq,328,$300M-$1B,44,no,2344770,,,,False,Duet,open
 G-0701,PRLD,Prelude Therapeutics Inc,pharma_biotech,Pharma and biotech,Nasdaq,328,$300M-$1B,22,no,2444940,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0702,PKBK,"PARKE BANCORP, INC.",banks,Banks,Nasdaq,328,$300M-$1B,94,yes,1454246,,,,False,Duet,open
-G-0703,BALY,Bally's Corp,restaurants_leisure,Hotels and casinos,NYSE,328,$300M-$1B,"3,196",no,697610,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0703,BALY,Bally's Corp,restaurants_leisure,Hotels and casinos,NYSE,328,$300M-$1B,"3,196",no,697610,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0704,CHMG,CHEMUNG FINANCIAL CORP,banks,Banks,Nasdaq,328,$300M-$1B,124,yes,2926405,,,,False,Duet,open
 G-0705,NWFL,NORWOOD FINANCIAL CORP,banks,Banks,Nasdaq,328,$300M-$1B,111,yes,2348744,,,,False,Duet,open
 G-0706,SHOE,SHOE STATION GROUP INC,retail,Apparel retail,Nasdaq,327,$300M-$1B,"1,089",no,14165934,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
