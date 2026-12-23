@@ -842,7 +842,7 @@ G-0838,TMQ,Trilogy Metals Inc.,materials,Metals mining,NYSE,244,under $300M,,no,
 G-0839,BAK,BRASKEM SA,materials,Specialty chemicals and coatings,NYSE,243,under $300M,"9,361",no,553891,,,losing money,True,Duet,open
 G-0840,QUIK,QUICKLOGIC Corp,semiconductors,Semiconductors,Nasdaq,243,under $300M,19,no,2768877,,,losing money,False,Duet,claimed (mid/small tech lane)
 G-0841,ATLO,AMES NATIONAL CORP,banks,Banks,Nasdaq,243,under $300M,76,yes,707863,,pass,insiders 3%,False,Duet,claimed
-G-0842,SVCO,"Silvaco Group, Inc.",software,Software,Nasdaq,242,under $300M,70,no,1645551,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0842,SVCO,"Silvaco Group, Inc.",software,Software,Nasdaq,242,under $300M,70,no,1645551,,,losing money,False,Duet,done: Too hard (loss-making)
 G-0843,OSUR,ORASURE TECHNOLOGIES INC,medical_devices,Medical devices and supplies,Nasdaq,242,under $300M,116,no,1432599,,,losing money,False,Duet,open
 G-0844,NMG,Nouveau Monde Graphite Inc.,materials,Metals mining,NYSE,242,under $300M,,yes,249175,yes,fail,dilution 40%/yr; insiders 1%,True,Duet,open
 G-0845,SEG,Seaport Entertainment Group Inc.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,242,under $300M,109,no,1863315,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
