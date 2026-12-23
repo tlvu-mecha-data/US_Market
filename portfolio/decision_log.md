@@ -2232,3 +2232,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — GVH — Too hard (Duet tech large, gap queue micro-cap)
 - GVH: Too hard (dilution). revenue about $15M on the gap list; gap list screen: losing money; losses (EPS TTM -0.016); price $0.632 vs a 52-week high of $6.46, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.5M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — HXHX — Too hard (Duet tech large, gap queue micro-cap)
+- HXHX: Too hard (dilution). revenue about $5M on the gap list; gap list screen: insiders 4%; data gaps: no balance sheet; a reported profit that, next to the collapse in the share price, most likely came from one-off gains [Inference]; price $1.7201 vs a 52-week high of $26.46, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.4M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
