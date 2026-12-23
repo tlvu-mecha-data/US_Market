@@ -833,7 +833,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0821 | NARA | Narragansett Bancorp, Inc. | banks | 251 | 143 | yes | 1,661K |  | pass | insiders 0%; data gaps: only 2 annual years; no 3m insider change given | Duet | done |
 | G-0822 | ALTI | AlTi Global, Inc. | asset_managers_brokers | 251 | 277 | no | 445K |  |  | losing money | Duet | open |
 | G-0823 | BNTC | Benitec Biopharma Inc. | pharma_biotech | 251 | 0 | no | 1,791K | yes |  |  | Duet tech large | done: Too hard |
-| G-0824 | HQI | HireQuest, Inc. | business_services | 251 | 30 | yes | 647K |  | pass | insiders 44% | Duet | claimed (IMS lane) |
+| G-0824 | HQI | HireQuest, Inc. | business_services | 251 | 30 | yes | 647K |  | pass | insiders 44% | Duet | done: Too hard |
 | G-0825 | OVLY | Oak Valley Bancorp | banks | 250 | 84 | yes | 616K |  | pass | insiders 22% | Duet | done |
 | G-0826 | CDZI | CADIZ INC | utilities | 250 | 10 | no | 2,454K |  |  | losing money | Duet | open |
 | G-0827 | NOA | North American Construction Group Ltd. | energy | 250 | 1,013 | no | 1,419K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
@@ -1018,9 +1018,9 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1006 | GPJA | GEORGIA POWER CO | utilities | 163 |  | no | 930K | yes |  |  | Duet tech large | excluded: not common stock |
 | G-1007 | RNAC | Cartesian Therapeutics, Inc. | pharma_biotech | 163 | 1 | no | 2,138K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1008 | SBFG | SB FINANCIAL GROUP, INC. | banks | 163 | 70 | yes | 1,766K |  | pass | buybacks -3%/yr; insiders 7% | Duet | done |
-| G-1009 | KGEI | Kolibri Global Energy Inc. | energy | 162 | 75 | yes | 586K |  | pass | insiders 2% | Duet | claimed (IMS lane) |
-| G-1010 | ESOA | Energy Services of America CORP | building_construction | 161 | 471 | yes | 1,655K |  | pass | insiders 50% | Duet | claimed (IMS lane) |
-| G-1011 | ENO | ENTERGY NEW ORLEANS, LLC | utilities | 161 | 767 | yes | 161K |  | pass | data gaps: no insider holdings | Duet | claimed (IMS lane) |
+| G-1009 | KGEI | Kolibri Global Energy Inc. | energy | 162 | 75 | yes | 586K |  | pass | insiders 2% | Duet | done: Too hard |
+| G-1010 | ESOA | Energy Services of America CORP | building_construction | 161 | 471 | yes | 1,655K |  | pass | insiders 50% | Duet | done: Watch buy 1.86 |
+| G-1011 | ENO | ENTERGY NEW ORLEANS, LLC | utilities | 161 | 767 | yes | 161K |  | pass | data gaps: no insider holdings | Duet | done: Too hard |
 | G-1012 | HDSN | HUDSON TECHNOLOGIES INC /NY | business_services | 160 | 242 | no | 1,836K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1013 | FMBM | F&M BANK CORP | banks | 160 | 61 | yes | 199K |  | pass | insiders 14% | Duet | done |
 | G-1014 | SUPX | SuperX AI Technology Ltd | business_services | 160 | 21 | no | 1,814K |  |  | losing money | Duet | done (HC small lane, Too hard) |
@@ -1028,7 +1028,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1016 | RR | RICHTECH ROBOTICS INC. | industrial_machinery | 160 | 5 | no | 3,923K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1017 | URG | UR-ENERGY INC | materials | 159 | 41 | no | 7,824K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1018 | IFRX | InflaRx N.V. | pharma_biotech | 158 | 0 | no | 1,195K | yes |  |  | Duet tech large | done: Too hard |
-| G-1019 | TUSK | MAMMOTH ENERGY SERVICES, INC. | energy | 157 | 72 | yes | 1,313K |  | pass | insiders 18% | Duet | claimed (IMS lane) |
+| G-1019 | TUSK | MAMMOTH ENERGY SERVICES, INC. | energy | 157 | 72 | yes | 1,313K |  | pass | insiders 18% | Duet | done: Too hard |
 | G-1020 | GEMI | Gemini Space Station, Inc. | banks | 157 | 199 | no | 3,654K |  |  | losing money | Duet | open |
 | G-1021 | IVVD | Invivyd, Inc. | pharma_biotech | 157 | 61 | no | 6,790K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1022 | XLAB | Exascale Labs Holdings Inc. | software | 156 | 7 | yes | 3,230K |  | pass (dilution not checked) | insiders 3% | Duet | done: Too hard (loss-making; screen profit was blank-check trust interest) |
@@ -1040,7 +1040,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1028 | FNWD | Finward Bancorp | banks | 154 | 70 | yes | 1,356K |  | pass | insiders 24% | Duet | done |
 | G-1029 | GMTL | Guardian Metal Resources PLC | materials | 154 |  | no | 937K | yes |  |  | Duet tech large | done: Too hard |
 | G-1030 | RDNW | RideNow Group, Inc. | it_services | 153 | 1,059 | no | 876K |  |  | losing money | Duet | done: Too hard (loss-making) |
-| G-1031 | OPRX | OptimizeRx Corp | business_services | 153 | 94 | yes | 2,286K |  | pass | insiders 28% | Duet | claimed (IMS lane) |
+| G-1031 | OPRX | OptimizeRx Corp | business_services | 153 | 94 | yes | 2,286K |  | pass | insiders 28% | Duet | done: Too hard |
 | G-1032 | TSSI | TSS, Inc. | business_services | 153 | 201 | yes | 4,001K |  | fail | dilution 11%/yr; insiders 32% | Duet | done (HC small lane, Watch $2.85) |
 | G-1033 | NPWR | Net Power Inc. | electrical_equipment | 153 | 0 | no | 478K | yes |  |  | Duet tech large | done: Too hard |
 | G-1034 | FORR | FORRESTER RESEARCH, INC. | business_services | 153 | 366 | no | 1,942K |  |  | losing money | Duet | done (HC small lane, Too hard) |
@@ -1065,12 +1065,12 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1053 | NAGE | Niagen Bioscience, Inc. | pharma_biotech | 146 | 123 | yes | 1,098K |  | pass | insiders 5% | Duet | done: Too hard, short profit record (Duet HC large lane) |
 | G-1054 | CMPX | Compass Therapeutics, Inc. | pharma_biotech | 146 | 0 | no | 3,526K | yes |  |  | Duet tech large | done: Too hard |
 | G-1055 | LSBK | Lake Shore Bancorp, Inc. /MD/ | banks | 145 | 30 | yes | 1,319K |  | pass | insiders 12% | Duet | done |
-| G-1056 | IMXI | International Money Express, Inc. | business_services | 145 | 527 | yes | 5,220K |  | pass | buybacks -8%/yr; insiders 10% | Duet | claimed (IMS lane) |
+| G-1056 | IMXI | International Money Express, Inc. | business_services | 145 | 527 | yes | 5,220K |  | pass | buybacks -8%/yr; insiders 10% | Duet | done: Too hard |
 | G-1057 | FUFU | Bitfufu Inc. | banks | 145 | 257 | no | 69K |  |  | losing money | Duet | open |
 | G-1058 | BNC | BNB Standard Corp | banks | 145 | 29 | no | 2,652K |  |  | losing money | Duet | open |
-| G-1059 | INTT | INTEST CORP | industrial_machinery | 145 | 137 | yes | 1,324K |  | pass | insiders 10% | Duet | claimed (IMS lane) |
+| G-1059 | INTT | INTEST CORP | industrial_machinery | 145 | 137 | yes | 1,324K |  | pass | insiders 10% | Duet | done: Watch buy 5.07 |
 | G-1060 | RNA | Atrium Therapeutics, Inc. | pharma_biotech | 144 | 51 | no | 2,259K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1061 | AMPY | Amplify Energy Corp. | energy | 144 | 194 | yes | 2,112K |  | pass | insiders 4% | Duet | claimed (IMS lane) |
+| G-1061 | AMPY | Amplify Energy Corp. | energy | 144 | 194 | yes | 2,112K |  | pass | insiders 4% | Duet | done: Too hard |
 | G-1062 | ARQ | Arq, Inc. | materials | 144 | 127 | no | 714K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1063 | SHIM | Shimmick Corp | building_construction | 143 | 431 | no | 358K |  |  | losing money | Duet | open |
 | G-1064 | CURV | Torrid Holdings Inc. | retail | 142 | 933 | no | 339K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
@@ -1095,7 +1095,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1083 | WSBK | Winchester Bancorp, Inc./MD/ | banks | 135 | 28 | yes | 242K |  | pass | insiders 5% | Duet | claimed |
 | G-1084 | OEC | Orion S.A. | materials | 135 | 1,845 | no | 2,685K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1085 | MGYR | Magyar Bancorp, Inc. | banks | 135 | 41 | yes | 1,136K |  | pass | insiders 14% | Duet | claimed |
-| G-1086 | FC | FRANKLIN COVEY CO | business_services | 135 | 262 | yes | 1,436K |  | pass | buybacks -6%/yr; insiders 19% | Duet | claimed (IMS lane) |
+| G-1086 | FC | FRANKLIN COVEY CO | business_services | 135 | 262 | yes | 1,436K |  | pass | buybacks -6%/yr; insiders 19% | Duet | done: Watch buy 7.79 |
 | G-1087 | TRDA | Entrada Therapeutics, Inc. | pharma_biotech | 134 | 4 | no | 2,281K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1088 | EPM | EVOLUTION PETROLEUM CORP | energy | 134 | 88 | no | 1,691K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1089 | CNCK | Coincheck Group N.V. | banks | 134 | 3,410 | no | 29K |  |  | losing money; thin trading ~$29K/day | Duet | open |

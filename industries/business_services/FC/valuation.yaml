@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. FY2027 guidance adj EBITDA $29-34M, less ~$8M stock pay and ~$12M capex and content spending, less tax: ~$10M. FY2026 free cash flow $9.2M.
+ticker: FC
+name: Franklin Covey
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-1086). Sells leadership and productivity training (The 7 Habits) to companies and schools, mostly by subscription [Reference]. Caution checks: operating profit fell from $33M (FY2024) to $7M (FY2026); FY2026 buybacks ($28M) were more than free cash flow, cash fell to $13M, buybacks now paused; diluted shares cut from 14.6M to 11.7M since FY2022; goodwill and intangibles ($62M) exceed equity ($51M); auditor, insider ownership and internal controls not checked; no going-concern, delisting or reverse-split items found [Reference: finviz company release]."
+market:
+  price: 11.72
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 11.36
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 13.3
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 263, net_income: 18, dividends: 0, buybacks_net: 30, equity_end: , d_and_a: 8, capex: 11, sbc: 0}
+- {year: 2023, revenue: 281, net_income: 18, dividends: 0, buybacks_net: 34, equity_end: , d_and_a: 9, capex: 14, sbc: 0}
+- {year: 2024, revenue: 287, net_income: 23, dividends: 0, buybacks_net: 29, equity_end: , d_and_a: 8, capex: 11, sbc: 0}
+- {year: 2025, revenue: 267, net_income: 3, dividends: 0, buybacks_net: 25, equity_end: , d_and_a: 9, capex: 16, sbc: 0}
+- {year: 2026, revenue: 262, net_income: 5, dividends: 0, buybacks_net: 27, equity_end: 51, d_and_a: 7, capex: 12, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 10
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. 2022-23 operating profit ~$10.5M; last four quarters ~$5.4M while recovering. Taken as ~$7.5M x (1-0.25) = ~$5.6M plus ~$1.4M of acquisition amortisation above capex = ~$7M.
+ticker: INTT
+name: inTEST Corp
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-1059). Makes test and temperature equipment for semiconductor makers and induction heating and automation systems for industry, US with units in Italy and the Netherlands [Reference]. Caution checks: returned to profit in 2026 after a 2025 loss; ~$20M stock sale in 2023 (shares 10.7M to 12.8M over five years); leases property from the former owner of its Alfamation unit, who still runs it; new CEO since Mar 31, 2026; auditor and insider ownership not checked; no going-concern, delisting or reverse-split items found [Reference: company annual report]. Goodwill and intangibles $54M of $110M equity."
+market:
+  price: 11.37
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 12.84
+balance_sheet:
+  short_term_debt: 4.8
+  long_term_debt: 0.7
+  lease_liabilities: 0
+  cash: 20.9
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 117, net_income: 9, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 5, capex: 1, sbc: 0}
+- {year: 2023, revenue: 123, net_income: 9, dividends: 0, buybacks_net: -20, equity_end: , d_and_a: 5, capex: 1, sbc: 0}
+- {year: 2024, revenue: 131, net_income: 3, dividends: 0, buybacks_net: 1, equity_end: , d_and_a: 5, capex: 1, sbc: 0}
+- {year: 2025, revenue: 114, net_income: -3, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 7, capex: 2, sbc: 0}
+- {year: 2026, revenue: 137, net_income: 4, dividends: 0, buybacks_net: 0, equity_end: 110, d_and_a: 7, capex: 2, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 7
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

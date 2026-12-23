@@ -2646,3 +2646,6 @@ Kentucky savings bank majority-owned by its mutual holding company; ROE under 4%
 - Price $4.15 (Webull 2026-12-23). Deep dive: Dice and ClearanceJobs job sites at ~17.7x owner earnings. Expected ~-7%/yr.
 - Main risk: tech hiring staying weak, or recruiters moving to LinkedIn and AI sourcing tools
 - Write-up: industries/business_services/DHX/.
+## 2026-12-23 — Micro-caps batch 4 (gap queue, Duet)
+- Watch: FC $7.79 ($11.72, ~9%/yr, closest), INTT $5.07 ($11.37), ESOA $1.86 ($9.02, high risk). None at a buy price.
+- Too hard: HQI (related-party franchisees), KGEI (single oil field), ENO (a bond, not a stock), TUSK (cash burn), OPRX (losses, falling sales), IMXI (buyout fight in court), AMPY (oil, hedge swings).
