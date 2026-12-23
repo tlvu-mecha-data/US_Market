@@ -968,7 +968,7 @@ G-0966,OVBC,OHIO VALLEY BANC CORP,banks,Banks,Nasdaq,180,under $300M,72,yes,4748
 G-0967,TARA,"Protara Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,180,under $300M,,no,4059584,yes,,,False,Duet tech large,done: Too hard
 G-0968,INBK,First Internet Bancorp,banks,Banks,Nasdaq,179,under $300M,170,yes,1597121,,pass,buybacks -3%/yr; insiders 13%,False,Duet,done
 G-0969,ACIU,AC Immune SA,pharma_biotech,Pharma and biotech,Nasdaq,179,under $300M,24,no,1061218,,,losing money,True,Duet,"done (HC small lane, Too hard)"
-G-0970,UXIN,Uxin Ltd,business_services,"Business services (payments, security, other)",Nasdaq,179,under $300M,634,no,101116,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-0970,UXIN,Uxin Ltd,business_services,"Business services (payments, security, other)",Nasdaq,179,under $300M,634,no,101116,,,losing money,True,Duet,"done: Too hard (losing money, very heavy dilution, negative equity)"
 G-0971,DHX,"DHI GROUP, INC.",business_services,"Business services (payments, security, other)",NYSE,178,under $300M,124,yes,1920533,,fail,cash ~3 months of losses; insiders 25%,False,Duet,claimed (mid/small tech lane)
 G-0972,CMT,CORE MOLDING TECHNOLOGIES INC,materials,Rubber and plastics,NYSE,177,under $300M,296,yes,632883,,pass,insiders 13%,False,Duet,done: Watch buy 7.66
 G-0973,LX,LexinFintech Holdings Ltd.,banks,Specialty and consumer finance,Nasdaq,176,under $300M,"1,763",no,1553078,,,losing money,True,Duet,open
