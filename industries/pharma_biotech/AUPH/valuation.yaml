@@ -1,0 +1,53 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "AUPH"
+name: "Aurinia Pharmaceuticals Inc."
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2022-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull snapshot (pre_close = close 2026-12-22). TODO: need 10-K check of Lupkynis patent dates, royalty to Otsuka and stock pay. Risk screen: no real debt (only leases), $487m cash; going concern, auditor and related-party checks not done (SEC site blocked)."
+notes: "Deep dive 2026-12-23 (Duet gap queue). One drug: Lupkynis (voclosporin) for lupus nephritis, a kidney disease. Owner earnings about $123m = operating income about $156m over the last four quarters (stock pay already a cost in it) after 21% tax [Inference]. 2025 net income of $287m included a $173m tax credit [Fact: Webull]."
+
+market:
+  price: 14.84
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 135.2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 16
+  long_term_debt: 39
+  lease_liabilities: 0
+  cash: 487
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 134, net_income: -108, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 176, net_income: -78, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 235, net_income: 6, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 23}
+  - {year: 2025, revenue: 283, net_income: 287, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: -173}
+
+assumptions:
+  normalized_owner_earnings: 123
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: 0.00
+  terminal_growth: 0.00
+  discount_rate: 0.10
+  reinvestment_roic: 0.20
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

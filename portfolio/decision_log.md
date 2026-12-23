@@ -529,3 +529,6 @@ Texas cold-pressed juice maker; IPO January 2026 at $7.50 ($20M raised). Only th
 ## 2026-12-23 — HONA — Watch at $80.13 (Duet, gap queue)
 - HONA (Honeywell Aerospace): Watch. Engines, avionics and spare parts with a long installed base; spun off in 2026 with $15.9B debt and negative equity. At $169.71 it returns ~6.8% a year; buy price $80.13.
 - Revisit: after the first full stand-alone year (FY2026 10-K), or price near the buy price.
+## 2026-12-23 — AUPH (Aurinia) — Watch at $9.10 (Duet gap queue)
+- Price $14.84; about 13x owner earnings of about $123m; one drug; net cash. About 6%/yr.
+## 2026-12-23 — CLOV, RLX, ETON — Too hard (Duet gap queue)

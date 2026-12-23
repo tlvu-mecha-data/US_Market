@@ -376,6 +376,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CHCO](../industries/banks/CHCO/research.md) | banks | neutral | $123.44 | 2026-12-22 | $103.13 | **$75.98** | 62.5% above | 8.2% | 16.5% | 16.4% | P/B 2.22x | 2026-12-22 |
 |  | [GBX](../industries/industrial_machinery/GBX/research.md) | industrial_machinery | headwind | $32.61 | 2026-12-22 | $30.83 | **$20.04** | 62.7% above | 14.1% | 9.2% | 10.7% | P/B 0.64x | 2026-12-22 |
 |  | [CRDO](../industries/semiconductors/CRDO/research.md) | semiconductors | tailwind | $93.31 | 2026-12-22 | $88.03 | **$57.22** | 63.1% above | 10.8% | 23.8% | — | EV/OE 35.6x | 2026-12-22 |
+|  | [AUPH](../industries/pharma_biotech/AUPH/research.md) | pharma_biotech | neutral | $14.84 | 2026-12-22 | $14.00 | **$9.10** | 63.1% above | 6.0% | — | — | EV/OE 13.2x | 2026-12-23 |
 |  | [ONTO](../industries/semiconductors/ONTO/research.md) | semiconductors | tailwind | $168.99 | 2026-12-22 | $169.73 | **$103.61** | 63.1% above | 7.8% | — | -15.8% | EV/OE 23.5x | 2026-12-22 |
 |  | [REX](../industries/materials/REX/research.md) | materials | neutral | $33.67 | 2026-12-22 | $31.75 | **$20.64** | 63.2% above | 3.1% | 10.6% | 19.6% | EV/OE 13.8x | 2026-12-22 |
 |  | [LMB](../industries/building_construction/LMB/research.md) | building_construction | tailwind | $56.65 | 2026-12-22 | $64.51 | **$34.67** | 63.4% above | 10.4% | 21.3% | 48.5% | EV/OE 17.7x | 2026-12-22 |
