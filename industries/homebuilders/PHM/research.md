@@ -5,8 +5,8 @@
 | Industry | homebuilders |
 | Updated | 2026-12-21 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $150 (EV / normal owner earnings, 10% discount) |
-| Buy price (USD/share) | **$84** (price $112.00 on 2026-12-21; after 30% MOS $105; 20%-a-year price $84) |
+| Intrinsic value (USD/share) | $147 (EV / normal owner earnings, 10% discount) |
+| Buy price (USD/share) | **$82** (price $112.00 on 2026-12-21; after 30% MOS $103; 20%-a-year price $81.98) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | ~27% (2021-25) |
 | $ earned per $1 retained | ~13c per share 2019→2025 (24c to the 2024 peak); fails |
@@ -42,8 +42,10 @@ TTM EPS (Q3 2026) $9.37 (Webull). Shares 275M → 185M (-33%).
 No red flags seen; TODO 10-K Items 3 and 9A.
 
 ## 5. Valuation (`valuation.yaml`)
-Normal owner earnings ~$2.0B [Inference: ~12% net margin on $16.5-17B]. EV 21,322 → **10.7x**. Growth 3%, terminal 2.5%,
-discount 10%, exit 11x, MOS 30% → intrinsic **$150**, after MOS $105, 20%/yr price **$84**. Expected return ~12.2%/yr.
+Normal owner earnings ~$1.96B [Inference: ~12% net margin on $16.5-17B]. EV 21,322 → **10.9x**. Growth 3%, terminal 2.5%,
+discount 10%, exit 11x, MOS 30% → intrinsic **$147**, after MOS $103, 20%/yr price **$82**. Expected return ~11.7%/yr.
+
+Filing check 2026-12-23: net income includes about $50M a year of pre-tax interest income on its $1.4B of cash and some joint-venture income, while the cash and joint ventures are also added to the value; about $40M after tax taken out, so I now use $1.96B (was $2.00B).
 
 ## 6. Decision
-**Watch, buy price $84** (price ~34% above). Review on Q4 2026 results (late Jan 2027).
+**Watch, buy price $82** (price ~34% above). Review on Q4 2026 results (late Jan 2027).

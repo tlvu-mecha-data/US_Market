@@ -5,8 +5,8 @@
 | Industry | homebuilders |
 | Updated | 2026-12-21 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $158 (EV / normal owner earnings, 10% discount) |
-| Buy price (USD/share) | **$86** (price $128.23 on 2026-12-21; after 30% MOS $111; 20%-a-year price $86) |
+| Intrinsic value (USD/share) | $155 (EV / normal owner earnings, 10% discount) |
+| Buy price (USD/share) | **$84** (price $128.23 on 2026-12-21; after 30% MOS $108; 20%-a-year price $83.99) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | ~21.5% (FY2022-26); FY2026 ~11.5% |
 | $ earned per $1 retained | ~8c per share FY2019→FY2026 (EPS +$5.82 on ~$76 kept); fails, measured into a down year |
@@ -40,10 +40,12 @@ Largest US homebuilder (entry-level and move-up; D.R. Horton, Express, Emerald b
 returns all profit via buybacks and dividends. No red flags seen; TODO 10-K Items 3 and 9A.
 
 ## 4. Valuation (`valuation.yaml`)
-Normal owner earnings ~$3.2B [Inference: ~10% net margin on $32-33B revenue]. EV 37,270 (market cap 34,879 + debt 6,054 +
-minority 605 − excess cash 1,560 − mortgage loans held 2,708) → **11.6x**. Growth 3%, terminal 2.5%, discount 10%, exit 11x,
-MOS 30% → intrinsic **$158**, after MOS $111, 20%/yr price **$86**. Expected return at today's price ~10%/yr.
+Normal owner earnings ~$3.14B [Inference: ~10% net margin on $32-33B revenue]. EV 37,270 (market cap 34,879 + debt 6,054 +
+minority 605 − excess cash 1,560 − mortgage loans held 2,708) → **11.9x**. Growth 3%, terminal 2.5%, discount 10%, exit 11x,
+MOS 30% → intrinsic **$155**, after MOS $108, 20%/yr price **$84**. Expected return at today's price ~9.5%/yr.
+
+Filing check 2026-12-23: net income includes about $80M a year of pre-tax interest income on its $2.1B of cash, while the cash is also added to the value; about $60M after tax taken out, so I now use $3.14B (was $3.20B).
 
 ## 5. Decision
-**Watch, buy price $86** (price ~50% above). Best-run large builder after NVR and PHM; fair, not cheap. Review on Q1 FY2027
+**Watch, buy price $84** (price ~50% above). Best-run large builder after NVR and PHM; fair, not cheap. Review on Q1 FY2027
 results (late Jan 2027).

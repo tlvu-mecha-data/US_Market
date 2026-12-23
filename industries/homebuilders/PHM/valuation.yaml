@@ -39,7 +39,7 @@ history:
   - {year: 2025, revenue: 17312, net_income: 2219, dividends: 184, buybacks_net: , equity_end: 13440, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 2000  # [Inference] ~12% net margin on ~$16.5-17B revenue (2019 9.96%, 2025 12.8%, TTM ~10.8%; home
+  normalized_owner_earnings: 1960  # [Inference] ~12% net margin on ~$16.5-17B revenue (2019 9.96%, 2025 12.8%, TTM ~10.8%; home
                                    # gross margin ~25% even in Q3 2026); builder net income ~ owner earnings, interest mostly capitalised.
   normalize_years: 1
   maintenance_capex_factor: 1.0

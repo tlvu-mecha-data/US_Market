@@ -12078,3 +12078,7 @@ BBB Foods. Overpricing alone is not a Too hard reason; the 20% price is positive
 
 ## 2026-12-23 — ACIC, TREE, CCB, ROOT: Too hard
 - ACIC (Florida condo-association insurer): hurricane risk, losses 2021-22. TREE (LendingTree): losses 2022-24, book per share $34 to $8 before 2025 rebound. CCB (Coastal Financial): banking-as-a-service partner loss ($42.1M Q2 2026 loss), fails 20c (7.7c). ROOT (Root Inc.): profitable only since 2024. Reference buys $6.15, $13.52, $18.77, $17.21. Research in each company folder.
+## 2026-12-23 — TOL, PHM, DHI, NVR — interest on cash counted once (Duet large tech lane)
+- Owner earnings came from a normal net margin, and net income includes interest (and for Toll and Pulte, joint-venture income) on cash and joint ventures that the value also adds. Taken out after tax.
+- Toll Brothers buy $94.28 → $86.33 (OE $1,150M → $1,060M); PulteGroup $83.71 → $81.98 ($2.0B → $1.96B); D.R. Horton $85.77 → $83.99 ($3.2B → $3.14B).
+- NVR held at $3,454.81: its net interest line is a cost (senior notes), so nothing is counted twice.

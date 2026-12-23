@@ -1,11 +1,11 @@
 # Toll Brothers, Inc. (TOL) — research
 
-Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $94** (price $128.60, Webull close 2026-12-21)
+Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $86** (price $128.60, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/7bqPo3fFnLNUwWotbU7unj
 
 ## 1. The answer
-Good, conservatively run luxury builder with a strong balance sheet. At $128.60 it returns about 12% a year on normal
-earnings, short of 20%. Buy price $94 (the 20%-a-year price); intrinsic value about $172.
+Good, conservatively run luxury builder with a strong balance sheet. At $128.60 it returns about 10% a year on normal
+earnings, short of 20%. Buy price $86 (the 20%-a-year price, after the interest check of 2026-12-23); intrinsic value about $158.
 
 ## 2. Business
 - [Fact] Luxury homes, average delivered price $1.008M in FY2026; 10,484 deliveries; also apartments and land through joint
@@ -48,12 +48,12 @@ Source: Webull annual statements (SEC data site blocked); equity approximated as
 - [Inference] No red flags found. Conservative since the 2008 bust. TODO: need FY2026 proxy (pay, SBC detail).
 
 ## 8. Valuation (tools/valuation.py → valuation.md)
-- Normal owner earnings $1,150M [Inference]: ~11% net margin (FY2019–26 average) on ~$10.5B revenue; interest is capitalised.
+- Normal owner earnings $1,060M [Inference]: ~11% net margin (FY2019–26 average) on ~$10.5B revenue; interest is capitalised. Filing check 2026-12-23: net income includes about $70M a year of pre-tax interest and other income on its $1.7B of cash and about $56M of joint-venture income, while the cash and the joint ventures ($843M) are also added to the value; about $90M after tax taken out, so I now use $1.06B (was $1.15B).
 - Growth 3%, terminal 2.5%, discount 10%, exit 11x, MOS 30% (medium risk).
-- Intrinsic value $171.80; after MOS $120.26; 20%-a-year price $94.28 → **buy $94**. Expected return at $128.60 ≈ 12%/yr.
+- Intrinsic value $157.79; after MOS $120.26; 20%-a-year price $86.33 → **buy $86**. Expected return at $128.60 about 10%/yr.
 
 ## 9. Risks
 Luxury demand follows the stock market; margins still falling (27.3% → 25.8% → 25.0% guided); owned land can be written down.
 
 ## 10. Peers
-PHM $84 (~12%/yr), DHI $86 (~10%), NVR $3,455 (~11%), LEN $34 (~8%), TOL $94 (~12%).
+PHM $82 (~11.7%/yr), DHI $84 (~9.5%), NVR $3,455 (~11%), LEN $34 (~8%), TOL $86 (~10%), after the 2026-12-23 interest check.

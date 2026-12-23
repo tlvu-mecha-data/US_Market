@@ -40,7 +40,7 @@ history:
   - {year: 2026, revenue: 10970, net_income: 1133, dividends: 98, buybacks_net: 709, equity_end: 8616, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 1150  # [Inference] ~11% net margin on ~$10.5B revenue (FY2019-26 margins 6.3-14.5%, avg ~11%);
+  normalized_owner_earnings: 1060  # [Inference] ~11% net margin on ~$10.5B revenue (FY2019-26 margins 6.3-14.5%, avg ~11%);
                                    # FY2027 guidance (9,000 homes x ~$1.0M, GM 25%, SG&A 11%) points to ~$0.9-1.0B, so this is mid-cycle not trough.
   normalize_years: 1
   maintenance_capex_factor: 1.0

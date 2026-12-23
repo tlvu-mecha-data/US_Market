@@ -40,7 +40,7 @@ history:
   - {year: 2026, revenue: 33043, net_income: 2889, dividends: 514, buybacks_net: , equity_end: 23110, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 3200  # [Inference] normal net margin ~10% (FY2019 9.2%, FY2026 8.7%, boom 13-17%) on ~$32-33B revenue,
+  normalized_owner_earnings: 3140  # [Inference] normal net margin ~10% (FY2019 9.2%, FY2026 8.7%, boom 13-17%) on ~$32-33B revenue,
                                    # after minority interest; for a builder, net income ~ owner earnings (inventory growth is growth capex,
                                    # interest is mostly capitalised into cost of sales).
   normalize_years: 1
