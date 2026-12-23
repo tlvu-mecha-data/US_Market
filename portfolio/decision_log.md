@@ -3096,3 +3096,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — TMDE — Too hard (Duet tech large, gap queue micro-cap)
 - TMDE: Too hard (dilution). revenue about $545M on the gap list; gap list screen: losing money; thin trading ~$49K/day; losses (EPS TTM -0.791); price $0.45505 vs a 52-week high of $4.77, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value about $11M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — DLPN — Too hard (Duet tech large, gap queue micro-cap)
+- DLPN: Too hard (unpredictable cash flow). revenue about $59M on the gap list; gap list screen: losing money; thin trading ~$20K/day; losses (EPS TTM -0.2417); Webull market value about $11M.
+- Revisit: after two years of operating profit with a stable share count.
