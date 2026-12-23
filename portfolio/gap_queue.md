@@ -2386,7 +2386,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2374 | ARTL | ARTELO BIOSCIENCES, INC. | pharma_biotech | 2 |  | no | 101K | yes |  |  | Duet tech large | done: Too hard |
 | G-2375 | BJDX | Bluejay Diagnostics, Inc. | medical_devices | 2 | 0 | no | 91K | yes |  |  | Duet tech large | done: Too hard |
 | G-2376 | HXHX | Haoxin Holdings Ltd | transportation | 1 | 5 | yes | 153K |  | pass | insiders 4%; data gaps: no balance sheet | Duet tech large | done: Too hard |
-| G-2377 | MTEN | Mingteng International Corp Inc. | industrial_machinery | 1 | 1,177 | no | 345K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2377 | MTEN | Mingteng International Corp Inc. | industrial_machinery | 1 | 1,177 | no | 345K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-2378 | ATPC | Agape ATP Corp | healthcare_services | 1 | 1 | no | 3,063K | yes |  |  | Duet tech large | done: Too hard |
 | G-2379 | CMND | Clearmind Medicine Inc. | pharma_biotech | 1 |  | no | 54K | yes |  |  | Duet tech large | done: Too hard |
 | G-2380 | AQMS | Aqua Metals, Inc. | materials | 1 | 0 | no | 146K | yes |  |  | Duet tech large | done: Too hard |
