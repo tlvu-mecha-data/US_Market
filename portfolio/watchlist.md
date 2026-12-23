@@ -1633,6 +1633,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IRT](../industries/real_estate/IRT/research.md) | real_estate | neutral | $15.47 | 2026-12-22 | $9.01 | **$3.39** | 356.7% above | 4.6% | 2.3% | — | EV/OE 19.6x | 2026-12-22 |
 |  | [MTX](../industries/materials/MTX/research.md) | materials | neutral | $54.96 | 2026-12-22 | $42.81 | **$11.97** | 359.2% above | 2.1% | — | -32.5% | EV/OE 14.9x | 2026-12-22 |
 |  | [OTEX](../industries/software/OTEX/research.md) | software | neutral | $21.29 | 2026-12-22 | $21.59 | **$4.63** | 359.7% above | 6.1% | — | — | EV/OE 10.2x | 2026-12-22 |
+|  | [DHX](../industries/business_services/DHX/research.md) | business_services | headwind | $4.15 | 2026-12-23 | $2.74 | **$0.90** | 360.2% above | -6.6% | — | -102.6% | EV/OE 17.7x | 2026-12-23 |
 |  | [SCCO](../industries/materials/SCCO/research.md) | materials | headwind | $142.45 | 2026-12-22 | $51.55 | **$30.93** | 360.5% above | -10.6% | — | 118.2% | EV/OE 39.3x | 2026-12-22 |
 |  | [ANET](../industries/tech_hardware/ANET/research.md) | tech_hardware | neutral | $226.30 | 2026-12-22 | $69.83 | **$48.88** | 363.0% above | -13.8% | 35.3% | 50.0% | EV/OE 87.2x | 2026-12-18 |
 |  | [PII](../industries/autos/PII/research.md) | autos | neutral | $58.93 | 2026-12-22 | $40.09 | **$12.66** | 365.4% above | -0.0% | 13.5% | — | EV/OE 16.4x | 2026-12-22 |

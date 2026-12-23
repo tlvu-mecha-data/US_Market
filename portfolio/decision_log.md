@@ -2641,3 +2641,8 @@ Kentucky savings bank majority-owned by its mutual holding company; ROE under 4%
 ## 2026-12-23 — UXIN — Too hard (Duet, gap queue micro-cap)
 - UXIN: Too hard. Losing money, very heavy dilution, negative equity.
 - Revisit: after a year of profit without new shares.
+
+## 2026-12-23 — DHX (DHI Group) — Watch, buy price $0.90 (Duet)
+- Price $4.15 (Webull 2026-12-23). Deep dive: Dice and ClearanceJobs job sites at ~17.7x owner earnings. Expected ~-7%/yr.
+- Main risk: tech hiring staying weak, or recruiters moving to LinkedIn and AI sourcing tools
+- Write-up: industries/business_services/DHX/.
