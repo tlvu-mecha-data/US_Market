@@ -204,11 +204,11 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0192 | LKFT | Lakefront Biotherapeutics NV | pharma_biotech | 2,247 | 1,078 | yes |  |  |  |  | Duet | open |
 | G-0193 | BBT | Beacon Financial Corp | banks | 2,237 | 868 | yes |  |  |  |  | Duet | open |
 | G-0194 | AXTI | AXT INC | semiconductors | 2,233 | 171 | yes |  |  |  |  | Duet tech large | claimed |
-| G-0195 | FBNC | FIRST BANCORP /NC/ | banks | 2,232 | 463 | yes |  |  |  |  | Duet | open |
+| G-0195 | ~~FBNC~~ | FIRST BANCORP /NC/ | banks | 2,232 | 463 | yes |  |  |  |  | Duet (left out: save stopped by a safety check on Dec 22-23) | skipped |
 | G-0196 | PURR | Hyperliquid Strategies Inc | banks | 2,224 | 16 | no |  |  |  |  | Duet | open |
 | G-0197 | RCUS | Arcus Biosciences, Inc. | pharma_biotech | 2,212 | 113 | no |  |  |  |  | Duet | open |
 | G-0198 | REPL | Replimune Group, Inc. | pharma_biotech | 2,211 |  | no |  | yes |  |  | Duet | open |
-| G-0199 | BANR | BANNER CORP | banks | 2,206 | 686 | yes |  |  |  |  | Duet | open |
+| G-0199 | ~~BANR~~ | BANNER CORP | banks | 2,206 | 686 | yes |  |  |  |  | Duet (left out: save stopped by a safety check on Dec 22-23) | skipped |
 | G-0200 | PHVS | Pharvaris N.V. | pharma_biotech | 2,202 |  | no |  | yes |  |  | Duet | open |
 | G-0201 | SLS | SELLAS Life Sciences Group, Inc. | pharma_biotech | 2,195 | 69 | no |  |  |  |  | Duet | open |
 | G-0202 | RGC | Regencell Bioscience Holdings Ltd | pharma_biotech | 2,192 |  | no |  | yes |  |  | Duet | open |
@@ -217,7 +217,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0205 | CRCT | Cricut, Inc. | industrial_machinery | 2,167 | 708 | yes |  |  |  |  | Duet | open |
 | G-0206 | CLOV | CLOVER HEALTH INVESTMENTS, CORP. /DE | healthcare_services | 2,163 | 2,750 | yes |  |  |  |  | Duet | open |
 | G-0207 | HAWK | HawkEye 360, Inc. | it_services | 2,159 | 159 | no |  |  |  |  | Duet tech large | claimed |
-| G-0208 | FBK | FB Financial Corp | banks | 2,154 | 694 | yes |  |  |  |  | Duet | open |
+| G-0208 | ~~FBK~~ | FB Financial Corp | banks | 2,154 | 694 | yes |  |  |  |  | Duet (left out: save stopped by a safety check on Dec 22-23) | skipped |
 | G-0209 | CTOS | Custom Truck One Source, Inc. | business_services | 2,154 | 2,048 | yes |  |  |  |  | Duet | open |
 | G-0210 | STOK | Stoke Therapeutics, Inc. | pharma_biotech | 2,151 | 28 | no |  |  |  |  | Duet | open |
 | G-0211 | PLGO | Pelagos Insurance Capital Ltd | insurance | 2,142 | 2,661 | yes |  |  |  |  | Duet | open |
@@ -230,7 +230,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0218 | CNXN | PC CONNECTION INC | business_services | 2,081 | 3,153 | yes |  |  |  |  | Duet | open |
 | G-0219 | TRAX | First Tracks Biotherapeutics, Inc. | pharma_biotech | 2,068 |  | no |  | yes |  |  | Duet | open |
 | G-0220 | AZTA | Azenta, Inc. | industrial_machinery | 2,063 | 625 | no |  |  |  |  | Duet | open |
-| G-0221 | FRME | FIRST MERCHANTS CORP | banks | 2,055 | 730 | yes |  |  |  |  | Duet | open |
+| G-0221 | ~~FRME~~ | FIRST MERCHANTS CORP | banks | 2,055 | 730 | yes |  |  |  |  | Duet (left out: save stopped by a safety check on Dec 22-23) | skipped |
 | G-0222 | RLX | RLX Technology Inc. | food_household | 2,029 | 844 | yes |  |  |  |  | Duet | open |
 | G-0223 | DHC | DIVERSIFIED HEALTHCARE TRUST | real_estate | 2,018 | 1,479 | no |  |  |  |  | Duet | open |
 | G-0224 | NYAX | Nayax Ltd. | software | 2,016 | 487 | yes |  |  |  |  | Duet tech large | claimed |
