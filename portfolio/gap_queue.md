@@ -186,8 +186,6 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0174 | SEPN | Septerna, Inc. | pharma_biotech | 2,556 | 97 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0175 | ARDT | Ardent Health, Inc. | healthcare_services | 2,554 | 6,454 | yes |  |  |  |  | Duet | done (HC small lane, Watch $5.18) |
 | G-0176 | ~~GCMG~~ | GCM Grosvenor Inc. | asset_managers_brokers | 2,504 | 582 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
-| G-0175 | ARDT | Ardent Health, Inc. | healthcare_services | 2,554 | 6,454 | yes |  |  |  |  | Duet | done (HC small lane, Watch $5.18) |
-| G-0176 | GCMG | GCM Grosvenor Inc. | asset_managers_brokers | 2,504 | 582 | yes |  |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0177 | BKD | Brookdale Senior Living Inc. | healthcare_services | 2,502 | 2,956 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0178 | ~~XXI~~ | Twenty One Capital, Inc. | banks | 2,500 |  | no |  | yes |  |  | Duet (mid/small financials lane) | done |
 | G-0179 | ~~IOND~~ | Ionic Digital Inc. | banks | 2,487 | 175 | no |  |  |  |  | Duet (mid/small financials lane) | done |
@@ -372,8 +370,6 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0358 | JBIO | Jade Biosciences, Inc. | pharma_biotech | 1,101 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0359 | NUTX | Nutex Health Inc. | healthcare_services | 1,096 | 797 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0360 | JCAP | Jefferson Capital, Inc. / DE | banks | 1,090 | 694 | yes |  |  |  |  | Duet (mid/small financials lane) | claimed |
-| G-0359 | NUTX | Nutex Health Inc. | healthcare_services | 1,096 | 797 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0360 | JCAP | Jefferson Capital, Inc. / DE | banks | 1,090 | 694 | yes |  |  |  |  | Duet | open |
 | G-0361 | INBX | Inhibrx Biosciences, Inc. | pharma_biotech | 1,089 | 2 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0362 | LQDT | LIQUIDITY SERVICES INC | business_services | 1,089 | 478 | yes |  |  |  |  | Duet | open |
 | G-0363 | TV | GRUPO TELEVISA, S.A.B. | media_entertainment | 1,076 | 3,240 | no |  |  |  |  | Duet tech large | done: Too hard |
@@ -732,8 +728,6 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0716 | POWW | Outdoor Holding Co | business_services | 315 | 55 | yes | 3,605K |  |  |  | Duet | open |
 | G-0717 | FRST | Primis Financial Corp. | banks | 315 | 232 | yes | 2,122K |  |  |  | Duet | open |
 | G-0718 | MTC | MMTEC, INC. | asset_managers_brokers | 315 | 1 | no | 105K | yes |  |  | Duet tech large | claimed |
-| G-0719 | QTTB | Q32 Bio Inc. | pharma_biotech | 312 | 54 | yes | 5,384K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0718 | MTC | MMTEC, INC. | asset_managers_brokers | 315 | 1 | no | 105K | yes |  |  | Duet | open |
 | G-0719 | QTTB | Q32 Bio Inc. | pharma_biotech | 312 | 54 | yes | 5,384K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0720 | RPAY | Repay Holdings Corp | payments | 312 | 421 | no | 2,422K |  |  |  | Duet tech large | done: Too hard |
 | G-0721 | ALOY | REALLOYS INC. | materials | 312 | 3 | no | 6,645K |  |  |  | Duet | open |
