@@ -51,4 +51,4 @@ See valuation.md. EV ~$4.6B (market value ~$9.54B − ~$3.7B excess cash − ~$0
 
 **Watch (close to buy).** A dominant, very profitable network with a lot of cash, priced cheaply because it is Chinese. Main risk: Chinese rules or the offshore ownership structure; a slowing Chinese economy.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-23; next in line for this lane)
