@@ -1569,7 +1569,7 @@ G-1567,HBIO,HARVARD BIOSCIENCE INC,industrial_machinery,Measurement and test ins
 G-1568,ALPS,Alps Group Inc,healthcare_services,Physician and outpatient services,Nasdaq,38,under $300M,,no,81831,yes,,,True,Duet tech large,done: Too hard
 G-1569,XHLD,"TEN Holdings, Inc.",business_services,"Business services (payments, security, other)",Nasdaq,38,under $300M,4,no,703152,,,losing money,False,Duet,open
 G-1570,ELBM,Electra Battery Materials Corp,materials,Construction materials (aggregates),Nasdaq,38,under $300M,,no,89456,yes,,,True,Duet tech large,done: Too hard
-G-1571,YAAS,Youxin Technology Ltd,software,Software,Nasdaq,38,under $300M,2,no,17296458,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1571,YAAS,Youxin Technology Ltd,software,Software,Nasdaq,38,under $300M,2,no,17296458,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-1572,WATT,Energous Corp,tech_hardware,Communications equipment,Nasdaq,38,under $300M,13,no,1405766,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1573,LIDR,"AEye, Inc.",autos,Trucks and auto parts,Nasdaq,37,under $300M,1,no,9368278,yes,,,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1574,FSP,FRANKLIN STREET PROPERTIES CORP /MA/,real_estate,REITs and investment vehicles,NYSE,37,under $300M,104,no,443545,,,losing money,False,Duet,open
@@ -1577,7 +1577,7 @@ G-1575,RML,Resolution Minerals Ltd,materials,Metals mining,Nasdaq,37,under $300M
 G-1576,WETH,Wetouch Technology Inc.,tech_hardware,Networking and peripherals,Nasdaq,37,under $300M,49,yes,56868,,fail,dilution 86%/yr; insiders 9%,False,Duet,done: Too hard (fails the micro-cap screen: dilution 86%/yr)
 G-1577,JG,Aurora Mobile Ltd,internet_platforms,Internet platforms and data processing,Nasdaq,37,under $300M,60,yes,44056,,pass,insiders 3%; thin trading ~$44K/day,True,Duet,"done: Too hard (profits too thin, thin trading)"
 G-1578,THCH,TH International Ltd,restaurants_leisure,Restaurants,Nasdaq,37,under $300M,169,no,33397,,,losing money; thin trading ~$33K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-1579,DGNX,Diginex Ltd,it_services,IT services and systems,Nasdaq,36,under $300M,6,no,207150,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1579,DGNX,Diginex Ltd,it_services,IT services and systems,Nasdaq,36,under $300M,6,no,207150,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-1580,ATLX,Atlas Lithium Corp,materials,Construction materials (aggregates),Nasdaq,36,under $300M,0,no,257064,yes,,,False,Duet tech large,done: Too hard
 G-1581,PHUN,"Phunware, Inc.",it_services,IT services and systems,Nasdaq,36,under $300M,3,no,101749,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1582,AIAI,AIAI Holdings Corp,it_services,IT services and systems,Nasdaq,36,under $300M,,,502285,yes,,,False,Duet tech large,done: Too hard
@@ -1605,7 +1605,7 @@ G-1603,AAME,ATLANTIC AMERICAN CORP,insurance,Life insurance,Nasdaq,34,under $300
 G-1604,MIND,"MIND TECHNOLOGY, INC",aerospace_defense,Defense and navigation electronics,Nasdaq,34,under $300M,28,no,302785,,,losing money,False,Duet,open
 G-1605,CNXU,Conexeu Sciences Inc.,medical_devices,Medical devices and supplies,Nasdaq,34,under $300M,,no,672486,yes,,,False,Duet tech large,done: Too hard
 G-1606,SOGP,Sound Group Inc.,internet_platforms,Internet platforms and data processing,Nasdaq,34,under $300M,231,yes,182730,,pass,buybacks -3%/yr; insiders 22%,True,Duet,done: Too hard (recent results not verifiable)
-G-1607,ZEPP,Zepp Health Corp,tech_hardware,Computers and storage,NYSE,34,under $300M,269,no,96629,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1607,ZEPP,Zepp Health Corp,tech_hardware,Computers and storage,NYSE,34,under $300M,269,no,96629,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-1608,RFL,"Rafael Holdings, Inc.",pharma_biotech,Pharma and biotech,NYSE,34,under $300M,1,no,56588,yes,,,False,Duet tech large,done: Too hard
 G-1609,AXIL,"Axil Brands, Inc.",food_household,Household and personal products,NYSE,34,under $300M,30,yes,55346,,pass,buybacks -23%/yr; insiders 25%,False,Duet,claimed (HC large lane)
 G-1610,TELA,"TELA Bio, Inc.",medical_devices,Medical devices and supplies,Nasdaq,33,under $300M,78,no,41027,,,losing money; thin trading ~$41K/day,False,Duet,open
