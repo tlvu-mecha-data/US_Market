@@ -2018,3 +2018,6 @@ Losing money; per-share data unusable after reverse splits; China-based. Source:
 
 ## 2026-12-23 — MDBH (MDB Capital Holdings): Too hard (Duet, gap queue financial micro-caps)
 Venture platform losing money on about $4M of revenue; trading ~$18K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — AEI (Alset Inc.): Too hard (Duet, gap queue financial micro-caps)
+Losing money; only ~0.7M of 7.8M shares trade; controlled by its chairman, with many related-party deals. Source: Webull snapshot and statements, Dec 23.

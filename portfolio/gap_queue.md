@@ -1970,7 +1970,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1958 | MDXH | MDxHealth SA | healthcare_services | 11 | 144 | no | 83K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1959 | DYAI | DYADIC INTERNATIONAL INC | pharma_biotech | 11 | 3 | no | 43K |  |  | losing money; thin trading ~$43K/day | Duet | done (HC small lane, Too hard) |
 | G-1960 | TMDE | TMD Energy Ltd | business_services | 11 | 545 | no | 49K |  |  | losing money; thin trading ~$49K/day | Duet | open |
-| G-1961 | AEI | Alset Inc. | real_estate | 11 | 4 | no | 68K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1961 | AEI | Alset Inc. | real_estate | 11 | 4 | no | 68K |  |  | losing money | Duet | done: Too hard, losing money, controlled (Duet HC large lane) |
 | G-1962 | AWX | AVALON HOLDINGS CORP | business_services | 11 | 84 | yes | 24K |  | pass | insiders 42%; thin trading ~$24K/day | Duet | open |
 | G-1963 | BAER | Bridger Aerospace Group Holdings, Inc. | business_services | 11 | 124 | no | 173K |  |  | losing money | Duet | open |
 | G-1964 | CVRX | CVRx, Inc. | medical_devices | 11 | 60 | no | 235K |  |  | losing money | Duet | done (HC small lane, Too hard) |

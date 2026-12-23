@@ -2707,3 +2707,4 @@ by the screening code; move one here when a person has looked at it.
 | LHAI | real_estate | 2026-12-23 | unpredictable cash flow | Linkhome Holdings: Recent listing, losing money; price $0.65, down from $14.15; trading ~$33K a day. (Webull, Duet) | n/a |
 | SOS | asset_managers_brokers | 2026-12-23 | reverse splits | SOS Ltd: Losing money; per-share data unusable after reverse splits; China-based. (Webull, Duet) | n/a |
 | MDBH | banks | 2026-12-23 | unpredictable cash flow | MDB Capital Holdings: Venture platform losing money on about $4M of revenue; trading ~$18K a day. (Webull, Duet) | n/a |
+| AEI | real_estate | 2026-12-23 | related party | Alset Inc.: Losing money; only ~0.7M of 7.8M shares trade; controlled by its chairman, with many related-party deals. (Webull, Duet) | n/a |
