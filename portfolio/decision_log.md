@@ -2627,3 +2627,4 @@ Kentucky savings bank majority-owned by its mutual holding company; ROE under 4%
 - Decision: Too hard (hard to understand). $35.5400 on 2026-12-23 (Webull).
 - Why: Being sold to First Financial Bancorp for 1.35 FFBC shares each (announced Jul 21, 2026; closing expected Q4 2026).
 - Review when: Not needed: study First Financial Bancorp instead.
+## 2026-12-23 — LGCY Watch $6.08 (~9%/yr), TSSI Watch $2.85; RGS, ACFN, SCOR, AERT, YDDL, SORA, DIT, MHH, SWVL, RSSS Too hard (Duet gap queue, business services micro-caps)

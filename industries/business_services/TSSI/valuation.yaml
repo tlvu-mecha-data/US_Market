@@ -1,0 +1,42 @@
+ticker: "TSSI"
+name: "TSS, Inc."
+industry: "business_services"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull quarters Q3 2025-Q3 2026, 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K for customer concentration and stock pay. Risk screen of filings not done (SEC site blocked)."
+notes: "Integrates and tests server racks for data centers, mostly for one large computer maker [Reference; TODO: confirm in 10-K]. Operating income about 11.5m over the four quarters to Sep 2026; owner earnings about 8.5m after 23% tax [Inference]."
+market:
+  price: 5.43
+  price_date: "2026-12-22"
+  price_source: "Webull quarters Q3 2025-Q3 2026, 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K for customer concentration and stock pay. Risk screen of filings not done (SEC site blocked)."
+  diluted_shares_m: 29.6
+balance_sheet:
+  period: "30 Sep 2026 (Webull)"
+  short_term_debt: 4
+  long_term_debt: 11
+  lease_liabilities: 0
+  cash: 54
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 8.5
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

@@ -1,0 +1,42 @@
+ticker: "RGS"
+name: "Regis Corporation"
+industry: "business_services"
+type: operating
+status: too_hard
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual FY2023-FY2026 (Jun year end), 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). Lease liabilities of about 130m taken from other liabilities of 139m [Inference; TODO: need 10-K lease note]. TODO: need 10-K for tax loss carryforwards and the salon buyout. Risk screen of filings not done (SEC site blocked)."
+notes: "Franchisor of hair salons (Supercuts, SmartStyle, Cost Cutters) that now also owns salons after buying Alline Salon Group. Owner earnings about 20m = FY2026 operating income 25m after little tax (loss carryforwards), less some salon capex [Inference]."
+market:
+  price: 19.595
+  price_date: "2026-12-22"
+  price_source: "Webull annual FY2023-FY2026 (Jun year end), 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). Lease liabilities of about 130m taken from other liabilities of 139m [Inference; TODO: need 10-K lease note]. TODO: need 10-K for tax loss carryforwards and the salon buyout. Risk screen of filings not done (SEC site blocked)."
+  diluted_shares_m: 2.88
+balance_sheet:
+  period: "30 Sep 2026 (Webull)"
+  short_term_debt: 3
+  long_term_debt: 108
+  lease_liabilities: 130
+  cash: 21
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 20
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.05
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

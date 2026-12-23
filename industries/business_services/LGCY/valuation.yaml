@@ -1,0 +1,42 @@
+ticker: "LGCY"
+name: "Legacy Education Inc."
+industry: "business_services"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual FY2023-FY2026 (Jun year end), 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K for federal student aid share, lease liabilities and stock pay. Risk screen of filings not done (SEC site blocked)."
+notes: "Nursing and allied health colleges in California and other states (High Desert Medical College and others); listed in 2024. Owner earnings about 8.3m = FY2026 operating income 11.5m after 28% tax [Inference]."
+market:
+  price: 9.33
+  price_date: "2026-12-22"
+  price_source: "Webull annual FY2023-FY2026 (Jun year end), 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K for federal student aid share, lease liabilities and stock pay. Risk screen of filings not done (SEC site blocked)."
+  diluted_shares_m: 13.9
+balance_sheet:
+  period: "30 Sep 2026 (Webull)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 22
+  short_term_investments: 0
+  operating_cash_needed: 8
+  minority_interest: 0
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 8.3
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.12
+  growth_6_10: 0.06
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:
