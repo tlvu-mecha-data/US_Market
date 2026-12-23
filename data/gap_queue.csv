@@ -1902,7 +1902,7 @@ G-1900,KSCP,"Knightscope, Inc.",tech_hardware,Communications equipment,Nasdaq,14
 G-1901,MBAI,MBody AI Ltd.,it_services,IT services and systems,Nasdaq,14,under $300M,,yes,20778,yes,fail,insiders 46%; thin trading ~$21K/day,True,Duet,done: Too hard (fails the micro-cap screen: thin trading ~$21K/day)
 G-1902,NXB,NextBoat Inc.,aerospace_defense,"Defense, ships and missiles",NYSE,14,under $300M,177,no,32839,,,losing money; thin trading ~$33K/day,False,Duet tech large,done: Too hard
 G-1903,IMUX,"IMMUNIC, INC.",pharma_biotech,Pharma and biotech,Nasdaq,14,under $300M,,no,4755934,yes,,,False,Duet tech large,done: Too hard
-G-1904,ARTW,ARTS WAY MANUFACTURING CO INC,industrial_machinery,Engines and farm machinery,Nasdaq,14,under $300M,25,no,27731,,,losing money; thin trading ~$28K/day,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1904,ARTW,ARTS WAY MANUFACTURING CO INC,industrial_machinery,Engines and farm machinery,Nasdaq,14,under $300M,25,no,27731,,,losing money; thin trading ~$28K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1905,FEBO,Fenbo Holdings Ltd,tech_hardware,Appliances and consumer electronics,Nasdaq,13,under $300M,11,no,62913,,,losing money,True,Duet,done: Too hard (loss-making)
 G-1906,INLX,"INTELLINETICS, INC.",software,Software,NYSE,13,under $300M,16,no,31374,,,losing money; thin trading ~$31K/day,False,Duet,done: Too hard (loss-making)
 G-1907,MCRP,Micropolis AI Robotics,autos,Trucks and auto parts,NYSE,13,under $300M,0,no,61858,yes,,,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
