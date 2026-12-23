@@ -2445,7 +2445,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2433 | SMTK | SmartKem, Inc. | semiconductors | 1 | 2 | no | 114K |  |  | losing money | Duet | claimed (mid/small tech lane) |
 | G-2434 | GDHG | GOLDEN HEAVEN GROUP HOLDINGS LTD. | restaurants_leisure | 1 | 12 | no | 2,960K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2435 | BBLG | Bone Biologics Corp | medical_devices | 1 |  | no | 121K | yes |  |  | Duet tech large | done: Too hard |
-| G-2436 | SQFT | Presidio Property Trust, Inc. | real_estate | 1 | 25 | no | 7K |  |  | losing money; thin trading ~$7K/day | Duet | claimed (HC large lane) |
+| G-2436 | SQFT | Presidio Property Trust, Inc. | real_estate | 1 | 25 | no | 7K |  |  | losing money; thin trading ~$7K/day | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-2437 | VJET | Flyte Aviation, Inc. | medical_devices | 1 | 6 | no | 145K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2438 | MTNB | Matinas BioPharma Holdings, Inc. | pharma_biotech | 1 | 0 | no | 17K | yes |  | thin trading ~$17K/day | Duet tech large | done: Too hard |
 | G-2439 | KAPA | Kairos Pharma, LTD. | pharma_biotech | 1 |  | no | 1,233K | yes |  |  | Duet tech large | done: Too hard |

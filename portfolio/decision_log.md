@@ -1738,3 +1738,6 @@ Insurance broker (China) losing money; 52-week high $1,815 vs $3.42 now points t
 
 ## 2026-12-23 — GIPR (Generation Income Properties): Too hard (Duet, gap queue financial micro-caps)
 REIT losing money; book value near zero; price $0.15, down from $8.80 in a year. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — SQFT (Presidio Property Trust): Too hard (Duet, gap queue financial micro-caps)
+Office REIT losing money; price $0.41, below the $1 listing minimum; trading ~$7K a day. Source: Webull snapshot and statements, Dec 23.
