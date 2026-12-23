@@ -765,7 +765,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0753 | SABS | SAB Biotherapeutics, Inc. | pharma_biotech | 291 | 0 | no | 2,649K | yes |  |  | Duet tech large | done: Too hard |
 | G-0754 | BCML | BayCom Corp | banks | 290 | 98 | yes | 2,867K |  | pass | buybacks -6%/yr; insiders 9% | Duet | done |
 | G-0755 | KINS | KINGSTONE COMPANIES, INC. | insurance | 290 | 250 | yes | 2,610K |  | pass | insiders 20% | Duet | done |
-| G-0756 | ADV | Advantage Solutions Inc. | business_services | 289 | 3,767 | no | 2,478K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-0756 | ADV | Advantage Solutions Inc. | business_services | 289 | 3,767 | no | 2,478K |  |  | losing money | Duet | done: Too hard (heavy debt, losses from write-downs) |
 | G-0757 | AFRI | Forafric Global PLC | food_household | 289 | 177 | no | 745K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0758 | EBS | Emergent BioSolutions Inc. | pharma_biotech | 288 | 651 | no | 4,986K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0759 | PSBD | Palmer Square Capital BDC Inc. | asset_managers_brokers | 288 | 109 | no | 1,983K |  |  | losing money | Duet | open |

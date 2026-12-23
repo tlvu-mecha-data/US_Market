@@ -754,7 +754,7 @@ G-0752,ORN,Orion Group Holdings Inc,building_construction,Heavy and infrastructu
 G-0753,SABS,"SAB Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,291,under $300M,0,no,2648578,yes,,,False,Duet tech large,done: Too hard
 G-0754,BCML,BayCom Corp,banks,Banks,Nasdaq,290,under $300M,98,yes,2867028,,pass,buybacks -6%/yr; insiders 9%,False,Duet,done
 G-0755,KINS,"KINGSTONE COMPANIES, INC.",insurance,Property and casualty insurance,Nasdaq,290,under $300M,250,yes,2610487,,pass,insiders 20%,False,Duet,done
-G-0756,ADV,Advantage Solutions Inc.,business_services,"Business services (payments, security, other)",Nasdaq,289,under $300M,"3,767",no,2477931,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0756,ADV,Advantage Solutions Inc.,business_services,"Business services (payments, security, other)",Nasdaq,289,under $300M,"3,767",no,2477931,,,losing money,False,Duet,"done: Too hard (heavy debt, losses from write-downs)"
 G-0757,AFRI,Forafric Global PLC,food_household,Packaged food,Nasdaq,289,under $300M,177,no,744695,,,losing money,True,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-0758,EBS,Emergent BioSolutions Inc.,pharma_biotech,Pharma and biotech,NYSE,288,under $300M,651,no,4986355,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-0759,PSBD,Palmer Square Capital BDC Inc.,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,288,under $300M,109,no,1982545,,,losing money,False,Duet,open
