@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "SFD"
+name: "Smithfield Foods, Inc."
+industry: "food_household"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2021-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, cash flow 2025; Webull snapshot (pre_close = close 2026-12-22). TODO: need 10-K check of sales to and from WH Group (related parties), the parent's stake and stock pay. Risk screen: going concern and auditor checks not done (SEC site blocked); controlling holder is a Hong Kong-listed parent."
+notes: "Deep dive 2026-12-23 (Duet gap queue). Cyclical pork producer (hog farms plus packaged meats: Smithfield, Eckrich, Nathan's licence). Owner earnings about $680m = operating income normalised at about $900m over the cycle (2021-2025: $579m, $1,073m, -$99m, $1,126m, $1,310m; last four quarters $1,166m) after 23% tax, depreciation about equal to capex ($332m vs $341m in 2025), less about $10m for minority holders [Inference]. Webull's 46.2m outstanding shares are the free float; we use 394.9m diluted."
+
+market:
+  price: 18.40
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 394.9
+
+balance_sheet:
+  period: "Q3 2026 (27 Sep 2026)"
+  short_term_debt: 602
+  long_term_debt: 1402
+  lease_liabilities: 0
+  cash: 1178
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 272
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 15009, net_income: 472, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 93, other_adjustments: 285}
+  - {year: 2022, revenue: 16199, net_income: 870, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 31, other_adjustments: -228}
+  - {year: 2023, revenue: 14640, net_income: 17, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 76, other_adjustments: 303}
+  - {year: 2024, revenue: 14142, net_income: 953, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 58, other_adjustments: -29}
+  - {year: 2025, revenue: 15531, net_income: 988, dividends: 396, buybacks_net: -236, equity_end: , d_and_a: 332, capex: 341, sbc: , interest_expense: 41, other_adjustments: 31}
+
+assumptions:
+  normalized_owner_earnings: 680
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

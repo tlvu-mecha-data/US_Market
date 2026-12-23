@@ -925,6 +925,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AMKR](../industries/semiconductors/AMKR/research.md) | semiconductors | neutral | $30.25 | 2026-12-22 | $30.43 | **$12.66** | 138.9% above | 1.5% | 16.3% | 1.7% | EV/OE 15.9x | 2026-12-22 |
 |  | [MNST](../industries/beverages/MNST/research.md) | beverages | neutral | $44.52 | 2026-12-22 | $26.58 | **$18.61** | 139.3% above | 5.9% | 23.7% | 29.1% | EV/OE 38.9x | 2026-12-18 |
 |  | [AME](../industries/industrial_machinery/AME/research.md) | industrial_machinery | tailwind | $237.33 | 2026-12-22 | $158.63 | **$99.08** | 139.5% above | 2.2% | — | 13.8% | EV/OE 28.4x | 2026-12-22 |
+|  | [SFD](../industries/food_household/SFD/research.md) | food_household | neutral | $18.40 | 2026-12-22 | $18.41 | **$7.68** | 139.6% above | 2.5% | — | 22.3% | EV/OE 12.7x | 2026-12-23 |
 |  | [WAB](../industries/transportation/WAB/research.md) | transportation | tailwind | $285.09 | 2026-12-22 | $191.94 | **$118.97** | 139.6% above | 2.4% | — | 21.8% | EV/OE 28.1x | 2026-12-22 |
 |  | [AS](../industries/apparel_luxury/AS/research.md) | apparel_luxury | neutral | $30.36 | 2026-12-22 | $24.47 | **$12.67** | 139.7% above | 1.4% | — | — | EV/OE 30.9x | 2026-12-22 |
 |  | [BMI](../industries/industrial_machinery/BMI/research.md) | industrial_machinery | tailwind | $157.23 | 2026-12-22 | $93.59 | **$65.51** | 140.0% above | 2.5% | 20.7% | 35.2% | EV/OE 33.8x | 2026-12-22 |
