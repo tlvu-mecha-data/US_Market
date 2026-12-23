@@ -214,7 +214,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0202 | RGC | Regencell Bioscience Holdings Ltd | pharma_biotech | 2,192 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0203 | COAG | Hemab Therapeutics Holdings, Inc. | pharma_biotech | 2,190 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0204 | ~~SMA~~ | SmartStop Self Storage REIT, Inc. | real_estate | 2,170 | 318 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
-| G-0205 | CRCT | Cricut, Inc. | industrial_machinery | 2,167 | 708 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0205 | CRCT | Cricut, Inc. | industrial_machinery | 2,167 | 708 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0206 | CLOV | CLOVER HEALTH INVESTMENTS, CORP. /DE | healthcare_services | 2,163 | 2,750 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0207 | HAWK | HawkEye 360, Inc. | it_services | 2,159 | 159 | no |  |  |  |  | Duet tech large | done: Too hard |
 | G-0208 | ~~FBK~~ | FB Financial Corp | banks | 2,154 | 694 | yes |  |  |  |  | Duet (left out: save stopped by a safety check on Dec 22-23) | skipped |

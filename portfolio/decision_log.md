@@ -1555,3 +1555,4 @@ Prices Dec 23 (Webull). None has a steady profit record, so none gets a buy pric
 ## 2026-12-23 — CCTG — Too hard (Duet, gap queue micro-cap)
 - CCTG: Too hard. Loss-making (TTM EPS $-38.75); price down from a $112.80 52-week high, which points to a crash or reverse splits [Inference].
 - Revisit: after a year of operating profit.
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) CRCT: Watch, buy $4.23 vs $10.45 (~24x owner earnings)

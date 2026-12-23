@@ -203,12 +203,12 @@ G-0201,SLS,"SELLAS Life Sciences Group, Inc.",pharma_biotech,Pharma and biotech,
 G-0202,RGC,Regencell Bioscience Holdings Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,192",over $1B,,no,,yes,,,True,Duet,"done (HC small lane, Too hard)"
 G-0203,COAG,"Hemab Therapeutics Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,190",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0204,SMA,"SmartStop Self Storage REIT, Inc.",real_estate,REITs and investment vehicles,NYSE,"2,170",over $1B,318,yes,,,,,False,Duet (mid/small financials lane),done
-G-0205,CRCT,"Cricut, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,167",over $1B,708,yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0205,CRCT,"Cricut, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,167",over $1B,708,yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0206,CLOV,"CLOVER HEALTH INVESTMENTS, CORP. /DE",healthcare_services,Health insurers and managed care,Nasdaq,"2,163",over $1B,"2,750",yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0207,HAWK,"HawkEye 360, Inc.",it_services,IT services and systems,NYSE,"2,159",over $1B,159,no,,,,,False,Duet tech large,done: Too hard
 G-0208,FBK,FB Financial Corp,banks,Banks,NYSE,"2,154",over $1B,694,yes,,,,,False,Duet (left out: save stopped by a safety check on Dec 22-23),skipped
 G-0209,CTOS,"Custom Truck One Source, Inc.",business_services,Equipment rental and business services,NYSE,"2,154",over $1B,"2,048",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
-G-0205,CRCT,"Cricut, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,167",over $1B,708,yes,,,,,False,Duet,claimed (HC small lane)
+G-0205,CRCT,"Cricut, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,167",over $1B,708,yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0206,CLOV,"CLOVER HEALTH INVESTMENTS, CORP. /DE",healthcare_services,Health insurers and managed care,Nasdaq,"2,163",over $1B,"2,750",yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0207,HAWK,"HawkEye 360, Inc.",it_services,IT services and systems,NYSE,"2,159",over $1B,159,no,,,,,False,Duet tech large,done: Too hard
 G-0208,FBK,FB Financial Corp,banks,Banks,NYSE,"2,154",over $1B,694,yes,,,,,False,Duet (left out: save stopped by a safety check on Dec 22-23),skipped
@@ -2726,7 +2726,7 @@ G-0201,SLS,"SELLAS Life Sciences Group, Inc.",pharma_biotech,Pharma and biotech,
 G-0202,RGC,Regencell Bioscience Holdings Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,192",over $1B,,no,,yes,,,True,Duet,"done (HC small lane, Too hard)"
 G-0203,COAG,"Hemab Therapeutics Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,190",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0204,SMA,"SmartStop Self Storage REIT, Inc.",real_estate,REITs and investment vehicles,NYSE,"2,170",over $1B,318,yes,,,,,False,Duet (mid/small financials lane),done
-G-0205,CRCT,"Cricut, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,167",over $1B,708,yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0205,CRCT,"Cricut, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,167",over $1B,708,yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0206,CLOV,"CLOVER HEALTH INVESTMENTS, CORP. /DE",healthcare_services,Health insurers and managed care,Nasdaq,"2,163",over $1B,"2,750",yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0207,HAWK,"HawkEye 360, Inc.",it_services,IT services and systems,NYSE,"2,159",over $1B,159,no,,,,,False,Duet tech large,done: Too hard
 G-0208,FBK,FB Financial Corp,banks,Banks,NYSE,"2,154",over $1B,694,yes,,,,,False,Duet (left out: save stopped by a safety check on Dec 22-23),skipped
