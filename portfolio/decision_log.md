@@ -11978,3 +11978,9 @@ Checked every operating company in data/company_industries.csv with profit in SE
 - Price $21.24. Hawaii's largest bank; ROE ~10%, no borrowings; fails the 20c test. ~12%/yr at today's price. Write-up: industries/banks/FHB/.
 ## 2026-12-23 — Overflow: crypto miners and crypto treasury companies (Duet)
 The last operating companies in data/company_industries.csv with no verdict anywhere: MARA, CORZ, RIOT, CIFR, HUT, SBET, BTBT, HIVE. All Too hard: profit follows bitcoin or ether prices, and all lost money over the last 12 months (Webull). With BMNR and CLSK, every operating company in the list now has a verdict, a queue row or a mention in an industry study.
+
+## 2026-12-23 — FSK (FS KKR Capital Corp.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable earnings, falling NAV). $10.87 (Webull, Dec 22), 0.58x NAV.
+- Why: NAV per share fell from $27.17 (FY2021) to $18.83 (Sep 2026) and GAAP EPS was $0.04 in FY2025 and -$1.85 TTM
+- Review when: Two years with NAV per share flat or rising and non-accrual loans falling
