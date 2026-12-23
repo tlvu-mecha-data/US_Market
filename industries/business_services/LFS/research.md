@@ -20,7 +20,7 @@ Leifras runs sports schools for children in Japan (soccer, basketball and others
 - [Inference] Operating income ~JPY 550M (below 2025, after the weak 2026 quarters) x (1 - 30% tax) = 385, plus depreciation 126, less capex 54 = ~JPY 457M, about $2.8M at ~162 per USD.
 
 ## 4. Retained earnings test
-- Tool result: 27.1.
+- Tool result: 27.1 cents of extra yearly profit per $1 retained (passes the 20-cent test), on a short record.
 
 ## 5. Balance sheet
 - [Fact] Jun 2026: cash JPY 2,592M, debt JPY 511M plus leases JPY 164M, equity JPY 1,924M.
