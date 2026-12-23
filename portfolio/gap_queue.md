@@ -1800,7 +1800,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1786 | TRSG | Tungray Technologies Inc | industrial_machinery | 20 | 16 | no | 2K |  |  | losing money; thin trading ~$2K/day | Duet | open |
 | G-1787 | TOMZ | TOMI Environmental Solutions, Inc. | materials | 20 | 7 | no | 29K |  |  | losing money; thin trading ~$29K/day | Duet | open |
 | G-1788 | AWRE | AWARE INC /MA/ | software | 20 | 16 | no | 74K |  |  | losing money | Duet | open |
-| G-1789 | ATTT | Atlas Trinity Tech Co., Ltd. | tech_hardware | 20 | 39 | yes | 41K |  | fail | dilution 28%/yr; insiders 2%; data gaps: no balance sheet; HKD; thin trading ~$41K/day | Duet | claimed (mid/small tech lane) |
+| G-1789 | ATTT | Atlas Trinity Tech Co., Ltd. | tech_hardware | 20 | 39 | yes | 41K |  | fail | dilution 28%/yr; insiders 2%; data gaps: no balance sheet; HKD; thin trading ~$41K/day | Duet | done: Too hard (fails the micro-cap screen: dilution 28%/yr; data gaps: no balance sheet; HKD; thin trading ~$41K/day) |
 | G-1790 | AARD | Aardvark Therapeutics, Inc. | pharma_biotech | 20 | 0 | no | 155K | yes |  |  | Duet | open |
 | G-1791 | BESS | Bimergen Energy Corp | utilities | 20 | 11 | no | 251K |  |  | losing money | Duet | open |
 | G-1792 | MPU | Mega Matrix Inc | media_entertainment | 20 | 23 | no | 827K |  |  | losing money | Duet | open |
