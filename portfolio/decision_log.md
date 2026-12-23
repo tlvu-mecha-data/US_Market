@@ -2392,3 +2392,6 @@ Insurance technology firm losing money with negative book value; price $0.73, be
 
 ## 2026-12-23 — JFIN (Jiayin Group): Too hard (Duet, gap queue financial micro-caps)
 Chinese online lender; was profitable but lost money in the last 12 months; price $1.19, down from $7.24; trading ~$52K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BCIC (BCP Investment): Too hard (Duet, gap queue financial micro-caps)
+Business-development lender with loan losses (last 12 months about -$3.29 a share); price $5.06 vs book $13.13; 21% dividend yield points to a cut. Source: Webull snapshot and statements, Dec 23.
