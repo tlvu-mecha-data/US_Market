@@ -2504,7 +2504,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2492 | BOXL | Boxlight Corp | business_services | 0 | 105 | no | 1,648K |  |  | losing money | Duet | open |
 | G-2493 | ABTS | Abits Group Inc | banks | 0 | 9 | no | 1,596K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-2494 | HUBC | Hub Cyber Security Ltd. | tech_hardware | 0 | 17,061 | no | 1,651K |  |  | losing money | Duet | claimed (mid/small tech lane) |
-| G-2495 | LGHL | Lion Group Holding Ltd | asset_managers_brokers | 0 | 23 | no | 2,449K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-2495 | LGHL | Lion Group Holding Ltd | asset_managers_brokers | 0 | 23 | no | 2,449K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-2496 | FLD | Fold Holdings, Inc. | banks | 0 | 0 | no | 59K | yes |  |  | Duet tech large | done: Too hard |
 | G-2497 | XXII | 22nd Century Group, Inc. | food_household | 0 | 25 | no | 610K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2498 | MKTX | MARKETAXESS HOLDINGS INC | asset_managers_brokers |  | 846 |  |  |  |  |  | Duet | open |

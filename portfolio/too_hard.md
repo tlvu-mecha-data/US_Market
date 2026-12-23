@@ -2626,3 +2626,4 @@ by the screening code; move one here when a person has looked at it.
 | WHLR | real_estate | 2026-12-23 | reverse splits | Wheeler REIT: Shopping-center REIT with repeated reverse splits (52-week high $372,502 vs $0.28 now); heavy preferred stock and debt. (Webull, Duet) | n/a |
 | SRTM | real_estate | 2026-12-23 | reverse splits | Stratum Holdings: Price $0.05, 52-week high $6,750; huge reverse splits; per-share data unusable. (Webull, Duet) | n/a |
 | ABTS | banks | 2026-12-23 | reverse splits | Abits Group: Bitcoin miner losing money; 52-week high $132.99 vs $0.59 now; ~$0.1M market value. (Webull, Duet) | n/a |
+| LGHL | asset_managers_brokers | 2026-12-23 | reverse splits | Lion Group Holding: Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable. (Webull, Duet) | n/a |

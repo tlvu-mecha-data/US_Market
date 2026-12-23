@@ -1756,3 +1756,6 @@ Price $0.05, 52-week high $6,750; huge reverse splits; per-share data unusable. 
 
 ## 2026-12-23 — ABTS (Abits Group): Too hard (Duet, gap queue financial micro-caps)
 Bitcoin miner losing money; 52-week high $132.99 vs $0.59 now; ~$0.1M market value. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — LGHL (Lion Group Holding): Too hard (Duet, gap queue financial micro-caps)
+Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable. Source: Webull snapshot and statements, Dec 23.
