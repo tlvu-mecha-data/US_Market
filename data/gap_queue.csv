@@ -1604,7 +1604,7 @@ G-1602,GRAN,Grande Group Ltd/HK,banks,Specialty and consumer finance,Nasdaq,34,u
 G-1603,AAME,ATLANTIC AMERICAN CORP,insurance,Life insurance,Nasdaq,34,under $300M,215,yes,65814,,pass,insiders 80%,False,Duet,open
 G-1604,MIND,"MIND TECHNOLOGY, INC",aerospace_defense,Defense and navigation electronics,Nasdaq,34,under $300M,28,no,302785,,,losing money,False,Duet,open
 G-1605,CNXU,Conexeu Sciences Inc.,medical_devices,Medical devices and supplies,Nasdaq,34,under $300M,,no,672486,yes,,,False,Duet,open
-G-1606,SOGP,Sound Group Inc.,internet_platforms,Internet platforms and data processing,Nasdaq,34,under $300M,231,yes,182730,,pass,buybacks -3%/yr; insiders 22%,True,Duet,claimed (mid/small tech lane)
+G-1606,SOGP,Sound Group Inc.,internet_platforms,Internet platforms and data processing,Nasdaq,34,under $300M,231,yes,182730,,pass,buybacks -3%/yr; insiders 22%,True,Duet,done: Too hard (recent results not verifiable)
 G-1607,ZEPP,Zepp Health Corp,tech_hardware,Computers and storage,NYSE,34,under $300M,269,no,96629,,,losing money,True,Duet,open
 G-1608,RFL,"Rafael Holdings, Inc.",pharma_biotech,Pharma and biotech,NYSE,34,under $300M,1,no,56588,yes,,,False,Duet,open
 G-1609,AXIL,"Axil Brands, Inc.",food_household,Household and personal products,NYSE,34,under $300M,30,yes,55346,,pass,buybacks -23%/yr; insiders 25%,False,Duet,claimed (HC large lane)
