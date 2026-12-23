@@ -1557,3 +1557,127 @@ Prices Dec 23 (Webull). None has a steady profit record, so none gets a buy pric
 - Revisit: after a year of operating profit.
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) CRCT: Watch, buy $4.23 vs $10.45 (~24x owner earnings)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) CTOS: Too hard (debt $2.38B > market value)
+
+## 2026-12-23 — MYND — Too hard (Duet, gap queue micro-cap)
+- MYND: Too hard. Loss-making (TTM EPS $-24.15).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — SFHG — Too hard (Duet, gap queue micro-cap)
+- SFHG: Too hard. Loss-making (TTM EPS $-0.47).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — STEM — Too hard (Duet, gap queue micro-cap)
+- STEM: Too hard. Loss-making (TTM EPS $-7.20); price down from a $21.61 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — EPOW — Too hard (Duet, gap queue micro-cap)
+- EPOW: Too hard. Loss-making (TTM EPS $-14.32); price down from a $27.50 52-week high, which points to a crash or reverse splits [Inference].
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — YXT — Too hard (Duet, gap queue micro-cap)
+- YXT: Too hard. Loss-making (TTM EPS $-0.35); price down from a $32.14 52-week high, which points to a crash or reverse splits [Inference].
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — FMND — Too hard (Duet, gap queue micro-cap)
+- FMND: Too hard. Loss-making (TTM EPS $-6.63); price down from a $60.90 52-week high, which points to a crash or reverse splits [Inference].
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — BTLN — Too hard (Duet, gap queue micro-cap)
+- BTLN: Too hard. Loss-making (TTM EPS $-6.47).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — VIDA — Too hard (Duet, gap queue micro-cap)
+- VIDA: Too hard. Loss-making (TTM EPS $-0.40); price down from a $6.21 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — GIXI — Too hard (Duet, gap queue micro-cap)
+- GIXI: Too hard. Loss-making (TTM EPS $-5.19).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — GNS — Too hard (Duet, gap queue micro-cap)
+- GNS: Too hard. Loss-making (TTM EPS $-0.24); price down from a $7.00 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — BLIN — Too hard (Duet, gap queue micro-cap)
+- BLIN: Too hard. Loss-making (TTM EPS $-0.11); price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — AUID — Too hard (Duet, gap queue micro-cap)
+- AUID: Too hard. Loss-making (TTM EPS $-1.09); price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — EXYN — Too hard (Duet, gap queue micro-cap)
+- EXYN: Too hard. Loss-making (TTM EPS $-2.56); price down from a $7.20 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — IOTR — Too hard (Duet, gap queue micro-cap)
+- IOTR: Too hard. Loss-making (TTM EPS $-0.14).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — ALAR — Too hard (Duet, gap queue micro-cap)
+- ALAR: Too hard. Loss-making (TTM EPS $-0.26); price down from a $10.79 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — ARBB — Too hard (Duet, gap queue micro-cap)
+- ARBB: Too hard. Loss-making (TTM EPS $-11.63).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — MSN — Too hard (Duet, gap queue micro-cap)
+- MSN: Too hard. Loss-making (TTM EPS $-0.18); price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — DTST — Too hard (Duet, gap queue micro-cap)
+- DTST: Too hard. Loss-making (TTM EPS $-0.70).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — DFSC — Too hard (Duet, gap queue micro-cap)
+- DFSC: Too hard. Loss-making (TTM EPS $-23.67).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — SYNX — Too hard (Duet, gap queue micro-cap)
+- SYNX: Too hard. Loss-making (TTM EPS $-0.49); price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — PRSO — Too hard (Duet, gap queue micro-cap)
+- PRSO: Too hard. Loss-making (TTM EPS $-0.68); price down from a $2.16 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — FUSE — Too hard (Duet, gap queue micro-cap)
+- FUSE: Too hard. Loss-making (TTM EPS $-0.13); price down from a $3.67 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — MOBX — Too hard (Duet, gap queue micro-cap)
+- MOBX: Too hard. Loss-making (TTM EPS $-44.93); price down from a $93.10 52-week high, which points to a crash or reverse splits [Inference].
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — GXAI — Too hard (Duet, gap queue micro-cap)
+- GXAI: Too hard. Loss-making (TTM EPS $-0.44); price down from a $2.63 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — INTZ — Too hard (Duet, gap queue micro-cap)
+- INTZ: Too hard. Loss-making (TTM EPS $-0.56); price down from a $1.52 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — ORKT — Too hard (Duet, gap queue micro-cap)
+- ORKT: Too hard. Loss-making (TTM EPS $-0.40); price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — LHSW — Too hard (Duet, gap queue micro-cap)
+- LHSW: Too hard. Loss-making (TTM EPS $-13.92); price down from a $127.99 52-week high, which points to a crash or reverse splits [Inference].
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — GLE — Too hard (Duet, gap queue micro-cap)
+- GLE: Too hard. Loss-making (TTM EPS $-1.08).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — CYCU — Too hard (Duet, gap queue micro-cap)
+- CYCU: Too hard. Loss-making (TTM EPS $-21.06); price down from a $26.04 52-week high, which points to a crash or reverse splits [Inference].
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — FLUX — Too hard (Duet, gap queue micro-cap)
+- FLUX: Too hard. Loss-making (TTM EPS $-0.38); price down from a $1.70 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — SUNE — Too hard (Duet, gap queue micro-cap)
+- SUNE: Too hard. Loss-making (TTM EPS $-2.78); price down from a $9.45 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
+- Revisit: after a year of operating profit.
