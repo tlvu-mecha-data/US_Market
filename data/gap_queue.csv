@@ -1241,7 +1241,7 @@ G-1239,LCU,Lion Copper Corp.,materials,Metals mining,Nasdaq,89,under $300M,,yes,
 G-1240,AKBA,"Akebia Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,89,under $300M,197,no,2845688,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1241,STXS,"Stereotaxis, Inc.",medical_devices,Medical devices and supplies,NYSE,89,under $300M,32,no,1074933,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1242,UBCP,UNITED BANCORP INC /OH/,banks,Banks,Nasdaq,89,under $300M,34,yes,91814,,pass,insiders 10%,False,Duet,done
-G-1243,PAL,"Proficient Auto Logistics, Inc",transportation,Logistics and travel services,Nasdaq,89,under $300M,459,no,2013081,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1243,PAL,"Proficient Auto Logistics, Inc",transportation,Logistics and travel services,Nasdaq,89,under $300M,459,no,2013081,,,losing money,False,Duet,"done: Too hard (losing money, acquisition financed with convertible bonds)"
 G-1244,FDSB,"Fifth District Bancorp, Inc.",banks,Banks,Nasdaq,88,under $300M,15,yes,115590,,pass,buybacks -3%/yr; insiders 11%,False,Duet,done
 G-1245,EQ,"Equillium, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,88,under $300M,4,no,555183,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1246,ADAG,Adagene Inc.,pharma_biotech,Pharma and biotech,Nasdaq,88,under $300M,9,no,1504495,,,losing money,True,Duet,"done (HC small lane, Too hard)"
