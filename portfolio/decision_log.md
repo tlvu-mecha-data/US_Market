@@ -2781,3 +2781,6 @@ Crypto-treasury company losing money (last 12 months about -$4.45 a share). Sour
 
 ## 2026-12-23 — BKKT (Bakkt): Too hard (Duet, gap queue financial micro-caps)
 Crypto trading platform losing money on thin margins (last 12 months about -$2.04 a share); price $2.12, down from $22.11. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BYFC (Broadway Financial): Too hard (Duet, gap queue financial micro-caps)
+Los Angeles community bank with a large 2025 loss (about -$3.23 a share) and near-zero profit since; price $9.75 vs book $27.54; trading ~$47K a day. Source: Webull snapshot and statements, Dec 23.

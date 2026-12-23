@@ -2948,3 +2948,4 @@ by the screening code; move one here when a person has looked at it.
 | CNTN | banks | 2026-12-23 | unpredictable cash flow | Canton Strategic Holdings: Crypto-treasury company losing money on about $5M of revenue; price $1.26, down from $5.83. (Webull, Duet) | n/a |
 | TONX | banks | 2026-12-23 | unpredictable cash flow | TON Strategy: Crypto-treasury company losing money (last 12 months about -$4.45 a share). (Webull, Duet) | n/a |
 | BKKT | banks | 2026-12-23 | unpredictable cash flow | Bakkt: Crypto trading platform losing money on thin margins (last 12 months about -$2.04 a share); price $2.12, down from $22.11. (Webull, Duet) | n/a |
+| BYFC | banks | 2026-12-23 | unpredictable cash flow | Broadway Financial: Los Angeles community bank with a large 2025 loss (about -$3.23 a share) and near-zero profit since; price $9.75 vs book $27.54; trading ~$47K a day. (Webull, Duet) | n/a |
