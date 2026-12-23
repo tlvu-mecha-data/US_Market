@@ -1585,7 +1585,7 @@ G-1583,NSYS,NORTECH SYSTEMS INC,tech_hardware,Electronic components,Nasdaq,36,un
 G-1584,NAAS,NaaS Technology Inc.,retail,Specialty retail,Nasdaq,36,under $300M,30,no,13260,,,losing money; thin trading ~$13K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1585,HGBL,Heritage Global Inc.,business_services,"Business services (payments, security, other)",Nasdaq,35,under $300M,51,no,109618,,,losing money,False,Duet tech large,done: Too hard
 G-1586,GGR,Gogoro Inc.,autos,Auto makers,Nasdaq,35,under $300M,378,no,110144,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-1587,DAIO,DATA I/O CORP,industrial_machinery,Measurement and test instruments,Nasdaq,35,under $300M,20,no,75767,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1587,DAIO,DATA I/O CORP,industrial_machinery,Measurement and test instruments,Nasdaq,35,under $300M,20,no,75767,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1588,CAST,"FreeCast, Inc.",it_services,IT services and systems,Nasdaq,35,under $300M,1,no,180200,yes,,,False,Duet tech large,done: Too hard
 G-1589,STEX,Streamex Corp.,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,35,under $300M,0,no,188306,yes,,,False,Duet tech large,done: Too hard
 G-1590,MLCI,Mount Logan Capital Inc.,asset_managers_brokers,Asset managers,Nasdaq,35,under $300M,1,yes,145682,,pass,insiders 12%; data gaps: no balance sheet; income stmt latest FY2024,False,Duet,claimed

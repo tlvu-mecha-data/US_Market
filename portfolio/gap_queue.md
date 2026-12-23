@@ -1596,7 +1596,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1584 | NAAS | NaaS Technology Inc. | retail | 36 | 30 | no | 13K |  |  | losing money; thin trading ~$13K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1585 | HGBL | Heritage Global Inc. | business_services | 35 | 51 | no | 110K |  |  | losing money | Duet tech large | done: Too hard |
 | G-1586 | GGR | Gogoro Inc. | autos | 35 | 378 | no | 110K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-1587 | DAIO | DATA I/O CORP | industrial_machinery | 35 | 20 | no | 76K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1587 | DAIO | DATA I/O CORP | industrial_machinery | 35 | 20 | no | 76K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1588 | CAST | FreeCast, Inc. | it_services | 35 | 1 | no | 180K | yes |  |  | Duet tech large | done: Too hard |
 | G-1589 | STEX | Streamex Corp. | asset_managers_brokers | 35 | 0 | no | 188K | yes |  |  | Duet tech large | done: Too hard |
 | G-1590 | MLCI | Mount Logan Capital Inc. | asset_managers_brokers | 35 | 1 | yes | 146K |  | pass | insiders 12%; data gaps: no balance sheet; income stmt latest FY2024 | Duet | done: Too hard, data can't be checked (Duet HC large lane) |
