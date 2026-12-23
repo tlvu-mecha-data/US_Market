@@ -1565,7 +1565,7 @@ G-1563,PEW,GrabAGun Digital Holdings Inc.,retail,Specialty retail,NYSE,39,under 
 G-1564,VHC,VirnetX Holding Corp,real_estate,REITs and investment vehicles,Nasdaq,38,under $300M,0,no,131054,yes,,,False,Duet tech large,done: Too hard
 G-1565,APWC,ASIA PACIFIC WIRE & CABLE CORP LTD,materials,Steel and primary metals,Nasdaq,38,under $300M,563,yes,7736,,pass,insiders 1%; thin trading ~$8K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1566,SPCB,SuperCom Ltd,semiconductors,Semiconductors,Nasdaq,38,under $300M,18,yes,357122,,fail,dilution 200%/yr; insiders 15%,True,Duet,done: Too hard (fails the micro-cap screen: dilution 200%/yr)
-G-1567,HBIO,HARVARD BIOSCIENCE INC,industrial_machinery,Measurement and test instruments,Nasdaq,38,under $300M,89,no,117086,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1567,HBIO,HARVARD BIOSCIENCE INC,industrial_machinery,Measurement and test instruments,Nasdaq,38,under $300M,89,no,117086,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1568,ALPS,Alps Group Inc,healthcare_services,Physician and outpatient services,Nasdaq,38,under $300M,,no,81831,yes,,,True,Duet tech large,done: Too hard
 G-1569,XHLD,"TEN Holdings, Inc.",business_services,"Business services (payments, security, other)",Nasdaq,38,under $300M,4,no,703152,,,losing money,False,Duet,claimed (HC small lane)
 G-1570,ELBM,Electra Battery Materials Corp,materials,Construction materials (aggregates),Nasdaq,38,under $300M,,no,89456,yes,,,True,Duet tech large,done: Too hard
