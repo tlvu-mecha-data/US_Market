@@ -12000,3 +12000,9 @@ The last operating companies in data/company_industries.csv with no verdict anyw
 - Write-up: industries/payments/FLYW/.
 ## 2026-12-23 — REYN (Reynolds Consumer) — Watch at $7.83 (Duet lane)
 - Price $22.71; about 17x owner earnings of about $380m; flat sales, 4% dividend, $1.5bn debt. About 2.6%/yr.
+## 2026-12-22 — LTC (LTC Properties, Inc.) — Watch at $17.10 (Duet)
+
+- Decision: Watch. Buy price $17.10. Price $44.37; ~~5%/yr expected.
+- Why: Healthcare REIT priced above value
+- Method: EV / owner earnings, REIT version
+- Review on: next annual results (early 2027).

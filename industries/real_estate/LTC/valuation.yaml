@@ -1,0 +1,68 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Pre-interest owner earnings Q3 2026: net income $348.1M - gains $323.9M + one-offs $3.5M + 85% of D&A $11.7M + interest $11.3M + minority $1.2M = ~$52M; Q2 2026 ~$44M; run-rate ~$200M a year.
+ticker: LTC
+name: LTC Properties, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2022-25 and quarterly 2026 income statements, Q3 2026 balance sheet, Dec 22 snapshot
+notes: 'Lean deep dive 2026-12-23 (Duet sixth group). Healthcare REIT: senior housing and skilled nursing, leased to operators, plus $706M of mortgage and mezzanine loans; moved part of the portfolio into
+  operator-run (SHOP) arrangements in 2025-26 [Fact, Webull: cost of revenue rose from $13M (FY2024) to $53M in Q3 2026 alone]. Revenue $175M (FY2022) to $263M (FY2025), $115M in Q3 2026. Q3 2026 net income
+  $348M includes a $324M sale gain. Debt $985M, cash $183M at Sep 30, 2026.'
+market:
+  price: 44.37
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 54.8
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 985
+  lease_liabilities: 0
+  cash: 183
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 73
+  non_operating_assets: 0
+history:
+- year: 2022
+  revenue: 175.2
+  net_income: 100.0
+  d_and_a: 37.5
+  dividends: 91.0
+- year: 2023
+  revenue: 197.2
+  net_income: 89.7
+  d_and_a: 37.4
+  dividends: 94.0
+- year: 2024
+  revenue: 209.8
+  net_income: 91.0
+  d_and_a: 36.4
+  dividends: 101.0
+- year: 2025
+  revenue: 262.9
+  net_income: 118.0
+  d_and_a: 37.9
+  dividends: 106.0
+assumptions:
+  normalized_owner_earnings: 200
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
