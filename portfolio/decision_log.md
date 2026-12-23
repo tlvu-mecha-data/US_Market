@@ -2159,3 +2159,6 @@ Crypto-treasury company losing money on about $1M of revenue; price $0.70. Sourc
 
 ## 2026-12-23 — UPXI (Upexi): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury and consumer products company losing money; price $0.29, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — SACH (Sachem Capital): Too hard (Duet, gap queue financial micro-caps)
+Real estate lender with loan losses (last 12 months about -$0.33 a share); price $0.51 vs book $3.24; below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
