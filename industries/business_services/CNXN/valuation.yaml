@@ -1,0 +1,102 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: TTM net income ~$104M less after-tax interest on cash (~$10M), capex ~ D&A [Inference].
+ticker: CNXN
+name: PC Connection, Inc. (Connection)
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025, balance sheet 30 Sep 2026, Dec 23 snapshot. Filings not read.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). US IT reseller and services provider to businesses, schools and government; founders (Gallup and
+  Hall families) control ~57% [Reference: free float 10.8M of 25.2M shares]. Diluted EPS $2.65 (2021), $3.37, $3.15, $3.29, $3.27 (2025); TTM $4.05. Net margin ~3%; ROE 9-12%. No debt; cash and short-term investments $343M
+  (30 Sep 2026). Book $38.86 a share.'
+market:
+  price: 82.96
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 25.6
+balance_sheet:
+  period: Q3 2026 (30 Sep 2026)
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 343
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2021
+  revenue: null
+  net_income: 70
+  dividends: null
+  buybacks_net: null
+  equity_end: 682
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2022
+  revenue: null
+  net_income: 87
+  dividends: null
+  buybacks_net: null
+  equity_end: 765
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2023
+  revenue: null
+  net_income: 83
+  dividends: null
+  buybacks_net: null
+  equity_end: 838
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: null
+  net_income: 87
+  dividends: null
+  buybacks_net: null
+  equity_end: 910
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: null
+  net_income: 85
+  dividends: null
+  buybacks_net: null
+  equity_end: 947
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 93
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.26
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

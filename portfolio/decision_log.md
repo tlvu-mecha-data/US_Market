@@ -1682,3 +1682,4 @@ Prices Dec 23 (Webull). None has a steady profit record, so none gets a buy pric
 - SUNE: Too hard. Loss-making (TTM EPS $-2.78); price down from a $9.45 52-week high, which points to a crash or reverse splits [Inference]; price under Nasdaq/NYSE's $1 minimum.
 - Revisit: after a year of operating profit.
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) BGSI: Too hard (breakeven TTM, $2.0B debt and leases)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) CNXN: Watch, buy $38.62 vs $82.96 (net cash, ~20x)
