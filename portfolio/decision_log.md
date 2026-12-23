@@ -3797,3 +3797,6 @@ Miami bank (U.S. Century Bank) rebuilt after a 2021 recapitalisation (that year 
 
 ## 2026-12-23 — TSBK (Timberland Bancorp, Inc.): Watch, buy $29.40 (Duet, gap queue financials over $300M)
 Hoquiam, Washington savings bank (Timberland Bank) with ROE 10-14% every year FY2021-26 and record FY2026 profit ($31.2M, EPS $3.96). At about 1.14x book and 10x earnings it is fairly priced. Price $40.445 (Dec 23); intrinsic about $44.96; about 12.2% a year at today's price. 
+
+## 2026-12-23 — NWFL (Norwood Financial Corp): Watch, buy $19.54 (Duet, gap queue financials over $300M)
+Honesdale, Pennsylvania bank (Wayne Bank). Profitable every year except 2024, when it sold low-yield bonds at a loss and raised capital; record profit in Q3 2026. At about 1.15x book and 9.7x earnings it is fairly priced. Price $29.74 (Dec 23); intrinsic about $30.92; about 9.8% a year at today's price. 
