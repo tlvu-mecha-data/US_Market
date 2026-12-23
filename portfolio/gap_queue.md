@@ -1409,7 +1409,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1393 | ICG | Intchains Group Ltd | semiconductors | 61 | 8 | no | 40K |  |  | losing money; thin trading ~$40K/day | Duet | done: Too hard (loss-making) |
 | G-1394 | SLQT | SelectQuote, Inc. | insurance | 60 | 1,576 | no | 484K |  |  | losing money | Duet | open |
 | G-1395 | NCTY | The9 LTD | banks | 60 | 4 | yes | 186K |  | fail | dilution 47%/yr; cash ~0 months of losses; insiders 15%; data gaps: currency CNY | Duet | open |
-| G-1396 | KULR | KULR Technology Group, Inc. | tech_hardware | 60 | 17 | no | 960K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1396 | KULR | KULR Technology Group, Inc. | tech_hardware | 60 | 17 | no | 960K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1397 | IH | iHuman Inc. | business_services | 60 | 113 | no | 17K |  |  | losing money; thin trading ~$17K/day | Duet | open |
 | G-1398 | PVL | Permianville Royalty Trust | energy | 60 | 9 | yes | 122K |  | pass | insiders 5% | Duet | open |
 | G-1399 | SEV | Aptera Motors Corp | autos | 60 |  | no | 361K | yes |  |  | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
