@@ -1796,7 +1796,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1784 | JF | J & Friends Holdings Ltd | internet_platforms | 20 | 2 | no | 9K |  |  | losing money; thin trading ~$9K/day | Duet | done: Too hard (loss-making) |
 | G-1785 | CMCT | Creative Media & Community Trust Corp | real_estate | 20 | 115 | no | 150K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-1786 | TRSG | Tungray Technologies Inc | industrial_machinery | 20 | 16 | no | 2K |  |  | losing money; thin trading ~$2K/day | Duet | done (consumer large lane, 2026-12-23) |
-| G-1787 | TOMZ | TOMI Environmental Solutions, Inc. | materials | 20 | 7 | no | 29K |  |  | losing money; thin trading ~$29K/day | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1787 | TOMZ | TOMI Environmental Solutions, Inc. | materials | 20 | 7 | no | 29K |  |  | losing money; thin trading ~$29K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-1788 | AWRE | AWARE INC /MA/ | software | 20 | 16 | no | 74K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
 | G-1789 | ATTT | Atlas Trinity Tech Co., Ltd. | tech_hardware | 20 | 39 | yes | 41K |  | fail | dilution 28%/yr; insiders 2%; data gaps: no balance sheet; HKD; thin trading ~$41K/day | Duet | done: Too hard (fails the micro-cap screen: dilution 28%/yr; data gaps: no balance sheet; HKD; thin trading ~$41K/day) |
 | G-1790 | AARD | Aardvark Therapeutics, Inc. | pharma_biotech | 20 | 0 | no | 155K | yes |  |  | Duet tech large | done: Too hard |
