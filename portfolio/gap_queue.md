@@ -357,12 +357,12 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0345 | CBIO | CRESCENT BIOPHARMA, INC. | pharma_biotech | 1,148 | 20 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0346 | HBT | HBT Financial, Inc. | banks | 1,147 | 293 | yes |  |  |  |  | Duet | open |
 | G-0347 | SIBN | SI-BONE, Inc. | medical_devices | 1,146 | 221 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0348 | LCID | Lucid Group, Inc. | autos | 1,145 | 1,561 | no |  |  |  |  | Duet | open |
+| G-0348 | LCID | Lucid Group, Inc. | autos | 1,145 | 1,561 | no |  |  |  |  | Duet | claimed (consumer mid/small lane) |
 | G-0349 | OMER | OMEROS CORP | pharma_biotech | 1,141 | 75 | yes |  |  |  |  | Duet | open |
 | G-0350 | NANO | Forge Nano Holdings, Inc. | industrial_machinery | 1,137 |  | no |  | yes |  |  | Duet | open |
 | G-0351 | SPTX | Seaport Therapeutics, Inc. | pharma_biotech | 1,136 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0352 | SHAZ | SharonAI Holdings Inc. | it_services | 1,134 | 13 | no |  |  |  |  | Duet tech large | done: Too hard |
-| G-0353 | HBNB | Hotel101 Global Holdings Corp. | restaurants_leisure | 1,128 |  | yes |  | yes |  |  | Duet | open |
+| G-0353 | HBNB | Hotel101 Global Holdings Corp. | restaurants_leisure | 1,128 |  | yes |  | yes |  |  | Duet | claimed (consumer mid/small lane) |
 | G-0354 | CHRN | ChronoScale Holdings Corp | industrial_machinery | 1,126 | 536 | no |  |  |  |  | Duet | open |
 | G-0355 | ALVO | Alvotech | pharma_biotech | 1,111 | 492 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0356 | ATLC | Atlanticus Holdings Corp | banks | 1,107 | 1,326 | yes |  |  |  |  | Duet | open |
@@ -408,11 +408,11 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0396 | FSBC | FIVE STAR BANCORP | banks | 905 | 189 | yes | 6,684K |  |  |  | Duet | open |
 | G-0397 | ORIC | Oric Pharmaceuticals, Inc. | pharma_biotech | 902 |  | no | 11,229K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0398 | CAC | CAMDEN NATIONAL CORP | banks | 900 | 268 | yes | 5,809K |  |  |  | Duet | open |
-| G-0399 | FBYD | Falcon's Beyond Global, Inc. | restaurants_leisure | 895 | 31 | no | 2,192K |  |  |  | Duet | open |
+| G-0399 | FBYD | Falcon's Beyond Global, Inc. | restaurants_leisure | 895 | 31 | no | 2,192K |  |  |  | Duet | claimed (consumer mid/small lane) |
 | G-0400 | BFST | Business First Bancshares, Inc. | banks | 891 | 356 | yes | 5,156K |  |  |  | Duet | open |
 | G-0401 | MBWM | MERCANTILE BANK CORP | banks | 887 | 272 | yes | 7,929K |  |  |  | Duet | open |
 | G-0402 | PRME | Prime Medicine, Inc. | pharma_biotech | 885 | 9 | no | 16,457K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0403 | REF | Reformation Inc. | apparel_luxury | 881 | 591 | yes | 15,420K |  |  |  | Duet | open |
+| G-0403 | REF | Reformation Inc. | apparel_luxury | 881 | 591 | yes | 15,420K |  |  |  | Duet | claimed (consumer mid/small lane) |
 | G-0404 | CTKB | Cytek Biosciences, Inc. | industrial_machinery | 878 | 208 | no | 8,324K |  |  |  | Duet | open |
 | G-0405 | NBBK | NB Bancorp, Inc. | banks | 877 | 432 | yes | 6,870K |  |  |  | Duet | open |
 | G-0406 | SGP | SpyGlass Pharma, Inc. | medical_devices | 877 |  | no | 4,629K | yes |  |  | Duet | done (HC small lane, Too hard) |
@@ -427,7 +427,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0415 | KIDS | ORTHOPEDIATRICS CORP | medical_devices | 850 | 264 | no | 6,145K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0416 | QFIN | Qfin Holdings, Inc. | banks | 850 | 1,119 | yes | 22,574K |  |  |  | Duet | open |
 | G-0417 | CRVS | Corvus Pharmaceuticals, Inc. | pharma_biotech | 850 |  | no | 13,951K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0418 | RERE | ATRenew Inc. | retail | 840 | 3,801 | yes | 2,559K |  |  |  | Duet | open |
+| G-0418 | RERE | ATRenew Inc. | retail | 840 | 3,801 | yes | 2,559K |  |  |  | Duet | claimed (consumer mid/small lane) |
 | G-0419 | CCNE | CNB FINANCIAL CORP/PA | banks | 839 | 345 | yes | 5,874K |  |  |  | Duet | open |
 | G-0420 | SLGL | Sol-Gel Technologies Ltd. | pharma_biotech | 838 | 1 | no | 52,402K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0421 | MLAB | MESA LABORATORIES INC /CO/ | industrial_machinery | 838 | 252 | yes | 15,515K |  |  |  | Duet | open |
@@ -452,7 +452,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0440 | WHK | WhiteHawk Minerals Corp. | energy | 783 | 71 | no | 4,588K |  |  |  | Duet | open |
 | G-0441 | SANA | Sana Biotechnology, Inc. | pharma_biotech | 782 |  | no | 9,351K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0442 | GLUE | Monte Rosa Therapeutics, Inc. | pharma_biotech | 781 | 70 | no | 16,258K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0443 | RSVR | Reservoir Media, Inc. | restaurants_leisure | 771 | 184 | yes | 1,555K |  |  |  | Duet | open |
+| G-0443 | RSVR | Reservoir Media, Inc. | restaurants_leisure | 771 | 184 | yes | 1,555K |  |  |  | Duet | claimed (consumer mid/small lane) |
 | G-0444 | ONT | Onterris, Inc. | business_services | 770 | 751 | no | 9,856K |  |  |  | Duet | open |
 | G-0445 | THFF | FIRST FINANCIAL CORP /IN/ | banks | 768 | 286 | yes | 7,289K |  |  |  | Duet | open |
 | G-0446 | SLDB | Solid Biosciences Inc. | pharma_biotech | 766 | 89 | no | 12,480K |  |  |  | Duet | done (HC small lane, Too hard) |
@@ -468,9 +468,9 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0456 | BGIN | BGIN BLOCKCHAIN Ltd | banks | 746 | 3 | no | 2,526K |  |  |  | Duet | open |
 | G-0457 | CYD | CHINA YUCHAI INTERNATIONAL LTD | industrial_machinery | 743 | 3,762 | yes | 2,175K |  |  |  | Duet | open |
 | G-0458 | MPB | MID PENN BANCORP INC | banks | 742 | 277 | yes | 5,550K |  |  |  | Duet | open |
-| G-0459 | HEPS | D-MARKET Electronic Services & Trading | retail | 742 | 1,393 | no | 184K |  |  |  | Duet | open |
+| G-0459 | HEPS | D-MARKET Electronic Services & Trading | retail | 742 | 1,393 | no | 184K |  |  |  | Duet | claimed (consumer mid/small lane) |
 | G-0460 | AVZO | Avenzo Therapeutics, Inc. | pharma_biotech | 742 | 17 | yes | 3,265K |  |  |  | Duet | open |
-| G-0461 | BUUU | BUUU Group Ltd | restaurants_leisure | 736 | 8 | no | 623K |  |  |  | Duet | open |
+| G-0461 | BUUU | BUUU Group Ltd | restaurants_leisure | 736 | 8 | no | 623K |  |  |  | Duet | claimed (consumer mid/small lane) |
 | G-0462 | OABI | OmniAb, Inc. | life_science_tools | 736 | 40 | no | 6,088K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0463 | AURA | Aura Biosciences, Inc. | pharma_biotech | 732 |  | no | 5,593K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0464 | ADIG | ADI GLOBAL DISTRIBUTION INC. | business_services | 731 | 3,776 | no | 12,838K |  |  |  | Duet | open |
@@ -495,11 +495,11 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0483 | SPFI | SOUTH PLAINS FINANCIAL, INC. | banks | 690 | 238 | yes | 5,245K |  |  |  | Duet | open |
 | G-0484 | FISI | FINANCIAL INSTITUTIONS INC | banks | 687 | 257 | yes | 5,453K |  |  |  | Duet | open |
 | G-0485 | FLGT | Fulgent Genetics, Inc. | healthcare_services | 686 | 332 | no | 6,007K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0486 | AEVA | Aeva Technologies, Inc. | autos | 672 | 25 | no | 15,143K |  |  |  | Duet | open |
+| G-0486 | AEVA | Aeva Technologies, Inc. | autos | 672 | 25 | no | 15,143K |  |  |  | Duet | claimed (consumer mid/small lane) |
 | G-0487 | SMBK | SMARTFINANCIAL INC. | banks | 672 | 221 | yes | 4,813K |  |  |  | Duet | open |
 | G-0488 | PRTH | Priority Technology Holdings, Inc. | business_services | 667 | 1,028 | yes | 3,444K |  |  |  | Duet | open |
 | G-0489 | OBIO | Orchestra BioMed Holdings, Inc. | medical_devices | 661 | 40 | no | 6,260K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0490 | HDL | SUPER HI INTERNATIONAL HOLDING LTD. | restaurants_leisure | 660 | 90 | yes | 10K |  |  | thin trading ~$10K/day | Duet | open |
+| G-0490 | HDL | SUPER HI INTERNATIONAL HOLDING LTD. | restaurants_leisure | 660 | 90 | yes | 10K |  |  | thin trading ~$10K/day | Duet | claimed (consumer mid/small lane) |
 | G-0491 | NNNN | Anbio Biotechnology | pharma_biotech | 659 | 9 | yes | 224K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0492 | BLZE | Backblaze, Inc. | software | 656 | 166 | no | 12,633K |  |  |  | Duet tech large | done: Too hard |
 | G-0493 | OLMA | Olema Oncology, Inc. | pharma_biotech | 655 |  | no | 12,746K | yes |  |  | Duet | done (HC small lane, Too hard) |
