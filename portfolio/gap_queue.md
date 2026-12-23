@@ -768,7 +768,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0756 | ADV | Advantage Solutions Inc. | business_services | 289 | 3,767 | no | 2,478K |  |  | losing money | Duet | done: Too hard (heavy debt, losses from write-downs) |
 | G-0757 | AFRI | Forafric Global PLC | food_household | 289 | 177 | no | 745K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0758 | EBS | Emergent BioSolutions Inc. | pharma_biotech | 288 | 651 | no | 4,986K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
-| G-0759 | PSBD | Palmer Square Capital BDC Inc. | asset_managers_brokers | 288 | 109 | no | 1,983K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-0759 | PSBD | Palmer Square Capital BDC Inc. | asset_managers_brokers | 288 | 109 | no | 1,983K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0760 | UCFI | CN Healthy Food Tech Group Corp. | food_household | 288 | 25 | yes |  |  | fail | dilution 100%/yr; insiders 2% | Duet | done (HC small lane, Too hard) |
 | G-0761 | FRAF | FRANKLIN FINANCIAL SERVICES CORP /PA/ | banks | 287 | 97 | yes | 5,369K |  | pass | insiders 7% | Duet | done |
 | G-0762 | IMSR | Terrestrial Energy Inc. /DE/ | industrial_machinery | 287 | 0 | no | 6,581K | yes |  |  | Duet tech large | done: Too hard |

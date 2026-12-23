@@ -3371,3 +3371,6 @@ Strasburg, Virginia bank holding company (First Bank, about $2.1B of assets) tha
 
 ## 2026-12-23 — QNBC (QNB Corp.): Watch, buy $25.25 (Duet, gap queue financial micro-caps)
 Quakertown, Pennsylvania bank holding company (QNB Bank) with profit every year 2020-25 (ROE 9.5-15%). In Q3 2026 it sold $251M of low-yield bonds at a $29M loss and sold 1.23M new shares ($48M) to rebuild capital, so the reported quarter was a $14.8M loss. At about 1.08x book it is fairly priced. Price $39.2 (Dec 23); intrinsic about $42.81; about 9.3% a year at today's price. 
+
+## 2026-12-23 — PSBD (Palmer Square Capital BDC): Too hard (Duet, gap queue financial micro-caps)
+Business-development lender losing money in the last 12 months (loan-value losses); price $9.55 vs book $13.34; 16% dividend yield. Source: Webull snapshot and statements, Dec 23.
