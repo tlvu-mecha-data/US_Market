@@ -1193,7 +1193,7 @@ G-1191,HTLM,HomesToLife Ltd,retail,Home and electronics retail,Nasdaq,102,under 
 G-1192,CODA,"Coda Octopus Group, Inc.",aerospace_defense,Defense and navigation electronics,Nasdaq,102,under $300M,29,yes,566145,,pass,insiders 52%,False,Duet,open
 G-1193,BBCI,Bradbury Capital Inc.,business_services,"Business services (payments, security, other)",Nasdaq,102,under $300M,,no,486537,yes,,,False,Duet,open
 G-1194,CRDL,Cardiol Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,101,under $300M,0,no,395614,yes,,,True,Duet,open
-G-1195,GUER,"Guerrilla RF, Inc.",semiconductors,Semiconductors,Nasdaq,101,under $300M,32,no,938085,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1195,GUER,"Guerrilla RF, Inc.",semiconductors,Semiconductors,Nasdaq,101,under $300M,32,no,938085,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1196,MNTK,"Montauk Renewables, Inc.",utilities,Electric and gas utilities,Nasdaq,101,under $300M,193,yes,518028,,pass,insiders 56%,False,Duet,open
 G-1197,ZKIN,"ZK International Group Co., Ltd.",industrial_machinery,Fabricated metal products,Nasdaq,101,under $300M,32,no,24137,,,losing money; thin trading ~$24K/day,True,Duet,open
 G-1198,KEQU,KEWAUNEE SCIENTIFIC CORP /DE/,industrial_machinery,Measurement and test instruments,Nasdaq,101,under $300M,272,yes,208354,,pass,insiders 20%,False,Duet,open
