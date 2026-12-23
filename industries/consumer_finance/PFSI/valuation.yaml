@@ -10,9 +10,10 @@ risk: high
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
-notes: TTM EPS $4.44 (14x), book $83.85/share (0.76x; no preferred stock), dividend $1.20 (1.9%). ROE on start-of-year book 4.1% (2023) to 60% (2020 refinance boom); EPS $0.86 (2016), $20.92 (2020), $2.74
-  (2023), $9.30 (2025). Operating cash flow swings by tens of dollars a share with loans held for sale. Price down 60% from a 52-week high of $158. Debt is ~85% of assets (mostly funding for loans and servicing
-  rights).
+notes: 'TTM EPS $4.44 (14x), book $83.85/share (0.76x; no preferred stock), dividend $1.20 (1.9%). ROE on start-of-year book 4.1% (2023) to 60% (2020 refinance boom); EPS $0.86 (2016), $20.92 (2020), $2.74
+  (2023), $9.30 (2025). Operating cash flow swings by tens of dollars a share with loans held for sale. Price down 60% from a 52-week high of $158. The fall follows a profit drop: quarterly EPS fell from
+  $3.37 (Q3 2025) to $1.97, $1.53, $0.41 and $0.54 (Q4 2025 to Q3 2026), as revenue fell from $883m to $723m a quarter while operating costs rose from $397m to $426-465m (Webull quarterly income statements,
+  checked Dec 23). Why revenue fell (lending margins, hedging or servicing-right marks) is not traced. Debt is ~85% of assets (mostly funding for loans and servicing rights).'
 market:
   price: 63.88
   price_date: '2026-12-22'
@@ -81,7 +82,7 @@ history:
   equity_end: 82.77
 financial:
   bvps: 83.85
-  sustainable_roe: 0.1
+  sustainable_roe: 0.08
   retention: 0.9
   terminal_growth: 0.03
   discount_rate: 0.1

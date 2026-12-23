@@ -12,3 +12,12 @@
 
 ## 2026-12-23 — UWMC (UWM Holdings) — Too hard (Duet)
 - Price $1.04 (Webull close 2026-12-22), down from a 52-week high of $5.72; cause not traced. Wholesale mortgage lender with ROE under 4% in 2021-25 and a two-class share structure. Write-up: industries/consumer_finance/UWMC/.
+
+## 2026-12-23 — PFSI (PennyMac Financial) — buy lowered to $38.93 (Duet)
+- Filing check: quarterly EPS fell from $3.37 (Q3 2025) to $0.41 and $0.54 in Q2 and Q3 2026 as revenue fell and costs rose; sustainable ROE cut from 10% to 8%. Buy price $49.57 -> $38.93; still Watch. Cause of the revenue drop not traced.
+
+## 2026-12-23 — AGM (Farmer Mac) — filing check, buy unchanged (Duet)
+- Quarterly EPS kept rising in 2026 ($4.75, $5.41, $5.03) and the dividend went to $1.60 a quarter; no 8-K or news explains the 32% price fall. Buy $122.73 unchanged.
+
+## 2026-12-23 — WSBC, FHB — filing checks, buy prices unchanged (Duet)
+- WSBC: 2026 quarterly EPS steady ($0.88-0.91). FHB: Q3 2026 pre-tax profit fell to $50m on a $20m provision and a $30m jump in expenses, offset by a tax benefit; cause of the cost jump not traced.

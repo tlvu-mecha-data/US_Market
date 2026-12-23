@@ -5,12 +5,12 @@
 | Industry | consumer_finance |
 | Updated | 2026-12-22 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $83.85 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$49.57** (price $63.88 on 2026-12-22; 20%-a-year price $49.57) |
+| Intrinsic value (USD/share) | $59.89 (10% discount rate, normal-cycle ROE 8.0%) |
+| Buy price (USD/share) | **$38.93** (price $63.88 on 2026-12-22; 20%-a-year price $45.19) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg, per share) | 14.0% |
 | $ earned per $1 retained (per share, last 5y) | -23.7% — mixed: book per share rose from $15.49 to $82.77 2016-25 on retained profit, but EPS is far below its 2020-21 peak; ROE swings with mortgage rates. DPS from Webull's annual income statements. |
-| Expected return at today's price | 13.9% a year |
+| Expected return at today's price | 11.8% a year |
 
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
 > **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
@@ -25,10 +25,10 @@
 [Inference] Founder-led by Stanford Kurland and David Spector since 2008; good record through rate cycles.
 
 ## 4. Cycle and risks
-[Inference] Mortgage-rate swings; hedging losses; servicing-right markdowns; funding market stress; the 60% fall in the share price suggests something changed, which I did not trace.
+[Inference] Mortgage-rate swings; hedging losses; servicing-right markdowns; funding market stress; profit in mid-2026 ran at about a quarter of its 2025 level, and the cause of the revenue drop is not traced.
 
 ## 5. Valuation
-P/B tied to ROE: sustainable ROE 10%, keeps 90%, exit P/B 0.9x, 35% margin of safety. Expected return at today's price: 13.9% a year, against the 20% target.
+P/B tied to ROE: sustainable ROE 8% (lowered Dec 23 after the 2026 profit drop), keeps 90%, exit P/B 0.9x, 35% margin of safety. Expected return at today's price: 11.8% a year, against the 20% target.
 
 ## 6. Decision
-**Watch, buy price $49.57** (price $63.88 is 29% above).
+**Watch, buy price $38.93** (price $63.88 is 64% above).

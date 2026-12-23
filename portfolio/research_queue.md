@@ -1934,7 +1934,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-150 | ~~MCY~~ | insurance | neutral | Duet | done | Done 2026-12-23: Watch, buy $45.58 (~9%/yr at $73.02 on Dec 22) | 2026-12-23 |
 | FM-151 | ~~NNI~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Watch, buy $64.18 (~8%/yr at $114.06 on Dec 22) | 2026-12-23 |
 | FM-152 | ~~LMND~~ | insurance | neutral | Duet | done | Done 2026-12-23: Too hard (losses every year; paper buy $1.04) | 2026-12-23 |
-| FM-153 | ~~PFSI~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Watch, buy $49.57 (~14%/yr at $63.88 on Dec 22; price down 60% from high, cause not traced) | 2026-12-23 |
+| FM-153 | ~~PFSI~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Watch, buy $38.93 (~12%/yr at $63.88 on Dec 22; lowered from $49.57 after the 2026 profit drop) | 2026-12-23 |
 | FM-154 | ~~NHI~~ | real_estate | neutral | Duet | done | Covered by row 87-1 (another Duet lane); not repeated | 2026-12-23 |
 | FM-155 | ~~HTGC~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-2 (another Duet lane); not repeated | 2026-12-23 |
 | FM-156 | ~~GBDC~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-3 (another Duet lane); not repeated | 2026-12-23 |

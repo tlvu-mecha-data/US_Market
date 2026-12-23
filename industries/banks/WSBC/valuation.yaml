@@ -11,7 +11,8 @@ tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
 notes: 'TTM EPS $3.50 (8.9x), common book $40.21/share (0.77x) after taking out $224m of preferred stock (Webull''s $42.54 includes it), dividend ~$1.56 (5.0%). ROE on start-of-year book 4.6-8.9% 2016-25
-  (~7%). Bought Premier Financial (Ohio) in 2025 with new shares (~96m shares now). Sept 30, 2026: goodwill and intangibles $1.70bn (tangible common book ~$22.5/share), unrealized bond losses $242m.'
+  (~7%). Bought Premier Financial (Ohio) in 2025 with new shares (~96m shares now). Sept 30, 2026: goodwill and intangibles $1.70bn (tangible common book ~$22.5/share), unrealized bond losses $242m. Filing
+  check Dec 23: 2026 quarterly EPS steady at $0.88, $0.91 and $0.88 (Q1-Q3), loan-loss provisions $9m a quarter at most (Webull quarterly income statements).'
 market:
   price: 31.05
   price_date: '2026-12-22'
