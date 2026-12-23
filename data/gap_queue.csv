@@ -814,7 +814,7 @@ G-0812,MVBF,MVB FINANCIAL CORP,banks,Banks,Nasdaq,254,under $300M,167,yes,167239
 G-0813,EVI,"EVI INDUSTRIES, INC.",business_services,Personal services,NYSE,254,under $300M,512,yes,1508105,,pass,insiders 27%,False,Duet,done: Watch buy 4.00
 G-0814,TLRY,"Tilray Brands, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,254,under $300M,982,no,8808960,,,losing money,False,Duet,open
 G-0815,PYXS,"Pyxis Oncology, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,254,under $300M,16,no,3793306,,,losing money,False,Duet,open
-G-0816,BRAI,Braiin Ltd,it_services,IT services and systems,Nasdaq,253,under $300M,,no,3378172,yes,,,True,Duet,claimed (mid/small tech lane)
+G-0816,BRAI,Braiin Ltd,it_services,IT services and systems,Nasdaq,253,under $300M,,no,3378172,yes,,,True,Duet,"done: Too hard (loss-making with no revenue, price collapse)"
 G-0817,ISBA,ISABELLA BANK CORP,banks,Banks,Nasdaq,253,under $300M,89,yes,987967,,pass,insiders 7%,False,Duet,claimed
 G-0818,TVE,Tennessee Valley Authority,utilities,Electric and gas utilities,NYSE,253,under $300M,,no,265915,yes,,,False,Duet,open
 G-0819,OFIX,Orthofix Medical Inc.,medical_devices,Medical devices and supplies,Nasdaq,252,under $300M,836,no,3511932,,,losing money,False,Duet,open
