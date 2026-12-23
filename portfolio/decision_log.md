@@ -3464,3 +3464,6 @@ Opportunity-zone property developer losing money (about -$10 a share); price $29
 
 ## 2026-12-23 — RVSB (Riverview Bancorp): Too hard (Duet, gap queue financial micro-caps)
 Vancouver, Washington bank with small losses in the last 12 months; price $6.09 vs book $7.00. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — LDI (loanDepot): Too hard (Duet, gap queue financial micro-caps)
+Mortgage lender losing money; price $0.33, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
