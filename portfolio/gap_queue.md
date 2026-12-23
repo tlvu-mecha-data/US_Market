@@ -848,7 +848,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0836 | RGCO | RGC RESOURCES INC | utilities | 245 | 108 | yes | 570K |  | pass | insiders 22% | Duet | done: Watch buy 9.81 |
 | G-0837 | PROF | Profound Medical Corp. | medical_devices | 244 | 24 | no | 1,100K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0838 | TMQ | Trilogy Metals Inc. | materials | 244 |  | no | 2,243K | yes |  |  | Duet tech large | done: Too hard |
-| G-0839 | BAK | BRASKEM SA | materials | 243 | 9,361 | no | 554K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0839 | BAK | BRASKEM SA | materials | 243 | 9,361 | no | 554K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-0840 | QUIK | QUICKLOGIC Corp | semiconductors | 243 | 19 | no | 2,769K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0841 | ATLO | AMES NATIONAL CORP | banks | 243 | 76 | yes | 708K |  | pass | insiders 3% | Duet | done |
 | G-0842 | SVCO | Silvaco Group, Inc. | software | 242 | 70 | no | 1,646K |  |  | losing money | Duet | done: Too hard (loss-making) |

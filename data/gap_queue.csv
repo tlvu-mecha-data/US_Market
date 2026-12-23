@@ -837,7 +837,7 @@ G-0835,ENHA,Enhanced Group Inc.,restaurants_leisure,"Leisure, gaming and fitness
 G-0836,RGCO,RGC RESOURCES INC,utilities,Electric and gas utilities,Nasdaq,245,under $300M,108,yes,570434,,pass,insiders 22%,False,Duet,done: Watch buy 9.81
 G-0837,PROF,Profound Medical Corp.,medical_devices,Medical devices and supplies,Nasdaq,244,under $300M,24,no,1100130,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-0838,TMQ,Trilogy Metals Inc.,materials,Metals mining,NYSE,244,under $300M,,no,2243413,yes,,,False,Duet tech large,done: Too hard
-G-0839,BAK,BRASKEM SA,materials,Specialty chemicals and coatings,NYSE,243,under $300M,"9,361",no,553891,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0839,BAK,BRASKEM SA,materials,Specialty chemicals and coatings,NYSE,243,under $300M,"9,361",no,553891,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0840,QUIK,QUICKLOGIC Corp,semiconductors,Semiconductors,Nasdaq,243,under $300M,19,no,2768877,,,losing money,False,Duet,done: Too hard (loss-making)
 G-0841,ATLO,AMES NATIONAL CORP,banks,Banks,Nasdaq,243,under $300M,76,yes,707863,,pass,insiders 3%,False,Duet,done
 G-0842,SVCO,"Silvaco Group, Inc.",software,Software,Nasdaq,242,under $300M,70,no,1645551,,,losing money,False,Duet,done: Too hard (loss-making)
