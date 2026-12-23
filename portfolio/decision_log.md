@@ -3272,3 +3272,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — ICON — Too hard (Duet tech large, gap queue micro-cap)
 - ICON: Too hard (unpredictable cash flow). revenue about $17M on the gap list; gap list screen: losing money; losses (EPS TTM -3.8836); Webull market value only about $3.0M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — RENX — Too hard (Duet tech large, gap queue micro-cap)
+- RENX: Too hard (unpredictable cash flow). revenue about $17M on the gap list; gap list screen: losing money; losses (EPS TTM -26.2237); Webull market value only about $2.8M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
