@@ -4,8 +4,8 @@
 |---|---|
 | Industry | autos (RV, boat and housing components) |
 | Exchange | Nasdaq |
-| Updated | 2026-12-22 |
-| Status | **Too hard** (pending merger with LCI Industries; standalone values for reference only) |
+| Updated | 2026-12-23 |
+| Status | **Watch, buy price $24.52** (valued as the combined Patrick LCI, second look 2026-12-23; was Too hard) |
 | Reference intrinsic value (standalone) | $71.41; 20%-a-year price $22.01 |
 | Price | $78.31 (Webull close 2026-12-21), ~2%/yr expected standalone |
 | Risk / margin of safety | High / 40% |
