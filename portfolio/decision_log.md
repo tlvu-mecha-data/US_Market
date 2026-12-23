@@ -2117,3 +2117,6 @@ Life, health and property insurer controlled by one family (~80%). Cheap at $1.7
 
 ## 2026-12-23 — HYPD (Hyperion DeFi): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company losing money on about $2M of revenue. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — CCG (Cheche Group): Too hard (Duet, gap queue financial micro-caps)
+Chinese auto-insurance platform losing money; price swings ($4.11 to $33.25 in a year) after a reverse split; only ~1M shares trade. Source: Webull snapshot and statements, Dec 23.

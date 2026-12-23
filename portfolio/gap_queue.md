@@ -1662,7 +1662,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1650 | GPUS | Hyperscale Data, Inc. | industrial_machinery | 29 | 176 | no | 1,863K |  |  | losing money | Duet | open |
 | G-1651 | PFAI | Pinnacle Food Group Ltd | materials | 29 | 1 | no | 18K |  |  | losing money; thin trading ~$18K/day | Duet | open |
 | G-1652 | QTI | QT IMAGING HOLDINGS, INC. | medical_devices | 29 | 30 | no | 68K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1653 | CCG | Cheche Group Inc. | insurance | 29 | 46 | no | 77K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1653 | CCG | Cheche Group Inc. | insurance | 29 | 46 | no | 77K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1654 | DLHC | DLH Holdings Corp. | business_services | 29 | 210 | no | 118K |  |  | losing money | Duet | open |
 | G-1655 | LGO | Largo Inc. | materials | 29 | 129 | no | 100K |  |  | losing money | Duet | open |
 | G-1656 | AVX | AVAX ONE TECHNOLOGY LTD. | banks | 29 | 9 | no | 241K |  |  | losing money | Duet | claimed (HC large lane) |
