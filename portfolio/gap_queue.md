@@ -1214,7 +1214,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1202 | TLSA | Tiziana Life Sciences Ltd | pharma_biotech | 99 |  | no | 219K | yes |  |  | Duet tech large | done: Too hard |
 | G-1203 | CNTN | Canton Strategic Holdings, Inc. | banks | 98 | 5 | no | 787K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1204 | SVIA | Silvia, Inc. | banks | 98 | 0 | no | 1,521K | yes |  |  | Duet tech large | done: Too hard |
-| G-1205 | TONX | TON Strategy Co | banks | 97 | 39 | no | 991K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1205 | TONX | TON Strategy Co | banks | 97 | 39 | no | 991K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1206 | OKUR | OnKure Therapeutics, Inc. | pharma_biotech | 97 | 0 | no | 913K | yes |  |  | Duet tech large | done: Too hard |
 | G-1207 | ELDN | Eledon Pharmaceuticals, Inc. | pharma_biotech | 97 |  | no | 2,668K | yes |  |  | Duet tech large | done: Too hard |
 | G-1208 | UFI | UNIFI INC | apparel_luxury | 97 | 524 | no | 414K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |

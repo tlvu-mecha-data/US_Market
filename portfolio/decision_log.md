@@ -2775,3 +2775,6 @@ Hong Kong financial firm; Webull has no balance sheet; only ~1.1M of 25.5M share
 
 ## 2026-12-23 — CNTN (Canton Strategic Holdings): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company losing money on about $5M of revenue; price $1.26, down from $5.83. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — TONX (TON Strategy): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company losing money (last 12 months about -$4.45 a share). Source: Webull snapshot and statements, Dec 23.

@@ -2946,3 +2946,4 @@ by the screening code; move one here when a person has looked at it.
 | AMPY | energy | 2026-12-22 | Oil producer with hedge swings | Amplify Energy: profit swings with oil prices and hedge marks (Q1 2026 loss $38M, Q3 loss $19M); thin free cash flow; $76M of well-closing obligations; offshore California field had a 2021 oil spill (Webull, Duet) | Clean caution checks and steady profit |
 | BMHL | banks | 2026-12-23 | hard to verify | Bluemount Holdings: Hong Kong financial firm; Webull has no balance sheet; only ~1.1M of 25.5M shares trade; trading ~$6K a day; P/E about 82. (Webull, Duet) | n/a |
 | CNTN | banks | 2026-12-23 | unpredictable cash flow | Canton Strategic Holdings: Crypto-treasury company losing money on about $5M of revenue; price $1.26, down from $5.83. (Webull, Duet) | n/a |
+| TONX | banks | 2026-12-23 | unpredictable cash flow | TON Strategy: Crypto-treasury company losing money (last 12 months about -$4.45 a share). (Webull, Duet) | n/a |
