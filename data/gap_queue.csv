@@ -1851,7 +1851,7 @@ G-1849,ATOS,"ATOSSA THERAPEUTICS, INC.",pharma_biotech,Pharma and biotech,Nasdaq
 G-1850,ARKR,ARK RESTAURANTS CORP,restaurants_leisure,Restaurants,Nasdaq,16,under $300M,157,no,82812,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1851,JZ,Jianzhi Education Technology Group Co Ltd,business_services,Education,Nasdaq,16,under $300M,532,no,2575528,,,losing money,True,Duet tech large,done: Too hard
 G-1852,TAOX,TAO Synergies Inc.,banks,Specialty and consumer finance,Nasdaq,16,under $300M,1,no,213361,yes,,,False,Duet tech large,done: Too hard
-G-1853,BNGO,"Bionano Genomics, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,16,under $300M,40,no,238828,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1853,BNGO,"Bionano Genomics, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,16,under $300M,40,no,238828,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1854,SHPH,"Shuttle Pharmaceuticals Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,16,under $300M,,no,42312,yes,,thin trading ~$42K/day,False,Duet tech large,done: Too hard
 G-1855,NEUP,Neuphoria Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,16,under $300M,1,no,37693,,,losing money; thin trading ~$38K/day,False,Duet,"done (HC small lane, Too hard)"
 G-1856,BEAT,"HeartBeam, Inc.",medical_devices,Medical devices and supplies,Nasdaq,16,under $300M,,no,162362,yes,,,False,Duet tech large,done: Too hard
