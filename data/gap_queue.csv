@@ -2511,4 +2511,3 @@ G-2509,AHT,ASHFORD HOSPITALITY TRUST INC,real_estate,REITs and investment vehicl
 G-2510,CHMI,Cherry Hill Mortgage Investment Corp,real_estate,REITs and investment vehicles,NYSE,,no quote,,,,yes,,,False,Duet tech large,done: Too hard
 G-2511,XPON,"Expion Energy, Inc.",tech_hardware,Electronic components,Nasdaq,,no quote,10,,,,,,False,Duet,open
 G-2512,IRDM,Iridium Communications Inc.,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,,no quote,872,,,,,,False,Duet,open
-id,ticker,name,industry,sub_industry,exchange,market_cap_musd,size,revenue_musd,profitable_ttm,avg_daily_dollar_volume,no_revenue,quick_screen,risk_flags,foreign_filer,owner,status
