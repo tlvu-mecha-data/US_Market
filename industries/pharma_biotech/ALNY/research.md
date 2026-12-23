@@ -1,6 +1,6 @@
 # Alnylam Pharmaceuticals (ALNY) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/2xYyqpXmfBWmMBQMD3PcJe
 
 ## 1. The answer
 **Watch (high risk). Buy price $113.75 vs $173.27 (Dec 21 close); about 10% a year at today's price.** Intrinsic about $198. Sales are growing about a third a year and it now makes real operating profit, but the shares fell about 60% in 2026 after it cut its outlook for its main heart-disease drug, and most of the profit depends on that one drug family.

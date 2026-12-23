@@ -4,7 +4,7 @@ Updated: 2026-12-22 · Industry: healthcare_services (neutral) · Outcome: **Wat
 
 Filing check 2026-12-22: buy price $176.12 (was $181.48) after taking out interest on spare cash that was counted twice; intrinsic about $339.54; about 5.9% a year at the Dec 21 price.
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/Th4RTjCxUAWCXemqubMNoh
 
 ## 1. The answer
 The largest of the three US drug wholesalers by specialty mix (formerly AmerisourceBergen), growing adjusted EPS ~10-12% a year

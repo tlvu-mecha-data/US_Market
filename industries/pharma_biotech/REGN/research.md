@@ -1,7 +1,7 @@
 # Regeneron Pharmaceuticals, Inc. (REGN) — research
 
 Updated: 2026-12-22 · Industry: pharma_biotech (neutral) · Outcome: **Watch, buy price $748.04** (price $1,029.86, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/KtsKN8RoBz2Dk92bv5MxMK
 
 ## 1. The answer
 A strong science-led biotech with net cash, now earning much more because Sanofi's development balance was paid off in mid-2026,

@@ -4,7 +4,7 @@ Updated: 2026-12-22 · Industry: healthcare_services (neutral) · Outcome: **Wat
 
 Filing check 2026-12-22: buy price $130.46 (was $135.80) after taking out interest on spare cash that was counted twice; intrinsic about $232.71; about 4.4% a year at the Dec 21 price.
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/N7iS1Mp4ocjeP7kNQGP1wD
 
 ## 1. The answer
 One of the three US drug wholesalers, now growing fast in specialty drugs (FY2027 non-GAAP EPS guide raised to $12.80-13.00,

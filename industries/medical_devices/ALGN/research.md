@@ -1,6 +1,6 @@
 # Align Technology (ALGN) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/P4te1zAXL6qbLyHq5EjsFt
 
 ## 1. The answer
 **Watch. Buy price $99.39 vs $145.55 (Dec 21 close); about 9.4% a year at today's price.** Intrinsic about $149. Invisalign is the clear-aligner leader with no debt and big buybacks, but profit has not grown since 2021 and it fails the retained-earnings test.

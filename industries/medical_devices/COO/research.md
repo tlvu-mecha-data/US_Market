@@ -1,6 +1,6 @@
 # Cooper Companies (COO) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/TMSwyCi8DNvKmkZ3mdSFor
 
 ## 1. The answer
 **Watch. Buy price $30.88 vs $57.99 (Dec 21 close); about 8% a year at today's price.** Intrinsic about $66, so the stock trades ~13% below my value. Contact lenses and fertility products bring steady cash, and the company is buying back stock heavily; but lens growth slowed to ~2%, it has no CEO yet, and ROE is only ~5% after years of buying companies.

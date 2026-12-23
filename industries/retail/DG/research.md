@@ -1,6 +1,6 @@
 # Dollar General (DG) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: https://claude.ai/artifact/K8s5MCmyVPpc98xkvFbLEZ
 
 ## 1. The answer
 **Watch. Buy price $67.22 vs $138.99 (Dec 21 close); about 4.9% a year at today's price.** Intrinsic about $129. The turnaround is working (operating profit +12%, EPS +16% last quarter), but profit per share is still below 2021-23, and the price already assumes more recovery.
