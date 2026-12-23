@@ -49,3 +49,18 @@ Buy price $30.25 vs $70.26 (Dec 23), ~0%/yr; intrinsic ~$50. Owner earnings ~$10
 One drug sold to governments in irregular orders; US contract fully delivered, no new award. Price $2.83 vs cash $1.62 a share, no debt. What-if (owner earnings $20M, no growth): ~$4.26. Revisit on a new US procurement contract.
 ## 2026-12-23 — ARGX (argenx) — Watch at $564.67 (Duet gap queue)
 - Price $1,144.78; about 47x owner earnings of about $1.48bn; fast growth from one drug family; $5.2bn cash. About 2.3%/yr.
+## 2026-12-23 — XLAB — Too hard (Duet, gap queue micro-cap)
+- XLAB: Too hard. New listing through a blank-check merger, operating loss $4.8M on $14.8M revenue, tiny cash before the merger.
+- Revisit: after a year of audited results as a listed company.
+
+## 2026-12-23 — OSS — Too hard (Duet, gap queue micro-cap)
+- OSS: Too hard. TTM earnings $0.02 a share against a $6.13 price.
+- Revisit: after a year of operating profit well above stock pay.
+
+## 2026-12-23 — GDEV — Too hard (Duet, gap queue micro-cap)
+- GDEV: Too hard. Priced near its cash, but fails the micro-cap caution checks: 2022 Nasdaq trading halt, 2024 1-for-10 reverse split, bookings down 13-19%, founder control.
+- Revisit: if bookings stop falling for two quarters; cheap on cash, but the caution flags fail the micro-cap screen.
+
+## 2026-12-23 — FATN — Too hard (Duet, gap queue micro-cap)
+- FATN: Too hard. Reported profit runs well ahead of cash (multi-year deals booked up front, ~$19M contract receivables), and one reseller gives ~43% of revenue.
+- Revisit: when cash from operations tracks reported profit for a full year.
