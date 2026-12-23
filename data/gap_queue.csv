@@ -1403,7 +1403,7 @@ G-1401,YIBO,Planet Image International Ltd,tech_hardware,Networking and peripher
 G-1402,GNSS,Genasys Inc.,tech_hardware,Appliances and consumer electronics,Nasdaq,59,under $300M,61,yes,259019,,pass,insiders 11%,False,Duet,"done: Too hard (debt due within a year, thin equity)"
 G-1403,BSIN,BIG SKY INDUSTRIAL INC.,energy,Oil and gas producers,Nasdaq,59,under $300M,7,no,2684692,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1404,VAI,Valor Energy Inc,business_services,Auto services and rental,Nasdaq,59,under $300M,2,no,135091,,,losing money,False,Duet,claimed (HC small lane)
-G-1405,NRT,NORTH EUROPEAN OIL ROYALTY TRUST,energy,Oil and gas royalty trusts,NYSE,58,under $300M,10,yes,187675,,pass,insiders 3%,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1405,NRT,NORTH EUROPEAN OIL ROYALTY TRUST,energy,Oil and gas royalty trusts,NYSE,58,under $300M,10,yes,187675,,pass,insiders 3%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1406,BYRN,Byrna Technologies Inc.,tech_hardware,Electronic components,Nasdaq,58,under $300M,96,no,572755,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1407,NORD,Nordicus Partners Corp,pharma_biotech,Pharma and biotech,Nasdaq,58,under $300M,0,no,110931,yes,,,False,Duet tech large,done: Too hard
 G-1408,VENU,Venu Holding Corp,restaurants_leisure,"Leisure, gaming and fitness",NYSE,58,under $300M,19,no,922462,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
