@@ -2614,3 +2614,4 @@ by the screening code; move one here when a person has looked at it.
 | XGPU | insurance | 2026-12-23 | reverse splits | Reliance Global Group: Insurance agency roll-up losing money; 52-week high $25.88 vs $1.36 now; ~$2.5M market value. (Webull, Duet) | n/a |
 | DXF | banks | 2026-12-23 | unpredictable cash flow | Eason Technology: Losing money; price $0.24, ~$2M market value, below the $1 listing minimum. (Webull, Duet) | n/a |
 | XELB | real_estate | 2026-12-23 | unpredictable cash flow | Xcel Brands: Brand licensor losing money; price $0.29, below the $1 listing minimum; trading ~$22K a day. (Webull, Duet) | n/a |
+| MKZR | real_estate | 2026-12-23 | unpredictable cash flow | MacKenzie Realty Capital: REIT losing money; price $0.68 vs book $14.48 a share; ~$2M market value; trading ~$20K a day. (Webull, Duet) | n/a |
