@@ -1386,7 +1386,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1374 | VIOT | Viomi Technology Co., Ltd | tech_hardware | 64 | 249 | no | 59K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
 | G-1375 | HFBL | Home Federal Bancorp, Inc. of Louisiana | banks | 63 | 25 | yes | 56K |  | pass | insiders 31% | Duet | done: Watch, buy $12.03 (Duet HC large lane) |
 | G-1376 | QUCY | Quantum Cyber N.V. | pharma_biotech | 63 | 1 | no | 963K | yes |  |  | Duet tech large | done: Too hard |
-| G-1377 | JFIN | Jiayin Group Inc. | banks | 63 | 442 | no | 52K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1377 | JFIN | Jiayin Group Inc. | banks | 63 | 442 | no | 52K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1378 | BCIC | BCP Investment Corp | asset_managers_brokers | 63 | 64 | no | 575K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-1379 | MAIA | MAIA Biotechnology, Inc. | pharma_biotech | 63 | 0 | no | 385K | yes |  |  | Duet tech large | done: Too hard |
 | G-1380 | CGTX | COGNITION THERAPEUTICS INC | pharma_biotech | 63 |  | no | 642K | yes |  |  | Duet tech large | done: Too hard |

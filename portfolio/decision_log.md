@@ -2389,3 +2389,6 @@ Commercial mortgage REIT with large loan losses (last 12 months about -$17 a sha
 
 ## 2026-12-23 — RDZN (Roadzen): Too hard (Duet, gap queue financial micro-caps)
 Insurance technology firm losing money with negative book value; price $0.73, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — JFIN (Jiayin Group): Too hard (Duet, gap queue financial micro-caps)
+Chinese online lender; was profitable but lost money in the last 12 months; price $1.19, down from $7.24; trading ~$52K a day. Source: Webull snapshot and statements, Dec 23.
