@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "FLYW"
+name: "Flywire Corporation"
+industry: "payments"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # cross-border payments for universities, hospitals and travel firms; student-visa policy swings; seasonal (tuition months)
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull FY2022-FY2025 income, FY2023-FY2025 cash flow, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; Webull price (data.sec.gov blocked from Duet)"
+notes: "Deep dive 2026-12-23 (Duet, mid/small tech lane). Revenue $289M (2022), 403M, 492M, 623M (2025); TTM ~$764M (quarters $158M, $188M, $168M, $250M; Q3 is tuition season). GAAP operating profit -$30M, -$22M, -$7M, $11M; TTM ~$60M after heavy stock pay. Cash from operations $81M, $99M, $100M; capex ~$6-10M. Cash $410M, no debt; ~$356M of payables are largely client funds in transit [Inference], so most of the cash is treated as needed. Diluted shares ~129.7M; buybacks $35M (2024), $69M (2025)."
+
+market:
+  price: 21.97             # Webull 2026-12-23
+  price_date: "2026-12-23"
+  price_source: "Webull"
+  diluted_shares_m: 129.7   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 407.2
+  short_term_investments: 3.0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 403, net_income: -8.6, dividends: 0, buybacks_net: 0, d_and_a: 16, capex: 6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 492, net_income: 2.9, dividends: 0, buybacks_net: 35, d_and_a: 17, capex: 6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 623, net_income: 13.5, dividends: 0, buybacks_net: 69, d_and_a: 26, capex: 10, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 62  # UNLEVERED. TTM GAAP operating profit ~$60M plus ~$18M of acquired amortization [Guess] = ~$78M x (1 - 21% tax) = ~$62M; stock pay kept as a cost [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15               # [Inference]
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.4
+  holding_years: 5
+  exit_ev_oe: 18                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 

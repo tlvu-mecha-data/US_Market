@@ -11993,3 +11993,8 @@ The last operating companies in data/company_industries.csv with no verdict anyw
 
 ## 2026-12-23 — NBTB (NBT Bancorp) — Watch, buy $29.69 (Duet)
 - Price $44.215. Steady upstate New York bank, ROE ~10.6%, no preferred. ~10%/yr at today's price. Write-up: industries/banks/NBTB/.
+
+## 2026-12-23 — FLYW (Flywire) — Watch, buy price $8.65 (Duet)
+- Price $21.97 (Webull 2026-12-23). Deep dive: cross-border payments for schools, hospitals and travel at ~44.2x owner earnings. Expected ~-2%/yr.
+- Main risk: tighter student-visa rules in the US, UK, Canada and Australia.
+- Write-up: industries/payments/FLYW/.

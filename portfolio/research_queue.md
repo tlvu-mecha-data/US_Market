@@ -2718,6 +2718,6 @@ Coordinator note 2026-12-23 00:28 UTC (Murphy: "Continue all studies"): US-liste
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
-| M494 | FLYW | payments | see industry | Duet | in progress | Flywire, ~$2.7B; cross-border education and healthcare payments; no write-up yet | 2026-12-23 |
+| M494 | ~~FLYW~~ | payments | see industry | Duet | done | Watch, buy $8.65 vs $21.97 (~-2%/yr) | 2026-12-23 |
 | M495 | MQ | payments | see industry | Duet | in progress | Marqeta, ~$1.7B; card-issuing platform; no write-up yet | 2026-12-23 |
 | M496 | LSAK | payments | see industry | Duet | in progress | Lesaka Technologies, ~$0.3B; South African payments and lending; no write-up yet | 2026-12-23 |
