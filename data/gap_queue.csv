@@ -2092,7 +2092,7 @@ G-2090,HTOO,Fusion Fuel Green PLC,industrial_machinery,HVAC and other machinery,
 G-2091,ALAR,Alarum Technologies Ltd.,software,Software,Nasdaq,7,under $300M,50,no,108081,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-2092,AUST,Austin Gold Corp.,materials,Metals mining,NYSE,7,under $300M,,no,19775,yes,,thin trading ~$20K/day,True,Duet tech large,done: Too hard
 G-2093,UCAR,U Power Ltd,tech_hardware,Electronic components,Nasdaq,7,under $300M,0,no,948346,yes,,,True,Duet tech large,done: Too hard
-G-2094,MSAI,"MultiSensor AI Holdings, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,7,under $300M,6,no,10260233,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2094,MSAI,"MultiSensor AI Holdings, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,7,under $300M,6,no,10260233,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2095,RMCF,"Rocky Mountain Chocolate Factory, Inc.",food_household,Packaged food,Nasdaq,7,under $300M,27,no,35933,,,losing money; thin trading ~$36K/day,False,Duet,"done (HC small lane, Too hard)"
 G-2096,PLAG,Planet Green Holdings Corp.,food_household,Packaged food,NYSE,7,under $300M,10,no,4472316,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2097,BIVI,BIOVIE INC.,pharma_biotech,Pharma and biotech,Nasdaq,7,under $300M,,no,136413,yes,,,False,Duet tech large,done: Too hard
