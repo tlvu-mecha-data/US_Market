@@ -114,7 +114,7 @@ G-0112,MRP,"Millrose Properties, Inc.",real_estate,Real estate services and deve
 G-0113,TFSL,TFS Financial CORP,banks,Banks,Nasdaq,"3,890",over $1B,352,yes,,,,,False,Duet (mid/small financials lane),done
 G-0114,MANU,Manchester United plc,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"3,890",over $1B,907,no,,,,,True,Duet,done 2026-12-23: Too hard
 G-0115,BMA,Macro Bank Inc.,banks,Banks,NYSE,"3,858",over $1B,"4,115",yes,,,,,True,Duet (mid/small financials lane),done
-G-0116,CVSA,Covista Inc.,business_services,Education,NYSE,"3,841",over $1B,"1,985",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0116,CVSA,Covista Inc.,business_services,Education,NYSE,"3,841",over $1B,"1,985",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0117,XERS,"Xeris Biopharma Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,814",over $1B,369,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0118,GRAL,"GRAIL, Inc.",life_science_tools,Diagnostics labs,Nasdaq,"3,813",over $1B,167,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0119,IRON,"Disc Medicine, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,774",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"

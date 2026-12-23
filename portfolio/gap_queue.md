@@ -125,7 +125,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0113 | ~~TFSL~~ | TFS Financial CORP | banks | 3,890 | 352 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0114 | MANU | Manchester United plc | restaurants_leisure | 3,890 | 907 | no |  |  |  |  | Duet | done 2026-12-23: Too hard |
 | G-0115 | ~~BMA~~ | Macro Bank Inc. | banks | 3,858 | 4,115 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
-| G-0116 | CVSA | Covista Inc. | business_services | 3,841 | 1,985 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0116 | CVSA | Covista Inc. | business_services | 3,841 | 1,985 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0117 | XERS | Xeris Biopharma Holdings, Inc. | pharma_biotech | 3,814 | 369 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0118 | GRAL | GRAIL, Inc. | life_science_tools | 3,813 | 167 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0119 | IRON | Disc Medicine, Inc. | pharma_biotech | 3,774 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |

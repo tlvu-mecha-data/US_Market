@@ -1,0 +1,102 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: FY2026 operating income ~$390M before one-offs x 0.77 tax + D&A ~$55M - capex ~$78M [Inference].
+ticker: CVSA
+name: Covista Inc. (formerly Adtalem Global Education)
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements FY2022-FY2026 (years end Jun 30), cash flow FY2025-26, balance sheet 30 Sep 2026, company profile, Dec 23 snapshot. Filings not read.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Healthcare educator: Chamberlain University (nursing), Walden University (online), Ross and American
+  University of the Caribbean medical schools, Ross vet school [Fact: Webull profile]. Revenue $1.38B (FY2022) -> $1.95B (FY2026); operating income $77M -> $379M; net income from continuing operations $268M (FY2026), EPS $7.49.
+  Buybacks: diluted shares 48.4M -> 35.7M; $238M in FY2026. Debt $500M, cash $222M. Cash from operations $470M, capex $78M (FY2026). For-profit education faces US Education Department rules and student-loan policy [Inference].'
+market:
+  price: 117.91
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 34.0
+balance_sheet:
+  period: Q1 FY2027 (30 Sep 2026)
+  short_term_debt: 5
+  long_term_debt: 495
+  lease_liabilities: 0
+  cash: 222
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2022
+  revenue: 1382
+  net_income: -36
+  dividends: 0
+  buybacks_net: null
+  equity_end: null
+  d_and_a: 97
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2023
+  revenue: 1451
+  net_income: 102
+  dividends: 0
+  buybacks_net: null
+  equity_end: null
+  d_and_a: 61
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: 1585
+  net_income: 138
+  dividends: 0
+  buybacks_net: null
+  equity_end: null
+  d_and_a: 36
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 1788
+  net_income: 233
+  dividends: 0
+  buybacks_net: 202
+  equity_end: null
+  d_and_a: 52
+  capex: 50
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2026
+  revenue: 1954
+  net_income: 268
+  dividends: 0
+  buybacks_net: 238
+  equity_end: 1422
+  d_and_a: 55
+  capex: 78
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 275
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.23
+  growth_1_5: 0.06
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
