@@ -3455,3 +3455,6 @@ Hong Kong broker losing money; only ~1.5M of 10.7M shares trade; 5.6x book. Sour
 
 ## 2026-12-23 — CNCK (Coincheck Group): Too hard (Duet, gap queue financial micro-caps)
 Japanese crypto exchange losing money; only ~9M of 192M shares trade; trading ~$29K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — JRVR (James River Group): Too hard (Duet, gap queue financial micro-caps)
+Specialty insurer with reserve charges; loss in the last 12 months (about -$3.93 a share); price $2.73 vs book $9.19. Source: Webull snapshot and statements, Dec 23.

@@ -1113,7 +1113,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1101 | KLC | KinderCare Learning Companies, Inc. | business_services | 129 | 2,724 | no | 913K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1102 | SLBT | SL Science Holding Ltd | pharma_biotech | 129 |  | yes | 68K | yes | fail | insiders 60% | Duet tech large | done: Too hard |
 | G-1103 | USDE | StableCoinX Inc. | banks | 129 |  | no | 3,714K | yes |  |  | Duet tech large | done: Too hard |
-| G-1104 | JRVR | James River Group Holdings, Inc. | insurance | 129 | 634 | no | 823K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1104 | JRVR | James River Group Holdings, Inc. | insurance | 129 | 634 | no | 823K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1105 | BRLT | Brilliant Earth Group, Inc. | industrial_machinery | 129 | 452 | no | 86K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1106 | ZNTL | Zentalis Pharmaceuticals, Inc. | pharma_biotech | 128 | 23 | no | 1,723K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1107 | TII | Titan Mining Corp | materials | 128 | 93 | no | 758K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
