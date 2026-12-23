@@ -4,10 +4,10 @@
 |---|---|
 | Industry | media_entertainment (self-serve streaming-TV advertising for small and mid-sized businesses) |
 | Exchange | NYSE [Reference] |
-| Updated | 2026-12-22 |
-| Status | **Watch (close to buy)** |
-| Intrinsic value (USD/share) | $10.07 |
-| Buy price (USD/share) | **$5.96** (price $6.28 on 2026-12-22) |
+| Updated | 2026-12-23 (second look) |
+| Status | **Too hard** (business reset after Q3 2026; was Watch, buy $5.96) |
+| Intrinsic value (USD/share) | about $5.24 (what-if, at lower owner earnings; was $10.07) |
+| Buy price (USD/share) | none (Too hard); what-if buy $3.14 vs price $6.03 on 2026-12-23 |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~10% on ~$356M equity, most of it cash from the 2025 listing [Inference from Webull] |
 | $ earned per $1 retained | Too early: listed in 2025 and profitable only since 2025; losses before that |
@@ -54,3 +54,11 @@ Plain-English doc (Claude Doc "MNTN (MNTN) research"): https://claude.ai/artifac
 ## Annual-report check (2026-12-22)
 
 Checked against the FY2025 annual results (Feb 10, 2026; same figures as the 10-K): revenue $290.1M, GAAP operating profit $24.0M after $31.7M stock pay (Q4 alone $20.5M), net loss $6.4M from a $23M one-off charge around the listing, operating cash flow $56.5M, capitalised software $12.5M; cash $210.2M, convertible debt fully gone; weighted shares 50.9M for the year because the listing came mid-year, 80.1M diluted at Q3 2026 (used). Owner earnings use TTM operating profit ~$46M x 0.75. Buy price $5.96 held.
+
+## Second look (Dec 23, 2026, Duet HC large lane)
+**Verdict changed to Too hard.** The Dec 22 numbers did not reflect the Q3 2026 reset in the company's Nov 4, 2026 release [Fact, 8-K ex. 99.1]:
+- Q3 revenue $80.3M (+15%) missed the company's own $86-89M guide; GAAP operating profit $8.7M; stock pay $6.3M; cash $252.3M, no debt; no buybacks in 2026.
+- Full-year 2026 guide cut to revenue $311-314M (from $347-357M) and adjusted EBITDA $66-68M (from $96-101M). Q4 guide: revenue $75-78M (below Q4 2025's $87.1M) and adjusted EBITDA $8-10M (vs $28.1M).
+- CEO Mark Douglas replaced by board member Tony Weisman on Nov 4; about 40% of experienced sellers left after a pay-plan change (since reversed); the chief revenue officer also left; management expects disruption into 2027 [Reference: finviz coverage].
+- Owner earnings were set at $35M from a TTM that included the strong Q4 2025 ($20.5M operating profit). On 2026 as guided (operating profit about $27M) owner earnings are about $14M, and the Q4 run-rate is lower still. What-if value about $5.24, what-if buy $3.14.
+Revisit after the Q4 2026 report and the 2027 plan.

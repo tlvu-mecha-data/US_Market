@@ -4247,3 +4247,8 @@ Two Duet runs wrote up these five micro-cap financials the same day with differe
 - Review when: Several years of steady profit and no new red flags.
 ## 2026-12-23 — YB second look (HC small lane): buy $17.21 (was $29.96), stress case owner earnings $80M, no growth; price $12.04 still below. Growth slowing, 'system services' fees at regulatory risk.
 ## 2026-12-23 — WDH second look (HC small lane): buy $1.24 holds; marketing costs up 172%, technical service fees at regulatory risk; no NYSE notice found, ADS at $1.005.
+
+## 2026-12-23 — Second looks on three names within 5% of buy (Duet HC large lane)
+- MNTN (MNTN, Inc.): **Watch → Too hard.** Q3 2026 missed its own guide, 2026 revenue guide cut 11% (adjusted EBITDA guide cut about a third), Q4 revenue guided below last year, CEO replaced Nov 4, about 40% of experienced sellers left; disruption expected into 2027. Owner earnings on 2026 as guided about $14M (was $35M); what-if value about $5.24, what-if buy $3.14 vs price $6.03.
+- STRA (Strategic Education): buy **$48.69 holds** (price $50.67). Last-four-quarter free cash flow less stock pay about $141M supports the $135M owner earnings; no news since the Nov 5 Q3 report.
+- PKBK (Parke Bancorp): buy **cut to $25.90** (from $26.68), price $27.83. Two BSA/AML consent orders (FDIC and NJ regulator) in force since Q4 2020 per the FY2025 10-K; construction plus CRE about 43% of loans; cannabis deposits $61.9M. Risk raised to high, margin of safety 40%.

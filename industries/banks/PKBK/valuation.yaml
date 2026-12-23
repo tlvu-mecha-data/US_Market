@@ -6,7 +6,7 @@ industry: banks
 type: financial
 status: watch
 too_hard_reason: ''
-risk: medium
+risk: high
 tailwind: neutral
 updated: '2026-12-23'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
@@ -91,4 +91,4 @@ financial:
   exit_pb: 1.2
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.25
+  margin_of_safety: 0.40   # SECOND LOOK Dec 23: two BSA/AML consent orders (FDIC and NJDOBI) in force since Q4 2020 (FY2025 10-K); cannabis deposits; construction + CRE ~43% of loans. Was 0.25.

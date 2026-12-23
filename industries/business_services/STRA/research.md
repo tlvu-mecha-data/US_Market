@@ -83,3 +83,10 @@
 - Webull statements and snapshot (2026-12-21).
 - Q3 2026 results, 8-K ex. 99.1: https://www.sec.gov/Archives/edgar/data/0001013934/000101393426000022/stra-20261105xexhibit991.htm
 - Data breach notice (Delaware AG, June 2026): https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/06/SEI-Delaware-Attachment.pdf
+
+## Second look (Dec 23, 2026, Duet HC large lane)
+**Buy price $48.69 holds; price $50.67 (Webull close Dec 23), about 4% above.**
+- No company news since the Q3 2026 report (Nov 5, 2026) found in a search on Dec 23.
+- [Fact, Webull] Cash flow for the last four quarters (Q4 2025-Q3 2026): operating cash flow $212.7M, capex $49.0M, free cash flow $163.7M; less about $23M of stock pay gives about $141M, above the $135M owner earnings used. Dividends $54.2M and buybacks $145.8M over the same quarters.
+- The Q3 net loss came from the $134.1M non-cash Torrens write-down, already in the model. Risks unchanged: US enrollment down about 1%, Australian student-visa limits, federal aid rules.
+

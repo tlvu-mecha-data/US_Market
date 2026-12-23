@@ -5,12 +5,12 @@ ticker: "MNTN"
 name: "MNTN, Inc."
 industry: "media_entertainment"
 type: operating
-status: watch
-too_hard_reason: ""
+status: too_hard
+too_hard_reason: "unpredictable cash flow: Q3 2026 miss, 2026 revenue guide cut 11%, Q4 revenue falling, CEO replaced, ~40% of experienced sellers left; disruption expected into 2027"
 risk: high                 # self-serve software that lets small and mid-sized businesses buy TV ads on streaming services and
                            # measure sales from them [Reference]; listed in 2025; competes with Amazon, The Trade Desk and others
 tailwind: tailwind
-updated: "2026-12-22"
+updated: "2026-12-23"
 source: "Webull annual statements FY2023-FY2025, quarters Q4 2025-Q3 2026 (income and cash flow) and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Revenue $176M (2023) -> $226M (2024) -> $290M (2025); 2026 quarters $74-83M vs a 2025 quarterly average of ~$73M, so growth has slowed to roughly 9%. GAAP operating profit TTM ~$46M (~14%) with stock pay kept as a cost; 2025 net loss came from a ~$44M non-operating charge around the listing. $252M cash, no debt. Q4 2025 net income lifted by a tax benefit. Stock down from a 52-week high of $13.66."
 
@@ -37,20 +37,20 @@ history:
   - {year: 2025, revenue: 290.1, net_income: -6.4, dividends: 0, buybacks_net: 0, d_and_a: 2.6, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 35  # UNLEVERED. TTM operating profit ~$46M (stock pay kept as a cost); capitalized software (~$9M)
+  normalized_owner_earnings: 14   # SECOND LOOK Dec 23 [Inference]: 2026 GAAP operating profit ~$27M (Q1-Q3 $25.4M + Q4 ~$1-2M implied by the $8-10M adj. EBITDA guide), x 0.75 tax, less ~$6M capitalized software; Q4 run-rate far lower. Was 35.  # UNLEVERED. TTM operating profit ~$46M (stock pay kept as a cost); capitalized software (~$9M)
                                  # about equal to D&A (~$12M) = ~$46M x 0.75 ≈ $35M [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.25
-  growth_1_5: 0.07               # [Inference] TV ad money keeps moving to streaming; growth slowed to ~9% in 2026
+  growth_1_5: 0.03               # [Inference] TV ad money keeps moving to streaming; growth slowed to ~9% in 2026
   growth_6_10: 0.04
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
   payout_ratio: 0.3
   holding_years: 5
-  exit_ev_oe: 11                 # [Guess]
+  exit_ev_oe: 10                 # [Guess]
   target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:
