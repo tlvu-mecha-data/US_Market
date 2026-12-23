@@ -2487,7 +2487,7 @@ G-2485,AUUD,AUDDIA INC.,it_services,IT services and systems,Nasdaq,0,under $300M
 G-2486,CODX,"Co-Diagnostics, Inc.",medical_devices,Medical devices and supplies,Nasdaq,0,under $300M,2,no,3497009,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2487,RETO,"ReTo Eco-Solutions, Inc.",materials,"Glass, cement and stone",Nasdaq,0,under $300M,0,no,10233514,yes,,,True,Duet tech large,done: Too hard
 G-2488,IMCC,IM Cannabis Corp.,pharma_biotech,Pharma and biotech,Nasdaq,0,under $300M,26,no,5221073,,,losing money,True,Duet,"done (HC small lane, Too hard)"
-G-2489,HCAI,"Huachen AI Parking Management Technology Holding Co., Ltd",industrial_machinery,Other manufacturing,Nasdaq,0,under $300M,679,yes,3506880,,pass,insiders 1%; data gaps: no balance sheet (empty twice),True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2489,HCAI,"Huachen AI Parking Management Technology Holding Co., Ltd",industrial_machinery,Other manufacturing,Nasdaq,0,under $300M,679,yes,3506880,,pass,insiders 1%; data gaps: no balance sheet (empty twice),True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2490,FBLG,"FibroBiologics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,0,under $300M,,no,807856,yes,,,False,Duet tech large,done: Too hard
 G-2491,NIVF,NewGen Global Ltd,healthcare_services,Home health and other health services,Nasdaq,0,under $300M,5,yes,1949041,,pass (dilution not checked),insiders 0%; data gaps: share counts look wrong in source,True,Duet,claimed (HC large lane)
 G-2492,BOXL,Boxlight Corp,business_services,Education,Nasdaq,0,under $300M,105,no,1647504,,,losing money,False,Duet tech large,done: Too hard
