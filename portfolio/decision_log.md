@@ -12006,3 +12006,7 @@ The last operating companies in data/company_industries.csv with no verdict anyw
 - Why: Healthcare REIT priced above value
 - Method: EV / owner earnings, REIT version
 - Review on: next annual results (early 2027).
+
+## 2026-12-23 — SUNB — Watch at $20.16 vs $81.10 (about -2%/yr)
+- Biggest risk: construction cycle with $8.8B debt
+- Write-up: see the company folder (Duet tech lane).
