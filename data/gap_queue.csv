@@ -2336,7 +2336,7 @@ G-2334,RMSG,Real Messenger Corp,internet_platforms,Internet platforms and data p
 G-2335,INAB,"IN8BIO, INC.",pharma_biotech,Pharma and biotech,Nasdaq,2,under $300M,,no,69013,yes,,,False,Duet,open
 G-2336,MRM,Medirom Healthcare Technologies Inc.,business_services,Personal services,Nasdaq,2,under $300M,8,no,1239503,,,losing money,True,Duet,open
 G-2337,IMNN,"Imunon, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,2,under $300M,0,no,183455,yes,,,False,Duet,open
-G-2338,ELPW,Elong Power Holding Ltd.,tech_hardware,Electronic components,Nasdaq,2,under $300M,50,yes,5253323,,fail (dilution not checked),cash ~0 months of losses; insiders 0%; data gaps: balance sheet stale (2024-09-30); share counts look odd in s,True,Duet,claimed (mid/small tech lane)
+G-2338,ELPW,Elong Power Holding Ltd.,tech_hardware,Electronic components,Nasdaq,2,under $300M,50,yes,5253323,,fail (dilution not checked),cash ~0 months of losses; insiders 0%; data gaps: balance sheet stale (2024-09-30); share counts look odd in s,True,Duet,done: Too hard (fails the micro-cap screen: cash ~0 months of losses; data gaps: balance sheet stale (2024-09-30); share counts look odd in s)
 G-2339,DAIC,"CID Holdco, Inc.",it_services,IT services and systems,Nasdaq,2,under $300M,11,no,694139,,,losing money,False,Duet,open
 G-2340,GRI,"GRI Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,2,under $300M,0,no,24044,yes,,thin trading ~$24K/day,False,Duet,open
 G-2341,FRSX,Foresight Autonomous Holdings Ltd.,software,Software,Nasdaq,2,under $300M,0,no,1641299,yes,,,True,Duet,open
