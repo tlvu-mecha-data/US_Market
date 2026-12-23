@@ -2704,3 +2704,4 @@ by the screening code; move one here when a person has looked at it.
 | PRHI | insurance | 2026-12-23 | unpredictable cash flow | Presurance Holdings: Small insurer losing money (last 12 months about -$8.45 a share); price $4.16 vs book $6.45. (Webull, Duet) | n/a |
 | ICMB | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Investcorp Credit Management BDC: Business-development lender with loan losses (last 12 months about -$1.65 a share); price $0.96 vs book $3.02; 50% dividend yield signals a cut. (Webull, Duet) | n/a |
 | DRK | banks | 2026-12-23 | unpredictable cash flow | DarkHorse Technologies: Losing money (last 12 months about -$7.56 a share); price $1.31. (Webull, Duet) | n/a |
+| LHAI | real_estate | 2026-12-23 | unpredictable cash flow | Linkhome Holdings: Recent listing, losing money; price $0.65, down from $14.15; trading ~$33K a day. (Webull, Duet) | n/a |

@@ -2009,3 +2009,6 @@ Business-development lender with loan losses (last 12 months about -$1.65 a shar
 
 ## 2026-12-23 — DRK (DarkHorse Technologies): Too hard (Duet, gap queue financial micro-caps)
 Losing money (last 12 months about -$7.56 a share); price $1.31. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — LHAI (Linkhome Holdings): Too hard (Duet, gap queue financial micro-caps)
+Recent listing, losing money; price $0.65, down from $14.15; trading ~$33K a day. Source: Webull snapshot and statements, Dec 23.
