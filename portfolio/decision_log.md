@@ -3852,3 +3852,7 @@ Bitcoin miner losing money (last 12 months about -$1.23 a share); price $4.57, d
 ## 2026-12-23 — FLYX — Too hard (Duet, gap queue micro-cap)
 - FLYX: Too hard. Losing money, negative equity.
 - Revisit: after a year of operating profit and positive equity.
+
+## 2026-12-23 — SRFM — Too hard (Duet, gap queue micro-cap)
+- SRFM: Too hard. Losing money, NYSE notice, reverse split approved.
+- Revisit: after a year of operating profit.
