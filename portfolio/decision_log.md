@@ -1034,12 +1034,12 @@ Water filters for hospitals and commercial buildings. Losses every year 2020-202
 - Decision: Too hard (related parties). $1.4250 on 2026-12-23 (Webull).
 - Why: Almost no business left, a RMB603M derivatives loss, and the company agreed to pay about RMB790M of the CEO personal tax bill.
 - Review when: Not expected.
-- PAYP: Watch, buy $4.52 vs $14.76 (P/B ~3.6, ROE ~16%)
-- TXG: Too hard (losing money)
-- HQY: Watch, buy $49.16 vs $100.86 (~25x owner earnings, rate-sensitive)
-- ADT: Too hard ($10 cash deal by Thrive Holdings pending)
-- TXNM: Too hard (Blackstone Infrastructure cash deal pending)
-- INGM: Too hard (1.7% margin, ~$2.9B net debt, Platinum control; 20%-a-year price ~$3.66)
-- WEX: Watch, buy $121.59 vs $177.04 (~10%/yr; equity view)
-- RELY: Watch, buy $15.21 vs $26.47 (~34x owner earnings)
-- ANDG: Too hard (GAAP losses, negative book after listing)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) PAYP: Watch, buy $4.52 vs $14.76 (P/B ~3.6, ROE ~16%)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) TXG: Too hard (losing money)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) HQY: Watch, buy $49.16 vs $100.86 (~25x owner earnings, rate-sensitive)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) ADT: Too hard ($10 cash deal by Thrive Holdings pending)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) TXNM: Too hard (Blackstone Infrastructure cash deal pending)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) INGM: Too hard (1.7% margin, ~$2.9B net debt, Platinum control; 20%-a-year price ~$3.66)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) WEX: Watch, buy $121.59 vs $177.04 (~10%/yr; equity view)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) RELY: Watch, buy $15.21 vs $26.47 (~34x owner earnings)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) ANDG: Too hard (GAAP losses, negative book after listing)
