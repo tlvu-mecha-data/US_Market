@@ -2492,7 +2492,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2480 | RIME | Algorhythm Holdings, Inc. | it_services | 0 | 11 | no | 604K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-2481 | SXTP | 60 DEGREES PHARMACEUTICALS, INC. | pharma_biotech | 0 | 4 | no | 1,406K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2482 | SPRC | SciSparc Ltd. | pharma_biotech | 0 | 26 | no | 1,291K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-2483 | TRUG | TruGolf Holdings, Inc. | industrial_machinery | 0 | 323 | no | 6,740K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2483 | TRUG | TruGolf Holdings, Inc. | industrial_machinery | 0 | 323 | no | 6,740K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-2484 | GMEX | GMEX Robotics Corp | industrial_machinery | 0 | 197 | no | 1,547K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-2485 | AUUD | AUDDIA INC. | it_services | 0 | 0 | no | 3,236K | yes |  |  | Duet tech large | done: Too hard |
 | G-2486 | CODX | Co-Diagnostics, Inc. | medical_devices | 0 | 2 | no | 3,497K |  |  | losing money | Duet | done (HC small lane, Too hard) |
