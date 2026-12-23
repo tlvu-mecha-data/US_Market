@@ -286,3 +286,6 @@ Operating losses every year 2020-2025 ($3-10M). Q3 2026 profit of $78M is a one-
 - Write-up: industries/tech_hardware/BOSC/.
 ## 2026-12-23 — BLLN, CDNA, ARQT — Too hard (Duet gap queue)
 - Profit too new or from one-offs.
+
+## 2026-12-23 — NAGE (Niagen Bioscience, formerly ChromaDex): Too hard (Duet, gap queue micro-caps)
+NR (nicotinamide riboside) supplements and ingredients. Losses 2020-2023, profit only 2024-25 ($8.6M, $17.4M); quarterly sales fell from $33.8M (Q4 2025) to $27.2M (Q3 2026) and Q3 2026 was a loss; Q1 2026 profit included ~$4.8M of one-time items. Shares grew from 61M (2020) to ~79-85M. Cash $69.4M (~$0.88 a share) vs $1.86 (Dec 23), no debt.
