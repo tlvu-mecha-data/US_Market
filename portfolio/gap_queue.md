@@ -1195,7 +1195,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1181 | BOTJ | BANK OF THE JAMES FINANCIAL GROUP INC | banks | 104 | 53 | yes | 347K |  | pass | insiders 16% | Duet | open |
 | G-1182 | MENS | Jyong Biotech Ltd. | pharma_biotech | 104 |  | no | 69K | yes |  |  | Duet | open |
 | G-1183 | WYY | WIDEPOINT CORP | it_services | 104 | 166 | no | 1,173K |  |  | losing money | Duet | open |
-| G-1184 | DUOT | DUOS TECHNOLOGIES GROUP, INC. | software | 104 | 30 | yes | 4,230K |  | fail | dilution 35%/yr; insiders 16% | Duet | claimed (mid/small tech lane) |
+| G-1184 | DUOT | DUOS TECHNOLOGIES GROUP, INC. | software | 104 | 30 | yes | 4,230K |  | fail | dilution 35%/yr; insiders 16% | Duet | done: Too hard (fails the micro-cap screen: dilution 35%/yr) |
 | G-1185 | AKA | A.K.A. BRANDS HOLDING CORP. | retail | 104 | 620 | no | 81K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1186 | AIRO | AIRO Group Holdings, Inc. | aerospace_defense | 103 | 118 | no | 1,316K |  |  | losing money | Duet | open |
 | G-1187 | DERM | Journey Medical Corp | pharma_biotech | 102 | 70 | no | 1,212K |  |  | losing money | Duet | open |
