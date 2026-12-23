@@ -540,3 +540,4 @@ Texas cold-pressed juice maker; IPO January 2026 at $7.50 ($20M raised). Only th
 - BNED: Too hard (one profitable year, shares 0.5M to 34.6M)
 - QVCG: Too hard (debt, restructuring, broken per-share data)
 - PSNY: Too hard (losses, negative book, Geely funding)
+- ZKH: Too hard (operating loss TTM)

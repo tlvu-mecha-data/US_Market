@@ -668,7 +668,7 @@ G-0666,MTLS,MATERIALISE NV,software,Software,Nasdaq,373,$300M-$1B,321,yes,404737
 G-0667,LAW,"CS Disco, Inc.",software,Software,NYSE,370,$300M-$1B,172,no,2407022,,,,False,Duet tech large,done: Too hard
 G-0668,STLN,"Starling Oncology, Inc.",healthcare_services,Physician and outpatient services,Nasdaq,370,$300M-$1B,620,no,10831850,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0669,CCAP,"Crescent Capital BDC, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,367,$300M-$1B,152,no,2438505,,,,False,Duet,open
-G-0670,ZKH,ZKH Group Ltd,retail,Home improvement retail,NYSE,365,$300M-$1B,"1,477",yes,462905,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0670,ZKH,ZKH Group Ltd,retail,Home improvement retail,NYSE,365,$300M-$1B,"1,477",yes,462905,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0671,RBB,RBB Bancorp,banks,Banks,Nasdaq,362,$300M-$1B,136,yes,2162346,,,,False,Duet,open
 G-0672,JXG,JX Luxventure Group Inc.,business_services,Industrial and other distribution,Nasdaq,360,$300M-$1B,161,no,99204,,,,True,Duet,open
 G-0673,WDH,Waterdrop Inc.,insurance,Insurance brokers,NYSE,359,$300M-$1B,813,yes,247437,,,,True,Duet,open
