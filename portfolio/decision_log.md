@@ -1991,3 +1991,6 @@ Losing money with negative book value; price $0.55; trading ~$38K a day. Source:
 
 ## 2026-12-23 — DOMH (Dominari Holdings): Too hard (Duet, gap queue financial micro-caps)
 Broker-dealer losing money (last 12 months about -$11.70 a share); price $0.77, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — NYC (American Strategic Investment): Too hard (Duet, gap queue financial micro-caps)
+Manhattan office REIT losing money; price $4.87 vs book $14.21; trading ~$48K a day; heavy mortgage debt. Source: Webull snapshot and statements, Dec 23.
