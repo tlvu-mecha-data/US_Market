@@ -1521,7 +1521,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1509 | SAIH | SAIHEAT Ltd | banks | 44 | 1 | no | 138K | yes |  |  | Duet tech large | done: Too hard |
 | G-1510 | AIOK | AI OKTO Corp. | transportation | 44 |  |  | 848K | yes |  |  | Duet tech large | done: Too hard |
 | G-1511 | RNTX | Rein Therapeutics, Inc. | pharma_biotech | 44 | 0 | no | 176K | yes |  |  | Duet tech large | done: Too hard |
-| G-1512 | MATH | Metalpha Technology Holding Ltd | banks | 44 | 44 | yes | 156K |  | fail | dilution 17%/yr; insiders 25%; data gaps: balance sheet stale (2020-03-31) | Duet | claimed (HC large lane) |
+| G-1512 | MATH | Metalpha Technology Holding Ltd | banks | 44 | 44 | yes | 156K |  | fail | dilution 17%/yr; insiders 25%; data gaps: balance sheet stale (2020-03-31) | Duet | done: Too hard, data can't be checked (Duet HC large lane) |
 | G-1513 | GRDX | GridAI Power Corp. | utilities | 44 | 0 | no | 324K | yes |  |  | Duet tech large | done: Too hard |
 | G-1514 | BRIA | BrilliA Inc | apparel_luxury | 43 | 49 | no | 11K |  |  | losing money; thin trading ~$11K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1515 | MIST | Milestone Pharmaceuticals Inc. | pharma_biotech | 43 | 5 | no | 593K |  |  | losing money | Duet | done (HC small lane, Too hard) |

@@ -2081,3 +2081,6 @@ Bitcoin miner losing money; price $0.56. Source: Webull snapshot and statements,
 ## 2026-12-23 — BOSC — Watch, buy $3.53 held (Duet tech large, second look)
 - Record $35M backlog (about $11M for Q4 2026, $24M for 2027), mostly defense; 91% of revenue from Israel; up to $4M at-the-market share program, shares about 12% higher in a year.
 - Owner earnings unchanged at about $2.6M, so buy price stays $3.53 vs about $3.91.
+
+## 2026-12-23 — MATH (Metalpha Technology): Too hard (Duet, gap queue financial micro-caps)
+Crypto financial-services firm (Hong Kong); balance sheet data stale (2020); share count up about 17% a year; price $0.89, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
