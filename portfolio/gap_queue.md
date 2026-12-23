@@ -1494,7 +1494,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1482 | MREO | Mereo BioPharma Group plc | pharma_biotech | 48 | 1 | no | 185K | yes |  |  | Duet tech large | done: Too hard |
 | G-1483 | SPAI | Safe Pro Group Inc. | software | 47 | 5 | no | 303K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1484 | WETO | Wetour Robotics Ltd | transportation | 47 | 136 | no | 15,381K |  |  | losing money | Duet | done: Too hard (share consolidation and heavy issuance, exiting its old business) |
-| G-1485 | UP | Wheels Up Experience Inc. | transportation | 47 | 701 | no | 253K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1485 | UP | Wheels Up Experience Inc. | transportation | 47 | 701 | no | 253K |  |  | losing money | Duet | done: Too hard (losing money, negative equity, repeated reverse splits) |
 | G-1486 | FTEK | FUEL TECH, INC. | industrial_machinery | 47 | 28 | no | 112K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1487 | OSTX | OS Therapies Inc | pharma_biotech | 47 |  | no | 294K | yes |  |  | Duet tech large | done: Too hard |
 | G-1488 | ONEN | ONE Nuclear Energy Inc. | utilities | 46 |  | yes | 24K | yes | fail | buybacks -7%/yr; insiders 84%; thin trading ~$24K/day | Duet tech large | done: Too hard |
