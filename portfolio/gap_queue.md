@@ -1061,7 +1061,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1049 | ONEW | OneWater Marine Inc. | retail | 147 | 1,807 | no | 1,551K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1050 | FGBI | First Guaranty Bancshares, Inc. | banks | 147 | 113 | yes | 378K |  | pass | insiders 64% | Duet | open |
 | G-1051 | GRRR | Gorilla Technology Group Inc. | software | 146 | 182 | no | 8,469K |  |  | losing money | Duet | open |
-| G-1052 | CPIX | CUMBERLAND PHARMACEUTICALS INC | pharma_biotech | 146 | 25 | yes | 1,202K |  | pass | insiders 45% | Duet | claimed (HC large lane) |
+| G-1052 | CPIX | CUMBERLAND PHARMACEUTICALS INC | pharma_biotech | 146 | 25 | yes | 1,202K |  | pass | insiders 45% | Duet | done: Too hard, sale gain (Duet HC large lane) |
 | G-1053 | NAGE | Niagen Bioscience, Inc. | pharma_biotech | 146 | 123 | yes | 1,098K |  | pass | insiders 5% | Duet | claimed (HC large lane) |
 | G-1054 | CMPX | Compass Therapeutics, Inc. | pharma_biotech | 146 | 0 | no | 3,526K | yes |  |  | Duet | open |
 | G-1055 | LSBK | Lake Shore Bancorp, Inc. /MD/ | banks | 145 | 30 | yes | 1,319K |  | pass | insiders 12% | Duet | open |

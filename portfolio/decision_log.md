@@ -277,3 +277,6 @@ Almost no operating business (revenue $2M in 2025; operating loss $15M). 2025's 
 ## 2026-12-23 — Micro-caps batch 1 (gap queue, Duet)
 - Watch: III $2.07 ($6.33), RNGR $4.11 ($11.11), ACU $15.91 ($63.68), EVI $4.00 ($17.44). None near a buy price.
 - Too hard: ORN (losses, cash burn), CDNL (short record, write-downs, investigations, auditor change), GASS (shipping, related-party ship purchase), ELLO (losses, debt), FVRR (no operating profit), PPIH (material weaknesses in internal controls).
+
+## 2026-12-23 — CPIX (Cumberland Pharmaceuticals): Too hard (Duet, gap queue micro-caps)
+Operating losses every year 2020-2025 ($3-10M). Q3 2026 profit of $78M is a one-time gain recorded as discontinued operations (it sold its main product lines); what remains had $2.2M of Q3 revenue and a $1.9M operating loss. Cash $80.6M (~$5.38 a share) vs $9.70 price (Dec 23), no debt. Profit screen passed only because of the sale gain.
