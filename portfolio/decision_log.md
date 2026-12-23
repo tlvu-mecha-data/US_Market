@@ -2912,3 +2912,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — HGBL — Too hard (Duet tech large, gap queue micro-cap)
 - HGBL: Too hard (unpredictable cash flow). revenue about $51M on the gap list; gap list screen: losing money; losses (EPS TTM -0.3996); Webull market value about $35M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — MIND — Too hard (Duet tech large, gap queue micro-cap)
+- MIND: Too hard (unpredictable cash flow). revenue about $28M on the gap list; gap list screen: losing money; losses (EPS TTM -0.5837); Webull market value about $34M.
+- Revisit: after two years of operating profit with a stable share count.
