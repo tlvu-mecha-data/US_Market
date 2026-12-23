@@ -1049,7 +1049,7 @@ G-1047,CSBR,"CHAMPIONS ONCOLOGY, INC.",pharma_biotech,Pharma and biotech,Nasdaq,
 G-1048,SAR,SARATOGA INVESTMENT CORP.,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,147,under $300M,122,no,2128193,,,losing money,False,Duet,open
 G-1049,ONEW,OneWater Marine Inc.,retail,Auto dealers and parts retail,Nasdaq,147,under $300M,"1,807",no,1551468,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1050,FGBI,"First Guaranty Bancshares, Inc.",banks,Banks,Nasdaq,147,under $300M,113,yes,377821,,pass,insiders 64%,False,Duet,open
-G-1051,GRRR,Gorilla Technology Group Inc.,software,Software,Nasdaq,146,under $300M,182,no,8468514,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1051,GRRR,Gorilla Technology Group Inc.,software,Software,Nasdaq,146,under $300M,182,no,8468514,,,losing money,True,Duet,done: Too hard (loss-making)
 G-1052,CPIX,CUMBERLAND PHARMACEUTICALS INC,pharma_biotech,Pharma and biotech,Nasdaq,146,under $300M,25,yes,1202086,,pass,insiders 45%,False,Duet,claimed (HC large lane)
 G-1053,NAGE,"Niagen Bioscience, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,146,under $300M,123,yes,1097954,,pass,insiders 5%,False,Duet,claimed (HC large lane)
 G-1054,CMPX,"Compass Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,146,under $300M,0,no,3525876,yes,,,False,Duet,open
