@@ -893,7 +893,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0881 | KWY | KINGSWAY Corp | insurance | 225 | 159 | no | 988K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0882 | ARTV | Artiva Biotherapeutics, Inc. | pharma_biotech | 224 | 1 | no | 6,427K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-0883 | HTT | High Templar Tech Ltd | banks | 221 | 3 | yes | 84K |  | pass | buybacks -12%/yr; insiders 3%; data gaps: currency CNY | Duet | done |
-| G-0884 | OSG | OCTAVE SPECIALTY GROUP INC | insurance | 219 | 325 | no | 1,754K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-0884 | OSG | OCTAVE SPECIALTY GROUP INC | insurance | 219 | 325 | no | 1,754K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0885 | ALTO | Alto Ingredients, Inc. | materials | 218 | 960 | yes | 2,646K |  | pass | insiders 7% | Duet | done: Too hard |
 | G-0886 | VOGX | Vogenx, Inc. | pharma_biotech | 217 |  | no | 2,321K | yes |  |  | Duet tech large | done: Too hard |
 | G-0887 | EFSI | EAGLE FINANCIAL SERVICES INC | banks | 217 | 91 | yes | 1,121K |  | fail | dilution 14%/yr; insiders 19% | Duet | claimed (HC large lane) |
