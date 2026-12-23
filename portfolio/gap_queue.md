@@ -1342,7 +1342,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1330 | RGP | RESOURCES CONNECTION, INC. | business_services | 71 | 430 | no | 785K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1331 | ZYBT | Zhengye Biotechnology Holding Ltd | pharma_biotech | 71 | 8 | no | 21K |  |  | losing money; thin trading ~$21K/day | Duet | done (HC small lane, Too hard) |
 | G-1332 | COYA | Coya Therapeutics, Inc. | pharma_biotech | 71 | 5 | no | 365K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1333 | FSI | FLEXIBLE SOLUTIONS INTERNATIONAL INC | materials | 71 | 39 | no | 101K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1333 | FSI | FLEXIBLE SOLUTIONS INTERNATIONAL INC | materials | 71 | 39 | no | 101K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1334 | LAKE | LAKELAND INDUSTRIES INC | medical_devices | 71 | 192 | no | 1,036K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1335 | SLNG | Stabilis Solutions, Inc. | utilities | 71 | 50 | no | 69K |  |  | losing money | Duet | open |
 | G-1336 | ANIX | Anixa Biosciences Inc | pharma_biotech | 71 | 0 | no | 439K | yes |  |  | Duet tech large | done: Too hard |
