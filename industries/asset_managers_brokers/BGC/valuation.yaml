@@ -1,0 +1,106 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BGC
+name: BGC Group, Inc.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $0.49 (22x), book $2.33/share, dividend $0.08 (0.8%). Revenue $2.94bn in 2025, up 30% after buying OTC Global (energy and commodities broker); GAAP operating income $320m (after ~$300m+
+  of stock and partner pay). Owner earnings ~$270m for all holders (my estimate) = operating income $320m plus depreciation above capex (~$38m), taxed at ~25%. Sept 30, 2026: debt $1.78bn, cash $822m, goodwill
+  and intangibles $1.05bn. Shares 470.6m in total, including Class B shares held by Cantor Fitzgerald (Howard Lutnick''s former firm); bought back ~$280m of stock in 2025. EV ~$6.0bn is ~22x owner earnings.'
+market:
+  price: 10.62
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 470.6
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.67
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 4.23
+- year: 2017
+  revenue: null
+  net_income: 0.18
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 2.17
+- year: 2018
+  revenue: null
+  net_income: 0.62
+  dividends: 0.66
+  buybacks_net: null
+  equity_end: 2.28
+- year: 2019
+  revenue: null
+  net_income: 0.12
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 1.94
+- year: 2020
+  revenue: null
+  net_income: 0.12
+  dividends: 0.13
+  buybacks_net: null
+  equity_end: 2.04
+- year: 2021
+  revenue: null
+  net_income: 0.32
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 1.71
+- year: 2022
+  revenue: null
+  net_income: 0.13
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 1.8
+- year: 2023
+  revenue: null
+  net_income: 0.07
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 1.77
+- year: 2024
+  revenue: null
+  net_income: 0.25
+  dividends: 0.07
+  buybacks_net: null
+  equity_end: 1.86
+- year: 2025
+  revenue: null
+  net_income: 0.31
+  dividends: 0.08
+  buybacks_net: null
+  equity_end: 2.06
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1776
+  lease_liabilities: 0
+  cash: 822
+  short_term_investments: 0
+  minority_interest: 168
+assumptions:
+  normalized_owner_earnings: 270
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

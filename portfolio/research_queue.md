@@ -1909,15 +1909,15 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-146 | ~~HAFC~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $18.35 (~10%/yr at $27.35 on Dec 22); filing check found no change | 2026-12-22 |
 | FM-147 | ~~AMSF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy $12.80 (~12%/yr at $17.55 on Dec 22, down 9.4% that day with no news) | 2026-12-22 |
 | FM-148 | ~~MBI~~ | insurance | neutral | Duet | done | Done 2026-12-22: Rejected (run-off, losses every year, negative book) | 2026-12-22 |
-| FM-149 | BGC | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-150 | MCY | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-151 | NNI | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-152 | LMND | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-153 | PFSI | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-149 | ~~BGC~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-23: Watch, buy $3.20 (~0%/yr at $10.62 on Dec 22) | 2026-12-23 |
+| FM-150 | ~~MCY~~ | insurance | neutral | Duet | done | Done 2026-12-23: Watch, buy $45.58 (~9%/yr at $73.02 on Dec 22) | 2026-12-23 |
+| FM-151 | ~~NNI~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Watch, buy $64.18 (~8%/yr at $114.06 on Dec 22) | 2026-12-23 |
+| FM-152 | ~~LMND~~ | insurance | neutral | Duet | done | Done 2026-12-23: Too hard (losses every year; paper buy $1.04) | 2026-12-23 |
+| FM-153 | ~~PFSI~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Watch, buy $49.57 (~14%/yr at $63.88 on Dec 22; price down 60% from high, cause not traced) | 2026-12-23 |
 | FM-154 | ~~NHI~~ | real_estate | neutral | Duet | done | Covered by row 87-1 (another Duet lane); not repeated | 2026-12-23 |
 | FM-155 | ~~HTGC~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-2 (another Duet lane); not repeated | 2026-12-23 |
 | FM-156 | ~~GBDC~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-3 (another Duet lane); not repeated | 2026-12-23 |
-| FM-157 | WSBC | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-157 | WSBC | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-158 | ~~FSK~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-4 (another Duet lane); not repeated | 2026-12-23 |
 | FM-159 | AAMI | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-160 | DRH | real_estate | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |

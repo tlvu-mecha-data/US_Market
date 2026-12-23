@@ -11946,3 +11946,18 @@ Meritage Homes. Interest earned on $677M cash was in the net-margin owner earnin
 - Write-up: see the company folder (Duet tech lane).
 ## 2026-12-23 — Overflow screen: companies with no verdict anywhere (Duet)
 Checked every operating company in data/company_industries.csv with profit in SEC data against all write-ups, queue rows, Too hard rows and the decision log. Only two had no verdict: BMNR (ether treasury) and CLSK (bitcoin miner), both Too hard (profit follows crypto prices; both lost money over the last 12 months). The mid/small tech and communication rows (M1 onward) are all done; what is left there is loss-making micro caps, blank-check companies and Iridium (being bought by Rocket Lab).
+
+## 2026-12-23 — BGC (BGC Group) — Watch, buy $3.20 (Duet)
+- Price $10.62 (Webull close 2026-12-22). Interdealer broker; owner earnings ~$270m, EV ~22x; Cantor control. ~0%/yr at today's price. Write-up: industries/asset_managers_brokers/BGC/.
+
+## 2026-12-23 — MCY (Mercury General) — Watch, buy $45.58 (Duet)
+- Price $73.02. California auto and home insurer; ROE swings (-28% to +27%); wildfire and rate-approval risk. ~9%/yr at today's price. Write-up: industries/insurance/MCY/.
+
+## 2026-12-23 — NNI (Nelnet) — Watch, buy $64.18 (Duet)
+- Price $114.06. Student-loan servicer and run-off loan book plus bank; ROE ~10%; fails the 20c test. ~8%/yr at today's price. Write-up: industries/consumer_finance/NNI/.
+
+## 2026-12-23 — PFSI (PennyMac Financial Services) — Watch, buy $49.57 (Duet)
+- Price $63.88. Mortgage lender and servicer at 0.76x book; ROE swings with rates; price down 60% from its high (cause not traced). ~14%/yr at today's price. Write-up: industries/consumer_finance/PFSI/.
+
+## 2026-12-23 — LMND (Lemonade) — Too hard (Duet)
+- Price $44.24. Losses every year since listing; paper buy $1.04. Write-up: industries/insurance/LMND/.

@@ -1,0 +1,67 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: LMND
+name: Lemonade, Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: Has lost money every year since listing (EPS -$3.63 in 2020 to -$2.24 in 2025) and still burns a little cash; value rests on whether its app-based insurance can reach steady underwriting
+  profit, which has not happened yet.
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: TTM EPS -$1.89, book $6.06/share (7.3x), no dividend. ROE about -30% every year 2020-25; book per share fell from $16.03 (2021) to $7.03 (2025). Operating cash flow per share improved from -$2.35
+  (2022) to -$0.22 (2025). Price down from a 52-week high of $99.90.
+market:
+  price: 44.24
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 77.9
+history:
+- year: 2020
+  revenue: null
+  net_income: -3.63
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.53
+- year: 2021
+  revenue: null
+  net_income: -3.94
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.03
+- year: 2022
+  revenue: null
+  net_income: -4.59
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.51
+- year: 2023
+  revenue: null
+  net_income: -3.4
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.1
+- year: 2024
+  revenue: null
+  net_income: -2.85
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.16
+- year: 2025
+  revenue: null
+  net_income: -2.24
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.03
+financial:
+  bvps: 6.06
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

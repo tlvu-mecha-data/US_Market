@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PFSI
+name: PennyMac Financial Services, Inc.
+industry: consumer_finance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: TTM EPS $4.44 (14x), book $83.85/share (0.76x; no preferred stock), dividend $1.20 (1.9%). ROE on start-of-year book 4.1% (2023) to 60% (2020 refinance boom); EPS $0.86 (2016), $20.92 (2020), $2.74
+  (2023), $9.30 (2025). Operating cash flow swings by tens of dollars a share with loans held for sale. Price down 60% from a 52-week high of $158. Debt is ~85% of assets (mostly funding for loans and servicing
+  rights).
+market:
+  price: 63.88
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 52.0
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.86
+  dividends: 0
+  buybacks_net: null
+  equity_end: 15.49
+- year: 2017
+  revenue: null
+  net_income: 4.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.95
+- year: 2018
+  revenue: null
+  net_income: 2.59
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.34
+- year: 2019
+  revenue: null
+  net_income: 4.89
+  dividends: 0.12
+  buybacks_net: null
+  equity_end: 26.26
+- year: 2020
+  revenue: null
+  net_income: 20.92
+  dividends: 0.54
+  buybacks_net: null
+  equity_end: 47.8
+- year: 2021
+  revenue: null
+  net_income: 14.87
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 60.11
+- year: 2022
+  revenue: null
+  net_income: 8.5
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 69.44
+- year: 2023
+  revenue: null
+  net_income: 2.74
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 70.52
+- year: 2024
+  revenue: null
+  net_income: 5.84
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 74.54
+- year: 2025
+  revenue: null
+  net_income: 9.3
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 82.77
+financial:
+  bvps: 83.85
+  sustainable_roe: 0.1
+  retention: 0.9
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35
