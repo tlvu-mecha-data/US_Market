@@ -2155,6 +2155,10 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-137 | ~~TCMD~~ | medical_devices | neutral | Duet | done | Watch: buy $15.43 vs $28.93 | 2026-12-22 |
 | HCS-138 | ~~NRC~~ | healthcare_services | neutral | Duet | done | Watch: buy $1.72 vs $26.62 | 2026-12-22 |
 | HCS-note3 | — | — | — | Duet | note | Added 2026-12-22 22:10 UTC (Murphy: continue all studies). Skipped as losses on Webull TTM: RDNT, ATEC, EOLS, OSUR, CERT, NEOG, AZTA, PRCT, ANGO, TARS, KIDS, ESTA, AXGN, SDGR, PRGO, EVH, SIBN, CSTL, BRID; ELMD under $0.2B; PINC taken private. | 2026-12-22 |
+| HCS-139 | REYN | food_household | neutral | Duet | in progress | Staples mid cap, no deep dive yet: Reynolds Consumer Products (~$4.8B) | 2026-12-23 |
+| HCS-140 | AVAH | healthcare_services | neutral | Duet | queued | Health care mid cap, no deep dive yet: Aveanna Healthcare (~$2.9B) | 2026-12-23 |
+| HCS-141 | PDEX | medical_devices | neutral | Duet | queued | Health care small cap, no deep dive yet: Pro-Dex (~$0.22B) | 2026-12-23 |
+| HCS-note4 | — | — | — | Duet | note | Added 2026-12-23 00:35 UTC (Murphy: continue all studies). Skipped as losses on Webull TTM: ACHC, COTY, QDEL, ENOV, OFIX, NAII, SRTS. Not found on Webull (likely acquired or delisted): KVUE, K, SPTN, CCRN, SEM, EHAB, LANC, FDP, MGPI, CVGW, THS, BRFS, OLPX. | 2026-12-23 |
 
 ## Duet lane: S&P 400 and small cap consumer discretionary with no deep dive yet (added 2026-12-22)
 
