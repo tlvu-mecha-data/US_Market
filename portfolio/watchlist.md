@@ -20,7 +20,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ✅ | [YB](../industries/insurance/YB/research.md) | insurance | neutral | $12.00 | 2026-12-23 | $71.24 | **$29.96** | 59.9% below | 108.0% | 78.7% | — | EV/OE 0.7x | 2026-12-23 |
+| ✅ | [YB](../industries/insurance/YB/research.md) | insurance | neutral | $12.00 | 2026-12-23 | $31.00 | **$17.21** | 30.3% below | 58.6% | 78.7% | — | EV/OE 1.4x | 2026-12-23 |
 | ✅ | [WDH](../industries/insurance/WDH/research.md) | insurance | neutral | $1.00 | 2026-12-23 | $2.83 | **$1.24** | 19.3% below | 30.3% | -6.6% | — | EV/OE 4.6x | 2026-12-23 |
 | ✅ | [MOMO](../industries/software/MOMO/research.md) | software | headwind | $4.11 | 2026-12-22 | $8.39 | **$5.04** | 18.4% below | — | — | -15.2% | EV/OE -1.7x | 2026-12-23 |
 | ✅ | [FINV](../industries/consumer_finance/FINV/research.md) | consumer_finance | neutral | $2.94 | 2026-12-23 | $5.89 | **$3.53** | 16.8% below | 34.1% | 20.4% | 9.0% | P/B 0.29x | 2026-12-23 |

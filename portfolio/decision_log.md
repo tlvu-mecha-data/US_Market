@@ -4245,3 +4245,4 @@ Two Duet runs wrote up these five micro-cap financials the same day with differe
 - Decision: Too hard (unpredictable cash flow). $40.03 on 2026-12-23 (Webull).
 - Why: Older New York commercial landlord with small losses every year and very thin trading.
 - Review when: Several years of steady profit and no new red flags.
+## 2026-12-23 — YB second look (HC small lane): buy $17.21 (was $29.96), stress case owner earnings $80M, no growth; price $12.04 still below. Growth slowing, 'system services' fees at regulatory risk.

@@ -52,12 +52,12 @@ balance_sheet:
   short_term_investments: 0
   minority_interest: 0
 assumptions:
-  normalized_owner_earnings: 172
+  normalized_owner_earnings: 80
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.21
-  growth_1_5: 0.05
+  growth_1_5: 0.0
   growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
