@@ -985,7 +985,7 @@ G-0983,GLOO,"Gloo Holdings, Inc.",it_services,IT services and systems,Nasdaq,174
 G-0984,SPCE,"Virgin Galactic Holdings, Inc",transportation,Logistics and travel services,NYSE,174,under $300M,1,no,9300564,,,losing money,False,Duet,open
 G-0985,WHWK,"Whitehawk Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,174,under $300M,7,no,1179657,,,losing money,False,Duet,open
 G-0986,MSB,MESABI TRUST,real_estate,REITs and investment vehicles,NYSE,174,under $300M,11,yes,1548071,,pass,insiders 0%,False,Duet,open
-G-0987,AEYE,AUDIOEYE INC,software,Software,Nasdaq,173,under $300M,43,no,3421573,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0987,AEYE,AUDIOEYE INC,software,Software,Nasdaq,173,under $300M,43,no,3421573,,,losing money,False,Duet,done: Too hard (loss-making)
 G-0988,AEHL,Antelope Enterprise Holdings Ltd,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,173,under $300M,"189,212",no,8747111,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-0989,ABLV,Able View Global Inc.,retail,Specialty retail,Nasdaq,173,under $300M,67,yes,143897,,pass,insiders 0%; data gaps: balance sheet stale (2023-03-31),True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0990,EPRX,EUPRAXIA PHARMACEUTICALS INC.,pharma_biotech,Pharma and biotech,Nasdaq,172,under $300M,0,no,9583310,yes,,,True,Duet,open
