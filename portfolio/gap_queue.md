@@ -1944,7 +1944,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1932 | BFRI | Biofrontera Inc. | pharma_biotech | 12 | 48 | no | 85K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1933 | BMR | Beamr Imaging Ltd. | software | 12 | 1 | no | 33K | yes |  | thin trading ~$33K/day | Duet tech large | done: Too hard |
 | G-1934 | CNTX | Context Therapeutics Inc. | pharma_biotech | 12 |  | no | 186K | yes |  |  | Duet tech large | done: Too hard |
-| G-1935 | EONR | EON Resources Inc. | energy | 12 | 12 | no | 265K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1935 | EONR | EON Resources Inc. | energy | 12 | 12 | no | 265K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1936 | ZDAI | DirectBooking Technology Co., Ltd. | building_construction | 12 | 9 | no | 23K |  |  | losing money; thin trading ~$23K/day | Duet tech large | done: Too hard |
 | G-1937 | TVRD | Tvardi Therapeutics, Inc. | pharma_biotech | 12 | 2 | no | 98K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1938 | OPHI | OptiPhi Computing Ltd. | medical_devices | 12 | 1 | no | 213K | yes |  |  | Duet tech large | done: Too hard |
