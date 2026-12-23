@@ -3819,3 +3819,7 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 ## 2026-12-23 — GBC, CSHR — Too hard (Duet gap queue)
 ## 2026-12-23 — PBFS (Pioneer Bancorp) — Rejected (Duet gap queue)
 - ROE about 6% (net income $20M in 2025 on about $320M of equity, Webull) for a mutual holding company savings bank priced at 1.3x book: returns below the cost of equity.
+
+## 2026-12-23 — FLYX — Too hard (Duet, gap queue micro-cap)
+- FLYX: Too hard. Losing money, negative equity.
+- Revisit: after a year of operating profit and positive equity.
