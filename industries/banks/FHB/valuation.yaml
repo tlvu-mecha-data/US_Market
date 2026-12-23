@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FHB
+name: First Hawaiian, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $2.23 (9.5x), book $23.16/share (0.92x; no preferred stock), dividend $1.04 (4.9%). ROE on start-of-year book 6.9-11.0% 2016-25 (~9.6%); EPS $1.65 (2016) to $2.20 (2025). Sept 30, 2026:
+  no borrowings; goodwill $995m (tangible book ~$15/share); unrealized bond losses $392m (~$3.20/share). Price down 29% from its 52-week high.'
+market:
+  price: 21.24
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 121.7
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.65
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 17.75
+- year: 2017
+  revenue: null
+  net_income: 1.32
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 18.14
+- year: 2018
+  revenue: null
+  net_income: 1.93
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 18.72
+- year: 2019
+  revenue: null
+  net_income: 2.13
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 20.32
+- year: 2020
+  revenue: null
+  net_income: 1.43
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 21.12
+- year: 2021
+  revenue: null
+  net_income: 2.05
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 20.84
+- year: 2022
+  revenue: null
+  net_income: 2.08
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 17.82
+- year: 2023
+  revenue: null
+  net_income: 1.84
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 19.48
+- year: 2024
+  revenue: null
+  net_income: 1.79
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 20.7
+- year: 2025
+  revenue: null
+  net_income: 2.2
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 22.57
+financial:
+  bvps: 23.16
+  sustainable_roe: 0.1
+  retention: 0.45
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

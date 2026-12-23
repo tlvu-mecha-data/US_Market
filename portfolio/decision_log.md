@@ -11967,3 +11967,12 @@ Checked every operating company in data/company_industries.csv with profit in SE
 ## 2026-12-23 — LYFT — Too hard: no operating profit yet
 - Biggest risk: driverless cars, Uber competition
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-23 — WSBC (WesBanco) — Watch, buy $21.54 (Duet)
+- Price $31.05 (Webull close 2026-12-22). Common book $40.21 after $224m preferred; ROE ~7%; fails the 20c test. ~12%/yr at today's price. Write-up: industries/banks/WSBC/.
+
+## 2026-12-23 — TOWN (TowneBank) — Watch, buy $20.49 (Duet)
+- Price $30.99. ROE ~9%; TTM EPS lifted by a one-off Q2 2026 gain; fails the 20c test. ~10%/yr at today's price. Write-up: industries/banks/TOWN/.
+
+## 2026-12-23 — FHB (First Hawaiian) — Watch, buy $15.70 (Duet)
+- Price $21.24. Hawaii's largest bank; ROE ~10%, no borrowings; fails the 20c test. ~12%/yr at today's price. Write-up: industries/banks/FHB/.

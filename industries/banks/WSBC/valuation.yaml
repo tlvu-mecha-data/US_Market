@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: WSBC
+name: WesBanco, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $3.50 (8.9x), common book $40.21/share (0.77x) after taking out $224m of preferred stock (Webull''s $42.54 includes it), dividend ~$1.56 (5.0%). ROE on start-of-year book 4.6-8.9% 2016-25
+  (~7%). Bought Premier Financial (Ohio) in 2025 with new shares (~96m shares now). Sept 30, 2026: goodwill and intangibles $1.70bn (tangible common book ~$22.5/share), unrealized bond losses $242m.'
+market:
+  price: 31.05
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 96.0
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.16
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 30.53
+- year: 2017
+  revenue: null
+  net_income: 2.14
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 31.68
+- year: 2018
+  revenue: null
+  net_income: 2.92
+  dividends: 1.16
+  buybacks_net: null
+  equity_end: 36.24
+- year: 2019
+  revenue: null
+  net_income: 2.83
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 38.24
+- year: 2020
+  revenue: null
+  net_income: 1.77
+  dividends: 1.28
+  buybacks_net: null
+  equity_end: 40.99
+- year: 2021
+  revenue: null
+  net_income: 3.53
+  dividends: 1.32
+  buybacks_net: null
+  equity_end: 43.22
+- year: 2022
+  revenue: null
+  net_income: 3.02
+  dividends: 1.36
+  buybacks_net: null
+  equity_end: 40.99
+- year: 2023
+  revenue: null
+  net_income: 2.51
+  dividends: 1.4
+  buybacks_net: null
+  equity_end: 42.66
+- year: 2024
+  revenue: null
+  net_income: 2.26
+  dividends: 1.44
+  buybacks_net: null
+  equity_end: 41.7
+- year: 2025
+  revenue: null
+  net_income: 2.23
+  dividends: 1.48
+  buybacks_net: null
+  equity_end: 41.97
+financial:
+  bvps: 40.21
+  sustainable_roe: 0.08
+  retention: 0.5
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

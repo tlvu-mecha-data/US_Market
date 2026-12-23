@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: TOWN
+name: TowneBank
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $3.95 (7.8x), but Q2 2026 had $259m of non-interest income (vs ~$60-75m in other quarters), most likely a one-off gain on a business sale [Inference]; underlying quarterly EPS ~$0.88 (Sept
+  2026), ~$3.50 a year. Book $32.13/share (0.96x; no preferred stock), dividend ~$1.12 (3.6%). ROE on start-of-year book 7.1-11.6% 2016-25 (~8.9%). Shares rose from ~79m to ~92m in 2026 after buying other
+  banks. Sept 30: goodwill and intangibles $909m (tangible book ~$22.3/share), unrealized bond losses $146m.'
+market:
+  price: 30.99
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 92.5
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.18
+  dividends: 0.53
+  buybacks_net: null
+  equity_end: 17.2
+- year: 2017
+  revenue: null
+  net_income: 1.41
+  dividends: 0.58
+  buybacks_net: null
+  equity_end: 18.06
+- year: 2018
+  revenue: null
+  net_income: 1.88
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 21.05
+- year: 2019
+  revenue: null
+  net_income: 1.92
+  dividends: 0.7
+  buybacks_net: null
+  equity_end: 22.58
+- year: 2020
+  revenue: null
+  net_income: 2.01
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 24.31
+- year: 2021
+  revenue: null
+  net_income: 2.97
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 26.13
+- year: 2022
+  revenue: null
+  net_income: 2.6
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 25.73
+- year: 2023
+  revenue: null
+  net_income: 2.05
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 27.24
+- year: 2024
+  revenue: null
+  net_income: 2.15
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 28.33
+- year: 2025
+  revenue: null
+  net_income: 2.21
+  dividends: 1.06
+  buybacks_net: null
+  equity_end: 30.67
+financial:
+  bvps: 32.13
+  sustainable_roe: 0.09
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
