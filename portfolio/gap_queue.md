@@ -1273,7 +1273,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1261 | MGN | Megan Holdings Ltd. | materials | 85 | 41 | no | 5,040K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1262 | EXOD | Exodus Movement, Inc. | banks | 85 | 111 | no | 145K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1263 | JYNT | JOINT Corp | real_estate | 85 | 59 | yes | 278K |  | pass | insiders 20% | Duet | done: Too hard, short profit record (Duet HC large lane) |
-| G-1264 | CEPL | Capstone Energy Plus, Inc. | industrial_machinery | 85 | 98 | no | 626K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1264 | CEPL | Capstone Energy Plus, Inc. | industrial_machinery | 85 | 98 | no | 626K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1265 | CPBI | Central Plains Bancshares, Inc. | banks | 85 | 31 | yes | 73K |  | pass | buybacks -3%/yr; insiders 10% | Duet | done: Watch, buy $3.81 (Duet HC large lane) |
 | G-1266 | MGLD | Marygold Companies, Inc. | banks | 85 | 31 | no | 85K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1267 | DPRO | Draganfly Inc. | aerospace_defense | 85 | 6 | no | 1,788K |  |  | losing money | Duet | open |

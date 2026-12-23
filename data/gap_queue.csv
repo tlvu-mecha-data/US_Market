@@ -1262,7 +1262,7 @@ G-1260,RPT,Rithm Property Trust Inc.,real_estate,REITs and investment vehicles,N
 G-1261,MGN,Megan Holdings Ltd.,materials,Agriculture,Nasdaq,85,under $300M,41,no,5040174,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1262,EXOD,"Exodus Movement, Inc.",banks,Specialty and consumer finance,NYSE,85,under $300M,111,no,145227,,,losing money,False,Duet,open
 G-1263,JYNT,JOINT Corp,real_estate,REITs and investment vehicles,Nasdaq,85,under $300M,59,yes,278395,,pass,insiders 20%,False,Duet,claimed
-G-1264,CEPL,"Capstone Energy Plus, Inc.",industrial_machinery,Engines and farm machinery,Nasdaq,85,under $300M,98,no,625593,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1264,CEPL,"Capstone Energy Plus, Inc.",industrial_machinery,Engines and farm machinery,Nasdaq,85,under $300M,98,no,625593,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1265,CPBI,"Central Plains Bancshares, Inc.",banks,Banks,Nasdaq,85,under $300M,31,yes,73010,,pass,buybacks -3%/yr; insiders 10%,False,Duet,claimed
 G-1266,MGLD,"Marygold Companies, Inc.",banks,Specialty and consumer finance,NYSE,85,under $300M,31,no,84837,,,losing money,False,Duet,open
 G-1267,DPRO,Draganfly Inc.,aerospace_defense,Aerospace,Nasdaq,85,under $300M,6,no,1787842,,,losing money,True,Duet,open
