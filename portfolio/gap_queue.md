@@ -1475,7 +1475,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1463 | LITB | LightInTheBox Holding Co., Ltd. | retail | 51 | 220 | yes | 14K |  | fail | dilution 80%/yr; insiders 10%; thin trading ~$14K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1464 | TACT | TRANSACT TECHNOLOGIES INC | tech_hardware | 51 | 54 | no | 73K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1465 | OM | Outset Medical, Inc. | medical_devices | 51 | 122 | no | 324K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1466 | CLPR | Clipper Realty Inc. | real_estate | 51 | 154 | no | 335K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1466 | CLPR | Clipper Realty Inc. | real_estate | 51 | 154 | no | 335K |  |  | losing money | Duet | done: Too hard, leverage (Duet HC large lane) |
 | G-1467 | HOWL | Werewolf Therapeutics, Inc. | pharma_biotech | 51 | 21 | no | 244K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1468 | RGS | REGIS CORP | business_services | 50 | 221 | yes | 416K |  | pass | insiders 21% | Duet | claimed (HC small lane) |
 | G-1469 | CRBP | Corbus Pharmaceuticals Holdings, Inc. | pharma_biotech | 50 | 0 | no | 1,654K | yes |  |  | Duet tech large | done: Too hard |

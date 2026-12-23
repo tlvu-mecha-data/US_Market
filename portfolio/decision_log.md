@@ -2422,3 +2422,6 @@ Crypto financial-services firm; share count up about 20% a year; price $0.59, be
 
 ## 2026-12-23 — VIVO (VivoPower): Too hard (Duet, gap queue financial micro-caps)
 Losing money (about -$2.56 a share) on about $3M of revenue. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — CLPR (Clipper Realty): Too hard (Duet, gap queue financial micro-caps)
+New York apartment owner with negative book value and heavy mortgage debt; losing money. Source: Webull snapshot and statements, Dec 23.
