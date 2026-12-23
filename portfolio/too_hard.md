@@ -2736,3 +2736,4 @@ by the screening code; move one here when a person has looked at it.
 | AVAT | banks | 2026-12-23 | reverse splits | Avalanche Treasury: Crypto-treasury company; share count up over 1,600% a year; only 3 years of data; profit is crypto price gains. (Webull, Duet) | n/a |
 | SUIG | banks | 2026-12-23 | unpredictable cash flow | SUI Group Holdings: Crypto-treasury company losing money on about $2M of revenue; price $0.56, below the $1 listing minimum. (Webull, Duet) | n/a |
 | TROO | banks | 2026-12-23 | unpredictable cash flow | Troops, Inc.: Hong Kong lender and property firm losing money; price $0.34, down from $5.28; only 49M of 122M shares trade. (Webull, Duet) | n/a |
+| FSP | real_estate | 2026-12-23 | unpredictable cash flow | Franklin Street Properties: Office REIT selling buildings and losing money; price $0.36 vs book $5.49, below the $1 listing minimum. (Webull, Duet) | n/a |

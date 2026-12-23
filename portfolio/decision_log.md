@@ -2102,3 +2102,6 @@ Crypto-treasury company losing money on about $2M of revenue; price $0.56, below
 
 ## 2026-12-23 — TROO (Troops, Inc.): Too hard (Duet, gap queue financial micro-caps)
 Hong Kong lender and property firm losing money; price $0.34, down from $5.28; only 49M of 122M shares trade. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — FSP (Franklin Street Properties): Too hard (Duet, gap queue financial micro-caps)
+Office REIT selling buildings and losing money; price $0.36 vs book $5.49, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
