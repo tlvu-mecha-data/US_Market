@@ -1622,7 +1622,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1606 | SOGP | Sound Group Inc. | internet_platforms | 34 | 231 | yes | 183K |  | pass | buybacks -3%/yr; insiders 22% | Duet | done: Too hard (recent results not verifiable) |
 | G-1607 | ZEPP | Zepp Health Corp | tech_hardware | 34 | 269 | no | 97K |  |  | losing money | Duet | open |
 | G-1608 | RFL | Rafael Holdings, Inc. | pharma_biotech | 34 | 1 | no | 57K | yes |  |  | Duet | open |
-| G-1609 | AXIL | Axil Brands, Inc. | food_household | 34 | 30 | yes | 55K |  | pass | buybacks -23%/yr; insiders 25% | Duet | claimed (HC large lane) |
+| G-1609 | AXIL | Axil Brands, Inc. | food_household | 34 | 30 | yes | 55K |  | pass | buybacks -23%/yr; insiders 25% | Duet | done: Too hard, share count unclear (Duet HC large lane) |
 | G-1610 | TELA | TELA Bio, Inc. | medical_devices | 33 | 78 | no | 41K |  |  | losing money; thin trading ~$41K/day | Duet | open |
 | G-1611 | PN | PN Smart Energy Ltd | business_services | 33 | 148 | no | 81K |  |  | losing money | Duet | open |
 | G-1612 | NEPH | NEPHROS INC | medical_devices | 33 | 22 | yes | 225K |  | pass | insiders 16% | Duet | claimed (HC large lane) |

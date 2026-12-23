@@ -801,3 +801,5 @@ Buy price $5.75 vs $9.02 (Dec 23), ~8%/yr (mostly dividends); intrinsic ~$8.21. 
 ## 2026-12-23 — QXL — Too hard (Duet, gap queue micro-cap)
 - QXL: Too hard. Loss-making (TTM EPS $-0.26).
 - Revisit: after a year of operating profit.
+## 2026-12-23 — AXIL (Axil Brands): Too hard (Duet, gap queue micro-caps)
+Hearing protection earbuds (~94% of sales, mostly direct-to-consumer via Shopify and Amazon) plus Reviv3 hair care. Small, uneven profit: FY2026 (to May) operating income $3.0M, Q1 FY2027 $0.4M, FY2025 $1.2M. Caution flags: share counts in the data do not agree (diluted 17.9M in FY2023, 8.2M now; 6.8M total in Webull's quote), Series A convertible preferred issued for acquisitions can dilute holders, and the 10-K says it would expect to seek bankruptcy protection if it failed to raise needed funds (a risk statement, not a finding). Price $4.92 (Dec 23), ~$34-41M market value, cash $7.9M, no debt.
