@@ -867,7 +867,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0855 | ANTX | AN2 Therapeutics, Inc. | pharma_biotech | 238 |  | no | 2,193K | yes |  |  | Duet tech large | done: Too hard |
 | G-0856 | SNFCA | SECURITY NATIONAL FINANCIAL CORP | banks | 237 | 326 | yes | 584K |  | pass | insiders 6% | Duet | done |
 | G-0857 | MAGH | Magnitude International Ltd | building_construction | 237 | 15 | no |  |  |  | losing money | Duet | open |
-| G-0858 | QSI | Quantum-Si Inc | industrial_machinery | 236 | 1 | no | 6,337K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0858 | QSI | Quantum-Si Inc | industrial_machinery | 236 | 1 | no | 6,337K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-0859 | BMM | Blue Moon Metals Inc. | materials | 236 |  | no | 1,041K | yes |  |  | Duet tech large | done: Too hard |
 | G-0860 | FXNC | FIRST NATIONAL CORP /VA/ | banks | 235 | 96 | yes | 934K |  | fail | dilution 13%/yr; insiders 16% | Duet | claimed (HC large lane) |
 | G-0861 | KROS | Keros Therapeutics, Inc. | pharma_biotech | 234 | 40 | no | 3,342K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
