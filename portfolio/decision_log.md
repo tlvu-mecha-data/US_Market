@@ -12041,3 +12041,6 @@ Patrick Industries valued as the combined Patrick LCI (approved all-stock merger
 
 ## 2026-12-23 — OPFI (OppFi): Too hard
 - High-cost online lender (~131% yield, charge-offs 52.6% of receivables); depends on bank-partner model and state rate caps (California fight), pending bank deal; earnings unpredictable. Reference buy $3.10 vs $5.39. Research: industries/consumer_finance/OPFI/research.md.
+## 2026-12-23 — ARXS — Too hard: acquisition-built, record too short
+- Biggest risk: overpaying for deals
+- Write-up: see the company folder (Duet tech lane).

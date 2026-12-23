@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ARXS"
+name: "Arxis, Inc."
+industry: "aerospace_defense"
+type: operating
+status: too_hard
+too_hard_reason: "Recent listing (2026) built by acquisitions: revenue rose from $0.42B (2023) to $1.59B (2025) mostly through deals, so organic growth and normal margins are not yet visible; profit was near zero until 2026 because of deal debt; price about 75x after-tax operating profit"
+risk: high
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements 2023-2025, quarters to Q3 2026 and Sep 2026 balance sheet (USD); NYSE close 2026-12-22"
+notes: "Revenue ($m) 2023-25: 424, 743, 1,591; quarters Q4 2025-Q3 2026: 396, 459, 501, 564. Operating income 54, 103, 277; quarters 42, 111, 33 (IPO costs in Q2), 133. Net income -60, -55, 46; quarters 90 (tax benefit), 53, -5, 84. Interest 124, 161, 220, then 18 in Q3 2026 after debt was cut with IPO money (~$1.23B of shares sold in Q2 2026, $0.94B of debt repaid). Sep 2026: cash 494, debt 1,719, goodwill 3,207, intangibles 2,945, equity 5,350; 430.7m shares, 427.0m diluted Q3. Acquisitions continue (~$0.15B in Q3 2026)."
+
+market:
+  price: 55.65
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 431
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1719
+  lease_liabilities: 0
+  cash: 494
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 424, net_income: -60, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 51, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 743, net_income: -55, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 72, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 1591, net_income: 46, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 139, capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.12
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

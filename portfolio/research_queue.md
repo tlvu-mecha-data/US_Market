@@ -898,7 +898,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T125 | ~~EXLS~~ | business_services | see industry | Duet | done | Done 2026-12-23: Watch, buy price $23.62 (intrinsic $40.31; price $44.92, 26.1x OE ~$275M, ~5%/yr). Fast-growing analytics and operations services; price assumes years of growth. Claude Doc owed (limit) |  |
 | T126 | ~~LYFT~~ | transportation | see industry | Duet | done | Done 2026-12-23: Too hard (no GAAP operating profit; 2025 profit was a tax benefit; ref buy $7.41 vs $15.56). Claude Doc owed (limit) |  |
 | T127 | ~~SUNB~~ | business_services | see industry | Duet | done | Done 2026-12-23: Watch, buy price $20.16 (intrinsic $49.04; price $81.10, 24.1x OE ~$1.75B, ~-2%/yr). Number-two US equipment rental (ex-Ashtead); cyclical, capital heavy; 20c fails (~2c). Claude Doc owed (limit) |  |
-| T128 | ARXS | aerospace_defense | see industry | Duet | in progress | Overflow (Duet large tech lane): Arxis, aircraft parts, ~$24B, unclaimed |  |
+| T128 | ~~ARXS~~ | aerospace_defense | see industry | Duet | done | Done 2026-12-23: Too hard (2026 listing built by acquisitions; record too short; ref buy $11.28 vs $55.65). Claude Doc owed (limit) |  |
 | T129 | FDXF | transportation | see industry | Duet | in progress | Overflow (Duet large tech lane): FedEx Freight spin-off, LTL trucking, ~$18B, unclaimed |  |
 
 ## Duet lane: S&P 500 financials and real estate with no deep dive yet (added 2026-12-22)
