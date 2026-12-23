@@ -1046,7 +1046,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1034 | FORR | FORRESTER RESEARCH, INC. | business_services | 153 | 366 | no | 1,942K |  |  | losing money | Duet | open |
 | G-1035 | ALXO | ALX ONCOLOGY HOLDINGS INC | pharma_biotech | 152 | 4 | no | 1,506K |  |  | losing money | Duet | open |
 | G-1036 | KRRO | Korro Bio, Inc. | pharma_biotech | 152 | 1 | no | 2,179K |  |  | losing money | Duet | open |
-| G-1037 | OSS | ONE STOP SYSTEMS, INC. | tech_hardware | 151 | 30 | yes | 5,927K |  | pass | insiders 16% | Duet | claimed (mid/small tech lane) |
+| G-1037 | OSS | ONE STOP SYSTEMS, INC. | tech_hardware | 151 | 30 | yes | 5,927K |  | pass | insiders 16% | Duet | done: Too hard (profits too thin) |
 | G-1038 | IVA | Inventiva S.A. | pharma_biotech | 151 | 0 | no | 14,304K | yes |  |  | Duet | open |
 | G-1039 | MXCT | MAXCYTE, INC. | life_science_tools | 151 | 34 | no | 2,025K |  |  | losing money | Duet | open |
 | G-1040 | BMMX | Black Mammoth Metals Corp. | materials | 151 |  | no | 23K | yes |  | thin trading ~$23K/day | Duet | open |

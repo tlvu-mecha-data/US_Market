@@ -1035,7 +1035,7 @@ G-1033,NPWR,Net Power Inc.,electrical_equipment,Electrical equipment and grid,NY
 G-1034,FORR,"FORRESTER RESEARCH, INC.",business_services,"Business services (payments, security, other)",Nasdaq,153,under $300M,366,no,1942111,,,losing money,False,Duet,open
 G-1035,ALXO,ALX ONCOLOGY HOLDINGS INC,pharma_biotech,Pharma and biotech,Nasdaq,152,under $300M,4,no,1506133,,,losing money,False,Duet,open
 G-1036,KRRO,"Korro Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,152,under $300M,1,no,2178659,,,losing money,False,Duet,open
-G-1037,OSS,"ONE STOP SYSTEMS, INC.",tech_hardware,Computers and storage,Nasdaq,151,under $300M,30,yes,5926954,,pass,insiders 16%,False,Duet,claimed (mid/small tech lane)
+G-1037,OSS,"ONE STOP SYSTEMS, INC.",tech_hardware,Computers and storage,Nasdaq,151,under $300M,30,yes,5926954,,pass,insiders 16%,False,Duet,done: Too hard (profits too thin)
 G-1038,IVA,Inventiva S.A.,pharma_biotech,Pharma and biotech,Nasdaq,151,under $300M,0,no,14304195,yes,,,True,Duet,open
 G-1039,MXCT,"MAXCYTE, INC.",life_science_tools,Research and testing services,Nasdaq,151,under $300M,34,no,2025369,,,losing money,False,Duet,open
 G-1040,BMMX,Black Mammoth Metals Corp.,materials,Metals mining,Nasdaq,151,under $300M,,no,23024,yes,,thin trading ~$23K/day,False,Duet,open
