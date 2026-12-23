@@ -2425,3 +2425,6 @@ Losing money (about -$2.56 a share) on about $3M of revenue. Source: Webull snap
 
 ## 2026-12-23 — CLPR (Clipper Realty): Too hard (Duet, gap queue financial micro-caps)
 New York apartment owner with negative book value and heavy mortgage debt; losing money. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — MBBC (Marathon Bancorp): Too hard (Duet, gap queue financial micro-caps)
+Wisconsin savings bank after a 2025 second-step stock sale; ROE 0-5% FY2021-26 with a loss in FY2024; trading ~$33K a day. Price $14.71 vs book $16.10. Source: Webull snapshot and statements, Dec 23.
