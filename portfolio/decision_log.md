@@ -2077,3 +2077,7 @@ Bitcoin miner losing money; price $0.56. Source: Webull snapshot and statements,
 - Vitiligo Phase III miss (Dec 16) does not hit current EPP sales but removes the growth case; second pay strike at the Nov 2026 AGM; plan to move under BVI law and leave the ASX in April 2027 with a conditional A$0.50 special dividend.
 - Now count only half of the A$252M cash as reachable: buy price A$6.79 → A$5.42 vs about A$5.80, so no longer below the buy price.
 ## 2026-12-23 — PXED Watch $18.34 (closest, ~16%/yr), ITRN Watch $30.70, SCSC Watch $11.89, CLMB Watch $16.13; PAYS, KPLT, MAX, CYD, ELMT, PHR Too hard (Duet gap queue)
+
+## 2026-12-23 — BOSC — Watch, buy $3.53 held (Duet tech large, second look)
+- Record $35M backlog (about $11M for Q4 2026, $24M for 2027), mostly defense; 91% of revenue from Israel; up to $4M at-the-market share program, shares about 12% higher in a year.
+- Owner earnings unchanged at about $2.6M, so buy price stays $3.53 vs about $3.91.
