@@ -1293,7 +1293,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1281 | EU | enCore Energy Corp. | materials | 82 | 64 | no | 1,796K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1282 | WW | WW INTERNATIONAL, INC. | business_services | 82 | 646 | no | 2,332K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1283 | ORGO | Organogenesis Holdings Inc. | pharma_biotech | 82 | 352 | no | 994K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1284 | STHO | Star Holdings | real_estate | 82 | 102 | no | 145K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1284 | STHO | Star Holdings | real_estate | 82 | 102 | no | 145K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1285 | IPHA | Innate Pharma SA | pharma_biotech | 81 | 6 | no | 16K |  |  | losing money; thin trading ~$16K/day | Duet | done (HC small lane, Too hard) |
 | G-1286 | SIEB | SIEBERT FINANCIAL CORP | asset_managers_brokers | 81 | 103 | no | 33K |  |  | losing money; thin trading ~$33K/day | Duet | claimed (HC large lane) |
 | G-1287 | NINE | Nine Energy Service, Inc. | energy | 81 | 546 | yes | 128K |  | fail | cash ~4 months of losses; insiders 4% | Duet | claimed (consumer large lane, 2026-12-23) |
