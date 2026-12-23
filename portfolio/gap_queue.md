@@ -1803,7 +1803,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1791 | BESS | Bimergen Energy Corp | utilities | 20 | 11 | no | 251K |  |  | losing money | Duet | open |
 | G-1792 | MPU | Mega Matrix Inc | media_entertainment | 20 | 23 | no | 827K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1793 | AHMA | AMBITIONS ENTERPRISE MANAGEMENT CO. L.L. | restaurants_leisure | 20 | 6 | no | 175K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-1794 | ZSTK | ZeroStack Corp. | banks | 20 | 42 | yes | 86K |  | fail | dilution 204%/yr; cash ~0 months of losses; insiders 59% | Duet | claimed (HC large lane) |
+| G-1794 | ZSTK | ZeroStack Corp. | banks | 20 | 42 | yes | 86K |  | fail | dilution 204%/yr; cash ~0 months of losses; insiders 59% | Duet | done: Too hard, dilution (Duet HC large lane) |
 | G-1795 | NOMA | Nomadar Corp. | restaurants_leisure | 19 | 2 | no | 37K |  |  | losing money; thin trading ~$37K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1796 | FFR | FF EAI Robotics Ecosystem Inc. | banks | 19 | 0 | no | 1,302K | yes |  |  | Duet tech large | done: Too hard |
 | G-1797 | BCTX | BriaCell Therapeutics Corp. | pharma_biotech | 19 |  | no | 831K | yes |  |  | Duet tech large | done: Too hard |

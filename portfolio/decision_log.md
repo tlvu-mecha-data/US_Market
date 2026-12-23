@@ -1979,3 +1979,6 @@ Losing money; 52-week high $536 vs $0.25 now; below the $1 listing minimum. Sour
 
 ## 2026-12-23 — CMCT (Creative Media & Community Trust): Too hard (Duet, gap queue financial micro-caps)
 Office and hotel REIT losing money; 52-week high $592 vs $6.12 now points to huge reverse splits; heavy preferred stock and debt. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ZSTK (ZeroStack): Too hard (Duet, gap queue financial micro-caps)
+Share count growing about 200% a year; 52-week high $15.04 vs $0.90 now; insiders hold 59%. Source: Webull snapshot and statements, Dec 23.
