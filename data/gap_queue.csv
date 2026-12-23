@@ -1719,7 +1719,7 @@ G-1717,INDO,Indonesia Energy Corp Ltd,energy,Oil and gas producers,NYSE,25,under
 G-1718,SLND,"Southland Holdings, Inc.",building_construction,Heavy and infrastructure construction,NYSE,25,under $300M,624,no,73194,,,losing money,False,Duet tech large,done: Too hard
 G-1719,YI,"111, Inc.",retail,Drug and specialty stores,Nasdaq,25,under $300M,"1,447",no,21544,,,losing money; thin trading ~$22K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1720,SACH,Sachem Capital Corp.,real_estate,REITs and investment vehicles,NYSE,25,under $300M,41,no,111354,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
-G-1721,PROP,Prairie Operating Co.,energy,Oil and gas producers,Nasdaq,25,under $300M,395,no,409411,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1721,PROP,Prairie Operating Co.,energy,Oil and gas producers,Nasdaq,25,under $300M,395,no,409411,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1722,BHM,"Bluerock Homes Trust, Inc.",real_estate,REITs and investment vehicles,NYSE,25,under $300M,77,no,27759,,,losing money; thin trading ~$28K/day,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-1723,WBX,Wallbox N.V.,tech_hardware,Electronic components,NYSE,25,under $300M,140,no,21663,,,losing money; thin trading ~$22K/day,True,Duet,done: Too hard (loss-making)
 G-1724,BCG,"Binah Capital Group, Inc.",banks,Specialty and consumer finance,Nasdaq,25,under $300M,196,yes,70340,,pass,insiders 5%,False,Duet,claimed
