@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: SBFG
+name: SB Financial Group, Inc. (State Bank and Trust)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: tangible book per share Sep 30, 2026 (book $23.30). Sustainable ROE 12.0% [Inference]: ROE 9-13% on book 2020-25, about 12% on tangible book.'
+market:
+  price: 26.485
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 6.248
+history:
+- year: 2020
+  net_income: 1.9552
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.3866
+- year: 2021
+  net_income: 2.5604
+  dividends: null
+  buybacks_net: 0
+  equity_end: 21.052
+- year: 2022
+  net_income: 1.7742
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.0757
+- year: 2023
+  net_income: 1.7444
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.3703
+- year: 2024
+  net_income: 1.712
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.4733
+- year: 2025
+  net_income: 2.1835
+  dividends: null
+  buybacks_net: 0
+  equity_end: 22.5043
+financial:
+  bvps: 18.65
+  sustainable_roe: 0.12
+  retention: 0.75
+  eps_normalized: 2.24
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.03
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

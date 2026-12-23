@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: ECBK
+name: ECB Bancorp, Inc. (The Everett Co-operative Bank, Everett MA)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share (Webull). Sustainable ROE 4.5% [Inference]: ROE 2-5% 2021-25.'
+market:
+  price: 20.8279
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 8.738
+history:
+- year: 2020
+  net_income: 0.5451
+  dividends: null
+  buybacks_net: 0
+  equity_end: 8.192
+- year: 2021
+  net_income: 0.4534
+  dividends: null
+  buybacks_net: 0
+  equity_end: 8.6675
+- year: 2022
+  net_income: 0.3217
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.7358
+- year: 2023
+  net_income: 0.5228
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.7469
+- year: 2024
+  net_income: 0.4782
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.4995
+- year: 2025
+  net_income: 0.935
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.5541
+financial:
+  bvps: 21.16
+  sustainable_roe: 0.045
+  retention: 1.0
+  eps_normalized: 0.95
+  growth_1_5: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

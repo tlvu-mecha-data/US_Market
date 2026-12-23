@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: BVFL
+name: BV Financial, Inc. (BayVanguard Bank)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026 (tangible $20.17). Sustainable ROE 8.0% [Inference]: ROE 6-12% 2021-25, 7.5% in Q3 2026.'
+market:
+  price: 19.83
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 8.391
+history:
+- year: 2020
+  net_income: 1.0728
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10.4272
+- year: 2021
+  net_income: 1.3223
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11.69
+- year: 2022
+  net_income: 1.4204
+  dividends: null
+  buybacks_net: 0
+  equity_end: 13.1765
+- year: 2023
+  net_income: 1.4674
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.499
+- year: 2024
+  net_income: 1.0946
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.3649
+- year: 2025
+  net_income: 1.4268
+  dividends: null
+  buybacks_net: 0
+  equity_end: 20.7622
+financial:
+  bvps: 21.95
+  sustainable_roe: 0.08
+  retention: 1.0
+  eps_normalized: 1.76
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.57
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

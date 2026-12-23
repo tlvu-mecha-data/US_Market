@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: OVBC
+name: Ohio Valley Banc Corp. (parent of The Ohio Valley Bank Company, Gallipolis, OH)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026. Sustainable ROE 8.5% [Inference]: ROE 7-10% 2020-25, 8% in 2026.'
+market:
+  price: 37.72
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 4.711
+history:
+- year: 2020
+  net_income: 2.1429
+  dividends: null
+  buybacks_net: 0
+  equity_end: 28.4753
+- year: 2021
+  net_income: 2.4541
+  dividends: null
+  buybacks_net: 0
+  equity_end: 29.7388
+- year: 2022
+  net_income: 2.7967
+  dividends: null
+  buybacks_net: 0
+  equity_end: 28.2973
+- year: 2023
+  net_income: 2.6455
+  dividends: null
+  buybacks_net: 0
+  equity_end: 30.1703
+- year: 2024
+  net_income: 2.322
+  dividends: null
+  buybacks_net: 0
+  equity_end: 31.91
+- year: 2025
+  net_income: 3.3116
+  dividends: null
+  buybacks_net: 0
+  equity_end: 36.1403
+financial:
+  bvps: 36.04
+  sustainable_roe: 0.085
+  retention: 0.72
+  eps_normalized: 3.06
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.63
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

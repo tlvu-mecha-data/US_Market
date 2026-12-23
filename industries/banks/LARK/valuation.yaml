@@ -1,0 +1,61 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: LARK
+name: Landmark Bancorp, Inc. (Landmark National Bank, Manhattan KS)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: tangible book per share Sep 30, 2026 (book $26.24; $37.4M goodwill and intangibles). Sustainable ROE 13.5% [Inference]: ROE 8-17% on book 2020-25,
+  13% in Q3 2026 (about 16% on tangible book).'
+market:
+  price: 28.3
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 6.418
+history:
+- year: 2020
+  net_income: 3.0596
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.8964
+- year: 2021
+  net_income: 2.8187
+  dividends: null
+  buybacks_net: 0
+  equity_end: 21.2668
+- year: 2022
+  net_income: 1.5492
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.5853
+- year: 2023
+  net_income: 1.9285
+  dividends: null
+  buybacks_net: 0
+  equity_end: 20.0148
+- year: 2024
+  net_income: 2.0461
+  dividends: null
+  buybacks_net: 0
+  equity_end: 21.3934
+- year: 2025
+  net_income: 2.9223
+  dividends: null
+  buybacks_net: 0
+  equity_end: 25.1848
+financial:
+  bvps: 20.68
+  sustainable_roe: 0.135
+  retention: 0.73
+  eps_normalized: 2.79
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

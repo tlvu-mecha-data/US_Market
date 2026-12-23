@@ -2448,3 +2448,182 @@ Kentucky savings bank majority-owned by its mutual holding company; ROE under 4%
 ## 2026-12-23 — ALTG — Too hard (Duet, gap queue micro-cap)
 - ALTG: Too hard. Negative equity, losses, heavy interest.
 - Revisit: after two years of profit and positive equity.
+## 2026-12-23 — NKSH (National Bankshares, Inc.) — Watch at $14.79 (Duet)
+
+- Decision: Watch. Buy $14.79; price $32.73; 0.3%/yr at today's price.
+- Why: ROE 5-16% 2020-25, about 10% on average. Below book only after a further fall.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — PEBK (Peoples Bancorp of North Carolina, Inc.) — Watch at $25.00 (Duet)
+
+- Decision: Watch. Buy $25.00; price $37.26; 10.4%/yr at today's price.
+- Why: ROE 11-14% every year 2021-25, 14.2% in Q3 2026. Steady record; price above buy.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — CFBK (CF Bankshares Inc. (parent of CFBank, NA; formerly Central Federal Corp)) — Watch at $18.70 (Duet)
+
+- Decision: Watch. Buy $18.70; price $30.62; 8.4%/yr at today's price.
+- Why: ROE 8-16% 2021-25, 12.2% in Q3 2026. Trades near book; credit trend is the thing to watch.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — RBKB (Rhinebeck Bancorp, Inc. (Rhinebeck Bank, Poughkeepsie NY)) — Watch at $3.80 (Duet)
+
+- Decision: Watch. Buy $3.80; price $12.21; -5.0%/yr at today's price.
+- Why: ROE 4-10% 2020-25 and about 6% after its mutual conversion. Earns well below its cost of capital.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — ECBK (ECB Bancorp, Inc. (The Everett Co-operative Bank, Everett MA)) — Watch at $3.32 (Duet)
+
+- Decision: Watch. Buy $3.32; price $20.8279; -8.7%/yr at today's price.
+- Why: ROE 2-5% 2021-25. Earns far below its cost of capital.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — LARK (Landmark Bancorp, Inc. (Landmark National Bank, Manhattan KS)) — Watch at $18.61 (Duet)
+
+- Decision: Watch. Buy $18.61; price $28.3; 9.8%/yr at today's price.
+- Why: ROE 8-17% on book 2020-25, 13% in Q3 2026 (about 16% on tangible book). Good returns, but the fraud loss is a control warning; re-check controls before buying.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — CBFV (CB Financial Services, Inc. (Community Bank, Carmichaels PA)) — Watch at $14.29 (Duet)
+
+- Decision: Watch. Buy $14.29; price $35.5; -1.3%/yr at today's price.
+- Why: ROE 3-18% 2021-25 (uneven: securities losses and one-off gains), ~12% adjusted in Q3 2026. Price above buy.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — BVFL (BV Financial, Inc. (BayVanguard Bank)) — Watch at $7.39 (Duet)
+
+- Decision: Watch. Buy $7.39; price $19.83; -1.5%/yr at today's price.
+- Why: ROE 6-12% 2021-25, 7.5% in Q3 2026. Near book, but returns are modest.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — SBFG (SB Financial Group, Inc. (State Bank and Trust)) — Watch at $13.82 (Duet)
+
+- Decision: Watch. Buy $13.82; price $26.485; 4.6%/yr at today's price.
+- Why: ROE 9-13% on book 2020-25, about 12% on tangible book. Steady; price above buy.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — FMBM (F&M Bank Corp. (Farmers & Merchants Bank, Timberville VA)) — Watch at $14.59 (Duet)
+
+- Decision: Watch. Buy $14.59; price $44.675; -5.7%/yr at today's price.
+- Why: ROE 4-12% 2020-25. Price well above buy.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — CZWI (Citizens Community Bancorp, Inc.) — Watch at $9.86 (Duet)
+
+- Decision: Watch. Buy $9.86; price $20.11; 3.2%/yr at today's price.
+- Why: ROE ~8% on book 2023-25 (~10% on tangible), 13.7% on tangible in Q3 2026. Watch the bad loans.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — OVBC (Ohio Valley Banc Corp. (parent of The Ohio Valley Bank Company, Gallipolis, OH)) — Watch at $15.12 (Duet)
+
+- Decision: Watch. Buy $15.12; price $37.72; -1.3%/yr at today's price.
+- Why: ROE 7-10% 2020-25, 8% in 2026. Near book; returns modest.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — LSBK (Lake Shore Bancorp, Inc. (Maryland; parent of Lake Shore Savings Bank, Dunkirk, NY; completed second-step conversion July 2025)) — Watch at $5.08 (Duet)
+
+- Decision: Watch. Buy $5.08; price $18.865; -7.8%/yr at today's price.
+- Why: ROE 5-7% 2020-25; heavy excess capital after conversion. Earns well below cost of capital.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — OBMT (Opportunity Bancorp, Inc. (formerly Eagle Bancorp Montana, Inc., ticker EBMT until ~Nov 24, 2026; parent of Opportunity Bank of Montana)) — Watch at $8.33 (Duet)
+
+- Decision: Watch. Buy $8.33; price $18.53; 0.9%/yr at today's price.
+- Why: ROE 6-9% on book 2021-25, 6% in Q3 2026. Below book but returns are low.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — ONIT (Onity Group Inc. (formerly Ocwen Financial)) — Too hard (Duet)
+
+- Decision: Too hard (leverage). $25.2301 on 2026-12-23 (Webull).
+- Why: Mortgage servicer (formerly Ocwen) with $9.7B of debt against $0.66B of equity and a long regulatory history.
+- Review when: Not expected: leverage and regulation make earnings unpredictable.
+
+## 2026-12-23 — CPSS (Consumer Portfolio Services, Inc. (CPS, Irvine CA)) — Too hard (Duet)
+
+- Decision: Too hard (leverage). $8.47 on 2026-12-23 (Webull).
+- Why: Subprime auto lender with debt ~13.6x equity, 10% delinquencies and a CEO with pledged shares.
+- Review when: Not expected.
+
+## 2026-12-23 — XYF (X Financial) — Too hard (Duet)
+
+- Decision: Too hard (regulation / policy). $5.42 on 2026-12-23 (Webull).
+- Why: Chinese online lender: Q3 2026 loss, loan volume down 87%, and the controlling holder offered to buy out minorities at $6.03 per ADS.
+- Review when: Not expected.
+
+## 2026-12-23 — PNNT (PennantPark Investment Corporation) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $3.0455 on 2026-12-23 (Webull).
+- Why: BDC whose NAV fell from $9.85 (FY21) to $6.35; dividend cut to $0.04 a month from Feb 2027.
+- Review when: NAV stable for two years and income covering the dividend.
+
+## 2026-12-23 — MFIN (Medallion Financial Corp.) — Too hard (Duet)
+
+- Decision: Too hard (management). $8.63 on 2026-12-23 (Webull).
+- Why: SEC fraud case over allegedly inflating the stock price, settled ~June 2025 ($3M company, $1M president).
+- Review when: Several years with no new conduct issues and a board change.
+
+## 2026-12-23 — FINW (FinWise Bancorp) — Too hard (Duet)
+
+- Decision: Too hard (management). $14.22 on 2026-12-23 (Webull).
+- Why: Data breach of ~600-689K customers disclosed a year late; nonperforming loans 6.3%; Q3 helped by a one-time gain.
+- Review when: Clean credit and no further conduct issues.
+
+## 2026-12-23 — INBK (First Internet Bancorp) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $20.16 on 2026-12-23 (Webull).
+- Why: Lost $35.2M in FY2025 on franchise and small-business loans; thin capital; a $200M shelf filed Dec 18, 2026.
+- Review when: Two clean years of credit and stronger capital.
+
+## 2026-12-23 — MRBK (Meridian Corporation) — Too hard (Duet)
+
+- Decision: Too hard (accounting red flag). $14.7101 on 2026-12-23 (Webull).
+- Why: Q1 2026 results revised after release; nonperforming loans 3.55% with reserves under 1% of loans.
+- Review when: Clean filings for a year and credit back under 1%.
+
+## 2026-12-23 — WHF (WhiteHorse Finance, Inc. (BDC externally managed by H.I.G. WhiteHorse Advisers, an H.I.G. Capital affiliate)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $8.06 on 2026-12-23 (Webull).
+- Why: BDC with NAV falling every year 2020-25 and core income below the dividend; exploring a sale.
+- Review when: Outcome of the sale review.
+
+## 2026-12-23 — FGBI (First Guaranty Bancshares, Inc. (parent of First Guaranty Bank, Hammond, Louisiana)) — Too hard (Duet)
+
+- Decision: Too hard (management). $8.785 on 2026-12-23 (Webull).
+- Why: Under an FDIC/Louisiana consent order since Aug 2026, below its required capital ratio, with a material weakness and a resigned auditor.
+- Review when: Consent order lifted and two clean audits.
+
+## 2026-12-23 — APUR (Aperture AC (blank-check company / SPAC)) — Too hard (Duet)
+
+- Decision: Too hard (hard to understand). $10.1500 on 2026-12-23 (Webull).
+- Why: A blank-check company (SPAC) with no business; merging into a small bitcoin-mining/computing company.
+- Review when: After the merger closes and the business reports audited results.
+
+## 2026-12-23 — MSB (Mesabi Trust) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $13.4150 on 2026-12-23 (Webull).
+- Why: Iron-ore royalty trust that depends on one mine run by Cleveland-Cliffs; income swings and arbitration with the operator.
+- Review when: Arbitration resolved and steady shipments for several years.
+
+## 2026-12-23 — CIA (Citizens, Inc. (Austin, Texas life insurance holding company; Class A shares, NYSE)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $3.065 on 2026-12-23 (Webull).
+- Why: Life insurer selling to Latin American policyholders (Venezuela in particular) with near-zero 2026 earnings.
+- Review when: Several years of steady profit.
+
+## 2026-12-23 — OPBK (OP Bancorp (parent of Open Bank)) — Too hard (Duet)
+
+- Decision: Too hard (accounting red flag). $13.559 on 2026-12-23 (Webull).
+- Why: Repeated late SEC filings (FY2024 10-K, Q1 2026 10-Q) and unexplained one-time legal costs; criticized loans doubled in Q3 2026.
+- Review when: A year of on-time filings and an explanation of the legal costs.
+
+## 2026-12-23 — GBFH (GBank Financial Holdings Inc. (GBank, Las Vegas NV)) — Too hard (Duet)
+
+- Decision: Too hard (management). $13.35 on 2026-12-23 (Webull).
+- Why: Heavy management turnover (CEO resigned 2025, CFO seat vacant) and nonperforming assets of 3.7%.
+- Review when: Stable management and credit back under 1%.
+
+## 2026-12-23 — FNWD (Finward Bancorp (Peoples Bank, Munster IN)) — Too hard (Duet)
+
+- Decision: Too hard (hard to understand). $35.5400 on 2026-12-23 (Webull).
+- Why: Being sold to First Financial Bancorp for 1.35 FFBC shares each (announced Jul 21, 2026; closing expected Q4 2026).
+- Review when: Not needed: study First Financial Bancorp instead.

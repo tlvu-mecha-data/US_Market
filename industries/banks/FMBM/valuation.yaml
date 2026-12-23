@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: FMBM
+name: F&M Bank Corp. (Farmers & Merchants Bank, Timberville VA)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026 (tangible $30.18). Sustainable ROE 9.0% [Inference]: ROE 4-12% 2020-25.'
+market:
+  price: 44.675
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 3.552
+history:
+- year: 2020
+  net_income: 2.4863
+  dividends: null
+  buybacks_net: 0
+  equity_end: 29.8526
+- year: 2021
+  net_income: 3.0626
+  dividends: null
+  buybacks_net: 0
+  equity_end: 29.4221
+- year: 2022
+  net_income: 2.4115
+  dividends: null
+  buybacks_net: 0
+  equity_end: 20.4824
+- year: 2023
+  net_income: 0.7971
+  dividends: null
+  buybacks_net: 0
+  equity_end: 22.4706
+- year: 2024
+  net_income: 2.0741
+  dividends: null
+  buybacks_net: 0
+  equity_end: 24.4318
+- year: 2025
+  net_income: 3.1606
+  dividends: null
+  buybacks_net: 0
+  equity_end: 29.4592
+financial:
+  bvps: 31.06
+  sustainable_roe: 0.09
+  retention: 0.67
+  eps_normalized: 2.8
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.69
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

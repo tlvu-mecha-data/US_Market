@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: NKSH
+name: National Bankshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026 (Webull: equity / shares). Sustainable ROE 9.5% [Inference]: ROE 5-16% 2020-25, about 10% on average.'
+market:
+  price: 32.73
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 6.371
+history:
+- year: 2020
+  net_income: 2.4798
+  dividends: null
+  buybacks_net: 0
+  equity_end: 31.1888
+- year: 2021
+  net_income: 3.2822
+  dividends: null
+  buybacks_net: 0
+  equity_end: 31.6215
+- year: 2022
+  net_income: 4.3295
+  dividends: null
+  buybacks_net: 0
+  equity_end: 20.8308
+- year: 2023
+  net_income: 2.664
+  dividends: null
+  buybacks_net: 0
+  equity_end: 23.8424
+- year: 2024
+  net_income: 1.2368
+  dividends: null
+  buybacks_net: 0
+  equity_end: 24.5796
+- year: 2025
+  net_income: 2.4874
+  dividends: null
+  buybacks_net: 0
+  equity_end: 29.0352
+financial:
+  bvps: 27.68
+  sustainable_roe: 0.095
+  retention: 0.45
+  eps_normalized: 2.63
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.74
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

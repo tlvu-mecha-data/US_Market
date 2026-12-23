@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: LSBK
+name: Lake Shore Bancorp, Inc. (Maryland; parent of Lake Shore Savings Bank, Dunkirk, NY; completed second-step conversion July 2025)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share (after the 2025 second-step conversion). Sustainable ROE 6.0% [Inference]: ROE 5-7% 2020-25; heavy excess capital after conversion.'
+market:
+  price: 18.865
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 7.836
+history:
+- year: 2020
+  net_income: 0.5649
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10.8893
+- year: 2021
+  net_income: 0.7756
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11.4067
+- year: 2022
+  net_income: 0.7165
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10.5024
+- year: 2023
+  net_income: 0.6075
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11.198
+- year: 2024
+  net_income: 0.6474
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11.565
+- year: 2025
+  net_income: 0.9667
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.0752
+financial:
+  bvps: 18.08
+  sustainable_roe: 0.06
+  retention: 0.75
+  eps_normalized: 1.08
+  growth_1_5: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

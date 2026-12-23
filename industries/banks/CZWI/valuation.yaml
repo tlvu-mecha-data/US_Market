@@ -1,0 +1,61 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: CZWI
+name: Citizens Community Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: tangible book per share Sep 30, 2026 (book $19.91). Sustainable ROE 10.5% [Inference]: ROE ~8% on book 2023-25 (~10% on tangible), 13.7% on tangible
+  in Q3 2026.'
+market:
+  price: 20.11
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 9.579
+history:
+- year: 2020
+  net_income: 1.14
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.5223
+- year: 2021
+  net_income: 1.9843
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.2692
+- year: 2022
+  net_income: 1.6893
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.0274
+- year: 2023
+  net_income: 1.2473
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.6019
+- year: 2024
+  net_income: 1.3399
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.9407
+- year: 2025
+  net_income: 1.4555
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.5419
+financial:
+  bvps: 16.62
+  sustainable_roe: 0.105
+  retention: 0.76
+  eps_normalized: 1.75
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.86
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

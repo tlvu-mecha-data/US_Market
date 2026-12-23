@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: PEBK
+name: Peoples Bancorp of North Carolina, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026. Sustainable ROE 13.0% [Inference]: ROE 11-14% every year 2021-25, 14.2% in Q3 2026.'
+market:
+  price: 37.26
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 5.461
+history:
+- year: 2020
+  net_income: 1.9506
+  dividends: null
+  buybacks_net: 0
+  equity_end: 24.1726
+- year: 2021
+  net_income: 2.6323
+  dividends: null
+  buybacks_net: 0
+  equity_end: 25.1466
+- year: 2022
+  net_income: 2.848
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.6621
+- year: 2023
+  net_income: 2.771
+  dividends: null
+  buybacks_net: 0
+  equity_end: 21.8658
+- year: 2024
+  net_income: 2.9826
+  dividends: null
+  buybacks_net: 0
+  equity_end: 23.9229
+- year: 2025
+  net_income: 3.6245
+  dividends: null
+  buybacks_net: 0
+  equity_end: 28.7791
+financial:
+  bvps: 29.63
+  sustainable_roe: 0.13
+  retention: 0.78
+  eps_normalized: 3.85
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.14
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

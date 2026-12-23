@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: OBMT
+name: Opportunity Bancorp, Inc. (formerly Eagle Bancorp Montana, Inc., ticker EBMT until ~Nov 24, 2026; parent of Opportunity Bank of Montana)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: tangible book per share Sep 30, 2026 (equity less $17.4M intangibles). Sustainable ROE 8.0% [Inference]: ROE 6-9% on book 2021-25, 6% in Q3 2026.'
+market:
+  price: 18.53
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 7.965
+history:
+- year: 2020
+  net_income: 3.1092
+  dividends: null
+  buybacks_net: 0
+  equity_end: 22.5724
+- year: 2021
+  net_income: 2.1664
+  dividends: null
+  buybacks_net: 0
+  equity_end: 23.066
+- year: 2022
+  net_income: 1.4488
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.7871
+- year: 2023
+  net_income: 1.2895
+  dividends: null
+  buybacks_net: 0
+  equity_end: 21.1148
+- year: 2024
+  net_income: 1.245
+  dividends: null
+  buybacks_net: 0
+  equity_end: 21.7717
+- year: 2025
+  net_income: 1.8961
+  dividends: null
+  buybacks_net: 0
+  equity_end: 24.104
+financial:
+  bvps: 21.94
+  sustainable_roe: 0.08
+  retention: 0.7
+  eps_normalized: 1.76
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.57
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: CFBK
+name: CF Bankshares Inc. (parent of CFBank, NA; formerly Central Federal Corp)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book = tangible per share Sep 30, 2026. Sustainable ROE 11.0% [Inference]: ROE 8-16% 2021-25, 12.2% in Q3 2026.'
+market:
+  price: 30.62
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 6.766
+history:
+- year: 2020
+  net_income: 4.4749
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.7893
+- year: 2021
+  net_income: 2.7747
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.2808
+- year: 2022
+  net_income: 2.7794
+  dividends: null
+  buybacks_net: 0
+  equity_end: 21.4333
+- year: 2023
+  net_income: 2.6269
+  dividends: null
+  buybacks_net: 0
+  equity_end: 23.7373
+- year: 2024
+  net_income: 2.0647
+  dividends: null
+  buybacks_net: 0
+  equity_end: 26.3097
+- year: 2025
+  net_income: 2.685
+  dividends: null
+  buybacks_net: 0
+  equity_end: 28.7342
+financial:
+  bvps: 29.83
+  sustainable_roe: 0.11
+  retention: 0.88
+  eps_normalized: 3.28
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.91
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4
