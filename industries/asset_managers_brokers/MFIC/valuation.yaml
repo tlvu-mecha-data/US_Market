@@ -1,0 +1,89 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: MFIC
+name: MidCap Financial Investment Corporation
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: Pending sale to Ares Capital (announced Oct 27, 2026) for about $1.21 a share in cash plus about $9.67 a share in Ares Capital stock ($10.88 at announcement), expected to close in the first
+  half of 2027; the value now rides mostly on Ares Capital's share price, and net asset value per share has shrunk every year for a decade.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Business development company externally managed by an Apollo affiliate. TTM EPS -$0.84 (losses in each of the last four quarters as investment write-downs of $44-61m a quarter outran operating income
+  of $27.6-34.3m a quarter, Webull quarterly income statements). NAV $12.86/share at Sept 30, 2026 (equity $1.06bn on 82.4m shares, no preferred), price 0.77x NAV. Dividend $0.31 a quarter ($1.24 a year,
+  12.6%). NAV per share fell from $21.83 (fiscal 2016) to $14.18 (2025) and $12.86 now; ROE -9.9% to 11.8% 2016-25 (4.7% in 2025). Debt $1.58bn, about 59% of assets. Diluted shares fell from 93m (Q4 2025)
+  to 82m (Q2-Q3 2026). Fiscal years to March 31 through 2022, then calendar years; Webull shows no row for the 2022 nine-month transition period, and no income statement row for fiscal 2016, so that year
+  is left out. Risk screen: news shows the pending Ares Capital merger (needs MFIC holder approval), analyst downgrades after it, and the executive chairman resigning in June 2026; no going-concern, delisting
+  or auditor item found; did not read the filings.'
+market:
+  price: 9.86
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 82.37
+history:
+- year: 2017
+  revenue: null
+  net_income: 0.25
+  dividends: 2.1
+  buybacks_net: null
+  equity_end: 20.23
+- year: 2018
+  revenue: null
+  net_income: 1.19
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 19.67
+- year: 2019
+  revenue: null
+  net_income: 1.02
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 19.06
+- year: 2020
+  revenue: null
+  net_income: -1.73
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 15.7
+- year: 2021
+  revenue: null
+  net_income: 1.71
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 15.88
+- year: 2022
+  revenue: null
+  net_income: 1.28
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 15.79
+- year: 2023
+  revenue: null
+  net_income: 1.82
+  dividends: 2.27
+  buybacks_net: null
+  equity_end: 15.41
+- year: 2024
+  revenue: null
+  net_income: 1.27
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 14.98
+- year: 2025
+  revenue: null
+  net_income: 0.68
+  dividends: 1.45
+  buybacks_net: null
+  equity_end: 14.18
+financial:
+  bvps: 12.86
+  sustainable_roe: 0.06
+  retention: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

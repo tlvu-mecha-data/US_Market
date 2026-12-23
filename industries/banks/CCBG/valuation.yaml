@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CCBG
+name: Capital City Bank Group, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.66 (12.1x), 2025 EPS $3.60; book $33.53/share (1.32x; no preferred stock; Sept 30, 2026 equity $573.9m on 17.11m shares), dividend $1.00 in 2025 and $0.27 a quarter since March 2026 ($1.08
+  a year, 2.4%). ROE 3.9-4.3% in 2016-17 (2017 hit by a $4.1m tax-law charge), 8.5-9.8% in 2018-22, 11.2-12.4% in 2023-25. 2026 quarters EPS $0.92, $0.95, $0.99. Goodwill $89.1m (tangible book ~$28.33/share),
+  unrealized losses in equity $23.1m. Shares flat: diluted 17.06m (2016) to 17.10m (2025). Minority interest in 2020-24 came from its mortgage joint venture. Assets $4.4bn, loans $2.46bn, deposits $3.67bn.
+  Price down from a 52-week high of $53.09. Risk screen: Webull news and filings (10-K, 10-Qs through Sept 2026) show regular results, a dividend raise and analyst moves only; no going-concern, delisting,
+  auditor change, big share issuance or merger seen; related-party lending to the founding family and lawsuits not checked.'
+market:
+  price: 44.25
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 17.11
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.6885
+  dividends: 0.17
+  buybacks_net: null
+  equity_end: 16.3356
+- year: 2017
+  revenue: null
+  net_income: 0.6385
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 16.7291
+- year: 2018
+  revenue: null
+  net_income: 1.5361
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 18.0675
+- year: 2019
+  revenue: null
+  net_income: 1.8308
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 19.4983
+- year: 2020
+  revenue: null
+  net_income: 1.8771
+  dividends: 0.57
+  buybacks_net: null
+  equity_end: 20.4184
+- year: 2021
+  revenue: null
+  net_income: 1.9769
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 23.3793
+- year: 2022
+  revenue: null
+  net_income: 1.9671
+  dividends: 0.66
+  buybacks_net: null
+  equity_end: 23.3145
+- year: 2023
+  revenue: null
+  net_income: 3.0698
+  dividends: 0.76
+  buybacks_net: null
+  equity_end: 26.4322
+- year: 2024
+  revenue: null
+  net_income: 3.1183
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 29.18
+- year: 2025
+  revenue: null
+  net_income: 3.5994
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 32.36
+financial:
+  bvps: 33.53
+  sustainable_roe: 0.11
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

@@ -2048,3 +2048,24 @@ Mortgage brokerage losing money; price $0.29. Source: Webull snapshot and statem
 
 ## 2026-12-23 — BTCT (BTC Digital): Too hard (Duet, gap queue financial micro-caps)
 Bitcoin miner losing money; price $0.56. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — CCBG (Capital City Bank Group) — Watch, buy $25.24 (Duet)
+- Price $44.25 (Webull, Dec 23). Family-led north Florida bank whose ROE rose from 8.5-10% to 11-12% after rates went up, with a flat share count; at 1.32x book it is priced for that higher ROE lasting. ~7%/yr at today's price. Write-up: industries/banks/CCBG/.
+
+## 2026-12-23 — CCNE (CNB Financial Corporation) — Watch, buy $21.66 (Duet)
+- Price $28.48 (Webull, Dec 23). Pennsylvania bank at about 1.0x common book earning ~12% ROE in 2026 after the ESSA deal; 9-14% ROE record. ~13%/yr at today's price. Write-up: industries/banks/CCNE/.
+
+## 2026-12-23 — EQBK (Equity Bancshares, Inc.) — Watch, buy $26.66 (Duet)
+- Price $40.92 (Webull, Dec 23). Kansas acquirer bank near 1.0x book, ~13% ROE in 2026 but a choppy record of one-off losses; Lincoln Bank deal pending. ~10%/yr at today's price. Write-up: industries/banks/EQBK/.
+
+## 2026-12-23 — FMNB (Farmers National Banc) — Watch, buy $9.16 (Duet)
+- Price $12.57 (Webull, Dec 23). Ohio community bank earning 10-13% on book with a 5.7% dividend, but EPS flat since 2021 despite stock-funded deals (Middlefield in Q1 2026) and tangible book only ~$6.93 after bond losses. ~12%/yr at today's price. Write-up: industries/banks/FMNB/.
+
+## 2026-12-23 — GSBD (Goldman Sachs BDC, Inc.) — Rejected (Duet)
+- Price $7.32 (Webull, Dec 23). BDC at 0.63x NAV, but NAV per share fell every year from $18.31 (2016) to $11.70 as payouts ran above earnings; dividend cut to $0.32 a quarter. Write-up: industries/asset_managers_brokers/GSBD/.
+
+## 2026-12-23 — MFIC (MidCap Financial Investment Corporation) — Too hard (Duet)
+- Price $9.86 (Webull, Dec 23). Apollo-managed BDC agreed in Oct 2026 to be bought by Ares Capital for ~$1.21 cash plus ~$9.67 in ARCC stock; NAV per share fell from $21.83 to $12.86 over the decade. Write-up: industries/asset_managers_brokers/MFIC/.
+
+## 2026-12-23 — TIGR (UP Fintech Holding) — Too hard (Duet)
+- Price $4.20 (Webull, Dec 23). Online broker (Tiger Brokers) fined about RMB 411m by China's securities regulator in May 2026, which also said it will eliminate illegal cross-border trading by offshore brokers; how much of the business that removes is unknown and profit has swung from losses to 22% ROE. No expected return set. Write-up: industries/asset_managers_brokers/TIGR/.

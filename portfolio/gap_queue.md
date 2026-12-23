@@ -428,15 +428,15 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0416 | QFIN | Qfin Holdings, Inc. | banks | 850 | 1,119 | yes | 22,574K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0417 | CRVS | Corvus Pharmaceuticals, Inc. | pharma_biotech | 850 |  | no | 13,951K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0418 | RERE | ATRenew Inc. | retail | 840 | 3,801 | yes | 2,559K |  |  |  | Duet | claimed (consumer mid/small lane) |
-| G-0419 | CCNE | CNB FINANCIAL CORP/PA | banks | 839 | 345 | yes | 5,874K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0419 | ~~CCNE~~ | CNB FINANCIAL CORP/PA | banks | 839 | 345 | yes | 5,874K |  |  |  | Duet (mid/small financials lane) | done |
 | G-0420 | SLGL | Sol-Gel Technologies Ltd. | pharma_biotech | 838 | 1 | no | 52,402K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0421 | MLAB | MESA LABORATORIES INC /CO/ | industrial_machinery | 838 | 252 | yes | 15,515K |  |  |  | Duet | open |
-| G-0422 | EQBK | EQUITY BANCSHARES INC | banks | 836 | 322 | yes | 6,613K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0422 | ~~EQBK~~ | EQUITY BANCSHARES INC | banks | 836 | 322 | yes | 6,613K |  |  |  | Duet (mid/small financials lane) | done |
 | G-0423 | KPLT | Katapult Holdings, Inc. | business_services | 830 | 982 | yes | 2,463K |  |  |  | Duet | claimed (HC small lane) |
 | G-0424 | BBTX | Bambusa Therapeutics, Inc. | pharma_biotech | 821 |  | no | 5,403K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0425 | MAX | MediaAlpha, Inc. | business_services | 820 | 1,256 | yes | 8,918K |  |  |  | Duet | claimed (HC small lane) |
-| G-0426 | MFIC | MidCap Financial Investment Corp | asset_managers_brokers | 814 | 280 | no | 6,790K |  |  |  | Duet (mid/small financials lane) | claimed |
-| G-0427 | GSBD | Goldman Sachs BDC, Inc. | asset_managers_brokers | 813 | 324 | yes | 12,004K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0426 | ~~MFIC~~ | MidCap Financial Investment Corp | asset_managers_brokers | 814 | 280 | no | 6,790K |  |  |  | Duet (mid/small financials lane) | done |
+| G-0427 | ~~GSBD~~ | Goldman Sachs BDC, Inc. | asset_managers_brokers | 813 | 324 | yes | 12,004K |  |  |  | Duet (mid/small financials lane) | done |
 | G-0428 | SGHT | Sight Sciences, Inc. | medical_devices | 809 | 89 | no | 7,648K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0429 | ARDX | ARDELYX, INC. | pharma_biotech | 808 | 469 | no | 16,307K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0430 | LXRX | LEXICON PHARMACEUTICALS, INC. | pharma_biotech | 808 | 39 | no | 4,740K |  |  |  | Duet | done (HC small lane, Too hard) |
@@ -456,15 +456,15 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0444 | ONT | Onterris, Inc. | business_services | 770 | 751 | no | 9,856K |  |  |  | Duet | open |
 | G-0445 | THFF | FIRST FINANCIAL CORP /IN/ | banks | 768 | 286 | yes | 7,289K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0446 | SLDB | Solid Biosciences Inc. | pharma_biotech | 766 | 89 | no | 12,480K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0447 | TIGR | UP Fintech Holding Ltd | asset_managers_brokers | 761 | 685 | yes | 10,565K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0447 | ~~TIGR~~ | UP Fintech Holding Ltd | asset_managers_brokers | 761 | 685 | yes | 10,565K |  |  |  | Duet (mid/small financials lane) | done |
 | G-0448 | PXED | Phoenix Education Partners, Inc. | business_services | 761 | 1,028 | yes | 3,407K |  |  |  | Duet | claimed (HC small lane) |
 | G-0449 | LTGO | Latigo Biotherapeutics, Inc. | pharma_biotech | 758 |  | no | 6,625K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0450 | QMCO | QUANTUM CORP /DE/ | tech_hardware | 758 | 323 | no | 27,769K |  |  |  | Duet tech large | done: Too hard |
-| G-0451 | CCBG | CAPITAL CITY BANK GROUP INC | banks | 757 | 255 | yes | 3,835K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0451 | ~~CCBG~~ | CAPITAL CITY BANK GROUP INC | banks | 757 | 255 | yes | 3,835K |  |  |  | Duet (mid/small financials lane) | done |
 | G-0452 | APMD | Apnimed, Inc. | pharma_biotech | 757 | 99 | yes | 6,353K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0453 | MGTX | MeiraGTx Holdings plc | pharma_biotech | 754 | 402 | yes | 6,716K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0454 | HELP | Helus Pharma Inc. | pharma_biotech | 752 | 1 | no | 16,552K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0455 | FMNB | FARMERS NATIONAL BANC CORP /OH/ | banks | 747 | 242 | yes | 5,525K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0455 | ~~FMNB~~ | FARMERS NATIONAL BANC CORP /OH/ | banks | 747 | 242 | yes | 5,525K |  |  |  | Duet (mid/small financials lane) | done |
 | G-0456 | BGIN | BGIN BLOCKCHAIN Ltd | banks | 746 | 3 | no | 2,526K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0457 | CYD | CHINA YUCHAI INTERNATIONAL LTD | industrial_machinery | 743 | 3,762 | yes | 2,175K |  |  |  | Duet | claimed (HC small lane) |
 | G-0458 | MPB | MID PENN BANCORP INC | banks | 742 | 277 | yes | 5,550K |  |  |  | Duet (mid/small financials lane) | claimed |

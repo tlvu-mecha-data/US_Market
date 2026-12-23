@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: EQBK
+name: Equity Bancshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $4.50 (9.1x); 2025 EPS was only $1.23 because non-interest income was -$16.0m (Webull annual income statement; [Inference] most likely losses on selling bonds, which it also did in 2023).
+  Q2-Q3 2026 earned $1.27-1.29 a share (about 13% ROE annualized). Book $39.57/share (1.03x; no preferred stock). Dividend raised to $0.22 a quarter in Q3 2026 ($0.88 a year, 2.2%). ROE swings: -16.9% in
+  2020 (big non-interest expense of $209m that year), 1.8% in 2023, 3.4% in 2025, otherwise 4.4-12.7%. Sept 30, 2026: assets $7.59bn, deposits $6.17bn, goodwill $105.4m and intangibles $26.5m (tangible
+  book ~$33.18/share, 1.23x), unrealized bond losses $40.4m. Diluted shares rose from 8.8m (2016) to 18.5m (2025) and ~20.8m in 2026 through share-funded deals; buyback plan of up to 1m shares approved.
+  Risk screen: news shows a pending purchase of Lincoln Bank Corp (Iowa) expected to close in Q4 2026 (pro forma assets ~$9.1bn per the Q3 call summary), many analyst notes (targets $52-60), and the buyback;
+  no going-concern, delisting, auditor or regulator item found; did not read the filings.'
+market:
+  price: 40.92
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 20.62
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.07
+  dividends: 0
+  buybacks_net: null
+  equity_end: 22.09
+- year: 2017
+  revenue: null
+  net_income: 1.62
+  dividends: 0
+  buybacks_net: null
+  equity_end: 25.62
+- year: 2018
+  revenue: null
+  net_income: 2.28
+  dividends: 0
+  buybacks_net: null
+  equity_end: 28.54
+- year: 2019
+  revenue: null
+  net_income: 1.61
+  dividends: 0
+  buybacks_net: null
+  equity_end: 30.95
+- year: 2020
+  revenue: null
+  net_income: -4.97
+  dividends: 0
+  buybacks_net: null
+  equity_end: 28.04
+- year: 2021
+  revenue: null
+  net_income: 3.43
+  dividends: 0
+  buybacks_net: null
+  equity_end: 29.87
+- year: 2022
+  revenue: null
+  net_income: 3.51
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 25.74
+- year: 2023
+  revenue: null
+  net_income: 0.5
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 29.32
+- year: 2024
+  revenue: null
+  net_income: 4.0
+  dividends: 0.54
+  buybacks_net: null
+  equity_end: 34.02
+- year: 2025
+  revenue: null
+  net_income: 1.23
+  dividends: 0.66
+  buybacks_net: null
+  equity_end: 38.62
+financial:
+  bvps: 39.57
+  sustainable_roe: 0.105
+  retention: 0.8
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

@@ -1,0 +1,89 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: TIGR
+name: UP Fintech Holding Ltd (ADR)
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: China's securities regulator (CSRC) in May 2026 fined it RMB 411m and announced it will eliminate illegal cross-border trading by offshore brokers such as Tiger Brokers; how much of the
+  client base and profit that removes is not known, and profit has swung with trading booms (loss in 2022, ROE 22% in 2025). Same verdict as Futu.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Per ADS (1 ADS = 15 Class A shares). TTM EPS $0.55 (7.6x), 2025 EPS $0.91; book $5.25/ADS (0.80x; no preferred, $5.3m minority interest left out; Sept 30, 2026 equity $940m on 2,683.9m shares =
+  178.9m ADS), no dividend. Q1 2026 net loss of $26.9m after a $59.7m one-off CSRC penalty (per its Q2 call); Q2 and Q3 2026 net income $39.4m and $46.4m. ROE -68% (2018), -4% (2019), 4-7% (2020-23), 10.5%
+  (2024), 22.3% (2025). Diluted shares rose from 1,752m (2019) to 2,808m (2025) and 2,760m in Q3 2026; a $50m buyback was approved in mid-2026. Total assets $9.9bn are mostly client-related receivables
+  and payables (payables $6.3bn). Price down from a 52-week high of $11.35 and fell 7% today. Risk screen: CSRC Beijing fine of ~RMB 411m (RMB 308.1m penalty plus RMB 103.1m confiscated income) for unlicensed
+  cross-border securities business and a stated plan to eliminate such business; shares fell 38% on May 22, 2026; no going-concern, delisting or reverse-split notices seen in Webull news or the filing list;
+  the share of revenue from mainland clients could not be checked (20-F not read).'
+market:
+  price: 4.195
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 178.93
+history:
+- year: 2017
+  revenue: null
+  net_income: -0.0564
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.1115
+- year: 2018
+  revenue: null
+  net_income: -0.3248
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.1835
+- year: 2019
+  revenue: null
+  net_income: -0.0564
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.5033
+- year: 2020
+  revenue: null
+  net_income: 0.1115
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.6582
+- year: 2021
+  revenue: null
+  net_income: 0.0943
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.7099
+- year: 2022
+  revenue: null
+  net_income: -0.0143
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.8922
+- year: 2023
+  revenue: null
+  net_income: 0.2012
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.1205
+- year: 2024
+  revenue: null
+  net_income: 0.3595
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.7225
+- year: 2025
+  revenue: null
+  net_income: 0.913
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.8661
+financial:
+  bvps: 5.25
+  sustainable_roe: 0.1
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

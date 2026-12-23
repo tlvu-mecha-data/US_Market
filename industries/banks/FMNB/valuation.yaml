@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FMNB
+name: Farmers National Banc Corp.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.39 (9.1x), 2025 EPS $1.45; book $12.09/share (1.04x; no preferred stock; Sept 30, 2026 equity $716.5m on 59.25m shares), dividend $0.68 in 2025 and $0.18 a quarter from Q3 2026 ($0.72,
+  5.7%). ROE 10.0-15.9% every year 2016-25 (12.2% in 2025), flattered since 2022 by a book cut by bond losses. Goodwill $270.5m and intangibles $35.5m (tangible book ~$6.93/share); unrealized losses in
+  equity $218.7m (~$3.69/share). Shares jumped from 37.65m (Q4 2025 diluted) to 59.25m after buying Middlefield Banc for stock in Q1 2026, and from 27.2m (2016) through earlier stock-funded deals. 2026
+  quarters GAAP EPS $0.36, $0.39, $0.25 (Q3 fee income fell to $7.9m from $14.4m; adjusted $0.47 per Benzinga). Assets $7.1bn, loans $4.80bn, deposits $5.81bn. Risk screen: Webull news and filings show
+  the Middlefield merger (approved, closing Q1 2026), results and analyst moves (Raymond James downgrade Nov 2026); the March 2026 10-K/A only added a clawback-policy exhibit; no going-concern, delisting,
+  auditor change or regulator action seen; cause of the weak Q3 fee line and lawsuits not checked.'
+market:
+  price: 12.57
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 59.25
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.7555
+  dividends: 0.16
+  buybacks_net: null
+  equity_end: 7.883
+- year: 2017
+  revenue: null
+  net_income: 0.8223
+  dividends: 0.22
+  buybacks_net: null
+  equity_end: 8.7886
+- year: 2018
+  revenue: null
+  net_income: 1.1643
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: 9.4387
+- year: 2019
+  revenue: null
+  net_income: 1.2828
+  dividends: 0.38
+  buybacks_net: null
+  equity_end: 10.8168
+- year: 2020
+  revenue: null
+  net_income: 1.4748
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 12.4191
+- year: 2021
+  revenue: null
+  net_income: 1.7706
+  dividends: 0.47
+  buybacks_net: null
+  equity_end: 13.9368
+- year: 2022
+  revenue: null
+  net_income: 1.786
+  dividends: 0.65
+  buybacks_net: null
+  equity_end: 8.583
+- year: 2023
+  revenue: null
+  net_income: 1.3316
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 10.7836
+- year: 2024
+  revenue: null
+  net_income: 1.2249
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 10.8028
+- year: 2025
+  revenue: null
+  net_income: 1.4505
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 12.9
+financial:
+  bvps: 12.09
+  sustainable_roe: 0.11
+  retention: 0.5
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
