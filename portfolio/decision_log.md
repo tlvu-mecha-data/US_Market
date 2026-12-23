@@ -3809,3 +3809,6 @@ Virginia bank with losses in 2023-24 after fintech-partner problems and a regula
 
 ## 2026-12-23 — FRST (Primis Financial): Too hard (Duet, gap queue financial micro-caps)
 Virginia bank with losses in 2023-24 and restated results; 2025 profit (ROE 15.6%) includes one-off gains. Price $12.72 vs book $17.57. Revisit after two clean years. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — CD (Chaince Digital): Too hard (Duet, gap queue financial micro-caps)
+Losing money (last 12 months about -$10.82 a share); per-share data distorted; price $2.82, down from $12.61. Source: Webull snapshot and statements, Dec 23.
