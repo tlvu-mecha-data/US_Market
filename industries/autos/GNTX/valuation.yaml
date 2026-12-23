@@ -14,9 +14,9 @@ source: "Webull annual statements FY2018-FY2025 and balance sheet Q3 2026; Q3 20
 notes: "Deep dive 2026-12-21 (Duet). 9M 2026: sales $1,974.5M (automotive $1,693.5M), net income $303.7M, EPS $1.44; Q3 sales $647.7M, GM 33.4%, EPS $0.43 (adj. $0.47); buybacks 11.6M shares $270.2M YTD. FY2026 guide: revenue ~$2.65B, GM 34.0-34.5%, opex $395-410M, tax 16-16.5%, capex $100-115M, D&A $100-105M. 2027 revenue $2.80-2.90B (light-vehicle production ~-1%). No debt; cash $136.4M + ST investments $9.2M + LT investments $233.6M (30 Sep 2026). 205.3M shares. Bought VOXX International (premium audio, Klipsch etc.) in 2025."
 
 market:
-  price: 19.60             # USD per share, Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 19.69  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 206    # 205.3M outstanding (Webull Q3 2026) plus small dilution
 
 balance_sheet:

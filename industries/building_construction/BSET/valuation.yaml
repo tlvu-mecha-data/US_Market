@@ -14,9 +14,9 @@ source: "Webull annual statements FY2019-FY2025 (years end late Nov), quarters t
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 7). Makes furniture in Virginia and sells it through ~90 Bassett stores, wholesale and online [Reference]. Sold its logistics arm (Zenith) in FY2022, a ~$40M gain shown as discontinued [Fact, Webull extra items]. Operating profit swings: -$0.6M, -$17.5M, $24.3M, $34.9M, -$3.1M, -$16.3M, $7.8M (FY2019-25); TTM ~$8.5M [Fact, Webull]. No debt; cash and investments $53M (Aug 2026). Dividend $0.20/quarter (~$6.9M a year)."
 
 market:
-  price: 19.33             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 17.52  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 8.64   # Q3 FY2026 diluted average
 
 balance_sheet:

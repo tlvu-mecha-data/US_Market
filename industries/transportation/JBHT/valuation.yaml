@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and Q4 2025-Q3 2026. FY2025 chec
 notes: "Deep dive 2026-12-18 (Duet thread). 2017 net income excludes the ~$309M one-off tax-reform gain (reported $686M, normal ~$377M). Capex shown is gross; proceeds from equipment sales are not netted (net capex 2025 ~$575M per release). Maintenance capex = D&A (trucks, containers, chassis wear out). SBC inside net income; exact figure TODO (10-K cash flow)."
 
 market:
-  price: 219.34            # close 2026-12-17 (Webull pre_close, read 2026-12-18 ~11:00 ET; intraday $222.26)
-  price_date: "2026-12-17"
+  price: 222.05  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 94.65  # Q3 2026 diluted weighted average (Webull)
 

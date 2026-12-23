@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; F
 notes: "Deep dive 2026-12-18 (Duet thread). 2017 net income excludes the $33.9M one-off tax-reform gain. 2025 includes a net real estate gain (adjusted EPS $9.11 vs $9.52). No dividends, almost no buybacks: all profit is kept and spent on terminals and trucks. Maintenance capex = D&A. SBC: TODO exact from 10-K (small; shares grew only ~4% since 2016), inside net income."
 
 market:
-  price: 308.14            # close 2026-12-17 (Webull pre_close, read 2026-12-18; intraday $314.61)
-  price_date: "2026-12-17"
+  price: 314.32  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 26.815 # Q3 2026 diluted weighted average (Webull)
 

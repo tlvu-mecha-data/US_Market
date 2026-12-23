@@ -15,9 +15,9 @@ source: Webull annual statements FY2021-2026 (March years), Q2 FY2027 balance sh
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). US government consulting and technology (defense, intelligence, civil
   agencies). The it_services study listed it as Watch not now. Sept 30, 2026 debt 4,410, cash 334.
 market:
-  price: 107.32
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 107.76  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 120
 balance_sheet:
   short_term_debt: 19

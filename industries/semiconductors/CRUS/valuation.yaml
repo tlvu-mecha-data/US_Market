@@ -14,9 +14,9 @@ source: "Webull annual statements FY2017-FY2026 and quarterly Q1-Q2 FY2027 (data
 notes: "Deep dive 2026-12-18 (Duet thread). H1 FY2027 revenue $1,019M, net income $192M. Q3 FY2027 guide: revenue $510-570M, gross margin 51-53%, GAAP opex $184-190M incl. ~$21M SBC and ~$9M Inventum deal costs. SBC ~$80M a year is already inside net income."
 
 market:
-  price: 108.25            # Webull, 2026-12-18 intraday (close 2026-12-17 $110.45)
-  price_date: "2026-12-18"
-  price_source: "Webull"
+  price: 108.66  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 50.5   # 49.5M outstanding at 26 Sep 2026 + ~1M of RSUs/options (Q2 FY27 diluted average 51.5M before the buyback)
 
 balance_sheet:

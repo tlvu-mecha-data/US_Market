@@ -14,9 +14,9 @@ source: "Webull annual statements FY2020-FY2026 (years end ~31 Jan), quarters to
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). Brands: Tommy Bahama (incl. restaurants/bars), Lilly Pulitzer, Johnny Was (bought FY2023, written down FY2024 and FY2026), Southern Tide, Duck Head [Reference]. 9 Dec 2026: full-year (FY ending Jan 2027) adjusted EPS guidance cut from $1.60-2.00 to $0.80-1.00, GAAP EPS $1.89-2.09 (includes a ~$29M gain in Q2), sales $1.42-1.44B; Q4 adjusted EPS guided to a loss (Webull news). Dividend ~$2.80 a year (~12% yield) is well above earnings. Big capex FY2025-26 ($134M, $108M) for a new distribution centre [Reference]. Leases (~$427M other liabilities) treated as rent."
 
 market:
-  price: 23.56             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 23.05  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 15.0   # Q3 FY2027 diluted average
 
 balance_sheet:

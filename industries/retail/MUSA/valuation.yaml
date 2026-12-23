@@ -15,9 +15,9 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Net income $155M (2019) -> $673M (2022 peak) -> $471M (2025); TTM $663M on high 2026 fuel prices and margins (revenue Q2-Q3 2026 ~$6.8-6.9B a quarter vs ~$4.8B). Normal net income taken at ~$500M. Shares 32.3M (2018) -> 18.1M: buybacks above 100% of profit, partly with debt."
 
 market:
-  price: 480.50            # Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 488.11  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 18.3   # 18.1M outstanding 30 Sep 2026; Q3 diluted 18.36M
 
 balance_sheet:

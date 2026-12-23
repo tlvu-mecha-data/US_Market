@@ -17,9 +17,9 @@ notes: 'TTM EPS $4.44 (14x), book $83.85/share (0.76x; no preferred stock), divi
   months revenue was flat ($1.51bn) but costs rose $240m, so pre-tax profit fell from $417m to $179m (10-Q filed Nov 3, 2026; management''s own explanation was not in the part of the filing I could read).
   Debt is ~85% of assets (mostly funding for loans and servicing rights).'
 market:
-  price: 63.88
-  price_date: '2026-12-22'
-  price_source: Webull close
+  price: 63.88  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 52.0
 history:
 - year: 2016

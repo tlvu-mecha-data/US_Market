@@ -15,9 +15,9 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end late June; FY2
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Operating margin 4-7% FY2019-24, 9.5% FY2025, 10.7% FY2026; TTM net income $501M. Valued on normal earnings below today's (~$420M) because the Chili's surge may fade [Inference]. Equity negative FY2019-23, so ROE is not usable; judged per share. The restaurant study (row 64) had it on 'watch, not now'."
 
 market:
-  price: 219.67            # Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 213.03  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 43.0   # Q1 FY2027 diluted average; 41.9M outstanding
 
 balance_sheet:

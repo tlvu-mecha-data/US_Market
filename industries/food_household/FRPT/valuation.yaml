@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). 2025 net income $139m includes a $68m tax benefit. Q1 2026 has a $58m non-operating gain (TODO what). Shares 48.3m out at Q3 2026 (diluted 54.7m counts convertible notes, which are in debt here). Owner earnings leave out growth capex."
 
 market:
-  price: 62.40             # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 62.28  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 48.3   # shares outstanding 30 Sep 2026 (converts counted as debt)
 

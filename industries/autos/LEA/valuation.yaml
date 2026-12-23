@@ -15,9 +15,9 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (3 Oct 2
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Restructuring and other unusual charges recur every year ($146-277M in 2023-25); Webull 'normalised' EPS (adds them back) $13.91 in 2025 vs GAAP $8.15. Revenue ~$23B flat since 2023. Shares 62.9M (2018) -> 48.2M."
 
 market:
-  price: 98.11             # Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 99.44  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 49.9   # Q3 2026 diluted average
 
 balance_sheet:

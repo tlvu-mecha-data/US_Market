@@ -14,9 +14,9 @@ notes: 'TTM EPS $1.27 (9.6x), book $14.34/share (0.84x). ROE on start-of-year bo
   Jersey. Normal ROE 8.5%, below our 12% bar. Filing check (Sept 2026 10-Q): common book $7.54bn after taking out $354m preferred, on 550.6m shares = $13.70 (Webull''s $14.34 included preferred); held-to-maturity
   bonds $3.7bn; ~8m shares bought back in 2026; Providence and Bluevine deals pending (early 2027).'
 market:
-  price: 12.1
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 12.07  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 550.6
 history:
 - year: 2016

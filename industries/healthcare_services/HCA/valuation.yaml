@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Book equity negative (HCA holders -$8.1B at Q3 2026) after ~$37B of buybacks 2021-25, so ROE is n/a; judge on return on capital used. Webull net income is after the partners' (noncontrolling interests) share; partners' ~$1.0B a year is taken out of owner earnings, so minority_interest is 0 here. Buy price by override: intrinsic $262 less 35% = $170 (the 20%-a-year shareholder price, $218, is higher). See research.md section 6."
 
 market:
-  price: 490.26            # USD per share, close 2026-12-18 (Webull pre_close; ~$486 intraday 2026-12-21)
-  price_date: "2026-12-18"
+  price: 505.84  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 211.0  # 208.9m shares now (Webull) + ~2m options/stock units; 210.9m at Sep 30 2026, buybacks continue
 

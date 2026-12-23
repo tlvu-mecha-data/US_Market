@@ -15,9 +15,9 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Folder per company_industries.csv. GAAP operating profit only ~$1-4M in 2023-24, $65M in 2025, ~$73M TTM (8%). 2024 net income lifted by a $25M tax benefit. Buying back heavily: diluted shares 78.9M (2024) -> 64.7M. No real debt."
 
 market:
-  price: 8.16              # Webull intraday 2026-12-22 (52-week range $6.90-$14.61)
+  price: 8.06  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 64.7   # diluted average Q3 2026
 
 balance_sheet:

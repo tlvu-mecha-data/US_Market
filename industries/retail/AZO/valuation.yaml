@@ -15,8 +15,8 @@ source: "Webull annual statements FY2017-FY2026 (fiscal years end late August) a
 notes: "Deep dive 2026-12-18 (Duet thread). Book equity negative every year since at least FY2017 (-$2.5bn at FY2026 end), so ROE and the tool's retained-earnings test do not work; research.md uses return on capital (debt + equity - cash, start of year) and a capital-based retained test. Operating lease liabilities (~$3.4bn non-current) are NOT counted as debt because rent is already inside operating income (same treatment as ORLY). Total debt includes ~$0.3bn finance leases. FY2024 had 53 weeks."
 
 market:
-  price: 2962.94           # USD per share, close 2026-12-17 (Webull pre_close); $2,986.00 intraday 2026-12-18
-  price_date: "2026-12-17"
+  price: 2967.84  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 16.2   # 15.85m outstanding (Webull snapshot, after Q1 buybacks) + ~0.35m options/RSUs [Inference:
                            # Q1 FY2027 diluted avg 16.42m vs basic ~16.12m]

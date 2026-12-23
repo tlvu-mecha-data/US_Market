@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (fiscal years end 31 March) and 
 notes: "Deep dive 2026-12-21 (Duet thread), lean pass. Book equity negative since FY2021 (opioid charge $8.1B in FY2021 plus buybacks), so ROE and the classic retained-earnings test do not work; tests are done per share and on capital used (research.md section 3). GAAP is noisy (opioid charges, LIFO, Rite Aid bad debt, remeasurement of redeemable minority interests in FY2027); valuation uses company adjusted earnings, with litigation liabilities treated as debt."
 
 market:
-  price: 1058.97           # USD per share, close 2026-12-18 (Webull pre_close on 2026-12-21; $1,071.54 intraday 2026-12-21)
-  price_date: "2026-12-18"
+  price: 1080.21  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 116.7  # Q2 FY2027 diluted average (115.3m outstanding)
 

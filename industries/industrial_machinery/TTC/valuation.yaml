@@ -15,9 +15,9 @@ source: Webull annual statements FY2020-2026 (October years), FY2026 balance she
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Golf and grounds mowers, irrigation, Ditch Witch and other underground
   construction equipment, snow blowers and home lawn mowers [Reference]. Oct 31, 2026 debt 922, cash 249.
 market:
-  price: 90.77
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 91.48  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 95
 balance_sheet:
   short_term_debt: 100

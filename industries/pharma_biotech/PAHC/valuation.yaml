@@ -13,8 +13,8 @@ source: "Webull annual FY2021-FY2026 (June year end), Q1 FY2027 balance sheet (S
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Medicated feed additives, vaccines and nutrition for poultry, pigs and cattle, plus mineral nutrition and performance products; bought Zoetis's feed-additive line in 2024 with debt. Revenue $833m (FY2021) to $1.52B (FY2026). Operating income $53m (FY2024) to $194m (FY2026). Owner earnings ~$135m unlevered = FY2026 operating income after 27% tax, less extra plant spending [Inference]. Debt $735m, cash $83m. Family controls through Class B shares."
 
 market:
-  price: 35.75             # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 35.62  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 41.0   # FY2026 diluted average
 

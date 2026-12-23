@@ -14,9 +14,9 @@ source: "Webull annual statements FY2021-FY2025 (RMB; FY ended June until 2023, 
 notes: "Deep dive 2026-12-22 (Duet). Revenue RMB9.1B (FY2021) -> 10.1B -> 11.5B (FY2023) -> 17.0B (2024) -> 21.4B (2025); TTM RMB24.4B. Op. income RMB3.3B (2024 and 2025). Net income RMB2.62B (2024) -> 1.21B (2025, after Yonghui-related losses and interest); 2026 Q1-Q3 RMB1.25B / -0.29B / 0.28B. Debt RMB14.2B incl. ~RMB3.7B leases, cash + ST investments RMB7.36B, LT investments RMB5.82B (mostly the ~29% Yonghui stake bought in 2025 [Reference]). 2025: RMB3.2B new debt and RMB3.2B new shares. ~1,180M diluted shares = ~295M ADS."
 
 market:
-  price: 9.76              # Webull close 2026-12-21 (pre_close during 22 Dec session)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 9.71  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 303.5  # ADS equivalents (1 ADS = 4 shares), Webull total shares Dec 22 2026; was 295 (implied by Q3 EPS) before the filing check; equity-linked securities could add more (TODO: need 20-F)
 
 balance_sheet:

@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   farms worldwide and road safety products (crash cushions, Road Zipper movable barriers) [Reference]. Profit follows farm
   incomes and large one-off international irrigation orders [Inference]. Bought back $80M of shares in FY2026 [Fact].
 market:
-  price: 90.85
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 92.23  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 10.4
 balance_sheet:
   short_term_debt: 0

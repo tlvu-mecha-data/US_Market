@@ -15,9 +15,9 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Turned GAAP-profitable in 2024 after cost cuts by activist-backed management. 2024-25 net income lifted by tax benefits ($34M in Q4 2025). Cash fell to $51M and goodwill rose to $128M in 2026, which points to an acquisition [Inference]. Pays $0.52 a year."
 
 market:
-  price: 26.76             # Webull intraday 2026-12-22 (52-week range $9.79-$27.87)
+  price: 26.66  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 39.0   # diluted average Q3 2026
 
 balance_sheet:

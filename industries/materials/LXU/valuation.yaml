@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet (debt 
 notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares (rough; 2021 share count after the preferred exchange estimated ~89M [Guess]). Net income to common in 2018-21 was lower than shown because of preferred dividends and the 2021 exchange [Fact: Webull net_income_adjustments]."
 
 market:
-  price: 9.95              # Webull close 2026-12-21
-  price_date: "2026-12-21"
+  price: 9.88  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 72.4
 

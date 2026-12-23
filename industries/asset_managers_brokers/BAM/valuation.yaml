@@ -16,9 +16,9 @@ notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Alternative man
   a $2.0B non-cash gain on consolidating Oaktree [Fact]. Valued on distributable earnings. Net claims set to 0: TODO need corporate debt and cash from the Q3 2026 10-Q; assumed roughly offset by balance-sheet
   investments [Inference].'
 market:
-  price: 51.39
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 51.29  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 1620
 balance_sheet:
   short_term_debt: 0

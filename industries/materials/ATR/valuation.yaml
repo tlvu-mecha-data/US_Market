@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly 2026; checked agai
 notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares (rough). other_adjustments = unusual-expense line x (1 - 25% tax) [Inference]. The Q3 2026 Russia deconsolidation loss ($58M, non-cash, mostly not tax-deductible) is excluded from normal earnings."
 
 market:
-  price: 132.52            # Webull close 2026-12-21
-  price_date: "2026-12-21"
+  price: 133.97  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 64.0   # 63.39M outstanding Oct 26 2026 (10-Q cover) + ~0.6M dilution
 

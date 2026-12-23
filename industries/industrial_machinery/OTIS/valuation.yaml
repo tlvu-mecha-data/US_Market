@@ -12,8 +12,8 @@ source: "Webull annual statements 2020-2025, Q3 2026 balance sheet; Otis Q3 2026
 notes: "Q3 2026: sales $3.91B (+6% organic); Service $2.62B (+7% organic; modernization +20%), margin 24.2%; New Equipment $1.30B (+3%), margin 3.2%; China new-equipment sales down >20%, orders down low teens. GAAP EPS $1.08, adjusted $1.05 (flat). 2026 outlook: sales $15.1-15.3B, adjusted op. profit ~$2.4B, adjusted EPS $4.01-4.05, adjusted FCF ~$1.5B. YTD buybacks ~$800M, dividends ~$500M."
 
 market:
-  price: 69.71
-  price_date: "2026-12-21"
+  price: 70.71  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 386
 

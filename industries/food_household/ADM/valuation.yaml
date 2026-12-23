@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; ADM Q3 20
 notes: "Deep dive 2026-12-22 (Duet). Adjusted EPS by year (Webull normalized): 2018 $3.15, 2019 $3.07, 2020 $3.72, 2021 $5.08, 2022 $7.87, 2023 $7.03, 2024 $5.69, 2025 $4.39; 2026 guide raised to ~$5.50-5.80 [Reference]. Q3 2026: segment operating profit $1.38B (+64%); Ag Services & Oilseeds +105%, Carbohydrate +40%, Nutrition +3% [Reference]. Capex 2026 $1.2-1.3B. Buybacks $358M YTD. In 2024 ADM restated Nutrition segment figures after an internal review of sales between segments; SEC and DOJ looked into it [Inference from public reports; outcome not checked; TODO]. Inventories ($11.7B) are mostly readily marketable grain, not counted as cash. Wilmar and other equity stakes ($6.0B book) left in EV because their profit is inside adjusted EPS."
 
 market:
-  price: 61.19
-  price_date: "2026-12-21"
+  price: 61.63  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 480
 

@@ -14,9 +14,9 @@ source: "Webull annual statements FY2020-FY2025 (years end 31 Mar, JPY), quarter
 notes: "Deep dive 2026-12-22 (Duet). Years are Sony fiscal years labelled by the March they end (FY2026 = year to 31 Mar 2026). Sony Financial Group was spun off in FY2026 (discontinued-operations loss JPY1,357.8B, Q3 FY2026) [Inference from Webull extra items; Reference for the spin]. Continuing ops TTM to Sep 2026: op. income JPY1,777B, net income JPY1,252B (EPS ~JPY212). H1 FY2027: op. income JPY1,099B, EPS JPY135. Debt JPY2.09T incl. leases JPY0.54T, cash JPY2.04T, LT investments JPY1.69T, minority JPY0.45T (30 Sep 2026). 5,840M shares (6,257M in FY2022)."
 
 market:
-  price: 26.23             # USD per ADS, Webull close 2026-12-21 (pre_close during 22 Dec session)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 26.40  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 5848
 
 balance_sheet:

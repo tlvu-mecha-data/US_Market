@@ -16,9 +16,9 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Operating profit TWD 5.56B (2021 peak) -> 1.13B (2025), then a sharp 2026 upturn (Q3 2026 alone TWD 1.66B; TTM ~3.76B) as memory prices rose. Owner earnings use a mid-cycle operating profit of ~TWD 2.5B, with capex assumed equal to depreciation (gross plant TWD 90.8B shows how capital-heavy it is)."
 
 market:
-  price: 37.50             # Webull 2026-12-22, per ADS (52-week range $27.85-$83.84)
+  price: 37.88  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 35.1   # 701.6M diluted common shares / 20
 
 balance_sheet:

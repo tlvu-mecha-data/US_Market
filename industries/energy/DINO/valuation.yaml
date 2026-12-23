@@ -17,9 +17,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Seven inland US refi
   and HollyFrontier brands, lubricants (Petro-Canada Lubricants), renewable diesel and HEP pipelines (bought in the rest of HEP in
   2023) [Reference]. Q3 2026 debt 2,864, cash 3,333 after a very strong 2026 so far.
 market:
-  price: 87.28
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 88.43  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 175
 balance_sheet:
   short_term_debt: 15

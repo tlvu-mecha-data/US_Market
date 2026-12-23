@@ -15,9 +15,9 @@ source: "Webull annual statements FY2023-FY2025 (BRL then USD), quarters Q4 2025
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue BRL2.23B (2023), BRL2.37B / $439M (2024), $490M (2025), ~$560M TTM. GAAP operating profit $56M (2024), $66M (2025), ~$59M TTM (~11%). Debt $127M (mostly acquisition loans, $85M due within a year) vs $48M cash. Goodwill $285M from acquisitions."
 
 market:
-  price: 2.86              # Webull 2026-12-22 (52-week range $2.60-$5.80)
+  price: 2.85  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 134.6
 
 balance_sheet:

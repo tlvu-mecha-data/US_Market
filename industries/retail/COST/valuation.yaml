@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2026 and Q1 FY2027 (quarter to 2026-1
 notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends Sunday nearest 31 Aug. Special dividends: $10/share paid Dec 2020 (in FY2021 dividends $5,748m) and $15/share paid Jan 2024 (in FY2024 dividends $9,041m). Webull 'dps' figures are unreliable for COST; cash dividends paid used instead. Operating leases not counted as debt (rent inside EBIT); finance leases included."
 
 market:
-  price: 1019.70           # USD per share, close 2026-12-17 (Webull pre_close); $1,037.59 intraday 2026-12-18
-  price_date: "2026-12-17"
+  price: 1047.70  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 444.2  # Q1 FY2027 weighted-average diluted (Webull)
 

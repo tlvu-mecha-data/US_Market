@@ -14,9 +14,9 @@ notes: 'TTM EPS $4.43 (11.9x), book $38.77/share (1.36x), dividend ~$1.88 (3.6%;
   marks, lifting later ROE. EPS $2.32 (2016) to $3.97 (2025). About 38% of revenue is fees from businesses that need little capital: employee-benefit plan administration, insurance agency and wealth management.
   Normal ROE 11%. Checked against the Sept 2026 10-Q: book $38.77/share on 52.4m shares, no preferred; 9-month EPS $3.39; held-to-maturity bonds ~$183m (~$3.50 a share) below cost, not in book.'
 market:
-  price: 52.7
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 53.12  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 52.4
 history:
 - year: 2016

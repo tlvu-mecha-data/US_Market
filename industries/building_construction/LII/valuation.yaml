@@ -13,9 +13,9 @@ updated: '2026-12-18'
 source: 'SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $43m; debt from FY2025 10-K $1,388m: TODO latest); Webull price'
 notes: Lean deep dive 2026-12-18. Mostly US home HVAC sold through its own ~250 stores; stock -41% from its high.
 market:
-  price: 343.69
-  price_date: '2026-12-17'
-  price_source: Webull close
+  price: 351.14  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 34.5
 balance_sheet:
   short_term_debt: 18

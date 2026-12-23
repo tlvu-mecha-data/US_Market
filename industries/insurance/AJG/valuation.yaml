@@ -12,9 +12,9 @@ source: SEC EDGAR companyfacts 10-K FY2015-FY2025; Webull close 2026-12-17 and b
 notes: 'FY2025 pretax $1,871m + interest $639m + deal amortisation ~$870m (TODO: need exact amortisation; D&A total $1,122m) = ~$3,380m; scaled ~+18% for AssuredPartners full year (closed Aug 2025) = ~$4,000m
   x 0.75 = $3,000m, less ~$700m/yr acquisitions = ~$2,300m [Inference].'
 market:
-  price: 275.3
-  price_date: '2026-12-17'
-  price_source: Webull close
+  price: 280.72  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 257
 type: operating
 balance_sheet:

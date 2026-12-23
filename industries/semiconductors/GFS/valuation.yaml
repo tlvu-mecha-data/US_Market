@@ -12,8 +12,8 @@ source: "Webull annual statements 2021-2025 (USD) and Q3 2026 balance sheet; Nas
 notes: "Revenue ($m) 2021-25: 6,585, 8,108, 7,392, 6,750, 6,791; net income -250, 1,448, 1,020, -265 (incl. $942m unusual charges), 885. TTM EPS $0.35. 2025: operating cash 1,731, capex 722, D&A 1,314, debt repaid 840. Sep 2026: cash and short investments 2,255, long-term investments 1,223, debt 1,716 incl leases, equity 11,986; 557m shares, only ~157m publicly floated (Mubadala holds the rest). 52-week range $33.95-91.91."
 
 market:
-  price: 39.38
-  price_date: "2026-12-21"
+  price: 37.72  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 557
 

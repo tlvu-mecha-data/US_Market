@@ -15,9 +15,9 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026, Q3 20
 notes: "Deep dive 2026-12-22 (Duet, small US real estate). Revenue $1.30B (2021), 1.30B, 0.65B, 0.70B, 0.76B (2025); TTM $0.83B. Operating profit $189M (2021), 137M, -59M, -33M, -14M (2025); TTM ~$11M. No debt; cash and securities $373M ($189M cash, $57M current and $127M non-current marketable securities, per the Q3 2026 release). Buys back stock and pays $0.50 a year. Founder George Marcus family owns a large stake."
 
 market:
-  price: 21.82
+  price: 21.65  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 38.3
 
 balance_sheet:

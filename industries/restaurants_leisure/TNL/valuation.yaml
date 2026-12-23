@@ -15,9 +15,9 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Timeshare sales are partly paid with loans the company makes; receivables $2.87B at Sep 2026 are funded partly by securitized debt inside the $6.07B total (split TODO: need 10-Q). Because receivable growth runs through operating cash flow, owner earnings are built from free cash flow (CFO - capex, 2021-25 average ~$400M after interest) plus after-tax interest. Q4 2025 was a loss quarter (gross profit $322M vs ~$550M in other quarters; $27M one-off charges) - reason TODO (likely a loan-loss provision) [Inference]. Equity negative after ~$1.4B of buybacks 2019-25."
 
 market:
-  price: 78.58             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 78.78  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 62.6   # Q3 2026 diluted average
 
 balance_sheet:

@@ -15,9 +15,9 @@ source: "Webull annual cash flow FY2021-FY2025, quarters Q4 2025-Q3 2026, Q3 202
 notes: "Deep dive 2026-12-22 (Duet, small US real estate). Cash from operations $189M (2021), 234M, 256M, 258M (2024), 198M (2025), TTM $200M as tenants defaulted. Interest paid ~$16-27M a year. Quarterly revenue ~$63-69M in 2026. Debt $696M plus $142M preferred (counted as debt); cash $142M. $417M of other investments (loans and preferred stakes, incl. life-science) earn interest already in cash flow. Dividend $7.60 a share."
 
 market:
-  price: 44.585
+  price: 44.93  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 28.0
 
 balance_sheet:

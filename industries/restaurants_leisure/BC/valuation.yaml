@@ -15,9 +15,9 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (3 Oct 2
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. 2025 net loss -$137M from $349M of unusual charges (goodwill write-down, mostly Navico electronics [Inference]). Webull 'normalised' EPS $1.96 (2025), $4.36 (2024), $7.45 (2023), $9.44 (2022 peak). TTM to Q3 2026 net income $211M; recovery under way (Q2-Q3 2026 $171M)."
 
 market:
-  price: 69.51             # Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 69.68  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 65.1   # Q3 2026 diluted average
 
 balance_sheet:

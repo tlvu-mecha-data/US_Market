@@ -13,9 +13,9 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q3 FY2027 (to 31 Oct 2026); cash + investments FY2026 $6.56B; Webull price
 notes: Lean deep dive 2026-12-18. Cloud software for drug companies (CRM, Vault); SBC 15% of sales is a real cost.
 market:
-  price: 265.42
-  price_date: '2026-12-17'
-  price_source: Webull close
+  price: 273.02  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 167.7
 balance_sheet:
   short_term_debt: 0

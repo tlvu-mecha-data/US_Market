@@ -13,9 +13,9 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the 
   low-yield securities and a goodwill write-off after the 2023 rate shock [Inference]. ROE 7.3% (FY2022), -9.5%, 3.7%, 6.5%, 8.4% (FY2026) as margins recover. Book per share ~$7.7-8.1. Price $6.86 = 0.85x
   book. Low returns: a thrift that holds mortgages earns little above its cost of capital.'
 market:
-  price: 6.86
-  price_date: '2026-12-22'
-  price_source: Webull snapshot
+  price: 6.86  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 122.6
 history:
 - year: 2022

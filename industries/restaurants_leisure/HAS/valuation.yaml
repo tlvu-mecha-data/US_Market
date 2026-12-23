@@ -16,8 +16,8 @@ source: "Webull annual statements FY2016-FY2025, balance sheet Q3 2026 and quart
 notes: "Deep dive 2026-12-21 (Duet thread). Equity history from Webull total equity. 2023 and 2025 GAAP losses come from write-downs (eOne sale 2023, digital games goodwill 2025). 2019 cash pile = money raised for eOne (closed Dec 2019)."
 
 market:
-  price: 105.07            # close 2026-12-21 (Webull), down 6.5% that day
-  price_date: "2026-12-21"
+  price: 107.55  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 142.5  # Q3 2026 diluted average (Webull); 140.3m shares outstanding
 

@@ -14,9 +14,9 @@ source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Revenue flat ~$750M 2021-2025, then jumped to $281M in Q3 2026 on AI/HBM demand; owner earnings set at mid-cycle, not the Q3 peak. Capex well above depreciation in 2025 ($104M vs $38M) to add capacity."
 
 market:
-  price: 75.30             # Webull intraday 2026-12-22 (down 7.6% on the day)
+  price: 75.07  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 79.4   # diluted average Q3 2026
 
 balance_sheet:

@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Builds natural-gas a
   (Gemma Power Systems), plus industrial and telecom work [Reference]. No debt; cash and investments 1,183, but ~720 is customer money
   paid ahead (billings above work done), treated as needed. Stock fell from $803 to ~$366 in a year.
 market:
-  price: 380.25
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 365.93  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 14.13
 balance_sheet:
   short_term_debt: 0

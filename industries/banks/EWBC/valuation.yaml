@@ -12,9 +12,9 @@ updated: '2026-12-19'
 source: SEC EDGAR companyfacts 10-K FY2015-FY2025; Webull close 2026-12-18 and book value per share (Q3 2026)
 notes: TTM EPS $10.52; 10-yr ROE 16.3% (worst 11.3%), ROA 1.6%. Normal 15.5% x BVPS = $10.2. US-China trade banking adds political risk.
 market:
-  price: 113.71
-  price_date: '2026-12-18'
-  price_source: Webull close
+  price: 113.61  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 138
 history:
 - year: 2015

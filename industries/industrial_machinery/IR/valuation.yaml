@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Ingersoll Ra
 notes: "Q3 2026: revenue $2.07B (+6%, organic ~+4%), orders $2.35B (+18% organic), adjusted EBITDA $584M (28.3%; $552M ex tariff refunds), GAAP EPS $1.73 (incl. $380M ILC Dover recovery gain), adjusted $1.07; FCF $623M. 2026 guide: revenue +5.5-7%, adjusted EBITDA $2.13-2.19B, adjusted EPS $3.58-3.70 (adds back deal amortization and stock pay). Buybacks $689M in nine months; new $2B authorization. Net leverage 1.6x. 2020: Gardner Denver merged with Ingersoll-Rand Industrial (shares ~doubled)."
 
 market:
-  price: 85.04
-  price_date: "2026-12-21"
+  price: 84.12  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 395
 

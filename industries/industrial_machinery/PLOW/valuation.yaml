@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   (Western, Fisher, Snowex) and truck bodies and upfitting for work trucks (Henderson, Dejana) [Reference]. Plow sales follow
   snowfall; 2020 loss from a write-off [Fact]. Debt $233M; pays out most of its profit as dividends [Fact].
 market:
-  price: 36.41
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 36.49  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 23.6
 balance_sheet:
   short_term_debt: 103

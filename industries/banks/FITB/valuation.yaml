@@ -13,9 +13,9 @@ source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); 
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Valued on TANGIBLE book $22.01/share (Q3 2026, after the Comerica deal, with $4.9B of bond losses in AOCI). Q3 2026: GAAP EPS $0.90, adjusted $1.13,
   ROTCE 16.6% GAAP / 20.6% adjusted, CET1 10.0%, NCO 0.31%. 10-yr ROE avg 13.3%, worst 7.3%; per-share retained test 5.8c (fails).'
 market:
-  price: 46.69
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 46.58  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 904
 history:
 - year: 2015

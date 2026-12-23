@@ -14,9 +14,9 @@ source: Webull annual income statement and cash flow FY2020-25, Q3 2026 balance 
 notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Legal (Westlaw, Practical Law), Tax & Accounting, Corporates, Reuters News; ~80% recurring subscription revenue [Reference]. Net income 2021-24
   includes large gains on selling LSEG shares (2021 $5.7B net income), so FCF is used for owner earnings. Woodbridge (Thomson family) owns about 70% [Reference].
 market:
-  price: 100.82
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 100.67  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 450
 balance_sheet:
   short_term_debt: 628

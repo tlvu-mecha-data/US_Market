@@ -15,9 +15,9 @@ source: "Webull annual income statements FY2020-FY2026 and Q2 FY2027 balance she
 notes: "H1 FY27 PAT EUR 2.15B (-15%), revenue EUR 10.08B (+3%), traffic 125.8m (+6%), fares -4%, unit costs +5%; unhedged fuel ~$130/bbl (Middle East conflict); FY27 80% hedged at ~$67, FY28 25% at ~$95; ~EUR 2B extra FY28 fuel bill at forwards. No FY27 PAT guidance; FY27 traffic target cut to 214m. Gross cash EUR 2.6B, debt EUR 0.58B. EUR 750M buyback done (28.6M shares); EUR 800M buyback from Feb 2027; interim dividend EUR 0.273. MAX-10 deliveries from spring 2027; >300m passengers by FY34."
 
 market:
-  price: 58.31
-  price_date: "2026-12-21"
-  price_source: "Webull close (ADR)"
+  price: 58.22  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 518
 
 balance_sheet:

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (years end 30 Sept) and 30 Sep 2
 notes: "Deep dive 2026-12-22 (Duet). FY2026: revenue 337.4B (+5.0%), GAAP EPS $17.95 (incl. ~$4.30 OneOncology remeasurement gain, $1.52 LIFO credit, $0.32 antitrust gains), adjusted EPS $17.97 (+12.3%). U.S. Healthcare Solutions operating income 3.79B (+15.5%), International 636M (+8.2%). FY2027 guide: adjusted EPS $19.40-19.75 (+8-10%), revenue +3-5%, adjusted FCF ~$3.5B (3.8B in FY2026). FY2026 buybacks 1.0B; dividend raised 10% to $0.66/qtr. OneOncology (Feb 2026) funded with $3.0B notes + $1.5B term loans; Retina Consultants of America (Jan 2025) with $3.3B debt. 30 Sep 2026: cash 4.88B, debt 11.27B."
 
 market:
-  price: 350.14
-  price_date: "2026-12-21"
+  price: 359.46  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 193     # 190.8m outstanding 30 Sep 2026; FY2026 diluted average 194.1m
 

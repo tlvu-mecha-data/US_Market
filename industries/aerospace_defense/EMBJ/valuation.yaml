@@ -17,9 +17,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Brazil
   aircraft, plus services, and controls eVTOL maker Eve [Reference]. Lost money 2020-2022, profitable since 2023 [Fact]. Customer
   advances are large (other current liabilities BRL 23.3B), so much of the cash is not spare [Inference].
 market:
-  price: 19.72
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 19.78  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 711.8
 balance_sheet:
   short_term_debt: 119

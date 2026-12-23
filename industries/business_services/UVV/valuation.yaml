@@ -13,8 +13,8 @@ source: "Webull annual FY2021-FY2026 (March year end), quarters to Q2 FY2027 (Se
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Buys, processes and sells leaf tobacco to cigarette makers, plus a plant-based ingredients arm. Revenue $1.98B (FY2021) to $2.92B (FY2026). Operating income before charges: $243m (FY2025), $211m (FY2026; $43m charges); recent quarters weak (Q1 FY2027 $2m, Q2 $43m). Owner earnings ~$135m unlevered = ~$210m after 28% tax, less ~$15m for minority partners [Inference]. Short-term debt $579m funds tobacco stocks ($1.52B) and is left out; long-term debt $617m, cash $47m. Dividend $3.28 a share is more than FY2026 EPS ($1.30)."
 
 market:
-  price: 34.82             # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 34.93  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 25.2   # Q2 FY2027 diluted average
 

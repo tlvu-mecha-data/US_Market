@@ -15,9 +15,9 @@ source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Imp
 notes: "Q3 2026 record net income C$2.45B (C$5.11/share), CFO C$3.23B, capex C$0.67B, FCF C$2.57B; buybacks C$2.09B (11.6M shares), accelerated NCIB to finish by year end; dividend C$0.87/qtr. 9M 2026 net income C$5.58B. Kearl 2026 target cut to 280 kbbl/d gross. Cash C$2.89B, debt C$3.98B. Shares down from 765M (2019) to 472M (Sep 2026)."
 
 market:
-  price: 115.83
-  price_date: "2026-12-21"
-  price_source: "Webull close (NYSE American, USD)"
+  price: 117.19  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 472
 
 balance_sheet:

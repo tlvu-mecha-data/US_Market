@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 (data.sec.gov blocke
 notes: "Deep dive 2026-12-18 (Duet thread). Revenue $10.06B FY2025 (instruments and accessories ~60%, service ~14%, systems ~25%). da Vinci procedures ~3.15m in 2025 (+18%); installed base 12,094 at Q3 2026. No dividend; buybacks only. Q3 2026 GAAP includes a $450m pre-tax antitrust settlement charge."
 
 market:
-  price: 410.22            # USD per share, close 2026-12-17 (Webull pre_close; 414.38 intraday 2026-12-18)
-  price_date: "2026-12-17"
+  price: 431.72  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 351.6  # Q3 2026 weighted-average diluted (8-K Q3 2026); 344.7m outstanding after the Q3 buyback
 

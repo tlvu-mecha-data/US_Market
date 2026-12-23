@@ -14,9 +14,9 @@ source: "Webull annual statements FY2021-FY2025, quarterly to Q3 2026 (30 Sep 20
 notes: "Deep dive 2026-12-22 (Duet). Revenue $3.72B (2021) -> $6.40B (2025) -> TTM $7.26B. Net income $701M (2025), TTM $845M incl. a $64M one-off gain in Q3 2026. Gross margin ~49% FY2025. Cash $488M, debt $707M (30 Sep 2026). No dividend since the 2023 spin-off from JS Global ($150M paid then); share count ~141M flat."
 
 market:
-  price: 253.36            # Webull close 2026-12-21 (pre_close during 22 Dec session)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 235.76  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 141.5
 
 balance_sheet:

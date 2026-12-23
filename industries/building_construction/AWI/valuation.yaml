@@ -13,9 +13,9 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q3 2026 (debt $470m, cash $71m); Webull price
 notes: Lean deep dive 2026-12-18. Ceiling tiles and grid (with WAVE JV) and architectural specialties; ~70% renovation [Reference]. Filed in materials; studied here.
 market:
-  price: 176.81
-  price_date: '2026-12-17'
-  price_source: Webull close
+  price: 175.84  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 42.3
 balance_sheet:
   short_term_debt: 10

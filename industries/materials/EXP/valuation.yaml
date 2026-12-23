@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026 (March year-ends) and quarters t
 notes: "Deep dive 2026-12-21 (Duet thread). Net income before discontinued items (FY2019-20 oil-and-gas proppants write-offs; FY2018 tax reform) [Fact: Webull extra items]. Equity_end = book value per share x approx. year-end shares [Inference]. Capex jumped to $417M in FY2026 (plant expansions/modernization [Reference])."
 
 market:
-  price: 168.24             # Webull close 2026-12-21
-  price_date: "2026-12-21"
+  price: 167.27  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 30.75   # shares outstanding 30 Sep 2026 (Webull)
 

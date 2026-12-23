@@ -18,9 +18,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Industrial networkin
   broadband; since Jul 2026 also Ruckus Networks (Wi-Fi access points, switches, software) bought for ~1,870 with new term loans [Fact,
   10-Q]. Debt 3,059 vs cash 381. Ruckus intangibles add ~44 of amortisation a quarter.
 market:
-  price: 105.56
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 101.80  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 39.45
 balance_sheet:
   short_term_debt: 21

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025, Q3 2026 balance sheet; Dow Q3 2
 notes: "Q3 2026 sales $11.3B (+13%), operating EPS $0.71 (vs -$0.19), GAAP $0.62, operating EBIT $887M (+$707M), CFO $1.84B, FCF $1.13B. Dividends paid $253M in Q3 (~$0.35/share, implied; dividend cut from $0.70 in 2025 per Webull DPS). Cost program and Transform to Outperform: >$1B EBITDA uplift in 2026 and 2027; first of three European shutdowns done. No Q4 guidance in release. Net debt ~$12.8B (debt $17.5B less cash and ST investments $4.7B). Other long-term liabilities $14.7B include pensions (TODO: unfunded amount from 10-K)."
 
 market:
-  price: 26.11
-  price_date: "2026-12-21"
+  price: 25.98  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 725
 

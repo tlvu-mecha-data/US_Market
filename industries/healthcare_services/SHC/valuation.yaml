@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Sterilizes medical devices (Sterigenics, ethylene oxide and gamma), makes cobalt-60 (Nordion) and runs lab testing (Nelson Labs). TTM operating income $400m (Webull). Owner earnings unlevered = TTM operating income after 25% tax, ~$300m, assuming depreciation roughly equals upkeep capital spending [Inference]. Debt $2.24B, cash $412m. Ethylene oxide lawsuits: $408m Willowbrook settlement in 2023 shows in the $418m 2022 charge [Reference, size from Webull unusual items]."
 
 market:
-  price: 17.09             # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 17.03  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 289.2  # Q3 2026 diluted average
 

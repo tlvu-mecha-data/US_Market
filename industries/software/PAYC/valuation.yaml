@@ -13,9 +13,9 @@ updated: '2026-12-18'
 source: 'SEC EDGAR companyfacts (FY2025 10-K; latest-quarter tags did not parse: TODO update cash); Webull price'
 notes: Lean deep dive 2026-12-18. Payroll for mid-size firms; founder-CEO Chad Richison (large 2020 pay package criticised) [Reference].
 market:
-  price: 238.79
-  price_date: '2026-12-17'
-  price_source: Webull close
+  price: 247.78  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 55
 balance_sheet:
   short_term_debt: 0

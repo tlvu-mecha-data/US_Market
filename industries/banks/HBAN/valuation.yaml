@@ -13,9 +13,9 @@ notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Midwest regional bank tha
   Filing check 2026-12-22 (Duet): Q3 2026 release (PR Newswire via Morningstar): tangible book per common share $9.47 ($9.65 in Q2), diluted EPS $0.33 ($0.38 adjusted), ROTCE 14.6% (16.6% adjusted), net
   charge-offs 0.31%, NPA 0.90%, CET1 10.1% (8.9% including bond losses). Model now uses the reported TBV.'
 market:
-  price: 13.34
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 13.28  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 2030
 history:
 - year: 2015

@@ -15,8 +15,8 @@ source: "Webull annual statements FY2019-FY2025 and quarterly FY2026; checked ag
 notes: "Deep dive 2026-12-18 (Duet thread). History before April 2020 is United Technologies (legal acquirer): FY2016-17 include Otis and Carrier; FY2018-19 restated without them. Only FY2021 onward is the RTX of today. Q3 2026: debt 37,379, cash 9,173 (8-K). No buybacks in 9M 2026."
 
 market:
-  price: 196.59            # USD per share, close 2026-12-17 (Webull pre_close)
-  price_date: "2026-12-17"
+  price: 206.84  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 1368.1 # Q3 2026 weighted-average diluted (Webull); 1,349m outstanding
 

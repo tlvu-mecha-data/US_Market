@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025 (split-adjusted, 2-for-1 Dec 202
 notes: "Q3 2026 GAAP and adjusted EPS $1.98 (vs $1.53). 2026 adjusted EPS guide narrowed to $4.35-4.45. Dividend raised 6% to $0.68/qtr. $2.144B of equity sold forward, not yet settled, at 30 Sep 2026. Google expanded agreement in Arkansas; Meta Richland Parish data center with seven new gas plants approved; activists challenging it. Winter Storm Fern costs to be securitized in Mississippi. Long-term outlook raised per headlines (not read)."
 
 market:
-  price: 103.65
-  price_date: "2026-12-21"
+  price: 104.37  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 478
 

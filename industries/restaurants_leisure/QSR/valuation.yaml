@@ -17,8 +17,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Net income and dividends cover all economic owners: common shares plus Class B exchangeable LP units (shown as minority interest). Diluted shares (457m) include the units. FY2025 GAAP hit by ~$244m other operating expenses (RH/Carrols, impairments) and a $126m loss from discontinued operations (BK China, deconsolidated Jan 2026). 2026 GAAP inflated by discrete tax benefits ($133m Q3, $73m Q2) from intra-group reorganizations; adjusted EPS used for normal earnings."
 
 market:
-  price: 78.68             # close 2026-12-18 (Webull pre_close on 12-21; intraday 12-21 $78.74)
-  price_date: "2026-12-18"
+  price: 78.43  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 457    # Q3 2026 diluted average incl. exchangeable LP units (Webull / 8-K)
 

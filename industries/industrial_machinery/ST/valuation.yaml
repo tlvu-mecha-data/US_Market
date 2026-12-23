@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Sensors and electric
   off-road machines, plus industrial and aerospace [Reference]. Large one-off write-downs in 2023-25 (~$960M in total) after
   electric-vehicle and other deals disappointed [Fact]. Debt 2,413 vs cash 553 at Q3 2026.
 market:
-  price: 37.70
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 37.01  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 147
 balance_sheet:
   short_term_debt: 3

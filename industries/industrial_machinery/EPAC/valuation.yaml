@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). High-pressure hydrau
   infrastructure, wind, oil and gas and industrial maintenance; formerly Actuant, sold its other units by 2020 [Reference]. Debt 182 vs
   cash 175. Buys back ~2-4% of shares a year.
 market:
-  price: 34.21
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 33.49  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 52.2
 balance_sheet:
   short_term_debt: 10

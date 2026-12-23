@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   houses in Texas and Georgia and lends to buyers, dealers and park owners; the two founders control it [Reference]. Sales fell
   from $257M (2022) to $165M (2025) [Fact].
 market:
-  price: 26.97
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 26.68  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 24.0
 balance_sheet:
   short_term_debt: 0

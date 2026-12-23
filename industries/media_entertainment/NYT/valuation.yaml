@@ -14,9 +14,9 @@ source: SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026 (cash $221M, short-term
 notes: Lean deep dive 2026-12-21. ~12M+ digital subscribers, bundle (Games, Cooking, Wirecutter, The Athletic). OpenAI copyright suit (filed 2023) open; Amazon AI licence 2025. Ochs-Sulzberger family control
   (class B).
 market:
-  price: 77.05
-  price_date: '2026-12-21'
-  price_source: Webull close
+  price: 77.76  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 162.3
 balance_sheet:
   short_term_debt: 0

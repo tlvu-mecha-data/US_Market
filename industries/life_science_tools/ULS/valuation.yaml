@@ -13,9 +13,9 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026 (TTM); Webull price
 notes: Lean deep dive 2026-12-21. Safety testing, inspection, certification (UL mark); IPO 2024; UL Standards & Engagement (non-profit) controls the votes.
 market:
-  price: 80.22
-  price_date: '2026-12-18'
-  price_source: Webull close
+  price: 80.27  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 204.0
 balance_sheet:
   short_term_debt: 0

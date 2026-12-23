@@ -14,9 +14,9 @@ notes: 'TTM EPS $15.61 (6.3x), book $51.51/share (1.92x; no preferred stock), no
   (my estimate: mostly goodwill write-downs in Europe); before tax and those charges it stayed profitable. ROE 12-29% in profitable years. Sept 30, 2026: debt $4.24bn against equity $1.08bn, goodwill $528m
   (tangible book ~$26.3/share). Shares cut from 31.2m diluted (2021) to 20.9m (Sept 2026) by buybacks. Price is down 22% from a 52-week high of $127.'
 market:
-  price: 99.09
-  price_date: '2026-12-22'
-  price_source: Webull close
+  price: 99.09  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 20.94
 history:
 - year: 2016

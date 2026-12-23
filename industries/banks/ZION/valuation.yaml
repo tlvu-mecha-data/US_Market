@@ -14,9 +14,9 @@ notes: Second look 2026-12-22 (Duet; first put in Too hard under bank gate 1 for
   more). Valued on TANGIBLE common book $43.50 a share at Sep 30, 2026 [Reference, beancount.io summary of the release]; ROTCE 16.2%, CET1 11.8%, nonperforming assets 0.50% [Reference]. Q3 2026 EPS $1.78,
   net charge-offs only $3M; Q2 2026 EPS $3.05 included a $269M securities gain [Fact, release via finviz; Reference]. Normalised EPS $6.10 leaves out the gain. History book is GAAP (Webull).
 market:
-  price: 55.61
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 55.61  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 145.0
 history:
 - year: 2020

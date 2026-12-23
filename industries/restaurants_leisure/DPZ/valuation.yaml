@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-19 (Duet thread). Equity is negative (-$3.96B) because of debt-funded buybacks, so ROE is meaningless; judged on ROIC and the per-share retained earnings test. Q4 is a 16-week quarter."
 
 market:
-  price: 361.44            # close 2026-12-17 (Webull pre_close on 12-18); 12-18 close $368.28
-  price_date: "2026-12-17"
+  price: 365.12  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 33.11  # Q3 2026 diluted (10-Q)
 

@@ -15,9 +15,9 @@ source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid caps missed by earlier lists). Revenue $1.01B (2022), $0.82B (2023), $0.99B (2024), $1.01B (2025), ~$1.31B TTM; Q3 2026 $410M (fast growth). GAAP operating profit ~$206M TTM after ~$79M acquired amortization and ~$74M other charges. Raised ~$1.47B of long-term debt in 2026 [Inference: likely convertible notes or acquisition funding]; cash and investments $1.25B short-term + $0.68B long-term."
 
 market:
-  price: 168.945           # Webull 2026-12-22 (52-week range $155-$386)
+  price: 168.99  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 49.3
 
 balance_sheet:

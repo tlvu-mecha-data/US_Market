@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Runs the back office and value-based (shared-savings) contracts for doctor groups. Revenue grew $817m (2020) to $2.12B (2025), ~21%/yr, but keeps only ~10% gross and ~2-3% operating margin. TTM operating income $51m, net income $35m. No debt, $446m cash. Owner earnings = TTM operating income + intangible amortization (~$13m) after 25% tax, ~$48m."
 
 market:
-  price: 27.18             # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 26.76  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 132.7  # Q3 2026 diluted average
 

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Q3 2026 release: home sale revenue 3,859 (-9%), closings 6,876, ASP $561k, home sale gross margin 24.8% (26.2% a year ago; incl. $26M land impairments ~70bp), SG&A 10.3%, net new orders 6,208 (-6%), backlog 10,298 homes / $6.4B, EPS $2.53 ($2.96), debt-to-capital 12.1%, cash 1,370; buybacks $350M in Q3, $1.0B YTD at ~$123.5. Q3 2026 balance sheet (Webull): debt 2,192, land JV investments 576, equity 13,096, 184.9m shares."
 
 market:
-  price: 112.00
-  price_date: "2026-12-21"
+  price: 112.77  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 185.5   # 184.9m outstanding at 30 Sep 2026, plus small dilution
 

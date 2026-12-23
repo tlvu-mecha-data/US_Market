@@ -13,8 +13,8 @@ source: "Webull annual FY2021-FY2026 (late July year end) income and balance she
 notes: "Deep dive 2026-12-22 (Duet small cap lane). ShopRite member of the Wakefern co-op. Owner earnings ~$46m = FY2026 operating income $64m after 28% tax (D&A ~ maintenance capex); interest on Wakefern notes and cash left out because they are counted separately [Inference]. Class A 10.68m and Class B 4.13m shares counted together (14.81m, matches the 10-Q diluted Class A count 14.56m plus conversions) [Fact: 10-Q]; Sumas family holds the 10-vote Class B. Store leases left out of debt; finance leases counted."
 
 market:
-  price: 34.71
-  price_date: "2026-12-21"
+  price: 35.04  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 14.8
 

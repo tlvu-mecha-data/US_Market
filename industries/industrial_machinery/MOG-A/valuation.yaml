@@ -16,9 +16,9 @@ source: Webull annual statements FY2021-2026 (years end around Oct 1), FY2026 ba
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Precision motion and flight controls for military and commercial aircraft,
   space and defense, and industrial systems [Reference]. Oct 3, 2026 debt 1,051 incl. leases, cash 76.
 market:
-  price: 339.58
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 337.94  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 33.0
 balance_sheet:
   short_term_debt: 68

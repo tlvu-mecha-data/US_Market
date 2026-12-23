@@ -15,8 +15,8 @@ source: "SEC EDGAR companyfacts + Morningstar 10-K FY2025 (filed 2026-02-13), 10
 notes: "Deep dive 2026-12-18. New $1.0B buyback authorised 7 Dec 2026 (8-K 2026-12-04). Base case = organic growth, acquisitions not deducted (same method as BR); bear case deducts them. Per-share retained test 17-19c per $1 on full years 2015/16/20-2025 (just under the 20c hurdle; 23-28c from 2019/2021). Founder Joe Mansueto controls 38%."
 
 market:
-  price: 221.70            # USD per share, close 2026-12-17 (Webull snapshot)
-  price_date: "2026-12-17"
+  price: 222.07  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 37.5   # 37.10m outstanding at 30 Sep 2026 (10-Q cover / Webull) + ~0.4m awards (Q3 2026 diluted 37.8m − basic 37.4m) [Inference].
                            # Q4 2026 buybacks unknown ($200m left on the authorisation)

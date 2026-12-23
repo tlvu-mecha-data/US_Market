@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Owns mineral and roy
   (Haynesville, Permian and others); others drill and it takes a share of output [Reference]. Profitable every year 2020-2025, but
   income swings with gas prices. Debt 195 and preferred units 300 at Q3 2026. Pays out more than it earns (~10.7% yield).
 market:
-  price: 13.02
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 12.59  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 211.7
 balance_sheet:
   short_term_debt: 0

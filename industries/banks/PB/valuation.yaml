@@ -15,9 +15,9 @@ notes: 'TTM EPS $5.51 (11.2x), book $81.52/share (0.76x), dividend ~$2.48 (4.1%)
   shares), American Bank Holding (4.4m) and Southwest Bancshares (4.1m); goodwill now $4.7bn; 9-month EPS $3.99 after $113m of merger costs; no credit provision; held-to-maturity bonds ~$1.29bn (~$10.74
   a share) below cost, not in book.'
 market:
-  price: 61.61
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 61.90  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 119.7
 history:
 - year: 2016

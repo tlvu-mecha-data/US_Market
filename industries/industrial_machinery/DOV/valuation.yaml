@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Dover Q3 202
 notes: "Q3 2026: revenue $2.23B (+8%, organic +7%), bookings $2.31B (+15%), GAAP EPS $2.50, adjusted $2.88 (+10%); FCF $383M (17.2% of revenue), YTD $703M. 2026 guide: GAAP EPS $8.93-9.08, adjusted $10.60-10.75 (adds back ~$1.1/share after-tax amortization), revenue +7-8%, organic +5-6%. Q3 buybacks >$330M; two bolt-ons in Q3. 2024 net income includes ~$1.3B gain from selling De-Sta-Co and Environmental Solutions Group."
 
 market:
-  price: 197.36
-  price_date: "2026-12-21"
+  price: 195.71  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 136
 

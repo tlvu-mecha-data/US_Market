@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; c
 notes: "Deep dive 2026-12-21 (Duet thread). Net income here is continuing operations (Webull ni_common_excl_extra). US/Canada architectural coatings sold Dec 2024 and silicas sold late 2024 (discontinued ops, 2024 loss $228M); Russia architectural business divested. Revenue 2021-2023 still includes the sold businesses as Webull shows them."
 
 market:
-  price: 115.92            # Webull close 2026-12-18 (pre_close in the 2026-12-21 snapshot); trading ~$114.99 midday 2026-12-21
-  price_date: "2026-12-18"
+  price: 115.65  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 223.2  # Q3 2026 diluted average; 220.9m outstanding
 

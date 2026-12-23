@@ -16,9 +16,9 @@ source: "Webull annual statements FY2022-FY2025, cash flow FY2024-FY2025, quarte
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Revenue is gross of publisher payouts ($1.91B in 2025; ~$1.93B TTM); gross profit ~$570-600M. GAAP operating profit TTM ~$141M includes a ~$77M one-off gain in Q1 2026, so ~$64M without it (~3% of gross revenue). Cash from operations ~$184-208M a year; stock pay ~$80M (counted as a cost). Stock fell from a 52-week high of $5.71 to $1.95; Webull news did not show why, and 2026 quarterly revenue (~$462-477M) is about level with the 2025 Q1-Q3 average (~$463M). Buying back shares fast: diluted 346M (2023) to 286M (Q3 2026)."
 
 market:
-  price: 1.945             # Webull 2026-12-22 (52-week range $1.76-$5.71)
+  price: 1.94  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 285.8  # diluted average Q3 2026; 266.2M shares out
 
 balance_sheet:

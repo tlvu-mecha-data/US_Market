@@ -13,9 +13,9 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: 'TTM EPS $12.28 (P/E 11.8), book $57.12/share (P/B 2.54x). ROE on start-of-year book 2022-25: 17.8-22.2%; 2021 boosted by the gain on selling the annuity business. Pays out most profit as regular
   plus special dividends; normal ROE 17%.'
 market:
-  price: 145.09
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 145.45  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 83.8
 history:
 - year: 2016

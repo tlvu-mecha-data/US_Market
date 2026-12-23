@@ -14,9 +14,9 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end late Sep), bal
 notes: "Deep dive 2026-12-22 (Duet). FY2026: revenue $37.9B (+2%), global comps +6.2% (Q4 +7.2%, US Q4 +7.7%), GAAP op. margin 9.7% (non-GAAP 11.9%), EPS $2.21 (non-GAAP $2.72); restructuring/impairments $688.6M; China JV sale: pre-tax gain $536.3M, net proceeds $2,544.2M; capex $1,263.6M; 41,607 stores (32% company-operated). FY2027 guide (53 weeks): revenue ~-1% (China deconsolidated), NA comps ~+4%, non-GAAP op. margin 13.5-14.0%, non-GAAP EPS $3.15-3.25, ~1,200 net new stores. Debt $13.3B, cash+ST inv $3.9B, LT investments $2.1B, equity -$7.7B (27 Sep 2026)."
 
 market:
-  price: 103.44            # USD per share, Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 104.72  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 1143
 
 balance_sheet:

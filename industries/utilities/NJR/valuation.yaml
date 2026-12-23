@@ -16,8 +16,8 @@ source: "SEC EDGAR companyfacts; NJR 10-K FY2026 (Sept year end); FY2026 results
 notes: "Deep dive 2026-12-18. Return on all new equity (3y avg to 3y avg, SEC data): 15%. See research.md."
 
 market:
-  price: 51.41            # USD per share, close 2026-12-17 (Webull)
-  price_date: "2026-12-17"
+  price: 51.56  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 102
 

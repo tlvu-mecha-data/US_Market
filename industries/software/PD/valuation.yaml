@@ -14,9 +14,9 @@ source: "Webull quarters Q4 FY2026-Q3 FY2027 (years end Jan 31), Q3 FY2027 balan
 notes: "Second look 2026-12-22 (Duet, mid/small tech lane; marked Too hard earlier for being GAAP-profitable only since FY2026). Revenue ~$496M TTM (quarters $125M, $121M, $124M, $126M; ~+3% y/y). GAAP operating profit (stock pay kept as a cost) $4.5M, $9.2M, $10.2M, $12.6M, TTM ~$36.5M. FY2026 net income $174M was lifted by a tax benefit [Inference]. Cash from operations $118M (FY2025), $115M (FY2026); capex ~$10-12M. Cash and investments $470M, convertible notes $398M, minority (PagerDuty Japan) $22M. Diluted shares 89.5M -> 81.7M after buybacks."
 
 market:
-  price: 16.88             # Webull 2026-12-22
+  price: 16.88  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 81.7   # diluted average Q3 FY2027
 
 balance_sheet:

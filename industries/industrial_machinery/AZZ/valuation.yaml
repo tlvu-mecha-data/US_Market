@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Hot-dip galvanizing 
   aluminum (Precoat Metals, bought 2022 for ~1.3B with debt) [Reference]. FY2026 net income includes a ~154 gain from selling its stake
   in the AVAIL electrical JV; proceeds paid debt down from ~0.9B to 514.
 market:
-  price: 126.71
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 126.13  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 30.12
 balance_sheet:
   short_term_debt: 4

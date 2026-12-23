@@ -15,9 +15,9 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). 2025 net income lifted by a $38M tax benefit (valuation allowance release) in Q4 2025. Owner earnings set at mid-cycle below TTM because car insurers' spending is near a peak after 2022-23 cuts. No debt."
 
 market:
-  price: 28.67             # Webull intraday 2026-12-22 (52-week range $13.88-$31.20)
+  price: 27.91  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 36.9   # diluted average Q3 2026
 
 balance_sheet:

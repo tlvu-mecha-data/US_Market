@@ -13,9 +13,9 @@ updated: '2026-12-22'
 source: StoneCo 3Q26 earnings release (Form 6-K, SEC, retrieved 2026-11-13 copy) and Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet in BRL (data.sec.gov blocked from Duet); Webull price and book value per share
 notes: Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Brazilian card-payment and banking company for small and mid-sized merchants. Profit from continuing operations BRL 1.55B (2023) to 2.36B (2025); 2024 had a BRL 3.5B write-down on the software unit it sold. TTM profit ~BRL 2.1B excluding a ~BRL 1.2B tax benefit in Q1 2026, on ~BRL 9.1B equity (ROE ~23%). Heavy buybacks (diluted shares 313M in 2023 to 234M in Q3 2026). Checked 2026-12-22 against the 3Q26 6-K - equity R$9,107.6M of which R$2,035.3M intangibles (22%); 227.9M weighted shares; adjusted ROE 23.5% (3Q26), 21.1% (9M26); credit portfolio R$4.1B (+78% y/y), NPL over 90 days 9.92% (up from 8.60%), cost of risk 20.1%; R$3.08B dividend paid in 2Q26 after the July 2025 Linx software sale and ~R$2.8B of buybacks in the last twelve months, so equity is shrinking and adjusted net cash fell to R$421M. Valued on tangible book.
 market:
-  price: 7.29
-  price_date: '2026-12-22'
-  price_source: StoneCo 3Q26 earnings release (Form 6-K, SEC, retrieved 2026-11-13 copy) and Webull
+  price: 7.46  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 228
 history:
 - {year: 2021, revenue: null, net_income: -0.81, dividends: 0.0, buybacks_net: null, equity_end: null}

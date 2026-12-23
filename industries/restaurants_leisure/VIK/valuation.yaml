@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025 and quarters Q4 2025-Q3 2026; Q3
 notes: "Deep dive 2026-12-21 (Duet thread). Foreign filer (Bermuda, files 6-K); SEC data blocked from this session. Equity was negative before the 2024 IPO (preferred shares), so ROE and the per-share retained earnings test are not meaningful."
 
 market:
-  price: 96.44             # close 2026-12-21 (Webull)
-  price_date: "2026-12-21"
+  price: 96.52  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 447.9  # Q3 2026 diluted average (Webull)
 

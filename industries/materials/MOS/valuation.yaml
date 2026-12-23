@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2025, quarterly Q4 2025-Q3 2026 (net 
 notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares. other_adjustments add back impairments from Webull's unusual line x (1 - 25%) and remove the 2020 tax benefit [Inference]. Long-term investments (mostly the Ma'aden stake [Inference, TODO]) treated as non-operating assets; asset retirement obligations added as a debt-like item [Guess]."
 
 market:
-  price: 21.98             # Webull close 2026-12-21
-  price_date: "2026-12-21"
+  price: 21.76  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 318    # 317.9M Sep 30 2026
 

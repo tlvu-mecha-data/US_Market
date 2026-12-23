@@ -15,9 +15,9 @@ notes: 'TTM EPS $0.36 (84x; 2025 EPS $1.42 included property-sale gains), book $
   operating cash flow $155m plus $31m interest paid, less ~10% for upkeep and leasing. Sept 30, 2026: debt $1.04bn, cash $37m. EV ~$3.4bn is ~20x owner earnings. Operating cash flow per share rose from
   $1.31 (2020) to $2.00 (2025).'
 market:
-  price: 30.42
-  price_date: '2026-12-22'
-  price_source: Webull close
+  price: 30.42  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 78.0
 history:
 - year: 2020

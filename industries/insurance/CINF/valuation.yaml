@@ -13,9 +13,9 @@ source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, peer metric
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Regional P&C insurer sold through independent agents; holds a large stock portfolio, so GAAP profit includes market gains (ROE -3.8% in 2022, 10-yr
   avg 14.3%). Normal ROE 12% (underwriting + long-run investment return) x book = ~$12.65 [Inference].
 market:
-  price: 177.13
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 178.27  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 157
 history:
 - year: 2015

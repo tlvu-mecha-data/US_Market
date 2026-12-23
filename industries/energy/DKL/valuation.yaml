@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   processing in the Permian and around Delek US refineries; Delek US (its sponsor) is the largest customer and owns most units
   [Reference]. Debt $2.16B vs equity $140M; distributions above earnings every year [Fact].
 market:
-  price: 51.33
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 51.42  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 57.8
 balance_sheet:
   short_term_debt: 11

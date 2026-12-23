@@ -14,8 +14,8 @@ source: "Webull annual FY2021-FY2026 (March year end, INR) income, quarters to S
 notes: "Deep dive 2026-12-22 (Duet foreign lane). FY2025-26 profit was lifted by US sales of generic lenalidomide (Revlimid), which ended in early 2026 [Reference]. Last four quarters operating profit ~INR 32bn vs INR 72bn in FY2025. Owner earnings ~INR 32bn (~$0.33bn): between today's level after tax and a partial recovery from new generics such as semaglutide outside the US [Inference]."
 
 market:
-  price: 14.61
-  price_date: "2026-12-21"
+  price: 14.60  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 833.3
 

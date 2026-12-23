@@ -13,9 +13,9 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; long-term debt $35.8B + talc accrual $5.5B (LossContingencyAccrualAtCarryingValue, 2026-09-27) counted as debt; Webull price
 notes: Lean deep dive 2026-12-21. Half medtech, half drugs; Stelara biosimilars absorbed in 2025; Darzalex patent ~2029 (subQ later).
 market:
-  price: 254.11
-  price_date: '2026-12-18'
-  price_source: Webull close
+  price: 254.42  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 2448.6
 balance_sheet:
   short_term_debt: 8852

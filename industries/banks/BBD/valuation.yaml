@@ -15,9 +15,9 @@ notes: 'Lean deep dive 2026-12-22 (Duet fourth group). History in BRL per share 
   to 15.6% (2021), 13.6% in 2025 (Webull). Valuation in USD: book $3.38 (BRL 17.15 at the ~5.08 rate implied by Webull''s figures), EPS $0.41-0.48 TTM. Sustainable ROE 13% [Inference]. 2019 book set equal
   to 2020.'
 market:
-  price: 2.44
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 2.48  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 10571.0
 history:
 - year: 2020

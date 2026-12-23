@@ -14,9 +14,9 @@ source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Small kitchen appliances (Hamilton Beach, Proctor Silex) and commercial food-service blenders; Rankin family control via Class B shares [Reference]. Very steady: operating profit $31-39M every year 2020-2025 [Fact, Webull]. Q2 2026 gross margin 54% (normally ~25%) and operating profit $43.2M look one-off, probably tariff refunds; TODO: need 10-Q. Debt cut to $25M, cash $92.5M at 30 Sep 2026 [Fact, Webull]. Filed under building_construction with the other home goods makers (no consumer durables folder)."
 
 market:
-  price: 28.69             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 28.21  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 13.46  # Q3 2026 diluted average
 
 balance_sheet:

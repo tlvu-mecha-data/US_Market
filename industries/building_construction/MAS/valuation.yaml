@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Masco Q3 202
 notes: "Q3 2026 sales $1,966M (+3%), GAAP EPS $1.17, adjusted $1.19 (+23%). Plumbing margin 19.1% adjusted (from 15.9%), Decorative 20.1%. 2026 adjusted EPS raised to $4.65-4.75 (GAAP $4.51-4.61). Buybacks $852M in 9 months (vs $354M). Bristan sold ($60M). Net debt ~$2.64B. Minority interest $256M (Hansgrohe minority). Shareholders' equity negative (-$449M) after years of buybacks."
 
 market:
-  price: 77.24
-  price_date: "2026-12-21"
+  price: 77.48  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 195
 

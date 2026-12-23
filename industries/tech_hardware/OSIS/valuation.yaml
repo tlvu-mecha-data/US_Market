@@ -15,9 +15,9 @@ source: "Webull annual statements FY2021-FY2026 (June year-end), quarters Q4 FY2
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Cash from operations lagged profit for years (receivables up from $291M to $747M on big government contracts); FY2026 CFO $276M was the first strong year. ~$1.0B convertible notes; $265M buybacks in FY2026."
 
 market:
-  price: 193.06            # Webull intraday 2026-12-22 (52-week range $184.41-$311.72)
+  price: 189.81  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 16.25  # diluted average Q1 FY2027
 
 balance_sheet:

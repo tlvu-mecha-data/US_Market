@@ -13,9 +13,9 @@ notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in CAD 
   equity C$146,012M includes C$12,201M of preferred shares and other equity instruments; common equity C$133,811M on 1,376.2M shares = C$97.23 per share [calculated]. Webull''s book ($75.92) included preferred;
   common book converted at Webull''s rate = ~$69.57. Sustainable ROE on common book 16%.'
 market:
-  price: 180.08
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 181.24  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 1390.0
 history:
 - year: 2021

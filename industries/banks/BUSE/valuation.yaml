@@ -15,9 +15,9 @@ notes: 'TTM EPS $2.44 (10.0x), common book about $25.02/share (0.97x) after taki
   in 2025 with new shares; diluted shares since cut from 89.7m (Q4 2025) to 83.7m (Q3 2026) by buybacks. Sept 30, 2026: assets $18.6bn, goodwill and intangibles $467m (tangible common book ~$19.3/share),
   unrealized bond losses $213m.'
 market:
-  price: 24.36
-  price_date: '2026-12-22'
-  price_source: Webull close
+  price: 24.36  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 81.28
 history:
 - year: 2016

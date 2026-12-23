@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts + CME 10-K FY2025 (filed 2026-02-26), 10-Q Q3 20
 notes: "Deep dive 2026-12-17. Pays out more than it earns (GAAP), so the retained test is n/a: EPS (ex one-offs) still grew 11%/yr 2015-25 with no retained money. Wonderful business, price above our buy price."
 
 market:
-  price: 306.66            # USD per share, close 2026-12-17 (Webull snapshot after the close)
-  price_date: "2026-12-17"
+  price: 317.25  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 357.0  # 356.3m outstanding (Webull, after Q3 buybacks) + ~0.7m restricted-stock dilution (Q3 2026 diluted − basic) [Inference]
 

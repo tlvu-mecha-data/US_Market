@@ -14,9 +14,9 @@ notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Japan megabank; 
   rates (ROE ~4.5% FY2021 -> ~10-11% FY2026); book includes large unrealised gains on cross-shareholdings being sold down [Reference]. Normal ROE 10% [Inference]. 2020 book set equal to 2021 (no data).
   US GAAP showed small losses in FY2022-23 (market marks).
 market:
-  price: 9.255
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 9.31  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 12168.0
 history:
 - year: 2021

@@ -16,9 +16,9 @@ source: "Webull annual statements FY2022-FY2025 (KRW), quarters Q4 2025-Q3 2026 
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue KRW464B (2022), 726B (2023 peak), 501B (2024), 561B (2025), ~634B TTM; operating profit KRW105B, 160B, 85B, 77B, ~99B TTM. Cash and short-term investments KRW623B (~$435M), no debt. Paid a ~KRW4,958 (~$3.47) dividend in Q2 2026."
 
 market:
-  price: 72.98             # Webull 2026-12-22 (last trade; thin volume)
+  price: 73.15  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 6.9489
 
 balance_sheet:

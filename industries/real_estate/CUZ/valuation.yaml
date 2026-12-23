@@ -15,9 +15,9 @@ notes: TTM EPS $0.09 (GAAP hit by depreciation on recently bought towers). Owner
   and building capex (tenant improvements and commissions; total capex $515m includes development and purchases). Operating cash flow per share flat at $2.36-2.62 2020-25. Bought trophy towers in Austin,
   Atlanta and Charlotte in 2024-26 partly with new shares.
 market:
-  price: 29.26
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 29.34  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 165
 history:
 - year: 2020

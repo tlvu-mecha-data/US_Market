@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Equity is negative (-$0.34B at Q3 2026) because of debt-funded buybacks, so ROE is meaningless; judged on return on assets, ROIC and the per-share retained earnings test."
 
 market:
-  price: 282.60            # close 2026-12-18 (Webull pre_close on 12-21)
-  price_date: "2026-12-18"
+  price: 283.91  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 708.3  # Q3 2026 diluted average (Webull / 8-K)
 

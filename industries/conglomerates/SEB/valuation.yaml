@@ -11,9 +11,9 @@ updated: '2026-12-21'
 source: 'Webull annual statements FY2016-FY2025 and Q3 2026 (quarter to 3 Oct 2026); FY2025 10-K Items 1, 1A, 5 (sec.gov); Webull close 2026-12-21'
 notes: '[Fact] Q3 2026: equity 5,513, 957,790 shares, BVPS ~$5,756; debt 1,680 vs cash and short-term investments 1,472 plus long-term investments 980. TTM net income 553 (incl. ~$122M Q4 2025 tax benefit). [Inference] normal ROE ~7.5% (avg 7.7% 2017-25 on start equity, range 0-15%).'
 market:
-  price: 3532.51
-  price_date: '2026-12-21'
-  price_source: Webull close
+  price: 3641.63  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 0.95779
 history:
 - {year: 2016, revenue: 5379, net_income: 312, dividends: 14, buybacks_net: null, equity_end: 3162}

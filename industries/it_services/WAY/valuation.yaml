@@ -15,9 +15,9 @@ source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). IPO June 2024; losses to 2024 were from LBO interest. Acquired-intangible amortization (~$110M/yr est.) added back; capitalized software counted in capex. Goodwill + intangibles $5.2B of $5.9B assets."
 
 market:
-  price: 27.73             # Webull intraday 2026-12-22
+  price: 27.95  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 195.9  # diluted average Q3 2026
 
 balance_sheet:

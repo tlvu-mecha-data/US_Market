@@ -14,9 +14,9 @@ notes: 'TTM EPS $13.08 (7.6x), book $87.39/share (1.13x). ROE on start-of-year b
   Normal ROE 12%, between the poor record and the new level. Checked against the Sept 2026 10-Q: common book is $79.76/share after $550m preferred stock (Webull''s $87.39 included it) on 72.1m shares; 9-month
   EPS $9.42; Q3 combined ratio 94.0 with small favorable reserve development; $290m of buybacks in 2026.'
 market:
-  price: 99.12
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 100.13  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 80
 history:
 - year: 2016

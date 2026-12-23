@@ -13,9 +13,9 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts 10-Q Q3 2026; long-term marketable securities ~$1.0B is a TODO estimate; Webull price
 notes: Lean deep dive 2026-12-18.
 market:
-  price: 273.16
-  price_date: '2026-12-17'
-  price_source: Webull close
+  price: 277.87  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 193.6
 balance_sheet:
   short_term_debt: 0

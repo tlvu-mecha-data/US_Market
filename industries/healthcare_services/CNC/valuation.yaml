@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Centene Q
 notes: "Deep dive 2026-12-22 (Duet). 2025: net loss $6.67B after ~$7.3B of goodwill write-downs and marketplace losses (subsidy expiry, sicker members) [Inference from unusual items]. 2026 guide raised: adjusted EPS > $5.20, GAAP > $3.46, revenue $196.5-200.5B, benefit ratio 90.4-91.1% [Reference]. Membership 30 Sep 2026 vs a year earlier: Medicaid 11.9m (12.7m), Marketplace 3.4m (5.8m), Medicare 0.95m, PDP 8.9m [Reference]. Debt $15.5B, debt to capital 41.1%; only $175M of cash free at the parent; buying back 2027-28 bonds [Reference]. Insurer treatment as UNH/CI/ELV/CVS/HUM: cash and investments back policies, not taken off EV."
 
 market:
-  price: 64.15
-  price_date: "2026-12-21"
+  price: 63.80  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 495
 

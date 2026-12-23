@@ -15,9 +15,9 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (29 Sep 
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Bought Fox Restaurant Concepts in 2019 (~$300M+); issued $200M preferred in 2020 (since converted/redeemed). Q3 2026 diluted shares 51.5M (vs ~48.5M) likely include convertible-note shares [Inference]. Stock range $48.91-$120.78 over 52 weeks."
 
 market:
-  price: 93.03             # Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 94.21  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 51.5   # Q3 2026 diluted average
 
 balance_sheet:

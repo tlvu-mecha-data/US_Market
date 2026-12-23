@@ -15,9 +15,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   poles and towers, plus solar racking, sold to utilities worldwide; the Ruhlman family holds a large stake [Reference].
   Profit peaked in 2023 and fell back in 2024-25 [Fact].
 market:
-  price: 269.59
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 260.27  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 4.94
 balance_sheet:
   short_term_debt: 9

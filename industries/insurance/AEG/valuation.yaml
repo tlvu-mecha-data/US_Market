@@ -13,9 +13,9 @@ source: Webull annual financial indicators FY2020-25 (EUR), Dec 22 snapshot (USD
 notes: Lean deep dive 2026-12-22 (Duet fourth group). History in EUR per share; 2022 book fell from EUR 13.0 to 5.4 on IFRS 17 restatement and the sale of Aegon Netherlands to a.s.r. (2023) [Reference];
   only 2023-25 used. ROE 6.3% (2021), -5.4%, -1.8%, 7.3%, 10.4% (2025). Valuation in USD (Webull book $7.39, EPS $0.69, TTM $0.71). Main business now Transamerica (US) [Reference]. Sustainable ROE 9% [Inference].
 market:
-  price: 8.405
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 8.44  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 1457.0
 history:
 - year: 2023

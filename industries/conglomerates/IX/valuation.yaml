@@ -13,9 +13,9 @@ source: Webull annual financial indicators FY2021-26 (JPY), Dec 22 snapshot (USD
 notes: Lean deep dive 2026-12-22 (Duet third group). Webull per-share data changed basis in FY2025 (book 685 -> 3,588 JPY), so only FY2025-26 are used; fiscal year ends March. ROE 6.2% (FY2021) to 10.2%
   (FY2026) [Fact, Webull]. Valuation in USD per ADR (Webull book $30.20; FY EPS $2.47; TTM $6.01 likely includes asset-sale gains [Inference]). Sustainable ROE 9.5% [Inference].
 market:
-  price: 32.87
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 32.92  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 1080.0
 history:
 - year: 2026

@@ -15,9 +15,9 @@ source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and ba
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Q2 2026 had a $23M one-off charge, excluded. Acquired-intangible amortization ~$40M/yr added back (several acquisitions 2023-25, e.g. Carbon6). No debt; buybacks ($150M in 2026)."
 
 market:
-  price: 75.94             # Webull intraday 2026-12-22 (52-week range $49.04-$96.54)
+  price: 76.15  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 36.2   # diluted average Q3 2026
 
 balance_sheet:

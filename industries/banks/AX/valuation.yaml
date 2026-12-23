@@ -16,9 +16,9 @@ notes: 'TTM EPS $8.95 (8.8x), book $57.92/share (1.37x; no preferred stock), no 
   already covered them. Bought ~$1.8bn of IRA deposits from Capital One (Sept 21) and Verdant Commercial Capital; goodwill and intangibles $272m. Buy price unchanged, but credit losses are now the thing
   to watch.'
 market:
-  price: 79.13
-  price_date: '2026-12-22'
-  price_source: Webull close
+  price: 79.13  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 56.7
 history:
 - year: 2017

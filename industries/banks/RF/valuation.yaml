@@ -13,9 +13,9 @@ source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); 
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Southeast regional bank. Tangible common book: equity $17.85B less preferred $1.37B, goodwill $5.75B, intangibles $1.32B = $9.42B / 849.8m = $11.08;
   adding back the $1.31B AOCI bond loss (recovers as bonds mature) gives ~$12.60 used here [Inference]. 10-yr ROE avg 11.4%, worst 7.3%; per-share retained test 11.9c (fails). Normal ROTCE 18% [Inference].'
 market:
-  price: 24.09
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 24.17  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 860
 history:
 - year: 2015

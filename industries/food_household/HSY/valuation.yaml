@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Hershey Q
 notes: "Deep dive 2026-12-22 (Duet). Adjusted EPS: 2023 ~$9.84, 2024 ~$9.86, 2025 ~$5.9 (cocoa peak) [Inference from Webull and press]; 2026 guide $8.58-8.74 incl. ~$0.25 one-time tariff refunds [Reference]. Q3 2026: net sales +3.0%, price +11 points, volume/mix -10 points; adjusted gross margin 42.7% (+10.9 points) [Reference]. Debt $5.1B, cash $0.7B, interest ~$200M a year. Bought LesserEvil (2025) and Sour Strips. Controlled by the Hershey Trust through Class B shares. Shares: ~203m total (Class A ~146m + Class B ~57m)."
 
 market:
-  price: 167.93
-  price_date: "2026-12-21"
+  price: 169.96  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 203
 

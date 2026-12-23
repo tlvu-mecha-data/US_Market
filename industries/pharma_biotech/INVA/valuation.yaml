@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Collects royalties from GSK inhalers (Breo, Anoro, Trelegy) and since 2022 sells hospital drugs (Giapreza, Xerava, Zevtera); also holds stakes in other drug companies at fair value, so net income swings (Q2-Q3 2026 investment losses $140-159m a quarter). TTM revenue $438m, operating income $170m. Owner earnings ~$145m = operating income plus ~$15m amortization after 21% tax [Inference]. Debt $259m convertible notes; cash $590m; long-term investments $527m (counted at book, volatile). Shares fell from 85m to 72m in 2026."
 
 market:
-  price: 18.12             # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 18.47  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 72.1   # Q3 2026 diluted average
 

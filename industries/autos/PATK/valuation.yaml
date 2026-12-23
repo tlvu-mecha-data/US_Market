@@ -15,9 +15,9 @@ source: "Webull annual statements 2021-2025 and quarters Q1-Q3 2026 for PATK and
 notes: "Combined Patrick (PATK) + LCI Industries (LCII). Revenue (PATK + LCII): $8.55B (2021), $10.09B, $7.25B, $7.46B, $8.07B (2025). Operating profit before one-off lines: PATK $352M, $496M, $260M, $258M, $276M; LCII $398M, $553M, $123M, $218M, $280M (2021-2025) [Fact, Webull]. Nine months 2026 before one-offs: PATK $207M, LCII $285M [Fact, Webull]. Sep 30 2026: PATK debt $1,379M, cash $16M; LCII debt $852M, cash $246M [Fact, Webull]. Shares: PATK 32.12M; LCII 24.31M x 1.244 = 30.24M; combined ~62.4M [Inference]."
 
 market:
-  price: 77.82             # PATK, Webull 2026-12-22 close (LCII $95.34 = 1.225 PATK, near the 1.244 deal ratio)
+  price: 77.82  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 62.4   # combined: PATK 32.12M + LCII 24.31M x 1.244
 
 balance_sheet:

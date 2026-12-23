@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (years end late Jan/early Feb) a
 notes: "Deep dive 2026-12-22 (Duet). Webull's 'FY2026' = year to 31 Jan 2026 (company's fiscal 2025). Family Dollar sold in 2025 after write-downs of $2.3B (FY24) and $4.1B (FY25) shown as discontinued items. Q3 FY2026 (to 31 Oct 2026): sales $5.1B (+6.9%), comps +4.6% (traffic +3.8%), adjusted EPS $1.16 incl $0.42 tariff-refund reinvestment cost [Reference]. Fiscal 2026 guide: sales $20.6-20.7B, comps +3.5-4.0%, adjusted EPS $8.05-8.25 incl ~$0.65 net tariff refund benefit; ~400 new stores [Reference]. 9,511 stores; ~7,400 multi-price. Debt $2.93B, cash $0.97B; buybacks $2.3B left. Operating leases (~$7B) left out of EV, as for other retailers in the repo."
 
 market:
-  price: 145.50
-  price_date: "2026-12-21"
+  price: 147.02  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 190
 

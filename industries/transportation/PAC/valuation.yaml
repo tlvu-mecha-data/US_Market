@@ -14,9 +14,9 @@ updated: '2026-12-22'
 source: Webull annual statements 2019-2025 and 2026 quarters (MXN), Sep 2026 balance sheet; Q2 2026 report (6-K, via StockTitan) for the CBX merger; Webull close 2026-12-21
 notes: Lean deep dive 2026-12-22 (Duet large lane, foreign $8-15B list). Runs 12 Mexican airports (Guadalajara, Tijuana, Los Cabos, Puerto Vallarta...) under concessions to 2048, plus Montego Bay and Kingston (Jamaica). May 2026 merger brought the last 25% of Cross Border Xpress (Tijuana bridge) and the technical assistance services in-house for 89.7m new shares (505m -> 595m); goodwill MXN 30.8B. 2026 guide (revised Q2) traffic -3% to 0%, revenue +7-10%, EBITDA +10-12%, capex MXN 12.0B. Debt MXN 68.3B, cash 23.9B (Sep 2026).
 market:
-  price: 222.86
-  price_date: '2026-12-21'
-  price_source: Webull close
+  price: 222.49  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 59.5
 balance_sheet:
   short_term_debt: 967

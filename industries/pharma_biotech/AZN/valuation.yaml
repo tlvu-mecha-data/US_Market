@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025 income (USD), cash flow 2023-2025, Q3 2026 bala
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Alexion bought 2021, so 2020 is pre-deal. Owner earnings ~$12.5bn = net income $10.2bn plus part of the ~$4bn amortisation of bought drug rights, less capex above depreciation, plus after-tax interest [Inference]. Free cash flow only $8.7bn in 2025 because capex and working capital are rising with growth."
 
 market:
-  price: 173.85
-  price_date: "2026-12-21"
+  price: 175.61  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 1562
 

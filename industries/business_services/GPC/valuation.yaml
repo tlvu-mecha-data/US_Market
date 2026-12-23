@@ -14,9 +14,9 @@ source: "Webull annual statements FY2018-FY2025, quarterly Q4 2025-Q3 2026, bala
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: sales $6.5B (+4.2%, comps +2.9%), EPS $1.62 (adj. $2.07); segment EBITDA margins: NA automotive 7.6% (-40 bps), international automotive 9.0%, industrial (Motion) 13.2% (+60 bps); restructuring $64.5M + separation $21.2M in the quarter. FY2026 outlook: sales +3-5.5%, adj. EPS $7.50-7.75, GAAP EPS $5.60-5.85, op. cash flow $1.0-1.2B, FCF $550-700M. Separation into GPC (automotive) and Motion (industrial), announced 17 Feb 2026, launch planned Q1 2027. Debt $5.11B, cash $0.76B (30 Sep 2026). 2025 GAAP EPS $0.47 after ~$1.0B of charges (Q4 2025 -$609M)."
 
 market:
-  price: 116.81            # USD per share, Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 116.67  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 138.3
 
 balance_sheet:

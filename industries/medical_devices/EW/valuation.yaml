@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: sales 1.72B (+10.5%, +11.2% cc); TAVR 1.24B (+8.0%), TMTT (mitral/tricuspid: PASCAL, EVOQUE, SAPIEN M3) 207M (+44%), Surgical 264M (+2.5%). GAAP EPS $0.53, adjusted $0.80 (+19%). 2026 guide raised: sales growth ~11.5%, TAVR +9.0-9.5%, TMTT $780-790M, adjusted EPS $2.97-3.05. Buybacks ~$700M through Q3, $1.3B authorization left. 30 Sep 2026: cash and short-term investments 4.64B, long-term investments 0.26B, debt 0.6B. Critical Care sold to BD in Sept 2024 (gain ~$2.8B in 2024 net income)."
 
 market:
-  price: 105.85
-  price_date: "2026-12-21"
+  price: 105.79  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 580     # 575.6m outstanding 30 Sep 2026
 

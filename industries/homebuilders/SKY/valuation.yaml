@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end late March) an
 notes: "Q2 FY2027 (to 26 Sep 2026): net sales 727.0 (+6.2%), US homes sold 6,724 (+2.3%), US ASP $102.7k (+4.1%), gross margin 25.5%, SG&A 119.8 (adjusted 16.3% of sales), net income 52.7, EPS $0.97 ($1.03), adjusted EBITDA margin 10.5%, buybacks $50M; backlog ~$500M; 46 plants, 95 retail locations. 6M: sales 1,437.3, EPS $1.86, buybacks $100M, acquisitions $53.9M; Timberline Homes deal planned. Cash 702.8, floor plan payable 96.3, long-term debt 12.4. No guidance."
 
 market:
-  price: 92.28
-  price_date: "2026-12-21"
+  price: 92.62  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 54.1    # 53.75m shares at 26 Sep 2026 (Webull), plus dilution
 

@@ -13,9 +13,9 @@ updated: '2026-12-22'
 source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull quarterly statements Q4 2025-Q3 2026 and Q3 2026 balance sheet; Q3 2026 press release (8-K); Webull price
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Senior housing landlord that now mostly owns and shares the operating profit (SHOP); growing by buying with new shares.
 market:
-  price: 255.56
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 258.65  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 755
 balance_sheet:
   short_term_debt: 0

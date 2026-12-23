@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Two businesses: USPI ambulatory surgery centers (high margin, growing) and ~50 acute-care hospitals (Conifer revenue-cycle unit too). EBIT excludes one-off items (2026 gains of $1.1B in 9M; 2024 gain ~$2.5B from selling hospitals). Minority interest at book value in EV."
 
 market:
-  price: 304.07            # close 2026-12-21 (Webull)
-  price_date: "2026-12-21"
+  price: 309.05  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 80.6   # Q3 2026 diluted average
 

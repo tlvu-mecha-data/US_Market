@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet (reported 
 notes: "EPS (EUR) 2018-25: 3.42, 2.78, 4.35, 4.45, 1.94, 5.20, 2.65, 6.09; TTM ~$7.85 (USD, Webull). 2022 hit by Qualtrics write-down; 2023 includes Qualtrics sale gain; 2024 hit by ~EUR 3B restructuring (TODO check). 2025 (EUR): operating cash 9,156, capex 739, dividends 2,743, buybacks 1,937, repaid 3,488 of debt. Q3 2026 (EUR): cash 9,364, short-term investments 1,633, long-term investments 8,300, debt 10,588, equity 46,461. ~1,166m shares."
 
 market:
-  price: 201.15
-  price_date: "2026-12-21"
+  price: 201.36  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 1150
 

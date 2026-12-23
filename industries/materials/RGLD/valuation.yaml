@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Gold-focused preciou
   Gold and Horizon Copper in Oct 2025 mostly with new shares (shares 65.8M -> 84.5M) [Reference; Fact for shares]. Q3 2026 debt
   146, cash 185.
 market:
-  price: 256.34
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 255.51  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 84.6
 balance_sheet:
   short_term_debt: 0

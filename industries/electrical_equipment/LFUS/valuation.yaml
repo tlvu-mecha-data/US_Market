@@ -16,9 +16,9 @@ source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balan
 notes: Lean deep dive 2026-12-22 (Duet eighth pass). Fuses, circuit protection, power semiconductors and sensors for
   electronics, cars and industry. 2025 loss came from $320M of charges (mostly impairment). Debt 0.63B, cash 0.83B (Sep 2026).
 market:
-  price: 388.19
-  price_date: '2026-12-21'
-  price_source: Webull close
+  price: 388.19  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 25.7
 balance_sheet:
   short_term_debt: 100

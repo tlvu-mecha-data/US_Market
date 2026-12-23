@@ -14,9 +14,9 @@ source: "Webull annual statements FY2018-FY2025 (fiscal years end 28/29 Feb; Web
 notes: "Deep dive 2026-12-22 (Duet). Years are CarMax fiscal years (FY2025 = year to 28 Feb 2026). TTM to Q3 FY2026: revenue $28.52B, op. income $485M (after CAF interest), net income $313M, EPS ~$2.20. Q3 FY2026: revenue $6.68B, EPS $0.58. FY2025: EPS $1.68 after $141M of charges (Q4 loss). Total debt $17.17B, of which ~$15.7B funds auto loans receivable (non-recourse securitisations [Inference]); auto loans receivable $15.70B; cash $0.29B; equity $6.37B (30 Nov 2026). Shares 176M (FY2018) -> 141M. No dividend."
 
 market:
-  price: 58.92             # USD per share, Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 59.06  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 142.3
 
 balance_sheet:

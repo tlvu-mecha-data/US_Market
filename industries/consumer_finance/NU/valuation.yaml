@@ -13,9 +13,9 @@ source: Webull annual financial indicators FY2021-25 (USD), Dec 22 snapshot
 notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). USD reporter. Digital bank in Brazil, Mexico, Colombia; ~120M+ customers [Reference]. Losses until 2022 (IPO Dec 2021), then ROE 18% (2023),
   28% (2024), 30% (2025). TTM EPS $0.80, book $2.96 (Webull). Sustainable ROE 25%, growth 15% [Inference]. 2020 book replaced by 2021 level (2020 was pre-IPO).
 market:
-  price: 12.9714
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 13.12  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 4839.0
 history:
 - year: 2021

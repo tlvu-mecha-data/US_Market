@@ -15,7 +15,7 @@ source: "Webull annual statements FY2019-FY2026 (year to ~Oct 1), Q3-Q4 FY2026 a
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2026 revenue $14.5B vs $8.1B as the ZT Systems manufacturing business joined (deal ~$3B incl. contingent payments [Reference, TODO 8-K]); FY2026 operating profit $682M after ~$276M of deal and restructuring costs. Minority interest = partner stake in the Reliance (India) JV."
 
 market:
-  price: 183.08            # Webull last close before 2026-12-22 open
+  price: 176.96  # USD per share
   price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 55.0   # Q4 FY2026 diluted average (Webull)

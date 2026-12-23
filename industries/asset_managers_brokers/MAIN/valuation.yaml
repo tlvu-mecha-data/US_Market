@@ -14,9 +14,9 @@ notes: 'Lean deep dive 2026-12-22 (Duet fifth group). Internally managed busines
   per share $25.30 (FY2021) to $33.33 (FY2025), $34.22 at Sep 2026; EPS (includes gains on investments) $4.80, $3.24, $5.23, $5.85, $5.52 [Fact, Webull]. Normalised earnings set at ~$4.10 a share (12% on
   NAV) because gains are lumpy [Inference]; internal management keeps costs low [Reference].'
 market:
-  price: 58.81
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 58.81  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 90.2
 history:
 - year: 2021

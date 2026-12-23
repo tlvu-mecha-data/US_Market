@@ -12,8 +12,8 @@ source: "Webull annual statements 2021-2025 (continuing operations after the 202
 notes: "TTM to Q3 2026: revenue 7,609, operating income 5,918 (78% margin), net income 5,013. 2025 operating cash 4,015, capex ~0, buybacks net 2,167. Cash 3,174, debt 3,516."
 
 market:
-  price: 496.16
-  price_date: "2026-12-21"
+  price: 497.60  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 335
 

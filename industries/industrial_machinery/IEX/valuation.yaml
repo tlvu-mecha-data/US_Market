@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; IDEX Q3 2026
 notes: "Q3 2026 sales $952M (+8%, organic +8%; Health & Science +14%), orders $991M (+13%), GAAP EPS $1.95, adjusted $2.33 (+15%), adjusted EBITDA margin 27.8%, FCF $214M (124% conversion). 2026 guide raised: organic +6.5-6.8%, adjusted EPS $8.91-8.96 (~+12%). Buybacks $228M YTD. YTD CFO $543M, capex $66M. Net debt ~$1.15B."
 
 market:
-  price: 232.15
-  price_date: "2026-12-21"
+  price: 230.66  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 74.5
 

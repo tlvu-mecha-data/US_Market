@@ -13,8 +13,8 @@ source: "Webull annual FY2021-FY2026 (June year end), Q1 FY2027 balance sheet (S
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Nut processor: store-brand nuts and trail mix for big retailers plus Fisher and Orchard Valley Harvest brands; family controlled through Class A. Sales $858m (FY2021) to $1.18B (FY2026), but operating income flat at $85-90m every year. Owner earnings ~$58m = ~$88m after 25% tax, less extra plant spending [Inference]. Debt $106m (part is a seasonal line for nut stocks), cash $2m. Pays regular plus special dividends ($1.85 in FY2026)."
 
 market:
-  price: 57.58             # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 57.80  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 11.8   # FY2026 diluted average
 

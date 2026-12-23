@@ -14,9 +14,9 @@ source: "Webull annual statements and balance sheets 2022-2025, snapshot; Q3 202
 notes: "Second look 2026-12-22 (Duet, mid/small consumer). Online wholesale used-car marketplace plus AFC, which lends floor-plan money to car dealers. Revenue $1.52B (2022), $1.65B, $1.79B, $1.93B (2025); operating profit $157M, $2M, $182M, $197M [Fact, Webull]. Nine months 2026: revenue $1,643.7M, operating profit $211.7M, net income $137.9M ($119.8M to common), cash from operations $309.5M, capex $40.7M [Fact, Q3 2026 release]. Q3 2026 adjusted EBITDA: Marketplace $57.8M, AFC $49.0M [Fact, same]. FY2026 guidance: net income $169-177M, diluted EPS $1.27-1.34 [Fact, same]. Sep 30, 2026: cash $244.9M, corporate debt $534.2M, AFC loan-backed obligations $2,064.1M against finance receivables $2,763.8M; preferred stock no longer outstanding (temporary equity $289.8M at Dec 2025, zero at Sep 2026) [Fact, same]. Common buybacks $91.5M in nine months; $250M left on the program at Oct 31, 2026 [Fact, same]."
 
 market:
-  price: 36.51             # Webull 2026-12-22 close
+  price: 36.51  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 125.4  # Q3 2026 diluted, includes preferred as converted
 
 balance_sheet:

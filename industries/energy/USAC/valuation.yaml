@@ -13,8 +13,8 @@ source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Distribution $2.10 a unit every year since 2020 (~8.4% yield); distributions $267M (2025) vs cash from operations $394M. Preferred units ($500M, 9.75%) mostly gone by 2025. Units 144.9M (Q3 2026), up from ~97M (2020). 2020 loss was a $628M goodwill write-off."
 
 market:
-  price: 24.95
-  price_date: "2026-12-21"
+  price: 24.70  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 145
 

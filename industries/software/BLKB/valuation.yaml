@@ -15,9 +15,9 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2024 loss from a ~$405M write-down and sale of EVERFI. Other current assets (~$428M) are mostly client donation money held, offset by matching liabilities; not counted as cash. Acquired-intangible amortization ~$30M/yr added back."
 
 market:
-  price: 48.07             # Webull intraday 2026-12-22 (52-week range $25.58-$64.64)
+  price: 47.72  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 45.0   # diluted average Q3 2026
 
 balance_sheet:

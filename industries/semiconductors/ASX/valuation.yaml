@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet (reported 
 notes: "Net income (TWD bn) 2021-25: 80.3, 81.6, 42.6, 41.7, 51.3; net margin 5-11%. TTM EPS ~$1.07 per ADS (Webull). 2025 (TWD bn): operating cash 142.2, capex 165.8 (AI packaging build-out), dividends 23.0, new debt 66.0. Q3 2026 (TWD bn): cash and investments 107.9, debt 396.3, minority 31.1, equity 453.9; ~2,244m ADS equivalents. 52-week range $15.14-47.93."
 
 market:
-  price: 32.99
-  price_date: "2026-12-21"
+  price: 31.48  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 2244
 

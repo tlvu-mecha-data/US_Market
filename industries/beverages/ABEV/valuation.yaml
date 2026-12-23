@@ -14,8 +14,8 @@ source: "Webull annual 2020-2025 (BRL) income, cash flow 2023-2025, Q3 2026 bala
 notes: "Deep dive 2026-12-22 (Duet foreign lane). ~62% owned by AB InBev [Reference]. Owner earnings ~BRL 18.3bn (~$3.54bn) = operating profit BRL 22.8bn after ~22% tax (low thanks to interest-on-equity deductions), plus D&A above capex in part, less outside holders [Inference]. Net cash ~BRL 19bn. Value in USD falls when the real weakens, hence 35% margin of safety."
 
 market:
-  price: 2.62
-  price_date: "2026-12-21"
+  price: 2.60  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 15417   # outstanding 30 Sep 2026 (15,484.7m less 68.2m treasury) [Fact: 3Q26 release]
 

@@ -14,9 +14,9 @@ source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull quarterly sta
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Second-largest data centre landlord (after Equinix). Preferred stock ($0.73B) counted as debt. Share of debt in unconsolidated joint ventures not added
   (TODO).
 market:
-  price: 172.42
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 171.11  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 380
 balance_sheet:
   short_term_debt: 0

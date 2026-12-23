@@ -14,9 +14,9 @@ notes: 'TTM EPS $1.39 (14.6x), book $18.64/share (1.09x). ROE on start-of-year b
   (Capital Bank 2017, IBERIABANK 2020). Normal ROE 10.5%. Checked against the Sept 2026 10-Q: common book is $17.20/share after $682m preferred stock (Webull''s $18.64 included it) on 473.8m shares (bought
   back 14.7m in 2026); Q3 2026 loss of $0.20 a share from a $473m loss on a pending sale of mortgage loans; 9-month EPS $0.88.'
 market:
-  price: 20.23
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 20.17  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 470
 history:
 - year: 2016

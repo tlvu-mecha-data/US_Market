@@ -15,9 +15,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   (food and other goods that must stay cold), plus dedicated, intermodal and brokerage [Reference]. Profit fell from $110M
   (2022) to $17M (2025) in the freight downturn [Fact]. No debt.
 market:
-  price: 11.77
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 11.47  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 81.6
 balance_sheet:
   short_term_debt: 0

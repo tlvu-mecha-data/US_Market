@@ -14,9 +14,9 @@ source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Can
 notes: "Q3 2026 adjusted net earnings C$3.43B (C$1.67/share), adjusted funds flow C$5.52B, net capex C$1.88B, FCF C$2.10B at US$85.7 WTI; YTD adjusted earnings C$10.4B at US$83.6 WTI. Net debt C$12.1B (below C$13B target) so 100% of free cash flow now goes to buybacks (~C$800M/month Nov-Dec 2026). Dividend C$2.50/yr, 26 years of increases. Production ~1.65M boe/d. 2024 capex includes Chevron oil sands/Duvernay purchase (~C$8.8B); 2025 net income includes a ~C$3.3B gain on Albian interest swap."
 
 market:
-  price: 44.89
-  price_date: "2026-12-21"
-  price_source: "Webull close (NYSE, USD)"
+  price: 45.88  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 2046
 
 balance_sheet:

@@ -18,9 +18,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Crude oil pipelines,
   sold its Canadian NGL business to Keyera and bought Epic Crude [Reference]. Q3 2026 debt 9,920, preferred 800, minority
   interest 3,190, cash 879. Distribution ~$1.64 a year.
 market:
-  price: 24.01
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 24.38  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 708
 balance_sheet:
   short_term_debt: 809

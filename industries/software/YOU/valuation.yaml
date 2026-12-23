@@ -15,7 +15,7 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Up-C: ~30% of profit goes to unit holders (minority interest); valued on all 131.3M shares and units with full profit. Members prepay a year, so ~$600M of cash is funded by deferred revenue; only part counted as excess. FY2024 net income lifted by a $159M tax benefit."
 
 market:
-  price: 57.14             # Webull last close before 2026-12-22 open
+  price: 56.28  # USD per share
   price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 131.3  # Class A + B + C shares and units outstanding, Q3 2026 (Webull); diluted average Class A 102.7m

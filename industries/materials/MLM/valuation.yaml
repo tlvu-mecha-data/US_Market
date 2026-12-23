@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Lhoist North America (lime) combination closed Aug 21, 2026: $12.9B ($7.0B cash funded by $1.5B term loan + $5.5B notes, ~$5.9B in MLM stock) [Fact: Q3 2026 release]. Asset exchange with Quikrete Feb 2026 (gain; discontinued earnings $1,428M in 9 months) [Fact]. Net income below leaves out one-off gains (2017 tax reform, 2024 $1.3B cement plant sale gain [Reference], discontinued items) [Inference]. Equity_end = book value per share x approx. year-end shares [Inference]."
 
 market:
-  price: 547.21             # Webull close 2026-12-21
-  price_date: "2026-12-21"
+  price: 549.43  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 71.12   # shares outstanding 30 Sep 2026 (Webull), after shares issued for Lhoist
 

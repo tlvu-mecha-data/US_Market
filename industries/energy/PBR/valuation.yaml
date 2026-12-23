@@ -16,9 +16,9 @@ source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (BRL); Pet
 notes: "Q3 2026 net income BRL 39.8B (US$7.7B), ex one-offs BRL 47.9B (US$9.3B, +68%); adjusted EBITDA BRL 85.8B; OCF BRL 61.8B (US$12B); capex BRL 33B (US$6.4B). Gross debt US$70B, net debt US$57.8B (both incl. FPSO leases). Record production 3.51M boe/d operated; 2026 guidance raised to 3.3-3.4M boe/d. Dividends BRL 15.3B for Q3. Webull: lease liabilities BRL 178B (mostly FPSO charters)."
 
 market:
-  price: 16.41
-  price_date: "2026-12-21"
-  price_source: "Webull close (PBR common ADR; PBR-A preferred ADR not on Webull)"
+  price: 16.58  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 6444
 
 balance_sheet:

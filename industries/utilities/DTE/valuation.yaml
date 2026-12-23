@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; DTE Q3 2026 earnings call highl
 notes: "Q3 2026 operating EPS $2.30. 2026 operating EPS at the high end of guidance (range not in the source read; ~$7.2 used) [Inference]. Pro forma 2027 baseline $7.59-7.73 (assumes Vantage sale); growth >9% a year to 2031. Capital plan ~$44B over five years (~$39B at DTE Electric). Data-center contracts 2.4 GW (Oracle 1.4 GW, Google 1 GW), 5-6 GW pipeline. Equity ~$1B a year 2027-31. DT Midstream spun off July 2021."
 
 market:
-  price: 133.11
-  price_date: "2026-12-21"
+  price: 134.73  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 208
 

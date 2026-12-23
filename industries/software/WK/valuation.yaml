@@ -14,9 +14,9 @@ source: "Webull quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov
 notes: "Second look 2026-12-22 (Duet, mid/small tech lane; was Too hard as too expensive to value). Revenue ~$1.00B TTM (quarters $239M, $247M, $255M, $263M; ~+18% y/y). GAAP operating profit $7.9M, $15.3M, $11.7M, $17.8M; TTM ~$52.7M after stock pay. Cash and investments $817M, convertible debt $711M incl. leases, equity -$46M. Diluted shares 58.4M -> 55.2M after buybacks."
 
 market:
-  price: 62.17             # Webull 2026-12-22
+  price: 62.17  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 55.2   # diluted average Q3 2026
 
 balance_sheet:

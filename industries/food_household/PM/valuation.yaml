@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and Q3 2026 (scripts blocked fro
 notes: "Deep dive 2026-12-18 (Duet thread). 2026 guide (Oct 21, 2026): adjusted EPS $8.29-8.44 ($8.11-8.26 before currency), organic revenue +5-7%, operating cash ~$13.5B, capex $1.4-1.6B, no buybacks, net debt/EBITDA ~2.0x by year end. Smoke-free (IQOS, ZYN, VEEV) ~42% of 9M 2026 revenue. RBH (Canada) equity impairment $0.33/share in 2026."
 
 market:
-  price: 178.92            # close 2026-12-17 (Webull pre_close); 182.15 intraday 2026-12-18
-  price_date: "2026-12-17"
+  price: 182.46  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 1560   # Q3 2026 diluted average
 

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026 and Q4 FY2026 quarter (data.sec.
 notes: "Deep dive 2026-12-18 (Duet thread). FY2026 is a restocking boom: revenue $15.18B (+38%), Q4 $4.37B (+42%), Q1 FY2027 guide $4.4B. buybacks_net = shares bought back minus shares issued (Webull net stock issued/retired, sign flipped). Maxim (Aug 2021) was paid in shares (~$25.6B, APIC jump), so the cash-based retained test below understates capital put in; see research.md section 4. sbc = Webull 'non-cash items' line [Inference: mostly stock pay]."
 
 market:
-  price: 362.86            # Webull close 2026-12-17 (pre_close; intraday 2026-12-18 $359.99)
-  price_date: "2026-12-17"
+  price: 356.59  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 486.1  # Q4 FY2026 diluted average
 

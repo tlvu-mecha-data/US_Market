@@ -14,9 +14,9 @@ source: "Webull annual statements FY2021-FY2026 (years end 28/29 Feb, USD), quar
 notes: "Deep dive 2026-12-22 (Duet). Revenue $4.50B (FY2021) -> $4.39B (FY2022) -> $1.02B (FY2023, after China's 2021 tutoring ban) -> $1.49B -> $2.25B -> $3.01B (FY2026). Op. income -$89M (FY2023), -$116M, -$16M, $233M (FY2026); TTM $497M. Net income FY2026 $531M and Q1 FY2027 $408M are inflated by investment gains; Q2 FY2027 -$47M after -$190M other losses. Cash + ST investments $2.75B, LT investments $1.80B, debt $30M (31 Aug 2026). Buybacks $644M in FY2026. ~184M diluted shares = ~552M ADS."
 
 market:
-  price: 9.97              # Webull close 2026-12-21 (pre_close during 22 Dec session)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 10.12  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 551.9   # 6-K Q2 FY2027 diluted ADS
 
 balance_sheet:

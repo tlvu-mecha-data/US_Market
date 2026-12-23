@@ -14,9 +14,9 @@ source: "Webull annual statements FY2022-FY2026 (years end 31 Mar, USD), quarter
 notes: "Deep dive 2026-12-22 (Duet). Revenue $304M (FY2022) -> $593M -> $783M -> $978M -> $1,044M (FY2026); TTM $1,067M. GAAP op. income -$30M (FY2022), $24M, $65M, $120M, $156M (FY2026); TTM $162M. Net income FY2026 $52M after ~$106M of non-operating finance cost (mostly non-cash accretion on convertible notes; cash interest paid only $2.6M). FY2024 net income $217M included a $124M tax benefit. Q2 FY2027: revenue $235.2M (+2.5% in USD, +11.2% in constant currency; rupee down ~10%), gross bookings $2.72B (+20.9% cc), adjusted op. profit $46.2M [Reference]. In FY2026 it raised ~$1.43B of debt (convertible notes) and spent ~$1.47B buying back shares (Trip.com stake) [Fact, Webull cash flow; Inference on purpose]. Cash + ST investments $809M, debt $1.465B (30 Sep 2026); equity negative after the buyback. 94.1M shares; 98.0M diluted (Q2 FY2027)."
 
 market:
-  price: 56.13             # Webull close 2026-12-22
+  price: 56.13  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 98.0
 
 balance_sheet:

@@ -14,9 +14,9 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 FY2025-Q3 FY2026, b
 notes: "Deep dive 2026-12-22 (Duet, loss-making staples pass). Vitamins and nutrition products sold through independent distributors (direct selling), mostly in Asia including China [Reference]; bought 78.8% of Hiya (children's vitamins sold online) in Dec 2024 [Reference; Webull shows $213M capex/purchase in FY2024 and goodwill up from $17M to $144M]. Revenue $1,186M (FY2021) to $925M (FY2025); operating profit $170M, $108M, $93M, $66M, $37M [Fact, Webull]. Last four quarters: Q4 FY2025 $3.8M, Q1 FY2026 $13.9M, Q2 -$20.0M (after $29.1M of one-time charges), Q3 -$1.4M [Fact, Webull]. Tax is high (FY2025 $30M on $42M pre-tax). No debt; cash $179M (Oct 2026); minority interest $43M (Hiya)."
 
 market:
-  price: 18.24             # Webull 2026-12-22 intraday
+  price: 18.39  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 18.5   # Q3 FY2026 diluted average
 
 balance_sheet:

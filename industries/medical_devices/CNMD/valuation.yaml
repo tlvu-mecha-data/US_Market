@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Surgical tools for orthopedics (sports medicine) and general surgery (AirSeal, Buffalo Filter). Revenue $862m (2020) to $1,375m (2025), ~$1.37B TTM, flat in 2026. TTM operating income $135m. Owner earnings ~$150m = operating income plus ~$60m amortization of bought products (shown as a separate line in 2025), after 23% tax [Inference]. Debt $816m (incl. $180m due within a year), cash $48m. Dividend stopped in 2026 (Webull shows none after Q4 2025)."
 
 market:
-  price: 43.96             # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 43.91  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 30.1   # Q3 2026 diluted average
 

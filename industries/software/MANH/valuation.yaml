@@ -15,7 +15,7 @@ source: "Webull annual statements FY2018-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Pays no dividend; all spare cash goes to buybacks (FY2025 $315M). Equity is small ($201M) because of buybacks, so ROE is very high."
 
 market:
-  price: 231.30            # Webull last close before 2026-12-22 open
+  price: 232.56  # USD per share
   price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 58.7   # Q3 2026 diluted average (Webull)

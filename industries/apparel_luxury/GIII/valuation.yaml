@@ -15,9 +15,9 @@ source: "Webull annual statements FY2020-FY2026 (fiscal years end Jan 31) and qu
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Year labels follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026). Profit falling as licensed Calvin Klein and Tommy Hilfiger lines end [Reference]: operating profit before one-offs $301M (FY2025), $157M (FY2026), ~$58M TTM. Q1 2026 had a $120M one-off gain (Webull unusual; reason TODO). Long-term investments $459M (Webull; likely its stake in All We Wear Group [Inference]) counted as non-operating. GAAP operating profit is after stock-based pay."
 
 market:
-  price: 26.39             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 26.19  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 43.4   # Q3 2026 diluted average
 
 balance_sheet:

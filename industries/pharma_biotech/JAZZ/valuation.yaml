@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, indicators and Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet, phase 2b). Irish-domiciled, US-run. Products: Xywav and Xyrem (sleep disorders; Xyrem generics already selling), Epidiolex (epilepsy, from the $7.2B GW Pharma deal in 2021), oncology (Rylaze, Zepzelca, Ziihera, Modeyso from the 2025 Chimerix deal) [Inference: product list from memory]. Revenue $2.16B (2019) -> $4.27B (2025); GAAP net loss $356M in 2025 after $948M of charges. Operating cash flow ~$1.36-1.40B a year (2024-2025). Q3 2026: revenue $1.24B (+10%); adjusted EPS -$3.88, which points to a large in-process R&D charge from a deal [Inference]; 2026 revenue guide raised to ~$4.81B midpoint [Reference]. Debt $5.57B, cash and investments $2.86B."
 
 market:
-  price: 239.32
-  price_date: "2026-12-21"
+  price: 237.52  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 64
 

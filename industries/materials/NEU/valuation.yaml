@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026 (d
 notes: "Deep dive 2026-12-18 (Duet thread). Segments: Petroleum additives (Afton Chemical, Ethyl) ~92% of sales, ~89% of segment profit; Specialty materials (AMPAC: ammonium perchlorate for solid rocket motors, hydrazine, other energetics; bought Jan 2024 for ~$700M; Calca Solutions added Oct 2025). FY2026 = Q1-Q3 actual + Q4 estimate (revenue ~$690M, NI ~$100M; Q4 2025 was $635M / $81M). 2017 NI includes a $32M US tax-reform charge (added back); 2018 includes a $6M one-off gain (removed). Stock comp is small and already in net income."
 
 market:
-  price: 691.28            # Webull close 2026-12-17 (pre_close); $697.94 intraday 2026-12-18
-  price_date: "2026-12-17"
+  price: 687.21  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 9.18   # Q3 2026 diluted average 9.16m; 9.197m outstanding at 30 Sep 2026
 

@@ -14,9 +14,9 @@ source: "Webull annual statements FY2021-FY2025, cash flow FY2024-FY2025, quarte
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). 2023 net income of $1.38B was the bankruptcy gain, not business profit. Restructuring charges ($93M in 2025, ~$124M TTM) recur every year, so half is kept as a cost. Capex plus capitalized software (~$97M) runs above depreciation outside the fresh-start amortization. Pension and other long-term liabilities ($271M) not modeled."
 
 market:
-  price: 50.44             # Webull 2026-12-22 (52-week range $46.53-$92.09)
+  price: 50.25  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 34.6   # diluted average Q3 2026; buying back shares
 
 balance_sheet:

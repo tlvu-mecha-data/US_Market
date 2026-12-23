@@ -14,9 +14,9 @@ source: "Webull annual statements FY2020-FY2026 (years end ~31 Jan), quarters to
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). Journeys (teen footwear stores), Schuh (UK), Johnston & Murphy, and Genesco Brands (licensed footwear) [Reference]. Lids sold in 2019. FY ending Jan 2027 guidance: adjusted EPS $2.00-2.40, GAAP EPS $2.99-3.42 (Webull news, 3 Dec 2026). FY2025 net loss came from a ~$29M tax charge on ~$9M pre-tax profit (likely a valuation allowance [Inference]). No dividend; buybacks ~$400M FY2020-24 at higher prices. Leases (~$561M other liabilities) treated as rent. Q3 debt $78M is a seasonal borrowing before the holidays; year-end cash was $105M with ~$3M debt (Jan 2026)."
 
 market:
-  price: 26.73             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 27.28  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 10.8   # Q3 FY2027 diluted average
 
 balance_sheet:

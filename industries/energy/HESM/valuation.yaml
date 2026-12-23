@@ -15,9 +15,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Gathers, processes a
   under fee contracts with minimum volumes, almost all from Hess, now owned by Chevron [Reference]. Debt 3,599 vs cash 1 at Q3 2026;
   equity near zero after years of debt-funded unit buybacks.
 market:
-  price: 30.10
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 30.81  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 206.2
 balance_sheet:
   short_term_debt: 519

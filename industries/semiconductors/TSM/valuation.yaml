@@ -16,8 +16,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q1-Q3 2026 (NT$, d
 notes: "Deep dive 2026-12-18 (Duet thread). Files 20-F and 6-K, not 10-K/10-Q. Q3 2026: revenue NT$1,494B (US$46.7B), gross margin 66.4%, net margin 51.1%, EPS NT$29.43 = US$4.60 per ADR. 2026 capex budget US$60-64B. Pays a quarterly dividend in NT$."
 
 market:
-  price: 357.07            # USD per ADR, close 2026-12-17 (Webull pre_close; 349.39 intraday 2026-12-18)
-  price_date: "2026-12-17"
+  price: 347.09  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 5186.4 # 25,932m ordinary shares (Q3 2026 diluted average) / 5 per ADR
 

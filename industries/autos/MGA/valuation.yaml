@@ -14,9 +14,9 @@ source: "Webull annual statements FY2020-FY2025, quarterly to Q3 2026 (30 Sep 20
 notes: "Deep dive 2026-12-22 (Duet). Revenue $32.6B (2020) -> $42.0B (2025); 2026 Q1-Q3 $10.4B / $11.0B / $10.1B. Net income $757M (2020), $1,514M (2021), $592M (2022), $1,213M (2023), $1,009M (2024), $829M (2025); Q1 2026 -$12M after $431M charges, Q2 $469M, Q3 $383M. Adjusted EPS ~$5.4-5.8 (Webull normalised). FCF (CFO - capex): $1.57B, $0.41B, $0.65B, $1.46B, $2.29B (2021-25). Debt $4.71B, cash $1.61B (end 2025). Dividends ~$544M a year; diluted shares 303M (2021) -> 266M (Q3 2026)."
 
 market:
-  price: 60.42             # Webull close 2026-12-21 (pre_close during 22 Dec session)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 60.48  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 266
 
 balance_sheet:

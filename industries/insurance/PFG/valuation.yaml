@@ -15,9 +15,9 @@ notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Retirement plan recordkee
   annuities reinsured out (2022). Valued on normal earnings as owner earnings; holding-company debt ~$3.9B less ~$1.6B holding cash counted as net claims [Inference, TODO: exact from 10-Q]. 10-yr ROE avg
   14.1%, worst 6.2% (GAAP swings with investment marks).'
 market:
-  price: 96.58
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 97.45  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 222
 balance_sheet:
   short_term_debt: 0

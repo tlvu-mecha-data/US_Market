@@ -13,9 +13,9 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q3 2026; Webull price. Most cash backs customer prepayments (deferred merchant bookings), so ~$5B is treated as needed.
 notes: Lean deep dive 2026-12-18. Expedia, Hotels.com, Vrbo; B2B travel supply. Second to Booking.
 market:
-  price: 233.66
-  price_date: '2026-12-17'
-  price_source: Webull close
+  price: 239.17  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 120
 balance_sheet:
   short_term_debt: 749

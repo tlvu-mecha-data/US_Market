@@ -13,9 +13,9 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts TTM Q3 2026; Webull price; interest is an estimate
 notes: Lean deep dive 2026-12-21. No.2 self-storage (Life Storage merged 2023).
 market:
-  price: 155.2
-  price_date: '2026-12-21'
-  price_source: Webull close
+  price: 156.30  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 220.0
 balance_sheet:
   short_term_debt: 0

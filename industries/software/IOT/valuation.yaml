@@ -12,8 +12,8 @@ source: "Webull annual statements FY2023-FY2026 (year ends ~Jan 31), quarterly Q
 notes: "EPS FY2023-26 -$0.48, -0.54, -0.28, -0.02; TTM $0.23. TTM revenue 1,973 (+~30%), TTM operating profit 97 (Q3 FY2027: 45), interest income ~57. FY2026: operating cash 236, capex 29. Q3 FY2027: cash and investments 765 plus long-term investments 574, no debt, equity 1,701, 587m shares (596m diluted)."
 
 market:
-  price: 42.84
-  price_date: "2026-12-21"
+  price: 43.24  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 595.7
 

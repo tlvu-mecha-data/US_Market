@@ -14,9 +14,9 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: TTM EPS $2.69 (21x), dividend ~$2.00 (3.6% yield). Owner earnings [Inference] ~$490m before interest = operating cash flow $461m (FY2025) + $69m interest paid - ~$60m recurring capex and leasing
   costs, nudged up for 2026. Shares include ~4.5m operating partnership units. Operating cash flow per share $1.48 (2016) to $3.48 (2025), 10% a year.
 market:
-  price: 55.69
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 56.05  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 137
 history:
 - year: 2016

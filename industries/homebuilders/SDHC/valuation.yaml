@@ -12,8 +12,8 @@ source: "Webull annual statements FY2021-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Up-C structure: 8.36M Class A (public) + 42.44M Class B (founder, exchangeable 1:1) at 30 Sep 2026; valued on all 50.8M economic shares, so the non-controlling interest (Class B) is not deducted again. Q3 2026: home closing revenue 262.5, closings 831, ASP $316k, GM 16.3%, SG&A ~15.4%, pretax 3.3, net income 3.0 (0.6 to Class A), EPS $0.07; net new orders 777, cancellations 11.3%; backlog 947 homes / $305.3M; 113 communities. 9M: revenue 742.0, GM ~17.7%, pretax 9.5, adjusted net income 6.9. Lots 24,724 controlled, 91.8% optioned. Cash 5.9, notes payable 101.4, debt to book capital 18.8%. Pre-2024 results are from the private partnership (no income tax)."
 
 market:
-  price: 6.88
-  price_date: "2026-12-21"
+  price: 6.28  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 50.8    # Class A 8.36m + Class B 42.44m (economic shares)
 

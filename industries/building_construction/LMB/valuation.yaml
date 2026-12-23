@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Mechanical, electric
   centers, universities and factories, shifting to work direct for building owners [Reference]. Bought companies in 2024-26
   (goodwill and intangibles ~190). No dividend. Shares fell from a 52-week high of $114.95 [Fact].
 market:
-  price: 57.80
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 56.65  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 12.04
 balance_sheet:
   short_term_debt: 9

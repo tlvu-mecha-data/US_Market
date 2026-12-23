@@ -12,9 +12,9 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Sells electricity and gas to homes and small businesses in deregulated US states, plus a solar arm; profit swings with wholesale power prices [Inference]. Has Class A and B shares."
 market:
-  price: 18.64
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 18.76  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 26.2
 balance_sheet:
   short_term_debt: 0.4

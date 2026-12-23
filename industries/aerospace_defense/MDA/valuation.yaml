@@ -12,9 +12,9 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Canadian space company: satellite systems (large constellation contracts), robotics (Canadarm3) and geointelligence [Reference]. Reports in Canadian dollars; converted here at about 1.38 CAD per USD [Inference]. Cash CAD 2.15B includes customer prepayments, so $800M is held back [Inference]."
 market:
-  price: 33.59
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 32.59  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 162.2
 balance_sheet:
   short_term_debt: 0

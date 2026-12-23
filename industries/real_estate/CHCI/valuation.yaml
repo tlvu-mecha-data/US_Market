@@ -15,9 +15,9 @@ source: "Webull annual statements FY2022-FY2025, Q3 2026 balance sheet"
 notes: "Deep dive 2026-12-22 (Duet, small US real estate). Revenue $39M (2022), 45M, 51M, 63M (2025). Operating profit $8.0M, 9.2M, 10.3M, 11.9M (2025). Net income lifted by tax benefits from old losses. Cash from operations $8-11M (2022-2024), $4.8M in 2025 (receivables up). No debt; cash $23M; $26M of stakes in real estate ventures (non-operating). CEO controls most voting power [Reference: not checked]."
 
 market:
-  price: 14.91
+  price: 14.80  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 10.5
 
 balance_sheet:

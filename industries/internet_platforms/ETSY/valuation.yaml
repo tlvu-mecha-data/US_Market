@@ -15,9 +15,9 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). In 2026 Webull shows large items below continuing profit (Q1 -$35M, Q2 -$161M, Q3 +$740M), consistent with selling Depop and Reverb and reporting them as discontinued [Inference; TODO: need 10-Q to confirm]; owner earnings use continuing operations only. GAAP operating profit is after stock-based pay. Debt $3.08B is mostly convertible notes ($1.30B due within a year); diluted average shares (117M) count shares from the converts, so EV uses ~90M shares plus the full debt. Equity is negative after ~$3B of buybacks 2021-25."
 
 market:
-  price: 74.30             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 74.92  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 90     # 87.9M shares out at Sep 30, 2026 plus ~2M for stock awards [Inference]; converts kept as debt
 
 balance_sheet:

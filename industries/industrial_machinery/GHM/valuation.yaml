@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   US Navy ships and submarines, space and defense (Barber-Nichols), and refineries and chemical plants [Reference]. Loss in
   FY2022, thin profit FY2023 [Fact].
 market:
-  price: 82.61
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 79.93  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 11.2
 balance_sheet:
   short_term_debt: 0

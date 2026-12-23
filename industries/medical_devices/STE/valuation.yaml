@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (years end March) and Q2 FY2027 
 notes: "Deep dive 2026-12-22 (Duet). Bought Cantel Medical (Jun 2021, ~$4.6B, paid partly in shares: share count 86m -> 100m); sold Dental (2024) and the CECS business to fund debt paydown. Q2 FY27: revenue +9% (organic +8%), adjusted EPS $2.94; Healthcare +9%, AST +5%, Life Sciences +18% [Reference]. FY27 guide: revenue +7-8%, adjusted EPS $11.35-11.55 incl ~$0.18 tariff refunds; free cash flow ~$800M after ~$450M capex [Reference]. Proposed Xodus Medical acquisition pending. Debt $1.9B. Adjusted EPS leaves out ~$200M a year of deal amortization."
 
 market:
-  price: 248.71
-  price_date: "2026-12-21"
+  price: 248.80  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 97.6
 

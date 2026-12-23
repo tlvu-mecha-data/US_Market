@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM
 notes: "Cyclical: EPS 2018-25 $1.44, 0.51, 0.56, 2.27, 4.25, 4.89, 3.63, 0.29 (2025 hit by write-downs in silicon carbide); TTM $1.72. 2025: operating cash 1,760, capex 341, buybacks 1,356. Q3 2026: cash and investments 4,368, debt 4,486, equity 7,581, 389m shares."
 
 market:
-  price: 71.07
-  price_date: "2026-12-21"
+  price: 68.06  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 395
 

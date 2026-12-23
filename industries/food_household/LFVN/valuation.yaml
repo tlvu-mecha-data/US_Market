@@ -14,9 +14,9 @@ source: "Webull annual statements FY2022-FY2026 (June years), quarters to Q1 FY2
 notes: "Deep dive 2026-12-22 (Duet, loss-making staples pass; profitable on a trailing basis). Supplements (Protandim) and skin care sold through independent distributors (direct selling) in the US and Asia [Reference]. Revenue $206M (FY2022), $213M, $200M, $229M, $183M (FY2026); operating profit $5.4M, $4.3M, $4.3M, $12.2M, $6.1M [Fact, Webull]. Q1 FY2027 (Sep 2026): sales $37.1M vs about $47M a year earlier [Inference: FY2026 quarters average $45.6M], operating profit -$0.1M [Fact, Webull]. No debt; cash $13.7M (Sep 2026). Dividend $0.05 a quarter; small buybacks."
 
 market:
-  price: 3.205             # Webull 2026-12-22 intraday
+  price: 3.36  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 12.5   # Q1 FY2027 diluted average
 
 balance_sheet:

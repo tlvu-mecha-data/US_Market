@@ -15,7 +15,7 @@ source: "Webull annual statements FY2021-FY2026 (year to July 31), quarters Q2 F
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Fiscal year ends July 31. FY2026 net income $1.51B includes a ~$1.19B release of the tax valuation allowance (non-cash). Equity was negative until FY2026 (years of losses), so ROE is not meaningful. Debt = convertible notes ($500M current + $851M)."
 
 market:
-  price: 50.61             # Webull last close before 2026-12-22 open
+  price: 50.35  # USD per share
   price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 294.6  # Q1 FY2027 diluted average (Webull), includes convertible and option shares

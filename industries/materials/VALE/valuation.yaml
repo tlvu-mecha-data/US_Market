@@ -16,9 +16,9 @@ source: "Webull annual statements 2019-2025 (BRL); Vale Q3 2026 results (Oct 202
 notes: "Q3 2026 pro forma EBITDA US$3.5B (-20% y/y, lower iron ore prices), FCF US$2.2B, capex US$1.25B; 2026 capex toward low end of US$5.4-5.7B. Expanded net debt US$16.4B (target US$10-20B). Iron ore C1 cost US$23.1/t, all-in US$60.4/t; Base Metals EBITDA US$1.1B (+60%), copper all-in cost negative. Dividends US$1.7B paid Sept 2026; extraordinary dividend unlikely; buybacks considered. ~4.27B shares (down from ~5.13B in 2020)."
 
 market:
-  price: 9.81
-  price_date: "2026-12-21"
-  price_source: "Webull close (ADR)"
+  price: 9.69  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 4270
 
 balance_sheet:

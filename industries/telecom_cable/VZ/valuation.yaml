@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Webull capex includes spectrum purchases (2021: $67.9B incl. C-band ~$45B). Frontier bought for ~$20B incl. debt, closed Jan 20, 2026 (Q1 2026 other investing -$9.3B). Debt includes device-payment asset-backed notes. Minority interest small (~$1.3B)."
 
 market:
-  price: 50.18             # Webull close 2026-12-21
-  price_date: "2026-12-21"
+  price: 50.41  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 4161   # Q3 2026 diluted average (Webull)
 

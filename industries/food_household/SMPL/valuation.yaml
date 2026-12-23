@@ -13,8 +13,8 @@ source: "Webull annual FY2021-FY2026 (Aug year end), FY2026 quarters, FY2026 yea
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Quest protein bars and chips, Atkins low-carb foods, OWYN protein shakes (bought 2024). Sales $1.01B (FY2021) to $1.45B (FY2025), down to $1.36B in FY2026. FY2026 had $364m of write-downs (mostly Q2-Q3, likely Atkins brand value) for a net loss. Operating income before charges: ~$221m (FY2024), $240m (FY2025), $184m (FY2026). Owner earnings ~$115m unlevered: FY2026 ~$190m operating income before charges cut ~20% for FY2027 guidance (sales down 13-17%, Q1 adjusted EBITDA down 28-33%, per a results article on finviz) plus amortization, after 24% tax [Inference]. Debt $347m, cash $138m. Buybacks cut shares from 101m to 88.5m in FY2026."
 
 market:
-  price: 12.98             # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 13.06  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 88.5   # Q4 FY2026 diluted average
 

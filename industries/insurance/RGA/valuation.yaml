@@ -14,9 +14,9 @@ notes: 'TTM EPS $25.93 (P/E 9.5), Webull normalised 2025 EPS $19.78. GAAP book s
   EPS $22 (about 12% on today''s book). Checked against the Sept 2026 10-Q: book $178.90/share on 65.0m shares (down from $13.5bn to $11.6bn of equity in 2026 as bond prices fell); 9-month EPS $18.91; $175m
   of buybacks.'
 market:
-  price: 246.37
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 246.12  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 66.8
 history:
 - year: 2016

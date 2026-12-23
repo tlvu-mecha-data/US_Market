@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet (cash 
 notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares. 2021 net income includes a ~$209M release of the deferred tax valuation allowance; 2024 loss includes re-establishing it (~$194M) [Fact: Webull income tax lines]. other_adjustments remove these [Inference]."
 
 market:
-  price: 32.10             # Webull close 2026-12-21
-  price_date: "2026-12-21"
+  price: 31.52  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 13.3
 

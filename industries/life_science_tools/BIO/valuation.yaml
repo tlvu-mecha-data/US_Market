@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balan
 notes: "Deep dive 2026-12-22 (Duet lane). Net income swings by billions with the market value of its ~38% Sartorius stake, so we ignore it. Owner earnings ~$230m: operating profit before one-offs ~$246m over the last four quarters after 22% tax (~$192m) plus amortisation and depreciation above capex; cross-check free cash flow $374m (2025) less stock pay, interest earned on cash and Sartorius dividends ~$260m [Inference]. Interest earned on cash is left out because the cash is counted separately. The Sartorius stake ($6.27bn) is counted net of ~$1.05bn deferred tax as a non-operating asset. Schwartz family controls the vote through Class B shares."
 
 market:
-  price: 358.75
-  price_date: "2026-12-21"
+  price: 353.72  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 26.9
 

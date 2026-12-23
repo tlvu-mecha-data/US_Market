@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2026 (year ends Oct 31), FY2026 Q4 ba
 notes: "FY2026 sales $3,076M (+10%, organic +9.6%), GAAP EPS $10.42, adjusted $12.00 (+17%), FCF $760M (126% of net income). FY2027 guide: sales $3,245-3,365M, adjusted EPS $12.85-13.55; Q1 $2.65-2.85; backlog ~$815M (+36%). Q4: Advanced Technology Solutions +33% (electronics dispense, test and inspection), Medical and Fluid +9%, Industrial Precision +6%. Buybacks $225M FY2026. Net debt ~$1.68B (~1.7x EBITDA). Contrinex bought Oct 2026 (~$55M sales). Webull 2019 row not returned; history starts FY2020."
 
 market:
-  price: 328.12
-  price_date: "2026-12-21"
+  price: 326.31  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 56
 

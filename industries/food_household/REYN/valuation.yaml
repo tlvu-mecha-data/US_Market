@@ -13,7 +13,7 @@ source: "Webull annual 2021-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balan
 notes: "Deep dive 2026-12-23 (Duet lane). Reynolds Wrap foil, Hefty bags and cups, store-brand trash bags and food storage. Owner earnings about $380m = operating income about $500m a year before one-off charges (2021-2025 range $414m-$549m; last four quarters $510m reported plus a $32m Q3 2026 charge), after 24% tax; capex ($161m in 2025) is a bit above depreciation ($135m) because of new plant work, so nothing added back [Inference]. Webull's 54.6m outstanding shares are the free float; we use 211.8m diluted."
 
 market:
-  price: 22.71
+  price: 22.71  # USD per share
   price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 211.8

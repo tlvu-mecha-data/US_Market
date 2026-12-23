@@ -13,9 +13,9 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q3 2026 (debt $2,892m, cash $547m); Webull price
 notes: Lean deep dive 2026-12-18. Commercial roofing membranes and insulation (Carlisle Construction Materials) and building envelope; ~70% re-roofing [Reference].
 market:
-  price: 397.48
-  price_date: '2026-12-17'
-  price_source: Webull close
+  price: 395.08  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 39
 balance_sheet:
   short_term_debt: 5

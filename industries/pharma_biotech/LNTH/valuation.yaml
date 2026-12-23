@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters Q3 2025-Q2 2026 (Webull
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). TTM = Q3 2025-Q2 2026. Q1 2026 includes a $51.5m one-off gain (Webull 'unusual'). Debt = convertible notes ~$571m. TODO: add Q3 2026 when available; size of deal amortization."
 
 market:
-  price: 102.44            # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 102.16  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 67.5   # Q2 2026 diluted average
 

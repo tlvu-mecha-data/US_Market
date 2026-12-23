@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly 2026; checked agai
 notes: "Deep dive 2026-12-21 (Duet thread). 2024 net income includes the ~$3.6B after-tax gain on selling the aerospace business (Webull extra items); continuing earnings are used. equity_end = Webull book value per share x diluted shares (rough). other_adjustments: unusual-expense line x (1 - 23% tax), and 2024 removes the aerospace gain [Inference]."
 
 market:
-  price: 62.71             # Webull close 2026-12-21
-  price_date: "2026-12-21"
+  price: 63.32  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 262.5  # 260.29M outstanding Oct 30 2026 (10-Q cover) + ~2M dilution
 

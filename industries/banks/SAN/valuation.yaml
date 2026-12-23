@@ -13,9 +13,9 @@ source: Webull annual indicators FY2020-25 (EUR), Dec 22 snapshot (USD)
 notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History per share in EUR; valuation in USD per ADR (Webull snapshot book $8.91, TTM EPS $1.25). Spain, UK, Brazil, Mexico, US consumer finance;
   2020 loss on goodwill write-downs. Normal ROE 11% [Inference]. 2019 book set equal to 2020 (no data).
 market:
-  price: 11.225
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 11.28  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 14800.0
 history:
 - year: 2020

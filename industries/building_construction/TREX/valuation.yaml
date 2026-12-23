@@ -17,9 +17,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Largest maker of woo
   largely from recycled plastic film and sawdust, sold through home-improvement stores and lumber dealers [Reference]. Building a
   second large plant in Arkansas [Reference]. Q3 2026 debt 170 (revolver), cash 3.
 market:
-  price: 48.55
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 51.55  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 101.8
 balance_sheet:
   short_term_debt: 170

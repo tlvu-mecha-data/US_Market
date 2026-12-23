@@ -12,8 +12,8 @@ source: "Webull annual and quarterly income statements, cash flows 2021-2025 and
 notes: "Revenue (TWD bn) 2021-25: 213.0, 278.7, 222.5, 232.3, 237.6; net income 55.8, 87.2, 61.0, 47.2, 41.7. 2026 quarters: revenue 61.0, 68.7, 74.2; net income 16.2, 42.3 (incl. ~TWD 29.9bn non-operating income in Q2), 16.4. Sep 2026 (TWD bn): cash 142.6, long-term investments 153.5, debt 79.6 incl leases, equity 470.9. ADR 52-week range $7.57-28.47."
 
 market:
-  price: 13.26
-  price_date: "2026-12-21"
+  price: 12.76  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 2508
 

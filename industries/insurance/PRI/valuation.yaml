@@ -14,9 +14,9 @@ notes: 'TTM EPS $25.32 (10.2x), book $92.67/share (2.78x). ROE on start-of-year 
   EPS $21 (2025 GAAP includes one-offs [Inference]). Checked against the Sept 2026 10-Q: book $92.67/share on 30.5m shares; 9-month EPS $19.18 (up 14%); $392m of buybacks in 2026. Book includes a ~$550m
   (~$18 a share) accounting gain from discount rates on policy reserves, so book excluding it is ~$83; the valuation leans on normal EPS, so this does not change the buy price.'
 market:
-  price: 258.07
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 258.98  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 30.5
 history:
 - year: 2016

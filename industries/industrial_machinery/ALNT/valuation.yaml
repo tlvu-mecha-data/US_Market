@@ -15,9 +15,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   controls for medical, defense, vehicle and industrial machines, formerly Allied Motion, built by buying companies
   [Reference]. Debt $174M [Fact].
 market:
-  price: 84.23
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 79.68  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 16.9
 balance_sheet:
   short_term_debt: 0

@@ -14,9 +14,9 @@ source: "Webull annual statements 2022-2025 (EUR, carve-out years before the Dec
 notes: "Deep dive 2026-12-22 (Duet, foreign staples $2-15B pass). World's largest ice cream maker (Magnum, Ben & Jerry's, Wall's/Heartbrand, Cornetto), demerged from Unilever in Dec 2025, listed in Amsterdam, London and New York [Reference]. Revenue EUR 7.5-7.9B 2022-25; operating profit EUR 735M, 732M, 764M, 568M after one-time items of EUR 124M, 134M, 201M, 349M [Fact, Webull]. H1 2026: turnover EUR 4,691M (organic +4.7%), adjusted EBIT EUR 716M (15.3%), operating profit EUR 587M, free cash flow EUR 273M, net debt EUR 3,264M; separation costs EUR 110M and restructuring EUR 19M; FY2026 guidance organic growth 3-5% and adjusted EBITDA margin +40-60bps; EUR 500M productivity target; Turkish competition order on freezer space [Fact, 6-K 30 Jul 2026]. Equity only EUR 625M after taking on ~EUR 3B of debt in the split, so ROE history is not meaningful."
 
 market:
-  price: 20.075            # Webull 2026-12-22 intraday (1 ADS = 1 share)
+  price: 20.09  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 612.3
 
 balance_sheet:

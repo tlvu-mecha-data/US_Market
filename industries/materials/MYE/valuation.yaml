@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   bins, fuel containers, ground-protection mats from Signature Systems, bought Feb 2024 for ~$350M with debt) and a tire repair
   supply distribution arm [Reference/Fact]. Debt $300M vs cash $54M [Fact].
 market:
-  price: 27.76
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 27.55  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 37.6
 balance_sheet:
   short_term_debt: 13

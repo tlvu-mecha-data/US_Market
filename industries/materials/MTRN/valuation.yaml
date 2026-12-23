@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Specialty metals and
   and coatings for chips, optics) [Reference]. 2024 had ~86 of one-off charges [Fact]. Share price nearly doubled from the 52-week
   low; ~44x owner earnings [Fact/Inference].
 market:
-  price: 214.74
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 208.51  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 21.16
 balance_sheet:
   short_term_debt: 20

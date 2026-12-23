@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2025 and Q3 2026 (data.sec.gov not re
 notes: "Deep dive 2026-12-18 (Duet thread). FY2025 revenue $93.9B, reported EPS $6.00, core EPS $8.14; Foods North America volume -2%, Beverages North America -3%. 2026 guide (cut in Oct): organic revenue ~+3%, core EPS +2.5-3.5%; cash returns $8.9B ($7.9B dividends, $1.0B buybacks)."
 
 market:
-  price: 136.47            # close 2026-12-17 (Webull pre_close; 139.56 intraday 2026-12-18)
-  price_date: "2026-12-17"
+  price: 139.21  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 1367   # Q3 2026 weighted-average diluted (Webull / 8-K Q3 2026)
 

@@ -13,9 +13,9 @@ source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); 
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Northeast regional bank (spun out of RBS 2014-15). Valued on TANGIBLE common book: equity $25.16B less preferred $2.21B, goodwill $8.22B, intangibles
   $0.10B = $14.63B / 421.2m = $34.74 (AOCI loss $2.8B included). 10-yr ROE avg 8.0%, worst 5.1%; per-share retained test 9.6c (fails). Normal ROTCE 12% [Inference].'
 market:
-  price: 54.95
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 54.75  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 432
 history:
 - year: 2015

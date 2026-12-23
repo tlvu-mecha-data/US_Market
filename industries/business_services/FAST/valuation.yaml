@@ -20,9 +20,9 @@ source: Webull annual and quarterly statements, checked against Fastenal's Q3 20
 notes: 'Lean deep dive 2026-12-19 (Duet). Industrial and construction supplies distributor (fasteners ~1/3 of sales,
   safety, tools, MRO). Sells through ~3,300 onsite-like customer sites, branches, ~144k vending/bin devices, and digital.'
 market:
-  price: 51.84
-  price_date: '2026-12-17'
-  price_source: Webull close
+  price: 51.22  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 1150.1
 balance_sheet:
   period: 'Q3 2026 (Sep 30 2026)'

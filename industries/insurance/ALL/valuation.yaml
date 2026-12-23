@@ -13,9 +13,9 @@ source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, US_Market i
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). US #2 car and #3 home insurer. TTM EPS $44.14 after very low catastrophe losses and auto price rises (price 5.8x TTM). ROE on start-of-year equity
   swings: 2021 5%, 2022 -5%, 2023 -1%, 2024 26%, 2025 48%; 10-yr avg ~15%. Normal 16% x BVPS $129.76 = $20.8 [Inference].'
 market:
-  price: 257.79
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 259.43  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 247
 history:
 - year: 2015

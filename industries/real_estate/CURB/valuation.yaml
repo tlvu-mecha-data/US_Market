@@ -16,9 +16,9 @@ notes: 'TTM EPS $0.25 (117x), book $18.68/share (1.58x), dividend ~$0.68 (2.3%).
   owner earnings ~$160m for all holders [Inference]. Quarterly revenue rose from $54m to $71m in nine months as it bought centers; shares rose from ~106m to ~121m, so part of the buying was paid with new
   shares. Sept 30: debt $596m, cash $123m. EV ~$4.05bn is ~25x owner earnings.'
 market:
-  price: 29.42
-  price_date: '2026-12-22'
-  price_source: Webull close
+  price: 29.42  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 121.4
 history:
 - year: 2024

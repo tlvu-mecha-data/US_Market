@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025, indicators and Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet). 2023 peak: revenue $4.13B, net income $475M, non-GAAP EPS ~$10.7 [Inference]. 2024-2025 GAAP profit near zero or negative from write-downs and restructuring (biotech funding slump). Sold the CDMO and Cell Solutions units in May 2026. Q3 2026: revenue $983M (-2.2% reported, +4.7% organic; DSA +5.9%, Manufacturing +7.4%); non-GAAP operating margin 23.0%; non-GAAP EPS $3.09 (+27%); GAAP EPS $6.86 incl. $246M tax reserve reversal [Reference]. 2026 guide raised: non-GAAP EPS $11.35-11.55, organic growth at least 1.5%; restructuring ~$1.50 a share excluded [Reference]. Non-GAAP excludes amortization of bought businesses. Debt $2.45B, cash $0.2B. Share price more than doubled in 2026 [Inference from price]."
 
 market:
-  price: 350.07
-  price_date: "2026-12-21"
+  price: 348.38  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 49
 

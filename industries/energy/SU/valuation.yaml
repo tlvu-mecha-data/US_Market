@@ -14,9 +14,9 @@ source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Sun
 notes: "Q3 2026 adjusted operating earnings C$4.63B (C$3.97/share), record adjusted funds from operations C$6.71B, free funds flow C$5.20B, capex C$1.51B; YTD AFFO C$16.1B. Company net debt C$1.75B at 30 Sep 2026 (from C$6.34B at end-2025); Webull debt incl. leases C$14.4B less cash C$8.0B = C$6.4B used here (conservative; TODO reconcile). Buybacks C$750M/month from Oct 2026 (~C$5.5B in 2026); dividend +10% to C$0.66/qtr. Upstream 852.5 kbbl/d; refinery utilisation 95%. Offshore (East Coast) sale with C$1.08B impairment. Shares down from 1.56B (2019) to 1.16B."
 
 market:
-  price: 66.55
-  price_date: "2026-12-21"
-  price_source: "Webull close (NYSE, USD)"
+  price: 67.86  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 1158
 
 balance_sheet:

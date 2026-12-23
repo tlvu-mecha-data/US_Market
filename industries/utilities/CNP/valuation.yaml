@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; CenterPoint Q3 2026 results (8-
 notes: "Q3 2026 GAAP EPS $0.50, non-GAAP $0.53. 2026 non-GAAP EPS guide raised to $1.90-1.92 (~+9%); 2027 $2.07-2.09 (~+9%); growth at mid-to-high end of 7-9% through 2030. 10-year capital plan $70.7B; rate base growth >14%/yr to 2030. New debt and equity dilution cut Q3 EPS by $0.04. Ohio gas utility sale closed Oct 1, 2026. 2020 loss from Enable Midstream write-down."
 
 market:
-  price: 39.88
-  price_date: "2026-12-21"
+  price: 40.13  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 663
 

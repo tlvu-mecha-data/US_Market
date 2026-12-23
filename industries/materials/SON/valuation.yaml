@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly 2026; checked agai
 notes: "Deep dive 2026-12-21 (Duet thread). Business changed a lot: bought Eviosys (European metal food cans, 2024) [Reference], sold Thermoformed and Flexible Packaging (TFP) and ThermoSafe in 2025. equity_end = Webull book value per share x diluted shares (rough). Net income includes discontinued operations; other_adjustments remove sale gains and add back impairments [Inference: from Webull's unusual and extra lines x (1 - 25%)]."
 
 market:
-  price: 43.75             # Webull close 2026-12-21
-  price_date: "2026-12-21"
+  price: 43.80  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 99.5   # 98.88M outstanding Oct 16 2026 (10-Q cover) + ~0.6M dilution
 

@@ -14,9 +14,9 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane, names only screened in an industry study). Revenue $2.95B (2021), $3.55B, $3.62B, $3.59B, $3.93B (2025), ~$4.77B TTM. Operating profit $699M, $617M, -$1,562M (2023 Atotech write-down $1.94B), $441M, $518M, ~$853M TTM after ~$250M a year of acquired amortization. Q3 2026 revenue $1.41B (+37% y/y) in a chip upcycle. Debt $3.78B ($1.40B due within a year), cash $676M. 67.6M shares out, 72.5M diluted (convertible notes). Dividend $1.00 a year."
 
 market:
-  price: 195.13             # Webull 2026-12-22
+  price: 195.13  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 72.5   # diluted average Q3 2026 (convertible notes); 67.6M outstanding
 
 balance_sheet:

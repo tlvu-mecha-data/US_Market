@@ -14,9 +14,9 @@ source: "Webull annual statements 2021-2025, quarters Q1-Q3 2026, balance sheets
 notes: "Deep dive 2026-12-22 (Duet, mid/small consumer). Off-road vehicles (RZR, Ranger), snowmobiles, Slingshot and boats (Bennington). Revenue $7.4B (2021), $8.6B, $8.9B, $7.2B, $7.2B (2025); operating profit before one-off lines $712M, $805M, $701M, $300M, $88M (2025 GAAP -$398M after $486M of one-off charges) [Fact, Webull]. 2026 quarters, operating profit before one-off lines: -$7.5M, $72.4M, $68.8M [Fact, Webull]. Debt $1,628M, cash $302M at Sep 2026; dividend $2.68 a share a year [Fact, Webull]."
 
 market:
-  price: 58.93             # Webull 2026-12-22 close
+  price: 58.93  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 58.5   # Q3 2026 diluted average
 
 balance_sheet:

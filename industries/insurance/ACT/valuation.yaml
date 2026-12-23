@@ -13,9 +13,9 @@ source: Webull FY2021-25 income statement and balance sheet, Dec 22 snapshot (bo
 notes: Lean deep dive 2026-12-22 (Duet fifth group). US private mortgage insurer; Genworth Financial owns about 81% [Reference]. Net income $547M (FY2021), $704M, $666M, $688M, $674M (FY2025); book $5.36B
   at end-FY2025 [Fact, Webull]. Losses very low since 2022 because borrowers with past-due loans cured and old reserves were released [Inference]; normalised ROE set at 12% like ESNT and RDN.
 market:
-  price: 41.77
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 41.77  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 142.2
 history:
 - year: 2021

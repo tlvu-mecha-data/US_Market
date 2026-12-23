@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Owns royalties on drugs other companies sell, plus Captisol sales. Revenue $186m (2020) to $215m (2025), ~$254m TTM. Net income swings with gains and losses on investments (non-operating -$40m to +$53m a quarter). TTM operating income $24m; adding back amortization ($34m) and Q3 one-offs ($6m) gives ~$65m before tax. We use ~$80m owner earnings to allow for royalty growth already signed [Inference]. Debt $1.13B convertible notes ($448m due within a year), cash and investments $590m."
 
 market:
-  price: 289.00            # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 293.22  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 20.0   # Webull total shares (diluted average swings 19.9-21.8m)
 

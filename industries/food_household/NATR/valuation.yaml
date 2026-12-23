@@ -14,9 +14,9 @@ source: "Webull annual statements 2020-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, staples group). Herbal supplements and vitamins sold through independent distributors and online in Asia, Europe and North America [Reference]. Revenue $385M (2020) to $480M (2025); operating profit $21.5M, $34.7M, $16.3M, $18.7M, $20.1M, $24.7M; last four quarters $25.6M [Fact, Webull]. No debt; cash $89M (Sep 2026). Buybacks $6-16M a year since 2021 and a $19.9M special dividend in 2021; shares down from 20.3M (2021) to 17.9M [Fact, Webull]. Tax rate high (~30-60% of pre-tax profit in some years) [Fact, Webull]. Q3 2026: sales -9% (Asia -15%), operating profit $5.3M vs $9.0M; 2026 outlook cut to sales $460-470M and adjusted EBITDA $44-48M; CEO Ken Romanzi (Terrence Moorehead said in Jun 2025 he would step down) [Reference: Q3 2026 release via Morningstar/GlobeNewswire; RTTNews Jun 2025]."
 
 market:
-  price: 10.365            # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 10.33  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 17.87  # Q3 2026 diluted average
 
 balance_sheet:

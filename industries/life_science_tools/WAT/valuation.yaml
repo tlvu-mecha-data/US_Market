@@ -13,9 +13,9 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026 (TTM); Webull price; BD unit sales are [Reference] pre-deal figures
 notes: Lean deep dive 2026-12-21. Liquid chromatography/mass spec leader; merged with BD's biosciences & diagnostics unit in 2026 (Reverse Morris Trust).
 market:
-  price: 483.29
-  price_date: '2026-12-18'
-  price_source: Webull close
+  price: 481.60  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 99.0
 balance_sheet:
   short_term_debt: 0

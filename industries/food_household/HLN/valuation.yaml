@@ -14,8 +14,8 @@ source: "Webull annual 2021-2025 (GBP) income, FY2025 balance sheet, cash flow 2
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Consumer health spun out of GSK in July 2022; Pfizer and GSK have since sold their stakes [Reference]. Owner earnings ~GBP 1.93bn (~$2.6bn) = operating profit ~GBP 2.5bn after 23% tax, capex a bit above D&A; free cash flow cross-check GBP 2.2bn after interest [Inference]."
 
 market:
-  price: 9.27
-  price_date: "2026-12-21"
+  price: 9.31  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 4460
 

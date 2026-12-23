@@ -14,8 +14,8 @@ source: "HEICO 8-K Q4 FY2026 earnings release (2026-12-15/16) and 10-K FY2026 (f
 notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends 31 October. Two share classes with identical economics (Common HEI: 1 vote; Class A HEI.A: 1/10 vote). Diluted share count covers both classes, so the per-share value applies to both; EV below uses the HEI price for every share and overstates market EV by ~$8B (Class A trades ~27% cheaper)."
 
 market:
-  price: 344.27            # USD per share, HEI (Common) close 2026-12-17 (Webull pre_close)
-  price_date: "2026-12-17"
+  price: 346.01  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 141.2  # FY2026 weighted-average diluted, both classes (8-K Q4 FY2026); 139.86m outstanding on 14 Dec 2026 (55.31m Common + 84.55m Class A)
 

@@ -15,8 +15,8 @@ source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). 2024 net income $198m includes a $72m tax benefit. 2025 operating cash flow only $50m because working capital grew $140m (inventory, receivables). Losses every year 2020-2023."
 
 market:
-  price: 12.91             # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 12.94  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 225.8  # Q3 2026 diluted average
 

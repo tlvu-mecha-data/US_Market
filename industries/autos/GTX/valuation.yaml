@@ -15,9 +15,9 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (30 Sep 
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Chapter 11 in 2020 over Honeywell indemnity payments; emerged 2021 with preferred stock, converted to common in 2023-24. Buybacks ~$1.3B since 2022; shares ~238M (2023) -> 185M. Shareholders' equity negative (-$618M). 2022-23 'net income to common' was cut by preferred dividends."
 
 market:
-  price: 22.80             # Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 22.14  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 189.0  # Q3 2026 diluted average
 
 balance_sheet:

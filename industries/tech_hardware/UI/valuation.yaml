@@ -13,9 +13,9 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts 10-Q Q1 FY2027; Webull price
 notes: Lean deep dive 2026-12-18. CEO Robert Pera owns ~93% [Reference].
 market:
-  price: 786.14
-  price_date: '2026-12-17'
-  price_source: Webull close
+  price: 835.42  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 60.6
 balance_sheet:
   short_term_debt: 0

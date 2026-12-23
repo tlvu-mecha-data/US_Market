@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: net revenues 6.13B (+1.0%), revenues net of excise taxes 5.44B (+3.6%), adjusted EPS $1.52 (+4.8%), reported $1.51; 9M adjusted EPS $4.33 (+5.1%). 2026 guide adjusted EPS $5.66-5.74 (+4.5-6.0% on $5.42). Cigarette shipments -2.9% Q3 (about -4% adjusted for trade inventory), industry about -5%; Marlboro retail share 39.5% (-1.0 pt). on! shipments +13.3%; NJOY ACE off the market all 2026 (ITC order); e-vapor goodwill written down $873M in 2025. Buybacks 9M $735M at $65.78; +$1B authorization to end-2027. Dividend $4.44/yr. 30 Sep 2026: debt 24.06B, cash 2.70B, ABI and Cronos stakes 9.33B."
 
 market:
-  price: 75.80
-  price_date: "2026-12-21"
+  price: 76.40  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 1667    # 1,663.9m outstanding 30 Sep 2026, small dilution
 

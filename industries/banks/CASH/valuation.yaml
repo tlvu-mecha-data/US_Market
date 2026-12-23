@@ -16,9 +16,9 @@ notes: 'TTM EPS $8.14 (7.8x), book $39.53/share (1.62x; no preferred stock), div
   preferred; 20.7m shares on Nov 18. It filed an amended FY2024 annual report and amended quarterly reports in Aug-Sep 2025; I could not read the reason in the pages available, so that is a point to check.
   Buy price unchanged.'
 market:
-  price: 63.86
-  price_date: '2026-12-22'
-  price_source: Webull close
+  price: 63.86  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 20.7
 history:
 - year: 2017

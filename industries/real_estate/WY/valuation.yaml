@@ -14,9 +14,9 @@ source: Webull annual income FY2020-FY2025 and Q3 2026 balance sheet; Webull pri
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Timber REIT: ~10 million acres of US timberlands, wood products mills (lumber, OSB, engineered wood), real estate/energy/natural resources (land sales,
   carbon credits). Profit follows lumber prices and US housing: net income $0.80B (2020), $2.61B (2021), $1.88B (2022), $0.84B (2023), $0.40B (2024), $0.32B (2025).'
 market:
-  price: 18.72
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 18.87  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 724
 balance_sheet:
   short_term_debt: 0

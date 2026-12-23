@@ -12,9 +12,9 @@ source: SEC EDGAR companyfacts 10-K FY2015-FY2025 and 10-Q Q3 2026; Webull close
 notes: '[Fact] Book value per share $90.23 (Webull, Q3 2026); EPS $7.97 FY2025, $7.23 TTM. [Inference] Normal ROE 9% (CNA insurance ~92% owned, Boardwalk pipelines, Loews Hotels). Tisch family; shares -42%
   since 2015 via buybacks.'
 market:
-  price: 103.92
-  price_date: '2026-12-21'
-  price_source: Webull close 2026-12-21
+  price: 105.10  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 202.2
 history:
 - year: 2015

@@ -15,9 +15,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   water pipe for water agencies and precast concrete products (Geneva Pipe and Precast) [Reference]. Little debt ($28M);
   pays no dividend, buys back shares [Fact].
 market:
-  price: 86.68
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 85.39  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 9.9
 balance_sheet:
   short_term_debt: 3

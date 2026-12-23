@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2025, quarterly 2025-2026 and Q3 2026
 notes: "Lean deep dive 2026-12-22 (Duet large lane, US $5-15B list). Owns mineral and royalty interests, mostly under Diamondback-operated Permian acreage; bought Sitio Royalties (2025, mostly in shares) and Diamondback drop-downs. 2025 net loss after an $800M impairment. Revenue Q1-Q3 2026: $511M, $677M, $661M. Sep 2026: debt $2.39B, cash $10M; total units 361.6m. Pays out most cash (2025 dividends $689M)."
 
 market:
-  price: 38.99             # USD per share, close 2026-12-21 (Webull pre_close during 2026-12-22 session)
-  price_date: "2026-12-21"
+  price: 39.56  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 363.4   # all Class A + Class B units (Webull total shares)
 

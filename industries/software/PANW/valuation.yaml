@@ -12,8 +12,8 @@ source: "Webull annual statements FY2021-FY2026 (fiscal years end 31 July, split
 notes: "TTM to Q1 FY2027 (31 Oct 2026): revenue 12,451, operating income 482, net income 455 (Q1 FY2027 had a 457 tax benefit). FY2026 operating cash 4,553, capex 440, non-cash items (stock pay, amortization) 2,831. CyberArk deal added goodwill (22,559 total) and shares (diluted 711m in Q2 FY2026 to 838m). Long-term investments 6,080 counted as non-operating; convertible debt 1,930."
 
 market:
-  price: 493.26
-  price_date: "2026-12-21"
+  price: 492.88  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 840
 

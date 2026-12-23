@@ -15,9 +15,9 @@ source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Continuing business only (consumer MEMS microphones sold 2024). Bought Cornell Dubilier (capacitors) in 2023; acquired-intangible amortization ~$20M/yr added back."
 
 market:
-  price: 34.06             # Webull intraday 2026-12-22 (52-week range $21.38-$42.93)
+  price: 34.53  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 87.7   # diluted average Q3 2026
 
 balance_sheet:

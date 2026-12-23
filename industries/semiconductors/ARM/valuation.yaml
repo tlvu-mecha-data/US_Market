@@ -12,8 +12,8 @@ source: "Webull annual statements FY2022-FY2026 (year ends Mar 31), Q2 FY2027 ba
 notes: "EPS FY2022-26 $0.54, 0.51, 0.29, 0.75, 0.85; TTM $0.87. Revenue ~4.9B in FY2026 (approximate). FY2026: operating cash 1,524, capex 575. Q2 FY2027: cash and investments 3,621 plus long-term 599, no debt, equity 9,088, 1,070m shares (SoftBank owns ~90%, TODO check). 52-week range $100-453."
 
 market:
-  price: 197.2
-  price_date: "2026-12-21"
+  price: 187.13  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 1075
 

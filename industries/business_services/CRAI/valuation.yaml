@@ -14,9 +14,9 @@ source: "Webull annual statements FY2018-FY2025 and Q3 FY2026 balance sheet; Q3 
 notes: "Deep dive 2026-12-21 (Duet). 9M FY2026: revenue $626.7M (+13%), net income $38.5M, EPS $5.98 (non-GAAP $6.33), non-GAAP EBITDA 12.3%; operating cash flow -$43.9M (receivables $289.6M). FY2026 guide: revenue $830-840M, non-GAAP EBITDA 12.2-12.8%; forgivable loan amortization +~$15M. Dividend raised 17.5% to $0.67/qtr; buybacks $49.3M YTD. Debt $147.9M (revolver $75M + term loan $72.9M), cash $20.4M (3 Oct 2026). Utilization 78%."
 
 market:
-  price: 230.56            # USD per share, Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 232.16  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 6.35   # 6.26M outstanding (Webull Q3 FY2026) plus ~0.1M dilution
 
 balance_sheet:

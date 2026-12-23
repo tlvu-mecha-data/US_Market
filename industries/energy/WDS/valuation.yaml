@@ -14,9 +14,9 @@ source: "Webull annual statements 2019-2025 and FY2025 balance sheet; Woodside h
 notes: "H1 2026 underlying NPAT US$1.33B (+7%), reported US$1.67B, revenue US$7.45B, EBITDA US$4.65B, FCF US$0.35B; production 86.5 MMboe (-13%, turnarounds, cyclones); gearing 20.6% (target 10-20%). Interim dividend 57c (80% payout). Scarborough 98% complete, first LNG Q4 2026; Trion 64%; Louisiana LNG 28%. Cost cuts US$350M/yr from 2028. Net debt approximated from gearing (~US$9.3B incl. leases); TODO exact."
 
 market:
-  price: 20.98
-  price_date: "2026-12-21"
-  price_source: "Webull close (ADR)"
+  price: 21.42  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 1901
 
 balance_sheet:

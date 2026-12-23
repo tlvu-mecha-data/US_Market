@@ -15,9 +15,9 @@ source: "Webull annual statements FY2020-FY2026 (GBP, March year-end); National 
 notes: "H1 2026/27 underlying EPS 36.5p (+22%), underlying operating profit £2.59B, capital investment £6.7B (+33%). FY2026/27 underlying EPS guided +15-16% from 78.0p (FY2025/26). Five-year frame to 2030/31: >=£70B capex, ~10%/yr asset growth, 8-10%/yr underlying EPS growth; dividend grows with UK CPIH. Grain LNG and US renewables sold in FY2025/26. Share count rose from ~3.65B (2022) to ~4.97B after the 2024 rights issue and scrip."
 
 market:
-  price: 79.74
-  price_date: "2026-12-21"
-  price_source: "Webull close (ADR)"
+  price: 80.67  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 1005
 
 history:   # GBP millions, whole company, fiscal years ending March

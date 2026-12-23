@@ -15,9 +15,9 @@ source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). GAAP operating losses 2022-23; ~$56M TTM (9%) after stock pay. ~$45M/yr of acquired-intangible amortization added back (D&A ~$63M). Sold its marketing-technology unit in 2024 (loss in discontinued items). Only ~99M of ~176M shares trade freely [Webull]."
 
 market:
-  price: 5.97              # Webull intraday 2026-12-22 (52-week range $5.20-$13.02)
+  price: 5.88  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 177.1  # diluted average Q3 2026
 
 balance_sheet:

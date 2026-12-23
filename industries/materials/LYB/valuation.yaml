@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; LyondellBase
 notes: "Q3 2026 net income $758M ($828M ex identified items), EPS $2.32 ($2.54 ex items), EBITDA $1.51B ex items; CFO ~$1.7B incl. working-capital release; capex $303M. Q3 dividends paid $224M (~$0.69/share, about half the 2025 rate: Inference from Webull share count). Select European O&P assets sold May 2026 ($734M loss in Q2). Cash Improvement Plan (Apr 2025) cutting fixed costs. Q4 operating rates: NA O&P ~85%, Europe ~60%. Equity-method JVs $3.8B on the balance sheet (earnings in net income)."
 
 market:
-  price: 47.30
-  price_date: "2026-12-21"
+  price: 47.29  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 324
 

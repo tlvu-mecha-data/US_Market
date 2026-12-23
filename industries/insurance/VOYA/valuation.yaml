@@ -13,9 +13,9 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: TTM EPS $6.22 (14x), book $42.48/share (2.07x). GAAP book swings with bond prices ($81 in 2020, $34 in 2022). GAAP EPS $4.30-6.29 2022-25 (2021 boosted by selling the life business). Normal EPS $7.5
   (between GAAP and company adjusted ~$8-9 [Reference]); ~16-17% on today's book.
 market:
-  price: 87.93
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 88.55  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 97
 history:
 - year: 2018

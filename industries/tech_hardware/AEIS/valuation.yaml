@@ -15,7 +15,7 @@ source: "Webull annual statements FY2018-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Debt $1.27B is mostly convertible notes (2028 converts in current portion; new notes 2026, TODO 10-Q). Q3 2026 revenue $696M with a 20.6% operating margin, a record; Q2 2026 had $33M of one-off charges."
 
 market:
-  price: 231.38            # Webull last close before 2026-12-22 open
+  price: 221.27  # USD per share
   price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 41.4   # Q3 2026 diluted average (Webull), includes some convert shares

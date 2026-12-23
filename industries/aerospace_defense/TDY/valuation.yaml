@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Teledyne Q3 
 notes: "Q3 2026: sales $1.68B (+9.4%), GAAP EPS $5.82, non-GAAP $6.72 (+20.6%), non-GAAP op. margin 23.9%; FCF $320M. 2026 outlook raised: GAAP EPS $21.71-21.87, non-GAAP $25.40-25.50 (adds back deal amortization). Pending cash purchase of Varex Imaging (~$1.1B incl. debt), close early 2027. Buybacks $225M Sep-Oct 19 at ~$607. Net debt $1.47B, leverage 0.9x. FLIR bought 2021 for ~$8B (cash + shares)."
 
 market:
-  price: 675.84
-  price_date: "2026-12-21"
+  price: 675.93  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 47
 

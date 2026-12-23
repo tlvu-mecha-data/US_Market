@@ -13,9 +13,9 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $217m, debt $95m); Webull price
 notes: Lean deep dive 2026-12-18. Site preparation for data centres and factories (E-Infrastructure), roads, home foundations; stock -69% from its high.
 market:
-  price: 318.27
-  price_date: '2026-12-17'
-  price_source: Webull close
+  price: 295.22  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 31.1
 balance_sheet:
   short_term_debt: 0

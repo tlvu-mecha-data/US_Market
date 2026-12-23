@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end early July), Q
 notes: "FY2026: net income 3,184, EPS 13.90, operating cash 3,674, capex 569, dividends 634, debt paid down 1,442. TTM EPS 19.04. Q1 FY2027: cash 1,258, debt 2,351, equity 3,453 (was negative FY2023-25 after buybacks). Cyclical: EPS 7.06, 3.79, 5.36, 7.36, -2.56, 1.58, 6.77, 13.90 (FY2019-26)."
 
 market:
-  price: 611.68
-  price_date: "2026-12-21"
+  price: 588.95  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 232
 

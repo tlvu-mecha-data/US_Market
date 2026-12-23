@@ -12,8 +12,8 @@ source: "Webull annual statements 2021-2025, 2026 quarters and Q3 2026 balance s
 notes: "Revenue ($m) 2021-25: 1,921, 2,181, 2,378, 2,735, 2,945; 2026 quarters 769, 782, 791. Net income 200, 265, 337, 439, 612; 2026 quarters 47 (large tax charge), 83, 95. Operating income 2026 quarters 127, 104, 121 vs ~161 average in 2025. 2025: operating cash 717, capex 94, buybacks 488, convertible debt repaid 460. Sep 2026: cash 351, no debt, goodwill 2,438, equity 3,846; 58.4m shares. 52-week range $83.10-135.55."
 
 market:
-  price: 89.54
-  price_date: "2026-12-21"
+  price: 89.58  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 59.3
 

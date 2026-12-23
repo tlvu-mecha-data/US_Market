@@ -13,9 +13,9 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: TTM EPS $1.74 (10.5x), book $18.56/share (0.98x; no preferred stock), dividend ~$0.60 (3.3%). ROE on start-of-year book 0.9-8.9% 2020-25 (2023 lifted by the $0.4bn gain on selling its insurance agency;
   2024-25 held down by securities-sale losses and HarborOne merger costs). Very high capital after its 2020 IPO, which keeps ROE low.
 market:
-  price: 18.24
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 18.24  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 224.6
 history:
 - year: 2020

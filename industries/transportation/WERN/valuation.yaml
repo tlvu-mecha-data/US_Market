@@ -13,8 +13,8 @@ source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). One-way and dedicated truckload plus logistics brokerage. Net income $169-261M (2020-22) -> $112M (2023) -> $34M (2024) -> -$14M (2025) in the freight slump. Capex net of truck sales ~$170-440M a year; D&A ~$285M. Shares 69M (2020) -> 60M after buybacks. Debt $847M, cash $39M (Sep 2026). Founding Werner family still large holders [Reference]."
 
 market:
-  price: 26.20
-  price_date: "2026-12-21"
+  price: 25.73  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 60.3
 

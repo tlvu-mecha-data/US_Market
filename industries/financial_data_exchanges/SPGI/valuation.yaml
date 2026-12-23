@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts + S&P Global 10-K FY2025 (filed 2026-02-11), 10-
 notes: "Deep dive 2026-12-17 (paired with MCO). Mobility spun off 1 Jul 2026 (now MBGL). Retained test per share $0.11–0.17 per $1 (fails; IHS Markit share issue + buybacks at ~30x). More diversified than Moody's; more AI exposure."
 
 market:
-  price: 453.98            # USD per share, close 2026-12-17 (Webull, market closed); price history is adjusted for the spin
-  price_date: "2026-12-17"
+  price: 466.73  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 289.0  # 289.9m at 30 Sep 2026 − 1.3m extra shares delivered when the ASR closed 26 Oct + ~0.4m dilution [Inference]
 

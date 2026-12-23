@@ -15,9 +15,9 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Debt $568M; cash and short-term investments $526M. Q2 2026 had a $125.7M one-off gain (Webull unusual item; possibly a sale [Inference]). Dividend cut in 2025 ($3.20 in 2024 -> $1.00 a year now). Operating leases treated as rent."
 
 market:
-  price: 33.49             # Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 33.03  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 35.6   # Q3 2026 diluted 35.6M; 36.7M total shares incl. unvested
 
 balance_sheet:

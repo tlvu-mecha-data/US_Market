@@ -15,9 +15,9 @@ source: "Webull annual statements FY2022-FY2025, cash flow quarters Q4 2025-Q3 2
 notes: "Deep dive 2026-12-22 (Duet, small US real estate). Revenue $563M (2022), 535M, 516M, 578M (2025, after buying four malls). Cash from operations $208M (2022), 184M, 202M, 250M (2025), TTM $305M including ~$90M from working capital; interest paid ~$124-136M a year. Normal capex $36-45M (2022-2024); 2025 capex $238M includes mall purchases. Consolidated debt $2.03B; its share of joint-venture debt is extra and not in this figure. Cash $61M. Pays ~$1.65 a share plus specials and buys back stock."
 
 market:
-  price: 48.23
+  price: 47.80  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 31.5
 
 balance_sheet:

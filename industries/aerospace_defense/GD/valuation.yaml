@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; checked ag
 notes: "Deep dive 2026-12-18 (Duet thread). Calendar fiscal year. Webull total debt FY2025 (8,405) includes finance leases; the 8-K shows 8,013. Q3 2026 (4 Oct 2026): debt 7,016, cash 4,388, net debt 2,628 (8-K)."
 
 market:
-  price: 359.28            # USD per share, close 2026-12-17 (Webull pre_close)
-  price_date: "2026-12-17"
+  price: 378.31  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 273.8  # Q3 2026 weighted-average diluted (Webull); 270.2m outstanding
 

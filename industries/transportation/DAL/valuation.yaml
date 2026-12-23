@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Delta Septem
 notes: "Q3 2026: revenue $20.2B, GAAP EPS $1.15, adjusted $1.72, adjusted pre-tax margin 8.5%. 2026 guide: adjusted EPS $5.10-5.60, FCF ~$2.5B, pre-tax ~$4.5B; fuel costs up ~$6B for the year (Middle East supply shock); demand strong. Plans >$2B debt paydown in 2026, target gross leverage ~1x. Operating leases (~$7B) not in the debt figure used here [Inference]."
 
 market:
-  price: 82.21
-  price_date: "2026-12-21"
+  price: 82.29  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 655
 

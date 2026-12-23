@@ -14,9 +14,9 @@ notes: 'Lean deep dive 2026-12-22 (Duet fourth group). Business development comp
   6.5-19.5%). NAV per share $19.32 (latest, Webull) vs $19.94 at end-2025. Dividend about $1.92 a year (10.6% yield, Webull). Sustainable ROE 9.5% after credit losses, growth 1% [Inference]. 2019 book set
   equal to 2020.'
 market:
-  price: 18.14
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 18.10  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 722.0
 history:
 - year: 2020

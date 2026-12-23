@@ -12,9 +12,9 @@ updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
 notes: TTM EPS $11.05 (10x), book $97.34/share (1.14x). ROE on start-of-year book 7.1-11.6% 2016-25 (~10% average). EPS $3.53 (2016) to $9.17 (2025). Controlled by George Kaiser (~55%). Normal ROE 10.5%.
 market:
-  price: 110.91
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 111.37  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 61
 history:
 - year: 2016

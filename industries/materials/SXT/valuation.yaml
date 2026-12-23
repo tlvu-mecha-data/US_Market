@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Colours (food, drink
   Asia Pacific [Reference]. US food makers are switching from synthetic dyes to natural colours, which lifts demand [Reference].
   Debt 790 vs cash 43 at Q3 2026; inventory 791 is large for the size.
 market:
-  price: 125.11
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 125.11  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 42.8
 balance_sheet:
   short_term_debt: 0

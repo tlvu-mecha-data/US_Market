@@ -17,9 +17,9 @@ notes: 'TTM EPS $18.88 (8.8x), common book $114.02/share (1.45x) after taking ou
   loss on bonds in the quarter; EPS dipped to $5.03 from $5.41 in Q2 (Q1-Q3 2026: $4.75, $5.41, $5.03). Common book per share slipped from about $115 (June) to $114 (Sept). So the fall looks like the price
   giving back a big run-up plus worry about rising credit costs, not a break in earnings (my reading; no Webull news or 8-K).'
 market:
-  price: 165.87
-  price_date: '2026-12-22'
-  price_source: Webull close
+  price: 165.87  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 10.86
 history:
 - year: 2016

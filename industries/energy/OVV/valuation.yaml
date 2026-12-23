@@ -15,9 +15,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Oil and gas producer
   (Canada); formerly Encana; moved to the US in 2020 [Reference]. Q3 2026 debt 3,698 incl. leases, cash 176; 270.3M shares out.
   Equity history not loaded (2020 write-down of $5.7B).
 market:
-  price: 56.24
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 57.63  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 270
 balance_sheet:
   short_term_debt: 0

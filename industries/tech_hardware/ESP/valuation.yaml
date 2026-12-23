@@ -15,9 +15,9 @@ source: "Webull annual statements FY2023-FY2026 (June years), quarters to Sep 20
 notes: "Deep dive 2026-12-22 (Duet thread, US tech/comm under $1B). Revenue $35.6M (FY2023) -> $46.1M (FY2026); operating profit $4.3M, $6.5M, $8.1M, $11.6M. Q1 FY2027 (Sep 2026) revenue $10.6M, operating profit $2.1M (down from Q4's $3.5M). No debt; cash and investments $40.5M, but ~$28M of other current liabilities [Inference: mostly customer advances]. Dividend $1.00 a year."
 
 market:
-  price: 41.55             # Webull 2026-12-22 (52-week range $36.32-$72.86)
+  price: 41.83  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 2.92
 
 balance_sheet:

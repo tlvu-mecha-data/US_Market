@@ -13,9 +13,9 @@ notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in GBP 
   equity £40.2bn, AT1 £5.6bn, 57,409M shares (about 70p a share), tangible net assets 55.4p, 9M statutory profit £4,835M, EPS 7.6p, RoTE 17.9%. Webull''s book ($4.23/ADR) included AT1; common book = $3.71/ADR
   at Webull''s rate. Sustainable ROE 12% on common book.'
 market:
-  price: 4.705
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 4.73  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 14208.0
 history:
 - year: 2020

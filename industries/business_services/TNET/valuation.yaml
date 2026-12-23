@@ -14,9 +14,9 @@ source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $1,175M (-5%), professional services $157M (-7%), insurance $1,005M, insurance cost ratio 89%, WSEs 295,494 (-11%), net income $31M, EPS $0.65 (adj. $0.94), adj. EBITDA $89M (7.6%). 9M 2026: revenue $3,579M (-5%), net income $173M, EPS $3.70, ICR 86% (vs 90%), FCF $243M, SBC $50M, buybacks $94M, dividends $40M. FY2026 guide: revenue $4.75-4.90B, GAAP EPS $2.85-3.35 (expects high end), adj. EPS $4.50-5.10, ICR 88.5-89.5%. Cash $328M + ST investments $50M (corporate), debt $896M, equity $133M (30 Sep 2026)."
 
 market:
-  price: 60.57             # USD per share, Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 60.54  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 46.8   # 45.8M outstanding (Webull Q3 2026) plus ~1.0M dilution
 
 balance_sheet:

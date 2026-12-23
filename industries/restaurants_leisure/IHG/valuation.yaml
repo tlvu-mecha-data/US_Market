@@ -14,9 +14,9 @@ source: "Webull annual statements FY2020-FY2025 and cash flow FY2021-25 (USD; We
 notes: "Deep dive 2026-12-23 (Duet). Revenue $2.39B (2020) -> $5.19B (2025, incl. System Fund and reimbursables). IFRS op. income -$153M (2020), $494M, $628M, $1,066M, $1,041M, $1,198M (2025). Net income $758M (2025). H1 2026: revenue from reportable segments $1,255M (+7%), operating profit from reportable segments $665M (+10%), IFRS op. profit $671M, adjusted EPS 274.7c (+13%), adjusted free cash flow $360M, net debt $3,663M = 2.63x trailing adjusted EBITDA $1,392M; RevPAR +4.1%, net system growth +5.0%, pipeline 348k rooms (33% of system). 2026 buyback $950M plus dividends, $1.2B+ returned. Shares 182M (2021) -> 145.8M (Dec 2026)."
 
 market:
-  price: 172.53            # Webull close 2026-12-22
+  price: 172.53  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 146
 
 balance_sheet:

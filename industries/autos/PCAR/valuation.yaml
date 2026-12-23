@@ -14,9 +14,9 @@ source: "Webull annual statements FY2016-FY2025; Q3 2026 results and 2027 market
 notes: "Deep dive 2026-12-21 (Duet). 9M 2026: revenue $22.26B, net income $2.20B, EPS $4.18 (9M 2025 $3.45 incl. $264.5M after-tax EC civil litigation charge), deliveries 111,900; Q3 2026 deliveries 40,100 (31,900), record parts revenue $1.78B. Cash and marketable securities $9.24B (30 Sep 2026). 2027 outlook: US/Canada Class 8 240-280K (2026 240-260K), Europe similar to 2026's 300-320K; capex $650-700M, R&D $460-500M. 3-for-2 split Feb 2023 (EPS adjusted)."
 
 market:
-  price: 103.51            # USD per share, Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 105.13  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 527    # 9M 2026 diluted average ~527M (net income / EPS)
 
 balance_sheet:

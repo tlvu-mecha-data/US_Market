@@ -12,9 +12,9 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Tests rock and fluid samples for oil and gas producers and sells well-completion products; one loss year (2020, $98M with write-downs) [Fact]."
 market:
-  price: 8.25
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 8.15  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 46
 balance_sheet:
   short_term_debt: 0

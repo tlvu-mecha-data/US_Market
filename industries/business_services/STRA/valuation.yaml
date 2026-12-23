@@ -14,9 +14,9 @@ source: "Webull annual statements FY2019-FY2025 and quarters Q4 2025-Q3 2026; Q3
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $325.1M (+1.6%); USHE $213.7M (+0.3%), op. margin 10.3%; ANZ (Torrens) $68.6M (-7.2% constant currency), 15.8%; Education Technology Services $42.8M (+11.9%), 42.5%. $134.1M non-cash impairment of Torrens goodwill/intangibles (international student limits). GAAP net loss $98.3M; adj. EPS $1.72. Enrollment USHE 84,725 (-1.1%; employer-affiliated 34.7%, healthcare 54%), ANZ 17,101 (-9.1%). 9M 2026: CFO $173.5M, capex $36.8M ($44.8M incl. cloud), FCF $136.7M, SBC $16.0M, buybacks $101.3M (1.26M shares). Dividend $0.60/qtr. Cash $138.6M, no debt (30 Sep 2026). No 2027 guidance."
 
 market:
-  price: 52.24             # USD per share, Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 52.05  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 21.0   # Q3 2026 diluted average 21.03M (Webull); 21.9M shares listed incl. unvested restricted stock
 
 balance_sheet:

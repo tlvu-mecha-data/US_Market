@@ -13,8 +13,8 @@ source: "Webull annual statements FY2019-FY2025, 2025-2026 quarters, Q3 2026 bal
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Losses 2020 (-$184M), 2024 (-$240M incl. ~$368M write-offs, mostly the Sunseeker resort), 2025 (-$45M incl. ~$146M one-offs). Q2-Q3 2026 small losses with merger costs; quarterly revenue up from ~$0.73B to ~$0.96B after Sun Country joined. Debt $2.94B, cash and investments $0.89B (Sep 2026)."
 
 market:
-  price: 86.60
-  price_date: "2026-12-21"
+  price: 84.10  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 27.3
 

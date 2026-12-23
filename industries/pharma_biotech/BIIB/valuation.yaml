@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Biogen Q3
 notes: "Deep dive 2026-12-22 (Duet). Revenue fell from $14.4B (2019) to $9.9B (2025) as MS drugs (Tecfidera) lost patents; net income $5.9B -> $1.3B. Q3 2026: revenue $2.8B (+11%); growth drugs $1.26B (+49%) incl Apellis (Syfovre, Empaveli; deal closed May 2026); MS -13%; Leqembi $202M, Skyclarys $178M, Spinraza $461M [Reference]. 2026 guide: non-GAAP EPS $12.20-13.00, revenue up mid-single digits [Reference]. Debt $7.7B, cash $1.3B, net debt $6.4B [Reference]. Bought Reata (~$7.3B, 2023), HI-Bio (~$1.8B, 2024), Apellis (2026), RayThera (2026). Pharma rule: deduct the recurring cost of buying drugs, so owner earnings sit below non-GAAP profit, which leaves out deal amortization."
 
 market:
-  price: 297.38
-  price_date: "2026-12-21"
+  price: 298.19  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 147
 

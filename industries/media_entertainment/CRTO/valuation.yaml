@@ -15,9 +15,9 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "PENDING TAKEOVER: AppLovin made a binding $27.50 cash offer on 2026-12-16 (Benzinga [Reference]); closing expected mid-2027 if agreed. Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Revenue includes what Criteo pays publishers (traffic costs), so gross profit (~$0.95B) is the better size measure. GAAP operating profit fell from $203M (2025) to ~$119M TTM. Mid-cycle owner earnings set below 2025. Q3 2026 tax charge unusually high."
 
 market:
-  price: 26.58             # Webull intraday 2026-12-22 (52-week range $13.95-$26.73)
+  price: 26.68  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 49.8   # diluted average Q3 2026
 
 balance_sheet:

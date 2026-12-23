@@ -14,9 +14,9 @@ source: "Webull quarters Q2 FY2026-Q1 FY2027 (years end Jun 30) and Q1 FY2027 ba
 notes: "Second look 2026-12-22 (Duet, mid/small tech lane; was Too hard as too expensive to value). Revenue ~$1.31B TTM (quarters $318M, $317M, $339M, $341M; ~+10% y/y). GAAP operating profit $13.0M, $17.3M, $21.1M, $23.1M; TTM ~$74.5M (~6%) after stock pay. Debt $200M, cash $245M, equity $88M after buybacks. Diluted shares ~134.7M."
 
 market:
-  price: 32.96             # Webull 2026-12-22
+  price: 32.96  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 134.7   # diluted average Q1 FY2027
 
 balance_sheet:

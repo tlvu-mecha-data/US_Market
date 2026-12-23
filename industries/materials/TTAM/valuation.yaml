@@ -12,9 +12,9 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes cement, aggregates, ready-mix concrete and blocks in Florida and the US Mid-Atlantic; majority owned by Titan Cement of Greece [Reference]. Debt $580M vs cash $70M [Fact]."
 market:
-  price: 9.83
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 9.80  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 184.4
 balance_sheet:
   short_term_debt: 0

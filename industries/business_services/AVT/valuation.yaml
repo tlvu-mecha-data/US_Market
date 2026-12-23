@@ -15,9 +15,9 @@ source: Webull annual statements FY2021-2026 (June years), quarters to Sep 2026,
 notes: Lean deep dive 2026-12-22 (Duet eighth pass). Distributes chips and other electronic components (Avnet, Farnell). ~3%
   operating margin; ~$8B inventory and ~$7.8B receivables. Debt 4.17B, cash 0.24B (Oct 3, 2026); interest ~$250M a year.
 market:
-  price: 76.01
-  price_date: '2026-12-21'
-  price_source: Webull close
+  price: 76.01  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 86.0
 balance_sheet:
   short_term_debt: 861

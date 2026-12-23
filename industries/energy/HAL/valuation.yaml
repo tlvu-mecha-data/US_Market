@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Halliburton 
 notes: "Q3 2026 revenue $5.7B (North America $2.2B, -5% q/q on US land fracking; international $3.5B, +3%), GAAP EPS $0.50, adjusted $0.60, adjusted operating margin 12.8%. YTD FCF $947M, capex $693M (vs $917M), buybacks $558M YTD ($250M Q3). Early 2027 view: mid-single-digit revenue growth, ~15% operating margin, assumes flat North America. Net debt ~$5.3B."
 
 market:
-  price: 30.06
-  price_date: "2026-12-21"
+  price: 30.33  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 830
 

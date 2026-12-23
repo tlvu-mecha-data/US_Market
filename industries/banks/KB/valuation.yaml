@@ -13,9 +13,9 @@ source: Webull annual financial indicators FY2020-25 (KRW), Dec 22 snapshot (USD
 notes: Lean deep dive 2026-12-22 (Duet third group). History in KRW per ADR (1 ADR = 1 share); valuation in USD (Webull book $122.01, FY2025 EPS $10.68, TTM $12.14). ROE 8.1-9.7% (2020-25). Korea's 'value-up'
   program pushes banks to buy back stock [Reference]. Sustainable ROE 10% [Inference]. 2019 book set equal to 2020 (no data).
 market:
-  price: 104.61
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 105.54  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 353.0
 history:
 - year: 2020

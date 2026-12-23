@@ -15,8 +15,8 @@ source: "Webull annual statements FY2017-FY2026 (March year-end; income, cash fl
 notes: "Deep dive 2026-12-21 (Duet thread). Fiscal year ends March 31 (FY2026 = year to Mar 31, 2026). Tangible book = equity $348.8m - goodwill $7.4m - intangibles $2.7m = $338.8m / 4.524m shares = $74.89. No dividend; all capital returned by buybacks. equity_end = Webull book per share x diluted shares [Inference]."
 
 market:
-  price: 125.65            # close 2026-12-21 (Webull)
-  price_date: "2026-12-21"
+  price: 121.24  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 4.56   # Sep 2026 quarter diluted average (Webull); 4.52m outstanding
 

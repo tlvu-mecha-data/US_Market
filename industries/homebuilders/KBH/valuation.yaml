@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 (fiscal years end Nov 30) and Q3
 notes: "Q3 2026 (to Aug 31): revenue 1.30B (-20%), deliveries 2,732 (-19%), ASP $473k, housing GM 16.5% (16.8% ex charges vs 18.9%), SG&A 11.3%, net income 65.3, EPS $1.05 ($1.61); 9M EPS $2.00 ($4.60). Net orders 2,604 (-12%), cancellations 18%, backlog 4,398 homes / $2.05B, 277 communities. Cash 159, notes payable 2.11B, debt to capital 35.7% (30.3% at FYE 2025). Buybacks 9M $175M (3.1M shares). FY2026 guide: 10,500-11,000 deliveries, housing revenue $4.90-5.10B, GM 16.0-16.2% ex charges, SG&A 11.5-11.7%. FY2018 net income includes a $112.5M deferred tax charge (tax reform). FY2026 Q4 results due January 2027."
 
 market:
-  price: 37.70
-  price_date: "2026-12-21"
+  price: 38.70  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 61.5    # 60.76m shares at 31 Aug 2026 (Webull), plus small dilution
 

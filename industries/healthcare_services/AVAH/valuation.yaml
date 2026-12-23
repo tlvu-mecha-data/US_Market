@@ -13,7 +13,7 @@ source: "Webull annual FY2021-FY2025 income, quarters Q4 FY2025-Q3 FY2026, Q3 FY
 notes: "Deep dive 2026-12-23 (Duet lane). Home nursing for medically fragile children and adults, home health and hospice, mostly paid by state Medicaid programs. Owner earnings about $228m = operating income about $304m over the last four quarters (stock pay already a cost in it) after 25% tax; capex is small and close to depreciation [Inference]. FY2025 net income of $225m included a $139m tax credit in Q4 FY2025 [Fact: Webull]. Webull's 86.4m outstanding shares are the free float; we use 229.2m diluted."
 
 market:
-  price: 13.30
+  price: 13.30  # USD per share
   price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 229.2

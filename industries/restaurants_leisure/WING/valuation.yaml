@@ -16,8 +16,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-19 (Duet thread). Equity negative (-$773m) from debt-funded special dividends and buybacks, so ROE is meaningless; judged on return on capital and the per-share retained earnings test. FY2025 net income includes a ~$93.8m pre-tax gain on the sale of the Lemon Pepper Holdings (UK master franchisee) stake; removed from normal earnings."
 
 market:
-  price: 150.90            # close 2026-12-17 (Webull pre_close on 12-18); 12-18 close $157.33
-  price_date: "2026-12-17"
+  price: 150.68  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 27.14  # Q3 2026 diluted average (Webull / 8-K)
 

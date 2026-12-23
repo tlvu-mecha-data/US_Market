@@ -12,8 +12,8 @@ source: "Webull annual statements 2020-2025 and Q3 2026 balance sheet (reported 
 notes: "EPS (EUR) 2020-25: -3.10, -0.18, -2.23, -2.73, 5.50, 10.51; TTM ~$16.01 (USD, Webull). Profitable since 2024. 2025 (EUR): operating cash 2,933, capex 61. Q3 2026 (EUR): cash 6,032, short-term investments 3,856, long-term investments 1,066, lease debt 452, equity 8,741, 205.5m shares (~210m diluted)."
 
 market:
-  price: 611.14
-  price_date: "2026-12-21"
+  price: 618.72  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 210
 

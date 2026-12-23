@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Streaming company: pays miners up front for the right to buy part of their gold/silver at a low fixed price. 'Capex' = new stream purchases (growth); depletion = using up existing streams. Q2 2026: ~$4.47B stream purchase funded partly with ~$2.0B new debt [Fact: Webull cash flow]; it includes a larger silver stream on Antamina (Peru) bought from BHP [Reference: Pulse2, Barchart]. Equity_end = book value per share x approx. shares [Inference]."
 
 market:
-  price: 134.14             # Webull close 2026-12-21
-  price_date: "2026-12-21"
+  price: 133.60  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 454.2   # shares outstanding 30 Sep 2026 (Webull)
 

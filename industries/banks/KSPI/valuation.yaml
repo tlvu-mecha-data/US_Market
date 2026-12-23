@@ -15,9 +15,9 @@ notes: 'Deep dive 2026-12-22 (Duet), filing check same day. History in KZT per A
   from 8% to 5% in dollars to match the slower guide and tenge weakness [Inference]. ROE 76-96% (2020-24), 51% (2025) after buying control of Hepsiburada [Reference]. Sustainable ROE 35% [Inference]. 2019
   book set equal to 2020.'
 market:
-  price: 87.87
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 88.14  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 190.0
 history:
 - year: 2020

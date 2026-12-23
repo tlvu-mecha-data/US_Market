@@ -15,7 +15,7 @@ source: "Webull annual statements FY2018-FY2025, quarterly Q4 2025-Q3 2026 and Q
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). CMC Materials bought July 2022 for ~$6.5B mostly with debt; equity jumped from $1.7B to $3.2B as shares were issued. Webull D&A includes ~$185M a year of amortisation of acquired intangibles."
 
 market:
-  price: 156.83            # Webull last close before 2026-12-22 open
+  price: 144.72  # USD per share
   price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 153.9  # Q3 2026 diluted average (Webull)

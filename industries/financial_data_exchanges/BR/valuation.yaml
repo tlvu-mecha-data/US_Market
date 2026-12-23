@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts + Broadridge 10-K FY2026 (filed 2026-08-04), 10-
 notes: "Deep dive 2026-12-17. Fiscal year ends 30 June (FY2026 = Jul 2025-Jun 2026). Crypto (Canton Coin) gains removed. Retained test per share $0.24-0.31 per $1 (passes). Base case = organic growth, acquisitions not deducted; bear case deducts them."
 
 market:
-  price: 190.98            # USD per share, close 2026-12-17 (Webull snapshot after the close)
-  price_date: "2026-12-17"
+  price: 196.72  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 113.5  # 112.7m outstanding (Webull, after Q1 FY2027 buybacks) + ~0.8m option/RSU dilution (FY2026 diluted − basic) [Inference]
 

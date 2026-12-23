@@ -18,9 +18,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Canadi
   Freight in the US, truckload, logistics, package delivery), grown by buying companies [Reference]. Profit fell from 2022 peak
   in a freight downturn; operating profit ~$624M over the last four quarters [Fact]. Debt ~$3.0B incl. leases.
 market:
-  price: 92.65
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 93.15  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 82.4
 balance_sheet:
   short_term_debt: 340

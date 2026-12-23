@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q1 2025-Q3 2026; c
 notes: "Deep dive 2026-12-21 (Duet thread). Calendar fiscal year. 2017 NI includes a $25.9M US tax-reform gain (removed below). Dec 2026: bought Innophos nutraceutical ingredients ($200M, closed Nov 2026) and agreed to buy Everwell Health ($725M + up to $85M earnout on 2027 results, close expected by end 2026, new Term Loan A); combined ~15.4x 2026 EBITDA (~$60M). Balance sheet below is pro forma for both deals."
 
 market:
-  price: 162.51            # Webull close 2026-12-18 (pre_close in the 2026-12-21 snapshot); ~$163.6 midday 2026-12-21
-  price_date: "2026-12-18"
+  price: 160.28  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 32.0   # Q3 2026 diluted average 32.03M; 31.8M outstanding at Sep 30
 

@@ -15,9 +15,9 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane). Bought the Pizza Hut brand for mainland China on 7 Aug 2026 (intangibles +$1.27B, 'acquisition of intangible assets' $1,202M YTD), paid with short-term borrowings ($1,549M at 30 Sep). Ends the Pizza Hut license fee to Yum! Brands [Inference: ~3% of Pizza Hut sales]. Equity raised $2.2B in the 2020 Hong Kong listing; large cash pile keeps ROE low."
 
 market:
-  price: 51.56             # Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 52.76  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 342    # 339M outstanding 30 Sep 2026; Q3 diluted average 343M; buybacks continuing
 
 balance_sheet:

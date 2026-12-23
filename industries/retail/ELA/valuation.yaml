@@ -14,9 +14,9 @@ source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 8). Two businesses: consumer re-commerce (buys and resells jewelry, watches, gold and coins through Dallas-area stores, DGSE) and commercial IT-asset recycling (ECHG) [Reference]. Revenue $82M (2019) to $241M (2025); operating profit $3M to $18M; TTM ~$28.5M, helped by high gold prices in 2026 (Q1 2026 revenue $98M) [Fact, Webull; Inference on gold]. Debt $8M, cash $44M (Sep 2026). No dividend; small buybacks."
 
 market:
-  price: 10.86             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 10.87  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 25.93  # Q3 2026 diluted average
 
 balance_sheet:

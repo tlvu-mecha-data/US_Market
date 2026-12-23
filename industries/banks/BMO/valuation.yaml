@@ -13,9 +13,9 @@ notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in CAD 
   data). Filing check 2026-12-22 (Duet): BMO Q4/fiscal 2026 release (newswire.ca): book value per share C$112.04, common equity C$77,326M on 690.2M shares, diluted EPS C$12.70 (adjusted C$14.85), ROE 11.3%
   (13.3% adjusted). Webull''s book ($89.60) included preferred shares; common book converted at Webull''s rate (~1.397) = $80.17. Sustainable ROE 12%.'
 market:
-  price: 145.61
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 146.56  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 695.0
 history:
 - year: 2021

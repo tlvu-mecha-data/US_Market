@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts + Moody's 10-K FY2025 (filed 2026-02-18), 10-Q Q
 notes: "Deep dive 2026-12-17 (paired with SPGI). Retained test per share $0.12–0.17 per $1 (fails; buybacks at 25–35x earnings), company basis 36% (passes). Wonderful ratings business, full price."
 
 market:
-  price: 465.82            # USD per share, close 2026-12-17 (Webull, market closed)
-  price_date: "2026-12-17"
+  price: 481.79  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 172.9  # 172.4m shares (Webull) + ~0.5m dilution from options/RSUs [Inference]; Q3 2026 diluted average 173.3m
 

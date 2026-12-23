@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 Oct), FY202
 notes: "FY2026: operating cash 3,294, capex 258, D&A 1,822 (mostly Ansys deal amortization), net income 789, stock issued 1,094, debt repaid 3,475. FY2025 Webull 'capex' of 16,851 is really the Ansys cash payment (left out). FY2026 year-end: debt 10,029, cash 3,599, goodwill 26,824, intangibles 11,053, equity 30,609, 190.5m shares."
 
 market:
-  price: 472.57
-  price_date: "2026-12-21"
+  price: 422.10  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 192
 

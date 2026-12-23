@@ -15,8 +15,8 @@ source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). PepsiCo's redeemable convertible preferred ($1,760m) is treated like debt in EV (it takes ~$100m a year of preferred dividends). Operating income before one-offs (distributor-change and deal costs ~$162m TTM) and deal amortization."
 
 market:
-  price: 34.06             # close 2026-12-21 (Webull pre_close)
-  price_date: "2026-12-21"
+  price: 35.16  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 254.9  # Q3 2026 diluted average
 

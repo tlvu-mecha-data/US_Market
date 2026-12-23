@@ -17,8 +17,8 @@ source: "Webull annual statements FY2017-FY2026 and Q1 FY2027 (data.sec.gov bloc
 notes: "Deep dive 2026-12-18 (Duet thread). Q1 FY2027 (Sep 2026): revenue $8.22B (record), GM 52.3%, op margin 40.0%, EPS $2.19; China 35% of revenue; memory 46% and foundry 46% of systems revenue. Dec 2026 quarter guide $8.6B +/- $0.4B, EPS $2.33 +/- $0.15. Management: 2026 WFE mid-$150B, 2027 WFE >$200B. FY2018 net income includes a $595m US tax reform charge."
 
 market:
-  price: 199.65            # USD, Webull close 2026-12-17 (pre_close); 189.46 intraday 2026-12-18 (-5%)
-  price_date: "2026-12-17"
+  price: 180.08  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 1253.0 # Lam's guide for the Dec 2026 quarter (Q1 FY2027 average 1,255.8m)
 

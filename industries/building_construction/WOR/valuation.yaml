@@ -17,9 +17,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Building products (w
   joint ventures) and consumer products (propane cylinders, camping and tools) [Reference]. Split off its steel business in Dec 2023,
   so years before FY2024 are not comparable [Reference]. About 60% of pre-tax profit comes from joint ventures [Fact].
 market:
-  price: 66.61
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 66.19  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 49.2
 balance_sheet:
   short_term_debt: 0

@@ -14,9 +14,9 @@ source: "Webull annual statements 2019-2025, quarters to Q3 2026, price. Q3 2026
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). ~130 furniture stores in the US South [Reference]. Sales $1.05B peak (2022) to $723M (2024), $759M (2025). Gross margin ~60-61%. No debt in any year; leases (~$222M other liabilities) treated as rent. Pays a regular dividend (~$1.32/yr) plus specials in 2020-21. 2020 operating profit includes a ~$35M gain (sale of property [Inference]). Two share classes; diluted count 17.4M vs 15.6M common shares outstanding (Webull)."
 
 market:
-  price: 21.61             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 21.44  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 16.3   # Q3 2026 net income $6.3M / diluted EPS $0.39 = ~16.2M (8-K, Nov 2026), after buying back 723K shares in 2026; was 17.4 (Webull) before the filing check
 
 balance_sheet:

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025 (BRL) and Q3 2026 balance sheet.
 notes: "Lean deep dive 2026-12-22 (Duet large lane, foreign $8-15B list). Long steel (rebar, beams, special bar) in Brazil, US/Canada and South America; controlled by the Gerdau Johannpeter family. Sep 2026: debt BRL 14.4B + current 1.1B (incl. leases 1.2B), cash 6.0B, investments in JVs 3.5B, equity BRL 54.7B (~0.8x book). Profit fell from BRL 15.5B (2021) to 1.4B (2025, incl. ~BRL 2.0B one-off charges). Buys back ~BRL 1.2B a year (shares 2.14B -> 1.96B)."
 
 market:
-  price: 4.33              # USD per ADS, close 2026-12-21 (Webull pre_close during 2026-12-22 session)
-  price_date: "2026-12-21"
+  price: 4.34  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 1961.7
 

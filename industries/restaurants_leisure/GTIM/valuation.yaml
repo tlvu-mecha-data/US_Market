@@ -14,9 +14,9 @@ source: "Webull annual statements FY2021-FY2025 (Sep years), balance sheets, cas
 notes: "Deep dive 2026-12-22 (Duet, mid/small consumer). Runs Bad Daddy's Burger Bar and Good Times Burgers & Frozen Custard in Colorado and the Southeast. Revenue $124M (FY2021), $138M, $138M, $142M, $142M (FY2025); operating profit $18.7M (FY2021, incl. $11.8M one-off gain), -$0.9M, $1.0M, $1.4M, $0.3M [Fact, Webull]. FY2023 net income $11.1M came from a $10.8M tax benefit [Fact, Webull]. Debt $2.3M, cash $2.6M at Sep 2025; leases sit in other liabilities [Fact, Webull]."
 
 market:
-  price: 1.10              # Webull 2026-12-22 close
+  price: 1.10  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 10.6   # FY2025 diluted average
 
 balance_sheet:

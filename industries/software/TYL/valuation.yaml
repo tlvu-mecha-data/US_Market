@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM
 notes: "2025: net income 316, operating cash 654, capex 33, D&A 138 (incl. NIC deal amortization), buybacks 153. TTM EPS 7.95. Q3 2026: cash 879, debt 1,410, goodwill 2,770, intangibles 884, equity 2,790 (after ~$1.1B of treasury stock), 39.8m shares."
 
 market:
-  price: 404.27
-  price_date: "2026-12-21"
+  price: 408.41  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 43
 

@@ -14,9 +14,9 @@ source: "Webull annual statements 2021-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, loss-making staples pass; HCS-64 had skipped it). Pasture-raised eggs and butter sold under its own brand through US grocers [Reference]. Revenue $261M (2021) to $759M (2025); operating profit $0.1M, $2.1M, $33M, $64M, $88M [Fact, Webull]. 2026 so far: Q1 -$2.3M, Q2 -$40.1M, Q3 -$7.7M operating profit [Fact, Webull]. Q2 2026: gross margin 6.6% vs 38.9%; $19.5M hit from selling excess eggs cheaply to breakers and wholesale, $7.8M butter exit costs; shell egg prices down more than 35%; 2026 outlook sales $775-800M, adjusted EBITDA $0-10M, capex $70-75M; buyback ended Aug 3 2026; new $125M term loan [Fact, Q2 2026 8-K ex. 99.1]. Debt $124M, cash $84M (Sep 2026)."
 
 market:
-  price: 9.52              # Webull 2026-12-22 intraday
+  price: 9.40  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 42.9   # Q3 2026 diluted average
 
 balance_sheet:

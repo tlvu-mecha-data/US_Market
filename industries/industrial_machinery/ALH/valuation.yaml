@@ -12,9 +12,9 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes commercial laundry machines (Speed Queen and others) for laundromats, apartment buildings and hotels, plus parts and service [Reference]. Listed recently; BDT Capital, the private-equity owner, sold 14M shares in December 2026 [Reference: Webull news]. Debt $1.86B vs cash $134M [Fact]. Only 4 years of figures."
 market:
-  price: 27.1
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 26.72  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 196.3
 balance_sheet:
   short_term_debt: 0

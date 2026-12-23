@@ -14,9 +14,9 @@ source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 7). Three segments: branded uniforms (hospitals, restaurants, retail), promotional products (BAMKO) and outsourced call centres (The Office Gurus) [Reference]. Revenue $377M (2019) to $566M (2025) mostly by buying BAMKO-type businesses, but operating profit fell from $51M (2020, PPE boom) to $13M (2025) [Fact, Webull]. 2022 includes a $51.5M goodwill write-off [Fact, Webull unusual items]. Dividend $0.14/quarter."
 
 market:
-  price: 13.78             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 13.92  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 15.25  # Q3 2026 diluted average
 
 balance_sheet:

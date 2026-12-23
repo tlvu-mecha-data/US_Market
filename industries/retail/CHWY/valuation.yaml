@@ -15,9 +15,9 @@ source: "Webull annual statements FY2021-FY2026 (fiscal years end ~Feb 1) and qu
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Year labels follow the calendar year the fiscal year ends in (FY2026 = year to Feb 1, 2026). Operating profit is after stock-based pay (GAAP), so SBC is already deducted. FY2025 net income $393M included a ~$257M tax benefit (deferred tax release, Webull). Between Feb and Nov 2026 goodwill and intangibles rose by ~$440M (an acquisition; TODO: need 10-Q for what was bought) and $588M of debt appeared; buybacks of ~$1.2B over FY2025-26 (Webull)."
 
 market:
-  price: 28.10             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 27.18  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 402.2  # Q3 2026 diluted average
 
 balance_sheet:

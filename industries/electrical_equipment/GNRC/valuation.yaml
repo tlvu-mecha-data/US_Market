@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Generac Q3 2
 notes: "Q3 2026 sales $1.29B (+16%, record): residential +9% ($743M), C&I +28% ($552M). GAAP EPS $1.83, adjusted $2.54; adjusted EBITDA margin 19.8%. FCF $132M Q3, $285M YTD. 2026 guide: sales growth mid-to-high teens, adjusted EBITDA margin 20.5-21%. Data-center backlog ~$4.5B; Amazon agreement ~$2.4B combined 2027-28. No buybacks in 2026. Clean-energy warranty charge $14.3M and class action costs in Q3. Net debt ~$0.94B. No dividend."
 
 market:
-  price: 228.43
-  price_date: "2026-12-21"
+  price: 221.53  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 59.5
 

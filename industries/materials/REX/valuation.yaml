@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   (One Earth) and Iowa (NuGen) [Reference]. Profit follows the spread between ethanol and corn prices; FY2021 profit was only
   $3M [Fact]. Large cash pile and no debt.
 market:
-  price: 33.67
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 33.67  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 33.2
 balance_sheet:
   short_term_debt: 0

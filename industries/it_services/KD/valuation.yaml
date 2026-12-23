@@ -14,9 +14,9 @@ source: "Webull annual statements FY2021-FY2026 (years end Mar 31 from 2023), qu
 notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane, names only screened in an industry study). Revenue $18.7B (2021), $17.0B (FY2023), $16.1B, $15.1B, $15.1B (FY2026), ~$14.9B TTM. Operating profit (Webull puts ~$90-120M a year of interest inside it) -$1.92B, -$0.85B, -$0.17B, $0.44B, $0.41B, ~$0.27B TTM after ~$0.25B of restructuring. Cash from operations $0.45B, $0.94B, $0.95B (FY2024-FY2026) less capex ~$0.6B. Debt $4.06B, cash $1.66B. Diluted shares 239M (FY2025) -> 219M (Q2 FY2027) after buybacks. TODO: why the shares fell to ~$17 in 2026."
 
 market:
-  price: 17.39             # Webull 2026-12-22
+  price: 17.39  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 219.1   # diluted average Q2 FY2027
 
 balance_sheet:

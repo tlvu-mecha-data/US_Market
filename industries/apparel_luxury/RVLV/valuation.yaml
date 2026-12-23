@@ -15,9 +15,9 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. No debt; cash $285M. Very little capex. Stock pay ~$10M a year [Inference from non-cash items]. Interest income on cash ~$10M a year before tax (in other income) taken out because cash is counted in EV."
 
 market:
-  price: 19.88             # Webull close 2026-12-21
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 19.79  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 72.0   # Q3 2026 diluted 71.9M; 71.1M total shares
 
 balance_sheet:

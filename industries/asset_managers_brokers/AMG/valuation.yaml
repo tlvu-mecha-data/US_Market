@@ -14,9 +14,9 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: TTM EPS $28.10 (13.7x). Owner earnings [Inference] ~$780m before interest = ~$25 of earnings per share owned by AMG x ~27m diluted shares (incl. convertible) + ~$107m after-tax interest on $3.2bn
   debt. Affiliates' partners' share (minority interest $1.18bn) is excluded from owner earnings, so not added to EV.
 market:
-  price: 384.35
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 378.66  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 27
 history:
 - year: 2016

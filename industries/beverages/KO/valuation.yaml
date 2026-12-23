@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2025 and Q3 2026 (data.sec.gov not re
 notes: "Deep dive 2026-12-18 (Duet thread). FY2025 net revenue $47.9B, comparable EPS $3.00; 2026 guide: comparable EPS +11% or more, FCF $13.0B or more. CEO Henrique Braun (2026). FY2024-25 cash flow distorted by the $6.0B IRS deposit (Sept 2024) and the $6.1B fairlife payment (Mar 2025)."
 
 market:
-  price: 92.79             # USD per share, close 2026-12-17 (Webull pre_close; 93.68 intraday 2026-12-18)
-  price_date: "2026-12-17"
+  price: 93.28  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 4314   # Q3 2026 weighted-average diluted (Webull / 8-K Q3 2026)
 

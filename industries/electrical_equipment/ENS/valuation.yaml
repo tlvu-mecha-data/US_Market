@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Industrial batteries
   networks and data centres, and batteries for defence and aerospace [Reference]. Profit includes US factory tax credits (45X) that
   step down from 2030 [Reference]. Debt 815 vs cash 276 at Oct 2026; shares 43M (FY2021) to ~37M.
 market:
-  price: 136.43
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 133.09  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 37
 balance_sheet:
   short_term_debt: 29

@@ -13,9 +13,9 @@ source: Webull FY2021-25 financial indicators, Dec 22 snapshot
 notes: 'Lean deep dive 2026-12-22 (Duet fifth group). BDC managed by Blackstone; lends mostly first-lien senior secured loans to large private (often private-equity-owned) US companies [Reference]. NAV
   per share flat: $26.79 (FY2021) to $26.92 (FY2025), down to $25.25 at Sep 2026; EPS $2.77, $2.44, $3.65, $3.45, $2.46; TTM $1.20 [Fact, Webull]. Normalised ROE 9.5% like ARCC [Inference].'
 market:
-  price: 22.34
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 22.34  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 233.3
 history:
 - year: 2021

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Phill
 notes: "Q3 2026: earnings $5.62B ($14.08/share; adjusted the same), adjusted EBITDA $8.07B; segment pre-tax: refining $6.03B, midstream $0.70B, chemicals $0.31B, marketing $0.25B, renewables $0.19B. Operating cash flow $7.28B. Q3 returns $2.78B (buybacks $2.27B). Debt $18.53B (-$2.0B), net debt $12.68B, net debt-to-capital 26%. Sold 65% of Germany/Austria retail (Dec 2025). Target: return >50% of operating cash flow. Projects: Coastal Bend NGL expansion (2027), Western Gateway pipeline (2029), Golden Triangle and Ras Laffan polymers (CPChem, 2027)."
 
 market:
-  price: 248.60
-  price_date: "2026-12-21"
+  price: 251.31  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 392
 

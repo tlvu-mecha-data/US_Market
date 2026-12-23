@@ -12,8 +12,8 @@ source: "Webull annual statements 2021-2025 and Sep 2026 balance sheet (reported
 notes: "Revenue (TWD bn) 2021-25: 210.5, 216.7, 223.2, 230.0, 236.1; net income 35.8, 36.5, 36.9, 37.2, 38.7; net margin 16-17%; ROE 9-10%; pays out ~100% (dividend TWD 5.20 per share 2025). 2025: operating cash 77.4, capex 27.8, D&A 40.2. Sep 2026 (TWD bn): cash and short investments 51.7, debt 39.1 incl leases, minority 16.2, equity 394.3. ADR 52-week range $37.83-52.83."
 
 market:
-  price: 52.71
-  price_date: "2026-12-21"
+  price: 52.70  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 776
 

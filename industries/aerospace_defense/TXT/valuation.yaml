@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet; Textron 
 notes: "Q3 2026 revenue $3.75B (+4%), GAAP EPS $1.56, adjusted $1.76. 2026 guide raised: adjusted EPS $6.55-6.65, GAAP $5.64-5.74, manufacturing cash flow before pension $800-900M (was $700-800M) after Congress funded MV-75. Aviation +14% (51 jets), Bell -9% (MV-75 timing), Systems +16%, Industrial +1%. Backlogs: Aviation $8.0B, Bell $7.6B, Systems $3.5B. Buybacks $616M YTD. Industrial segment sale to Kingswood Capital for $1.2B reported in press, not confirmed in the release (TODO). Shares cut from 229M (2020) to ~170M."
 
 market:
-  price: 80.27
-  price_date: "2026-12-21"
+  price: 81.12  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 172
 

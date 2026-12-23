@@ -15,9 +15,9 @@ source: "Webull annual statements FY2022-FY2026 (Jan year-end), quarters Q4 FY20
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). GAAP operating profit (after ~$300M/yr stock pay) only turned positive in FY2026. FY2026 net income lifted by a $182M tax-asset release. ~$1.43B cash and investments, no debt."
 
 market:
-  price: 8.98              # Webull intraday 2026-12-22 (52-week range $8.84-$18.83)
+  price: 9.05  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 530.2  # diluted average Q3 FY2027
 
 balance_sheet:

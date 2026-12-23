@@ -15,9 +15,9 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Very seasonal: Q4 is a loss quarter (Q4 2025 -$35M operating). 2025 had $17M of one-off charges (Webull unusual). Debt rose from $315M (2021) to $877M (Sep 2026) to fund buybacks (~$1.0B 2022-25) (Webull). GAAP operating profit is after stock-based pay."
 
 market:
-  price: 82.35             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 82.48  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 59.5   # Q3 2026 diluted average 59.48M
 
 balance_sheet:

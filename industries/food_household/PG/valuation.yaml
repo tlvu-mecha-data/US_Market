@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026 (year ends 30 June) and Q1 FY202
 notes: "Deep dive 2026-12-18 (Duet thread). FY2027 outlook (Oct 22, 2026): organic sales +1% to +3%, core EPS $6.89-7.11 (flat to +3%), ~$1.4B after-tax commodity/energy/freight headwind, ~$2B restructuring over FY2026-27, >$10B dividends + ~$5B buybacks. New CEO Shailesh Jejurikar (Jan 2026). Thorne (supplements) bought effective Oct 1, 2026."
 
 market:
-  price: 171.90            # close 2026-12-17 (Webull pre_close); 174.68 intraday 2026-12-18
-  price_date: "2026-12-17"
+  price: 173.94  # USD per share
+  price_date: "2026-12-22"
   price_source: "Webull close"
   diluted_shares_m: 2410   # Q1 FY2027 diluted average 2,407m (includes ESOP preferred shares that convert to common)
 

@@ -15,9 +15,9 @@ source: "Webull annual statements FY2024-FY2026 (years end Mar 31), quarters Q3 
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Listed July 2025 [Reference]. Very seasonal (back-to-school quarters Jun and Sep are strongest). D&A ~$360M/yr includes both amortization of acquired intangibles (added back in part) and amortization of course content it creates (a real cost, kept). Interest ~$185M/yr TTM."
 
 market:
-  price: 12.94             # Webull intraday 2026-12-22 (52-week range $8.95-$17.48)
+  price: 13.03  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 191.5  # diluted average Q2 FY2027
 
 balance_sheet:

@@ -13,9 +13,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Now a regulated elec
   Oregon, Washington and Idaho plus a gas pipeline, after spinning off Knife River (2023) and Everus (2024) [Reference]. Q3 2026 debt
   2,595, equity 2,971, 213.4M shares. Earnings seasonal (winter gas).
 market:
-  price: 18.14
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 18.10  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 212.7
 balance_sheet:
   short_term_debt: 25

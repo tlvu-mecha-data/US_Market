@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   bought Sterling Check in Oct 2024 with debt; controlled by Silver Lake funds [Reference]. GAAP losses 2024-25 after deal
   amortisation and interest [Fact]. Debt $1.99B, about 5x 2025 operating profit before D&A.
 market:
-  price: 20.90
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 21.03  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 174
 balance_sheet:
   short_term_debt: 0

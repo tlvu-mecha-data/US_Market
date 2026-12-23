@@ -14,9 +14,9 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q1 2025-Q3 2026; Q
 notes: "Deep dive 2026-12-21 (Duet thread). Q3 2026 (30 Sep 2026): notes payable 618, cash 1, 24.36m shares outstanding (release), diluted avg 24.45m. TTM to Q3 2026: revenue 951, op. income 245, net income 159, OCF 259, gross capex 319, proceeds from used equipment sales ~76, D&A 113, SBC ~11 (9M 2026 $8.5M per release). FY2026 guide: revenue $945-960M, adj. EBITDA $365-373M, gross rental capex $270-290M (raised from $200-220M for TRS data center demand). 2024 net income includes the $180M WillScot merger termination fee (pre-tax); 2023 includes discontinued Adler Tanks results and gain on sale."
 
 market:
-  price: 123.83            # USD per share, Webull last trade 2026-12-21 (prior close 122.98 on 2026-12-18)
-  price_date: "2026-12-21"
-  price_source: "Webull snapshot"
+  price: 121.40  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 24.45  # Q3 2026 diluted average [Fact: Webull]; 24.36m outstanding (release)
 
 balance_sheet:

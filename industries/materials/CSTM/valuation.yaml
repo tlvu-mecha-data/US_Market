@@ -17,9 +17,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Rolls and shapes alu
   and Europe [Reference]. Profit swings with metal prices and demand; 2026 is far above its past. No dividend; buys back shares
   (diluted shares 148M in 2023 to 139M) [Fact].
 market:
-  price: 21.48
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 21.41  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 139.0
 balance_sheet:
   short_term_debt: 39

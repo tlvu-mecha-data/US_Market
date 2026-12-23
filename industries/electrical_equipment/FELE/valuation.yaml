@@ -16,9 +16,9 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Water well pumps and
   and a pump distribution arm [Reference]. Sales flat at ~2.0-2.1B in 2022-2025, then ~2.26B TTM; operating margin ~12-13% [Fact].
   Debt 561 vs cash 159 at Q3 2026. 2025 had a ~54 non-operating charge.
 market:
-  price: 99.78
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 99.47  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
   diluted_shares_m: 44.6
 balance_sheet:
   short_term_debt: 127

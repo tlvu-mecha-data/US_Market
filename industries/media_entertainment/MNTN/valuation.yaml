@@ -15,9 +15,9 @@ source: "Webull annual statements FY2023-FY2025, quarters Q4 2025-Q3 2026 (incom
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Revenue $176M (2023) -> $226M (2024) -> $290M (2025); 2026 quarters $74-83M vs a 2025 quarterly average of ~$73M, so growth has slowed to roughly 9%. GAAP operating profit TTM ~$46M (~14%) with stock pay kept as a cost; 2025 net loss came from a ~$44M non-operating charge around the listing. $252M cash, no debt. Q4 2025 net income lifted by a tax benefit. Stock down from a 52-week high of $13.66."
 
 market:
-  price: 6.275             # Webull 2026-12-22 (52-week range $4.34-$13.66)
+  price: 6.27  # USD per share
   price_date: "2026-12-22"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 80.1   # diluted average Q3 2026
 
 balance_sheet:
