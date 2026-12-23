@@ -443,3 +443,5 @@ Dairy-calf health products (First Defense). Net losses every year 2020-2025; 202
 
 ## 2026-12-23 — XXI (Twenty One Capital) — Too hard (Duet)
 - Price $4.40 (Webull, Dec 23). Holds ~44,035 bitcoin, no revenue, results are bitcoin price marks; trades at 0.76x book. Write-up: industries/asset_managers_brokers/XXI/.
+## 2026-12-23 — BUDA (Buda Juice): Too hard (Duet, gap queue micro-caps)
+Texas cold-pressed juice maker; IPO January 2026 at $7.50 ($20M raised). Only three annual years of records (2023-25: revenue $9.4M to $12.6M, net income $2.3-3.6M, untaxed before the IPO). Last-12-month EPS fell to $0.19 from $0.28. Insiders own ~69%; about 3.3M shares trade freely. Price $6.31 (Dec 23), market value ~$79M, cash $19.3M, no debt. Revisit after two years as a public, taxed company.
