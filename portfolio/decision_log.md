@@ -2132,3 +2132,6 @@ Chinese home-equity lender losing money; price $1.52 vs book $68 a share (ADS da
 
 ## 2026-12-23 — GROW (U.S. Global Investors): Too hard (Duet, gap queue financial micro-caps)
 Fund manager whose fee revenue fell from $39M (FY2021) to $10M (FY2026); core business loses money and profit comes from its investments. Price $2.23 vs book $3.65, mostly cash and investments. Reference only. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — KG (Kestrel Group): Too hard (Duet, gap queue financial micro-caps)
+Specialty insurance manager after a 2025 merger; losing money (last 12 months about -$6.38 a share); price $3.12 vs book $11.20. Source: Webull snapshot and statements, Dec 23.
