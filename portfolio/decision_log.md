@@ -2176,3 +2176,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 - ALIT: Too hard. Heavy debt after a $3.2B write-down.
 - Revisit: after two years of profit with debt falling.
 ## 2026-12-23 — HCKT Watch $3.09, CASS Watch $20.72; 28 business services / machinery rows over $300M Too hard (losses, price, related parties, debt) (Duet gap queue)
+
+## 2026-12-23 — ADV — Too hard (Duet, gap queue micro-cap)
+- ADV: Too hard. Heavy debt, losses from write-downs.
+- Revisit: after two years of profit with debt falling.
