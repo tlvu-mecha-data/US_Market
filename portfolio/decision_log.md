@@ -665,3 +665,6 @@ Texas cold-pressed juice maker; IPO January 2026 at $7.50 ($20M raised). Only th
 ## 2026-12-23 — KLTR — Too hard (Duet, gap queue micro-cap)
 - KLTR: Too hard. Loss-making (TTM EPS $-0.08).
 - Revisit: after a year of operating profit.
+## 2026-12-23 — BVS (Bioventus) — Watch at $3.10 (Duet gap queue)
+- Price $10.51; about 17x owner earnings of about $65m; losses 2022-24 with write-downs; $239m debt. About 0%/yr.
+## 2026-12-23 — OMER, NUTX, CRON, PHAR — Too hard (Duet gap queue)

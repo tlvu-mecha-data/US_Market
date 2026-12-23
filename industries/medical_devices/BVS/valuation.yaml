@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "BVS"
+name: "Bioventus Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2021-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, cash flow 2025; Webull snapshot (pre_close = close 2026-12-22). TODO: need 10-K check of amortisation of bought products, stock pay and the Class B units. Risk screen: going concern, auditor and related-party checks not done (SEC site blocked); $239m debt."
+notes: "Deep dive 2026-12-23 (Duet gap queue). Knee joint injections (Durolane, Gelsyn), bone-healing devices and nerve and surgical products. Owner earnings about $65m = operating income about $57m over the last four quarters (stock pay already a cost in it) after 25% tax (about $43m), plus about half of the amortisation of bought products above capex (D&A $47m, capex $3m in 2025) [Inference]. We count all 84.3m shares including Class B units, so no minority deduction."
+
+market:
+  price: 10.51
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 84.3
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 20
+  long_term_debt: 219
+  lease_liabilities: 0
+  cash: 31
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 431, net_income: 19, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 10}
+  - {year: 2022, revenue: 512, net_income: -159, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 11, other_adjustments: 131}
+  - {year: 2023, revenue: 512, net_income: -156, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 39, other_adjustments: 83}
+  - {year: 2024, revenue: 573, net_income: -36, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 37, other_adjustments: 37}
+  - {year: 2025, revenue: 568, net_income: 23, dividends: 0, buybacks_net: , equity_end: , d_and_a: 47, capex: 3, sbc: , interest_expense: 25, other_adjustments: 3}
+
+assumptions:
+  normalized_owner_earnings: 65
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.10
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

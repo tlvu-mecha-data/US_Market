@@ -1374,6 +1374,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SOLV](../industries/medical_devices/SOLV/research.md) | medical_devices | neutral | $88.32 | 2026-12-22 | $80.98 | **$26.07** | 238.8% above | 2.3% | — | 2.1% | EV/OE 16.3x | 2026-12-22 |
 |  | [MTSI](../industries/semiconductors/MTSI/research.md) | semiconductors | tailwind | $255.82 | 2026-12-22 | $116.09 | **$75.46** | 239.0% above | -5.0% | 9.9% | -22.9% | EV/OE 60.1x | 2026-12-22 |
 |  | [CSCO](../industries/tech_hardware/CSCO/research.md) | tech_hardware | neutral | $130.62 | 2026-12-22 | $57.62 | **$38.52** | 239.1% above | -7.4% | 26.9% | — | EV/OE 36.6x | 2026-12-18 |
+|  | [BVS](../industries/medical_devices/BVS/research.md) | medical_devices | neutral | $10.51 | 2026-12-22 | $8.43 | **$3.10** | 239.3% above | -0.3% | — | — | EV/OE 17.0x | 2026-12-23 |
 |  | [DOO](../industries/autos/DOO/research.md) | autos | neutral | $58.94 | 2026-12-23 | $52.24 | **$17.33** | 240.1% above | 1.5% | — | -23.0% | EV/OE 14.9x | 2026-12-23 |
 |  | [AROC](../industries/energy/AROC/research.md) | energy | neutral | $28.26 | 2026-12-22 | $25.78 | **$8.30** | 240.5% above | 3.4% | 14.7% | — | EV/OE 16.1x | 2026-12-22 |
 |  | [GE](../industries/aerospace_defense/GE/research.md) | aerospace_defense | tailwind | $347.91 | 2026-12-22 | $157.03 | **$102.07** | 240.9% above | -3.0% | 34.5% | — | EV/OE 46.5x | 2026-12-18 |
