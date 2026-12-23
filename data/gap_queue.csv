@@ -1448,7 +1448,7 @@ G-1446,CANG,Cango Inc.,banks,Specialty and consumer finance,NYSE,53,under $300M,
 G-1447,INKT,"MiNK Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,53,under $300M,0,no,190259,yes,,,False,Duet tech large,done: Too hard
 G-1448,USIO,"Usio, Inc.",payments,Payment and transaction services,Nasdaq,53,under $300M,95,no,285320,,,losing money,False,Duet,claimed (HC large lane)
 G-1449,TCBS,"Texas Community Bancshares, Inc.",banks,Banks,Nasdaq,53,under $300M,17,yes,221716,,pass,insiders 26%,False,Duet,claimed
-G-1450,BWEN,"BROADWIND, INC.",materials,Steel and primary metals,Nasdaq,53,under $300M,118,no,347654,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1450,BWEN,"BROADWIND, INC.",materials,Steel and primary metals,Nasdaq,53,under $300M,118,no,347654,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1451,LNSR,"LENSAR, Inc.",medical_devices,Medical devices and supplies,Nasdaq,53,under $300M,60,yes,249222,,fail,cash ~4 months of losses; insiders 20%,False,Duet,"done (HC small lane, Too hard)"
 G-1452,AMBR,Amber International Holding Ltd,banks,Specialty and consumer finance,Nasdaq,52,under $300M,54,yes,2169639,,fail,dilution 20%/yr; insiders 0%; data gaps: no insider change given,True,Duet,claimed (HC large lane)
 G-1453,VIVO,VivoPower PLC,banks,Specialty and consumer finance,Nasdaq,52,under $300M,3,no,582604,,,losing money,True,Duet,claimed (HC large lane)
