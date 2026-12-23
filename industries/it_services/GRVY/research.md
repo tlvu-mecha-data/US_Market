@@ -50,7 +50,7 @@ See valuation.md. EV ~$0.11B (market value $0.51B − ~$0.40B excess cash, at KR
 
 **Watch (close to buy price).** Cash is most of the price and the game business earns ~$45M a year; the price is about 6% above the buy price. Main risk: profits swing with each Ragnarok launch, and the controlling owner decides how much cash is paid out.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Gravity (GRVY) research"): https://claude.ai/artifact/N8Z48bLVGqtpYUsGY4ZDiq
 
 ## Annual-report check (2026-12-22)
 
