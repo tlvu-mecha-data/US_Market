@@ -3080,3 +3080,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — CRMN — Too hard (Duet tech large, gap queue micro-cap)
 - CRMN: Too hard (unpredictable cash flow). revenue about $46M on the gap list; gap list screen: losing money; losses (EPS TTM -0.184); Webull market value about $12M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — SOAR — Too hard (Duet tech large, gap queue micro-cap)
+- SOAR: Too hard (unpredictable cash flow). revenue about $33M on the gap list; gap list screen: losing money; losses (EPS TTM -2.16); Webull market value about $12M.
+- Revisit: after two years of operating profit with a stable share count.
