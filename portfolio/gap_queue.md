@@ -540,7 +540,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0528 | WCCB | West Coast Community Bancorp | banks | 587 | 145 | yes | 22,648K |  |  |  | Duet | open |
 | G-0529 | OIO | OIO Group | business_services | 585 | 145 | no | 210K |  |  |  | Duet | open |
 | G-0530 | CRD-A | CRAWFORD & CO | insurance | 583 | 1,300 | yes | 751K |  |  |  | Duet | open |
-| G-0531 | ARRY | Array Technologies, Inc. | electrical_equipment | 582 | 1,122 | no | 32,240K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0531 | ARRY | Array Technologies, Inc. | electrical_equipment | 582 | 1,122 | no | 32,240K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0532 | VINP | Vinci Compass Investments Ltd. | asset_managers_brokers | 582 | 218 | yes | 1,010K |  |  |  | Duet | open |
 | G-0533 | BHB | BAR HARBOR BANKSHARES | banks | 579 | 197 | yes | 2,755K |  |  |  | Duet | open |
 | G-0534 | OFRM | Once Upon a Farm, PBC | food_household | 578 | 311 | no | 7,277K |  |  |  | Duet | done (HC small lane, Too hard) |

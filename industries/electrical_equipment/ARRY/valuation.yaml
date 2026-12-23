@@ -1,0 +1,17 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: ARRY
+name: Array Technologies, Inc.
+industry: electrical_equipment
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: solar tracker maker losing money (Webull EPS TTM -$1.14); stock $3.09-$12.23 in the last year; tariff and solar-credit policy risk.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit after a full year of profit.
+market:
+  price: 3.74
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 154.3

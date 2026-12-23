@@ -529,7 +529,7 @@ G-0527,TRXB,"TRex Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,588,$300M-
 G-0528,WCCB,West Coast Community Bancorp,banks,Banks,Nasdaq,587,$300M-$1B,145,yes,22648094,,,,False,Duet,open
 G-0529,OIO,OIO Group,business_services,Waste management,Nasdaq,585,$300M-$1B,145,no,210054,,,,True,Duet,open
 G-0530,CRD-A,CRAWFORD & CO,insurance,Insurance brokers,NYSE,583,$300M-$1B,"1,300",yes,750501,,,,False,Duet,open
-G-0531,ARRY,"Array Technologies, Inc.",electrical_equipment,Solar,Nasdaq,582,$300M-$1B,"1,122",no,32240333,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0531,ARRY,"Array Technologies, Inc.",electrical_equipment,Solar,Nasdaq,582,$300M-$1B,"1,122",no,32240333,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0532,VINP,Vinci Compass Investments Ltd.,asset_managers_brokers,Asset managers,Nasdaq,582,$300M-$1B,218,yes,1010300,,,,True,Duet,open
 G-0533,BHB,BAR HARBOR BANKSHARES,banks,Banks,NYSE,579,$300M-$1B,197,yes,2755007,,,,False,Duet,open
 G-0534,OFRM,"Once Upon a Farm, PBC",food_household,Packaged food,NYSE,578,$300M-$1B,311,no,7276605,,,,False,Duet,"done (HC small lane, Too hard)"

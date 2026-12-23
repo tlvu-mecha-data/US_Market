@@ -1949,3 +1949,4 @@ Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable.
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) NUAI: Too hard (~$1M revenue, losses)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) GMRS: Too hard (loss TTM, reimbursement risk)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) WHK: Too hard (loss TTM after PHX deal)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) ARRY: Too hard (losing money)
