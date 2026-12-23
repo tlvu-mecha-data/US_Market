@@ -4,7 +4,7 @@
 |---|---|
 | Industry | materials (molded composite truck parts) |
 | Exchange | NYSE American [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $14.72 |
 | Buy price (USD/share) | **$7.66** (20%-a-year price; close $19.62 on 2026-12-19) |

@@ -4,7 +4,7 @@
 |---|---|
 | Industry | utilities (water utility and land development (Denver)) |
 | Exchange | Nasdaq [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $4.80 |
 | Buy price (USD/share) | **$3.24** (20%-a-year price; close $8.85 on 2026-12-19) |

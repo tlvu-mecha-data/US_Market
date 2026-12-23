@@ -4,7 +4,7 @@
 |---|---|
 | Industry | business_services (engineering, IT and staffing services) |
 | Exchange | Nasdaq [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $33.55 |
 | Buy price (USD/share) | **$16.46** (20%-a-year price; close $31.49 on 2026-12-19) |

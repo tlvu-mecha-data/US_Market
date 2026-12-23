@@ -4,7 +4,7 @@
 |---|---|
 | Industry | business_services (leadership training subscriptions) |
 | Exchange | NYSE [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $12.87 |
 | Buy price (USD/share) | **$7.79** (20%-a-year price; close $11.72 on 2026-12-19) |

@@ -4,7 +4,7 @@
 |---|---|
 | Industry | building_construction (flexible gas tubing and metal hose) |
 | Exchange | Nasdaq [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $16.11 |
 | Buy price (USD/share) | **$11.27** (20%-a-year price; close $21.50 on 2026-12-19) |

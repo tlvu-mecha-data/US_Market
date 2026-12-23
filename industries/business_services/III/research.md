@@ -4,7 +4,7 @@
 |---|---|
 | Industry | business_services (technology sourcing advice and research) |
 | Exchange | Nasdaq [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $3.97 |
 | Buy price (USD/share) | **$2.07** (20%-a-year price; close $6.33 on 2026-12-19) |

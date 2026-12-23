@@ -4,7 +4,7 @@
 |---|---|
 | Industry | business_services (commercial laundry equipment distribution) |
 | Exchange | NYSE American [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $9.15 |
 | Buy price (USD/share) | **$4.00** (20%-a-year price; close $17.44 on 2026-12-19) |

@@ -4,7 +4,7 @@
 |---|---|
 | Industry | industrial_machinery (semiconductor test and industrial heating equipment) |
 | Exchange | NYSE American [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $8.21 |
 | Buy price (USD/share) | **$5.07** (20%-a-year price; close $11.37 on 2026-12-19) |

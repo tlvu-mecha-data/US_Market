@@ -4,7 +4,7 @@
 |---|---|
 | Industry | building_construction (pipeline and utility construction) |
 | Exchange | Nasdaq [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $5.84 |
 | Buy price (USD/share) | **$1.86** (20%-a-year price; close $9.02 on 2026-12-19) |

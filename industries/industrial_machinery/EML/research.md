@@ -4,7 +4,7 @@
 |---|---|
 | Industry | industrial_machinery (vehicle hardware, locks and packaging) |
 | Exchange | Nasdaq [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $17.49 |
 | Buy price (USD/share) | **$7.77** (20%-a-year price; close $34.02 on 2026-12-19) |

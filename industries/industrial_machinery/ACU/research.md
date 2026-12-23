@@ -4,7 +4,7 @@
 |---|---|
 | Industry | industrial_machinery (first-aid kits and cutting tools) |
 | Exchange | NYSE American [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $31.98 |
 | Buy price (USD/share) | **$15.91** (20%-a-year price; close $63.68 on 2026-12-19) |

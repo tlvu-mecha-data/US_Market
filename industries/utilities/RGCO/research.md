@@ -4,7 +4,7 @@
 |---|---|
 | Industry | utilities (regulated natural gas utility) |
 | Exchange | Nasdaq [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $14.02 |
 | Buy price (USD/share) | **$9.81** (20%-a-year price; close $23.09 on 2026-12-19) |

@@ -4,7 +4,7 @@
 |---|---|
 | Industry | energy (onshore oilfield services) |
 | Exchange | NYSE [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $9.75 |
 | Buy price (USD/share) | **$4.11** (20%-a-year price; close $11.11 on 2026-12-19) |
