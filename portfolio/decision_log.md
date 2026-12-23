@@ -132,3 +132,111 @@ Caution checks first (Murphy: small companies, high caution). 15 profitable cons
 Buy price A$6.79 vs ~A$5.80 (US$3.83 / 0.66, Dec 23); intrinsic ~A$11.31. A$252M cash (~A$5 a share) against a ~A$295M market value; SCENESSE earns ~A$28M a year before interest. Flags: fails the 20c test (cash piles up), repeated shareholder votes against executive pay, vitiligo Phase III failed Dec 16 2026. The gap to the buy price depends on management not wasting the cash.
 ## 2026-12-23 — OSCR, PACS — Too hard (Duet gap queue)
 - OSCR: profit swings with ACA rules, losses most years. PACS: FY2024 annual report about nine months late after a short-seller report on billing.
+
+## 2026-12-23 — SPCX — Too hard (Duet tech large, gap queue)
+- SPCX: Too hard (unpredictable cash flow). SpaceX (launches, Starlink internet, xAI after the 2026 merger): revenue up fast ($10.4B 2023 to $18.7B 2025, ~$32B last four quarters), but GAAP operating losses in 2023 and 2025 and about -$2.2B over the last four quarters, with recurring one-off charges.
+- Revisit: after two years of GAAP operating profit, so owner earnings can be estimated.
+
+## 2026-12-23 — ANT — Too hard (Duet tech large, gap queue)
+- ANT: Too hard (unpredictable cash flow). Anthropic (maker of Claude, the AI model writing this note, so read it with that in mind): revenue grew from $41M (2023) to $4.6B (2025) and ~$35B over the last four quarters, but operating losses widened (about -$8.1B in 2025, -$4.1B TTM) and net results swing on huge fair-value marks.
+- Revisit: after two years of GAAP operating profit; an independent reader should do this one.
+
+## 2026-12-23 — CBRS — Too hard (Duet tech large, gap queue)
+- CBRS: Too hard (unpredictable cash flow). Cerebras (AI chips and cloud): revenue $79M (2023) to ~$756M TTM, but operating losses every year (-$750M TTM after listing stock pay).
+- Revisit: after two years of operating profit.
+
+## 2026-12-23 — QNT — Too hard (Duet tech large, gap queue)
+- QNT: Too hard (technology disruption). Quantinuum (quantum computers, majority-owned by Honeywell): ~$29M revenue TTM against an operating loss of ~$830M (listing stock pay).
+- Revisit: when revenue covers operating costs.
+
+## 2026-12-23 — FIG — Too hard (Duet tech large, gap queue)
+- FIG: Too hard (unpredictable cash flow). Figma (design software): revenue $505M (2023) to ~$1.4B TTM, growing fast, but GAAP operating losses every year since 2023 (about -$570M TTM, mostly stock pay).
+- Revisit: after a year of GAAP operating profit after stock pay.
+
+## 2026-12-23 — VIA — Too hard (Duet tech large, gap queue)
+- VIA: Too hard (unpredictable cash flow). Via Transportation (software and operation of city shuttle and transit services): revenue $249M (2023) to ~$526M TTM, operating losses every year (~-$90M TTM).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — IQMX — Too hard (Duet tech large, gap queue)
+- IQMX: Too hard (technology disruption). IQM Quantum Computers (Finland): ~EUR 31M revenue in 2025 against an operating loss of EUR 58M, and about EUR -214M over the last three reported quarters.
+- Revisit: when revenue covers operating costs.
+
+## 2026-12-23 — MGRT — Too hard (Duet tech large, gap queue)
+- MGRT: Too hard (hard to understand). Mega Fortune (Hong Kong IT services): revenue only ~$11M in FY2025 (to Sep) and operating profit ~$2M, yet ~$2.3B market value (P/E several hundred).
+- Revisit: never at this price; only if the business grows into it.
+
+## 2026-12-23 — HAWK — Too hard (Duet tech large, gap queue)
+- HAWK: Too hard (unpredictable cash flow). HawkEye 360 (satellite radio-signal data for governments): revenue $68M (2024) to ~$159M in the first nine months of 2026, operating loss ~-$24M in those nine months.
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — AMBQ — Too hard (Duet tech large, gap queue)
+- AMBQ: Too hard (unpredictable cash flow). Ambiq Micro (low-power chips for wearables): revenue flat at $66-76M 2023-2025 (~$118M TTM, now growing) with operating losses every year (~-$42M TTM).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — SHAZ — Too hard (Duet tech large, gap queue)
+- SHAZ: Too hard (dilution). SharonAI (AI data-center computing): ~$13M revenue TTM against a -$74M operating loss and a -$526M net loss (a $400M non-operating charge).
+- Revisit: after a year of operating profit and no further share issues.
+
+## 2026-12-23 — TV — Too hard (Duet tech large, gap queue)
+- TV: Too hard (leverage). Grupo Televisa (Mexican cable, satellite TV and broadband after spinning off its content business): revenue falling (MXN 66.2B 2023 to 58.9B 2025), net losses every year 2023-2025 (MXN -8.4B, -8.3B, -9.2B), debt ~MXN 83B.
+- Revisit: after two years of net profit and falling debt.
+
+## 2026-12-23 — XNDU — Too hard (Duet tech large, gap queue)
+- XNDU: Too hard (technology disruption). Xanadu Quantum Technologies (photonic quantum computers, Canada): ~$5M revenue in 2025 and ~-$108M operating loss TTM.
+- Revisit: when revenue covers operating costs.
+
+## 2026-12-23 — AIP — Too hard (Duet tech large, gap queue)
+- AIP: Too hard (unpredictable cash flow). Arteris (chip design interconnect software): revenue $54M (2023) to ~$93M TTM but operating losses every year (~-$43M TTM).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — ATER — Too hard (Duet tech large, gap queue)
+- ATER: Too hard (hard to understand). Aterian (consumer products sold on Amazon): revenue fell from $143M (2023) to almost nothing in 2026 quarters (~$31K in Q3 2026).
+- Revisit: not at this price; the old business is gone.
+
+## 2026-12-23 — TLS — Too hard (Duet tech large, gap queue)
+- TLS: Too hard (unpredictable cash flow). Telos (security software and services for US government): revenue $145M, $108M, $165M (2023-2025), operating losses every year (~-$13M TTM, improving).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — QMCO — Too hard (Duet tech large, gap queue)
+- QMCO: Too hard (dilution). Quantum Corp (data storage hardware): revenue falling (~$312M FY2024 to ~$280M FY2026), operating losses every year, negative equity (~-$72M), large non-operating charges, share count up ~3x in a year.
+- Revisit: after balance sheet repair and a year of operating profit.
+
+## 2026-12-23 — BLZE — Too hard (Duet tech large, gap queue)
+- BLZE: Too hard (unpredictable cash flow). Backblaze (cloud storage): revenue $102M (2023) to ~$166M TTM, operating losses every year (~-$16M TTM, improving).
+- Revisit: after a year of operating profit after stock pay.
+
+## 2026-12-23 — MFI — Too hard (Duet tech large, gap queue)
+- MFI: Too hard (dilution). mF International (Hong Kong financial-trading software): revenue ~HKD 34M (2025), operating losses 2024-2025 (HKD -49M in 2025).
+- Revisit: after a year of operating profit.
+
+## 2026-12-23 — CRNC — Too hard (Duet tech large, gap queue)
+- CRNC: Too hard (unpredictable cash flow). Cerence (voice assistants for cars): revenue $332M, $252M, $312M (FY2024-26, to Sep), a $626M impairment in FY2024, operating profit only ~$21M in FY2026 and net about zero.
+- Revisit: after two years of steady operating profit.
+
+## 2026-12-23 — LAW — Too hard (Duet tech large, gap queue)
+- LAW: Too hard (unpredictable cash flow). CS Disco (legal e-discovery software): revenue $138M (2023) to ~$172M TTM, operating losses every year (~-$34M TTM).
+- Revisit: after a year of operating profit after stock pay.
+
+## 2026-12-23 — BRUN — Too hard (Duet tech large, gap queue)
+- BRUN: Too hard (hard to understand). Boost Run (AI computing services): Webull shows no revenue and a shell company balance sheet (latest quarter March 2026, assets zero).
+- Revisit: after a full year of audited results as an operating company.
+
+## 2026-12-23 — ASUR — Too hard (Duet tech large, gap queue)
+- ASUR: Too hard (unpredictable cash flow). Asure Software (payroll and HR software for small businesses): revenue $119M (2023) to ~$159M TTM, operating profit about zero (~$2M TTM) and net losses every year.
+- Revisit: after a year of meaningful operating profit.
+
+## 2026-12-23 — QNC — Too hard (Duet tech large, gap queue)
+- QNC: Too hard (technology disruption). Quantum eMotion (Canada, quantum random-number security): essentially no revenue, operating loss ~CAD -14M TTM.
+- Revisit: when it has meaningful revenue.
+
+## 2026-12-23 — TJGC — Too hard (Duet tech large, gap queue)
+- TJGC: Too hard (hard to understand). TJGC Group (Hong Kong media and marketing): revenue falling (HKD 41M FY2024 to 29M FY2026), operating losses in FY2025-26.
+- Revisit: not at this price.
+
+## 2026-12-23 — RPAY — Too hard (Duet tech large, gap queue)
+- RPAY: Too hard (leverage). Repay Holdings (payment processing for loans and bills): revenue flat ~$300-310M 2023-2025, impairments of $91M (2023) and $241M (2025), operating loss ~-$148M TTM.
+- Revisit: after impairments stop and debt falls.
+
+## 2026-12-23 — SMRT — Too hard (Duet tech large, gap queue)
+- SMRT: Too hard (unpredictable cash flow). SmartRent (smart-home systems for apartment owners): revenue falling ($237M 2023 to ~$157M TTM), operating losses every year (~-$20M TTM).
+- Revisit: after a year of operating profit.
