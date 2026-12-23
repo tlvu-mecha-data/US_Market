@@ -340,7 +340,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0328 | SLN | Silence Therapeutics plc | pharma_biotech | 1,238 | 0 | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0329 | ~~TWFG~~ | TWFG, Inc. | insurance | 1,234 | 1,301 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0330 | NVAX | NOVAVAX INC | pharma_biotech | 1,232 | 412 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0331 | CCEC | Capital Clean Energy Carriers Corp. | transportation | 1,230 | 428 | yes |  |  |  |  | Duet | open |
+| G-0331 | CCEC | Capital Clean Energy Carriers Corp. | transportation | 1,230 | 428 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0332 | ~~AMAL~~ | Amalgamated Financial Corp. | banks | 1,229 | 378 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0333 | ATEC | Alphatec Holdings, Inc. | medical_devices | 1,229 | 839 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0334 | ~~PGY~~ | Pagaya Technologies Ltd. | banks | 1,225 | 1,432 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
@@ -349,7 +349,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0337 | CBLL | Ceribell, Inc. | medical_devices | 1,210 | 109 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0338 | QNST | QUINSTREET, INC | business_services | 1,209 | 1,426 | yes |  |  |  |  | Duet | done (HC small lane, Watch $5.10) |
 | G-0339 | MLTX | MoonLake Immunotherapeutics | pharma_biotech | 1,203 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0340 | DMC | DEL MONTE CORP | materials | 1,201 | 4,378 | yes |  |  |  |  | Duet | open |
+| G-0340 | DMC | DEL MONTE CORP | materials | 1,201 | 4,378 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0341 | AMBQ | Ambiq Micro, Inc. | semiconductors | 1,195 | 120 | no |  |  |  |  | Duet tech large | done: Too hard |
 | G-0342 | TNDM | TANDEM DIABETES CARE INC | medical_devices | 1,192 | 1,076 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0343 | FRNM | Freenome, Inc. | healthcare_services | 1,160 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
@@ -441,15 +441,15 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0429 | ARDX | ARDELYX, INC. | pharma_biotech | 808 | 469 | no | 16,307K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0430 | LXRX | LEXICON PHARMACEUTICALS, INC. | pharma_biotech | 808 | 39 | no | 4,740K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0431 | TRON | Tron Inc. | banks | 807 | 5 | no | 2,085K |  |  |  | Duet (mid/small financials lane) | claimed |
-| G-0432 | NUAI | New ERA Energy & Digital, Inc. | energy | 806 | 1 | no | 52,967K |  |  |  | Duet | open |
+| G-0432 | NUAI | New ERA Energy & Digital, Inc. | energy | 806 | 1 | no | 52,967K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0433 | ATTO | Attovia Therapeutics, Inc. | pharma_biotech | 802 | 0 | no | 7,368K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0434 | VMET | Versamet Royalties Corp | real_estate | 801 | 87 | yes | 1,993K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0435 | KBDC | Kayne Anderson BDC, Inc. | asset_managers_brokers | 801 | 233 | yes | 6,458K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0436 | AGBK | AGI Inc | banks | 800 |  | yes | 845K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0437 | BTDR | Bitdeer Technologies Group | banks | 798 | 963 | no | 50,272K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0438 | PHAR | Pharming Group N.V. | pharma_biotech | 791 | 386 | yes | 501K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0439 | GMRS | GMR Solutions Inc. | transportation | 787 | 5,967 | no | 10,308K |  |  |  | Duet | open |
-| G-0440 | WHK | WhiteHawk Minerals Corp. | energy | 783 | 71 | no | 4,588K |  |  |  | Duet | open |
+| G-0439 | GMRS | GMR Solutions Inc. | transportation | 787 | 5,967 | no | 10,308K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0440 | WHK | WhiteHawk Minerals Corp. | energy | 783 | 71 | no | 4,588K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0441 | SANA | Sana Biotechnology, Inc. | pharma_biotech | 782 |  | no | 9,351K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0442 | GLUE | Monte Rosa Therapeutics, Inc. | pharma_biotech | 781 | 70 | no | 16,258K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0443 | RSVR | Reservoir Media, Inc. | restaurants_leisure | 771 | 184 | yes | 1,555K |  |  |  | Duet | claimed (consumer mid/small lane) |
@@ -540,7 +540,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0528 | WCCB | West Coast Community Bancorp | banks | 587 | 145 | yes | 22,648K |  |  |  | Duet | open |
 | G-0529 | OIO | OIO Group | business_services | 585 | 145 | no | 210K |  |  |  | Duet | open |
 | G-0530 | CRD-A | CRAWFORD & CO | insurance | 583 | 1,300 | yes | 751K |  |  |  | Duet | open |
-| G-0531 | ARRY | Array Technologies, Inc. | electrical_equipment | 582 | 1,122 | no | 32,240K |  |  |  | Duet | open |
+| G-0531 | ARRY | Array Technologies, Inc. | electrical_equipment | 582 | 1,122 | no | 32,240K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0532 | VINP | Vinci Compass Investments Ltd. | asset_managers_brokers | 582 | 218 | yes | 1,010K |  |  |  | Duet | open |
 | G-0533 | BHB | BAR HARBOR BANKSHARES | banks | 579 | 197 | yes | 2,755K |  |  |  | Duet | open |
 | G-0534 | OFRM | Once Upon a Farm, PBC | food_household | 578 | 311 | no | 7,277K |  |  |  | Duet | done (HC small lane, Too hard) |
@@ -577,10 +577,10 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0565 | BWB | Bridgewater Bancshares Inc | banks | 523 | 169 | yes | 4,093K |  |  |  | Duet | open |
 | G-0566 | MDXG | MIMEDX GROUP, INC. | medical_devices | 520 | 304 | no | 4,605K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0567 | FDMT | 4D Molecular Therapeutics, Inc. | pharma_biotech | 520 | 96 | no | 13,989K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0568 | XIFR | XPLR Infrastructure, LP | utilities | 518 | 1,219 | yes | 11,549K |  |  |  | Duet | open |
+| G-0568 | XIFR | XPLR Infrastructure, LP | utilities | 518 | 1,219 | yes | 11,549K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0569 | WVE | Wave Life Sciences, Inc. | pharma_biotech | 516 | 71 | no | 10,887K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0570 | KMDA | KAMADA LTD | pharma_biotech | 516 | 192 | yes | 823K |  |  |  | Duet | done (HC small lane, Watch $4.90) |
-| G-0571 | PHOE | Phoenix Asia Holdings Ltd | building_construction | 514 | 7 | no | 58K |  |  |  | Duet | open |
+| G-0571 | PHOE | Phoenix Asia Holdings Ltd | building_construction | 514 | 7 | no | 58K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0572 | AQST | Aquestive Therapeutics, Inc. | pharma_biotech | 513 | 49 | no | 9,930K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0573 | EOLS | Evolus, Inc. | pharma_biotech | 513 | 326 | no | 3,485K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0574 | SUPV | Grupo Supervielle S.A. | banks | 509 | 1,068 | no | 4,209K |  |  |  | Duet | open |
@@ -593,7 +593,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0581 | SI | SHOULDER INNOVATIONS, INC. | medical_devices | 497 | 64 | no | 5,324K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0582 | CERS | CERUS CORP | medical_devices | 495 | 252 | no | 4,137K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0583 | SFST | SOUTHERN FIRST BANCSHARES INC | banks | 493 | 139 | yes | 4,923K |  |  |  | Duet | open |
-| G-0584 | FCEL | FUELCELL ENERGY INC | electrical_equipment | 491 | 152 | no | 60,173K |  |  |  | Duet | open |
+| G-0584 | FCEL | FUELCELL ENERGY INC | electrical_equipment | 491 | 152 | no | 60,173K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0585 | CRMD | CorMedix Inc. | pharma_biotech | 490 | 413 | yes | 8,362K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0586 | FOSL | Fossil Group, Inc. | industrial_machinery | 489 | 994 | no | 11,946K |  |  |  | Duet | open |
 | G-0587 | ANGO | ANGIODYNAMICS INC | medical_devices | 487 | 323 | no | 4,408K |  |  |  | Duet | done (HC small lane, Too hard) |
@@ -619,7 +619,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0607 | CBAN | COLONY BANKCORP INC | banks | 461 | 208 | yes | 6,243K |  |  |  | Duet | open |
 | G-0608 | COFS | CHOICEONE FINANCIAL SERVICES INC | banks | 460 | 172 | yes | 2,544K |  |  |  | Duet | open |
 | G-0609 | NRIM | NORTHRIM BANCORP INC | banks | 459 | 215 | yes | 4,074K |  |  |  | Duet | open |
-| G-0610 | MAGN | Magnera Corp | materials | 457 | 3,296 | no | 4,920K |  |  |  | Duet | open |
+| G-0610 | MAGN | Magnera Corp | materials | 457 | 3,296 | no | 4,920K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0611 | BSRR | SIERRA BANCORP | banks | 454 | 157 | yes | 2,532K |  |  |  | Duet | open |
 | G-0612 | RZLT | Rezolute, Inc. | pharma_biotech | 448 |  | no | 8,252K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0613 | OBT | Orange County Bancorp, Inc. /DE/ | banks | 448 | 128 | yes | 1,799K |  |  |  | Duet | open |
@@ -627,7 +627,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0615 | PBAM | Private Bancorp of America, Inc. | banks | 444 | 105 | yes | 7,808K |  |  |  | Duet | open |
 | G-0616 | CTMX | CytomX Therapeutics, Inc. | pharma_biotech | 444 | 14 | no | 6,739K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0617 | PEPG | PepGen Inc. | pharma_biotech | 439 |  | no | 9,710K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0618 | ASPI | ASP Isotopes Inc. | materials | 439 | 31 | no | 15,774K |  |  |  | Duet | open |
+| G-0618 | ASPI | ASP Isotopes Inc. | materials | 439 | 31 | no | 15,774K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0619 | RGNX | REGENXBIO Inc. | pharma_biotech | 438 | 154 | no | 8,247K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0620 | HBCP | HOME BANCORP, INC. | banks | 437 | 154 | yes | 4,393K |  |  |  | Duet | open |
 | G-0621 | MASS | 908 Devices Inc. | industrial_machinery | 437 | 66 | no | 3,463K |  |  |  | Duet | open |
@@ -665,10 +665,10 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0653 | WYFI | WhiteFiber, Inc. | banks | 391 | 98 | no | 15,589K |  |  |  | Duet | open |
 | G-0654 | SLTE | Fulcrum Therapeutics, Inc. | pharma_biotech | 389 | 76 | no | 1,266K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0655 | CCCC | C4 Therapeutics, Inc. | pharma_biotech | 389 | 32 | no | 11,034K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0656 | NNE | Nano Nuclear Energy Inc. | utilities | 387 | 1 | no | 20,555K |  |  |  | Duet | open |
+| G-0656 | NNE | Nano Nuclear Energy Inc. | utilities | 387 | 1 | no | 20,555K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0657 | PRTA | PROTHENA CORP PUBLIC LTD CO | pharma_biotech | 385 | 53 | no | 3,213K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0658 | MPLT | MapLight Therapeutics, Inc. | pharma_biotech | 385 |  | no | 2,712K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0659 | BLDP | Ballard Power Systems Inc. | electrical_equipment | 382 | 96 | no | 3,375K |  |  |  | Duet | open |
+| G-0659 | BLDP | Ballard Power Systems Inc. | electrical_equipment | 382 | 96 | no | 3,375K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0660 | VALU | VALUE LINE INC | asset_managers_brokers | 381 | 32 | yes | 154K |  |  |  | Duet | open |
 | G-0661 | AVBC | Avidia Bancorp, Inc. | banks | 381 | 117 | yes | 3,066K |  |  |  | Duet | open |
 | G-0662 | NGNE | Neurogene Inc. | pharma_biotech | 381 | 1 | no | 8,466K |  |  |  | Duet | done (HC small lane, Too hard) |
@@ -730,7 +730,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0718 | MTC | MMTEC, INC. | asset_managers_brokers | 315 | 1 | no | 105K | yes |  |  | Duet tech large | done: Too hard |
 | G-0719 | QTTB | Q32 Bio Inc. | pharma_biotech | 312 | 54 | yes | 5,384K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0720 | RPAY | Repay Holdings Corp | payments | 312 | 421 | no | 2,422K |  |  |  | Duet tech large | done: Too hard |
-| G-0721 | ALOY | REALLOYS INC. | materials | 312 | 3 | no | 6,645K |  |  |  | Duet | open |
+| G-0721 | ALOY | REALLOYS INC. | materials | 312 | 3 | no | 6,645K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0722 | HCKT | HACKETT GROUP, INC. | business_services | 312 | 284 | yes | 2,973K |  |  |  | Duet | open |
 | G-0723 | SUJA | SUJA LIFE, INC. | beverages | 311 | 357 | no | 1,218K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0724 | USCB | USCB FINANCIAL HOLDINGS, INC. | banks | 310 | 99 | yes | 2,170K |  |  |  | Duet | open |
@@ -741,7 +741,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0729 | JLHL | Julong Holding Ltd | business_services | 308 | 21 | yes | 10,248K |  |  |  | Duet | open |
 | G-0730 | VCRE | Vicore Pharma Holding AB | pharma_biotech | 307 | 0 | no | 46K | yes |  | thin trading ~$46K/day | Duet | done (HC small lane, Too hard) |
 | G-0731 | PLX | Protalix BioTherapeutics, Inc. | pharma_biotech | 306 | 87 | yes | 4,363K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0732 | FRD | FRIEDMAN INDUSTRIES INC | materials | 306 | 886 | yes | 1,579K |  |  |  | Duet | open |
+| G-0732 | FRD | FRIEDMAN INDUSTRIES INC | materials | 306 | 886 | yes | 1,579K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0733 | BRBS | BLUE RIDGE BANKSHARES, INC. | banks | 305 | 79 | no | 965K |  |  |  | Duet | open |
 | G-0734 | AVIR | Atea Pharmaceuticals, Inc. | pharma_biotech | 305 | 217 | no | 1,441K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0735 | SMRT | SmartRent, Inc. | it_services | 305 | 157 | no | 2,593K |  |  |  | Duet tech large | done: Too hard |
