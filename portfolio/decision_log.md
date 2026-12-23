@@ -3100,3 +3100,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — DLPN — Too hard (Duet tech large, gap queue micro-cap)
 - DLPN: Too hard (unpredictable cash flow). revenue about $59M on the gap list; gap list screen: losing money; thin trading ~$20K/day; losses (EPS TTM -0.2417); Webull market value about $11M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — MMA — Too hard (Duet tech large, gap queue micro-cap)
+- MMA: Too hard (unpredictable cash flow). revenue about $1M on the gap list; gap list screen: losing money; thin trading ~$45K/day; losses (EPS TTM -0.6063); negative equity; Webull market value about $10M.
+- Revisit: after two years of operating profit with a stable share count.
