@@ -577,7 +577,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0565 | BWB | Bridgewater Bancshares Inc | banks | 523 | 169 | yes | 4,093K |  |  |  | Duet | open |
 | G-0566 | MDXG | MIMEDX GROUP, INC. | medical_devices | 520 | 304 | no | 4,605K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0567 | FDMT | 4D Molecular Therapeutics, Inc. | pharma_biotech | 520 | 96 | no | 13,989K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0568 | XIFR | XPLR Infrastructure, LP | utilities | 518 | 1,219 | yes | 11,549K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0568 | XIFR | XPLR Infrastructure, LP | utilities | 518 | 1,219 | yes | 11,549K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0569 | WVE | Wave Life Sciences, Inc. | pharma_biotech | 516 | 71 | no | 10,887K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0570 | KMDA | KAMADA LTD | pharma_biotech | 516 | 192 | yes | 823K |  |  |  | Duet | done (HC small lane, Watch $4.90) |
 | G-0571 | PHOE | Phoenix Asia Holdings Ltd | building_construction | 514 | 7 | no | 58K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
