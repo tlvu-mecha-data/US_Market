@@ -692,7 +692,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0680 | VMD | VIEMED HEALTHCARE, INC. | healthcare_services | 352 | 309 | yes | 1,857K |  |  |  | Duet | done (HC small lane, Watch $3.72) |
 | G-0681 | CVEO | Civeo Corp | restaurants_leisure | 352 | 707 | no | 2,652K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0682 | PPHC | Public Policy Holding Company, Inc. | business_services | 349 | 158 | no | 1,618K |  |  |  | Duet | open |
-| G-0683 | NACB | National Capital Bancorp, Inc. | banks | 349 |  |  | 388K | yes |  |  | Duet tech large | claimed |
+| G-0683 | NACB | National Capital Bancorp, Inc. | banks | 349 |  |  | 388K | yes |  |  | Duet tech large | done: Too hard |
 | G-0684 | PCB | PCB BANCORP | banks | 348 | 122 | yes | 1,491K |  |  |  | Duet | open |
 | G-0685 | AVBH | Avidbank Holdings, Inc. | banks | 347 | 115 | yes | 2,230K |  |  |  | Duet | open |
 | G-0686 | BRUN | Boost Run Inc. | it_services | 347 |  | no | 15,603K | yes |  |  | Duet tech large | done: Too hard |

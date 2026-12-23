@@ -1931,3 +1931,7 @@ Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable.
 - CDLR: Too hard (unpredictable cash flow). Cadeler (offshore wind turbine and foundation installation ships, redomiciled to Cadeler plc Nov 2026): 9M 2026 revenue EUR 663M (+94%), EBITDA EUR 321M, profit EUR 143M.
 - Revisit: after the newbuild program ends and a full year of free cash flow, with the 20-F net debt and share count.
 
+## 2026-12-23 — NACB — Too hard (Duet tech large, gap queue)
+- NACB: Too hard (hard to understand). National Capital Bancorp (Washington DC community bank): before its merger, total assets $743M, loans $504M, deposits $656M, equity $70M, ROE 7.8% for 6M 2026 (12% a year earlier), nonperforming loans 2.32% of loans and $3.6M of charge-offs in 2026 [Fact: Q2 2026 release via finanznachrichten.de]. Merged with ODNB Financial in Dec 2026 and now trades on Nasdaq at ~$19.80 with ~17.4M shares (Webull).
+- Revisit: after the first combined quarterly results (about Jan 2027): then value on P/B and sustainable ROE.
+
