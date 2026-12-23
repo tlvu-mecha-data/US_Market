@@ -1400,7 +1400,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M141 | ~~EGHT~~ | it_services | see industry | Duet | done | Second look 2026-12-22: Watch, buy $0.40 vs $1.92 (~-8%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
 | M142 | ~~RBBN~~ | it_services | see industry | Duet | done | Too hard: one-off profit Second look 2026-12-22: Ribbon Communications: GAAP operating loss TTM ($9.3M, -$31.7M, -$12.2M, $5.6M; ~-$29M), and interest of ~$11M a quarter. Last year's profit was a tax benefit. No owner earnings to value. Stays Too hard. | 2026-12-22 |
 | M-note3 | — | — | — | Duet | note | Added 2026-12-22 18:10 UTC (coordinator relay: any profitable US-listed tech/comm over ~$0.2B not in the queue, biggest first; then foreign listings under ~$15B). Left to other lanes by sector: HNGE (health care), SHLS, ACCO, QUAD, FA (industrials). | 2026-12-22 |
-| M143 | ~~YMM~~ | software | see industry | Duet | done | Watch (close to buy), buy $8.51 vs $9.20 (~16%/yr) | 2026-12-22 |
+| M143 | ~~YMM~~ | software | see industry | Duet | done | Watch (close to buy), buy $8.51 vs $9.20 (~16%/yr) Quarterly-report check 2026-12-23: long-term investments trimmed to the Q3 release figure; buy $8.51 → $8.41. | 2026-12-22 |
 | M144 | ~~CAE~~ | tech_hardware | see industry | Duet | done | Watch, buy $5.77 vs $29.69 (~-5.8%/yr) | 2026-12-22 |
 | M145 | ~~DSGX~~ | software | see industry | Duet | done | Watch, buy $44.21 vs $88.86 (~3.5%/yr) | 2026-12-22 |
 | M146 | ~~BZ~~ | internet_platforms | see industry | Duet | done | Watch, buy $12.22 vs $15.38 (~14.8%/yr) Annual-report check 12-22: buy $12.22 held. | 2026-12-22 |

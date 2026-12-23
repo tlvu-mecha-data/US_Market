@@ -6,8 +6,8 @@
 | Exchange | NYSE (ADS) [Reference] |
 | Updated | 2026-12-22 |
 | Status | **Watch (close to buy)** |
-| Intrinsic value (USD/share) | $14.18 |
-| Buy price (USD/share) | **$8.51** (price $9.20 on 2026-12-22) |
+| Intrinsic value (USD/share) | $14.06 |
+| Buy price (USD/share) | **$8.41** (price $9.20 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~13% on ~CNY 41B equity, much of it cash [Inference from Webull] |
 | $ earned per $1 retained | Passes since 2022: net income rose from CNY 0.4B (2022) to CNY 4.4B (2025) with no debt |
@@ -20,7 +20,7 @@
 - **How it makes money:** matches shippers with truck drivers on its apps and earns membership fees, transaction commissions and freight brokerage income [Reference].
 - **Why good:** by far the largest freight-matching platform in China; ~39% GAAP operating margin; ~$5B of cash and investments with no debt; pays a dividend [Fact; Reference].
 - **What could go wrong:** Chinese company owned through an offshore (VIE) structure, so US shareholders don't directly own the Chinese businesses; regulators reviewed it in 2021; China's economy and trucking rates [Reference; Inference].
-- **Valuation:** owner earnings ~$578M. EV ~$4.6B (after ~$4.9B of net cash and investments) is ~8x. At 8% growth and a 10x exit, fair value is ~$14.18 per ADS and the buy price is **$8.51**, about 8% below the $9.20 price. About 16% a year at today's price. **Watch, close to buy.**
+- **Valuation:** owner earnings ~$578M. EV ~$4.6B (after ~$4.9B of net cash and investments) is ~8x. At 8% growth and a 10x exit, fair value is ~$14.06 per ADS and the buy price is **$8.41**, about 8% below the $9.20 price. About 16% a year at today's price. **Watch, close to buy.**
 
 ## 1. Numbers ($M)
 
@@ -52,3 +52,9 @@ See valuation.md. EV ~$4.6B (market value ~$9.54B − ~$3.7B excess cash − ~$0
 **Watch (close to buy).** A dominant, very profitable network with a lot of cash, priced cheaply because it is Chinese. Main risk: Chinese rules or the offshore ownership structure; a slowing Chinese economy.
 
 Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-23; next in line for this lane)
+
+## Quarterly-report check (2026-12-23)
+
+Checked against the Q3 2026 results release (Nov 19, 2026). Q3 revenue RMB3,585.7M, income from operations RMB1,609.8M (run-rate ~RMB6.4B a year, above the RMB5.13B TTM used), net income RMB1,372.5M, stock pay only RMB49.9M. Cash RMB8,395M plus short-term investments RMB20,227M (matches the model's RMB28.6B); long-term investments RMB6,664M (mostly time deposits), below Webull's RMB7,793M, so non-operating assets are cut from $878M to $750M. No borrowings shown. Diluted ADS 1,042M (matches). Q4 2026 dividend $0.084 per ADS (~$87.5M); Q4 revenue guidance RMB3.19-3.29B, flat to +3%.
+
+Buy price $8.51 → **$8.41** (value $14.18 → $14.06). Still Watch, ~9% below the price.

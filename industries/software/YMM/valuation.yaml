@@ -30,7 +30,7 @@ balance_sheet:
   short_term_investments: 0
   operating_cash_needed: 300
   minority_interest: 198   # CNY 1,408M / 7.1
-  non_operating_assets: 878  # CNY 7,793M long-term investments / 7.1 x 80%
+  non_operating_assets: 750  # CNY 6,664M long-term investments (Q3 2026 release: time deposits CNY 6,643M) / 7.1 x 80%; corrected 2026-12-23 from Webull CNY 7,793M
 
 history:
   - {year: 2021, revenue: 656, net_income: -515, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}

@@ -11922,3 +11922,7 @@ Meritage Homes. Interest earned on $677M cash was in the net-margin owner earnin
 ## 2026-12-22 — G — Watch at $30.95 vs $43.07 (~12%/yr)
 - Biggest risk: AI automating back-office work
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-23 — YMM (Full Truck Alliance) — quarterly-report check, buy $8.41 (Duet)
+
+- Q3 2026 release matches cash (RMB28.6B), shares (1,042M ADS) and no debt; long-term investments RMB6.66B, below Webull, so non-operating assets cut to $750M. Q3 operating profit RMB1.61B, above the TTM base used. Buy price $8.51 to $8.41; still Watch.
