@@ -2309,7 +2309,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2297 | PPBT | PURPLE BIOTECH LTD. | pharma_biotech | 3 | 2 | no | 1,538K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2298 | GAUZ | Gauzy Ltd. | tech_hardware | 3 | 155 | no | 38K |  |  | losing money; thin trading ~$38K/day | Duet | done: Too hard (loss-making, price collapse) |
 | G-2299 | BLRX | BioLineRx Ltd. | pharma_biotech | 3 | 1 | no | 24K |  |  | losing money; thin trading ~$24K/day | Duet | done (HC small lane, Too hard) |
-| G-2300 | DSS | DSS, INC. | materials | 3 | 16 | no | 14K |  |  | losing money; thin trading ~$14K/day | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2300 | DSS | DSS, INC. | materials | 3 | 16 | no | 14K |  |  | losing money; thin trading ~$14K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-2301 | TOVX | Theriva Biologics, Inc. | pharma_biotech | 3 | 0 | no | 54K | yes |  |  | Duet tech large | done: Too hard |
 | G-2302 | IVDA | Iveda Solutions, Inc. | software | 3 | 5 | no | 49K |  |  | losing money; thin trading ~$49K/day | Duet | done: Too hard (loss-making, under $1) |
 | G-2303 | EHGO | Eshallgo International Inc | business_services | 2 | 28 | no | 6,642K |  |  | losing money | Duet tech large | done: Too hard |
