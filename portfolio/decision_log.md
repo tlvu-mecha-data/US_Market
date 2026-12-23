@@ -3404,3 +3404,6 @@ Fast-growing Florida bank funded by repeated share sales (share count up about 5
 
 ## 2026-12-23 — BETR (Better Home & Finance): Too hard (Duet, gap queue financial micro-caps)
 Online mortgage lender losing money (last 12 months about -$10 a share). Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — HRZN (Horizon Technology Finance): Too hard (Duet, gap queue financial micro-caps)
+Venture-debt lender losing money on loan write-downs; price $3.14 vs book $5.56; 23% dividend yield points to a cut. Source: Webull snapshot and statements, Dec 23.

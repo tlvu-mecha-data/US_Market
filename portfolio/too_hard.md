@@ -3224,3 +3224,4 @@ by the screening code; move one here when a person has looked at it.
 | DGXX | banks | 2026-12-23 | unpredictable cash flow | Digi Power X: Crypto-mining and power company losing money. (Webull, Duet) | n/a |
 | OPHC | banks | 2026-12-23 | unpredictable cash flow | OptimumBank Holdings: Fast-growing Florida bank funded by repeated share sales (share count up about 58% a year); loss in 2020, strong profits only since 2024; only ~13M of 27M shares trade. (Webull, Duet) | n/a |
 | BETR | banks | 2026-12-23 | unpredictable cash flow | Better Home & Finance: Online mortgage lender losing money (last 12 months about -$10 a share). (Webull, Duet) | n/a |
+| HRZN | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Horizon Technology Finance: Venture-debt lender losing money on loan write-downs; price $3.14 vs book $5.56; 23% dividend yield points to a cut. (Webull, Duet) | n/a |
