@@ -1231,7 +1231,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1219 | BYFC | BROADWAY FINANCIAL CORP \DE\ | banks | 93 | 40 | yes | 47K |  | pass | insiders 7%; thin trading ~$47K/day | Duet | done: Too hard, uneven profit (Duet HC large lane) |
 | G-1220 | PLG | PLATINUM GROUP METALS LTD | materials | 93 |  | no | 561K | yes |  |  | Duet tech large | done: Too hard |
 | G-1221 | GNLX | GENELUX Corp | pharma_biotech | 92 | 0 | no | 937K | yes |  |  | Duet tech large | done: Too hard |
-| G-1222 | DEFT | Defi Technologies, Inc. | banks | 92 | 56 | yes | 649K |  | fail | dilution 28%/yr; insiders 21%; data gaps: income stmt has duplicate FY2024 (USD and CAD) | Duet | claimed (HC large lane) |
+| G-1222 | DEFT | Defi Technologies, Inc. | banks | 92 | 56 | yes | 649K |  | fail | dilution 28%/yr; insiders 21%; data gaps: income stmt has duplicate FY2024 (USD and CAD) | Duet | done: Too hard, dilution (Duet HC large lane) |
 | G-1223 | ALMU | Aeluma, Inc. | semiconductors | 92 | 4 | no | 2,683K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1224 | RILY | BRC Group Holdings, Inc. | asset_managers_brokers | 92 | 957 | yes | 1,902K |  | pass | insiders 34% | Duet | claimed |
 | G-1225 | VTVT | vTv Therapeutics Inc. | pharma_biotech | 91 | 37 | no | 687K |  |  | losing money | Duet | done (HC small lane, Too hard) |
