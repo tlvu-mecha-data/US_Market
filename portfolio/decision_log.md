@@ -2980,3 +2980,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — ACCL — Too hard (Duet tech large, gap queue micro-cap)
 - ACCL: Too hard (unpredictable cash flow). revenue about $5M on the gap list; gap list screen: insiders 5%; data gaps: no balance sheet (empty twice); thin trading ~$7K/day; a reported profit (EPS TTM 0.0212); P/E about 80 and trading only about $7K a day; Webull market value about $24M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — YQ — Too hard (Duet tech large, gap queue micro-cap)
+- YQ: Too hard (unpredictable cash flow). revenue about $51M on the gap list; gap list screen: losing money; thin trading ~$20K/day; losses (EPS TTM -0.9075); Webull market value about $24M.
+- Revisit: after two years of operating profit with a stable share count.
