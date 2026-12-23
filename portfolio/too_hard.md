@@ -2956,3 +2956,4 @@ by the screening code; move one here when a person has looked at it.
 | RPT | real_estate | 2026-12-23 | unpredictable cash flow | Rithm Property Trust: Mortgage REIT (former Great Ajax) rebuilding under Rithm; losses in 2024-25, share count up about 26% a year; price $10.51 vs book $36.24. (Webull, Duet) | n/a |
 | EXOD | banks | 2026-12-23 | unpredictable cash flow | Exodus Movement: Crypto wallet company losing money (last 12 months about -$3.78 a share); results tied to crypto prices. (Webull, Duet) | n/a |
 | JYNT | real_estate | 2026-12-23 | unpredictable cash flow | The Joint Corp: Chiropractic clinic franchisor selling its company-owned clinics; losses in 2023-24 and small profit since (EPS about $0.20); P/E about 31. (Webull, Duet) | n/a |
+| MGLD | banks | 2026-12-23 | unpredictable cash flow | Marygold Companies: Small holding company (fund manager, fintech app) losing money; only ~10M of 43M shares trade. (Webull, Duet) | n/a |

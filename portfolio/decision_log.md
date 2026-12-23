@@ -2805,3 +2805,6 @@ Crypto wallet company losing money (last 12 months about -$3.78 a share); result
 
 ## 2026-12-23 — JYNT (The Joint Corp): Too hard (Duet, gap queue financial micro-caps)
 Chiropractic clinic franchisor selling its company-owned clinics; losses in 2023-24 and small profit since (EPS about $0.20); P/E about 31. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — MGLD (Marygold Companies): Too hard (Duet, gap queue financial micro-caps)
+Small holding company (fund manager, fintech app) losing money; only ~10M of 43M shares trade. Source: Webull snapshot and statements, Dec 23.
