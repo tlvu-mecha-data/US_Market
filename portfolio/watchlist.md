@@ -499,6 +499,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PGC](../industries/banks/PGC/research.md) | banks | neutral | $36.73 | 2026-12-23 | $33.15 | **$21.74** | 68.9% above | 7.9% | 9.0% | 6.2% | P/B 0.95x | 2026-12-23 |
 |  | [AVAL](../industries/banks/AVAL/research.md) | banks | neutral | $3.29 | 2026-12-23 | $3.00 | **$1.95** | 69.0% above | 9.2% | 9.6% | -26.1% | P/B 0.71x | 2026-12-23 |
 |  | [CPRT](../industries/business_services/CPRT/research.md) | business_services | neutral | $33.58 | 2026-12-22 | $28.35 | **$19.85** | 69.2% above | 8.0% | 23.4% | 8.5% | EV/OE 22.0x | 2026-12-19 |
+|  | [FMAO](../industries/banks/FMAO/research.md) | banks | neutral | $31.03 | 2026-12-22 | $26.15 | **$18.30** | 69.5% above | 7.2% | — | — | P/B 1.10x | 2026-12-23 |
 |  | [OMCL](../industries/medical_devices/OMCL/research.md) | medical_devices | tailwind | $32.46 | 2026-12-22 | $33.19 | **$19.14** | 69.6% above | 4.8% | — | -27.5% | EV/OE 16.6x | 2026-12-22 |
 |  | [AFG](../industries/insurance/AFG/research.md) | insurance | neutral | $145.45 | 2026-12-22 | $114.24 | **$85.68** | 69.8% above | 8.3% | 21.7% | 12.7% | P/B 2.55x | 2026-12-22 |
 |  | [CSW](../industries/materials/CSW/research.md) | materials | neutral | $286.31 | 2026-12-22 | $265.43 | **$168.59** | 69.8% above | 9.1% | 15.9% | 11.5% | EV/OE 21.0x | 2026-12-22 |

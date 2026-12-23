@@ -3494,3 +3494,5 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 - Revisit: after a year of operating profit.
 ## 2026-12-23 — CZNC — Watch at $11.88 (Duet gap queue)
 - P/B on 10% sustainable ROE; about 2.3% a year at $23.97.
+## 2026-12-23 — FMAO — Watch at $18.30 (Duet gap queue)
+- P/B on 10% sustainable ROE; about 7.2% a year at $31.03.
