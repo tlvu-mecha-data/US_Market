@@ -1961,3 +1961,6 @@ Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable.
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) FRD: Too hard (cyclical, priced on peak; normalized value ~$20 vs $42.54)
 ## 2026-12-23 — RAND (Rand Capital): Too hard (Duet, gap queue financial micro-caps)
 Small business-development lender; net results swing with the value of its loans and stakes (2021 +$15.8M, 2022 -$0.9M, 2024 +$8.8M, 2025 -$8.0M). Price $8.11 vs book $17.36 a share; trading only ~$28K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — HUIZ (Huize Holding): Too hard (Duet, gap queue financial micro-caps)
+Online insurance broker (China); losses in 2021, 2022 and 2024, small profits in 2023 and 2025 (CNY 4M on CNY 1.58B of sales). Price $2.34 vs book $6.32; trading ~$30K a day. Source: Webull snapshot and statements, Dec 23.
