@@ -2763,3 +2763,8 @@ Grand Island, Nebraska savings bank (Home Federal Savings and Loan) that sold st
 
 ## 2026-12-23 — HNNA (Hennessy Advisors, Inc.): Watch, buy $7.92 (Duet, gap queue financial micro-caps)
 Small mutual fund manager (Hennessy Funds, $3.96B of assets) with $38M of net cash, no debt and a 6% dividend; the business alone trades at about 5x its normal after-tax profit. Assets under management keep shrinking and the founder is the key person. Price $9.87 (Dec 23); intrinsic about $13.20; about 12.8% a year at today's price. 
+
+## 2026-12-23 — TSSI (TSS) — Watch, buy price $2.45 (Duet)
+- Price $5.42 (Webull 2026-12-23). Deep dive: server-rack integration for data centers at ~17.5x owner earnings. Expected ~-6%/yr.
+- Main risk: its main customer moving rack work elsewhere or in-house
+- Write-up: industries/business_services/TSSI/.

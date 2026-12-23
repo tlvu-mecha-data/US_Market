@@ -1,42 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
 ticker: "TSSI"
 name: "TSS, Inc."
 industry: "business_services"
 type: operating
 status: watch
-risk: high
-tailwind: neutral
+too_hard_reason: ""
+risk: high               # micro-cap (~$153M) that assembles and tests server racks for data centers; revenue swings with one large customer's orders and includes pass-through equipment; profit has fallen each quarter of 2026
+tailwind: tailwind
 updated: "2026-12-23"
-source: "Webull quarters Q3 2025-Q3 2026, 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K for customer concentration and stock pay. Risk screen of filings not done (SEC site blocked)."
-notes: "Integrates and tests server racks for data centers, mostly for one large computer maker [Reference; TODO: confirm in 10-K]. Operating income about 11.5m over the four quarters to Sep 2026; owner earnings about 8.5m after 23% tax [Inference]."
+source: "Webull FY2022-FY2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull price (data.sec.gov blocked from Duet)"
+notes: "Deep dive 2026-12-23 (Duet lane on business services gap-queue micro-caps). Revenue $30.6M, 54.4M, 148.1M, 245.7M (2022-2025); TTM ~$201.5M (60.9, 55.3, 35.1, 50.1). Operating profit $0.9M, 1.8M, 8.5M, 10.0M; TTM ~$11.5M, falling by quarter (4.6, 3.0, 2.1, 1.9). 2025 net income $15.1M included a ~$7.6M tax benefit. Cash $54.0M, debt $15.1M, plant $65.1M after a large facility build (Sep 30 2026). Diluted shares 20.1M (2022) to 29.6M (Q3 2026), about 10%/yr. Caution checks run today: Webull news search returned nothing; going-concern, reverse-split and exchange-notice searches beyond that not run; auditor and related-party notes not checked (SEC site blocked). Customer concentration is high: one large computer maker drives most revenue [Reference, not checked today]. Average daily dollar volume ~$1.9M at today's volume [Inference from Webull]."
+
 market:
-  price: 5.43
-  price_date: "2026-12-22"
-  price_source: "Webull quarters Q3 2025-Q3 2026, 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K for customer concentration and stock pay. Risk screen of filings not done (SEC site blocked)."
-  diluted_shares_m: 29.6
+  price: 5.42             # Webull 2026-12-23
+  price_date: "2026-12-23"
+  price_source: "Webull"
+  diluted_shares_m: 29.6   # diluted average Q3 2026
+
 balance_sheet:
-  period: "30 Sep 2026 (Webull)"
-  short_term_debt: 4
-  long_term_debt: 11
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4.2
+  long_term_debt: 10.9
   lease_liabilities: 0
-  cash: 54
+  cash: 54.0
   short_term_investments: 0
-  operating_cash_needed: 15
+  operating_cash_needed: 10
   minority_interest: 0
   non_operating_assets: 0
-history: []
+
+history:
+  - {year: 2022, revenue: 30.6, net_income: 0.9, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 54.4, net_income: 1.8, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 148.1, net_income: 8.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 245.7, net_income: 10.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
 assumptions:
-  normalized_owner_earnings: 8.5
+  normalized_owner_earnings: 7.5  # UNLEVERED. TTM operating profit ~$11.5M x (1 - 25% tax) ≈ $8.6M, less ~$1M for depreciation still to come on the new $65M facility; recent quarters run lower (Q3 2026 annualized ~$5.6M after tax) [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.23
-  growth_1_5: 0.05
-  growth_6_10: 0.04
-  terminal_growth: 0.02
+  tax_rate: 0.25
+  growth_1_5: 0.0               # [Inference]
+  growth_6_10: 0.03
+  terminal_growth: 0.03
   discount_rate: 0.10
-  reinvestment_roic: 0.12
+  reinvestment_roic:
+  payout_ratio: 0.6
   holding_years: 5
-  exit_ev_oe: 10
+  exit_ev_oe: 10                 # [Guess]
   target_return: 0.20
   margin_of_safety: 0.4
-  buy_price_override:
+  buy_price_override: 
