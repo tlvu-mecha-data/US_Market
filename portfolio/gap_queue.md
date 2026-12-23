@@ -349,7 +349,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0337 | CBLL | Ceribell, Inc. | medical_devices | 1,210 | 109 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0338 | QNST | QUINSTREET, INC | business_services | 1,209 | 1,426 | yes |  |  |  |  | Duet | done (HC small lane, Watch $5.10) |
 | G-0339 | MLTX | MoonLake Immunotherapeutics | pharma_biotech | 1,203 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0340 | DMC | DEL MONTE CORP | materials | 1,201 | 4,378 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0340 | DMC | DEL MONTE CORP | materials | 1,201 | 4,378 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0341 | AMBQ | Ambiq Micro, Inc. | semiconductors | 1,195 | 120 | no |  |  |  |  | Duet tech large | done: Too hard |
 | G-0342 | TNDM | TANDEM DIABETES CARE INC | medical_devices | 1,192 | 1,076 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0343 | FRNM | Freenome, Inc. | healthcare_services | 1,160 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |

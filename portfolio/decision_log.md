@@ -1942,3 +1942,6 @@ Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable.
 ## 2026-12-23 — TRIB — Too hard (Duet tech large, gap queue)
 - TRIB: Too hard (leverage). Trinity Biotech (Ireland.
 - Revisit: only after a debt restructuring and two years of operating profit.
+
+## 2026-12-23: over-$300M materials, energy, utilities and other industrials from the gap queue (Duet, consumer large lane)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) DMC (Fresh Del Monte): Rejected (ROE 4-7% for years)
