@@ -1482,7 +1482,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1470 | TNXP | Tonix Pharmaceuticals Holding Corp. | pharma_biotech | 50 | 44 | no | 2,277K |  |  | losing money | Duet | open |
 | G-1471 | SPWR | SunPower Inc. | building_construction | 50 | 599 | no | 5,441K |  |  | losing money | Duet | open |
 | G-1472 | TNYA | Tenaya Therapeutics, Inc. | pharma_biotech | 49 | 3 | no | 1,147K |  |  | losing money | Duet | open |
-| G-1473 | NTWK | NETSOL TECHNOLOGIES INC | software | 49 | 76 | yes | 374K |  | pass | insiders 25% | Duet | claimed (mid/small tech lane) |
+| G-1473 | NTWK | NETSOL TECHNOLOGIES INC | software | 49 | 76 | yes | 374K |  | pass | insiders 25% | Duet | skipped: a safety check stopped the save (mid/small tech lane); leave out |
 | G-1474 | NRDY | Nerdy Inc. | business_services | 49 | 175 | no | 86K |  |  | losing money | Duet | open |
 | G-1475 | JZXN | Jiuzi Holdings, Inc. | retail | 49 | 909 | no | 47K |  |  | losing money; thin trading ~$47K/day | Duet | open |
 | G-1476 | OESX | ORION ENERGY SYSTEMS, INC. | tech_hardware | 49 | 94 | no | 248K |  |  | losing money | Duet | open |

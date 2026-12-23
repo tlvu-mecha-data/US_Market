@@ -1471,7 +1471,7 @@ G-1469,CRBP,"Corbus Pharmaceuticals Holdings, Inc.",pharma_biotech,Pharma and bi
 G-1470,TNXP,Tonix Pharmaceuticals Holding Corp.,pharma_biotech,Pharma and biotech,Nasdaq,50,under $300M,44,no,2277468,,,losing money,False,Duet,open
 G-1471,SPWR,SunPower Inc.,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,50,under $300M,599,no,5440531,,,losing money,False,Duet,open
 G-1472,TNYA,"Tenaya Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,49,under $300M,3,no,1147134,,,losing money,False,Duet,open
-G-1473,NTWK,NETSOL TECHNOLOGIES INC,software,Software,Nasdaq,49,under $300M,76,yes,373807,,pass,insiders 25%,False,Duet,claimed (mid/small tech lane)
+G-1473,NTWK,NETSOL TECHNOLOGIES INC,software,Software,Nasdaq,49,under $300M,76,yes,373807,,pass,insiders 25%,False,Duet,skipped: a safety check stopped the save (mid/small tech lane); leave out
 G-1474,NRDY,Nerdy Inc.,business_services,Education,NYSE,49,under $300M,175,no,86492,,,losing money,False,Duet,open
 G-1475,JZXN,"Jiuzi Holdings, Inc.",retail,Auto dealers and parts retail,Nasdaq,49,under $300M,909,no,46646,,,losing money; thin trading ~$47K/day,True,Duet,open
 G-1476,OESX,"ORION ENERGY SYSTEMS, INC.",tech_hardware,Appliances and consumer electronics,Nasdaq,49,under $300M,94,no,248239,,,losing money,False,Duet,open
