@@ -2161,7 +2161,7 @@ G-2159,OXBR,OXBRIDGE RE HOLDINGS Ltd,insurance,Property and casualty insurance,N
 G-2160,SCLX,Scilex Holding Co,pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,38,no,177841,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2161,YJ,Yunji Inc.,retail,Specialty retail,Nasdaq,5,under $300M,38,no,34842,,,losing money; thin trading ~$35K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-2162,WOK,WORK Medical Technology Group LTD,medical_devices,Medical devices and supplies,Nasdaq,5,under $300M,"2,776",no,65332,,,losing money,True,Duet,"done (HC small lane, Too hard)"
-G-2163,MITQ,MOVING iMAGE TECHNOLOGIES INC.,industrial_machinery,Other manufacturing,NYSE,5,under $300M,18,no,7721,,,losing money; thin trading ~$8K/day,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2163,MITQ,MOVING iMAGE TECHNOLOGIES INC.,industrial_machinery,Other manufacturing,NYSE,5,under $300M,18,no,7721,,,losing money; thin trading ~$8K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2164,APUS,"Apimeds Pharmaceuticals US, Inc.",pharma_biotech,Pharma and biotech,NYSE,5,under $300M,3,no,11499698,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2165,PULM,"Pulmatrix, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,0,no,111340,yes,,,False,Duet tech large,done: Too hard
 G-2166,VESI,"Vesicor Therapeutics Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,,yes,3119191,yes,fail,buybacks -5%/yr; insiders 23%,False,Duet,claimed (HC small lane)
