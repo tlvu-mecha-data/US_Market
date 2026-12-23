@@ -1110,7 +1110,7 @@ G-1108,UNCY,"Unicycive Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nas
 G-1109,MINE,MAYFAIR GOLD CORP.,materials,Metals mining,NYSE,127,under $300M,,no,148551,yes,,,True,Duet,open
 G-1110,TLSI,"TriSalus Life Sciences, Inc.",medical_devices,Medical devices and supplies,Nasdaq,126,under $300M,46,no,769640,,,losing money,False,Duet,open
 G-1111,FXHO,UTime Ltd,electrical_equipment,Electrical equipment and grid,Nasdaq,126,under $300M,"4,418",no,93025,,,losing money,True,Duet,open
-G-1112,EXFY,"Expensify, Inc.",software,Software,Nasdaq,126,under $300M,136,no,1753728,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1112,EXFY,"Expensify, Inc.",software,Software,Nasdaq,126,under $300M,136,no,1753728,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1113,GVAI,Goodvision AI Holding Ltd,it_services,IT services and systems,Nasdaq,126,under $300M,,yes,789151,yes,fail,data gaps: no insider holdings data,False,Duet,done: Too hard (fails the micro-cap screen: no revenue in Webull data; profit likely from blank-check trust income [Inference])
 G-1114,ABAT,AMERICAN BATTERY TECHNOLOGY Co,materials,Construction materials (aggregates),Nasdaq,125,under $300M,23,no,4218194,,,losing money,False,Duet,open
 G-1115,ATGL,Alpha Technology Group Ltd,it_services,IT services,Nasdaq,125,under $300M,1,no,60371,yes,,,True,Duet,claimed (mid/small tech lane)
