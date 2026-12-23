@@ -2268,3 +2268,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — OLOX — Too hard (Duet tech large, gap queue micro-cap)
 - OLOX: Too hard (dilution). revenue about $12M on the gap list; gap list screen: losing money; losses (EPS TTM -23.94); price $0.1542 vs a 52-week high of $25.1, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.1M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — FFTT — Too hard (Duet tech large, gap queue micro-cap)
+- FFTT: Too hard (dilution). revenue about $46M on the gap list; gap list screen: losing money; losses (EPS TTM -4.46); price $0.281 vs a 52-week high of $52.8, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.1M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
