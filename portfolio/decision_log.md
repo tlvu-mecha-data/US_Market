@@ -2165,3 +2165,6 @@ Real estate lender with loan losses (last 12 months about -$0.33 a share); price
 
 ## 2026-12-23 — BHM (Bluerock Homes Trust): Too hard (Duet, gap queue financial micro-caps)
 Single-family rental REIT losing money; price $6.28 vs book $68 a share (book includes partners' units); trading ~$28K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BCG (Binah Capital Group): Too hard (Duet, gap queue financial micro-caps)
+Wealth-management platform with thin margins (gross margin about 19%); profits small and uneven (2024 loss, 2025 $2.3M); only 3.4M of 17M shares trade. Source: Webull snapshot and statements, Dec 23.

@@ -2757,3 +2757,4 @@ by the screening code; move one here when a person has looked at it.
 | UPXI | banks | 2026-12-23 | unpredictable cash flow | Upexi: Crypto-treasury and consumer products company losing money; price $0.29, below the $1 listing minimum. (Webull, Duet) | n/a |
 | SACH | real_estate | 2026-12-23 | unpredictable cash flow | Sachem Capital: Real estate lender with loan losses (last 12 months about -$0.33 a share); price $0.51 vs book $3.24; below the $1 listing minimum. (Webull, Duet) | n/a |
 | BHM | real_estate | 2026-12-23 | unpredictable cash flow | Bluerock Homes Trust: Single-family rental REIT losing money; price $6.28 vs book $68 a share (book includes partners' units); trading ~$28K a day. (Webull, Duet) | n/a |
+| BCG | banks | 2026-12-23 | unpredictable cash flow | Binah Capital Group: Wealth-management platform with thin margins (gross margin about 19%); profits small and uneven (2024 loss, 2025 $2.3M); only 3.4M of 17M shares trade. (Webull, Duet) | n/a |
