@@ -2440,3 +2440,7 @@ Losing money; per-share data distorted by reverse splits. Source: Webull snapsho
 
 ## 2026-12-23 — KFFB (Kentucky First Federal Bancorp): Too hard (Duet, gap queue financial micro-caps)
 Kentucky savings bank majority-owned by its mutual holding company; ROE under 4% FY2021-26 with a loss in FY2024; trading ~$15K a day. Price $5.47 vs book $6.30. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ASLE — Too hard (Duet, gap queue micro-cap)
+- ASLE: Too hard. Back to a loss, thin returns on its assets.
+- Revisit: after a year of steady profit above ~8% on equity.
