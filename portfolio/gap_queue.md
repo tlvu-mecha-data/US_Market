@@ -1746,7 +1746,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1734 | HYFT | MindWalk Holdings Corp. | pharma_biotech | 24 | 11 | no | 207K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1735 | RMTI | ROCKWELL MEDICAL, INC. | pharma_biotech | 24 | 73 | no | 85K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1736 | RYDE | Ryde Group Ltd | business_services | 24 | 1 | no | 230K | yes |  |  | Duet tech large | done: Too hard |
-| G-1737 | ZYMX | JBDI Holdings Ltd | industrial_machinery | 24 | 9 | yes | 91K |  | pass | insiders 35%; data gaps: no balance sheet (empty twice) | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1737 | ZYMX | JBDI Holdings Ltd | industrial_machinery | 24 | 9 | yes | 91K |  | pass | insiders 35%; data gaps: no balance sheet (empty twice) | Duet | done (consumer large lane, 2026-12-23) |
 | G-1738 | CREX | CREATIVE REALITIES, INC. | it_services | 23 | 88 | no | 135K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1739 | NSRX | Nasus Pharma Ltd | pharma_biotech | 23 | 1,235 | no | 29K |  |  | losing money; thin trading ~$29K/day | Duet | done (HC small lane, Too hard) |
 | G-1740 | MNY | MoneyHero Ltd | business_services | 23 | 70 | yes | 15K |  | pass | insiders 27%; thin trading ~$15K/day | Duet | done (HC small lane, Too hard) |
