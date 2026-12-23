@@ -3383,3 +3383,6 @@ Wealth manager losing money every year since its 2023 listing; only 54M of 156M 
 
 ## 2026-12-23 — BCBP (BCB Bancorp): Too hard (Duet, gap queue financial micro-caps)
 Bayonne, New Jersey bank with a large loss in the last 12 months (about -$8.25 a share) from bad loans; price $8.23 vs book $8.00. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — FBLA (FB Bancorp): Too hard (Duet, gap queue financial micro-caps)
+New Orleans savings bank that sold stock in 2024; about breakeven; price $15.18 vs book $17.26. Source: Webull snapshot and statements, Dec 23.

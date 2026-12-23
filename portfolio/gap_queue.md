@@ -860,7 +860,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0848 | RNTZ | Rantizo | building_construction | 241 | 266 | no | 197K |  |  | losing money | Duet | open |
 | G-0849 | RCKT | ROCKET PHARMACEUTICALS, INC. | pharma_biotech | 241 | 0 | no | 3,566K | yes |  |  | Duet tech large | done: Too hard |
 | G-0850 | HLP | Hongli Group Inc. | industrial_machinery | 239 | 13 | yes | 181K |  | fail | dilution 83%/yr; insiders 16%; data gaps: no balance sheet (empty twice) | Duet | done (consumer large lane, 2026-12-23) |
-| G-0851 | FBLA | FB Bancorp, Inc. /MD/ | banks | 239 | 38 | no | 1,357K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-0851 | FBLA | FB Bancorp, Inc. /MD/ | banks | 239 | 38 | no | 1,357K |  |  | losing money | Duet | done: Too hard, thin profit (Duet HC large lane) |
 | G-0852 | WNEB | Western New England Bancorp, Inc. | banks | 238 | 88 | yes | 935K |  | pass | buybacks -3%/yr; insiders 8% | Duet | done |
 | G-0853 | RELL | RICHARDSON ELECTRONICS, LTD. | business_services | 238 | 239 | yes | 2,892K |  | pass | insiders 3% | Duet | done: Watch buy 6.43 |
 | G-0854 | IDR | Idaho Strategic Resources, Inc. | materials | 238 | 52 | yes | 4,375K |  | pass | insiders 9% | Duet | done: Too hard |
