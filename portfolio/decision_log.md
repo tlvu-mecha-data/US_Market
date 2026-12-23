@@ -2368,3 +2368,6 @@ Former medical-device firm turned crypto treasury; last-12-month profit is crypt
 
 ## 2026-12-23 — DFDV (DeFi Development): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company losing money (last 12 months about -$7.80 a share). Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — AGPU (Axe Compute): Too hard (Duet, gap queue financial micro-caps)
+Losing money (last 12 months about -$9.37 a share) on about $11M of revenue. Source: Webull snapshot and statements, Dec 23.

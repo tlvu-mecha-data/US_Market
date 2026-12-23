@@ -2854,3 +2854,4 @@ by the screening code; move one here when a person has looked at it.
 | PNBK | banks | 2026-12-23 | unpredictable cash flow | Patriot National Bancorp: Connecticut bank losing money after a 2025 recapitalisation that multiplied the share count (124M shares); price $0.62, below the $1 listing minimum. (Webull, Duet) | n/a |
 | HSDT | banks | 2026-12-23 | profit from investments | Solana Co: Former medical-device firm turned crypto treasury; last-12-month profit is crypto price gains; heavy share issuance. (Webull, Duet) | n/a |
 | DFDV | banks | 2026-12-23 | unpredictable cash flow | DeFi Development: Crypto-treasury company losing money (last 12 months about -$7.80 a share). (Webull, Duet) | n/a |
+| AGPU | banks | 2026-12-23 | unpredictable cash flow | Axe Compute: Losing money (last 12 months about -$9.37 a share) on about $11M of revenue. (Webull, Duet) | n/a |
