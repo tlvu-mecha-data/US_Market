@@ -36,3 +36,5 @@ consumer spending and the company is in Israel. Most of the price is backed by c
 
 Demand for elective cosmetic procedures keeps falling, and management may spend the cash on deals rather than buybacks
 [Inference].
+
+Claude Doc: https://claude.ai/artifact/P84TZkTAz4NuUqwEG95Ncj

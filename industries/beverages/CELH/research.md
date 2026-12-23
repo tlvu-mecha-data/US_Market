@@ -35,3 +35,5 @@
 
 **Watch, buy price $16.81.** Strong brand momentum but short, choppy profit record and deal-driven growth. Review at FY2026
 results (late Feb 2027).
+
+Claude Doc: https://claude.ai/artifact/58dcvQfPeYDzeP51hf3G2L

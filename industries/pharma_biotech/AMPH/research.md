@@ -34,3 +34,5 @@ EV ~$1.66B is ~12x owner earnings. With 3% growth and an 11x exit, value is $35.
 ## Main risk
 
 Generic copies of its injectables and Baqsimi competition can cut prices fast, as 2025 showed [Inference].
+
+Claude Doc: https://claude.ai/artifact/35itrB23bieTtXQRgfxhwW

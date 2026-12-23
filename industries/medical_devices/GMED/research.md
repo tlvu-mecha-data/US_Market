@@ -33,3 +33,5 @@
 
 **Watch, buy price $53.76.** Good, debt-free business at a fair price after the merger lifted margins; returns on the merger
 capital are still low. Review at FY2026 results (Feb 2027).
+
+Claude Doc: https://claude.ai/artifact/RtLRgyhQHn2RbXaMnGTC9g

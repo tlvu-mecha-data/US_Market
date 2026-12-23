@@ -46,3 +46,5 @@ Thin grocery margins and fierce competition in the New York area; profit dipped 
   $17.7m [Fact: 10-Q].
 - Interest income (~$3.2m a quarter) is not in our owner earnings, so the cash and notes are not counted twice.
 - New: the 10-Q mentions litigation with Wakefern whose impact can't yet be judged [Fact: 10-Q; TODO: need details].
+
+Claude Doc: https://claude.ai/artifact/XxzdmPjRkHe5wXwVjm7rTR

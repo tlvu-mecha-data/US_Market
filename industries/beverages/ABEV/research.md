@@ -43,3 +43,5 @@ taxes change often [Inference].
 - Interest income (BRL 1.8bn in 9M26) is below operating profit, so cash is not counted twice.
 - Shares 15,417m outstanding (we had 15,684m diluted); buy price up slightly to $1.93 [Fact: release].
 - New buyback of up to 190m shares (~BRL 2.9bn) approved 28 Oct 2026 [Fact: release].
+
+Claude Doc: https://claude.ai/artifact/NLQzEFf5jfTxbp69BuH8Vg

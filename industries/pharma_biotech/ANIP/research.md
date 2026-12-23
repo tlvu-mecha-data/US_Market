@@ -35,3 +35,5 @@ EV ~$1.91B is ~11x owner earnings. With 10% growth and a 12x exit, value is $135
 
 Much of the profit rides on one drug, Cortrophin Gel, which competes with Acthar and depends on Medicare and insurer
 payment; a price cut or new rival would hit hard [Inference]. Our amortization add-back is an estimate.
+
+Claude Doc: https://claude.ai/artifact/DSWrULWqRHVBJshaLjS3iB

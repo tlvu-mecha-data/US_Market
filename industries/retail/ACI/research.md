@@ -25,3 +25,5 @@
 ## What would make us look again
 
 Two years of stable or rising operating income before one-offs, and debt below ~2.5x EBITDA.
+
+Claude Doc: https://claude.ai/artifact/VesDoDNDbuUKjA5WD1iLvT

@@ -33,3 +33,5 @@ EV ~$1.5B is ~11x owner earnings. With no growth and a 9x exit, value is $31.49 
 ## Main risk
 
 Fewer people smoke each year, and the dividend may be cut if profit stays at this year's level [Inference].
+
+Claude Doc: https://claude.ai/artifact/3zsEyQaqXRqsWLWk3zgJui

@@ -36,3 +36,5 @@ business model and debt, the buy price is $6.94.
 
 Selling through recruited distributors draws regulators (it paid a $200m FTC settlement in 2016 [Reference]); any new
 rule or distributor exodus would cut sales while $1.9B of debt stays [Inference].
+
+Claude Doc: https://claude.ai/artifact/WSdg4ZHDu4tYMGgPaKpead

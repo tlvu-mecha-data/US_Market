@@ -37,3 +37,5 @@ Market value ~$1.3B. Counting cash and stakes at book, EV is only ~$0.45B, ~3x o
 
 GSK royalties will fade as the inhalers lose patents, and the stakes (mostly Armata) can lose value fast, as in 2026
 [Inference]. The price depends on how much those stakes are really worth.
+
+Claude Doc: https://claude.ai/artifact/ASWk8ouhSVdfPGfKECWy7x
