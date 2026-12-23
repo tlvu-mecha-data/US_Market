@@ -3428,3 +3428,6 @@ Business-development lender; profit fell (last 12 months about $0.57 a share) wi
 
 ## 2026-12-23 — FOA (Finance of America): Too hard (Duet, gap queue financial micro-caps)
 Reverse-mortgage lender losing money (last 12 months about -$5.27 a share); heavy debt; only ~6M of 17M shares trade. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BAFN (BayFirst Financial): Too hard (Duet, gap queue financial micro-caps)
+Florida bank with large losses (last 12 months about -$10 a share) from small-business loans. Source: Webull snapshot and statements, Dec 23.

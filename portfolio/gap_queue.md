@@ -1009,7 +1009,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0997 | FOA | Finance of America Companies Inc. | banks | 167 | 2,360 | no | 665K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0998 | DH | Definitive Healthcare Corp. | software | 166 | 228 | no | 949K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0999 | SANG | Sangoma Technologies Corp | internet_platforms | 166 | 198 | no | 516K |  |  | losing money | Duet | done: Too hard (loss-making) |
-| G-1000 | BAFN | BayFirst Financial Corp. | banks | 166 | 43 | no | 724K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1000 | BAFN | BayFirst Financial Corp. | banks | 166 | 43 | no | 724K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1001 | NEN | NEW ENGLAND REALTY ASSOCIATES LIMITED PA | real_estate | 166 | 96 | no | 363K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-1003 | BVFL | BV Financial, Inc. | banks | 165 | 40 | yes | 382K |  | pass | insiders 16% | Duet | done |
 | G-1002 | SMID | SMITH MIDLAND CORP | materials | 165 | 91 | yes | 1,365K |  | pass | insiders 15% | Duet | done: Too hard |

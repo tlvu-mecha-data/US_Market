@@ -3232,3 +3232,4 @@ by the screening code; move one here when a person has looked at it.
 | LX | banks | 2026-12-23 | unpredictable cash flow | LexinFintech: Chinese consumer lender; losing money in the last 12 months; price $1.07 vs book $10.35 a share. (Webull, Duet) | n/a |
 | SCM | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Stellus Capital: Business-development lender; profit fell (last 12 months about $0.57 a share) with loan write-downs; price $6.15 vs book $12.40; 16% yield. (Webull, Duet) | n/a |
 | FOA | banks | 2026-12-23 | leverage | Finance of America: Reverse-mortgage lender losing money (last 12 months about -$5.27 a share); heavy debt; only ~6M of 17M shares trade. (Webull, Duet) | n/a |
+| BAFN | banks | 2026-12-23 | unpredictable cash flow | BayFirst Financial: Florida bank with large losses (last 12 months about -$10 a share) from small-business loans. (Webull, Duet) | n/a |
