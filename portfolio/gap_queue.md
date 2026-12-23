@@ -1966,7 +1966,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1954 | LOCL | Local Bounti Corporation/DE | materials | 11 | 53 | no | 11K |  |  | losing money; thin trading ~$11K/day | Duet | open |
 | G-1955 | BENF | Beneficient | banks | 11 | -39 | no | 21,064K | yes |  |  | Duet tech large | done: Too hard |
 | G-1956 | VHUB | VenHub Global, Inc. | industrial_machinery | 11 | 0 | no | 126K | yes |  |  | Duet tech large | done: Too hard |
-| G-1957 | MDBH | MDB Capital Holdings, LLC | banks | 11 | 4 | no | 18K |  |  | losing money; thin trading ~$18K/day | Duet | claimed (HC large lane) |
+| G-1957 | MDBH | MDB Capital Holdings, LLC | banks | 11 | 4 | no | 18K |  |  | losing money; thin trading ~$18K/day | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1958 | MDXH | MDxHealth SA | healthcare_services | 11 | 144 | no | 83K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1959 | DYAI | DYADIC INTERNATIONAL INC | pharma_biotech | 11 | 3 | no | 43K |  |  | losing money; thin trading ~$43K/day | Duet | done (HC small lane, Too hard) |
 | G-1960 | TMDE | TMD Energy Ltd | business_services | 11 | 545 | no | 49K |  |  | losing money; thin trading ~$49K/day | Duet | open |

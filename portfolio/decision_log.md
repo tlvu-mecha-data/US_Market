@@ -2015,3 +2015,6 @@ Recent listing, losing money; price $0.65, down from $14.15; trading ~$33K a day
 
 ## 2026-12-23 — SOS (SOS Ltd): Too hard (Duet, gap queue financial micro-caps)
 Losing money; per-share data unusable after reverse splits; China-based. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — MDBH (MDB Capital Holdings): Too hard (Duet, gap queue financial micro-caps)
+Venture platform losing money on about $4M of revenue; trading ~$18K a day. Source: Webull snapshot and statements, Dec 23.

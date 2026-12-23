@@ -2706,3 +2706,4 @@ by the screening code; move one here when a person has looked at it.
 | DRK | banks | 2026-12-23 | unpredictable cash flow | DarkHorse Technologies: Losing money (last 12 months about -$7.56 a share); price $1.31. (Webull, Duet) | n/a |
 | LHAI | real_estate | 2026-12-23 | unpredictable cash flow | Linkhome Holdings: Recent listing, losing money; price $0.65, down from $14.15; trading ~$33K a day. (Webull, Duet) | n/a |
 | SOS | asset_managers_brokers | 2026-12-23 | reverse splits | SOS Ltd: Losing money; per-share data unusable after reverse splits; China-based. (Webull, Duet) | n/a |
+| MDBH | banks | 2026-12-23 | unpredictable cash flow | MDB Capital Holdings: Venture platform losing money on about $4M of revenue; trading ~$18K a day. (Webull, Duet) | n/a |
