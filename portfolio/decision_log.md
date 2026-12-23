@@ -1699,3 +1699,6 @@ Losing money with negative book value; price $0.11, down from $10.59 in a year; 
 
 ## 2026-12-23 — OPNW (OpenWorld): Too hard (Duet, gap queue financial micro-caps)
 Losing money; 52-week high $137.82 vs $3.21 now points to reverse splits; ~$5M market value. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — OXBR (Oxbridge Re): Too hard (Duet, gap queue financial micro-caps)
+Tiny Cayman reinsurer with ~$2M of revenue, losing money; price $0.60, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
