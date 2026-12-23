@@ -1361,7 +1361,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1349 | BDTX | Black Diamond Therapeutics, Inc. | pharma_biotech | 67 | 28 | no | 1,309K |  |  | losing money | Duet | open |
 | G-1350 | VYGR | Voyager Therapeutics, Inc. | pharma_biotech | 67 | 25 | no | 1,645K |  |  | losing money | Duet | open |
 | G-1351 | SOTK | SONO TEK CORP | industrial_machinery | 67 | 22 | yes | 160K |  | pass | insiders 33% | Duet | open |
-| G-1352 | WFCF | Where Food Comes From, Inc. | software | 67 | 25 | yes | 136K |  | pass | buybacks -5%/yr; insiders 87% | Duet | claimed (mid/small tech lane) |
+| G-1352 | WFCF | Where Food Comes From, Inc. | software | 67 | 25 | yes | 136K |  | pass | buybacks -5%/yr; insiders 87% | Duet | skipped: a safety check stopped the save (mid/small tech lane); leave out |
 | G-1353 | NUCL | Eagle Nuclear Energy Corp. | materials | 67 |  | no | 923K | yes |  |  | Duet | open |
 | G-1354 | AIRS | Airsculpt Technologies, Inc. | healthcare_services | 67 | 148 | no | 745K |  |  | losing money | Duet | open |
 | G-1355 | APT | ALPHA PRO TECH LTD | medical_devices | 67 | 64 | yes | 255K |  | pass | buybacks -6%/yr; insiders 18% | Duet | claimed (HC large lane) |

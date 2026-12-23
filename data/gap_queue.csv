@@ -1350,7 +1350,7 @@ G-1348,CLNN,Clene Inc.,pharma_biotech,Pharma and biotech,Nasdaq,68,under $300M,0
 G-1349,BDTX,"Black Diamond Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,67,under $300M,28,no,1308543,,,losing money,False,Duet,open
 G-1350,VYGR,"Voyager Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,67,under $300M,25,no,1645479,,,losing money,False,Duet,open
 G-1351,SOTK,SONO TEK CORP,industrial_machinery,Industrial machinery,Nasdaq,67,under $300M,22,yes,160381,,pass,insiders 33%,False,Duet,open
-G-1352,WFCF,"Where Food Comes From, Inc.",software,Software,Nasdaq,67,under $300M,25,yes,135888,,pass,buybacks -5%/yr; insiders 87%,False,Duet,claimed (mid/small tech lane)
+G-1352,WFCF,"Where Food Comes From, Inc.",software,Software,Nasdaq,67,under $300M,25,yes,135888,,pass,buybacks -5%/yr; insiders 87%,False,Duet,skipped: a safety check stopped the save (mid/small tech lane); leave out
 G-1353,NUCL,Eagle Nuclear Energy Corp.,materials,Metals mining,Nasdaq,67,under $300M,,no,922959,yes,,,False,Duet,open
 G-1354,AIRS,"Airsculpt Technologies, Inc.",healthcare_services,Physician and outpatient services,Nasdaq,67,under $300M,148,no,744863,,,losing money,False,Duet,open
 G-1355,APT,ALPHA PRO TECH LTD,medical_devices,Medical devices and supplies,NYSE,67,under $300M,64,yes,255173,,pass,buybacks -6%/yr; insiders 18%,False,Duet,claimed (HC large lane)
