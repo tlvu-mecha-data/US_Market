@@ -802,7 +802,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0790 | MEI | METHODE ELECTRONICS INC | tech_hardware | 264 | 1,065 | no | 14,073K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0791 | RNGR | Ranger Energy Services, Inc. | energy | 264 | 649 | yes | 2,812K |  | pass | insiders 7% | Duet | done: Watch buy 4.11 |
 | G-0792 | AUTL | Autolus Therapeutics plc | pharma_biotech | 264 | 16 | no | 3,057K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
-| G-0793 | CION | CION Investment Corp | asset_managers_brokers | 264 | 201 | no | 2,922K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-0793 | CION | CION Investment Corp | asset_managers_brokers | 264 | 201 | no | 2,922K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0794 | ROMA | Roma Green Finance Ltd | business_services | 263 | 1 | no | 98K |  |  | losing money | Duet | done: Too hard (tiny revenue, heavy dilution, thin trading) |
 | G-0795 | WRN | Western Copper & Gold Corp | materials | 262 |  | no | 1,604K | yes |  |  | Duet tech large | done: Too hard |
 | G-0796 | AUNA | AUNA S.A. | healthcare_services | 262 | 1,421 | no | 662K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |

@@ -3374,3 +3374,6 @@ Quakertown, Pennsylvania bank holding company (QNB Bank) with profit every year 
 
 ## 2026-12-23 — PSBD (Palmer Square Capital BDC): Too hard (Duet, gap queue financial micro-caps)
 Business-development lender losing money in the last 12 months (loan-value losses); price $9.55 vs book $13.34; 16% dividend yield. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — CION (CION Investment): Too hard (Duet, gap queue financial micro-caps)
+Business-development lender losing money in the last 12 months; price $5.34 vs book $13.20; 18% dividend yield points to a cut. Source: Webull snapshot and statements, Dec 23.

@@ -3214,3 +3214,4 @@ by the screening code; move one here when a person has looked at it.
 | GLBS | transportation | 2026-12-23 | Shipping (dry bulk) | Globus Maritime: Greek dry-bulk ship owner; profit follows charter rates (Webull, Duet) | Clean caution checks and steady profit |
 | PXS | transportation | 2026-12-23 | Shipping (tankers) | Pyxis Tankers: Greek product-tanker and dry-bulk owner; profit follows charter rates (Webull, Duet) | Clean caution checks and steady profit |
 | PSBD | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Palmer Square Capital BDC: Business-development lender losing money in the last 12 months (loan-value losses); price $9.55 vs book $13.34; 16% dividend yield. (Webull, Duet) | n/a |
+| CION | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | CION Investment: Business-development lender losing money in the last 12 months; price $5.34 vs book $13.20; 18% dividend yield points to a cut. (Webull, Duet) | n/a |
