@@ -1897,7 +1897,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1883 | HDRN | Hadron Energy, Inc. | utilities | 15 | 0 | yes | 629K | yes | fail | dilution 46%/yr; insiders 37% | Duet | open |
 | G-1884 | MOB | Mobilicom Ltd | aerospace_defense | 14 | 1,141 | no | 268K |  |  | losing money | Duet | open |
 | G-1885 | BRLS | Borealis Foods Inc. | food_household | 14 | 31 | no | 2K |  |  | losing money; thin trading ~$2K/day | Duet | open |
-| G-1886 | GIGM | GIGAMEDIA Ltd | internet_platforms | 14 | 1 | yes | 8K | yes | fail | insiders 23%; thin trading ~$8K/day | Duet | claimed (mid/small tech lane) |
+| G-1886 | GIGM | GIGAMEDIA Ltd | internet_platforms | 14 | 1 | yes | 8K | yes | fail | insiders 23%; thin trading ~$8K/day | Duet | done: Too hard (fails the micro-cap screen: thin trading ~$8K/day) |
 | G-1887 | MCRB | Seres Therapeutics, Inc. | pharma_biotech | 14 | 2 | no | 151K |  |  | losing money | Duet | open |
 | G-1888 | FNUC | Frontier Nuclear & Minerals Inc. | materials | 14 |  | no | 237K | yes |  |  | Duet | open |
 | G-1889 | CTXR | Citius Pharmaceuticals, Inc. | pharma_biotech | 14 | 7 | no | 86K |  |  | losing money | Duet | open |

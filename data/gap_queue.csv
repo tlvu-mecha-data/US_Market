@@ -1884,7 +1884,7 @@ G-1882,VNTG,Vantage Corp (Singapore),transportation,Logistics and travel service
 G-1883,HDRN,"Hadron Energy, Inc.",utilities,Electric and gas utilities,Nasdaq,15,under $300M,0,yes,629069,yes,fail,dilution 46%/yr; insiders 37%,False,Duet,open
 G-1884,MOB,Mobilicom Ltd,aerospace_defense,Aerospace,Nasdaq,14,under $300M,"1,141",no,267714,,,losing money,True,Duet,open
 G-1885,BRLS,Borealis Foods Inc.,food_household,Packaged food,Nasdaq,14,under $300M,31,no,2499,,,losing money; thin trading ~$2K/day,False,Duet,open
-G-1886,GIGM,GIGAMEDIA Ltd,internet_platforms,Internet platforms and data processing,Nasdaq,14,under $300M,1,yes,7766,yes,fail,insiders 23%; thin trading ~$8K/day,True,Duet,claimed (mid/small tech lane)
+G-1886,GIGM,GIGAMEDIA Ltd,internet_platforms,Internet platforms and data processing,Nasdaq,14,under $300M,1,yes,7766,yes,fail,insiders 23%; thin trading ~$8K/day,True,Duet,done: Too hard (fails the micro-cap screen: thin trading ~$8K/day)
 G-1887,MCRB,"Seres Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,14,under $300M,2,no,151300,,,losing money,False,Duet,open
 G-1888,FNUC,Frontier Nuclear & Minerals Inc.,materials,Metals mining,Nasdaq,14,under $300M,,no,236521,yes,,,True,Duet,open
 G-1889,CTXR,"Citius Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,14,under $300M,7,no,86163,,,losing money,False,Duet,open
