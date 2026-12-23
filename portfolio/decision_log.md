@@ -2039,3 +2039,6 @@ Hong Kong group; per-share data broken, balance sheet stale (2020); share count 
 
 ## 2026-12-23 — BNKK (BONK, Inc.): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company losing money; price $0.82, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — EHTH (eHealth): Too hard (Duet, gap queue financial micro-caps)
+Online Medicare insurance broker losing money; price $0.23, down from $4.69 in a year, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.

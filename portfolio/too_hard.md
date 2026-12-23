@@ -2714,3 +2714,4 @@ by the screening code; move one here when a person has looked at it.
 | AIFC | asset_managers_brokers | 2026-12-23 | reverse splits | AI Financial: Losing money; 52-week high $109.60 vs $2.36 now. (Webull, Duet) | n/a |
 | AMTD | banks | 2026-12-23 | hard to verify | AMTD IDEA Group: Hong Kong group; per-share data broken, balance sheet stale (2020); share count up about 22% a year. (Webull, Duet) | n/a |
 | BNKK | banks | 2026-12-23 | unpredictable cash flow | BONK, Inc.: Crypto-treasury company losing money; price $0.82, below the $1 listing minimum. (Webull, Duet) | n/a |
+| EHTH | insurance | 2026-12-23 | unpredictable cash flow | eHealth: Online Medicare insurance broker losing money; price $0.23, down from $4.69 in a year, below the $1 listing minimum. (Webull, Duet) | n/a |

@@ -2075,7 +2075,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2063 | ASTI | Ascent Solar Technologies, Inc. | semiconductors | 7 | 0 | no | 189K | yes |  |  | Duet tech large | done: Too hard |
 | G-2064 | BNKK | BONK, INC. | banks | 7 | 9 | no | 2,814K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-2065 | AMS | AMERICAN SHARED HOSPITAL SERVICES | healthcare_services | 7 | 31 | no | 32K |  |  | losing money; thin trading ~$32K/day | Duet | done (HC small lane, Too hard) |
-| G-2066 | EHTH | eHealth, Inc. | insurance | 7 | 470 | no | 151K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-2066 | EHTH | eHealth, Inc. | insurance | 7 | 470 | no | 151K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-2067 | VIDA | VIDA Global Inc. | software | 7 | 1 | no | 52K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-2068 | PTIV | Pineapple Financial Inc. | banks | 7 | 3 | no | 482K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-2069 | TOPS | TOP SHIPS INC. | transportation | 7 | 211 | no | 99K |  |  | losing money | Duet | open |
