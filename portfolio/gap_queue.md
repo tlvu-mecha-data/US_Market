@@ -2225,7 +2225,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2213 | ALLR | Allarity Therapeutics, Inc. | pharma_biotech | 4 | 0 | no | 208K | yes |  |  | Duet tech large | done: Too hard |
 | G-2214 | VIVS | VivoSim Labs, INC. | pharma_biotech | 4 | 0 | no | 1,673K | yes |  |  | Duet tech large | done: Too hard |
 | G-2215 | HKPD | Cellyan Biotechnology Co., Ltd | healthcare_services | 4 | 41 | no | 79K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-2216 | HUHU | HUHUTECH International Group Inc. | materials | 4 | 24 | no | 962K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2216 | HUHU | HUHUTECH International Group Inc. | materials | 4 | 24 | no | 962K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-2217 | CENN | Cenntro Inc. | autos | 4 | 58 | no | 235K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2218 | UFG | Uni-Fuels Holdings Ltd | business_services | 4 | 31 | yes | 5,060K |  | pass | insiders 50%; data gaps: no balance sheet (empty after retry) | Duet | done (HC small lane, Too hard) |
 | G-2219 | JUNS | JUPITER NEUROSCIENCES, INC. | pharma_biotech | 4 | 0 | no | 20,937K | yes |  |  | Duet tech large | done: Too hard |
