@@ -3467,3 +3467,6 @@ Vancouver, Washington bank with small losses in the last 12 months; price $6.09 
 
 ## 2026-12-23 — LDI (loanDepot): Too hard (Duet, gap queue financial micro-caps)
 Mortgage lender losing money; price $0.33, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ZSQR (Z Squared): Too hard (Duet, gap queue financial micro-caps)
+Losing money on about $3M of revenue; price $2.24, down from $18.80; 5x book. Source: Webull snapshot and statements, Dec 23.

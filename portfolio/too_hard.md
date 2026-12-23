@@ -3245,3 +3245,4 @@ by the screening code; move one here when a person has looked at it.
 | OZ | real_estate | 2026-12-23 | unpredictable cash flow | Belpointe PREP: Opportunity-zone property developer losing money (about -$10 a share); price $29.20 vs book $61.67. (Webull, Duet) | n/a |
 | RVSB | banks | 2026-12-23 | unpredictable cash flow | Riverview Bancorp: Vancouver, Washington bank with small losses in the last 12 months; price $6.09 vs book $7.00. (Webull, Duet) | n/a |
 | LDI | banks | 2026-12-23 | unpredictable cash flow | loanDepot: Mortgage lender losing money; price $0.33, below the $1 listing minimum. (Webull, Duet) | n/a |
+| ZSQR | banks | 2026-12-23 | unpredictable cash flow | Z Squared: Losing money on about $3M of revenue; price $2.24, down from $18.80; 5x book. (Webull, Duet) | n/a |
