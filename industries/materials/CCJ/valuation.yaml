@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "CCJ"
+name: "Cameco Corporation"
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-22): uranium price swings, losses 2020-21, and at ~$29B the price assumes a nuclear build-out far ahead; this write-up adds a reference buy price"
+risk: high                 # uranium miner (McArthur River, Cigar Lake) and fuel services, plus 49% of Westinghouse; reports in Canadian dollars; MOS 40%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 (CAD) and Q3 2026 balance sheet (CAD); Webull close 2026-12-22 (USD). Converted at about 0.72 USD per CAD [Inference]. SEC EDGAR companyfacts not used."
+notes: "Figures in CAD from Webull: 2025 cash from operations C$1,408M, capex C$333M, net income C$590M; Q3 2026 debt C$997M, cash C$860M, long-term investments C$2,960M (Westinghouse stake, not counted separately). 435.5M shares. Earlier note (2026-12-22): 9M 2026 adjusted earnings C$279M, down. TODO: Q3 2026 MD&A, Westinghouse earnings share."
+
+market:
+  price: 66.69
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 436
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 718
+  lease_liabilities: 0
+  cash: 619
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: , net_income: -38, dividends: 23, buybacks_net: 0, equity_end: , d_and_a: 150, capex: 56, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: , net_income: -74, dividends: 23, buybacks_net: 0, equity_end: , d_and_a: 137, capex: 71, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 64, dividends: 37, buybacks_net: 0, equity_end: , d_and_a: 128, capex: 103, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 260, dividends: 37, buybacks_net: 0, equity_end: , d_and_a: 159, capex: 111, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 124, dividends: 50, buybacks_net: 0, equity_end: , d_and_a: 202, capex: 152, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 424, dividends: 75, buybacks_net: 0, equity_end: , d_and_a: 211, capex: 240, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 800  # [Inference] in USD: 2025 free cash flow ~C$1.08B (~US$0.78B) at strong uranium prices, plus a share of Westinghouse cash earnings, less a normal-price trim
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.08  # [Inference] long-term uranium contracts reprice higher; Westinghouse reactor orders
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

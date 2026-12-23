@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "ET"
+name: "Energy Transfer LP"
+industry: "energy"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-21 energy study): governance and past unitholder disputes, high debt ($68.9B), complex structure with listed subsidiaries (Sunoco, USA Compression) and a K-1 tax form; this write-up adds a reference buy price"
+risk: high                 # one of the largest US pipeline groups; debt $68.9B; growth capex $5.5B (2026) and ~$7B (2027); MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and Q3 2026 balance sheet; Energy Transfer Q3 2026 results release (8-K Ex. 99.1, Nov 3, 2026, sec.gov); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: net income to partners $1,207M, adjusted EBITDA $5,031M (+31%), distributable cash flow to partners as adjusted $2,522M (+33%); growth capex $1.30B. 2026 adjusted EBITDA guide raised to $19.7-19.9B; growth capex $5.4-5.6B (2026), ~$7B (2027). Distribution $0.3425 a quarter (20th straight raise). Vaquero Midstream ~$2.6B deal (Q4 2026). 3,443.9M common units."
+
+market:
+  price: 19.19
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 3444
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 12
+  long_term_debt: 68838
+  lease_liabilities: 2479
+  cash: 926
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 15475
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: , net_income: -648, dividends: 2851, buybacks_net: 0, equity_end: , d_and_a: 3678, capex: 5130, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: , net_income: 5179, dividends: 1898, buybacks_net: 0, equity_end: , d_and_a: 3817, capex: 2822, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 4330, dividends: 3047, buybacks_net: 0, equity_end: , d_and_a: 4164, capex: 3381, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 3469, dividends: 4248, buybacks_net: 0, equity_end: , d_and_a: 4385, capex: 3134, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 4394, dividends: 4623, buybacks_net: 0, equity_end: , d_and_a: 5165, capex: 4164, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 4173, dividends: 4725, buybacks_net: 0, equity_end: , d_and_a: 5682, capex: 6303, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 14000  # [Inference] unlevered: distributable cash flow to partners ~$9.8B a year (Q3 $2.52B x 4, after maintenance capex and interest) + interest ~$3.4B (little cash tax) + minority share of cash flow ~$1.3B = ~$14.5B; trimmed. Growth capex is treated as growth
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.04  # [Inference] EBITDA guide +~10% in 2026 on new pipelines; slower later
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "KGC"
+name: "Kinross Gold Corporation"
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-21 metals study): gold price taker; lost money on Russia (2022) and earned little in 2021-23; this write-up adds a reference buy price at a normal gold price"
+risk: high                 # gold miner (Tasiast in Mauritania, Paracatu in Brazil, US and Canada mines); MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and Q3 2026 balance sheet; Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Free cash flow: 2021 $0.20B, 2022 $0.29B, 2023 $0.51B, 2024 $1.37B, 2025 $2.57B; net income $0.22B, $0.03B, $0.42B, $0.99B, $2.47B. 2025: buybacks $0.60B, debt repaid $0.71B. Q3 2026: debt $0.74B, cash $2.64B, 1,178M shares."
+
+market:
+  price: 18.42
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 1178
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 739
+  lease_liabilities: 0
+  cash: 2638
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 127
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: , net_income: 1359, dividends: 76, buybacks_net: 0, equity_end: , d_and_a: 842, capex: 916, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: , net_income: 219, dividends: 151, buybacks_net: 100, equity_end: , d_and_a: 841, capex: 939, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 31, dividends: 154, buybacks_net: 301, equity_end: , d_and_a: 784, capex: 764, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 415, dividends: 147, buybacks_net: 0, equity_end: , d_and_a: 987, capex: 1098, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 994, dividends: 148, buybacks_net: 0, equity_end: , d_and_a: 1148, capex: 1076, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 2470, dividends: 152, buybacks_net: 600, equity_end: , d_and_a: 1105, capex: 1194, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1400  # [Inference] mid-cycle gold: free cash flow averaged ~$1.0B in 2021-25 and was $2.57B in 2025; ~$1.4B used
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

@@ -1,0 +1,53 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "TLN"
+name: "Talen Energy Corporation"
+industry: "utilities"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-18 utilities study): merchant power producer that left bankruptcy in 2023; profit follows power prices; debt $9.6B against equity $1.6B after debt-funded plant purchases and buybacks; this write-up adds a reference buy price"
+risk: high                 # merchant nuclear and gas power in PJM (Susquehanna nuclear, data-center contract); MOS 40%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2022-FY2025 and Q3 2026 balance sheet; Talen Q3 2026 results release (8-K Ex. 99.1, Nov 3, 2026, sec.gov); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: net income $138M, adjusted EBITDA $669M, adjusted FCF $433M. Guide: 2026 adjusted EBITDA $2.05-2.20B, adjusted FCF $1.225-1.325B; 2027 EBITDA $2.50-2.85B, FCF $1.50-1.75B. $1.5B accelerated buyback (3.8M shares retired Oct 1, 2026), program $3.0B to 2028; target 3.5x net debt/EBITDA. Cornerstone acquisition $2.57B net cash (9M 2026). Sold ~$1.5B of future PJM capacity cash flows for $1.3B. Debt $9.57B, cash $0.34B (Sep 2026), 47.3M shares before the ASR."
+
+market:
+  price: 421.49
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 43.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 29
+  long_term_debt: 11040
+  lease_liabilities: 0
+  cash: 335
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 23
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: , net_income: -1293, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 614, capex: 232, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 608, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 506, capex: 254, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 1013, dividends: 0, buybacks_net: 1958, equity_end: , d_and_a: 408, capex: 85, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: -219, dividends: 0, buybacks_net: 103, equity_end: , d_and_a: 376, capex: 98, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1800  # [Inference] unlevered: 2027 adjusted FCF midpoint $1.625B (after interest) + after-tax interest ~$0.5B = ~$2.1B; trimmed ~15% for normal power prices. Long-term debt includes ~$1.5B assumed borrowed for the October ASR
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

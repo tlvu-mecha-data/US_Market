@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "VG"
+name: "Venture Global, Inc."
+industry: "energy"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-21 energy study): listed only since Jan 2025, founders control the votes, buyers (Shell, BP and others) brought arbitrations over delayed contract cargoes, and 2026 profit is lifted by short-lived spot cargo sales; this write-up adds a reference buy price"
+risk: high                 # US LNG exporter (Calcasieu Pass, Plaquemines, CP2 under construction); debt $44.9B; MOS 40%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2021-FY2025 and Q3 2026 balance sheet; Venture Global Q3 2026 results release (Nov 10, 2026, via Finviz); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: revenue $4.76B (+43%), net income to common $2.55B ($0.96 a share), consolidated adjusted EBITDA $2.58B (+69%). 2026 EBITDA guide raised to $10.0-10.3B, assuming $21-22/MMBtu on unsold cargoes; 99% of 2026 cargoes contracted at an average liquefaction fee of $6.46/MMBtu. Plaquemines Phase 1 commercial Oct 31, 2026; Phase 2 mid-2027. CP2 first LNG mid-2027. Dividend $0.04 a quarter. Debt $44.9B, cash $3.4B (Sep 2026)."
+
+market:
+  price: 11.56
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 2517
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1703
+  long_term_debt: 43162
+  lease_liabilities: 0
+  cash: 3420
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 3429
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: , net_income: -436, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 6, capex: 2079, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 3097, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 158, capex: 4714, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 3616, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 277, capex: 8155, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 1746, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 322, capex: 13717, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 2733, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 941, capex: 13365, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 6500  # [Inference] unlevered: 2026 EBITDA ~$10.15B includes high-margin commissioning and spot cargoes; long-term contracts at ~$6.46/MMBtu fee earn less. Normal EBITDA ~$8B on running plants, less upkeep ~$0.6B and tax ~$0.9B = ~$6.5B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.06  # [Inference] CP2 and Plaquemines expansions
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

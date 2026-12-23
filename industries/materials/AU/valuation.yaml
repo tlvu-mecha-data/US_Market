@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "AU"
+name: "AngloGold Ashanti plc"
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-21 metals study): gold price taker, mines in Ghana, Guinea, Tanzania and other higher-risk countries, profit only strong since gold rose; this write-up adds a reference buy price at a normal gold price"
+risk: high                 # gold miner with mines in Africa, Australia and the Americas; MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and Q3 2026 balance sheet; Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Free cash flow (cash from operations less capex): 2021 $0.24B, 2022 $0.26B, 2023 -$0.07B, 2024 $0.88B, 2025 $3.18B. Dividends $1.87B paid in 2025. Q3 2026: debt $1.82B, cash $3.08B, minority $1.78B, 505.9M shares. Webull gives no net income line for these years. TODO: 2025 annual report, Q3 2026 update."
+
+market:
+  price: 74.55
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 506
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 100
+  long_term_debt: 1723
+  lease_liabilities: 0
+  cash: 3079
+  short_term_investments: 0
+  operating_cash_needed: 400
+  minority_interest: 1778
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: , net_income: , dividends: 240, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 1028, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: , dividends: 203, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 1545, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: , dividends: 107, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 1042, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: , dividends: 244, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 1090, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: , dividends: 1871, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 1607, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500  # [Inference] mid-cycle gold: free cash flow averaged ~$0.9B in 2021-25 and was $3.2B in 2025; ~$1.5B used
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 
