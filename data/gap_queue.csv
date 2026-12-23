@@ -830,7 +830,7 @@ G-0828,BCBP,BCB BANCORP INC,banks,Banks,Nasdaq,249,under $300M,102,no,3416515,,,
 G-0829,FUNC,FIRST UNITED CORP/MD/,banks,Banks,Nasdaq,249,under $300M,96,yes,690641,,pass,insiders 10%,False,Duet,done
 G-0830,GALT,GALECTIN THERAPEUTICS INC,pharma_biotech,Pharma and biotech,Nasdaq,249,under $300M,,no,630632,yes,,,False,Duet tech large,done: Too hard
 G-0831,LFCR,"LIFECORE BIOMEDICAL, INC. \DE\",pharma_biotech,Pharma and biotech,Nasdaq,249,under $300M,119,no,1489753,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
-G-0832,ASLE,AerSale Corp,business_services,Industrial and other distribution,Nasdaq,248,under $300M,324,no,1734344,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0832,ASLE,AerSale Corp,business_services,Industrial and other distribution,Nasdaq,248,under $300M,324,no,1734344,,,losing money,False,Duet,"done: Too hard (back to a loss, thin returns on its assets)"
 G-0833,EDIT,"Editas Medicine, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,247,under $300M,50,no,5621122,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-0834,NGEN,NERVGEN PHARMA CORP.,pharma_biotech,Pharma and biotech,Nasdaq,245,under $300M,,no,2734663,yes,,,True,Duet tech large,done: Too hard
 G-0835,ENHA,Enhanced Group Inc.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,245,under $300M,,yes,334745,yes,fail,buybacks -18%/yr; insiders 19%,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
