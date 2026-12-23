@@ -3367,3 +3367,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - Too hard: MNTK (expected loan default), AIRT (losses, debt), CVU (restatement, cash burn), EDRY, DLNG, HMR, GLBS, PXS (shipping).
 - Slice total (Duet IMS lane): 49 screened profitable micro-caps, 20 Watch, 29 Too hard; none at a buy price. Other lanes took the rest of the sector rows as overflow.
 - 2026-12-23 (Duet, consumer large lane, gap queue) CSTE: Too hard (unpredictable cash flow; micro-cap caution check)
+
+## 2026-12-23 — IMPP — Too hard (Duet, gap queue micro-cap)
+- IMPP: Too hard. Controlling shareholder, heavy dilution and a reverse split, despite a low price.
+- Revisit: after a year with no new common shares and a dividend or buyback for common holders.
