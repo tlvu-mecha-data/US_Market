@@ -1828,7 +1828,7 @@ G-1826,UTSI,UTSTARCOM HOLDINGS CORP.,tech_hardware,Communications equipment,Nasd
 G-1827,ATHR,"Aether Holdings, Inc.",software,Software,Nasdaq,18,under $300M,2,no,49238,,,losing money; thin trading ~$49K/day,False,Duet,done: Too hard (loss-making)
 G-1828,SAGT,SAGTEC GLOBAL Ltd,software,Software,Nasdaq,18,under $300M,19,yes,143419,,fail,dilution 16%/yr; insiders 45%; data gaps: MYR,True,Duet,done: Too hard (fails the micro-cap screen: dilution 16%/yr; data gaps: MYR)
 G-1829,MOGU,MOGU Inc.,business_services,"Business services (payments, security, other)",NYSE,18,under $300M,16,no,29026,,,losing money; thin trading ~$29K/day,True,Duet tech large,done: Too hard
-G-1830,MXC,MEXCO ENERGY CORP,energy,Oil and gas producers,NYSE,17,under $300M,7,yes,36903,,pass,insiders 61%; thin trading ~$37K/day,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1830,MXC,MEXCO ENERGY CORP,energy,Oil and gas producers,NYSE,17,under $300M,7,yes,36903,,pass,insiders 61%; thin trading ~$37K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1831,NYC,American Strategic Investment Co.,real_estate,REITs and investment vehicles,NYSE,17,under $300M,30,no,48476,,,losing money; thin trading ~$48K/day,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-1832,AKTX,Akari Therapeutics Plc,pharma_biotech,Pharma and biotech,Nasdaq,17,under $300M,,no,64079,yes,,,False,Duet tech large,done: Too hard
 G-1833,BDAI,"Biddance AI Systems, Inc.",software,Software,Nasdaq,17,under $300M,2,no,14163,,,losing money; thin trading ~$14K/day,True,Duet,"done: Too hard (loss-making, price collapse)"
