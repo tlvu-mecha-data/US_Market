@@ -167,6 +167,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [INTU](../industries/software/INTU/research.md) | software | tailwind | $274.02 | 2026-12-17 | $329.00 | **$197.40** | 38.8% above | 12.1% | 19.3% | — | EV/OE 14.7x | 2026-12-18 |
 |  | [FOR](../industries/homebuilders/FOR/research.md) | homebuilders | neutral | $19.08 | 2026-12-21 | $34.59 | **$13.74** | 38.9% above | 12.7% | 13.0% | 4.0% | EV/OE 8.6x | 2026-12-21 |
 |  | [DAKT](../industries/industrial_machinery/DAKT/research.md) | industrial_machinery | neutral | $14.16 | 2026-12-19 | $14.87 | **$10.18** | 39.0% above | 8.9% | 8.2% | 440.0% | EV/OE 13.5x | 2026-12-22 |
+|  | [G](../industries/business_services/G/research.md) | business_services | neutral | $43.07 | 2026-12-22 | $56.48 | **$30.95** | 39.2% above | 12.3% | 23.8% | — | EV/OE 13.5x | 2026-12-23 |
 |  | [ONB](../industries/banks/ONB/research.md) | banks | neutral | $21.18 | 2026-12-19 | $22.84 | **$15.18** | 39.5% above | 11.6% | 9.3% | 8.0% | P/B 0.99x | 2026-12-22 |
 |  | [WFC](../industries/banks/WFC/research.md) | banks | neutral | $78.40 | 2026-12-18 | $84.64 | **$56.10** | 39.8% above | 11.3% | 11.7% | 31.7% | P/B 1.34x | 2026-12-19 |
 |  | [NVR](../industries/homebuilders/NVR/research.md) | homebuilders | neutral | $4,834.72 | 2026-12-21 | $5,358.65 | **$3,454.81** | 39.9% above | 11.0% | 39.1% | 6.2% | EV/OE 12.8x | 2026-12-21 |

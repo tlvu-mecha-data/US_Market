@@ -11918,3 +11918,7 @@ New Docs: ETD, LZB, ZUMZ, NATR, HVT, JILL (links in each research.md). Existing 
 
 ## 2026-12-23 — MTH — filing check, buy price $38 to $35.96 (Duet)
 Meritage Homes. Interest earned on $677M cash was in the net-margin owner earnings while cash is also counted in EV; owner earnings $500M to $480M. Intrinsic $85.00, 20% price $35.96, price $54.76.
+
+## 2026-12-22 — G — Watch at $30.95 vs $43.07 (~12%/yr)
+- Biggest risk: AI automating back-office work
+- Write-up: see the company folder (Duet tech lane).

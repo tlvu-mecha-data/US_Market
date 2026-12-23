@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "G"
+name: "Genpact Limited"
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements 2021-2025, quarters to Q3 2026 and Sep 2026 balance sheet (USD); NYSE close 2026-12-22"
+notes: "Revenue ($m) 2021-25: 4,022, 4,371, 4,477, 4,767, 5,080; 2026 quarters 1,296, 1,343, 1,385. Operating income 509, 502, 631, 702, 750; 2026 quarters 199, 193, 211. Net income 369, 353, 631 (2023 tax benefit 158), 514, 552; 2026 quarters 148, 146, 152. Operating cash 694, 444, 491, 615, 813; capex 57, 54, 59, 85, 89. Dividends 80, 92, 100, 108, 118; buybacks 263, 186, 186, 235, 266. Sep 2026: cash 503, debt 1,190, goodwill 1,765, equity 2,709; 167.2m shares, 169.6m diluted Q3."
+
+market:
+  price: 43.07
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 169.6
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 34
+  long_term_debt: 1156
+  lease_liabilities: 0
+  cash: 499
+  short_term_investments: 4
+  operating_cash_needed: 250
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: , net_income: , dividends: 0, buybacks_net: , equity_end: 1834, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 4022, net_income: 369, dividends: 80, buybacks_net: 263, equity_end: 1897, d_and_a: 168, capex: 57, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 4371, net_income: 353, dividends: 92, buybacks_net: 186, equity_end: 1826, d_and_a: 130, capex: 54, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4477, net_income: 631, dividends: 100, buybacks_net: 186, equity_end: 2248, d_and_a: 104, capex: 59, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4767, net_income: 514, dividends: 108, buybacks_net: 235, equity_end: 2390, d_and_a: 96, capex: 85, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5080, net_income: 552, dividends: 118, buybacks_net: 266, equity_end: 2549, d_and_a: 95, capex: 89, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 610
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

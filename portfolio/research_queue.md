@@ -884,7 +884,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | T121 | ~~GIB~~ | it_services | see industry | Duet | done | Done 2026-12-22: Watch, buy price $48.63 (intrinsic $94.02; price $84.31, 14.0x OE ~$1.46B, ~8%/yr). Steady IT services, buys back ~3% a year; 20c ~17c fails narrowly |  |
 | T122 | ~~NTSK~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (losses every year, TTM operating loss -$383M, stock pay ~half of revenue; ref buy $6.65 vs $38.89) |  |
 | T123 | ~~FROG~~ | software | see industry | Duet | done | Done 2026-12-22: Too hard (losses to 2025, break-even Q3 2026, owner earnings after stock pay near zero; ref buy $14.56 vs $115.78) |  |
-| T124 | G | business_services | see industry | Duet | in progress | Overflow from the mid/small industrials group (Duet large tech lane): Genpact, business process and IT services, ~$7.6B |  |
+| T124 | ~~G~~ | business_services | see industry | Duet | done | Done 2026-12-23: Watch, buy price $30.95 (intrinsic $56.48; price $43.07, 13.5x OE ~$610M, ~12.3%/yr). Process and IT services; AI risk to routine back-office work; 20c ~24c passes. Claude Doc owed (limit) |  |
 | T125 | EXLS | business_services | see industry | Duet | in progress | Overflow (Duet large tech lane): ExlService, analytics and operations services, ~$6.9B |  |
 | T126 | LYFT | transportation | see industry | Duet | in progress | Overflow (Duet large tech lane): Lyft, ride-hailing, ~$6.3B |  |
 
