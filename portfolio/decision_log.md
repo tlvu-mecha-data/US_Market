@@ -244,3 +244,23 @@ Buy price A$6.79 vs ~A$5.80 (US$3.83 / 0.66, Dec 23); intrinsic ~A$11.31. A$252M
 - Price $21.71; about 18x owner earnings of about $700m; $5.2bn debt and merger charges every quarter. About 0%/yr.
 ## 2026-12-23 — ELMD (Electromed): Watch, high risk (Duet, gap queue micro-caps)
 Buy price $16.60 vs $23.55 (Dec 23), ~11%/yr; intrinsic ~$27.66. Owner earnings ~$10.5M before interest; no debt, buybacks, passes 20c (43c). Flags: CEO change, receivables ~5 months of sales, shrinking hospital and distributor channels.
+
+## 2026-12-23 — TYGO — Too hard (Duet, gap queue micro-cap)
+- TYGO: Too hard. Operating losses; TTM profit is a one-off $14.6M sale gain; price under $1.
+- Revisit: after a year of operating profit and a price back above $1.
+
+## 2026-12-23 — IDN — Too hard (Duet, gap queue micro-cap)
+- IDN: Too hard. The largest customer (~29% of revenue) cut volumes 65-75%; future profit unknowable for now. Cash $13.2M, no debt.
+- Revisit: after two quarters show revenue without the volume from the largest customer.
+
+## 2026-12-23 — NSYS — Too hard (Duet, gap queue micro-cap)
+- NSYS: Too hard. Contract manufacturer with ~2% operating margin and $11M of debt against $3M cash.
+- Revisit: after a year of operating margin above ~4%.
+
+## 2026-12-23 — JG — Too hard (Duet, gap queue micro-cap)
+- JG: Too hard. Thin profit (~$1.5M on ~$60M revenue), China VIE, and trading under ~$50K a day.
+- Revisit: after a year of profit above ~$5M.
+
+## 2026-12-23 — SOGP — Too hard (Duet, gap queue micro-cap)
+- SOGP: Too hard. Recent results could not be verified (data stops in 2023, when it was losing money).
+- Revisit: once recent audited results can be read.
