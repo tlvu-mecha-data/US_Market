@@ -1059,3 +1059,9 @@ Water filters for hospitals and commercial buildings. Losses every year 2020-202
 
 ## 2026-12-23 — JVA (Coffee Holding): Too hard (Duet, gap queue micro-caps)
 Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net results 2019-2023 were losses or near zero (worst -$3.7M in FY2022); profitable FY2024 ($2.2M), FY2025 ($1.4M) and the last 12 months to July 2026 (~$4.7M). Margins are thin (gross ~16% of sales). Price $4.93 (Dec 23) is below book value of ~$5.43 a share; market value ~$28M; debt $2.2M, cash $2.9M. Reference only: trades below book, but earnings are not predictable.
+
+## 2026-12-23 — 153 no-revenue companies — Too hard (Duet tech large, gap queue)
+- Quick check of non-health companies with no revenue: all Too hard, no owner earnings to value. Tickers: NANO, LIS, LWLG, EVEX, MTC, NAUT, IMSR, SLI, ADUR, WRN, TMQ, NMG, BMM, SJT, EFTY, FEAM, PHOS, NKLR, AGXI, AREC, AMRO, FISN, SBMT, NTH, TMCR, GMTL, NPWR, BMMX, NAK, USBC, IONR, LTBR, GLDG, USDE, MINE, USAU, NVA, BBCI, SVIA, AIRJ, PLG, REA, HOVR, GOW, LCU, PZG, NICM, GRO, TRBG, NUCL, MDRN, FURY, GLND, TREO, APXC, PCLA, ONEN, FBDT, USGO, WWR, SAIH, AIOK, GRDX, SGLD, EMPD, VHC, ELBM, RML, ATLX, AIAI, CAST, STEX, NTIP, VGAS, BLIV, IPWR, XPL, OFAL, STI, NEXM, CHWM, WATR, STKE, RYDE, FFR, EDTK, TAOX, MEGL, WAVE, HDRN, FNUC, DSY, COPR, DCM, BMR, JAGU, BENF, VHUB, BIYA, AQB, VEEA, EVRL, GYRO, ATCX, ASTC, TPET, HSCS, SKYQ, ASTI, AUST, UCAR, LOOP, RAIN, CABR, AIMD, DUKR, AMOD, FMST, BAOS, BIOT, SNTG, MTR, CYN, WLDS, GBR, GDC, ALP, GYGY, ARAI, NCPL, SMX, SSM, POAS, AMST, RMSG, FRSX, EDVA, AQMS, AMSS, FOFO, IMTE, NXAT, STKH, SGRX, BGL, YMAT, AXG, AUUD, RETO, FLD, LAWR, TGHL, CHMI.
+- Not companies to study: ELC, TVE, GPJA, KTN, KTH are listed bonds or trust certificates, not common stock.
+- Handed back for a full study because they do have revenue: CDLR, NACB, CKX.
+- Reasons per company are in portfolio/too_hard.md; filings risk check not done (SEC site blocked).
