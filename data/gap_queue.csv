@@ -1613,7 +1613,7 @@ G-1611,PN,PN Smart Energy Ltd,business_services,Industrial and other distributio
 G-1612,NEPH,NEPHROS INC,medical_devices,Medical devices and supplies,Nasdaq,33,under $300M,22,yes,225361,,pass,insiders 16%,False,Duet,claimed (HC large lane)
 G-1613,PMN,ProMIS Neurosciences Inc.,pharma_biotech,Pharma and biotech,Nasdaq,33,under $300M,0,no,369030,yes,,,False,Duet,open
 G-1614,ODYS,Odysight.ai Inc.,it_services,IT services and systems,Nasdaq,33,under $300M,1,no,34545,,,losing money; thin trading ~$35K/day,False,Duet,open
-G-1615,IDN,"Intellicheck, Inc.",software,Software,Nasdaq,33,under $300M,24,yes,586914,,pass,insiders 14%,False,Duet,claimed (mid/small tech lane)
+G-1615,IDN,"Intellicheck, Inc.",software,Software,Nasdaq,33,under $300M,24,yes,586914,,pass,insiders 14%,False,Duet,done: Too hard (largest customer cutting volumes)
 G-1616,BLIV,BeLive Holdings,it_services,IT services and systems,Nasdaq,33,under $300M,1,no,52891,yes,,,True,Duet,open
 G-1617,HHS,HARTE HANKS INC,business_services,Equipment rental and business services,Nasdaq,33,under $300M,155,no,616181,,,losing money,False,Duet,open
 G-1618,ANGH,Anghami Inc,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,33,under $300M,99,no,14393,,,losing money; thin trading ~$14K/day,True,Duet,open
