@@ -4254,3 +4254,11 @@ Two Duet runs wrote up these five micro-cap financials the same day with differe
 - PKBK (Parke Bancorp): buy **cut to $25.90** (from $26.68), price $27.83. Two BSA/AML consent orders (FDIC and NJ regulator) in force since Q4 2020 per the FY2025 10-K; construction plus CRE about 43% of loans; cannabis deposits $61.9M. Risk raised to high, margin of safety 40%.
 ## 2026-12-23 — BOSC deeper look (HC small lane): wait; buy $3.53 unchanged (price $3.85). Dilution ~840K shares in Q4 2025, none since; no going-concern or delisting notice found.
 ## 2026-12-23 — PXED deeper look (HC small lane): wait; buy $17.00 unchanged (price $20.74). Sponsors ~68% of vote; managers sold $25-30 in 2026, no open-market buys.
+
+## 2026-12-23 — MOMO — Third look: Buy (small), buy $5.04 holds (Duet tech large)
+- Founder Tang Yan controls about 78% of votes; no insider buying below cash; VIEs 89% of revenue (2024); cash leaves China yearly through fees and dividends (10% tax). Q4 China revenue guided about -30%.
+- Bear floor: usable cash about $5.77 per ADS with no business value (about $4.10 if only half reachable) vs price $4.14. Recheck after Q1 2027.
+
+## 2026-12-23 — YB — Third look: Wait, buy $17.21 holds (Duet tech large)
+- Founder Rui Fang has about 91% of votes and personally owns 79% of the VIE. System-services fees (55% of revenue) flat in Q3; new rules from Sep 30, 2026 may cut them. Bought shares privately from a HIKE Capital-linked entity at $11.00 in October.
+- Recheck at Q4 2026 results (about March 2027): buy if system-services fees hold near RMB780M a quarter.

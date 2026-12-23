@@ -71,3 +71,36 @@ Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
 - **China and ADR risk:** about 74% of cash sits in the PRC companies and pays 10% withholding tax when sent out (20-F). VIE structure. No new US delisting step found: PCAOB inspections of China auditors have continued since the 2022 agreement [Reference: Mayer Brown, Sep 2026].
 - **Biggest business risk:** the China apps shrinking faster than overseas apps grow (Q4: China ~-30%).
 - **Change:** owner earnings cut from ~$95M to ~$78M for the weaker Q4 outlook. Value $9.13 → $8.39 a share. The price is still below the cash after a 30% haircut, so the buy price stays well above the price.
+
+
+## Third look (2026-12-23, deepest; Duet tech large lane)
+
+**Call: Buy, small position. Buy price $5.04 holds (price $4.14, Webull close Dec 23).** What would change it: China revenue still falling about 30% after Q1 2027, or cash spent on more acquisitions instead of returned.
+
+**Latest numbers** [Fact: Q3 2026 release and call, Dec 7, 2026, via Webull and Finviz]
+- Q3 2026 revenue RMB2.41B (-9%): China RMB1.67B (-21%; Momo -20%, Tantan -27%), overseas RMB742M (+39%, now 31% of revenue). GAAP operating income RMB233M.
+- Q4 2026 guide RMB2.14-2.24B (-13% to -17%); China about -30% at the midpoint. The CEO said "we haven't yet seen clear sign that it has bottomed out"; top spenders still active but spending less; a small rise in the revenue share paid to agencies in Q4; more cost cuts planned for early 2027; no 2027 guidance until the next call.
+- Overseas: Yaahlan (Middle East) profitable since Q2 2026, Amar near breakeven, SoulChill flat after removal from Turkey's App Store, Happn growing outside its old European markets. Bought the dating app Inner Circle at end-September (impact "fairly immaterial").
+- Paying users: Momo 3.7M (-0.2M in the quarter), Tantan 0.5M.
+
+**Who controls it** [Fact: Schedule 13D/A Amendment 7, Sep 23, 2025]
+- Founder and CEO Tang Yan has sole voting power over 91.2M shares (80.4M Class B at 10 votes each, plus 10.9M option shares): 28.6% of shares and, by our count, about 78% of the votes [Inference: arithmetic from the filing]. In Sep 2025, 40.2M Class B shares moved for nothing to a trust owned by Ms. Zhang, for estate planning, with Tang keeping the votes. No pledges disclosed.
+- Insider trading: no open-market buying or selling by Tang or directors in 2025-26 [Fact: 13D/A; Webull insider data]. [Inference] The founder has not bought shares even though the stock trades below its cash, which is a mild negative.
+
+**VIE and cash** [Fact: FY2024 and FY2025 20-F]
+- Hello Group (Cayman) owns none of the Chinese operating companies (Beijing Momo Technology, Tantan, and others); it controls them by contracts (exclusive service, call option, equity pledge, voting proxies). These VIEs made 88.9% of revenue in 2024 (95.7% in 2022), falling as overseas grows.
+- Cash moves out by service fees and dividends: in 2024 the VIEs paid RMB3.1B of fees to the group's subsidiaries, and Beijing Momo IT declared RMB6.0B of dividends to its Hong Kong parent (RMB4.0B paid in 2024, RMB2.0B in Q1 2025). PRC dividends pay 10% withholding tax (RMB14.5M booked in Q3 2026).
+- At end-2025 about 74% of the RMB8.56B of cash and investments was in PRC entities (prior revision, 20-F consolidating schedule). [Inference] The record shows cash does come out every year, which is why we count 70% of it, not zero.
+- Auditor: a PCAOB-registered firm whose China work the PCAOB can inspect since Dec 2022; a future US delisting list cannot be ruled out [Fact: 20-F].
+
+**Capital allocation record**
+- Dividends paid US$127M (2022), US$137M (2023), US$99M (2024), US$48M (2025) [Fact: 20-F]; in 2026 to September RMB281M dividends and RMB505M buybacks [Fact: Q3 release]. Total buybacks about US$442M at an average US$6.14 per ADS [Reference: release summary], so past buybacks were above today's price.
+- Acquisitions: Tantan (2018) later needed large write-downs [Reference]; Inner Circle (2026) is small. [Inference] Returns have been large relative to the company's size, but are shrinking as profit falls.
+
+**Bear case: what would make $5.04 wrong**
+1. China profit falls faster than overseas grows and the group stops making money. At about -30% China revenue, the group was still profitable in Q3, but Q4 is the first full quarter at that pace [Inference].
+2. Cash is spent on overseas acquisitions instead of returned, so the 70% we count never reaches owners.
+3. The cash cannot leave China because of new rules on dividends or foreign exchange [Inference].
+4. A US delisting step against China ADRs [Reference].
+
+Numbers for the bear case [Inference]: if owner earnings drop to zero, value is only the usable cash, about $828M after the 30% cut and the short-term loan, or about $5.77 per ADS. That is still above the $5.04 buy price and the $4.14 price. If only half the cash is reachable, the floor is about $4.10, about today's price. So at $4.14 the price already assumes a lot of the bad case.
