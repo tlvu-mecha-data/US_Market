@@ -2610,3 +2610,4 @@ by the screening code; move one here when a person has looked at it.
 | OXBR | insurance | 2026-12-23 | unpredictable cash flow | Oxbridge Re: Tiny Cayman reinsurer with ~$2M of revenue, losing money; price $0.60, below the $1 listing minimum. (Webull, Duet) | n/a |
 | OPAD | real_estate | 2026-12-23 | unpredictable cash flow | Offerpad: Home-flipping company losing money; price $0.80, down from $26.70 in a year (reverse split likely); thin trading ~$49K a day. (Webull, Duet) | n/a |
 | YDKG | banks | 2026-12-23 | unpredictable cash flow | Yueda Digital: Losing money; price $0.54, ~$3M market value, below the $1 listing minimum. (Webull, Duet) | n/a |
+| CWD | real_estate | 2026-12-23 | leverage | CaliberCos: Real estate fund manager losing money with negative book value; price $0.24, ~$3M market value. (Webull, Duet) | n/a |

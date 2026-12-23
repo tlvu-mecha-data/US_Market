@@ -1708,3 +1708,6 @@ Home-flipping company losing money; price $0.80, down from $26.70 in a year (rev
 
 ## 2026-12-23 — YDKG (Yueda Digital): Too hard (Duet, gap queue financial micro-caps)
 Losing money; price $0.54, ~$3M market value, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — CWD (CaliberCos): Too hard (Duet, gap queue financial micro-caps)
+Real estate fund manager losing money with negative book value; price $0.24, ~$3M market value. Source: Webull snapshot and statements, Dec 23.
