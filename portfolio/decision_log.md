@@ -450,3 +450,75 @@ Texas cold-pressed juice maker; IPO January 2026 at $7.50 ($20M raised). Only th
 ## 2026-12-23 — VCEL — Too hard; TLX, AKO-A — skipped, no Webull statements (Duet gap queue)
 ## 2026-12-23 — HCM, LKFT — Too hard (Duet gap queue)
 - Profit came from one-off gains or payments.
+
+## 2026-12-23 — ELVA — Too hard (Duet, gap queue micro-cap)
+- ELVA: Too hard. Fails the micro-cap screen: dilution 15%/yr.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — GVAI — Too hard (Duet, gap queue micro-cap)
+- GVAI: Too hard. Fails the micro-cap screen: no revenue in Webull data; profit likely from blank-check trust income [Inference].
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — DUOT — Too hard (Duet, gap queue micro-cap)
+- DUOT: Too hard. Fails the micro-cap screen: dilution 35%/yr.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — AISP — Too hard (Duet, gap queue micro-cap)
+- AISP: Too hard. Fails the micro-cap screen: dilution 19%/yr.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — ENRD — Too hard (Duet, gap queue micro-cap)
+- ENRD: Too hard. Fails the micro-cap screen: no revenue in Webull data; profit likely from blank-check trust income [Inference].
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — SPCB — Too hard (Duet, gap queue micro-cap)
+- SPCB: Too hard. Fails the micro-cap screen: dilution 200%/yr.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — WETH — Too hard (Duet, gap queue micro-cap)
+- WETH: Too hard. Fails the micro-cap screen: dilution 86%/yr.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — FIEE — Too hard (Duet, gap queue micro-cap)
+- FIEE: Too hard. Fails the micro-cap screen: dilution 56%/yr.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — ATTT — Too hard (Duet, gap queue micro-cap)
+- ATTT: Too hard. Fails the micro-cap screen: dilution 28%/yr; data gaps: no balance sheet; HKD; thin trading ~$41K/day.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — SNAL — Too hard (Duet, gap queue micro-cap)
+- SNAL: Too hard. Fails the micro-cap screen: cash ~5 months of losses.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — SAGT — Too hard (Duet, gap queue micro-cap)
+- SAGT: Too hard. Fails the micro-cap screen: dilution 16%/yr; data gaps: MYR.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — MSGM — Too hard (Duet, gap queue micro-cap)
+- MSGM: Too hard. Fails the micro-cap screen: dilution 60%/yr.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — LEDS — Too hard (Duet, gap queue micro-cap)
+- LEDS: Too hard. Fails the micro-cap screen: dilution 19%/yr; thin trading ~$15K/day.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — GIGM — Too hard (Duet, gap queue micro-cap)
+- GIGM: Too hard. Fails the micro-cap screen: thin trading ~$8K/day.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — MBAI — Too hard (Duet, gap queue micro-cap)
+- MBAI: Too hard. Fails the micro-cap screen: thin trading ~$21K/day.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — AGMH — Too hard (Duet, gap queue micro-cap)
+- AGMH: Too hard. Fails the micro-cap screen: dilution 53%/yr; thin trading ~$44K/day.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — CHR — Too hard (Duet, gap queue micro-cap)
+- CHR: Too hard. Fails the micro-cap screen: dilution 98%/yr; thin trading ~$20K/day.
+- Revisit: after the flagged problem is gone for a full year.
+
+## 2026-12-23 — ELPW — Too hard (Duet, gap queue micro-cap)
+- ELPW: Too hard. Fails the micro-cap screen: cash ~0 months of losses; data gaps: balance sheet stale (2024-09-30); share counts look odd in s.
+- Revisit: after the flagged problem is gone for a full year.
