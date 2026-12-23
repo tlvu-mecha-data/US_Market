@@ -741,7 +741,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0729 | JLHL | Julong Holding Ltd | business_services | 308 | 21 | yes | 10,248K |  |  |  | Duet | open |
 | G-0730 | VCRE | Vicore Pharma Holding AB | pharma_biotech | 307 | 0 | no | 46K | yes |  | thin trading ~$46K/day | Duet | done (HC small lane, Too hard) |
 | G-0731 | PLX | Protalix BioTherapeutics, Inc. | pharma_biotech | 306 | 87 | yes | 4,363K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0732 | FRD | FRIEDMAN INDUSTRIES INC | materials | 306 | 886 | yes | 1,579K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0732 | FRD | FRIEDMAN INDUSTRIES INC | materials | 306 | 886 | yes | 1,579K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0733 | BRBS | BLUE RIDGE BANKSHARES, INC. | banks | 305 | 79 | no | 965K |  |  |  | Duet | open |
 | G-0734 | AVIR | Atea Pharmaceuticals, Inc. | pharma_biotech | 305 | 217 | no | 1,441K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0735 | SMRT | SmartRent, Inc. | it_services | 305 | 157 | no | 2,593K |  |  |  | Duet tech large | done: Too hard |

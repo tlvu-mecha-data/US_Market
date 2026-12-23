@@ -730,7 +730,7 @@ G-0728,RXST,"RxSight, Inc.",medical_devices,Medical devices and supplies,Nasdaq,
 G-0729,JLHL,Julong Holding Ltd,business_services,Engineering and construction services,Nasdaq,308,$300M-$1B,21,yes,10248036,,,,True,Duet,open
 G-0730,VCRE,Vicore Pharma Holding AB,pharma_biotech,Pharma and biotech,Nasdaq,307,$300M-$1B,0,no,45998,yes,,thin trading ~$46K/day,False,Duet,"done (HC small lane, Too hard)"
 G-0731,PLX,"Protalix BioTherapeutics, Inc.",pharma_biotech,Pharma and biotech,NYSE,306,$300M-$1B,87,yes,4363372,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0732,FRD,FRIEDMAN INDUSTRIES INC,materials,Steel and primary metals,Nasdaq,306,$300M-$1B,886,yes,1579428,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0732,FRD,FRIEDMAN INDUSTRIES INC,materials,Steel and primary metals,Nasdaq,306,$300M-$1B,886,yes,1579428,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0733,BRBS,"BLUE RIDGE BANKSHARES, INC.",banks,Banks,NYSE,305,$300M-$1B,79,no,965093,,,,False,Duet,open
 G-0734,AVIR,"Atea Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,305,$300M-$1B,217,no,1440995,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0735,SMRT,"SmartRent, Inc.",it_services,IT services and systems,NYSE,305,$300M-$1B,157,no,2592552,,,,False,Duet tech large,done: Too hard
