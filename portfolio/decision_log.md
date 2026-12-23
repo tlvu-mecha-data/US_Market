@@ -2936,3 +2936,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — STRR — Too hard (Duet tech large, gap queue micro-cap)
 - STRR: Too hard (unpredictable cash flow). revenue about $214M on the gap list; gap list screen: losing money; losses (EPS TTM -3.1001); Webull market value about $31M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — DLHC — Too hard (Duet tech large, gap queue micro-cap)
+- DLHC: Too hard (unpredictable cash flow). revenue about $210M on the gap list; gap list screen: losing money; losses (EPS TTM -1.9244); Webull market value about $29M.
+- Revisit: after two years of operating profit with a stable share count.
