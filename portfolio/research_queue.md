@@ -2710,7 +2710,7 @@ Murphy said "Continue all studies" (2026-12-23, 00:23 UTC). Largest names left i
 | 87-3 | ~~GBDC~~ | asset_managers_brokers | neutral | Duet | done | Deep dive done Duet 2026-12-23: Watch, buy $7.55 vs $11.65 (~10%/yr). Risk: FY2026 earnings drop, credit marks | 2026-12-23 |
 | 87-4 | ~~FSK~~ | asset_managers_brokers | neutral | Duet | done | Done Duet 2026-12-23: Too hard (NAV per share down 31% since FY2021, losses TTM) |
 | 87-5 | ~~LTC~~ | real_estate | neutral | Duet | done | Deep dive done Duet 2026-12-23: Watch, buy $17.10 vs $44.37 (~5%/yr). Risk: SHOP shift, flat per-share growth | 2026-12-23 |
-| 87-6 | PSEC | asset_managers_brokers | neutral | Duet | in progress | No write-up yet: Prospect Capital (BDC), $0.7B after a big fall | 2026-12-23 |
+| 87-6 | ~~PSEC~~ | asset_managers_brokers | neutral | Duet | done | Done Duet 2026-12-23: Too hard (NAV per share down 28% since FY2024, losses in two of five years, opaque values) | 2026-12-23 |
 
 ## Duet lane: mid/small tech and comm, Dec 23 additions
 
