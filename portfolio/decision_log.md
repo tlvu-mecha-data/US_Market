@@ -1055,3 +1055,7 @@ Water filters for hospitals and commercial buildings. Losses every year 2020-202
 ## 2026-12-23 — Micro-caps batch 2 (gap queue, Duet)
 - Watch: RCMT $16.46 ($31.49, ~5%/yr), OFLX $11.27 ($21.50), RGCO $9.81 ($23.09, utility, book method), RELL $6.43 ($15.84). None near a buy price.
 - Too hard: IDR (gold, dilution, small auditor), AENT (going-concern history, related party, thin float), SND (weak profit, customer concentration), ASYS (losses, dilution), MTRX (operating losses every year), ALTO (losses, tax-credit profit).
+- INGM: Too hard (1.7% margin, ~$2.9B net debt, Platinum control; 20%-a-year price ~$3.66)
+
+## 2026-12-23 — JVA (Coffee Holding): Too hard (Duet, gap queue micro-caps)
+Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net results 2019-2023 were losses or near zero (worst -$3.7M in FY2022); profitable FY2024 ($2.2M), FY2025 ($1.4M) and the last 12 months to July 2026 (~$4.7M). Margins are thin (gross ~16% of sales). Price $4.93 (Dec 23) is below book value of ~$5.43 a share; market value ~$28M; debt $2.2M, cash $2.9M. Reference only: trades below book, but earnings are not predictable.
