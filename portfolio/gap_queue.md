@@ -1458,7 +1458,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1446 | CANG | Cango Inc. | banks | 53 | 117 | no | 1,318K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1447 | INKT | MiNK Therapeutics, Inc. | pharma_biotech | 53 | 0 | no | 190K | yes |  |  | Duet tech large | done: Too hard |
 | G-1448 | USIO | Usio, Inc. | payments | 53 | 95 | no | 285K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
-| G-1449 | TCBS | Texas Community Bancshares, Inc. | banks | 53 | 17 | yes | 222K |  | pass | insiders 26% | Duet | claimed (HC large lane) |
+| G-1449 | TCBS | Texas Community Bancshares, Inc. | banks | 53 | 17 | yes | 222K |  | pass | insiders 26% | Duet | done: Too hard, uneven profit (Duet HC large lane) |
 | G-1450 | BWEN | BROADWIND, INC. | materials | 53 | 118 | no | 348K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1451 | LNSR | LENSAR, Inc. | medical_devices | 53 | 60 | yes | 249K |  | fail | cash ~4 months of losses; insiders 20% | Duet | done (HC small lane, Too hard) |
 | G-1452 | AMBR | Amber International Holding Ltd | banks | 52 | 54 | yes | 2,170K |  | fail | dilution 20%/yr; insiders 0%; data gaps: no insider change given | Duet | claimed (HC large lane) |

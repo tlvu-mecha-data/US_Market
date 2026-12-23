@@ -2413,3 +2413,6 @@ Chinese firm turned bitcoin miner; losing money; per-share data broken; price do
 
 ## 2026-12-23 — USIO (Usio): Too hard (Duet, gap queue financial micro-caps)
 Payment processor with about $95M of sales, around breakeven or losing in most years; thin margins. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — TCBS (Texas Community Bancshares): Too hard (Duet, gap queue financial micro-caps)
+Mineola, Texas savings bank; losses in 2023 and 2024, ROE under 6% otherwise; $8.7M of foreclosed property (OREO) with write-downs in Q3 2026; small bank purchase (San Jacinto) pending, due early 2027. Price $18.01 vs book $19.05. Source: Webull snapshot and statements, Dec 23.
