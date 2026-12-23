@@ -1218,6 +1218,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CAKE](../industries/restaurants_leisure/CAKE/research.md) | restaurants_leisure | neutral | $94.21 | 2026-12-22 | $59.73 | **$33.11** | 184.5% above | -1.8% | 28.9% | — | EV/OE 24.3x | 2026-12-22 |
 |  | [YORW](../industries/utilities/YORW/research.md) | utilities | tailwind | $30.69 | 2026-12-22 | $14.37 | **$10.78** | 184.7% above | 3.2% | 8.9% | 8.3% | P/B 1.67x | 2026-12-22 |
 |  | [FTS](../industries/utilities/FTS/research.md) | utilities | tailwind | $58.80 | 2026-12-22 | $27.53 | **$20.65** | 184.8% above | 3.0% | 7.7% | 7.3% | P/B 1.94x | 2026-12-22 |
+|  | [INIO](../industries/electrical_equipment/INIO/research.md) | electrical_equipment | tailwind | $15.19 | 2026-12-22 | $12.95 | **$5.33** | 185.1% above | 1.1% | — | — | EV/OE 31.3x | 2026-12-23 |
 |  | [CNQ](../industries/energy/CNQ/research.md) | energy | neutral | $45.88 | 2026-12-22 | $31.76 | **$16.09** | 185.1% above | -1.8% | — | — | EV/OE 17.3x | 2026-12-22 |
 |  | [CARS](../industries/internet_platforms/CARS/research.md) | internet_platforms | neutral | $16.93 | 2026-12-22 | $14.92 | **$5.94** | 185.1% above | 4.6% | — | 6.7% | EV/OE 14.9x | 2026-12-22 |
 |  | [ETN](../industries/electrical_equipment/ETN/research.md) | electrical_equipment | tailwind | $329.44 | 2026-12-22 | $179.98 | **$115.49** | 185.3% above | 0.9% | 18.1% | 118.6% | EV/OE 30.4x | 2026-12-18 |
