@@ -280,3 +280,7 @@ Almost no operating business (revenue $2M in 2025; operating loss $15M). 2025's 
 
 ## 2026-12-23 — CPIX (Cumberland Pharmaceuticals): Too hard (Duet, gap queue micro-caps)
 Operating losses every year 2020-2025 ($3-10M). Q3 2026 profit of $78M is a one-time gain recorded as discontinued operations (it sold its main product lines); what remains had $2.2M of Q3 revenue and a $1.9M operating loss. Cash $80.6M (~$5.38 a share) vs $9.70 price (Dec 23), no debt. Profit screen passed only because of the sale gain.
+## 2026-12-23 — BOSC (BOS) — Watch, buy price $3.53 (Duet)
+- Price $3.91 (Webull 2026-12-23). Deep dive: electronic components and RFID for defense and industry at ~8.5x owner earnings. Expected ~16%/yr.
+- Main risk: defense orders slowing, or more share sales.
+- Write-up: industries/tech_hardware/BOSC/.

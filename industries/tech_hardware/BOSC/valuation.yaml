@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "BOSC"
+name: "B.O.S. Better Online Solutions Ltd."
+industry: "tech_hardware"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high               # micro-cap (~$28M) Israeli supplier of electronic components, RFID and robotics for defense and industrial customers; thin margins; sold new shares through an at-the-market program
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull FY2022-FY2025 income, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; BOS backlog release (Dec 2026, via finviz); ATM program report (panabee, Sep 2025); Webull price (data.sec.gov blocked from Duet)"
+notes: "Deep dive 2026-12-23 (Duet, mid/small tech lane, gap-queue micro-cap). Revenue $41.5M, 44.2M, 39.9M, 50.6M (2022-2025); TTM ~$51.8M. GAAP operating profit $1.8M, 2.4M, 1.4M, 2.9M; TTM ~$2.8M ($0.3M, $0.7M, $1.1M, $0.7M). Cash $11.4M, debt $2.4M. Record backlog $35M at Sep 30 2026 (+45% since Dec 2025), mainly defense orders; ~$24M due in 2027; company expects 2026 revenue and profit above 2025. Caution checks run today: an at-the-market share sale program of up to $4M (A.G.P., Sep 15 2025); shares out rose from ~6.3M (2025 average) to 7.07M (Sep 2026), about 12% in a year [Fact; Webull]. Searches for going-concern, reverse-split and delisting news found none [Search, 2026-12-23]. Not checked: auditor and related-party notes (SEC site blocked)."
+
+market:
+  price: 3.91             # Webull 2026-12-23
+  price_date: "2026-12-23"
+  price_source: "Webull"
+  diluted_shares_m: 7.21   # diluted average Q3 2026
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1.5
+  long_term_debt: 0.9
+  lease_liabilities: 0
+  cash: 11.4
+  short_term_investments: 0
+  operating_cash_needed: 3
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 41.5, net_income: 1.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 44.2, net_income: 2.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 39.9, net_income: 2.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 50.6, net_income: 3.6, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2.6  # UNLEVERED. Operating profit ~$2.9M (2025 and TTM) x (1 - 10% tax; Israeli losses carried forward) ≈ $2.6M; capex about equal to D&A [Inference]
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.1
+  growth_1_5: 0.06               # [Inference]
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 10                 # [Guess]
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override: 
