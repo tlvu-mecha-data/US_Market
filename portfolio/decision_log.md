@@ -27,3 +27,6 @@
 
 ## 2026-12-23 — BHF (Brighthouse Financial) — second look, stays Too hard (Duet)
 - Dec 7, 2026: the agreed $70-a-share cash sale to an Aquarian Capital affiliate was ended (no binding financing; regulators had not approved). Stock fell ~20% that day and is $25.94, 0.30x book. A new sale process has started. Still Too hard (variable-annuity marks); paper buy unchanged.
+
+## 2026-12-23 — Second looks at Too hard names (Duet): HHH, JXN, LNC, RITM, SOFI, BWIN stay Too hard
+- HHH: Pershing Square (~47%) is turning it into an insurance-led holding company; too new to value. JXN: a Dec 15 outside report (QVT) questions its capital-return pace. LNC, RITM, SOFI, BWIN: nothing new that changes the reasons.

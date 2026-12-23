@@ -31,4 +31,4 @@
 Paper value only: P/B tied to ROE, sustainable ROE 6%, keeps all, exit P/B 0.9x, 40% margin of safety. Expected return at today's price: 6.4% a year, against the 20% target.
 
 ## 6. Decision
-**Too hard**: Lumpy land and condo sales make yearly profit swing (EPS -$11.13 in 2023, $3.96 in 2024), ROE has been 2-8%, and in 2025 Pershing Square took control to turn it into a diversified holding company, so the future business is not yet known.
+**Too hard**: Lumpy land and condo sales make yearly profit swing (EPS -$11.13 in 2023, $3.96 in 2024), ROE has been 2-8%, and in 2025 Pershing Square took control to turn it into a diversified holding company, so the future business is not yet known. Second look Dec 23: stays Too hard; the plan to become an insurance-led holding company is still new.

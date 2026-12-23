@@ -31,4 +31,4 @@
 Paper value only: P/B tied to ROE, sustainable ROE 10%, keeps 60%, exit P/B 0.9x, 40% margin of safety. Expected return at today's price: 11.3% a year, against the 20% target.
 
 ## 6. Decision
-**Too hard**: GAAP profit and book value swing by billions with variable-annuity hedge marks (EPS $69.75 in 2022, -$0.24 in 2025), so neither P/B-ROE nor owner earnings can be pinned down; same treatment as Equitable.
+**Too hard**: GAAP profit and book value swing by billions with variable-annuity hedge marks (EPS $69.75 in 2022, -$0.24 in 2025), so neither P/B-ROE nor owner earnings can be pinned down; same treatment as Equitable. Second look Dec 23: stays Too hard; an outside report now questions the pace of buybacks and dividends.

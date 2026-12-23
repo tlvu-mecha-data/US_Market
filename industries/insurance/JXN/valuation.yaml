@@ -5,14 +5,15 @@ name: Jackson Financial Inc.
 industry: insurance
 type: financial
 status: too_hard
-too_hard_reason: GAAP profit and book value swing by billions with variable-annuity hedge marks (EPS $69.75 in 2022, -$0.24 in 2025), so neither P/B-ROE nor owner earnings can be pinned down; same treatment
-  as Equitable.
+too_hard_reason: 'GAAP profit and book value swing by billions with variable-annuity hedge marks (EPS $69.75 in 2022, -$0.24 in 2025), so neither P/B-ROE nor owner earnings can be pinned down; same treatment
+  as Equitable. Second look Dec 23: stays Too hard; an outside report now questions the pace of buybacks and dividends.'
 risk: high
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
 notes: 'TTM EPS $12.16 (9.1x), book $127.63/share (0.87x, includes preferred), dividend $3.20 (2.9%). EPS swings with hedging: $36.17 (2021), $69.75 (2022), $10.76 (2023), $11.74 (2024), -$0.24 (2025).
-  Share count down from 94m (2021) to 66m on heavy buybacks.'
+  Share count down from 94m (2021) to 66m on heavy buybacks. Second look Dec 23: on Dec 15, 2026 investor QVT Financial published a report questioning whether Jackson can keep returning capital at its current
+  pace; Barclays downgraded it to equal-weight on Dec 4 (Benzinga via Webull news).'
 market:
   price: 110.77
   price_date: '2026-12-19'

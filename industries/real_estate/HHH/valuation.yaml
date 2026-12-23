@@ -5,14 +5,15 @@ name: Howard Hughes Holdings Inc.
 industry: real_estate
 type: financial
 status: too_hard
-too_hard_reason: Lumpy land and condo sales make yearly profit swing (EPS -$11.13 in 2023, $3.96 in 2024), ROE has been 2-8%, and in 2025 Pershing Square took control to turn it into a diversified holding
-  company, so the future business is not yet known.
+too_hard_reason: 'Lumpy land and condo sales make yearly profit swing (EPS -$11.13 in 2023, $3.96 in 2024), ROE has been 2-8%, and in 2025 Pershing Square took control to turn it into a diversified holding
+  company, so the future business is not yet known. Second look Dec 23: stays Too hard; the plan to become an insurance-led holding company is still new.'
 risk: high
 tailwind: neutral
 updated: '2026-12-22'
 source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $2.90 (25x), book $83.20/share (0.88x), no dividend. EPS $4.73 (2016), -$11.13 (2023, Seaport write-down), $2.21 (2025). Book per share $64.53 (2016) to $63.59 (2025), then up after Pershing
-  Square bought 9m new shares at $100 in May 2025 [Reference]. Spun off Seaport Entertainment in 2024.
+notes: 'TTM EPS $2.90 (25x), book $83.20/share (0.88x), no dividend. EPS $4.73 (2016), -$11.13 (2023, Seaport write-down), $2.21 (2025). Book per share $64.53 (2016) to $63.59 (2025), then up after Pershing
+  Square bought 9m new shares at $100 in May 2025 [Reference]. Spun off Seaport Entertainment in 2024. Second look Dec 23: Pershing Square owns about 47% and is selling real estate while moving into insurance,
+  which Bill Ackman likens to Berkshire Hathaway (Benzinga via Webull news, Dec 16, 2026).'
 market:
   price: 73.55
   price_date: '2026-12-19'
