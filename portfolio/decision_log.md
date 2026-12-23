@@ -3072,3 +3072,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — NTRP — Too hard (Duet tech large, gap queue micro-cap)
 - NTRP: Too hard (unpredictable cash flow). revenue about $5M on the gap list; gap list screen: losing money; losses (EPS TTM -1.2763); Webull market value about $12M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — SMJF — Too hard (Duet tech large, gap queue micro-cap)
+- SMJF: Too hard (dilution). revenue about $14M on the gap list; gap list screen: losing money; losses (EPS TTM -0.0278); price $0.48 vs a 52-week high of $11.48, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value about $14M.
+- Revisit: after two years of operating profit with a stable share count.
