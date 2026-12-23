@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Humana Q3
 notes: "Deep dive 2026-12-22 (Duet). Adjusted EPS fell from ~$25 (2020) to ~$15 (2025) and ~$9.50 (2026 guide, star-rating cut) [Reference]. Bonus year 2028 stars: ~95% of members in 4+ star plans (4.17) [Reference]. Dec 2026 update: 2027 adjusted EPS at least $20; 2028 at least $42; 11-15% a year after [Reference]. 2027 cost trend 8-9%, Part D 14-15% [Reference]. Insurer treatment as UNH/CI/ELV/CVS: all cash and investments treated as needed to back policies (not taken off EV)."
 
 market:
-  price: 422.90  # USD per share
-  price_date: "2026-12-22"
+  price: 434.76  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 121
 

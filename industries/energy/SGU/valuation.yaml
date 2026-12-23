@@ -13,8 +13,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Delivers home heating oil and propane and services heating and cooling equipment for ~400,000 customers in the US Northeast; a partnership that issues K-1 tax forms [Reference]. Customer numbers tend to shrink as homes switch to gas and heat pumps [Inference]. Profit swings with winter weather and hedges [Inference]."
 market:
-  price: 12.80  # USD per share
-  price_date: "2026-12-22"
+  price: 12.62  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 33.1
 balance_sheet:

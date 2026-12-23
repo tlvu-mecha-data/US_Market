@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026, Q3 20
 notes: "Deep dive 2026-12-22 (Duet, small US real estate). Revenue $2.91B (2021, boom), 2.71B, 2.47B, 2.74B, 3.29B (2025); TTM $3.71B. GAAP operating profit $186M (2022), 125M, 163M, 234M (2025); TTM ~$276M. Pre-tax TTM ~$247M. Warehouse loans ($1.34B) are matched by agency loans held for sale and are left out of debt; corporate debt $878M; cash $240M. Diluted shares ~253M include partnership units exchangeable into stock; minority interest on the balance sheet is mostly those units, so it is set to zero here to avoid counting them twice."
 
 market:
-  price: 10.56  # USD per share
-  price_date: "2026-12-22"
+  price: 10.52  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 253
 

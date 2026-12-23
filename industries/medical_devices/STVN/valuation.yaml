@@ -13,8 +13,8 @@ source: "Webull annual 2021-2025 income (EUR), quarters Q4 2025-Q3 2026, Q3 2026
 notes: "Deep dive 2026-12-23 (Duet gap queue). Italian maker of glass vials, cartridges and pre-fillable syringes for drug makers, plus inspection machines. Owner earnings about $204m (EUR 174m) = operating income about EUR 232m over the last four quarters before EUR 24m of one-off charges (stock pay already a cost in it) after 25% tax; most capex (EUR 275m in 2025, well above depreciation of EUR 89m) is growth spending for new plants, so we count upkeep capex as equal to depreciation [Inference]."
 
 market:
-  price: 14.90
-  price_date: "2026-12-22"
+  price: 15.32  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 273.1
 

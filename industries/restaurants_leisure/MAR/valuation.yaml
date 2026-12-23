@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters Q4 2025-Q3 2026 (da
 notes: "Deep dive 2026-12-21 (Duet thread). Equity negative (-$5.1B at Q3 2026) from debt-funded buybacks, so ROE is meaningless; judged on return on assets, ROIC and the per-share retained earnings test. Revenue includes ~$20B of cost reimbursements passed through from hotel owners, so margins on reported revenue understate the fee business."
 
 market:
-  price: 400.42  # USD per share
-  price_date: "2026-12-22"
+  price: 399.05  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 261.2  # Q3 2026 diluted average (Webull)
 

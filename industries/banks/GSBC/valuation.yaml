@@ -12,8 +12,8 @@ source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
 notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Springfield, Missouri community bank (Great Southern Bank), run by the Turner family for decades
   [Reference]. Steady: ROE 10.5-13.2% every year 2021-25, EPS $5.26-6.19; book per share $46.98 (2021) to $57.50 (2025). Share count falls through buybacks. Price $67.61 = 1.19x book, ~11x TTM EPS $5.73.'
 market:
-  price: 67.61  # USD per share
-  price_date: "2026-12-22"
+  price: 67.66  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 10.67
 history:

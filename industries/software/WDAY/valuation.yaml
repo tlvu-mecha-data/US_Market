@@ -12,8 +12,8 @@ source: "Webull annual statements FY2022-FY2026 (fiscal years end 31 Jan), Q3 FY
 notes: "FY2026: net income 693, operating cash 2,939, capex 162, non-cash items (mostly stock pay) 2,010, buybacks 2,703. TTM EPS 4.95. FY2024 net income included a 1,058 deferred tax benefit. Q3 FY2027: cash and investments 5,643 + 232 long-term, debt 5,462, goodwill 5,229, equity 6,275, 239m shares."
 
 market:
-  price: 165.30  # USD per share
-  price_date: "2026-12-22"
+  price: 162.77  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 243
 

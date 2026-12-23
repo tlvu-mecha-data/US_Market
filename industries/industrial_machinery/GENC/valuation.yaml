@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes asphalt plants, pavers and industrial combustion systems for road building [Reference]. No debt; $160M of cash and marketable securities, more than half the market value [Fact]."
 market:
-  price: 20.76  # USD per share
-  price_date: "2026-12-22"
+  price: 20.82  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 14.7
 balance_sheet:

@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Split from Xperi in Oct 2022 (2022 'extra items' loss is the spin-off). Q4 2025 revenue $183M included large catch-up/settlement payments; 2026 quarters ran $80-105M. Owner earnings use a 2023-2025 average with acquired-patent amortization (~$60M/yr) partly added back."
 
 market:
-  price: 17.70  # USD per share
-  price_date: "2026-12-22"
+  price: 17.79  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 114.3  # diluted average Q3 2026
 

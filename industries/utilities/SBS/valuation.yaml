@@ -16,8 +16,8 @@ source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (BRL); Web
 notes: "3Q26 net income ~R$1.1B (-14% y/y; 3Q25 had a R$1.5B one-off court-claim gain), adjusted EBITDA ~R$3.6B (+14%); capex R$12B in 9M 2026 (+15%); total debt R$46.4B (+R$6.3B YTD); equity R$46.7B; dividends/JCP ~R$2.6B declared Nov 2026. 2025 net income R$8.46B included one-offs; 2024 R$9.58B included privatisation-related gains. Universalisation targets 2029-30 met ahead (118% water, 103% sewage connections 2024-26)."
 
 market:
-  price: 4.84  # USD per share
-  price_date: "2026-12-22"
+  price: 4.87  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 3507
 

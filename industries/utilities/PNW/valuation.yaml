@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; Pinnacle West Q3 2026 results a
 notes: "Q3 2026 EPS $3.49 (vs $3.39). 2026 EPS guide $5.05-5.25; long-term EPS growth 5-7% from 2024 midpoint. APS capex ~$2.6-2.7B a year 2026-28; rate base ~$12.2B (2024) → ~$15.7B (2028). Retail sales growth 8-10% through 2030; 5.8 GW committed load incl. 15+ data-center sites. Equity need $1.0-1.2B 2026-28 (most priced via forwards/ATM). Rate case: asks $609M net, 10.70% ROE, formula rate (FRAM); staff 9.55-9.80%; decision expected Dec 2026."
 
 market:
-  price: 100.05  # USD per share
-  price_date: "2026-12-22"
+  price: 98.79  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 122
 

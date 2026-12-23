@@ -12,8 +12,8 @@ source: "Webull annual statements FY2023-FY2026 (fiscal years end early July; sp
 notes: "TTM to Q1 FY2027 (2 Oct 2026): revenue 28,971, operating income 20,993, net income 19,422 (record NAND prices). Q1 FY2027 alone: revenue 11,031, net income 8,101. FY2023-25 were losses. Q1 FY2027: cash 5,136, long-term investments 2,289, no debt, equity 18,134; shares out 1,152m (diluted 1,232m), buybacks ~9.6B in treasury stock."
 
 market:
-  price: 86.34  # USD per share
-  price_date: "2026-12-22"
+  price: 87.31  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1232
 

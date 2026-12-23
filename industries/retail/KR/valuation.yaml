@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 (Kroger fiscal years, ending lat
 notes: "Deep dive 2026-12-22 (Duet). Q3 FY2026 (to 7 Nov 2026): sales 34.9B, identical sales ex fuel +0.1% (vs +2.6%), GAAP EPS $1.11 (vs -$2.02 after a $2.585B e-commerce fulfillment-center impairment a year earlier), adjusted $1.23 (+17%), adjusted FIFO operating profit 1.121B; e-commerce +16%, retail media +27%. FY2026 guide: adjusted EPS $5.20-5.35 (raised on lower LIFO), identical sales +0.2-0.8% (low end), adjusted FIFO operating profit $5.0-5.2B (low end), FCF $2.7-2.9B, capex $3.8-4.0B. New $2B buyback to end of FY2027; net debt/adjusted EBITDA 2.06. Shares fell from ~720m to 583m after the $7.5B ASR that followed the blocked Albertsons merger (Dec 2024). CEO Greg Foran."
 
 market:
-  price: 68.23  # USD per share
-  price_date: "2026-12-22"
+  price: 68.28  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 590     # 583m outstanding 7 Nov 2026, plus dilution
 

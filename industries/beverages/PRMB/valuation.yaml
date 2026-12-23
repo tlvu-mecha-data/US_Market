@@ -13,8 +13,8 @@ source: "Webull annual 2022-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balan
 notes: "Deep dive 2026-12-23 (Duet gap queue). Bottled and delivered water (Poland Spring, Pure Life, Primo, Sparkletts), formed by the Primo Water and BlueTriton merger in Nov 2024. One-off charges every quarter ($730m in 2025, about $284m over the last four quarters). Owner earnings about $700m = operating income before one-offs about $808m, counting half of those charges as a normal cost (about $650m), after 25% tax, plus depreciation and amortisation ($610m in 2025) above capex ($434m) [Inference]."
 
 market:
-  price: 21.71
-  price_date: "2026-12-22"
+  price: 21.63  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 365.2
 

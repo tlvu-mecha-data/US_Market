@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (years end ~31 Jan), quarters to
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). ~597 discount apparel and home stores for mostly African American families in the South and Mid-Atlantic [Reference; count from Webull news]. Q3 (to 31 Oct 2026): sales $212.6M (+7.9%), comparable sales +7.3% (ninth straight quarter up), adjusted loss $0.52/share, gross margin 40%; full-year sales guidance $902-910M; no debt, cash $50M; will resume buybacks under ~$40M left and dropped a $100M shelf (Webull news). FY2023 operating profit includes a ~$64M gain (sale-leaseback of distribution centres [Inference]). Leases (~$192M other liabilities) treated as rent."
 
 market:
-  price: 35.79  # USD per share
-  price_date: "2026-12-22"
+  price: 35.94  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 8.3    # FY2026 diluted average (Q3 FY2027 basic 8.2M, a loss quarter)
 

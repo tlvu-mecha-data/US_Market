@@ -14,8 +14,8 @@ source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and price (data.
 notes: "Second look 2026-12-22 (Duet, mid/small tech lane; was Too hard as too expensive to value). Revenue ~$1.47B TTM (quarters $437M, $355M, $314M, $367M). GAAP operating profit $26.9M, $13.8M, $7.6M, -$1.6M; TTM ~$46.7M after stock pay; falling through 2026. Debt $117M, cash $135M, equity $674M. Diluted shares ~108.7M (EagleTree owns most)."
 
 market:
-  price: 11.58  # USD per share
-  price_date: "2026-12-22"
+  price: 11.60  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 108.7   # diluted average Q3 2026
 

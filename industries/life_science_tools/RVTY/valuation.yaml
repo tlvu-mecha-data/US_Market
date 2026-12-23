@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Revvity Q
 notes: "Deep dive 2026-12-22 (Duet). PerkinElmer renamed Revvity after selling its analytical instruments arm (2023, ~$2.45B cash). Bought BioLegend (2021, ~$5.25B, part shares), which doubled goodwill. Revenue $3.8B (2020-21 Covid testing) -> $2.86B (2025). Q3 2026: pro forma organic +7%, adjusted EPS $1.37-1.38 [Reference]. 2026 guide (excluding China diagnostics): revenue ~$2.86B, organic ~+5%, adjusted EPS $5.40-5.45 [Reference]. Free cash flow ~$451M in nine months [Reference calc]. Debt $2.63B, cash $0.59B; buybacks slowed to $103M YTD [Reference]. Adjusted EPS leaves out ~$0.3B a year of deal amortization."
 
 market:
-  price: 157.03  # USD per share
-  price_date: "2026-12-22"
+  price: 157.83  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 115
 

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and Q1-Q3 2026; FY2025 lines che
 notes: "Deep dive 2026-12-18 (Duet thread). 2017 net income excludes the $5.9B one-off tax-reform gain. 2025 other_adjustments removes the $250M gain on asset sales. Maintenance capex = all capex (railroads must keep spending to keep the network; capex is 1.4-1.6x D&A every year). Valuation is UNP STANDALONE; the Norfolk Southern purchase is covered in research.md section 5."
 
 market:
-  price: 284.78  # USD per share
-  price_date: "2026-12-22"
+  price: 288.90  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 594.5  # Q3 2026 diluted weighted average (Webull); 594.2m outstanding
 

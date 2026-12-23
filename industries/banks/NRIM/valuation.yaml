@@ -18,9 +18,9 @@ notes: 'TTM EPS $2.48 (8.4x); 2025 EPS $2.87 was lifted by unusually high non-in
   on Oct 20, 2026 and expected to close about Jan 1, 2027 subject to regulators (price and stock/cash mix not checked), a Q3 2026 earnings miss and analyst target cuts; no going-concern, delisting, reverse
   split, auditor change or regulator action seen; related-party deals and lawsuits in the 10-K were not checked.'
 market:
-  price: 20.82
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 20.85  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 22.24
 history:
 - year: 2019

@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and ba
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Licence sales make quarters lumpy (Q4 2025 operating profit $109M vs ~$50M in Q1-Q3 2026). Acquired-intangible amortization ~$35M/yr added back. Cash includes some client settlement money."
 
 market:
-  price: 43.80  # USD per share
-  price_date: "2026-12-22"
+  price: 43.59  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 101.3  # diluted average Q3 2026
 

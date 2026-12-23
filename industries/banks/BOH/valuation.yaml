@@ -13,8 +13,8 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: TTM EPS $5.66 (10.3x), common book $37.78/share (1.55x) after taking out ~$345m of preferred stock issued in 2021 and 2024 (Webull's $46.57 includes it), dividend $2.80 (4.8%). ROE on start-of-year
   book 15-18% 2016-22, then 9.7-12.5% 2023-25 as deposit costs rose and low-yield bonds held down income. Price down from a 52-week high of $84.64.
 market:
-  price: 58.46  # USD per share
-  price_date: "2026-12-22"
+  price: 58.41  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 39.2
 history:

@@ -12,8 +12,8 @@ source: "Webull annual statements 2020-2025 and Q3 2026 balance sheet; GE Health
 notes: "Deep dive 2026-12-22 (Duet). Spun off from GE in Jan 2023; GE sold its remaining stake. 2025: revenue $20.6B, net income $2.08B. Q3 2026: revenue $5.5B (+7.2%, organic +6.2%), adjusted EBIT margin 16.6%, adjusted EPS $1.34, backlog $23.7B [Reference]. 2026 guide raised: organic ~4%, adjusted EBIT margin 15.5-15.7%, adjusted EPS $4.95-5.05, free cash flow $1.6B+ [Reference]. Buying SOFIE Biosciences for $945M cash (close 1H 2027); ~$2.3B of purchases so far in 2026 [Reference]. Dividend only $0.16/yr. Large pension plans (other liabilities $7.4B) not added to EV [Inference: deficit partly funded; TODO check 10-K]."
 
 market:
-  price: 78.54  # USD per share
-  price_date: "2026-12-22"
+  price: 79.06  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 458
 

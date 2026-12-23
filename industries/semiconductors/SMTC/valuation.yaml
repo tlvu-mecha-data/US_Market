@@ -14,8 +14,8 @@ source: "Webull annual statements FY2022-FY2026 (years end late January), quarte
 notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane, names only screened in an industry study). Revenue $741M (FY2022), $757M, $869M, $909M, $1,050M (FY2026); Q3 FY2027 $423M. Operating profit $144M, $84M, -$948M (Sierra Wireless write-down), -$96M, $1M; FY2027 quarters $26M, ~$56-75M, $111M. Q2 FY2027 net income lifted by a ~$101M tax benefit. Debt $493M, cash $251M. Diluted shares rose from ~64M to 101M after the 2024 share sale that repaid debt."
 
 market:
-  price: 117.24  # USD per share
-  price_date: "2026-12-22"
+  price: 116.48  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 101.2   # diluted average Q3 FY2027
 

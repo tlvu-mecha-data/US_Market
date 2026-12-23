@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters to Q3 2026, Q3 2026 balance sheet (da
 notes: "Deep dive 2026-12-22 (Duet small cap / foreign lane). Hospital devices: vascular and interventional access, surgical tools, and the vascular intervention business bought from Biotronik in 2025. Sold OEM unit Aug 2026 for $1.5B ($1.25B after tax); Acute Care and Urology sale to Intersurgical pending (close late 2026 or 2027, price not counted here). Continuing revenue ~$2.27B a year (Q3 2026 $568m). Company guides ~20% adjusted operating margin. Owner earnings ~$335m unlevered = ~$454m adjusted operating profit less ~$30m stock pay, after 21% tax [Inference]. Debt $1.62B, cash $430m (Q3 2026). Bought back 2.7m shares for $350m since July 2026."
 
 market:
-  price: 164.30  # USD per share
-  price_date: "2026-12-22"
+  price: 164.47  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 40.5   # shares outstanding Q3 2026 after buybacks
 

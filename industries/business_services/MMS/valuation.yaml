@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2026 (September year-end); FY2026 res
 notes: "Deep dive 2026-12-21 (Duet). FY2026: revenue $5.23B, operating income $613.5M (11.7%), net income $392.6M, EPS $7.27 (adj. $8.24 incl. ~$1.05 of one-off VA exam incentives), FCF only $69M (receivables up to $1.34B, DSO 93 days), buybacks ~$192M (diluted shares -7%). FY2027 guide: revenue $5.45-5.65B incl. Agile Defense (~$450M a year), adj. EPS $7.50-8.00, adj. EBITDA margin ~12.8%, FCF $700-800M, interest ~$110M, leverage ~2.3x. Agile Defense price ~$660M per a reference headline (TODO confirm). VA MDE re-bid: 5-year term, no incentives."
 
 market:
-  price: 61.01  # USD per share
-  price_date: "2026-12-22"
+  price: 60.60  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 53.0   # 52.5M outstanding (Webull FY2026) plus ~0.5M dilution
 

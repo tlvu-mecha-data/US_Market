@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025 income (USD), cash flow 2023-2025, Q3 2026 bala
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Spun off from Novartis April 2019. Owner earnings ~$1.75bn = operating profit $1.36bn plus one-offs ($0.2bn) plus amortisation of bought technology (~$0.65bn, TODO: need exact), after ~18% tax; free cash flow cross-check $1.6bn [Inference]."
 
 market:
-  price: 78.06  # USD per share
-  price_date: "2026-12-22"
+  price: 78.23  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 496
 

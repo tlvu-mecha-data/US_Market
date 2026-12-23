@@ -15,8 +15,8 @@ source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). 2025 net income $190m includes an $84m tax benefit (valuation allowance release). Debt = convertible notes $455m + lease liabilities ~$406m (aircraft). Losses every year 2020-2023."
 
 market:
-  price: 96.42  # USD per share
-  price_date: "2026-12-22"
+  price: 98.64  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 40.8   # Q3 2026 diluted average (converts counted)
 

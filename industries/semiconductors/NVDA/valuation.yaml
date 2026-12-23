@@ -15,8 +15,8 @@ source: "Webull annual and quarterly statements FY2017-Q3 FY2027 (SEC data site 
 notes: "Deep dive 2026-12-18 (Duet thread). Our call was Too hard (CEO probe, material weaknesses in controls, late 10-Q, boom-peak earnings); Murphy put it on the watch list at the $47 reference buy price. Recheck the red flags before any buy. TTM (Q4 FY26-Q3 FY27) revenue $361.8B, net income $226.3B incl. ~$28B after-tax investment gains; CFO $158.9B (70% of net income) as receivables rose $38.5B -> $81.0B."
 
 market:
-  price: 134.93  # USD per share
-  price_date: "2026-12-22"
+  price: 140.81  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 24186  # Q3 FY2027 diluted average (10-Q)
 

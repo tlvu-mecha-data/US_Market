@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2026 (year ends ~Oct 1), FY2026 balan
 notes: "FY2026 revenue $15.8B (+31%, pass-through swollen), adjusted net revenue $9.6B (+10%), GAAP EPS $3.37, adjusted $7.32 (+20%). FY2027 guide: adjusted net revenue $10.0-10.35B, adjusted EPS $8.05-8.45, adjusted EBITDA margin 15.4-15.7%, FCF margin 8.5-9.5%. Backlog $28.7B (+24%). Buybacks $721M, dividends $166M. $925M paid for redeemable noncontrolling interests (likely PA Consulting remainder). Charges ~$431M in FY2026 (PA comp and consideration). FY2024-26 continuing ops after the Amentum spin (Sep 2024). Webull FY2019 row not returned."
 
 market:
-  price: 145.25  # USD per share
-  price_date: "2026-12-22"
+  price: 146.11  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 118
 

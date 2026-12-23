@@ -14,8 +14,8 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: TTM EPS $3.55. Owner earnings [Inference] ~$540m before interest = operating cash flow $421m (FY2025) + $131m interest - ~$10m maintenance (tenants pay upkeep under net leases). Debt $3.35bn plus
   ~$350m preferred stock counted as debt. Operating cash flow per share $5.19-5.93 2022-25 (vs $5.60 in 2019). Dividend ~$3.66 a year (6.2%), paid monthly. Cut the dividend in 2020 when theaters closed.
 market:
-  price: 59.70  # USD per share
-  price_date: "2026-12-22"
+  price: 59.92  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 76.6
 history:

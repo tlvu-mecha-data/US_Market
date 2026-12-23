@@ -14,8 +14,8 @@ notes: 'TTM EPS $5.77 (11.2x), book $40.29/share (1.6x). 2025 EPS $3.92 was cut 
   Normal ROE 13.5%. Figures adjusted for the 2020 and February 2026 3-for-2 splits. Checked against the Sept 2026 10-Q: common book is $35.73/share after $685m preferred stock (Webull''s $40.29 included
   it) on ~150m shares; 9-month EPS $4.23 including a $44m gain on selling Stifel Independent Advisors; $390m of buybacks in 2026.'
 market:
-  price: 64.42  # USD per share
-  price_date: "2026-12-22"
+  price: 64.74  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 150
 history:

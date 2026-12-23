@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q1 FY2027 (cash $208m, short-term $29m; long-term debt $1,283m at FY2026 end); Webull price
 notes: 'Lean deep dive 2026-12-18. Fiscal year ends 31 July. Filters: ~70% of sales are replacement parts [Reference].'
 market:
-  price: 86.66  # USD per share
-  price_date: "2026-12-22"
+  price: 87.70  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 118
 balance_sheet:

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; Evergy Q3 2026 results (8-K Ex.
 notes: "Q3 2026 GAAP EPS $2.59, adjusted $2.58 (vs $2.03). 2026 adjusted EPS raised to $4.35-4.50 (was $4.14-4.34). Long-term adjusted EPS growth 6-8%+ through 2030 from $4.24, above 8% in 2028-2030. ~250 MW added via contract amendments; 1.4 GW Digital Realty letter of intent. Dividend $0.7225 quarterly (+4%), payout target 50-60%. Capital plan, rate base growth and equity needs not in the release (TODO)."
 
 market:
-  price: 83.18  # USD per share
-  price_date: "2026-12-22"
+  price: 83.80  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 235
 

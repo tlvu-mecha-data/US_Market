@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Bought Kurt Geiger (UK) in 2025 for ~$360M cash, funded partly with $240M of new debt (first debt in years); debt $120M at Q3 2026. Q1 2026 included a $52.8M one-off gain; 2025 had $31M of charges (Webull unusual). Minority interest $33M (joint ventures)."
 
 market:
-  price: 30.29  # USD per share
-  price_date: "2026-12-22"
+  price: 30.40  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 72.6   # Q3 2026 diluted 72.6M; 73.2M total shares
 

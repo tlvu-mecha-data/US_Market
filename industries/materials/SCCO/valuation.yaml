@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane; not in the S&P 500 be
   and silver mines in Mexico and Peru; ~89% owned by Grupo Mexico [Reference]. Q3 2026 debt 7,996, cash and short-term
   investments 8,063; 894.0M shares out (share dividends in 2025-26 [Reference]). Equity history not loaded.
 market:
-  price: 142.45  # USD per share
-  price_date: "2026-12-22"
+  price: 143.69  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 894
 balance_sheet:

@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual 2021-2025 income, snapshot (Webull close 2026-12-22, book value per share 155.46). TODO: need 10-K for claims reserves and the investment portfolio. Risk screen of filings not done (SEC site blocked)."
 notes: "Title insurer based in North Carolina, mostly in the Southeast. Profit follows home sales and refinancing: net income $67m (2021) then $24m, $22m, $31m, $35m (2025). ROE about 9-13% since 2022; we use 12% across the housing cycle [Inference]."
 market:
-  price: 222.68
-  price_date: "2026-12-22"
+  price: 224.75  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1.9
 history: []

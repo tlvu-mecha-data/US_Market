@@ -14,8 +14,8 @@ source: Webull Q3 2026 income and balance sheet; Webull price (no SEC cache unde
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Healthcare REIT: outpatient medical buildings (merged with Physicians Realty 2024), life-science lab campuses (Boston, San Francisco, San Diego), senior-living
   CCRCs. Minority interest $2.94B (DownREIT/OP units) counted at book in EV.'
 market:
-  price: 20.48  # USD per share
-  price_date: "2026-12-22"
+  price: 20.67  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 690
 balance_sheet:

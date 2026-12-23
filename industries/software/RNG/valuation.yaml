@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Q3 2026 net income $570M came from a $542M tax benefit (release of a valuation allowance), so the P/E of ~9 on Webull is misleading. GAAP operating margin only ~7.5% TTM after heavy stock pay. Started a dividend in 2025. Buying back stock (95M diluted shares in 2023 -> 87.7M)."
 
 market:
-  price: 71.67  # USD per share
-  price_date: "2026-12-22"
+  price: 70.84  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 87.7   # diluted average Q3 2026
 

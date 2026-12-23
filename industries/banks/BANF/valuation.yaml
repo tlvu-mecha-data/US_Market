@@ -14,8 +14,8 @@ notes: 'TTM EPS $7.54 (13.1x), book $59.40/share (1.66x), dividend ~$1.96 (2.0%)
   $7.11 (2025), ~14% a year, with almost no new shares (33.2m to 33.8m since 2020). Normal ROE 13.5%. Checked against the Sept 2026 10-Q: book $59.40/share on 33.6m shares, no preferred; 9-month EPS $5.78
   (~13% ROE annualized); nonaccrual loans up to $76m from $61m; bought Spirit BankCorp (Tulsa) on Oct 22, 2026 (terms not checked).'
 market:
-  price: 98.10  # USD per share
-  price_date: "2026-12-22"
+  price: 97.57  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 33.6
 history:

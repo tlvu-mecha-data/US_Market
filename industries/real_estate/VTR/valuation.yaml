@@ -14,8 +14,8 @@ source: Webull annual income FY2021-FY2025, Q3 2026 income and balance sheet; We
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Senior housing (growing SHOP), medical office, life science and hospitals. Net income tiny: $49M (2021), -$47M (2022), -$41M (2023), $81M (2024), $251M
   (2025); revenue $3.8B -> $5.8B.'
 market:
-  price: 90.68  # USD per share
-  price_date: "2026-12-22"
+  price: 91.75  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 519
 balance_sheet:

@@ -16,8 +16,8 @@ source: "Webull annual statements FY2019-FY2026 and quarterly FY2027 (SEC data s
 notes: "Deep dive 2026-12-18 (Duet thread). Special dividends: $3.00 (FY2021, FY2022), $3.25 (FY2025) and $3.25 paid 30 Jul 2026 (FY2027, $304.2M); company says 13 specials in 22 years, $19.78/share in total. Each special cuts equity by ~40-50%, which pushes ROE up."
 
 market:
-  price: 34.47  # USD per share
-  price_date: "2026-12-22"
+  price: 34.02  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 93.66  # Q2 FY2027 weighted-average diluted (Webull / 10-Q)
 

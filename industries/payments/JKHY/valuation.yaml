@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q1 FY2027 (to 30 Sep 2026); Webull price
 notes: Lean deep dive 2026-12-18. Core banking, card processing and digital banking software for ~1,600 US community banks and credit unions [Reference]. Filed in it_services; studied with payments.
 market:
-  price: 154.30  # USD per share
-  price_date: "2026-12-22"
+  price: 155.95  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 70.3
 balance_sheet:

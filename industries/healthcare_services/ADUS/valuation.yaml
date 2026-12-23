@@ -15,8 +15,8 @@ source: "Webull annual statements 2018-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-21 (Duet thread). Asset-light: capex ~0.5% of revenue; growth by buying home-care agencies (goodwill $1.0bn of $1.45bn assets). No dividend, no buybacks; equity raised in 2018, 2019 and 2024 to fund deals. Owner earnings = after-tax operating income + D&A - capex (stock pay already a cost). AccentCare personal care ($275m, ~$280m revenue, high-single-digit EBITDA margin) not in these numbers: adds ~$275m revolver debt and ~$15m after-tax owner earnings once integrated [Inference]."
 
 market:
-  price: 115.69  # USD per share
-  price_date: "2026-12-22"
+  price: 117.62  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 18.6   # Q3 2026 diluted average 18.57m (18.63m outstanding)
 

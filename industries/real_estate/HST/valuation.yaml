@@ -14,8 +14,8 @@ source: Webull quarterly income Q4 2025-Q3 2026 and Q3 2026 balance sheet; Webul
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Largest US lodging REIT: ~80 luxury and upper-upscale hotels (Marriott, Hyatt, Four Seasons brands). Hotels need heavy reinvestment, so 70% of D&A
   is treated as maintenance capex (not the 15% used for other REITs) [Inference]. TTM net income $936M includes a ~$249M gain in Q1 2026.'
 market:
-  price: 24.10  # USD per share
-  price_date: "2026-12-22"
+  price: 24.04  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 687
 balance_sheet:

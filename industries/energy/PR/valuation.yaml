@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Delaware Basin oil a
   Earthstone 2023, Barilla Draw 2024) [Reference]. Q3 2026 debt 3,063, cash 95; 838.6M shares out. Equity history not loaded
   (share count tripled through deals, so ROE and the 20c test are not comparable year to year).
 market:
-  price: 20.49  # USD per share
-  price_date: "2026-12-22"
+  price: 20.42  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 840
 balance_sheet:

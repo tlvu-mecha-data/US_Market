@@ -14,8 +14,8 @@ source: "Webull annual statements 2020-2025, quarters to Q3 2026, balance sheet 
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 5). Largest US maker of in-ground pools: fibreglass pools, vinyl liners and steel kits, plus pool covers, sold through dealers [Reference]. IPO April 2021; Pamlico Capital and Wynnchurch remain large holders [Reference]. Sales $696M peak (2022) to $509M (2024), $546M (2025). Very seasonal (Q1 and Q4 losses). Operating profit includes ~$22M a year of intangible amortisation from the 2018 buyout [Inference from D&A gap]. Interest ~$20M a year."
 
 market:
-  price: 8.80  # USD per share
-  price_date: "2026-12-22"
+  price: 8.61  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 119.8  # Q3 2026 diluted average
 

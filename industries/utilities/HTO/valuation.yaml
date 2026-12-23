@@ -13,8 +13,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated water util
   Connecticut, Maine and Texas [Reference]. Sold ~12.1M new shares in 2026 for ~$620M (March offering and forward sales) and
   completed the Quadvest Texas water purchase [Fact]. Q3 2026 debt 2,090, cash 573, equity 2,201.
 market:
-  price: 55.12  # USD per share
-  price_date: "2026-12-22"
+  price: 54.80  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 48.3
 balance_sheet:

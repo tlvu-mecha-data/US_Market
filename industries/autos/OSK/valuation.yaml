@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 (fiscal year moved from Sep to D
 notes: "Q3 2026 release: sales 2,841.6 (+5.7%), operating income 197.1 (6.9%; adjusted 7.6% vs 10.2%), EPS $2.22 (adjusted $2.41 vs $3.20). Access 1,339.6 (+20.7%, 11.2% adj margin), Vocational 899.9 (-7.0%, 11.4%), Transport 562.0 (-4.4%, 1.5%; defense 301.2 vs 441.6, delivery vehicles 260.8 vs 146.3). Backlog $15.1B (13.7B). 9M: CFO 533.2, capex ~117, buybacks 221.3, dividends 106.2. Cash 558, debt ~1,101. 2026 guide cut: sales ~$11.0B, EPS $8.00-9.00, adjusted $8.50-9.50 (down $1.50-2.50); low end assumes no NGDV order in 2026. 2025 net income includes $90M from discontinued operations."
 
 market:
-  price: 137.25  # USD per share
-  price_date: "2026-12-22"
+  price: 139.12  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 62.0    # 61.29m shares at 30 Sep 2026 (Webull), plus dilution
 

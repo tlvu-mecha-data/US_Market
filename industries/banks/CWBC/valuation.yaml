@@ -17,9 +17,9 @@ notes: 'TTM EPS $1.58 (13.8x) is held down by merger costs: Q2 2026 EPS $0.10 (n
   United Security. Price near its 52-week low ($21.19-27.91). Risk screen: no going-concern, delisting, reverse-split, auditor-change or regulator items in Webull news, the filing list or the Q3 10-Q excerpt
   I read; COO Blaine Lauhon retires Dec 31, 2026; legal proceedings and nonperforming loans not read (10-Q text cut off).'
 market:
-  price: 21.77
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 21.81  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 27.13
 history:
 - year: 2016

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; American Water Q3 2026 results 
 notes: "Q3 2026 GAAP EPS $1.94, adjusted $2.00 (vs $1.89). 2026 adjusted EPS narrowed to $6.07-6.12; standalone 2027 $6.53-6.63 (~+8%). Long-term standalone: EPS +7-9%, rate base +8-9%, dividend +7-9%. Capex ~$3.7B 2026, $4.1B 2027, $20B+ 2026-30. ~$284M of new annual revenue authorized in 2026; $360M more pending. Essential Utilities merger: fixed exchange ratio, three states approved, settlements in PA, NC, TX; target close by end Q1 2027."
 
 market:
-  price: 153.24  # USD per share
-  price_date: "2026-12-22"
+  price: 152.28  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 199
 

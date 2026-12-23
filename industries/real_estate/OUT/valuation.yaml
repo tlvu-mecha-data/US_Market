@@ -15,8 +15,8 @@ notes: 'Lean deep dive 2026-12-22 (Duet fifth group). Billboard and transit adve
   $1,832M (FY2025). Net income $143M, -$425M (FY2023, $529M impairment, mostly New York MTA transit deal), $258M (FY2024 incl. Canada sale gain), $147M (FY2025) [Fact, Webull]. Debt $2,530M vs $74M cash
   at Sep 30, 2026.'
 market:
-  price: 33.99  # USD per share
-  price_date: "2026-12-22"
+  price: 34.25  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 176
 balance_sheet:

@@ -15,9 +15,9 @@ notes: 'TTM EPS $6.81 (9.4x), book $46.98/share on common (1.37x; $12.0m of pref
   2026 quarters: EPS $1.44, $1.84, $1.95. Webull book per share in the table may include the preferred [Inference]. Risk screen: CEO Corey Chambas retired May 2026, President David Seiler succeeded him
   (planned succession); $100m mixed shelf filed March 2026; no going-concern, merger or regulator items found in news; I did not read the 10-Q.'
 market:
-  price: 64.3
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 64.65  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 8.36
 history:
 - year: 2016

@@ -13,8 +13,8 @@ source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, peer metric
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Specialty commercial P&C (excess & surplus, professional liability, workers' comp) run as ~60 small units; Berkley family led. 10-yr ROE avg 15.9%,
   worst 8.7%; 2025 21.2%. Normal ROE 19% [Inference]. Mitsui Sumitomo agreed in 2025 to buy ~15% in the market [Reference].
 market:
-  price: 73.87  # USD per share
-  price_date: "2026-12-22"
+  price: 73.98  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 380
 history:

@@ -24,8 +24,8 @@ source: Webull annual statements FY2017-FY2026 (SEC data site not used), checked
 notes: 'Lean deep dive 2026-12-21 (Duet). US distributor of metalworking and MRO supplies (cutting tools, fasteners,
   safety) to manufacturers; vending and in-plant service. Pays out ~100% of profit; profit flat for 9 years.'
 market:
-  price: 118.49  # USD per share
-  price_date: "2026-12-22"
+  price: 120.91  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 56.0
 balance_sheet:

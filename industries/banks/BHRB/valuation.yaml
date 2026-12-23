@@ -18,9 +18,9 @@ notes: 'TTM EPS $6.05 (10.5x), 2025 EPS $7.72; common book $56.62/share (1.12x) 
   Price is 14% below a 52-week high of $73.94. Risk screen: Webull news is one analyst initiation (Stephens, Dec 3); the Q3 2026 10-Q shows the LINKBANCORP deal, preferred stock and no going-concern language
   or enforcement action; legal proceedings section not read.'
 market:
-  price: 63.55
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 63.29  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 20.19
 history:
 - year: 2016

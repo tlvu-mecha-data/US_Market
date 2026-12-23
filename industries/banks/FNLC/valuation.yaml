@@ -16,9 +16,9 @@ notes: 'Maine community bank holding company (First National Bank, Damariscotta)
   rose only from 10.83m (2016) to 11.20m (2025). Price is down 19% from a 52-week high of $38.49. Risk screen: Webull news and a 2026 news search returned nothing; the Sept 2026 10-Q (first 100k characters)
   shows no going-concern, regulatory action or merger item and only small share issuance (25,505 shares) and buybacks (11,655 shares); legal proceedings text was not read.'
 market:
-  price: 31.02
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 31.05  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 11.29
 history:
 - year: 2016

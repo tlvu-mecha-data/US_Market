@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (April years), indicators, Oct 2
 notes: "Deep dive 2026-12-22 (Duet). FY2026 (Apr 2026): revenue $3.93B, net income $715M after $133M of unusual charges (restructuring, brand write-downs). Q2 FY2027 (Oct 2026): net sales $1.015B (-3% organic), operating income $308M (+1%), EPS $0.48; first half net sales -2%, op margin 29.1%; no buybacks in first half; dividend +2% (43rd yearly raise) [Reference]. FY2027 outlook: organic net sales ~flat, organic operating income -3% to -5%, capex $60-70M, tax 20-22% [Reference]. Gin Mare -16%, Diplomatico -14%. Restructuring finished in FY2026. Debt $2.58B, cash $475M. Class B (non-voting) price used; Class A trades at a small premium. Share count = A + B (459M)."
 
 market:
-  price: 27.17  # USD per share
-  price_date: "2026-12-22"
+  price: 27.35  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 459
 

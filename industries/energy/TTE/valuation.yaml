@@ -13,8 +13,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; TotalEnergie
 notes: "Q3 2026 adjusted net income $9.1B (+51% q/q), adjusted EPS $4.03, CFFO $12.3B, DACF $12.6B; gearing 9.1%. Brent averaged $97 in Q3 and $103.8 in Q2 2026 (Middle East conflict). Buybacks $2.5B for Q4 2026-Q1 2027; interim dividend EUR 0.90 (+5.9%); payout policy 40% of cash flow. 2026 net investment $15B. Production 2,474 kboe/d; >3%/yr growth target to 2030. Integrated Power adjusted NOI $602M. 2026 is a high-price year; valued on ~$70 Brent."
 
 market:
-  price: 84.38  # USD per share
-  price_date: "2026-12-22"
+  price: 84.25  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 2224
 

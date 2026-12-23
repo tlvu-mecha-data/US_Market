@@ -14,8 +14,8 @@ source: Webull Q3 2026 income, balance sheet and Dec 22 price; merger launch rel
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Largest US apartment REIT: Equity Residential and AvalonBay merged Aug 17, 2026 (each AVB share = 2.793 new shares), >184,000 apartments in coastal
   markets plus expansion cities. Q3 2026 GAAP loss -$735M includes ~$472M of merger costs and only ~6 weeks of AvalonBay. Trades as VMRK (old EQR/AVB tickers retired).'
 market:
-  price: 66.71  # USD per share
-  price_date: "2026-12-22"
+  price: 67.56  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 775
 balance_sheet:

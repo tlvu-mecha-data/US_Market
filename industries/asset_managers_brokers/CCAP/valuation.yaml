@@ -18,9 +18,9 @@ notes: 'Business development company. TTM EPS about $0 (Webull -$0.004) because 
   2026 (targets $10-16), and on the Q3 call a $50m buyback, a $25m share purchase commitment from parent Sun Life and a new joint venture to cut leverage; filings list shows regular 10-K and 10-Qs; no going-concern,
   delisting or merger item seen; filing text, non-accruals and auditor not checked.'
 market:
-  price: 9.98
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 9.98  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 36.85
 history:
 - year: 2019

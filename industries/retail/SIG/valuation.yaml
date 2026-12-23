@@ -15,8 +15,8 @@ source: "Webull annual statements FY2019-FY2025 (fiscal years end ~31 Jan of the
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). No debt; cash $875M at FY2025 year-end, $341M at 31 Oct 2026 (holiday inventory build). Redeemed the $655M convertible preferred (Leonard Green) in FY2024 and bought back ~$1.2B of stock FY2024-25. FY2024 included $383M of write-downs (Blue Nile/digital banners [Inference])."
 
 market:
-  price: 98.62  # USD per share
-  price_date: "2026-12-22"
+  price: 97.75  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 38.5   # Q3 FY2026 diluted 38.2M; 37.1M total shares Dec 2026
 

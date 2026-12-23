@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual FY2022-FY2026 (Jun year end), 30 Sep 2026 balance sheet; snapshot. TODO: need 10-K for stock pay and supplier concentration. Risk screen of filings not done (SEC site blocked)."
 notes: "Distributes barcode, point-of-sale, payments and communications hardware to resellers. Owner earnings about 76m = FY2026 operating income about 100m before 2m of one-off costs, after 24% tax; capex about D&A [Inference]."
 market:
-  price: 45.64
-  price_date: "2026-12-22"
+  price: 45.64  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 21.7
 balance_sheet:

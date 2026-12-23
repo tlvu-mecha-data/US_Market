@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025, Q3 2026 balance sheet; PSEG Q3 
 notes: "Q3 2026 GAAP EPS $0.76 (mark-to-market losses at PSEG Power), non-GAAP operating EPS $1.15 (vs $1.13). 2026 non-GAAP operating EPS $4.28-4.40 reaffirmed. Long-term operating earnings growth 6-8% a year through 2030. Five-year capital plan $24-28B, funded without new equity or asset sales. Nuclear capacity factor 95.5% in Q3. 2021 loss from selling fossil plants."
 
 market:
-  price: 74.28  # USD per share
-  price_date: "2026-12-22"
+  price: 75.02  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 501
 

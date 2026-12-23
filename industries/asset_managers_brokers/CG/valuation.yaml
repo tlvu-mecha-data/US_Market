@@ -15,8 +15,8 @@ notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Private equity,
   net income $2,975M (2021), $1,225M, -$608M (2023), $1,020M, $809M (2025) [Fact, Webull]. Q3 2026 DE $432.5M ($1.12/share after tax); FRE $292.6M, down 6% y/y [Reference]. Net claims set to 0: corporate
   debt assumed covered by balance-sheet investments and cash [Inference; TODO: check 10-Q].'
 market:
-  price: 36.73  # USD per share
-  price_date: "2026-12-22"
+  price: 36.49  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 370
 balance_sheet:

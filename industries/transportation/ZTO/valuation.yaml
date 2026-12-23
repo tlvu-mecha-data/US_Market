@@ -16,8 +16,8 @@ source: "Webull annual statements 2019-2025 (CNY) and Q3 2026 balance sheet; ZTO
 notes: "Q3 2026 revenue RMB14.36B (+21%), adjusted net income RMB2.57B (+2.6%), adjusted EPS per ADS RMB3.20 (US$0.48); parcel volume 10.24B (+7%), market share 20.1%, core express unit price +13.7% (price war easing); OCF RMB3.72B, capex RMB1.3B. 9M adjusted net income RMB8.03B (US$1.20B). Cash RMB8.65B + short-term investments RMB19.18B + long-term investments RMB8.62B; debt RMB19.38B (mostly short-term bank loans). Buyback US$1.5B to Mar 2028 (US$377M used). FY2026 volume growth guide 6-10%."
 
 market:
-  price: 21.01  # USD per share
-  price_date: "2026-12-22"
+  price: 21.03  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 763
 

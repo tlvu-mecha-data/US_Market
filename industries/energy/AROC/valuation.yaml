@@ -15,8 +15,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Rents natural gas co
   pipelines, mostly in the Permian, on contracts [Reference]. Bought TOPS (Total Operations and Production Services) in 2024 with
   debt and shares [Reference]. Debt 2,343 vs cash 4 at Q3 2026; equity built on past write-offs (accumulated deficit 2.15B).
 market:
-  price: 28.26  # USD per share
-  price_date: "2026-12-22"
+  price: 28.22  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 175
 balance_sheet:

@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Aerospace and electr
   process flow technologies (valves, pumps for chemicals and pharma); separated from Crane NXT in April 2023 [Reference]. Q3 2026
   debt 929, cash 316. Equity history not loaded (2023 separation).
 market:
-  price: 228.35  # USD per share
-  price_date: "2026-12-22"
+  price: 231.49  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 58.6
 balance_sheet:

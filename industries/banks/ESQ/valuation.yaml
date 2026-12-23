@@ -17,9 +17,9 @@ notes: 'TTM EPS $6.09 (18.7x), 2025 EPS $5.87. Closed the all-stock Signature Ba
   Risk screen: news since Jan 2026 is the merger, a dividend raise and analyst targets ($120-125); no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read the
   10-Q, the merger''s loan marks or the Fiserv conversion plan (April 2027).'
 market:
-  price: 113.57
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 114.18  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 12.16
 history:
 - year: 2016

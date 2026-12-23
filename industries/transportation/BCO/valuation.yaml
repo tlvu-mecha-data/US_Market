@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Armored cash transpo
   retailers and banks [Reference]. Debt 4,155 vs cash 1,563 at Q3 2026; part of that cash is likely tied to customer cash handling
   (assumed 800 needed). Equity only ~300 after buybacks. Q3 2026 had ~32 of one-off charges.
 market:
-  price: 125.97  # USD per share
-  price_date: "2026-12-22"
+  price: 129.44  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 41.5
 balance_sheet:

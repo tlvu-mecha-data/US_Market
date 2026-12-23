@@ -12,8 +12,8 @@ source: "Webull annual statements FY2023-FY2025 (2023 is carve-out data from TC 
 notes: "Lean deep dive 2026-12-22 (Duet sixth pass, foreign US-listed $2-15B). Spun off from TC Energy in Oct 2024: Keystone pipeline (Alberta to Illinois and the US Gulf Coast), Marketlink and Grand Rapids; Blackrod connection project. Net income $442M (2023), $316M (2024 with spin-off costs), $433M (2025). Dividend $2.00 a share (~5.5%), $416M paid in 2025 vs cash from operations $717M. Debt $5.42B, cash $0.56B (Sep 2026)."
 
 market:
-  price: 36.20  # USD per share
-  price_date: "2026-12-22"
+  price: 36.21  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 208.8
 

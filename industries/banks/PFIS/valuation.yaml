@@ -17,9 +17,9 @@ notes: 'TTM EPS $6.04 (9.7x), book $52.87/share (1.10x; no preferred stock), div
   of president Thomas Tulaney (CEO Gerard Champi to add the role); filings list shows only routine 10-Q/10-K; no going-concern, delisting, auditor or regulator item seen; filing text and credit quality
   not read.'
 market:
-  price: 58.35
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 58.44  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 10.01
 history:
 - year: 2016

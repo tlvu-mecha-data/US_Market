@@ -12,8 +12,8 @@ source: "Webull annual statements FY2016-FY2025 and Q3 2026; FY2025 results rele
 notes: "Q3 2026 (30 Sep): debt 856 (148 current + 705 long-term + 3), cash 154, short-term investments (mostly marketable equities) 1,074, long-term investments 202, noncontrolling interest 61; 4.1688m shares outstanding. FY2025 release: prepaid pension cost (surplus) 2,772.4; cash + marketable equities + investments 1,400.4; total borrowings 880.8."
 
 market:
-  price: 1112.49  # USD per share
-  price_date: "2026-12-22"
+  price: 1123.50  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 4.243   # Q3 2026 diluted average
 

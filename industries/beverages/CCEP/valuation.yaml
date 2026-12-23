@@ -14,8 +14,8 @@ source: "Webull annual 2020-2025 (EUR) income, FY2025 balance sheet, cash flow 2
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Coca-Cola Amatil bought 2021 and Philippines bottler (with Aboitiz) 2024, so growth is partly bought. Owner earnings ~EUR 2.15bn (~$2.52bn) = operating profit EUR 2.79bn after 23% tax, capex ~ D&A [Inference]. Coca-Cola Co owns ~19% [Reference]."
 
 market:
-  price: 115.10  # USD per share
-  price_date: "2026-12-22"
+  price: 115.82  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 456
 

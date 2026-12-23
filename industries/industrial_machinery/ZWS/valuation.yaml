@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Commercial drains, f
   and Elkay drinking fountains and bottle fillers [Reference]. Formed when Rexnord spun off its motion-control business (Oct 2021)
   and merged with Elkay (July 2022, all stock) [Reference]. Q3 2026 debt 500, cash 307. FY2020 below is the old Rexnord (March year).
 market:
-  price: 45.32  # USD per share
-  price_date: "2026-12-22"
+  price: 45.90  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 168
 balance_sheet:

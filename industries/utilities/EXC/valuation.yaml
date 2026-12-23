@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet; Exelon Q
 notes: "Q3 2026 GAAP EPS $0.70, adjusted operating EPS $0.87 (vs $0.86). 2026 adjusted EPS guide narrowed to $2.85-2.91. Long-term operating EPS growth near top of 5-7% a year 2025-2029. Dividend $0.42/qtr. Pepco Maryland rate case: +$51M at 9.40% ROE. 2026 debt financing done. Exelon proposes ~$8B of utility-owned storage; FERC complaints on PJM capacity market. 2020-2021 figures include Constellation (generation), split off Feb 2022."
 
 market:
-  price: 43.62  # USD per share
-  price_date: "2026-12-22"
+  price: 43.69  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1035
 

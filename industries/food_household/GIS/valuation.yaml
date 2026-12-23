@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end late May), ind
 notes: "Deep dive 2026-12-22 (Duet). FY2026 (May 2026): net sales $18.4B, GAAP net loss $88M after ~$2.0B of charges (brand write-downs, yogurt and other exits), adjusted EPS ~$3.49 (Webull normalized). Sold US yogurt to Lactalis (FY2026, $1.05B gain) and Brazil (FY2027). Q2 FY2027 (Nov 2026): net sales $4.66B (-2% organic), adjusted operating profit $726M (-14%), adjusted EPS $1.06, GAAP EPS $1.57 incl $391M tax benefit [Reference]. FY2027 guide: organic sales -1.5% to +0.5%, adjusted operating profit -13% to -8% (toward low end), adjusted EPS $3.00-3.20 (toward low end); free cash flow ~95% of adjusted profit [Reference]. No buybacks in first half; dividend $2.44/share kept. Bought back $929M of notes for $750M in Q2. Debt $13.1B, cash $557M."
 
 market:
-  price: 30.32  # USD per share
-  price_date: "2026-12-22"
+  price: 30.25  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 536
 

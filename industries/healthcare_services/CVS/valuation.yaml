@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue 108.4B (+5.4%), GAAP EPS $1.68 (vs -$3.13 after a $5.7B Health Care Delivery goodwill write-down), adjusted $2.09 (vs $1.60), adjusted operating income 4.19B (+21%). Aetna AOI 912M (vs 314M), MBR 91.3% (92.8%); Caremark AOI 2.1B (+2.7%), revenue 54.0B (+9.5%); Pharmacy & Consumer Wellness AOI 1.64B (+10.6%), revenue 35.5B (-2.0%). 2026 guide raised: GAAP EPS at least $6.98, adjusted at least $8.20, CFO at least $15.5B, revenue at least $420B. 9M: debt repaid 4.06B (debt 60.7B), dividends 2.58B ($2.66/yr), no buybacks. Omnicare guarantee charge $193M in Q3."
 
 market:
-  price: 79.17  # USD per share
-  price_date: "2026-12-22"
+  price: 79.34  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1285    # 1,280m outstanding 30 Sep 2026
 

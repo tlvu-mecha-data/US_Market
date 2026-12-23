@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; Eversource Q3 2026 call highlig
 notes: "Q3 2026 EPS $0.92 GAAP and recurring (vs $1.19 recurring). 2026 recurring EPS guide narrowed to $4.62-4.70; long-term growth 5-7%, upper half by 2028. Capital plan $26.5B through 2030 (+$0.7B transmission award). Equity needs $0.8-1.1B through 2030; Aquarion water sale done ($1.7B net). Offshore wind: obligations to the buyer to settle in 2027, reserve held. CL&P rate case decision expected June 2027; appealing PURA storm-cost decision. 2023 loss from offshore wind impairments."
 
 market:
-  price: 68.71  # USD per share
-  price_date: "2026-12-22"
+  price: 69.27  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 377
 

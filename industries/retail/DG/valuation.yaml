@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (years end late Jan/early Feb) a
 notes: "Deep dive 2026-12-22 (Duet). Webull 'FY2026' = year to 30 Jan 2026 (company fiscal 2025): sales $42.7B, net income $1.51B, EPS $6.85. Q3 fiscal 2026: sales +4.5%, same-store +3.1% (traffic +1.4%), operating profit +11.9%, EPS $1.49 (+16%) [Reference]. Fiscal 2026 guide: EPS $7.90-8.00 incl ~$0.25 tariff refund, capex ~$1.5B, buybacks up to $700M [Reference]. Fiscal 2027 plan: ~450 new US stores, ~4,250 remodels [Reference]. Operating margin ~5.2% now vs ~10.5% in fiscal 2020. Debt $4.6B, cash $1.5B. Operating leases (~$11B) left out of EV, as for other retailers."
 
 market:
-  price: 140.48  # USD per share
-  price_date: "2026-12-22"
+  price: 140.65  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 220
 

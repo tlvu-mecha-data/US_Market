@@ -12,9 +12,9 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-1010). Builds and repairs gas and water pipelines, electrical and civil works for utilities in West Virginia and nearby states [Reference]. Caution checks: was out of compliance with loan covenants at Sep 30, 2025 and got a lender waiver (FY2026 status not confirmed); sold ~11% new shares ($20M) in Feb 2026; buying FAMCO (closed Oct 2026) and Pritchard Electric (agreed Dec 2026, terms not seen); small related-party note and lease with a former owner; directors ~26%; auditor not checked; no going-concern, delisting or reverse-split items found [Reference: boardroomalpha FY2025 10-K, finviz company release]. Backlog $287M."
 market:
-  price: 9.02
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 9.01  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 18.63
 balance_sheet:
   short_term_debt: 19.3

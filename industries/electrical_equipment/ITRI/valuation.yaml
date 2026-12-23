@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Smart electricity, g
   them and grid software for utilities [Reference]. Losses 2020-22 during restructuring; margins rose since [Fact]. Debt 1,577 is
   mostly low-interest convertible notes [Reference]; cash 840 at Q3 2026.
 market:
-  price: 99.29  # USD per share
-  price_date: "2026-12-22"
+  price: 100.39  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 44.4
 balance_sheet:

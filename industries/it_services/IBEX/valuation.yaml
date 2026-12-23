@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2026 (June years), cash flow FY2025-F
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Fiscal year ends June 30. Revenue up 15% in FY2026 to $644M; GAAP operating profit TTM ~$60M (~9%). Almost no debt. Low tax rate (~16%) from offshore centers. Receivables growth takes much of the cash (working capital −$30M in FY2026). Shares cut from 18.9M to ~15.0M by a large buyback in FY2025."
 
 market:
-  price: 61.90  # USD per share
-  price_date: "2026-12-22"
+  price: 61.28  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 15.0   # diluted average Q1 FY2027
 

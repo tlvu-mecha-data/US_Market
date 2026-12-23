@@ -14,8 +14,8 @@ source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull Q2-Q3 2026 in
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Now towers only (~40,000 US towers) after selling fiber and small cells (Q2 2026 shows a $205M loss on discontinued items). Equity is negative (-$3.4B)
   after years of paying more than profit; ROE not meaningful. $2.25B long-term note receivable (sale proceeds) treated as non-operating [Inference].
 market:
-  price: 90.37  # USD per share
-  price_date: "2026-12-22"
+  price: 90.51  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 426
 balance_sheet:

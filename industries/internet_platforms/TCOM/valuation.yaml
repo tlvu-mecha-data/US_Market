@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2025 (RMB), quarterly to Q3 2026 (30 
 notes: "Deep dive 2026-12-22 (Duet). Revenue RMB20.0B (2022) -> RMB62.4B (2025). Op. income RMB11.2B (2023), 14.1B (2024), 15.7B (2025). Net income 2025 RMB33.3B includes ~RMB20B non-operating gains (TODO: likely MakeMyTrip stake sale). 2026: Q1 op. RMB3.9B; Q2 op. -RMB1.5B after the RMB5.18B SAMR fine (company: RMB2.7B net income without it); Q3 op. RMB5.5B, net RMB4.8B. Cash + ST investments RMB80.3B, LT investments RMB48.9B, debt RMB30.6B. Diluted shares 698M (2025 avg) -> 640M (Q3 2026) after buybacks."
 
 market:
-  price: 42.98  # USD per share
-  price_date: "2026-12-22"
+  price: 42.96  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 645
 

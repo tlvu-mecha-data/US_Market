@@ -14,8 +14,8 @@ source: "Webull annual 2020-2025 (EUR) income, FY2025 balance sheet, cash flow 2
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Consumer health (Opella) half sold in 2025 (EUR 2.9bn extra item). Owner earnings ~EUR 7.7bn (~$9.0bn): Webull's adjusted EPS EUR 6.30 x 1,226m shares (amortisation of bought drug rights added back) cross-checked with free cash flow EUR 7.4bn in 2025 [Inference]. Long-term investments (EUR 6.9bn, incl. the remaining Opella stake) treated as non-operating."
 
 market:
-  price: 53.18  # USD per share
-  price_date: "2026-12-22"
+  price: 53.81  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 2396
 

@@ -15,9 +15,9 @@ notes: 'TTM EPS $6.03 (8.8x), book $38.58/share (1.37x; equity $388.5m on 10.07m
   about $1.45 [Inference]. Diluted shares 10.2m in 2025 vs 11.0m in 2019. Risk screen: CEO James Hughes retires March 31, 2027, President George Boyan succeeds him (planned); the tax-credit deal has a five-year
   recapture risk with contract protections; no going-concern, merger, auditor or regulator items found in news; I did not read the 10-Q.'
 market:
-  price: 52.8
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 52.88  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 10.07
 history:
 - year: 2016

@@ -12,9 +12,9 @@ source: "Webull annual statements FY2020-FY2026 (years end 30 June), Q1 FY2027 i
 notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-0944). Makes the SmartVest airway clearance vest for bronchiectasis and other lung conditions, sold mostly direct to patients' homes and billed to insurers. Q1 FY2027 revenue $18.7M (+10.6%), homecare +17.6%, gross margin 80%, operating income $3.5M; $4.3M of buybacks; cash $15.9M, no debt."
 
 market:
-  price: 23.545
+  price: 23.96  # USD per share
   price_date: "2026-12-23"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 8.76
 
 balance_sheet:

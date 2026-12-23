@@ -20,9 +20,9 @@ notes: 'Figures are per ADS; Webull''s annual and quarterly statements are in Ch
   with full-year guidance affirmed; filings list shows regular 20-F and 6-Ks; I could not read the Q3 results exhibit, so delinquency, funding and dividend details, the auditor and VIE terms are not checked;
   no going-concern, delisting or reverse split found.'
 market:
-  price: 2.94
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 2.96  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 243.29
 history:
 - year: 2016

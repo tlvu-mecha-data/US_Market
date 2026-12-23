@@ -15,8 +15,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Oklahoma Gas and Ele
   western Arkansas [Reference]. 2021-22 profit included gains on selling Enable/Energy Transfer units; 2020 loss from the Enable
   write-down [Reference]. Q3 2026 debt 5,850, equity 5,220, 206.7M shares.
 market:
-  price: 49.99  # USD per share
-  price_date: "2026-12-22"
+  price: 50.21  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 208
 balance_sheet:

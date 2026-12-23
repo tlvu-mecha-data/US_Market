@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (Sept year-end); FY2026 results 
 notes: "Deep dive 2026-12-22 (Duet). FY2026: revenue $897.0M (+7.4%), net income $33.6M (-47%), adj. EBITDA $102.0M after ~$34.6M growth investments (baseline ~$136.6M); new starts 31,873 (+7%); avg students 26,251 (+6.6%); adj. FCF -$12.6M; capex $112.9M; SBC $11.1M (added back in adj. EBITDA). UTI segment rev $577.2M, adj. EBITDA $80.8M; Concorde (healthcare) $319.8M, $23.3M. FY2027 guide: revenue $925-945M, net income $0-5M, adj. EBITDA $100-106M (baseline $135-141M), starts 34,000-35,500, D&A ~$60M. Targets: FY2028 revenue >$1B, adj. EBITDA ~$150M; FY2029 >$1.2B, ~$220M. Cash + ST investments $170.8M, debt $114.3M ($50M revolver drawn), 30 Sep 2026."
 
 market:
-  price: 26.93  # USD per share
-  price_date: "2026-12-22"
+  price: 26.41  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 55.8   # FY2026 diluted average (Webull); 55.1M outstanding
 

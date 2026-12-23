@@ -13,8 +13,8 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: 'TTM EPS $5.72 (12.0x), book $61.46/share (1.12x; no preferred stock), dividend $0.80 (1.2%). ROE on start-of-year book 8.1-13.4% 2016-25 (~10.5%); goodwill from deals (Fidelity Southern 2019) makes
   tangible returns higher. EPS $2.08 (2016) to $6.00 (2025). Credit losses: provision $154m in 2023 (equipment finance and office loans) fell to $47m in 2025.'
 market:
-  price: 68.84  # USD per share
-  price_date: "2026-12-22"
+  price: 68.98  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 67.0
 history:

@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025, quarters to Q3 2026, price snapshot
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Cyclical: operating profit $119M/$203M/$103M in the 2020-22 boom vs $32-52M in normal years and -$12M in 2025 (charges). Dividend policy pays ~40% of profit (Webull dps swings with profit). No debt in any year. 2025-26 one-off costs ~$9M in the first three quarters of 2026 (Webull unusual). Buybacks $34M (2024), $26M (2025)."
 
 market:
-  price: 52.43  # USD per share
-  price_date: "2026-12-22"
+  price: 53.56  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 16.3   # Q3 2026 diluted average
 

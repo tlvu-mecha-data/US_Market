@@ -26,8 +26,8 @@ notes: 'Deep dive 2026-12-21 (Duet). Largest US wholesale distributor of landsca
   hardscapes, fertilizer and chemicals, outdoor lighting) to landscape contractors; over 690 branches (10-Q Q3 2026), grown by buying local
   distributors. Retained earnings test fails.'
 market:
-  price: 109.31  # USD per share
-  price_date: "2026-12-22"
+  price: 110.55  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 43.8
 balance_sheet:

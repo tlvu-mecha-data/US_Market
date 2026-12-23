@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Enb
 notes: "Q3 2026 adjusted EBITDA C$4.43B, DCF C$2.69B; 9M DCF C$9.49B. 2026 guide: EBITDA C$20.2-20.8B, DCF/share C$5.70-6.10. Debt/EBITDA 5.1x (above 4.5-5.0x target). Secured backlog ~C$38B; C$10-11B/yr growth capex; ~5%/yr growth outlook. C$3.0B equity sold Sept 2026 (44.7M shares) for Tallgrass/Salt Creek deals. Dividend C$0.97/qtr (C$3.88/yr) > adjusted EPS (~C$2.85)."
 
 market:
-  price: 48.48  # USD per share
-  price_date: "2026-12-22"
+  price: 48.99  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 2229
 

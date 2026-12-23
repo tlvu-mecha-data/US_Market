@@ -13,8 +13,8 @@ source: "Webull annual FY2021-FY2026 (Sept year end), FY2026 year-end balance sh
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). ~200 supermarkets in the Southeast US; owns most of its stores and a milk plant [Inference]. Sales ~$5.4B. Operating income fell from $377m (FY2022) to $118m (FY2025) and $133m (FY2026). Owner earnings ~$110m: ~$145m normal operating income after 24% tax, assuming depreciation about equals upkeep capital spending [Inference]. Debt $500m, cash $459m. Book value $89.57 a share, above the price; family controls through Class B shares."
 
 market:
-  price: 70.60  # USD per share
-  price_date: "2026-12-22"
+  price: 71.34  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 19.0   # Class A + B
 

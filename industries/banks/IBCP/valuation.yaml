@@ -17,9 +17,9 @@ notes: 'TTM EPS $3.41 (9.3x), 2025 EPS $3.27; book $26.14/share (1.21x; equity $
   $1.85m of litigation expense in 2026 and general mention of pending litigation, buybacks of 119,425 shares; a new 1.1m-share buyback was authorized Dec 15, 2026 (Benzinga); no going-concern, delisting,
   auditor change or regulator action seen in the part read.'
 market:
-  price: 31.74
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 31.88  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 22.08
 history:
 - year: 2016

@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Safety signs, labels
   Honeywell's former mobile computer, scanner and printer business (PSS, now the IPS segment, ~296 of sales a quarter) [Fact, 10-Q].
   Funded with a 500 term loan, ~305 revolver and 800 of notes at 5.4-5.9%. Debt 1,600 vs cash 459 at Oct 31, 2026.
 market:
-  price: 77.18  # USD per share
-  price_date: "2026-12-22"
+  price: 77.67  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 47.5
 balance_sheet:

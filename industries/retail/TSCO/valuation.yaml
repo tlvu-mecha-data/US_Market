@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 (fiscal years end late December)
 notes: "Deep dive 2026-12-18 (Duet thread). 5-for-1 stock split Dec 2024; Webull per-share figures before 2018 are not split-adjusted (2016-17 EPS ~$3.3 = ~$0.66 adjusted). Operating leases (~$4.4bn) left out of debt because rent is already in operating income (same as AZO/ORLY). Equity is kept small by buybacks (treasury stock $6.7bn), so ROE is flattered; return on capital also shown in research.md."
 
 market:
-  price: 34.82  # USD per share
-  price_date: "2026-12-22"
+  price: 35.36  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 522    # 519.3m outstanding at Q3 2026 (Webull) + ~3m options/RSUs [Inference: Q3 diluted avg 521.5m]
 

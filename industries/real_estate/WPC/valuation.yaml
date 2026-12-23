@@ -14,8 +14,8 @@ source: Webull FY2021-25 income statement, Q3 2026 balance sheet, Dec 22 snapsho
 notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Diversified net-lease REIT: warehouses, factories, retail, self-storage in the US and Europe, leases mostly linked to inflation [Reference].
   Spun off office properties (Net Lease Office Properties) and cut the dividend in Nov 2023 [Reference]. Debt $8,784M, cash $143M at Sep 30, 2026 [Fact, Webull].'
 market:
-  price: 65.22  # USD per share
-  price_date: "2026-12-22"
+  price: 65.61  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 230
 balance_sheet:

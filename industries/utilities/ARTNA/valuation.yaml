@@ -11,8 +11,8 @@ updated: '2026-12-22'
 source: Webull annual statements 2020-2025, Q3 2026 balance sheet, Webull price and TTM EPS
 notes: Lean deep dive 2026-12-22 (Duet $0.3-1B screen). Regulated water and wastewater utility in Delaware, plus Maryland and Pennsylvania [Reference]. Debt 185, equity 260 at Q3 2026 [Fact]. EPS 2020-25 $1.79, 1.79, 1.90, 1.67, 1.98, 2.21; TTM $2.27 [Fact].
 market:
-  price: 31.66  # USD per share
-  price_date: "2026-12-22"
+  price: 31.45  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 10.33
 balance_sheet:

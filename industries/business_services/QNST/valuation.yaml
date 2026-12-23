@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual FY2022-FY2026 (Jun year end), 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K FY2026 for client concentration and stock pay. Risk screen not done (SEC site blocked)."
 notes: "Online ads that sell insurance, credit and home-service leads. Losses FY2022-FY2024, operating income 6m (FY2025) and 35m (FY2026) as car insurers raised ad budgets. Owner earnings normalised at about 30m after 25% tax, below the FY2026 run rate because ad budgets swing [Inference]."
 market:
-  price: 21.30
-  price_date: "2026-12-22"
+  price: 20.75  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 58.2
 balance_sheet:

@@ -15,8 +15,8 @@ source: "Webull annual statements FY2019-FY2025 (FY2025 = year to 31 Jan 2026) a
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Net income $111M (FY2019), loss FY2020, $862-892M (FY2021-22), $571M (FY2025); TTM $683M incl. a ~$104M pre-tax gain in Q1 FY2026. Normal net income taken at ~$450M [Inference]. Shares 24.2M (FY2019) -> 15.6M; large special dividends ($25/share in FY2024 and FY2025 [Reference]). Most stores owned: real estate value not counted."
 
 market:
-  price: 450.60  # USD per share
-  price_date: "2026-12-22"
+  price: 452.31  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 15.62
 

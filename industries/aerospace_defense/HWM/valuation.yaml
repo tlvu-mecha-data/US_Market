@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026; Howmet 
 notes: "Deep dive 2026-12-18 (Duet thread). Split from Arconic Inc. on 1 Apr 2020 (Howmet is the legal successor; Arconic Corp. took the rolled products). Only FY2020 onward is comparable; Webull FY2018-19 are restated Howmet continuing operations, FY2016-17 are old Arconic. CAM (fasteners, $1.8B cash) bought in Q2 2026 with debt."
 
 market:
-  price: 243.89  # USD per share
-  price_date: "2026-12-22"
+  price: 247.61  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 400.0  # Q3 2026 weighted-average diluted (Webull); 393.5m outstanding (Webull snapshot)
 

@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 (income, cash flow, balance shee
 notes: "Deep dive 2026-12-21 (Duet thread). Tangible book: equity $3.391B less goodwill $1.474B and intangibles $0.278B = $1.639B / 114.6m shares = $14.31 (Q3 2026, Webull). Pays out ~all earnings (dividend $4.20/yr). Normalized EPS ~$6.0 [Inference: 2019-2025 average excluding 2021 = $5.80; 2025 $6.57]. ROTCE ~40% on this thin tangible base."
 
 market:
-  price: 53.60  # USD per share
-  price_date: "2026-12-22"
+  price: 54.21  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 115.5  # Q3 2026 diluted average (Webull); 114.6m outstanding
 

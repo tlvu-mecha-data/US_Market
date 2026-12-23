@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Targa Q3 202
 notes: "Q3 2026: net income to common $658M (vs $478M), adjusted EBITDA $1.50B (+18%), adjusted FCF only $34M (growth capex). 2026: adjusted EBITDA at least $6.0B, net growth capex ~$5.0B, maintenance capex ~$250M. 2027 dividend to rise 20% to $6.00/yr. Q3 buybacks $52M; $1.19B authorization left. Debt $19.8B. Many new Permian plants and NGL projects through 2029. 2020 had a $2.5B impairment and the dividend was cut to $0.10/qtr."
 
 market:
-  price: 312.31  # USD per share
-  price_date: "2026-12-22"
+  price: 311.17  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 216
 

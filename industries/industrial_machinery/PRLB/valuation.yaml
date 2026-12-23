@@ -15,8 +15,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   CNC machining, 3D printing, sheet metal) ordered online, plus a network of outside shops [Reference]. Sales flat at
   ~$490-530M since 2021; $125M goodwill write-off in 2022 [Fact]. No debt, $175M cash and investments.
 market:
-  price: 77.01  # USD per share
-  price_date: "2026-12-22"
+  price: 77.52  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 24.2
 balance_sheet:

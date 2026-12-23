@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2026 (fiscal years end late Jan/early
 notes: "Q1-Q3 FY2027 (to 30 Oct 2026): revenue 43,842 / 46,971 / 54,937; net income 3,438 / 4,133 / 5,673 (AI servers). TTM EPS 23.78. FY2026: operating cash 11,185, capex 2,633, dividends 1,459, buybacks 6,399, new debt 6,482. Q3 FY2027: debt 37,697 (part funds Dell Financial Services loans), cash 13,553, financing receivables 7,758 long-term + LT investments 2,703 (non-operating), equity -456."
 
 market:
-  price: 348.72  # USD per share
-  price_date: "2026-12-22"
+  price: 360.77  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 643
 

@@ -16,9 +16,9 @@ notes: 'Dunmore, Pennsylvania (Scranton area) holding company for Fidelity Bank.
   since then nearly flat. Nine-month 2026 net income $24.2m vs $20.3m. Price is down 18% from a 52-week high of $71.47. Risk screen: Webull news empty; the Sept 2026 10-Q excerpt shows no buyback program
   (only 1,579 shares withheld for taxes), foreclosed assets down to zero, and no going-concern, regulatory action or merger item; legal proceedings and the MD&A were beyond the part read.'
 market:
-  price: 58.4
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 58.38  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 5.81
 history:
 - year: 2016

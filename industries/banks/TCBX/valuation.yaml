@@ -18,9 +18,9 @@ notes: 'TTM diluted EPS $3.66 (9.1x); Q2 2026 included a $3.5m gain on selling T
   closing expected Q1 2027. Sept 30, 2026: assets $6.81bn, loans $5.44bn, deposits $5.92bn, debt $143.5m; foreclosed real estate rose to $27.0m from $8.4m. Risk screen: no going-concern, delisting, reverse-split,
   auditor or regulator items in Webull news, the filing list or the Q3 10-Q excerpt; KBW cut its target to $46 in Nov 2026; preferred conversion terms, nonperforming loans and legal proceedings not read.'
 market:
-  price: 33.255
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 33.39  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 16.66
 history:
 - year: 2020

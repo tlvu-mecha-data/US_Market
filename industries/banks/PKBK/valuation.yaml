@@ -17,9 +17,9 @@ notes: 'Sewell, New Jersey holding company for Parke Bank (seven branches in New
   Price is down 21% from a 52-week high of $35.48. Risk screen: Webull news empty; the Sept 2026 10-Q excerpt shows no going-concern, regulatory agreement or merger item, but loan mix, non-performing loans
   and legal proceedings were beyond the part read; [Reference] it has a heavy construction and commercial real estate book and earlier regulatory scrutiny over cannabis-related deposits, not checked.'
 market:
-  price: 27.96
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 27.83  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 11.77
 history:
 - year: 2016

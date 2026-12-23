@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025 (income, cash flow), Q3 2026 balance
 notes: "Q3 2026: sales $2.22B (+17%), GAAP op. margin 26.3%, adjusted 26.8%; GAAP EPS $1.85, adjusted $2.21 (+17%); op. cash $561M, FCF $527M (124% conversion). 2026 guide raised: sales up mid-teens, adjusted EPS $8.53-8.57 (+15%), GAAP $7.29-7.33. Indicor Instrumentation bought in Q3 2026 (price not in release). Adjusted EPS adds back acquired-intangible amortization (~$0.26/share a quarter after tax)."
 
 market:
-  price: 237.33  # USD per share
-  price_date: "2026-12-22"
+  price: 241.06  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 231
 

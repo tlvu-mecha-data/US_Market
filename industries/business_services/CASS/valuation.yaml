@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual 2021-2025 income, snapshot (Webull close 2026-12-22, book value per share 17.65). Bank holding company (Cass Commercial Bank). TODO: need 10-K for deposits, float income and credit quality. Risk screen of filings not done (SEC site blocked)."
 notes: "Pays freight, utility and telecom bills for large companies and earns fees plus interest on the money it holds before paying (float), through its own bank. Valued on P/B tied to ROE: net income 19-35m in 2021-2025 on about 240m of equity, about 13-15% ROE [Inference from Webull]."
 market:
-  price: 47.29
-  price_date: "2026-12-22"
+  price: 47.22  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 13.5
 history: []

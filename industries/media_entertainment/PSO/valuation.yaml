@@ -12,8 +12,8 @@ source: "Webull annual statements, latest quarters and Sep 2026 balance sheet (c
 notes: "GBP m: revenue 2020-25 3,397, 3,428, 3,841, 3,674, 3,552, 3,577; operating profit 411, 183, 271, 498, 541, 507 (FY2025 after 110 of one-off charges); operating cash 389, 326, 361, 525, 627, 656; capex 134-176; buybacks 176, 10, 383, 212, 351, 415; dividends ~150-160. Dec 2025: cash 333, debt 1,065 + leases 416, equity 3,648. Normalized OE [Inference]: operating profit ~GBP 580m x 0.75 = 435 + amortization/depreciation 207 - capex 134 - ~58 other = ~GBP 450m = ~$608M. Shares ~602M (Webull Dec 2026)."
 
 market:
-  price: 16.87
-  price_date: "2026-12-22"
+  price: 16.94  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 602
 

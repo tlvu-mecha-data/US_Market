@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual 2021-2025 income, snapshot (Webull close 2026-12-22, book value per share 15.94). TODO: need 10-K for deposit mix, commercial real estate share and credit quality. Risk screen of filings not done (SEC site blocked)."
 notes: "Business bank in central Iowa and Minnesota (West Bank). Net income fell from $50m (2021) to $24m (2023-2024) as deposit costs rose, then $33m in 2025; ROE now about 14% on book; we use 11.5% [Inference]."
 market:
-  price: 24.77
-  price_date: "2026-12-22"
+  price: 24.80  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 17.0
 history: []

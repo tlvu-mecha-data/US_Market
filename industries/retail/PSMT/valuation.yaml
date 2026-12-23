@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2026 (August years) and quarters (dat
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Fiscal year ends August. Capex $211m in FY2026 vs D&A $100m: about half is new clubs and distribution [Inference]. FX and other losses ~$30m/yr sit below operating income and are treated as a real cost."
 
 market:
-  price: 165.27  # USD per share
-  price_date: "2026-12-22"
+  price: 165.86  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 30.24  # FY2026 diluted average
 

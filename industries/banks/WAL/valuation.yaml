@@ -12,9 +12,9 @@ notes: 'TTM EPS $9.11 (6.9x), book $70.87/share (0.89x). ROE on start-of-year bo
   Normal ROE 13%. Filing check 2026-12-22 (Duet): Q3 2026 release (via finviz) shows common book $68.14 and tangible book $62.22 per share; Webull''s $70.87 includes preferred stock, so common book used.
   Q3 EPS $2.45 (ROTCE 15.5%), net charge-offs 0.30%, nonaccruals down 14% to $485M; loan and deposit growth guidance cut a third time [Reference: finviz].'
 market:
-  price: 62.25
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
+  price: 62.76  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 110
 history:
 - year: 2016

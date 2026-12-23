@@ -13,8 +13,8 @@ source: "Webull annual 2023-2025 income (USD), quarters Q4 2025-Q3 2026, Q3 2026
 notes: "Deep dive 2026-12-23 (Duet gap queue). Antibody company paid mostly by royalties from J&J's Darzalex, plus its own cancer drugs (Epkinly, Tivdak) and the Merus pipeline bought with debt. Owner earnings about $1,010m = operating income about $1,300m over the last four quarters before about $270m of one-off charges ($1,044m reported, stock pay already a cost in it), after 22% tax [Inference]. 61.5m ordinary shares = about 620m ADS."
 
 market:
-  price: 52.56
-  price_date: "2026-12-22"
+  price: 52.78  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 620
 

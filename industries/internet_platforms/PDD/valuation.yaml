@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2025 (RMB), quarterly Q4 2025-Q3 2026
 notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue RMB450.8B, op. income RMB104.7B, net income RMB92.3B (EPS ~RMB15.6 per ordinary share, ~RMB62.6 per ADS). Q3 2026: revenue RMB108.3B, op. income RMB31.2B, net income RMB29.5B. FY2025: revenue RMB431.8B (+9.6%), op. income RMB93.1B (-14%), net income RMB97.8B. Cash and short-term investments RMB455.4B, other long-term assets RMB116.1B, no debt; payables RMB112.0B and accrued RMB72.5B (largely merchant funds) (30 Sep 2026). 5,897M diluted ordinary shares (1,474M ADS). No dividend or buyback."
 
 market:
-  price: 89.33  # USD per share
-  price_date: "2026-12-22"
+  price: 89.88  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1474
 

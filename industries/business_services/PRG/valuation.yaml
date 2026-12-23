@@ -13,9 +13,9 @@ notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$3
   Diluted EPS $3.67 (2021), $1.90, $2.98, $4.53, $3.59 (2025); TTM $3.71. ROE 16-32%. Big buybacks (treasury stock $1.28B). Debt $866M funds the lease book, so valued on equity (levered owner earnings). Customer credit and
   state lease-to-own rules are the risks.
 market:
-  price: 45.54
-  price_date: '2026-12-22'
-  price_source: Webull snapshot
+  price: 45.36  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 39.0
 balance_sheet:
   period: 'Q3 2026 - equity view: debt and cash set to 0'

@@ -11,9 +11,9 @@ updated: '2026-12-23'
 source: "Webull annual indicators (fiscal years end March 31) and Dec 23 snapshot"
 notes: "Micro-cap deep dive 2026-12-23 (Duet). Book per share from Webull snapshot ($21.57). Sustainable ROE 5% [Inference]: ROE 4.3-6.4% FY2023-26 after its 2023 stock offering."
 market:
-  price: 20.39
-  price_date: '2026-12-23'
-  price_source: Webull (Dec 23 snapshot)
+  price: 20.18  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 4.15
 history:
 - year: 2023

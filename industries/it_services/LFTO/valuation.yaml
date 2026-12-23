@@ -12,8 +12,8 @@ source: "Webull annual statements, latest quarters and Sep 2026 balance sheet (c
 notes: "Revenue 2023-25: 474, 519, 686; quarters to Sep 2026 194, 206, 220, 238 (TTM ~857). Operating profit 23, 93, 162; quarters 74, 86, 70, 104 (TTM ~334). Net income -85, -48, -23 (heavy interest on ~$1.4-1.8B debt), TTM ~134. D&A 151, 107, 98 (mostly acquired intangibles); capex 39-50. Pre-IPO payouts of $340M in 2024 and 2025 funded with debt; IPO in 2026 repaid ~$414M. Sep 2026: cash 386, debt 1,407, equity 100; 182.5M diluted shares. Normalized OE [Inference]: operating profit ~$330M x 0.79 = 261 + D&A 98 - capex 55 - ~14 = ~$290M (unlevered)."
 
 market:
-  price: 34.2
-  price_date: "2026-12-22"
+  price: 33.91  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 182.5
 

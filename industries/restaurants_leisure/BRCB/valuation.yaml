@@ -14,9 +14,9 @@ source: "Webull quarterly income statements Q3 2025-Q3 2026, balance sheet 30 Se
 notes: "Deep dive 2026-12-23 (Duet, consumer large lane, gap queue $300-600M). Drive-through coffee chain in the western and southern US, listed in 2025 [Reference]. Up-C structure: 20.0M Class A shares trade; 50.1M total economic shares; minority interest $55.2M. Revenue $51.5M (Q3 2025) -> $66.8M (Q3 2026, +30%). Operating income last four quarters $1.8M, $2.7M, $4.1M, $2.8M (~$11.4M); D&A ~$3.5-4.0M a quarter. Debt $38.1M; cash $13.6M; deferred taxes $64.6M and other liabilities $164.7M (leases and tax receivable agreement, not split on Webull). Price $24.23 high, $6.11 low in the last year."
 
 market:
-  price: 9.82              # Webull close 2026-12-22
-  price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price: 9.52  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 50.1
 
 balance_sheet:

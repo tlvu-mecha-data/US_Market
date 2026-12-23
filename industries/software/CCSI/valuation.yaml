@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Spun off from Ziff Davis (then J2 Global) in Oct 2021 with ~$800M of debt, since cut to ~$550M. Very high ~40% GAAP operating margin. Capitalized software and equipment spending assumed about equal to depreciation [Inference]. Equity is only $48M because of the spin-off debt."
 
 market:
-  price: 36.32  # USD per share
-  price_date: "2026-12-22"
+  price: 35.40  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 19.06  # diluted average Q3 2026
 

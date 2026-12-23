@@ -13,8 +13,8 @@ source: Webull annual financial indicators FY2020-25 (CLP), Dec 22 snapshot (USD
 notes: Lean deep dive 2026-12-22 (Duet third group). History in CLP per ADR (1 ADR = 200 shares); valuation in USD (Webull book $11.53, FY2025 EPS $2.60, TTM $2.40). ROE 12.8% (2020), 20-31% since (2022
   peak from inflation-linked assets). Sustainable ROE 20% [Inference]. 2019 book set equal to 2020.
 market:
-  price: 37.19  # USD per share
-  price_date: "2026-12-22"
+  price: 37.30  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 505.0
 history:

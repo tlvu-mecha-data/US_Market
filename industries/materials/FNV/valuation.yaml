@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Royalty and streaming company, no debt. 2023 loss = ~$1.17B write-down of the Cobre Panama stream [Fact: Webull unusual items; Reference for cause]. 'Capex' = new royalties/streams bought ($2.2B in 2025). Equity_end = book value per share x approx. shares [Inference]. Long-term investments $1.44B (equity stakes) treated as non-operating."
 
 market:
-  price: 251.70  # USD per share
-  price_date: "2026-12-22"
+  price: 254.54  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 192.9   # shares outstanding 30 Sep 2026 (Webull)
 

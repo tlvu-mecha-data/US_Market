@@ -14,8 +14,8 @@ source: Webull annual statements FY2019-2025, quarters to Q3 2026, Q3 2026 balan
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Carbon fibre, honeycomb and composite materials for aircraft (Airbus
   A350 and A320, Boeing 787, engines), defence and space [Reference]. Debt 935 vs cash 78 at Q3 2026; ~$700M of buybacks in 2024-25.
 market:
-  price: 80.24  # USD per share
-  price_date: "2026-12-22"
+  price: 81.71  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 76.7
 balance_sheet:

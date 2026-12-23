@@ -16,9 +16,9 @@ notes: 'TTM EPS $3.68 (10.7x), helped by a low Q3 2026 tax charge ($1.9m on $20.
   stock-funded bank deals; flat since 2022. Management aimed for a $4 EPS run rate by Q4 2026 (Q1 call). Price down 27% from a 52-week high of $54.04. Risk screen: Webull news shows a $100m mixed shelf
   registration (May 2026) and a Raymond James downgrade after Q3 (Oct 2026), analyst targets $52-60; no going-concern, delisting, auditor, lawsuit or regulator items found; did not read the 10-Q.'
 market:
-  price: 39.36
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 39.46  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 17.1
 history:
 - year: 2016

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026 (fiscal year ends May 31) and Q1
 notes: "Deep dive 2026-12-18 (Duet thread). Segments Q1 FY2027: Construction Products $859M sales (39%), Performance Coatings $630M (28%), Consumer $727M (33%). FY2017 NI includes a ~$188M goodwill/asset impairment (Kirker, SPHC/Bondex era); FY2026 includes ~$60M pre-tax restructuring (MAP 2025 / MAP 3.0). FY2025 tax rate only ~13% (deferred tax benefit), so FY2025 NI is flattered."
 
 market:
-  price: 100.93  # USD per share
-  price_date: "2026-12-22"
+  price: 101.77  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 127.3  # Q1 FY2027 diluted average 127.24m; 127.55m outstanding at 31 Aug 2026
 

@@ -18,9 +18,9 @@ notes: 'TTM EPS $2.27 (11.4x), including a Q4 2025 loss of $0.24; 2026 quarters 
   and LendingPoint consumer loan books in 2024-25 (2025 10-K); six branches being sold (Nov 2026); the stored 10-K excerpt showed no regulatory order or restatement box ticked; I could not read the legal
   or controls sections.'
 market:
-  price: 25.95
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 26.00  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 20.8
 history:
 - year: 2016

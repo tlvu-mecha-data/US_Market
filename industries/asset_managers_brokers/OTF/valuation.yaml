@@ -18,9 +18,9 @@ notes: 'Business development company lending mainly to software and tech compani
   $199m. Risk screen: Webull showed no stock news and the filings list holds only routine 10-K and 10-Qs; no going-concern, delisting, reverse split or auditor items seen, but I did not read the filings
   or check non-accruals; the deep discount to NAV says the market doubts the software-loan marks.'
 market:
-  price: 8.61
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 8.66  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 452.61
 history:
 - year: 2020

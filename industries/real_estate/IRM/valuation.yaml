@@ -14,8 +14,8 @@ source: Webull quarterly income Q4 2025-Q3 2026 and Q3 2026 balance sheet; Webul
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Records and document storage (paper boxes, ~95% customer retention), data centres, digital and IT-asset disposal services. Equity negative (-$1.39B);
   debt $18.0B; growth capex mostly data centres.
 market:
-  price: 113.20  # USD per share
-  price_date: "2026-12-22"
+  price: 115.06  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 300
 balance_sheet:

@@ -15,8 +15,8 @@ notes: TTM EPS $0.26 (GAAP held down by depreciation from the 2021 STAR merger).
   apartment capex (total capex $154m includes value-add renovations that raise rents). Operating cash flow per share flat at $1.11-1.19 2022-25. Issued ~$130m of new shares in 2025. Dividend ~$0.70 a year
   (4.6%).
 market:
-  price: 15.47  # USD per share
-  price_date: "2026-12-22"
+  price: 15.78  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 235.7
 history:

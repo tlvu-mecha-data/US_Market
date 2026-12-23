@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026; FY2025 
 notes: "Deep dive 2026-12-18 (Duet). ROE on start equity 24-53% 2017-2025 (36.5% in 2025; TTM ~44%). Retained test fails: ~10c per $1 per share 2016-2025, because nearly all retained money is spent on buybacks at 20-28x earnings, not on the business. 2026 is a boom year (AI data-center air freight, port congestion): TTM EPS $7.88 vs $5.95 in 2025."
 
 market:
-  price: 200.61  # USD per share
-  price_date: "2026-12-22"
+  price: 201.35  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"# pre_close read 2026-12-18 ~11:00 ET; intraday $201.92
   diluted_shares_m: 130.1        # Q3 2026 weighted-average diluted (8-K and Webull); 128.2m outstanding
 

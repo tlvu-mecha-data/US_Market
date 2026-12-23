@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Nursing homes, assisted living, home health and hospice, mostly in the Southeast; owns most buildings (PP&E $1.31B). Revenue $1.03B (2020) to $1.52B (2025), ~$1.58B TTM after buying White Oak in 2025 with debt. TTM operating income $155m. Owner earnings ~$116m = operating income after 25% tax, depreciation about equal to upkeep spending [Inference]. Net income also swings with gains on its securities. Debt $502m, cash and securities $266m."
 
 market:
-  price: 184.53  # USD per share
-  price_date: "2026-12-22"
+  price: 184.44  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 15.96  # Q3 2026 diluted average
 

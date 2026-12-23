@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Aircraft parts distr
   general and commercial aviation [Reference]. Sold its fleet and government units in 2024-2025. Grows by buying businesses paid with new
   shares and debt (shares ~12.6M in 2021 to ~31.8M diluted). Debt 960 vs cash 66; inventory 893.
 market:
-  price: 197.47  # USD per share
-  price_date: "2026-12-22"
+  price: 200.13  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 31.8
 balance_sheet:

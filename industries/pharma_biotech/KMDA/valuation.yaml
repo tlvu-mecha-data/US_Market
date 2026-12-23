@@ -13,8 +13,8 @@ source: "Webull annual 2021-2025 income, quarters Q3 2025-Q2 2026 (Q3 2026 not y
 notes: "Deep dive 2026-12-23 (Duet gap queue). Israeli maker of plasma-derived drugs (Cytogam, Kedrab, Glassia royalties, Winrho, Varizig) plus a US plasma collection business. Owner earnings about $27m = operating income about $28m over the four quarters to Jun 2026 after about 15% tax (Israeli incentives; taxes paid were small), plus about $5m of amortisation of bought drug rights above capex [Inference]."
 
 market:
-  price: 8.96
-  price_date: "2026-12-22"
+  price: 8.95  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 57.9
 

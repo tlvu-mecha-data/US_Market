@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Bentonite clays (cat litter, foundry, drilling), calcium carbonate made at paper mills, talc, and refractory/environmental products. Net income $84-171M (2020-24); 2025 loss -$18M after a ~$215M charge (talc claims, Webull 'other operating expense'). Debt $958M, cash $379M (Oct 2026). Shares 34.2M (2020) -> 31.1M. TODO: talc settlement amount and timing from the 10-K."
 
 market:
-  price: 54.96  # USD per share
-  price_date: "2026-12-22"
+  price: 55.02  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 31.4
 

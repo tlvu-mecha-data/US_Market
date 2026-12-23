@@ -17,9 +17,9 @@ notes: 'Baton Rouge, Louisiana holding company for Investar Bank. TTM diluted EP
   in 2026 quarters is ~15.5-15.7m because the preferred converts. Risk screen: Webull news shows a new buyback of up to 685,000 shares (Dec 17, 2026; 196,677 shares bought in 2026) and a Dec 2026 management
   reshuffle with a new CFO; the Sept 2026 10-Q excerpt shows no going-concern, regulatory action or pending merger; the preferred''s conversion price and non-performing loans were not read.'
 market:
-  price: 24.58
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 24.62  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 13.75
 history:
 - year: 2016

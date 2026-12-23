@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Owner earnings use operating income before one-offs ($643m TTM: write-downs, deal costs) and acquisition amortization."
 
 market:
-  price: 63.18  # USD per share
-  price_date: "2026-12-22"
+  price: 63.78  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 193.6  # Q3 2026 diluted average
 

@@ -15,8 +15,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Runs 1
   Monterrey, under concessions to about 2048 [Reference]. Profit grew every year since 2020; pays out most of it [Fact]. Debt
   MXN 14.9B vs cash 5.1B (Sep 2026).
 market:
-  price: 98.71  # USD per share
-  price_date: "2026-12-22"
+  price: 99.74  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 48.27
 balance_sheet:

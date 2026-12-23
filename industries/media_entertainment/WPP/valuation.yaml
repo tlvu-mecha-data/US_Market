@@ -16,8 +16,8 @@ source: "Webull annual statements and cash flow FY2022-FY2025 (GBP) and FY2025 b
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech/comm with no verdict). Revenue GBP14.43B (2022), 14.84B, 14.74B, 13.55B (2025). GAAP operating profit GBP1.22B, 0.57B, 1.32B, 0.38B (2025, after write-downs); TTM GAAP loss. Cash from operations GBP1.24B, 1.41B, 0.72B (2025); capex ~GBP0.2B; interest paid ~GBP0.38B. Debt GBP6.83B incl. GBP1.67B leases; cash GBP2.69B. Dividend cut to 15p in 2025."
 
 market:
-  price: 26.08  # USD per share
-  price_date: "2026-12-22"
+  price: 26.23  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 215.8
 

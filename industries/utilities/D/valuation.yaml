@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; Dominion Q3 2026 results (Inves
 notes: "Q3 2026 GAAP EPS $1.30, operating EPS $1.28 (vs $1.06). 2026 operating EPS guide $3.45-3.69 (top half expected). Long-term growth guidance reaffirmed (5-7% from 2025 [Reference]). 50% partner in CVOW commercial project; $95M of CVOW costs not recoverable charged in 9M 2026. Dividend $2.67 a year, unchanged since the 2020 cut (from $3.76 annualised). Business review 2023-24 sold gas utilities and 50% of CVOW to Stonepeak [Reference]."
 
 market:
-  price: 66.18  # USD per share
-  price_date: "2026-12-22"
+  price: 66.64  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 879
 

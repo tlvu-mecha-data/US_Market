@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull quarters Q4 2025-Q3 2026, 30 Sep 2026 balance sheet; snapshot (close 2026-12-22). Foreign filer (Israel). TODO: need 20-F for history and stock pay. Risk screen not done (SEC site blocked)."
 notes: "Deep TMS magnetic brain stimulation for depression and OCD. Operating income about 9m over four quarters at a low tax rate; revenue about 65m a year, growing about 25% [Fact: Webull quarters; growth is our inference]."
 market:
-  price: 9.94
-  price_date: "2026-12-22"
+  price: 10.10  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 44.4
 balance_sheet:

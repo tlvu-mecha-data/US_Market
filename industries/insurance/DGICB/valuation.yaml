@@ -18,9 +18,9 @@ notes: 'This is the Class B share. It last traded at $37.26 (Webull, last trade 
   debt $35m. Risk screen: news since Jan 2026 is a dividend raise and KBW Market Perform targets ($18-21); filings list shows routine 10-Q and 10-K only; no going-concern, delisting, reverse split or auditor
   change seen; I did not read the 10-K''s related-party section on the pooling agreement with Donegal Mutual. Average daily dollar volume for Class B is near the $50k flag level (one day seen).'
 market:
-  price: 37.26
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 35.21  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 37.37
 history:
 - year: 2016

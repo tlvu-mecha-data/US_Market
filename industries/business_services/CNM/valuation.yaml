@@ -19,8 +19,8 @@ source: Webull annual and quarterly statements (SEC data site blocked), checked 
 notes: 'Lean deep dive 2026-12-18 (Duet). Largest US waterworks distributor (pipe, valves, fittings, storm drainage, meters,
   fire protection), ~19% of a ~$39B market, 370+ branches. Pro forma for the $2.05B Harrington buy (close Q1 2027).'
 market:
-  price: 37.33  # USD per share
-  price_date: "2026-12-22"
+  price: 38.40  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 188.0
 balance_sheet:

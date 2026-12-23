@@ -15,8 +15,8 @@ source: "Webull annual statements and cash flow FY2022-FY2025, quarters Q4 2025-
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue $335M (2022) -> $365M (2025), ~$391M TTM; GAAP operating profit ~$25M TTM (Q1 2026 loss). D&A ~$67M a year vs capex ~$30M, the rest being amortization of acquired intangibles and VIDAA rights. 2025 cash from operations $110M, capex $30M, other investing (VIDAA payments) $19M, buybacks $101M; shares cut from ~69M to ~56M."
 
 market:
-  price: 10.21  # USD per share
-  price_date: "2026-12-22"
+  price: 10.24  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 57.9   # Q3 2026 diluted average
 

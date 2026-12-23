@@ -13,8 +13,8 @@ source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV and peer metrics
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Custody bank + SPDR ETFs (State Street Investment Management). Webull book $105.23/share includes ~$2.9B preferred [Inference]; common book ~$94.50
   used. TTM EPS $12.29 (2026 strong markets); ROE 10-yr avg 10.2%, worst 7.7%; per-share retained test 7.7c (fails).
 market:
-  price: 156.33  # USD per share
-  price_date: "2026-12-22"
+  price: 157.51  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 276
 history:

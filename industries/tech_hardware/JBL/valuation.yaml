@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 August), Q1
 notes: "FY2026: net income 1,040 (EPS 9.75), operating cash 2,002, capex 628, buybacks 986. FY2024 EPS 11.17 included a gain on selling the mobility business. TTM EPS 12.31 (AI data-centre builds). Q1 FY2027 (30 Nov 2026): cash 1,413, debt 3,381, equity 1,290; payables 19,985 vs receivables 10,858 and inventory 9,984; 102.6m shares."
 
 market:
-  price: 298.54  # USD per share
-  price_date: "2026-12-22"
+  price: 302.65  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 105
 

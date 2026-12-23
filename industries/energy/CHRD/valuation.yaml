@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Largest oil producer
   from Oasis Petroleum (bankrupt 2020), Whiting (2022) and Enerplus (2024) [Reference]. 2025 profit cut by a $544M write-down
   [Fact]. Q3 2026 debt 1,482, cash 805. Base-plus-variable dividend (~4% base yield).
 market:
-  price: 124.90  # USD per share
-  price_date: "2026-12-22"
+  price: 124.40  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 53.7
 balance_sheet:

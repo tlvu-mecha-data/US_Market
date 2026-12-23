@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end late June/earl
 notes: "Q1 FY2027 (to 27 Sep 2026): net sales 147.2 (152.4), gross margin 16.5% (17.3%), operating income 6.4 (adjusted 9.4), net income to Strattec 4.8 (8.5), EPS $1.19 (adjusted $1.85, vs $2.22), CFO 10.8, buybacks $5.0M (67,904 shares), business development (acquisition search) $2.4M, FX hit $1.4M. Cash 111.8, no debt. Only guidance: SG&E 10-11% of sales. Non-controlling interest 27.2 (Webull) relates to joint ventures."
 
 market:
-  price: 57.40  # USD per share
-  price_date: "2026-12-22"
+  price: 57.00  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 4.10    # 3.93m shares at 27 Sep 2026 (Webull), FY2026 diluted average 4.12m
 

@@ -14,8 +14,8 @@ source: "Webull annual statements 2020-2025, quarters 2025, balance sheet 31 Dec
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 7). China-based, controlled by founder Hanlin Chen's family [Reference; TODO: need 20-F ownership table], small float: Webull shows ~10.6M of 30.2M shares freely traded [Fact, Webull]. Makes power-steering systems for Chinese carmakers (and some exports) through joint ventures in Hubei and elsewhere; US-incorporated, Nasdaq-listed, run from China [Reference]. Revenue $418M (2020) to $766M (2025); operating profit $54M (2025) [Fact, Webull]. Cash and short-term investments $178M vs bank notes $209M; minority partners own ~$49M of equity [Fact, Webull]. Paid a one-off ~$22M dividend in 2024 [Fact, Webull]. Long-term investments $92M (affiliates), half counted as non-operating [Inference]."
 
 market:
-  price: 4.38  # USD per share
-  price_date: "2026-12-22"
+  price: 4.31  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 30.17
 

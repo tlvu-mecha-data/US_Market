@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2025 and quarters Q4 2025-Q3 2026; Q3
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $470.5M (+1.1%), net income $31.7M, EPS $1.76 (non-GAAP $1.98), adj. EBITDA $54.2M (11.5%). 9M 2026: revenue $1,382.5M (-3.3%), adj. EBITDA $156.4M (11.3%), EPS $4.36 (non-GAAP $5.34), stock pay $13.3M, buybacks $33.1M. Mix Q3: US federal 40.7% (-3.5% YoY), state/local 18.7% (+7.6%), international govt 6.9% (+12%), commercial 33.8% (+1.5%; ~89% energy). Backlog $3.5B (funded $1.8B), TTM book-to-bill 1.11, pipeline $8.2B. FY2026 guide: revenue ~flat vs 2025, GAAP EPS ~$5.95, non-GAAP $7.10, CFO $135-150M. Debt $372.1M (30 Sep 2026). Dividend $0.14/qtr."
 
 market:
-  price: 77.97  # USD per share
-  price_date: "2026-12-22"
+  price: 77.23  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 18.06  # Q3 2026 diluted average (Webull); 17.94M outstanding
 

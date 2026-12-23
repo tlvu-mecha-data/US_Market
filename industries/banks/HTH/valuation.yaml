@@ -14,8 +14,8 @@ notes: 'TTM EPS $2.39 (12.9x), book $36.99/share (0.84x; no preferred stock), di
   PrimeLending, 2022-24 near 5% as mortgage volumes collapsed. Filing check (Q3 2026 10-Q, Dec 22): nine-month EPS $1.71 vs $1.95 (lower mortgage sale gains; provision $11m vs a small release); bought back
   3.0m shares for $116m; equity $2.10bn on 56.8m shares; goodwill $267m. Buy price unchanged; profit is drifting down, which the 8% ROE already assumes.'
 market:
-  price: 30.95  # USD per share
-  price_date: "2026-12-22"
+  price: 30.91  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 56.8
 history:

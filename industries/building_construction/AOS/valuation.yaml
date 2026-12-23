@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; A. O. Smith 
 notes: "Q3 2026 sales $940.5M (flat): North America +3% (boilers +13%, residential water heaters lower), Rest of World -7% (China -17% local). GAAP and adjusted EPS $0.93. 2026 guide excluding China: sales $3.27-3.29B, adjusted EPS $3.42-3.52. 9-month FCF $396M. Buybacks ~$300M in 2026. Leonard Valve bought Jan 2026 (acquisitions $470M YTD); debt up to $673M. China sale: ~$400M cash-free value for 81% (total value >$500M with licensing), ~$80M cash repatriated; proceeds to buybacks; China becomes discontinued from Q4 2026. Valued ex-China with ~$450M of China value as non-operating (Inference)."
 
 market:
-  price: 61.06  # USD per share
-  price_date: "2026-12-22"
+  price: 61.24  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 139
 

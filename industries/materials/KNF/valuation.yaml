@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Crushed stone, sand 
   contracting in the central and western US; spun off from MDU Resources in 2023 [Reference]. Bought Strata (Minnesota and Dakotas)
   in 2025 with debt [Reference]. Debt 1,553 vs cash 118 at Q3 2026; no dividend.
 market:
-  price: 51.11  # USD per share
-  price_date: "2026-12-22"
+  price: 52.97  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 56.9
 balance_sheet:

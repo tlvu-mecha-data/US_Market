@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Flies helicopters for offshore oil and gas crew transport and runs government search-and-rescue contracts (UK, Netherlands, Ireland) [Reference]. Lost money through 2023; profitable 2024-26 [Fact]. Started a $0.125 quarterly dividend in 2026 [Fact]."
 market:
-  price: 39.78  # USD per share
-  price_date: "2026-12-22"
+  price: 39.95  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 29.1
 balance_sheet:

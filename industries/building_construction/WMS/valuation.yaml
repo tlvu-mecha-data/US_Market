@@ -14,8 +14,8 @@ source: Webull annual statements FY2020-2026 (March years), Q2 FY2027 balance sh
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Plastic stormwater and drainage pipe, Infiltrator septic systems,
   bought National Diversified Sales (~$1B, FY2026) [Reference]. Sept 30, 2026 debt 1,773 incl. leases, cash 158; ~70.5M shares out.
 market:
-  price: 113.47  # USD per share
-  price_date: "2026-12-22"
+  price: 114.67  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 71
 balance_sheet:

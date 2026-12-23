@@ -23,9 +23,9 @@ notes: 'Cayman-registered alternative asset manager that files 20-F and 6-K repo
   or reverse-split notice seen; I could not read the 6-K exhibits (stored copy had only the cover page) or the 20-F related-party section, and Webull shows no news under the ticker. Brazil still about 40%
   of fee-earning assets per the Q3 call [Reference].'
 market:
-  price: 9.075
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 9.23  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 163.18
 history:
 - year: 2018

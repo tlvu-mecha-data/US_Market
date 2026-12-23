@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Minority interest $224m (public holders of Interparfums SA) is added to EV; owner earnings are for the whole group. Founder-managed [Reference]."
 
 market:
-  price: 123.14  # USD per share
-  price_date: "2026-12-22"
+  price: 125.04  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 32.04  # Q3 2026 diluted average
 

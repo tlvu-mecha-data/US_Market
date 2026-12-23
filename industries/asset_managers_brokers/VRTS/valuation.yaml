@@ -15,8 +15,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the 
   [Fact, 8-K]: AUM $141.4B (-16% y/y), net outflows $6.1B in Q3 and $20.2B in 9M; revenue as adjusted $180.8M (-8%); adjusted operating margin 28.7% (33.0%); EPS GAAP $3.26, adjusted $5.86; gross debt $411M,
   net debt $223.8M (0.9x EBITDA); dividend $2.45 a quarter; 6.77M diluted shares. Sustainable ROE cut to 9% because assets keep flowing out [Inference].'
 market:
-  price: 100.33  # USD per share
-  price_date: "2026-12-22"
+  price: 102.59  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 6.56
 history:

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 (continuing operations restated 
 notes: "Deep dive 2026-12-21 (Duet thread). History rows are Webull's restated continuing operations for revenue, with net income including discontinued operations; equity_end = Webull book value per share x diluted shares (rough). other_adjustments remove one-off gains and add back impairments [Inference]."
 
 market:
-  price: 37.99  # USD per share
-  price_date: "2026-12-22"
+  price: 38.36  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 35.7   # 35.29M outstanding Nov 12 2026 (10-Q cover) + ~0.4M dilution
 

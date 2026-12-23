@@ -14,8 +14,8 @@ source: Webull annual income and cash flow FY2020-FY2025, Q3 2026 balance sheet,
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). World's largest commercial real estate services firm (leasing, sales, property and facilities management, project management, investment management,
   development). Not a REIT.
 market:
-  price: 136.43  # USD per share
-  price_date: "2026-12-22"
+  price: 137.75  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 300
 balance_sheet:

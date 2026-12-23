@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025 (years end Sep 30), quarters Q4 
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Folder per company_industries.csv (really aerospace electronics). Revenue jumped from $47M (FY2024) to $84M (FY2025) after buying Honeywell product lines with ~$50M of debt [Reference]. ~$4M/yr of acquired-intangible amortization added back."
 
 market:
-  price: 27.92  # USD per share
-  price_date: "2026-12-22"
+  price: 25.53  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 18.27  # diluted average Q3 FY2026
 

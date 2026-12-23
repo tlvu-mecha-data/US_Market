@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters Q4 2025-Q3 2026 (da
 notes: "Deep dive 2026-12-21 (Duet thread). Equity negative (-$0.61B at Q3 2026) from debt-funded buybacks and the 2015 IPO structure; ROE not meaningful. 2016-2017 EPS distorted by the IPO Up-C structure and tax items."
 
 market:
-  price: 55.11  # USD per share
-  price_date: "2026-12-22"
+  price: 55.31  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 74.74  # Q3 2026 diluted average (Webull)
 

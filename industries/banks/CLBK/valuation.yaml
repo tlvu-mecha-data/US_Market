@@ -17,9 +17,9 @@ notes: 'New Jersey savings bank holding company. On July 20, 2026 it finished a 
   seems to mix bases (book $8.39-8.64 in 2018-19 versus $4.14-5.07 later); I used it as shown. Risk screen: CFO resigned effective Dec 18, 2026 (no disagreement stated; former CFO named interim); a 10-K/A
   (Apr 2026) and 10-Q/A (Jun 2026) were filed, reason not read; the Q3 10-Q excerpt shows no going-concern language; legal proceedings not read.'
 market:
-  price: 9.72
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 9.80  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 269.55
 history:
 - year: 2016

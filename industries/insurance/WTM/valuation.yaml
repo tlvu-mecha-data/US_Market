@@ -15,8 +15,8 @@ notes: 'TTM EPS $377.70 (5.3x), book $2,242.77/share (0.89x), dividend $1 a year
   ~12% a year, helped by big gains on sales (OneBeacon 2017, Sirius 2021, NSM 2022). ROE on start-of-year book -7% to 21% (~11% average). Normal ROE 10%. Checked against the Sept 2026 10-Q: common book
   $5.35bn = $2,243/share on 2.387m shares; Q3 2026 loss of $17.71 a share from investment marks (MediaAlpha, BAM surplus notes); 9-month EPS $50.62; Bamboo sold.'
 market:
-  price: 1992.94  # USD per share
-  price_date: "2026-12-22"
+  price: 2004.56  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 2.39
 history:

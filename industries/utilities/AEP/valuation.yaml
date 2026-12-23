@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; AEP Q3 2026 earnings release (8
 notes: "Q3 2026 GAAP EPS $2.18, operating EPS $2.23 (vs $1.80). 2026 operating EPS at or above the top of $6.25-6.55; 2027 $6.75-7.05; 2028 $7.40-7.70. Long-term operating EPS growth 9-11% a year 2027-2031 (>10% CAGR from $6.30). Capital plan $100B over five years to 2031; rate base +13%/yr to $162B. 15 GW of new load commitments signed in Q3; contracted load to 84 GW by 2031. Equity needs not stated in the release."
 
 market:
-  price: 124.81  # USD per share
-  price_date: "2026-12-22"
+  price: 125.46  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 545
 

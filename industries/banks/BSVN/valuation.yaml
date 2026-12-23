@@ -18,9 +18,9 @@ notes: 'TTM EPS $4.30 (11.8x), book $28.73/share at Sept 30, 2026 (1.77x; equity
   and gas properties (Giddings Production); a resale prospectus for up to 1,229,803 shares by selling shareholders was filed Dec 15, 2026 (Benzinga), which may weigh on the price; I could not read credit
   quality, energy loan exposure or regulatory sections.'
 market:
-  price: 50.755
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 50.95  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 9.53
 history:
 - year: 2016

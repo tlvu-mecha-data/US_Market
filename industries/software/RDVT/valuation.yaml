@@ -15,8 +15,8 @@ source: "Webull annual statements and cash flows FY2021-FY2025, quarters Q4 2025
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Capitalized software spending (~$11M/yr) about equals depreciation, so no add-back. 2023 net income lifted by a tax benefit. No debt; $104M cash plus $61M long-term investments (counted as non-operating)."
 
 market:
-  price: 72.97  # USD per share
-  price_date: "2026-12-22"
+  price: 72.17  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 15.75  # diluted average Q3 2026
 

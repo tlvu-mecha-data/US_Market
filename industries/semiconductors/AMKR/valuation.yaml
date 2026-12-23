@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). D&A ~$640M a year; maintenance capex taken as D&A, the rest growth (Arizona, Vietnam). Debt rose to $2.51B in 2026 for the Arizona build (TODO: CHIPS Act grants, 10-Q). Webull price $32.41 vs a 52-week high of ~$96 (TODO: check for a share split or data error before acting)."
 
 market:
-  price: 30.25  # USD per share
-  price_date: "2026-12-22"
+  price: 30.71  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 249.5  # Q3 2026 diluted average (Webull)
 

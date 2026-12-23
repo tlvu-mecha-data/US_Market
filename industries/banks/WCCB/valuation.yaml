@@ -16,9 +16,9 @@ notes: 'TTM EPS $5.49 (10.2x), book $38.25/share (1.47x; no preferred stock), go
   deposits $2.56bn, no debt, unrealized/other equity losses $16.2m. Moved from OTCQX to Nasdaq on Sept 16, 2026 after a Form 10 went effective Sept 15, 2026. Risk screen: no going-concern, delisting, reverse-split,
   auditor-change or regulator items in Webull news, the filing list (only one 10-Q) or the Q3 10-Q excerpt; legal proceedings and nonperforming loans not read; new SEC filer, so little filing history.'
 market:
-  price: 56.09
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 56.49  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 10.52
 history:
 - year: 2016

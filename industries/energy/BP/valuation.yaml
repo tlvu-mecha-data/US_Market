@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; bp Q3 2026 r
 notes: "Q3 2026 underlying RC profit $8.5B, OCF $14.8B, capex $3.0B, net debt $13.9B (from $22.3B in Q2); 9M 2026 underlying RC profit $17.4B on ~$100 Brent (Middle East conflict). Castrol sale (~$6B) closing. Dec 2026 plan at $70 Brent: sustaining capex ~$12B/yr + growth $1-3B, opex down to ~$16B by 2030, production +2%/yr 2027-30, dividend +4%/yr, buybacks restart (min $2B/yr) once adjusted gearing 15-25% (expected end-2027). Financial obligations (net debt, hybrids, leases, Gulf settlement) $57.8B end-2025, ~$34-36B expected end-2026. Hybrids are booked in minority interest."
 
 market:
-  price: 43.36  # USD per share
-  price_date: "2026-12-22"
+  price: 43.03  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 2618
 

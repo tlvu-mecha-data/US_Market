@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (30 Sep 
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Debt 30 Sep 2026 $5.13B = floor plan $1.76B (vehicle inventory, working capital) + ~$3.37B long-term debt incl. current portion (senior notes, mortgages; counted in EV). Q1 2026 includes a ~$126M one-off gain (store sale [Inference]). No dividend; buybacks. Webull normalised EPS ~$27.4 in 2024-25."
 
 market:
-  price: 208.69  # USD per share
-  price_date: "2026-12-22"
+  price: 203.49  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 18.0   # Q3 2026 diluted average
 

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026 and quarterly FY2026 (data.sec.g
 notes: "Deep dive 2026-12-18 (Duet thread). FY2026 (Oct 25, 2026): revenue $34,446M (+21%), GAAP EPS $12.62, non-GAAP $12.89; Q4 revenue $10,409M (+53%). Q1 FY2027 guide $11.1B +/- $0.5B, non-GAAP EPS $4.35. China $9,330M = 27% of FY2026 (30% FY2025, 45% peak 2024). SBC $719M (already a cost in net income). BIS penalty ~$252M (Feb 2026) for 2021-22 ion implanter exports to an Entity List customer via Korea."
 
 market:
-  price: 299.94  # USD per share
-  price_date: "2026-12-22"
+  price: 302.12  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 799    # FY2026 and Q4 FY2026 diluted average
 

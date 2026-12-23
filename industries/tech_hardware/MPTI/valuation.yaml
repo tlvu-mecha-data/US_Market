@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Share count rose from ~3.3M to ~4.35M in 2025-26 after an equity raise (rights offering/warrants) [Inference], lifting cash to $97.5M with no debt. Owner earnings exclude interest on that cash."
 
 market:
-  price: 64.96  # USD per share
-  price_date: "2026-12-22"
+  price: 66.42  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 4.35   # diluted average Q3 2026
 

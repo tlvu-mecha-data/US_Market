@@ -17,9 +17,9 @@ notes: 'TTM EPS $4.03 (8.7x); book $30.82/share on common (1.14x) after taking o
   $42.25. Risk screen: Webull news shows the banking-as-a-service deposit wind-down completed, $65m of old subordinated debt refinanced, net charge-off guidance of about 0.30%, analyst targets $38-45; no
   going-concern, delisting, auditor, lawsuit or regulator items found; did not read the 10-Q.'
 market:
-  price: 35.03
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 35.10  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 19.52
 history:
 - year: 2016

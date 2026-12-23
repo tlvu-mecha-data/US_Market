@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2026 (fiscal years end June 30) and q
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), lean pass on Webull numbers plus the Q1 FY2027 release (Nov 9, 2026, read via stockanalysis.com copy). No debt. Paid special dividends of $3.25 a share in Q1 FY2027 ($0.25 on Aug 26 and $3.00 on Sep 17, 2026), so cash and investments fell from $187.5M to $92.2M. Q1 FY2027 sales -11.8% and adjusted operating margin 2.2%; new 10-12.5% tariffs from Jul 24, 2026 hurt margins. Cyclical: valued on operating profit normalized over FY2020-FY2026, not the FY2022-23 peak. If owner earnings stay near the TTM level (~$28M) the 20%-a-year price is ~$10.63."
 
 market:
-  price: 13.39  # USD per share
-  price_date: "2026-12-22"
+  price: 13.59  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 25.4   # Q1 FY2027 diluted average 25.36M
 

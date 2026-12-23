@@ -14,8 +14,8 @@ notes: Business development company. TTM EPS $0.83 (20x), NAV $16.19/share (1.02
   Q1 2026 had a $66m loss on investments, so trailing EPS is low; operating income held at $41-43m a quarter in 2026 (about $1.77 a share a year, Webull quarterly income statements). NAV per share $15.95
   (2016) to $16.98 (2025), $16.19 now. ROE 8-17% 2016-25 (~13%). Debt $1.87bn, about 54% of assets.
 market:
-  price: 16.46  # USD per share
-  price_date: "2026-12-22"
+  price: 16.29  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 95.71
 history:

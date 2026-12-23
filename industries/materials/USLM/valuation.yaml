@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). 5-for-1 split in 2024 [Reference]; per-share figures before 2018 in Webull are pre-split. Only ~10.8M of 28.7M shares trade freely per Webull, so one holder controls most of the company [Inference; Reference for who]."
 
 market:
-  price: 102.12  # USD per share
-  price_date: "2026-12-22"
+  price: 102.37  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 28.78   # shares outstanding 30 Sep 2026 (Webull)
 

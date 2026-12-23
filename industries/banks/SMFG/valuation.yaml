@@ -13,8 +13,8 @@ source: Webull annual indicators FY2021-26 (JPY), Dec 22 snapshot (USD)
 notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Japan megabank; per ADR in USD from Webull snapshot; history per share in JPY (fiscal years end March). Profit rose as the Bank of Japan raised
   rates (ROE ~4.5% FY2021 -> ~10-11% FY2026); book includes large unrealised gains on cross-shareholdings being sold down [Reference]. Normal ROE 10% [Inference]. 2020 book set equal to 2021 (no data).
 market:
-  price: 22.00  # USD per share
-  price_date: "2026-12-22"
+  price: 22.09  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 6333.0
 history:

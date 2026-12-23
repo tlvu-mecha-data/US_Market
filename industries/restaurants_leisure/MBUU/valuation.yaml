@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (years end 30 June), quarter Q1 
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). Brands: Malibu, Axis (wake), Pursuit and Cobalt (sport/fishing), and Saxdor Yachts bought 2 Mar 2026 for ~$137M cash + 1.52M shares + ~$33M possible earnout (8-K). Debt rose from $18M to $165M (revolver). FY2026 guidance (May 2026): sales ~$880-886M, adjusted EBITDA ~$72-74M. FY2024 included ~$97M of one-off charges (Webull unusual; litigation [Reference]). Tax receivable agreement payable ~$40M counted as debt. $70M buyback authorised for FY2027 [Reference, news headline]."
 
 market:
-  price: 19.54  # USD per share
-  price_date: "2026-12-22"
+  price: 19.48  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 19.9   # Q1 FY2027 diluted average
 

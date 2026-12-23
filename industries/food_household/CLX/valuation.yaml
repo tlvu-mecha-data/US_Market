@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (years end June) and Q1 FY2027 b
 notes: "Deep dive 2026-12-22 (Duet). Bought GOJO Industries (Purell) on Apr 1, 2026; price not in the release; FY2026 cash flow shows ~$2.1B spent on investing beyond capex and ~$2.6B new debt [Inference]. S&P cut the credit rating [Reference]. Q1 FY27: sales +33% (organic +18%, lapping ERP-related destocking), adjusted EPS $1.55 [Reference]. FY27 guide: sales +13-14% (GOJO ~9.5 points), organic +3.5-4.5%, adjusted EPS $5.70-6.00, likely low end [Reference]. Adjusted EPS was $7.37 in FY2020 (Covid peak) and ~$6.3 in FY2019. Book equity about zero after buybacks and write-downs, so equity left blank. Debt $5.2B."
 
 market:
-  price: 104.67  # USD per share
-  price_date: "2026-12-22"
+  price: 103.70  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 122
 

@@ -17,9 +17,9 @@ notes: 'Business development company, fiscal year ends Sept 30. TTM and FY2026 E
   FY2017 per-share figures (EPS $0.67, book $10.30, 25.5m shares) do not appear adjusted for the 2024 1-for-2 reverse split [Inference]. Risk screen: Webull showed no news for 2026 and the filing list shows
   only regular 10-K and 10-Q reports (latest 10-K Nov 17, 2026); the reverse split looks like the 2024 share consolidation, not a sign of distress [Inference]; filing text, auditor and lawsuits not checked.'
 market:
-  price: 17.86
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 17.80  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 22.59
 history:
 - year: 2018

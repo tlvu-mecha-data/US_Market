@@ -18,9 +18,9 @@ notes: 'TTM EPS $3.05 (9.7x; Q4 2025 $0.68 per Webull news, Q1-Q3 2026 $0.77, $0
   raises) and filings (10-K, 10-Qs through Sept 2026) show regular results only; no going-concern, delisting, auditor change, reverse split or pending merger seen; it is controlled by founders and lends
   heavily on homes and commercial property to Asian-American communities (Reference, not checked); related-party loans and lawsuits not checked.'
 market:
-  price: 29.635
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 29.73  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 28.78
 history:
 - year: 2016

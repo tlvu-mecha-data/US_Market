@@ -13,8 +13,8 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: TTM EPS $6.82 (7.7x) in a high-volatility, high-volume year; EPS -$0.53 (2019) to $5.16 (2020) and $5.13 (2025). Normal EPS ~$3.6 (2018-25 average). Shares include the founder's LLC units (Up-C).
   ROE on start-of-year book -4% to 42%.
 market:
-  price: 51.11  # USD per share
-  price_date: "2026-12-22"
+  price: 51.85  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 155
 history:

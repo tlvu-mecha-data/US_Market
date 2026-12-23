@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Leading cement and concrete producer in northern Peru [Reference]. Reports in Peruvian soles; figures here converted at about 3.5 soles per dollar [Inference]. Each ADR is 5 common shares."
 market:
-  price: 8.29  # USD per share
-  price_date: "2026-12-22"
+  price: 8.49  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 85.6
 balance_sheet:

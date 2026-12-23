@@ -12,8 +12,8 @@ source: SEC EDGAR companyfacts 10-K FY2015-FY2025 and 10-Q Q3 2026; Yahoo Financ
 notes: '[Fact] Equity $761.4B at 2026-09-30 (SEC). [Reference] ~1.438M Class A-equivalent shares = ~2,157M B-equivalent (SEC XBRL has no per-share data; TODO check 10-Q). [Inference] Through-cycle ROE 10%
   (book value per share grew ~10-11%/yr 2015-25; GAAP profit swings with unrealised stock gains). Abel CEO since Jan 2026; ~$350B+ cash and T-bills.'
 market:
-  price: 584.17  # USD per share
-  price_date: "2026-12-22"
+  price: 585.42  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 2157.0
 history:

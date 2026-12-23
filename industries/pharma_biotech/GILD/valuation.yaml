@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026 (cash incl. restricted $6.4B; LongTermDebt $26.2B); Webull price
 notes: Lean deep dive 2026-12-21. HIV (Biktarvy to ~2033, lenacapavir twice-yearly PrEP) is the core.
 market:
-  price: 161.51  # USD per share
-  price_date: "2026-12-22"
+  price: 161.97  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1251.0
 balance_sheet:

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026 (d
 notes: "Deep dive 2026-12-18 (Duet thread). FY2026E = Q1-Q3 actual + Q4 guide midpoint (revenue $1.30B, GAAP EPS $2.03). Q3 2026: revenue $1,306M (+70% y/y), net income $342.4M, GAAP EPS $2.17. Semi Test $1,072M, Product Test $138M, Robotics $96M."
 
 market:
-  price: 223.92  # USD per share
-  price_date: "2026-12-22"
+  price: 226.39  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 157.5  # Q3 2026 diluted average
 

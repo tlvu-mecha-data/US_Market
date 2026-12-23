@@ -13,9 +13,9 @@ source: "Webull annual and quarterly statements, latest quarter balance sheet, W
 notes: "Operating profit plus one-off lines: $286M (2020), $330M, $420M, $433M, $423M, $401M (2025); nine months 2026 $329M. D&A rose to $106M after buying SADA and others (mostly amortisation of bought intangibles); capex only $25-47M a year [Fact, Webull]. Sep 30 2026: debt $1,499M, cash $398M, receivables $7.45B against payables $6.13B. Diluted shares 38.1M (2024) to 29.8M (Q3 2026) after a convertible note was settled and buybacks ($373M in 2025)."
 
 market:
-  price: 170.32
+  price: 172.36  # USD per share
   price_date: "2026-12-23"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 29.8
 
 balance_sheet:

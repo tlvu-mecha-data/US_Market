@@ -18,9 +18,9 @@ notes: 'TTM EPS $2.64 (12.5x), held down by the Adirondack Bancorp deal: Q3 2026
   or reverse split item seen; Webull news since Jan 2026 shows the deal approval, earnings and analyst notes; the 10-Q excerpt read did not reach legal proceedings or controls; [Reference] Arrow restated
   results and reported control weaknesses in 2022-23, not checked here.'
 market:
-  price: 32.97
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 32.99  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 18.54
 history:
 - year: 2016

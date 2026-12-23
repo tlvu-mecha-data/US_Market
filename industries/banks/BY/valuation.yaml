@@ -17,9 +17,9 @@ notes: 'TTM EPS $3.43 (9.6x), 2025 EPS $2.89; quarterly EPS rose from $0.76 (Q4 
   17, 2026), plus a mixed shelf filed April 2026; the call summary says it will cross $10bn of assets in 2027 [Reference]; no going-concern, delisting, reverse split, auditor change or regulator action
   seen; I did not read the 10-Q or the merger terms.'
 market:
-  price: 33.02
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 33.23  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 44.67
 history:
 - year: 2016

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2022-FY2026 (year to March, reported in INR,
 notes: "Net income (INR bn) FY22-26: 221.5, 241.1, 262.5, 267.5, 294.7; net margin 16-19%; ROE 27-32%. FY2026 (INR bn): operating cash 339.9, capex 27.3, dividends 186.5, buyback 180.6. Sep 2026: cash and investments 381.4 + long-term investments 84.3, lease debt 85.3, no borrowings; 4,050m shares. ADR 52-week range $9.90-18.94."
 
 market:
-  price: 12.11  # USD per share
-  price_date: "2026-12-22"
+  price: 11.97  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 4050
 

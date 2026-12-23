@@ -11,8 +11,8 @@ updated: '2026-12-19'
 source: SEC EDGAR companyfacts 10-K + latest 10-Q; Webull close 2026-12-18
 notes: TTM EPS $2.61 (all shares incl. members' units); ROE 16-25% recent years, lifted by high rates on client cash. Normal 18% x BVPS = $2.47.
 market:
-  price: 82.00  # USD per share
-  price_date: "2026-12-22"
+  price: 82.13  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1704
 type: financial

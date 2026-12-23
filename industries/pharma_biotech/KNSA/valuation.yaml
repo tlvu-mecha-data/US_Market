@@ -13,8 +13,8 @@ source: "Webull annual 2022-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balan
 notes: "Deep dive 2026-12-23 (Duet gap queue). Sells Arcalyst (rilonacept) for recurrent pericarditis and splits Arcalyst profit with Regeneron (the 'other operating expense' line). Owner earnings about $103m = operating income about $130m over the last four quarters (stock pay already a cost in it) after 21% tax [Inference]. Webull's 46.9m outstanding shares look like one share class only; we use 84.9m diluted."
 
 market:
-  price: 104.32
-  price_date: "2026-12-22"
+  price: 104.98  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 84.9
 

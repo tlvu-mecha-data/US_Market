@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025, 2025-2026 quarterly cash flow a
 notes: "Lean deep dive 2026-12-22 (Duet large lane, US $5-15B list). Food processing machinery (poultry, meat, fish, fruit, liquid foods) plus aftermarket parts and service; JBT bought Marel in Jan 2025 for cash and shares (shares 32m -> 52m). 2025 net loss -$50M after deal costs and amortization. Trailing four quarters (Q4 2025-Q3 2026): operating cash flow $437M, capex $111M, net income $195M; buybacks $120M in 2026. Sep 2026: debt $1.69B, cash $98M; goodwill and intangibles $5.3B."
 
 market:
-  price: 127.69  # USD per share
-  price_date: "2026-12-22"
+  price: 131.48  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 52.0
 

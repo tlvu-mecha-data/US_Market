@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 Jan), Q3 FY
 notes: "FY2026: operating cash 2,452, capex 76, non-cash items (mostly stock pay) 1,333, buybacks 1,265. TTM EPS 8.80 vs FY2026 5.23 (TODO: likely a one-time gain or tax item in FY2027; not used). Q3 FY2027: cash 1,713, debt 4,469, goodwill 7,445."
 
 market:
-  price: 220.12  # USD per share
-  price_date: "2026-12-22"
+  price: 215.80  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 212
 

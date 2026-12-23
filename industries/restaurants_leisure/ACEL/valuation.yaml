@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Debt $566M; cash $294M, much of it held inside terminals and needed to run the business [Inference], so $200M treated as operating cash. Location contracts bought from other route operators are amortized (in D&A); treated as a real cost. Capex (new terminals) ~$95M a year."
 
 market:
-  price: 12.98  # USD per share
-  price_date: "2026-12-22"
+  price: 13.08  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 83.0   # Q3 2026 diluted 83.4M; 80.2M total shares
 

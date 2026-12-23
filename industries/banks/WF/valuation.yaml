@@ -14,8 +14,8 @@ notes: 'Lean deep dive 2026-12-22 (Duet third group). History in KRW per ADR (1 
   since. Valuation in USD (Webull book $97.89, EPS $8.51, TTM $8.17). Sustainable ROE 8.5% [Inference]. Governance red flags: improper loans to a former chair''s relatives (found 2024) and a 2022 employee
   embezzlement [Reference]; margin of safety raised to 40%. 2019 book set equal to 2020.'
 market:
-  price: 66.09  # USD per share
-  price_date: "2026-12-22"
+  price: 67.83  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 243.0
 history:

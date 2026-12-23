@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2026 (fiscal years end 30 Sep) and FY
 notes: "FY2026: sales $18.98B (+5%, underlying +4%), GAAP EPS $4.79 (+20%), adjusted EPS $6.59 (+10%), adjusted segment EBITA margin 28.2%, operating cash flow $3.98B, FCF $3.54B, buybacks $1.0B, dividends $1.24B; dividend raised 7% to $0.595/quarter. Q4 underlying orders +14%, FY +9%. FY2027 outlook: underlying sales ~+5%, GAAP EPS ~$5.70, adjusted EPS ~$7.25, FCF $3.8-3.9B, buybacks ~$2.5B, dividends ~$1.3B. AspenTech minority bought out Mar 2025."
 
 market:
-  price: 161.89  # USD per share
-  price_date: "2026-12-22"
+  price: 164.40  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 560
 

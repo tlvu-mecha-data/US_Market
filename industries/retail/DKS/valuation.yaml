@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 (FY2025 = year to 31 Jan 2026) a
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. FY2025 includes Foot Locker for part of the year: revenue $13.4B -> $17.2B, net income $1,165M -> $849M (one-off costs $164M pre-tax). TTM net income $925M; Q3 FY2026 net income $161M vs $315M in Q2. Treasury stock +$1.05B Jan-Oct 2026 while debt rose $0.99B. TODO: Q3 release for Foot Locker trends and guidance."
 
 market:
-  price: 129.16  # USD per share
-  price_date: "2026-12-22"
+  price: 127.09  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 84.0   # 82.6M outstanding 31 Oct 2026 (Q3 diluted average 86.2M, falling with buybacks)
 

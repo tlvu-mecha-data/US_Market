@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2026 (fiscal years end ~Jan 31) and q
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane). Year labels follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026). Q3 2026 (to Oct 31): sales -8.3% to $112.5M, net income $2.8M vs $8.1M; company cut full-year sales guide (year to Jan 2027) to $475-490M from $500-525M and named $10-11M of tariff costs [Reference: Benzinga via Webull, Dec 3, 2026]. Stock fell ~35% that day; CEO bought 12K shares at $20.28 on Dec 9 [Reference: Benzinga]. Q1 and Q2 2026 included one-off gains of $10.4M and $2.8M (Webull unusual). No debt; operating leases (~$100M+) treated as rent, as for other lean passes."
 
 market:
-  price: 19.92  # USD per share
-  price_date: "2026-12-22"
+  price: 19.67  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 12.25  # Q3 2026 diluted average 12.25M
 

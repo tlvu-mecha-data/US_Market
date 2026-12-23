@@ -13,8 +13,8 @@ notes: 'TTM EPS $7.46 (P/E 11.4), held down by merger costs; book $96.76/share (
   $14,610M incl. $781M preferred, 151M shares, so common book ~$91.58 (Webull $96.76 included preferred). Q3 adjusted EPS $2.69, adjusted ROE 11.5% (reported 10.3% after $56M merger costs), ROTCE 16.5-18.3%,
   net charge-offs 0.23%, NPA 0.50%, CET1 10.0%.'
 market:
-  price: 85.33  # USD per share
-  price_date: "2026-12-22"
+  price: 86.18  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 152
 history:

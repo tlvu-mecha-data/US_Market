@@ -17,9 +17,9 @@ notes: 'Land-banking REIT spun off from Lennar in Feb 2025: it owns homesites an
   only routine 10-K and 10-Qs and news shows no going-concern, delisting or reverse split items; Citizens downgraded in Oct 2026; I could not check how many lots Lennar might walk away from in a housing
   slump, nor read the filings.'
 market:
-  price: 23.52
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 23.66  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 166.05
 history:
 - year: 2022

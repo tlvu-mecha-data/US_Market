@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Sporting goods for home and backyard: basketball goals, archery (Bear), table tennis, pickleball, billiards [Reference]. Revenue $181M (2019), boom to $314M (2021-22), back to $240M (2025) [Fact, Webull]. Debt cut from $95M (2022) to $13M (Sep 2026) [Fact, Webull]. 2026 Q2 and Q3 include gains in unusual items ($10.2M and $1.7M) [Fact, Webull], TODO: need 10-Q. Bought EGO Fishing (nets, tools), terms not disclosed (17 Dec 2026) [Reference: Benzinga]."
 
 market:
-  price: 19.60  # USD per share
-  price_date: "2026-12-22"
+  price: 19.62  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 13.90  # Q3 2026 diluted average
 

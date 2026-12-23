@@ -15,8 +15,8 @@ source: "Webull annual statements FY2023-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). GAAP losses in 2023-24 (IPO-year stock pay), profitable since 2025. Q3 2026 GAAP operating margin 30.6% after stock pay; revenue +~116% y/y TTM. Owner earnings use the Q3 2026 run-rate, not the TTM, because growth is so fast. Q2 2026 net income includes a $50M tax benefit."
 
 market:
-  price: 208.36  # USD per share
-  price_date: "2026-12-22"
+  price: 211.97  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 184.1  # diluted average Q3 2026
 

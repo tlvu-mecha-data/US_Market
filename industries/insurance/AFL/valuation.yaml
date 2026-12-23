@@ -13,8 +13,8 @@ source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, US_Market i
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Supplemental cancer/medical insurance, ~2/3 of profit from Japan (yen). Book value swings with unrealized bond gains/losses (2021 equity halved on
   accounting, not losses). GAAP EPS includes investment gains; adjusted EPS ~$7.3 [Inference: GAAP 2023-25 avg $8.08, TTM $6.86].'
 market:
-  price: 115.07  # USD per share
-  price_date: "2026-12-22"
+  price: 115.27  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 535
 history:

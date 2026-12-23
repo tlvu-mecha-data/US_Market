@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end late June/earl
 notes: "FY2026: net income 9,424 includes ~5,341 of non-cash gains (mostly on the retained Sandisk stake); operating cash 3,929, capex 418, buybacks 2,528, dividends 184. TTM EPS 25.74 includes gains. Q1 FY2027: cash 1,314, debt 789, equity 9,348, 374m shares."
 
 market:
-  price: 351.50  # USD per share
-  price_date: "2026-12-22"
+  price: 362.62  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 378
 

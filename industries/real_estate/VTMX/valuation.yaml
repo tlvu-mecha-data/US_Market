@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2025, Q3 2026 balance sheet"
 notes: "Deep dive 2026-12-22 (Duet, foreign real estate). Revenue $178M (2022), 214M, 252M, 283M (2025). Operating profit $142M (2022) to $219M (2025). Net income includes large property revaluation gains (IFRS fair value). Cash from operations $65M (2022), 145M, 130M, 207M (2025); interest paid ~$42-46M; cash taxes $40-75M. Spends ~$220-340M a year building new parks. Debt $1.07B, cash $240M. 928M shares = 92.8M ADS."
 
 market:
-  price: 35.86  # USD per share
-  price_date: "2026-12-22"
+  price: 36.23  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 92.8   # ADS equivalents
 

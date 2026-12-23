@@ -14,8 +14,8 @@ source: "Woodward 8-K Q4 FY2026 earnings release (Exhibit 99.1, Nov 2026) for FY
 notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends 30 September. Filed by SIC code in electrical_equipment; studied here with aerospace peers."
 
 market:
-  price: 370.30  # USD per share
-  price_date: "2026-12-22"
+  price: 376.19  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 60.0   # FY2027 guidance ~60m; FY2026 weighted diluted 61.1m; 58.2m outstanding (Webull, Dec 2026) plus options
 

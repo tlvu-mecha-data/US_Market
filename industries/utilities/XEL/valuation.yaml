@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; Xcel Q3 2026 earnings release (
 notes: "Q3 2026 GAAP and ongoing EPS $1.52 (vs ongoing $1.24). 2026 ongoing EPS guide narrowed to $4.10-4.16; 2027 initiated $4.48-4.62. Long-term EPS growth 6-8+%, dividend growth 4-6%. Five-year plan reported at ~$70B [Reference: headline]. $2.2B convertible notes priced Nov 2, 2026. Marshall Fire: $287M charge in Q3 2025. Shares 641M vs 520M in 2019."
 
 market:
-  price: 78.93  # USD per share
-  price_date: "2026-12-22"
+  price: 79.40  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 641
 

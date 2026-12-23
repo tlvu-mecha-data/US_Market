@@ -13,8 +13,8 @@ updated: '2026-12-22'
 source: PagSeguro 3Q26 earnings release (Form 6-K, SEC, retrieved 2026-11-19 copy) and Webull annual statements FY2021-FY2025 and Q3 2026 balance sheet in BRL (data.sec.gov blocked from Duet); Webull price and book value per share
 notes: Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Brazilian card-payment company for small merchants plus PagBank. Net income BRL 1.17B (2021) to 2.12B (2025); equity BRL 15.2B, so ROE ~14%. Funding costs move with Brazil's very high interest rates (net financial expense BRL 5.2B in 2025). Checked 2026-12-22 against the 3Q26 6-K - equity R$15,175M of which R$3,231M intangibles (21%); 275.6M shares outstanding; LTM ROAE 14.5% GAAP / 16.2% recurring; credit portfolio R$5.2B, NPL over 90 days 3.8% (up from 2.6% a year earlier); deposits R$42.8B; ~R$2.1B returned to shareholders in the last twelve months. Valued on tangible book. Started paying dividends in 2025 and buys back shares (diluted shares 332M to ~291M).
 market:
-  price: 7.80  # USD per share
-  price_date: "2026-12-22"
+  price: 7.89  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 278
 history:

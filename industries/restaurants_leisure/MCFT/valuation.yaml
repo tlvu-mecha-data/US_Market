@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (years end 30 June), quarter Q1 
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Ski/wake boats (MasterCraft) and, since 15 May 2026, Marine Products (Chaparral, Robalo) bought for $2.43 cash plus 0.232 MCFT share per MPX share (8-K). Shares went from 16.4M to 24.4M; goodwill and intangibles from $60M to $216M. Pontoon business (Crest) sold earlier (discontinued items FY2023-25). No debt; cash $42M. FY2022-23 boom earned $116-121M operating profit on $610-640M sales; FY2025 trough $11M on $284M."
 
 market:
-  price: 21.31  # USD per share
-  price_date: "2026-12-22"
+  price: 21.29  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 24.3   # Q1 FY2027 diluted average
 

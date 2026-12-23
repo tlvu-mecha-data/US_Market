@@ -15,8 +15,8 @@ source: "Webull annual statements and cash flow FY2022-FY2025, quarters Q4 2025-
 notes: "Deep dive 2026-12-22 (Duet thread, US tech/comm under $1B; filed under media by the repo's industry map). Revenue $1.95B (2022) -> $1.52B (2025), ~$1.57B TTM. GAAP operating profit swings with write-downs and restructuring ($35M, $50M, -$37M, $92M, ~$123M TTM). Debt $878M vs cash $175M. Cash from operations $148M (2024), $69M (2025). Dividend $0.30 a year."
 
 market:
-  price: 4.81  # USD per share
-  price_date: "2026-12-22"
+  price: 4.80  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 96.0
 

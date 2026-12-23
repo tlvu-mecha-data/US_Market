@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025 income (USD), cash flow 2023-2025, H1 2026 bala
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Owner earnings ~$10.5bn = operating profit $15.4bn after 25% tax ($11.6bn) plus D&A above maintenance capex (~$1bn), less ~$2bn for outside holders of Ambev and other units [Inference]. Net debt ~$64bn."
 
 market:
-  price: 75.34  # USD per share
-  price_date: "2026-12-22"
+  price: 75.48  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 2018
 

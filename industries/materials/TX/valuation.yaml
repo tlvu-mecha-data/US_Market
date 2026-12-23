@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Webul
 notes: "Lean deep dive 2026-12-22 (Duet large lane, foreign $8-15B list). Controlled by Techint (San Faustin), like Tenaris. Consolidates Usiminas since mid-2023 (minority interest $4.5B). Sep 2026: debt $3.32B incl. leases, cash and short-term investments $3.11B, plus ~$0.73B long-term notes receivable. Big capex 2024-26 ($1.87B, $2.50B) for the Pesquería (Mexico) steel shop and rolling projects. Webull trailing EPS $4.88 per ADS (~$0.96B) vs $2.17 for 2025."
 
 market:
-  price: 52.71  # USD per share
-  price_date: "2026-12-22"
+  price: 53.26  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 196.3
 

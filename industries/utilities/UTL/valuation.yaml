@@ -13,8 +13,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   Hampshire, Massachusetts and Maine; bought Maine Natural Gas and Bangor Natural Gas in 2024-25 [Reference]. Q3 2026 debt
   990 (incl. 245 short-term), equity 641 [Fact]. EPS 2021-25 $2.34, 2.59, 2.81, 2.93, 2.99; TTM $3.10 [Fact].
 market:
-  price: 53.99  # USD per share
-  price_date: "2026-12-22"
+  price: 54.04  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 18.4
 balance_sheet:

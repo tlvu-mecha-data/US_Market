@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2025, Q3 2026 balance sheet, 2026-12-
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Floating LNG import terminals (FSRUs) leased to countries on long charters, plus LNG/gas sales. Bought New Fortress Energy's Jamaica business in 2025 (~$1.02B cash outflow). Total units 113.2M (Q3 2026)."
 
 market:
-  price: 42.00  # USD per share
-  price_date: "2026-12-22"
+  price: 41.70  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 113.2
 

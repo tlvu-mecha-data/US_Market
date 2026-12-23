@@ -12,8 +12,8 @@ source: SEC EDGAR companyfacts 10-K FY2015-FY2025; Webull close 2026-12-17 and b
 notes: FY2025 operating income $6,223m + deal amortisation $549m = $6,772m; 2026 with McGriff full year ~ $7,300m [Inference] x 0.75 = $5,475m, less $570m (a third of the 10-yr avg $1.7bn/yr of acquisitions)
   = ~$4,900m. Fiduciary cash excluded. Debt FY2025 10-K.
 market:
-  price: 209.09  # USD per share
-  price_date: "2026-12-22"
+  price: 211.73  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 478
 type: operating

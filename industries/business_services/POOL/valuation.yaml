@@ -16,8 +16,8 @@ notes: 'Lean deep dive 2026-12-18 (Duet). Largest US pool supply distributor (~4
   branches). 2025 product mix: maintenance ~64%, remodel ~22%, new pools ~14% (Q4
   2025 call). New pools ~60k in 2025, about half the 2021 peak.'
 market:
-  price: 197.45  # USD per share
-  price_date: "2026-12-22"
+  price: 198.41  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 36.0
 balance_sheet:

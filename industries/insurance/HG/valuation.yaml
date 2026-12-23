@@ -18,9 +18,9 @@ notes: 'Bermuda specialty insurer and reinsurer whose float is largely invested 
   news was empty; search news showed earnings and analyst targets ($35-43), the special dividend and buybacks; filings list is routine 10-K and 10-Qs; no going-concern, delisting, reverse split or auditor
   items seen; I did not read the filings or check reserve adequacy.'
 market:
-  price: 36.16
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 35.95  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 98.52
 history:
 - year: 2021

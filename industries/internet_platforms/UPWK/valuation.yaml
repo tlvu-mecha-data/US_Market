@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). 2024 net income lifted by a $125M tax benefit. Convertible notes now repaid (no debt). Client escrow funds (~$165M) sit in other current assets with a matching liability and are left out. Buying back stock: diluted shares 143M (2024) -> 128M."
 
 market:
-  price: 7.22  # USD per share
-  price_date: "2026-12-22"
+  price: 6.98  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 128.3  # diluted average Q3 2026
 

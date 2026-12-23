@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2025, quarterly Q4 2025-Q3 2026, bala
 notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $30.32B, op. income $2.48B (8.2%), net income $1.76B, EPS ~$2.80. Q3 2026: revenue $8.58B, op. income $664M. 2025: revenue $22.9B (+36%), op. income $2.01B, net income $1.58B. Cash+ST inv $8.02B, LT investments $3.27B, debt $1.22B; receivables $10.75B (mostly Monee consumer/merchant loans) funded largely by other current liabilities $11.49B (deposits/payables) [Inference] (30 Sep 2026). 630M diluted shares. No dividend."
 
 market:
-  price: 76.13  # USD per share
-  price_date: "2026-12-22"
+  price: 76.22  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 630
 

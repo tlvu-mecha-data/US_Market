@@ -17,9 +17,9 @@ notes: 'Renamed from Fidelis Insurance Holdings (ticker FIHL) on May 11-12, 2026
   30, 2026: assets $13.4bn, debt $721m, investments $3.72bn. Risk screen: Q2 2026 had $162m of catastrophe and large losses (Middle East conflict, a Qatar gas pipe explosion) and a 99.5% combined ratio
   (call summary); 6-K titles in Aug and Sept 2026 point to a director or officer resignation and a new appointment (not read); no going-concern, delisting or auditor-change notice seen.'
 market:
-  price: 26.915
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 26.89  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 79.35
 history:
 - year: 2020

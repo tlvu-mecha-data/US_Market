@@ -16,8 +16,8 @@ source: "Webull annual statements FY2020-FY2025 (CAD) and Q3 2026 balance sheet;
 notes: "Deep dive 2026-12-22 (Duet thread). Q3 2026 (30 Sep 2026, C$): long-term debt 11,657, leases 606, cash 297, equity 11,724, NCI 176, investments 1,851 (mostly the retained stake in GFL Environmental Services, sold Mar 2025). SECURE Waste Infrastructure bought in Q3 2026 with ~75m new shares (shares out 386m -> 461m). Diluted shares incl. preferred as converted 468.5m. 2026 guide (raised 3 times): revenue C$8.055-8.075B, adjusted EBITDA C$2.49B, adjusted FCF ~C$1.02B."
 
 market:
-  price: 38.70  # USD per share
-  price_date: "2026-12-22"
+  price: 38.91  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 468.5  # 30 Sep 2026 diluted incl. preferred as converted (Q3 2026 release)
 

@@ -12,9 +12,9 @@ source: Webull annual statements FY2022-FY2025, balance sheet 30 Sep 2026, Dec 2
 notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Online bill payment for utilities, insurers and governments. Revenue $497M (2022) -> $1,197M (2025);
   operating income -$3M -> $76M; TTM EPS $0.73. Cash $408M, no debt. Gross margin ~25% (card fees pass through). Founder-led; ~48x earnings.
 market:
-  price: 35.31
-  price_date: '2026-12-22'
-  price_source: Webull snapshot
+  price: 36.06  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 129.1
 balance_sheet:
   period: Q3 2026 (30 Sep 2026)

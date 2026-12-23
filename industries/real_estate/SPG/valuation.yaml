@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts TTM Q3 2026; Webull price; FFO per share is [Reference]
 notes: 'Lean deep dive 2026-12-21. Top US mall owner (class A malls, outlets); OP units held by others are in minority interest at book (TODO: at market ~ $10B).'
 market:
-  price: 221.59  # USD per share
-  price_date: "2026-12-22"
+  price: 222.38  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 323.4
 balance_sheet:

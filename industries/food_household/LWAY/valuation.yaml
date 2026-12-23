@@ -14,8 +14,8 @@ source: "Webull annual statements 2020-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, staples group). Largest US maker of kefir (fermented milk drink) and related cultured dairy; run by the founding Smolyansky family [Reference]. Revenue $102M (2020) to $212M (2025); operating profit $4.9M, $5.9M, $2.3M, $17.0M, $13.9M, $16.2M (2025); last four quarters $11.8M, with Q2-Q3 2026 at $0.6M and $1.1M [Fact, Webull]. Capex $27M in 2025 (plant expansion) and more in 2026; debt $0 to $24M in 2026 [Fact, Webull]. Danone, a large shareholder, made takeover offers in 2024-25 that the board rejected [Reference]."
 
 market:
-  price: 19.46  # USD per share
-  price_date: "2026-12-22"
+  price: 19.58  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 15.25  # Q3 2026 diluted average
 

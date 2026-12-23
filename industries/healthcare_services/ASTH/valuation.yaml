@@ -13,8 +13,8 @@ source: "Webull annual 2021-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balan
 notes: "Deep dive 2026-12-22 (Duet lane). Runs doctor groups and takes on the cost of patients' care for a fixed monthly fee from Medicare Advantage, Medicaid and other health plans. Owner earnings ~$95m = operating income ~$129m over the last four quarters (stock pay already a cost in it) after 27% tax, plus ~$10m of the amortisation above capex, less ~$5m for outside owners of affiliated groups [Inference]. Diluted shares 49.9m; Webull's 55.8m total includes shares held by an affiliated group (treated as treasury) [Inference]."
 
 market:
-  price: 29.29  # USD per share
-  price_date: "2026-12-22"
+  price: 29.14  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 49.9
 

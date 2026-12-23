@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Canadian company, reports in USD. TTM revenue ~$18.2B vs $7.25B in 2022; operating margin ~8% TTM vs 3.6% in 2022. Owner earnings set at a mid-cycle level below TTM because AI-server spending is at a peak; capex is running above depreciation to add capacity (treated as growth). Same method as JBL (high risk)."
 
 market:
-  price: 226.54  # USD per share
-  price_date: "2026-12-22"
+  price: 227.73  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 121.8  # diluted average Q3 2026
 

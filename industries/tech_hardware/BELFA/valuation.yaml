@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Valued on the blended price of both classes (~$196: Class A $164.46, Class B $202.53). Bought 80% of Enercon (defense power) in Nov 2024; the 20% partners take ~$36M a year of profit, so their share is taken out of owner earnings and not added to EV. Acquired-intangible amortization ~$20M/yr added back."
 
 market:
-  price: 165.06  # USD per share
-  price_date: "2026-12-22"
+  price: 168.59  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 14.44  # Class A + Class B, diluted average Q3 2026
 

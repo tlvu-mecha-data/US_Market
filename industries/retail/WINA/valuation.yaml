@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends late December. Equity has been negative since 2020 because of buybacks and special dividends paid partly with borrowed money, so ROE on equity is meaningless; quality judged on operating capital (negative: franchisees prepay fees). Nov 2026: $1.02 regular + $4.00 special dividend, ex 2026-11-10, paid 2026-12-01 (~$17.9m), so cash after the payment ~$10m. Leasing business (pre-2021) wound down; small leasing income left (FY2025 $2.6m incl. a $2.2m litigation settlement)."
 
 market:
-  price: 237.37  # USD per share
-  price_date: "2026-12-22"
+  price: 241.66  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 3.686  # Q3 2026 diluted weighted average (Webull); 3.559m shares outstanding
 

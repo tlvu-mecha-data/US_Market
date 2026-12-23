@@ -14,8 +14,8 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: 'TTM EPS $0.29 (46x), book $8.94/share, no dividend. Owner earnings ~$360m [Inference] = FY2025 operating income $453m plus other income $46m, taxed at ~25% (capital spending is about equal to depreciation);
   interest of $384m in 2025 included refinancing costs. Sept 2026: debt $2.61bn, cash $489m, 234.7m shares; goodwill and intangibles $2.69bn.'
 market:
-  price: 13.37  # USD per share
-  price_date: "2026-12-22"
+  price: 13.59  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 234.7
 history:

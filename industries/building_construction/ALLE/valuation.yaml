@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Allegion Q3 
 notes: "Q3 2026 revenue $1,173M (+9.6%, organic +7.2%), GAAP EPS $2.59, adjusted $2.60 (+13%). 2026 guide raised: adjusted EPS $9.05-9.10 (reported $8.35-8.40), organic +5-6%, available cash flow 85-95% of adjusted net income. YTD available cash flow $539M. Buybacks $280M in 9 months; $75M acquisitions. Net debt ~$1.64B."
 
 market:
-  price: 180.62  # USD per share
-  price_date: "2026-12-22"
+  price: 180.92  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 86
 

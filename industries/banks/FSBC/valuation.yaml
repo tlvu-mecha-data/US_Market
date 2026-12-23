@@ -18,9 +18,9 @@ notes: 'TTM EPS $3.53 (10.5x; Q4 2025 to Q3 2026: $0.83, $0.87, $0.91, $0.92), 2
   and filings (10-K, 10-Qs through Sept 2026) show the share offering, the shelf filing and a Stephens upgrade (Dec 2026); no going-concern, delisting, auditor change, reverse split or merger seen; repeated
   share sales are the main flag (they grow book but dilute per-share growth); loan concentrations and related-party loans not checked.'
 market:
-  price: 37.125
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 37.22  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 24.54
 history:
 - year: 2019

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 and balance sheet Q3 2026; Q3 20
 notes: "Deep dive 2026-12-21 (Duet). 9M 2026: sales $8,249M (+3.1%, organic +0.2%), op. income $683M (8.3%), adj. op. income $776M (9.4%), net income $398M, EPS $5.36 (adj. $6.67), OCF $598M, FCF $305M, dividends $192M, buybacks $350M; capacity-alignment charges $93M (Turkey). FY2026 guide: organic ~0%, adj. op. margin ~10.5%, OCF ~$1.2B, capex ~4% of sales, tax ~30%. Q3 2026 debt $1,934M, cash $197M, leverage 1.3x; 72.0M shares outstanding."
 
 market:
-  price: 118.07  # USD per share
-  price_date: "2026-12-22"
+  price: 119.73  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 72.3   # 72.0M outstanding (Webull) plus small dilution
 

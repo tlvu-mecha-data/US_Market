@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Janitorial, building
   services for offices, airports, schools and factories [Reference]. Low-margin, labor-heavy. Bought businesses for ~240 in FY2026.
   Debt 1,786 vs cash 117.
 market:
-  price: 52.68  # USD per share
-  price_date: "2026-12-22"
+  price: 53.01  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 59.8
 balance_sheet:

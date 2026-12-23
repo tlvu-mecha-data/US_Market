@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters Q4 2025-Q3 2026 (da
 notes: "Deep dive 2026-12-21 (Duet thread). 2025 net income includes a ~$1.4B after-tax gain on the sale of Boyd's 5% FanDuel stake (Q3 2025)."
 
 market:
-  price: 75.98  # USD per share
-  price_date: "2026-12-22"
+  price: 76.38  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 73.05  # Q3 2026 diluted average (Webull / 8-K)
 

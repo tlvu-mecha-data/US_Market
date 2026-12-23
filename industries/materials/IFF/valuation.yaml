@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025, Q3 2026 balance sheet; IFF Q3 2
 notes: "Q3 2026 continuing sales $1.94B (+5% currency neutral comparable), adjusted EBITDA $403M (20.8%), adjusted EPS ex amortization $0.83, GAAP -$0.50 (loss on assets held for sale). 2026 guide continuing: sales $7.5-7.6B, adjusted EBITDA $1.55-1.60B. Food Ingredients sale (discontinued) expected to close by end Q2 2027. Net debt $5.79B, 2.75x credit EBITDA incl. discontinued. YTD FCF $371M after $449M capex; $584M buybacks YTD (completed $500M ASR). Regulatory costs $115M YTD for fragrance investigations. 2019-20 figures are pre-merger (113M shares)."
 
 market:
-  price: 78.35  # USD per share
-  price_date: "2026-12-22"
+  price: 78.51  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 251
 

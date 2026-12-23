@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2025 (fiscal years end ~31 Jan of the
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). FY2026 guide: sales $7.20-7.24B, adjusted operating income $566-587M, adjusted EPS $4.55-4.70; GAAP includes $142M pre-tax IEEPA tariff refunds YTD and a coming $115-130M Adore Me tax benefit. Q3 comps +10%."
 
 market:
-  price: 75.62  # USD per share
-  price_date: "2026-12-22"
+  price: 77.56  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 83     # Q2 FY2026 diluted 84M; Q3 81M (loss quarter); 79.9M total shares Dec 2026
 

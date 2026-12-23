@@ -19,9 +19,9 @@ notes: 'Broker-dealer and middle-market investment bank; valued on book with the
   10-Qs through Sept 2026) plus the Q1 10-Q show the $70m cash-sweep settlement; no going-concern, delisting, auditor change or reverse split seen; other regulatory matters, the rest of that legal note
   and the founder family''s control through voting Class B shares were not checked.'
 market:
-  price: 81.055
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 81.47  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 10.71
 history:
 - year: 2016

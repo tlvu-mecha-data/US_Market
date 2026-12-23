@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2026 (years end Mar 31), quarters Q3 
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Singapore-domiciled, US-run. Spun off Nextracker in FY2024 (one-time gains in FY2023-24 'extra items'). Shares cut from 483M (FY2022) to 374M. Owner earnings set at mid-cycle below TTM; capex runs above depreciation. Same method as JBL and CLS."
 
 market:
-  price: 84.53  # USD per share
-  price_date: "2026-12-22"
+  price: 85.27  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 374.0  # diluted average Q2 FY2027
 

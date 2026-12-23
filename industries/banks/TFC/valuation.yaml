@@ -15,8 +15,8 @@ notes: 'Second look 2026-12-22 (Duet; first put in Too hard under bank gate 1 fo
   2026: adjusted EPS $1.16, reported $0.56 after $1.45B of bond-sale losses to reposition the securities book and loss on selling its Regional Acceptance auto-loan unit; adjusted ROTCE 14.6%; targets 15%
   in 2027 [Reference, Quartr summary]. Sustainable ROTCE 12.5% [Inference].'
 market:
-  price: 42.19  # USD per share
-  price_date: "2026-12-22"
+  price: 42.44  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1222.0
 history:

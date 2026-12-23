@@ -13,8 +13,8 @@ notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in CAD 
   balance sheet: shareholders'' equity C$86,819M incl. C$9,939M preferred/other equity instruments, 1,210.2M shares; common book C$63.53 = $45.48 at Webull''s rate. Q4 diluted EPS C$2.15 (adjusted C$2.16),
   net income C$2.78B [Reference: Investment Executive]. Sustainable ROE on common book 11.5%.'
 market:
-  price: 79.48  # USD per share
-  price_date: "2026-12-22"
+  price: 80.20  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1210.0
 history:

@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2024 net income $1.86B includes a $1.57B tax valuation-allowance release. Q1 2026: bought back $1.95B of stock, partly with $985M of new debt; diluted shares 677m (Q4 2025) -> 583m (Q3 2026). Goodwill rose $100M -> $475M in 2026 (an acquisition; TODO which). Q1-Q2 2026 GAAP operating losses (restructuring/other charges, TODO)."
 
 market:
-  price: 20.70  # USD per share
-  price_date: "2026-12-22"
+  price: 20.46  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 582.7  # Q3 2026 diluted average (Webull)
 

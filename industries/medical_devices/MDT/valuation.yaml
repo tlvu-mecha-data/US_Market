@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (years end late April) and Q2 FY
 notes: "Deep dive 2026-12-22 (Duet). FY2026 (to Apr 2026): revenue 36,364 (+8.4%), net income 4,800, EPS $3.73. Q2 FY2027: revenue ~9.4B (+4.5%); Cardiovascular ~3.8B (+10.2%), cardiac ablation +58%; Neuroscience ~2.7B (+5.1%); Medical Surgical ~2.2B (+3.9%) [Reference]. FY2027 guide kept: growth 7.25-7.75%, non-GAAP EPS $5.94-6.00 [Reference]. MiniMed (diabetes) listed on Nasdaq after a $560M IPO in March 2026 [Reference]; shares outstanding fell to 1,225m (Webull) from ~1,283m, so a share exchange appears to have completed [Inference; TODO confirm in the 10-Q]. 30 Oct 2026: cash and short-term investments 7.73B, debt 27.36B, goodwill 40.9B. Dividend ~$2.84/yr."
 
 market:
-  price: 93.10  # USD per share
-  price_date: "2026-12-22"
+  price: 93.34  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1230    # 1,225m outstanding 30 Oct 2026
 

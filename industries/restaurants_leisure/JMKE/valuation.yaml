@@ -13,9 +13,9 @@ source: "Webull annual and quarterly statements, latest quarter balance sheet, W
 notes: "Franchisor of ~3,000+ sub shops; Blackstone bought control in 2025 and listed it in 2026 (Up-C structure: 233M Class A shares plus LLC units, 317.6M in total per Webull). Last four quarters (Q3 2025 to Q3 2026): revenue ~$792M, operating profit $171M after $102M of one-off lines, D&A ~$102M (mostly amortisation of $7.4B of bought intangibles) [Fact, Webull]. Sep 27 2026: debt $1,798M, cash $295M, other long-term liabilities $1,669M (likely tax-receivable and deferred-tax items; counted here as debt-like, a conservative choice) [Inference]. History row is the last four quarters, not a fiscal year."
 
 market:
-  price: 17.675
+  price: 18.07  # USD per share
   price_date: "2026-12-23"
-  price_source: "Webull snapshot"
+  price_source: "Webull close"
   diluted_shares_m: 317.6
 
 balance_sheet:

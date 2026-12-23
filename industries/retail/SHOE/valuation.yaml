@@ -14,9 +14,9 @@ source: "Webull annual income statements FY2022-FY2026, quarterly Q4 FY2026-Q3 F
 notes: "Deep dive 2026-12-23 (Duet, consumer large lane, gap queue $300-600M). Family footwear chain; the company that was Shoe Carnival, now Shoe Station Group, converting stores to the Shoe Station banner [Inference from the name and record]. No debt; cash and short-term investments $116.0M; operating leases (~$306M in other liabilities) treated as rent. Operating income $207.7M (FY2022, pandemic boom), $146.4M, $93.5M, $91.2M, $66.8M (FY2026); last four quarters $10.9M, -$6.0M, $7.6M, -$15.6M (Q3 FY2027 includes an $18.0M one-off charge). Dividend $0.17 a quarter. Shares 26.4M out (buybacks over time: treasury stock $226.8M)."
 
 market:
-  price: 12.37             # Webull close 2026-12-22
-  price_date: "2026-12-22"
-  price_source: "Webull snapshot"
+  price: 12.48  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 26.8
 
 balance_sheet:

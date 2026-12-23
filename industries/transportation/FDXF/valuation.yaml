@@ -12,8 +12,8 @@ source: "Webull annual statements FY2023-FY2026 (year to 31 May, carve-out figur
 notes: "Spun off from FedEx in 2026. Revenue ($m) FY2023-26: 10,084, 9,424, 8,892, 8,795; last 4 quarters 2,297, 1,991, 2,408, 2,442. Operating income 1,894, 1,753, 1,404, 540 (FY2026 includes 492 of separation and other unusual costs); last 4 quarters 453, -6, 148, 253 (unusual 0, 126, 205, 105). Net income 1,581, 1,574, 1,346, 655. D&A 404 (FY24), 416, 449; capex 461, 437, 379. FY2026 cash flow: about $4.2B of new debt, most paid to FedEx before the spin. Sep 2026: cash 388, debt 4,421, equity -252; 150.0m shares."
 
 market:
-  price: 120.42  # USD per share
-  price_date: "2026-12-22"
+  price: 124.21  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 150
 

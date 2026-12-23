@@ -12,8 +12,8 @@ source: "Webull annual statements FY2021-FY2025, quarters to Q3 2026 and Q3 2026
 notes: "Formed Oct 2024 when Chesapeake bought Southwestern (all stock). Q3 2026: net income $519M, adjusted $338M ($1.46/share), realized gas $2.94/Mcf with hedges; free cash flow $339M; net debt $4.66B (0.8x EBITDAX); ~$900M buybacks YTD (4% of shares), $1B authorization left; base dividend $0.575/qtr. 2026 guide: 7.45-7.55 Bcfe/d, capex ~$3B. Twin Eagle (gas marketing) bought Sept 2026 for $1.395B net cash. 2021 profit includes the bankruptcy exit gain."
 
 market:
-  price: 85.89  # USD per share
-  price_date: "2026-12-22"
+  price: 85.20  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 231
 

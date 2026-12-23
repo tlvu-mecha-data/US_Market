@@ -19,8 +19,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Builds and maintains
   FY2028 fiber-to-home slowdown and weak Q3 operating cash flow ($14M) [Reference, Benzinga via Webull, Nov 24-30 2026].
   Oct 31, 2026 debt 2,819, cash 203.
 market:
-  price: 177.13  # USD per share
-  price_date: "2026-12-22"
+  price: 179.83  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 30.2
 balance_sheet:

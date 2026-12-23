@@ -17,8 +17,8 @@ source: "Webull annual statements FY2020-FY2025 and Q1-Q3 2026 in EUR (data.sec.
 notes: "Deep dive 2026-12-18 (Duet thread). FY2025 sales EUR 32.7B; 2026 guided EUR 44-45B (Oct 2026). Q3 2026 net income includes a EUR 510m revaluation gain on the Mistral AI stake (non-operating). Files a 20-F as a foreign private issuer. Filed by SIC under industrial_machinery in _companies.md; studied in semiconductors."
 
 market:
-  price: 1350.00  # USD per share
-  price_date: "2026-12-22"
+  price: 1365.01  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 383.5  # Q3 2026 weighted-average diluted (Webull)
 

@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025, quarters to Q3 2026, Q3 2026 balanc
 notes: "Deep dive 2026-12-22 (Duet, phase 2c). Spun out of Eli Lilly (2018-19); bought Bayer Animal Health in 2020 for ~$7.6B with debt and new stock. Q3 2026 revenue $1,265M (+9% organic), adjusted EPS $0.27, adjusted EBITDA $243M; 2026 guide revenue $5.16-5.18B, adjusted EBITDA $1.05-1.065B, adjusted EPS $1.17-1.20. New drugs Credelio Quattro and Zenrelia growing fast. Net debt $3.0B."
 
 market:
-  price: 26.85  # USD per share
-  price_date: "2026-12-22"
+  price: 26.79  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 507    # Q3 2026 diluted average 506.5m; 499.7m outstanding
 

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026, Q3 20
 notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane, names only screened in an industry study). Revenue $590M (2021), $618M, $695M, $845M, $932M (2025), ~$1,051M TTM (Brazil deals: Sinqia 2023, Grupo Nexxo [Reference]). Operating profit $197M, $293M (2022 incl. a ~$118M gain), $136M, $166M, $186M, ~$192M TTM after ~$157M a year of D&A, much of it acquired amortization. Cash from operations $224M, $260M, $227M; capex ~$85-92M. Debt $1.28B, cash $284M (part is settlement money), minority $85M. Diluted shares 72.9M (2021) -> 60.4M (Q3 2026)."
 
 market:
-  price: 29.56  # USD per share
-  price_date: "2026-12-22"
+  price: 29.74  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 60.4   # diluted average Q3 2026
 

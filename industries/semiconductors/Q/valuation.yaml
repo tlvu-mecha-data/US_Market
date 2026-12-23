@@ -12,8 +12,8 @@ source: "Webull annual statements 2022-2025 (carve-out years as a DuPont busines
 notes: "Spun off from DuPont (first full public year 2026). Pro forma EPS 2022-25 $3.70, 2.42, 3.31, 3.30; GAAP TTM $2.65, adjusted TTM ~$3.14. Revenue Q4 2025 to Q3 2026: 1,190, 1,315, 1,429, 1,556. 2025: borrowed 4,100 and paid ~4,340 to DuPont at the spin. Q3 2026: cash 1,124, debt 4,019, equity 7,591, 209m shares."
 
 market:
-  price: 109.35  # USD per share
-  price_date: "2026-12-22"
+  price: 109.25  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 209.2
 

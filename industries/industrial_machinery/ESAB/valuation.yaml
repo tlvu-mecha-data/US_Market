@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Welding and cutting 
   (regulators, medical gas) [Reference]. Spun off from Colfax (now Enovis) in April 2022 [Reference]. Debt rose to 2,329 at Q3 2026
   after 2025-26 purchases [Fact]; preferred 171, minority 46, cash 189. Goodwill and intangibles 4,091 of 6,495 assets.
 market:
-  price: 77.01  # USD per share
-  price_date: "2026-12-22"
+  price: 77.38  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 62.4
 balance_sheet:

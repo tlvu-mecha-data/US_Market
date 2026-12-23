@@ -17,9 +17,9 @@ notes: 'TTM EPS $5.61 (9.2x; Q4 2025 to Q3 2026: $1.40, $1.32, $1.50, $1.39), 20
   call summary). Price down from a 52-week high of $62.96. Risk screen: Webull news (call summaries, a dividend raise, a Hovde downgrade in July 2026, analyst moves) and filings (10-K, 10-Qs through Sept
   2026) show regular results only; no going-concern, delisting, auditor change, reverse split or pending merger seen; lawsuits and related-party loans not checked.'
 market:
-  price: 51.61
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 51.66  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 17.29
 history:
 - year: 2016

@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet small cap / foreign lane). Heart-lung machines and oxygenators for heart surgery, and VNS nerve stimulators for epilepsy. Revenue $934m (2020) to $1.39B (2025), ~$1.51B TTM. Losses 2020-2023; TTM operating income $160m, ~$200m before one-time charges. Owner earnings ~$154m = ~$200m after 23% tax [Inference]. FY2025 had a $365m non-operating charge, likely the Italian SNIA environmental damages case [Inference]; we count it as a debt-like claim. Debt $299m, cash $563m."
 
 market:
-  price: 96.26  # USD per share
-  price_date: "2026-12-22"
+  price: 96.64  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 57.4   # Q3 2026 diluted average
 

@@ -16,8 +16,8 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), lean pass. Formerly Tempur Sealy (TPX). Bought Mattress Firm (closed Feb 2025) and Leggett & Platt (all-stock, closed 26 Aug 2026; LEG no longer trades). Q3 2026 net income $163.5M, EPS $0.74, adjusted EPS $1.04; FY2026 adjusted EPS guide $2.85-2.95; leverage 2.69x. Equity tiny or negative before 2025 from buybacks, so ROE is not meaningful."
 
 market:
-  price: 58.20  # USD per share
-  price_date: "2026-12-22"
+  price: 58.85  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 232    # 230.2M outstanding 30 Sep 2026 after the L&P shares; small dilution
 

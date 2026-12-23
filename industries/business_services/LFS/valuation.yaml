@@ -12,8 +12,8 @@ source: "Webull annual statements, latest quarters and balance sheet (company fi
 notes: "JPY millions. Revenue 2022-25: 7,688, 9,304, 10,330, 11,728; operating income 146, 396, 519, 627. Quarters Sep 2025-Jun 2026: 288, 272, 153, -61 (TTM ~652, falling). Net income 2025: 438. Jun 2026: cash 2,592, debt 511 + leases 164, equity 1,924. 26.16M ADS-equivalent shares (Webull; the 2025 IPO shares may not be counted, TODO). Normalized OE [Inference]: operating income ~JPY 550M x 0.70 = 385 + D&A 126 - capex 54 = ~JPY 457M = ~$2.8M."
 
 market:
-  price: 1.25
-  price_date: "2026-12-22"
+  price: 1.21  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 26.16
 

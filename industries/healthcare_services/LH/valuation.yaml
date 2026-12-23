@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Q3 2026 release: revenue 3,810.0 (+6.9%, organic 5.5%), Diagnostics 2,948.9 (+6.5%), Biopharma Lab Services 866.7 (+8.5%); EPS $3.22, adjusted $4.78 (+14.5%). 9M: CFO 1,200.8, capex 404.2, FCF 796.6, buybacks 451.8, dividends 178.1, SBC 97.4, acquisitions (MLM Medical Labs) 255.5 in Q3. Cash 261.8, debt 5.85B. 2026 guide raised: revenue $14,779-14,887M (+5.9-6.7%), adjusted EPS $18.30-18.70, FCF $1,240-1,360M. Signed after Q3: BioReference assets, Myriad prenatal, Millennium Health. Fortrea (drug development) spun off mid-2023, so pre-2023 numbers include it."
 
 market:
-  price: 378.95  # USD per share
-  price_date: "2026-12-22"
+  price: 379.71  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 82.0    # 81.2m shares at 30 Sep 2026 (Webull), plus dilution
 

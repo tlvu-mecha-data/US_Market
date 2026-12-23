@@ -12,8 +12,8 @@ source: "Webull annual statements 2021-2025 and Sep 2026 balance sheet (reported
 notes: "Revenue (BRL bn) 2021-25: 18.1, 21.5 (Oi mobile assets from 2022), 23.8, 25.4, 26.6; net income 2.96, 1.67, 2.84, 3.15, 4.31. 2025: operating cash 13.4, capex 4.6, lease and other financing 1.5, dividends 5.4, buybacks 0.75. Sep 2026 (BRL bn): cash and short investments 5.2, borrowings ~3.7 incl current lease part, leases 12.1 long-term, equity 25.2. 52-week range $15.94-27.68."
 
 market:
-  price: 19.20  # USD per share
-  price_date: "2026-12-22"
+  price: 19.37  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 479
 

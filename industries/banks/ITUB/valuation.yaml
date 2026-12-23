@@ -12,8 +12,8 @@ notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in BRL 
   Sustainable ROE 20%, dollar growth 6% (real-terms growth less Brazilian real weakness) [Inference]. 2019 book set equal to 2020. Filing check 2026-12-22 (Duet): 3Q26 recurring net income R$12.6B (+6.7%
   y/y), ROAE 23.6%, NPL 90 days 2.0%, cost of credit R$10.4B; 2026 guidance kept, tax rate guide cut to 28-29% [Reference: Money Times]. Model ROE 20% stays conservative; buy price held.'
 market:
-  price: 6.85  # USD per share
-  price_date: "2026-12-22"
+  price: 6.94  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 5404.0
 history:

@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters Q4 2025-Q3 2026 (da
 notes: "Deep dive 2026-12-21 (Duet thread). Valued on below-peak owner earnings because 2026 is a record year in a cyclical, debt-heavy business."
 
 market:
-  price: 308.81  # USD per share
-  price_date: "2026-12-22"
+  price: 309.61  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 268.0  # Q3 2026 diluted average (Webull)
 

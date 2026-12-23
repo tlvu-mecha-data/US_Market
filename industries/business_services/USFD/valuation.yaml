@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small health care and staples lane; consumer staples by GICS, business_services folder here). Owner earnings add back amortization of deal intangibles (~$0.1B) and one-off charges."
 
 market:
-  price: 110.05  # USD per share
-  price_date: "2026-12-22"
+  price: 110.14  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 217.7  # Q3 2026 diluted average
 

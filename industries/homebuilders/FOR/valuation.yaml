@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end Sep 30) and 30
 notes: "FY2026 release: revenue 1,635.1, lots sold 13,545 at ~$111.2k, gross margin ~19.7%, pre-tax 192.1 (11.7%), net income 142.6, EPS $2.78; Q4 EPS $1.15. ~86% of FY2026 lots sold to D.R. Horton (11,629 of 13,545, derived). Lots owned 58,200 + controlled 26,200; 21,500 owned lots under contract (~$2.2B), 18,600 subject to D.R. Horton right of first offer. Cash 657, debt 794.2, net debt to capital 6.7%, liquidity $1.3B; real estate $2.53B. BVPS $37.56 (+8%). FY2027 guide: 12,000-13,000 lots, revenue $1.4-1.5B. No dividend."
 
 market:
-  price: 19.49  # USD per share
-  price_date: "2026-12-22"
+  price: 19.58  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 51.3    # 51.07m shares (Webull total), plus dilution
 

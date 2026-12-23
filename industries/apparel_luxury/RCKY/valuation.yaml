@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025, quarters to Q3 2026, price. 10-K no
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). Work, western, outdoor and military boots: Rocky, Georgia Boot, Durango, Lehigh (safety shoe programs), and Muck, XtraTuf, Servus, NEOS bought from Honeywell in 2021 for ~$230M with debt [Reference]. Q2 and Q3 2026 include one-off gains of $18.0M and $2.5M (Webull unusual; possibly tariff refunds [Inference], TODO: need 10-Q). Plants in the Dominican Republic and Puerto Rico plus sourcing from Asia [Reference]."
 
 market:
-  price: 44.99  # USD per share
-  price_date: "2026-12-22"
+  price: 45.00  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 7.62   # Q3 2026 diluted average
 

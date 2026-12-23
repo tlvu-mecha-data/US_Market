@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (June year-end) and Q1 FY2027 ba
 notes: "Deep dive 2026-12-21 (Duet). Q1 FY2027: revenue $639.4M (+3%), net income $64.9M, EPS $1.45 (adj. $1.37 vs $1.52); average enrolment 241.4K (-2.5%), career learning 112.2K (+2%). FY2027 guide: revenue $2.53-2.61B, adj. operating income $500-530M, capex $70-80M. FY2026: revenue $2,518M, net income $338M, EPS $7.14; bought back $189M of stock. New CEO Bob Knowling (from late July 2026) running a strategic reassessment. Convertible notes ~$418M now due within a year; finance leases ~$190M. Cash + marketable securities ~$789M (30 Sep 2026)."
 
 market:
-  price: 82.04  # USD per share
-  price_date: "2026-12-22"
+  price: 82.14  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 47.3   # FY2026 diluted average (includes convertible-note dilution); 42.0M outstanding
 

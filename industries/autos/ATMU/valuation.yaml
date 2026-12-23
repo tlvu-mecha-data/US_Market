@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2025 (2020-22 are carve-out years und
 notes: "Deep dive 2026-12-21 (Duet). Spun off from Cummins (IPO May 2023, full split Mar 2024). Bought Koch Filter (industrial filtration) for $453.9M in 2026, debt-funded. Q3 2026: sales $510.0M (+13.9%; Power Solutions $468.1M, Industrial $41.9M), GM 30.3%, op. income $90.7M, net income $60.6M, EPS $0.74 (adj. $0.77), adj. EBITDA $104.2M (20.4%), adj. FCF $88.4M. 9M 2026 net income $172.9M, OCF $213.9M, capex $36.4M, buybacks $40.4M. FY2026 guide: sales $2,010-2,035M, adj. EBITDA margin 19.75-20.25%, adj. EPS $2.90-3.05. New $300M buyback (Nov 2026). Debt $949.5M, cash $273.3M (30 Sep 2026); 81.2M shares."
 
 market:
-  price: 52.27  # USD per share
-  price_date: "2026-12-22"
+  price: 52.67  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 82     # 81.2M outstanding (Webull Q3 2026) plus dilution; Q3 diluted ~81.9M
 

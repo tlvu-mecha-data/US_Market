@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2025 (CHF), quarterly to Q3 2026 (30 
 notes: "Deep dive 2026-12-22 (Duet). Revenue CHF0.72B (2021) -> 1.22B (2022) -> 1.79B (2023) -> 2.32B (2024) -> 3.01B (2025), TTM CHF3.36B. Gross margin ~63% FY2025, 72.6% Q3 2026. Net income CHF203.7M in 2025 after a CHF171M FX loss; TTM CHF440M. Cash CHF1.43B, lease liabilities CHF0.73B, almost no other debt (30 Sep 2026). Diluted shares ~336M. Price fell from $51 to $28.50 in the past year [Webull 52-week range]."
 
 market:
-  price: 27.85  # USD per share
-  price_date: "2026-12-22"
+  price: 28.16  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 336.4
 

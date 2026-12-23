@@ -12,8 +12,8 @@ source: "Webull annual statements 2021-2025, Q3 2026 balance sheet; Veralto Q3 2
 notes: "Q3 2026: sales $1.51B (+7.5%, core +5.1%), GAAP op. margin 19.7%, adjusted 25.6%; GAAP EPS $1.03, adjusted $1.18; FCF $304M. 2026 guide raised: core +4.2-4.5%, adjusted EPS $4.49-4.52, FCF >105% of GAAP net income. $1.1B spent on four bolt-ons in 2026 (In-Situ, GlobalVision, Alfaa UV, Cleanwater1); buybacks $550M YTD. Q3 balance sheet: cash $1.79B, debt $2.92B."
 
 market:
-  price: 115.93  # USD per share
-  price_date: "2026-12-22"
+  price: 116.32  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 247
 

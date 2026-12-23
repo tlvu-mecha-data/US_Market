@@ -14,8 +14,8 @@ source: "Webull annual statements FY2022-FY2026 (years end 30 Sep, EUR), balance
 notes: "Deep dive 2026-12-22 (Duet). Revenue EUR1.24B (FY2022) -> 1.49B -> 1.80B -> 2.10B -> 2.35B (FY2026). Op. income EUR361M, 262M, 421M, 550M, 556M. Net income EUR187M, 75M, 192M, 348M, 327M. Gross margin ~57%. Debt EUR1.90B incl. EUR0.30B leases, cash EUR0.31B (30 Sep 2026); EUR413M new debt and EUR661M buybacks in FY2026. Shares 187.8M (FY2023) -> 180.2M (FY2026 avg) -> 165.1M at year-end."
 
 market:
-  price: 27.31  # USD per share
-  price_date: "2026-12-22"
+  price: 27.53  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 166
 

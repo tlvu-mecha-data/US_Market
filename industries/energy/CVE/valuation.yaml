@@ -17,8 +17,8 @@ source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Cen
 notes: "Q3 2026 net earnings C$3.36B (C$1.83/share), adjusted funds flow C$5.02B, capex C$1.45B, free funds flow C$3.57B; net debt C$3.0B (down C$2.4B in the quarter). Returns C$1.9B in Q3 (C$1.5B buybacks, 34M shares). Upstream 1,023.5 kboe/d; refinery use 92%. New NCIB up to ~126.5M shares. Dividend C$0.22/qtr."
 
 market:
-  price: 26.42  # USD per share
-  price_date: "2026-12-22"
+  price: 26.30  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1817
 

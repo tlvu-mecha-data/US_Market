@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; Q
 notes: "Deep dive 2026-12-18 (Duet thread). FY2026 = Q1-Q3 actual + Q4 guide midpoint (revenue $3.85B, GAAP EPS ~$3.58). FY2026 net income below is UNDERLYING: GAAP ~$3,681M minus the $627M pre-tax gain on selling the MEMS sensors business to STMicro (Feb 2026). FY2016-2020 GAAP profit is low because of ~$1.4B/yr amortization from the 2015 Freescale merger, so ROE before 2021 understates the business."
 
 market:
-  price: 265.04  # USD per share
-  price_date: "2026-12-22"
+  price: 269.74  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 254    # Q3 2026 diluted average 253.8M
 

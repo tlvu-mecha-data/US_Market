@@ -17,9 +17,9 @@ notes: 'Hudson, Massachusetts savings bank holding company that sold stock to th
   20.08m share count before the stock sale. Diluted shares 18.2-18.6m in 2026 quarters, down from 18.53m average in 2025. Risk screen: news showed a dividend increase (July 2026) and Hovde initiating at
   Outperform with a $26 target (Oct 2026); filings list shows regular 10-K and 10-Qs; no going-concern, delisting or merger item seen; the cause of the 2025 provision, filing text and auditor not checked.'
 market:
-  price: 19.75
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 19.71  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 19.24
 history:
 - year: 2023

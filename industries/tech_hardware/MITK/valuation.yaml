@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2026 (years end Sep 30), quarters FY2
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Folder per company_industries.csv (it is a software company). Quarterly revenue jumps with multi-year licence renewals (Q2-Q3 FY2026 $54-55M vs $44-48M). ~$10M/yr of acquired-intangible amortization added back. Convertible notes mostly refinanced into a ~$49M term loan [Inference]."
 
 market:
-  price: 17.49  # USD per share
-  price_date: "2026-12-22"
+  price: 17.29  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 51.1   # diluted average Q4 FY2026
 

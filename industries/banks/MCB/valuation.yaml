@@ -18,9 +18,9 @@ notes: 'TTM net income $111.9m: Q4 2025 $2.77, Q1-Q3 2026 $2.92, $1.54 (credit c
   multifamily reserve, a $10m manufacturer loan) [Reference: Benzinga]. Risk screen: news since Jan 2026 is earnings, calls and analyst targets (UBS Neutral $100, KBW Outperform $110); the Q3 10-Q (read
   in part) shows no going-concern note or regulatory order; legal proceedings, CET1 and the purpose of the 2026 share issue were not in the part I read.'
 market:
-  price: 80.75
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 81.01  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 12.29
 history:
 - year: 2016

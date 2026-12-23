@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2025, quarterly to Q3 2026 (27 Sep 20
 notes: "Deep dive 2026-12-22 (Duet). Standalone revenue $2.9-3.6B (2021-25), net income $607M, $542M, $534M, $401M, $399M. 2026 quarters with Hanes [Reference]: revenue $1.17B / $1.58B / $1.47B; continuing net income -$55M / $90M / $253M (discontinued -$11M / -$140M / +$6M). Debt $4.29B (from $1.9B at end-2024 [Inference]), cash $350M. Diluted shares 198M (2020) -> 153M (2025) -> 185M (Q3 2026, shares issued for Hanes). Dividend $0.249 a quarter."
 
 market:
-  price: 34.04  # USD per share
-  price_date: "2026-12-22"
+  price: 34.41  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 185.2
 

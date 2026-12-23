@@ -13,8 +13,8 @@ source: "Webull annual FY2021-FY2026 (Sept year end), quarters FY2026, FY2026 ye
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Pet care (aquariums, dog and cat products), home and garden (Spectracide, Hot Shot) and small kitchen appliances. Sold hardware (HHI) in 2023 and used the cash to cut shares from ~43m to ~23m. Sales fell from $3.13B (FY2022) to $2.85B (FY2026). FY2026 operating income $111m after $74m one-time charges; owner earnings ~$139m = $185m before charges after 25% tax [Inference: charges keep coming most years]. Debt $614m, cash $340m."
 
 market:
-  price: 68.32  # USD per share
-  price_date: "2026-12-22"
+  price: 68.52  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 23.2   # Q4 FY2026 diluted average
 

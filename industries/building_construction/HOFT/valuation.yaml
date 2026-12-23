@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (years end ~1 Feb), quarters to 
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 7). Imports and makes home furniture (Hooker, Bradington-Young, Sam Moore); sold or closed parts of its Home Meridian unit, shown as discontinued (FY2024-26) [Reference; Fact: Webull extra items]. Revenue $611M (FY2020) to $278M (FY2026, continuing); operating profit ~$1.3M a quarter in FY2027 [Fact, Webull]. No debt, cash $20M; other long-term assets $73M (likely company-owned life insurance and deferred tax) [Fact, Webull; Inference on contents]. Equity history not pulled (blank)."
 
 market:
-  price: 11.98  # USD per share
-  price_date: "2026-12-22"
+  price: 11.90  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 10.66  # Q3 FY2027 diluted average
 

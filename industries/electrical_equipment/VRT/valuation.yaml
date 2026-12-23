@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts (industries/electrical_equipment/data/yearly_202
 notes: "Deep dive 2026-12-18 (Duet thread). Emerson Network Power carve-out (Platinum Equity 2016), listed by SPAC Feb 2020. Sales $4.4B (2019) -> $10.2B (2025) -> ~$14.65B guided 2026. Adjusted op margin ~10% (2022) -> 20.4% (2025) -> ~24% (2026E). Backlog $15.0B at Dec 2025 (2.9x Q4 book-to-bill); orders no longer reported from Q3 2026."
 
 market:
-  price: 181.71  # USD per share
-  price_date: "2026-12-22"
+  price: 186.97  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 392.7  # Q3 2026 weighted-average diluted (Webull); 385.0m outstanding
 

@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: 'SEC EDGAR companyfacts (20-F 2025: cash and investments $4.34B, no debt); Webull price'
 notes: Lean deep dive 2026-12-18. Firewall pioneer; foreign filer (20-F), so no quarterly data in SEC XBRL.
 market:
-  price: 178.88  # USD per share
-  price_date: "2026-12-22"
+  price: 185.06  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 108
 balance_sheet:

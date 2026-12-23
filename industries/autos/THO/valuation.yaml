@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2026 (fiscal years end 31 July) and Q
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal year ends 31 July (FY2026 = year to Jul 2026). Debt $912M (paid down from $1.79B in FY2022); cash $408M. Cash-flow D&A ($266M) includes ~$125M amortization of acquired intangibles (Erwin Hymer 2019, Airxcel 2021) [Inference: cash-flow D&A less income-statement depreciation]. Q1 FY2027 net income only $1.4M."
 
 market:
-  price: 64.87  # USD per share
-  price_date: "2026-12-22"
+  price: 66.65  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 52.0   # Q1 FY2027 diluted 51.8M
 

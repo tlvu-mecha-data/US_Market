@@ -13,8 +13,8 @@ source: Webull annual financial indicators FY2021-26 (INR), Dec 22 snapshot (USD
 notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in INR per ADR (1 ADR = 2 shares), US GAAP via Webull; fiscal year ends March. ROE 12.4% (FY21) -> 18.0% (FY24) -> 15.3% (FY26). Sustainable
   ROE 16%, dollar growth 10% (loan growth ~13-16% less rupee weakness) [Inference]. 2020 book set equal to 2021 (no data).
 market:
-  price: 36.81  # USD per share
-  price_date: "2026-12-22"
+  price: 36.82  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 3594.0
 history:

@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; West Q3 2
 notes: "Deep dive 2026-12-22 (Duet). Revenue $1.72B (2018) -> $3.07B (2025); EPS $2.74 -> $6.79 (peak $8.67 in 2021 Covid). Q3 2026: sales +8.7% (organic +11.9%), high-value components +20%, adjusted EPS $2.66 (+36%) [Reference]. 2026 guide raised: sales $3.41-3.42B, organic +11.3-11.6%, adjusted EPS $9.38-9.48, capex $215-220M [Reference]. Buybacks $685M YTD; dividend $0.26 a quarter [Reference]. Almost no debt ($0.2B); cash $0.46B. GLP-1 weight-loss injectables are a known driver of high-value components [Inference: not in the release]."
 
 market:
-  price: 378.66  # USD per share
-  price_date: "2026-12-22"
+  price: 378.84  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 71
 

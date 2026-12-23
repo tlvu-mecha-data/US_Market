@@ -9,9 +9,9 @@ updated: "2026-12-23"
 source: "Webull annual 2021-2025, quarters Q4 2025-Q3 2026, 30 Sep 2026 balance sheet, cash flow 2024-2025; snapshot (Webull close 2026-12-22). Diluted shares taken as 30m, between 25.8m outstanding and 34.2m diluted (convertible notes), with the 296m of notes kept as debt [Inference; TODO: need 10-Q note on the convertibles and hedges]. Risk screen of filings not done (SEC site blocked)."
 notes: "Licenses wireless (4G/5G) and video patents to phone, TV and streaming companies. Operating income swings with catch-up royalties from settlements: 461m (2025), about 369m over the last four quarters. Owner earnings normalised at about 274m = operating income about 330m after 17% tax [Inference]."
 market:
-  price: 269.07
-  price_date: "2026-12-22"
-  price_source: "Webull annual 2021-2025, quarters Q4 2025-Q3 2026, 30 Sep 2026 balance sheet, cash flow 2024-2025; snapshot (Webull close 2026-12-22). Diluted shares taken as 30m, between 25.8m outstanding and 34.2m diluted (convertible notes), with the 296m of notes kept as debt [Inference; TODO: need 10-Q note on the convertibles and hedges]. Risk screen of filings not done (SEC site blocked)."
+  price: 265.08  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 30.0
 balance_sheet:
   period: "30 Sep 2026 (Webull)"

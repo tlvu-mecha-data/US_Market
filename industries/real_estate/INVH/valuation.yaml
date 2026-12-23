@@ -13,8 +13,8 @@ updated: '2026-12-22'
 source: SEC companyfacts FY2017-FY2025 (cached yearly CSV); Webull Q3 2026 income and balance sheet; Webull price
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Largest US single-family rental landlord (~85,000 homes, Sun Belt and West). FTC settlement in 2024 ($48M) over hidden fees and deposit handling [Reference].
 market:
-  price: 27.44  # USD per share
-  price_date: "2026-12-22"
+  price: 27.75  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 589
 balance_sheet:

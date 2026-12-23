@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-18 (Duet thread). 2026 guide (Feb 2026): adj. EPS $22.64-24.52, adj. EBITDA net of NCI $2.64-2.79B, revenue $18.4-18.8B, including a $1.36B net benefit from Medicaid supplemental payments; trimmed in Aug 2026; Oct 2026: 'towards the lower end'. Company's own worst-case: law cuts that net benefit by $360-400M a year by 2032, starting 2028; 2027 headwind $175-200M (prior-year payments that won't repeat). Talkspace bought Aug 2026 for $835M. Q3 2026 included $47M one-time supplemental benefit and a $26M extra legal reserve (Cumberland, Virginia)."
 
 market:
-  price: 192.80  # USD per share
-  price_date: "2026-12-22"
+  price: 195.48  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 58.5   # 57.65m shares outstanding (Webull, after Q3 2026) + ~0.9m dilution (Q3 2026 diluted average was 59.1m while buying back)
 

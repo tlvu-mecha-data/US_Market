@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2025 (EUR), balance sheet 31 Dec 2025
 notes: "Deep dive 2026-12-22 (Duet). Revenue EUR1.29B (2021) -> 1.49B -> 1.90B -> 1.95B -> 1.92B (2025, slight fall). Op. income EUR148M (2022), 208M, 167M, 139M (2025). Net income EUR51M, 122M, 77M, 99M. D&A EUR260M incl. store leases. Debt EUR978M incl. EUR591M leases, cash + ST investments EUR298M (31 Dec 2025). Dividend EUR0.12. Diluted shares ~261M."
 
 market:
-  price: 9.97  # USD per share
-  price_date: "2026-12-22"
+  price: 9.75  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 262
 

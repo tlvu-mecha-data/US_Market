@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   controlled by the Schneider family through Class A shares [Reference]. Profit fell from $458M (2022) to $104M (2025) in a long
   freight downturn [Fact]. Little debt ($393M vs $360M cash).
 market:
-  price: 27.32  # USD per share
-  price_date: "2026-12-22"
+  price: 27.74  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 176
 balance_sheet:

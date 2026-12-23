@@ -13,8 +13,8 @@ source: "Webull annual statements 2020-2025, quarters Q1-Q3 2026, Q3 2026 balanc
 notes: "Revenue $894.5M (2020), $993.3M (2021 deal boom), $833.6M, $797.2M, $781.9M, $767.0M (2025). Operating profit plus one-off lines: $82.8M (2020), $232.9M, $159.6M, $129.1M, $143.2M, $151.5M (2025). Nine months 2026: revenue $614.7M, operating profit $137.1M (+$3.2M one-offs). 2025 net income $32.4M after an $82.8M non-operating charge [Fact, Webull; TODO need the 10-K for what it was]. Sep 30 2026: debt $127.0M, cash $27.2M; 24.5M shares outstanding, 25.0M diluted in Q3 [Fact, Webull]. Diluted shares fell from 35.2M (2021) to 25.0M through buybacks. No dividend."
 
 market:
-  price: 58.32  # USD per share
-  price_date: "2026-12-22"
+  price: 58.82  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 25.0
 

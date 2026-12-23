@@ -16,8 +16,8 @@ source: "Webull annual statements FY2016-FY2025, quarters Q4 2025-Q3 2026, Q3 20
 notes: "Deep dive 2026-12-21 (Duet thread). TTM GAAP EPS $1.71 is lifted by a $147.9m remeasurement gain on Mattel163 (2026) and $88m of tariff refunds (Q3 2026); 2026 adjusted EPS guide $1.05-1.20 excludes refunds. Dividend suspended since late 2017."
 
 market:
-  price: 13.90  # USD per share
-  price_date: "2026-12-22"
+  price: 13.81  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 286.8  # Q3 2026 diluted average (Webull); 285.3m outstanding
 

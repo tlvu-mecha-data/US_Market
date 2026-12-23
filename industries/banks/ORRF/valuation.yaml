@@ -17,9 +17,9 @@ notes: 'TTM EPS $4.49 (8.1x), 2025 EPS $4.18; book $30.77/share (1.18x; equity $
   Nov 2026 sale of $185.6m of securities yielding 3.13% to reinvest at about 5.20% (expect a one-time loss in Q4 2026 [Inference]); no going-concern, delisting, auditor change or regulator action found;
   filings not read.'
 market:
-  price: 36.35
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 36.38  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 19.67
 history:
 - year: 2016

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2025 (CAD); Fortis Q3 2026 results an
 notes: "Q3 2026 EPS C$0.92 (adjusted C$0.92 vs C$0.87); YTD adjusted EPS C$2.69. 2027-2031 capital plan C$32.2B (+C$3.4B); rate base C$45.3B (2026) to C$63.9B (2031), 7.5%/yr. Dividend C$0.665/qtr (+4%), 4-6%/yr growth guided to 2031. Equity mainly from the DRIP; C$260M ATM shares in Q3 2026; new ATM in 2027. Shares up from 437M (2019) to ~515M."
 
 market:
-  price: 58.80  # USD per share
-  price_date: "2026-12-22"
+  price: 59.10  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 515
 

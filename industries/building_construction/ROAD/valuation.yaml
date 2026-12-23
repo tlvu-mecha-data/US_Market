@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Builds and repaves r
   plants and some quarries; grows by buying local paving firms [Reference]. Bought Lone Star Paving (Texas) in 2025 with debt
   [Reference]. Debt 1,896 vs cash 133 at Sep 2026.
 market:
-  price: 72.51  # USD per share
-  price_date: "2026-12-22"
+  price: 74.26  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 57.4
 balance_sheet:

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 (Best Buy fiscal years end ~1 Fe
 notes: "Deep dive 2026-12-22 (Duet). Years are Best Buy fiscal years (FY2025 = year to 31 Jan 2026). TTM to Q3 FY2026 (31 Oct 2026): revenue $42.77B, op. income $1.97B (4.6%), net income $1.49B, EPS ~$7.02. Q3 FY2026: revenue $10.24B (+? y/y, TODO), EPS $1.66. FY2025: revenue $41.69B, EPS $5.04 after $388M of charges. Debt $1.16B, cash $1.99B, equity $3.23B (31 Oct 2026). Shares 281M (FY2018) -> 209M. Dividend $0.96 a quarter."
 
 market:
-  price: 92.53  # USD per share
-  price_date: "2026-12-22"
+  price: 92.47  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 212.5
 

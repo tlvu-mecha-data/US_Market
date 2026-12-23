@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM
 notes: "EPS 2018-25 -$0.12, 1.22, 0.94, 1.02, 2.75, 3.06, 0.73, 1.28; TTM $0.66. Revenue peaked ~2.3B in 2022-23, ~1.47B in 2025. 2025 operating cash 137, capex 41, buybacks 121. Q3 2026: cash and investments 932, convertible debt 573, equity 1,242, 132.3m shares. Market value ~$2.9B; 52-week range $19-74."
 
 market:
-  price: 21.49  # USD per share
-  price_date: "2026-12-22"
+  price: 21.46  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 132.3
 

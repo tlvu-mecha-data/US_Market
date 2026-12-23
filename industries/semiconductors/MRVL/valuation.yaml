@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (year ends late Jan), quarterly 
 notes: "GAAP EPS FY2021-26 $2.34 (gain), -0.41, -0.53, -0.19, -1.08, -1.02, 3.07 (FY2026 includes gain on selling the auto Ethernet unit, investing inflow ~2.5B); TTM $1.58. TTM revenue 10,531 (Q3 FY2027 alone 3,155); TTM operating profit 1,847 after ~$0.9-1.0B of acquisition amortization. FY2026: operating cash 1,751, capex 359, dividends 205, buybacks 1,961. Q3 FY2027: debt 4,965, cash 3,922, goodwill 13,979, equity 19,065, 878m shares (922m diluted)."
 
 market:
-  price: 161.53  # USD per share
-  price_date: "2026-12-22"
+  price: 164.58  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 900
 

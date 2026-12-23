@@ -17,8 +17,8 @@ notes: '2025 diluted EPS $1.04 (38x), operating cash flow per share $2.51 (16x),
   partnership units (diluted average 35.7-38.0m in recent quarters) [Inference]. June 2026: debt $317m, cash $24m; it borrowed ~$205m in 2025 and paid a $146m special dividend. EV ~$1.8bn is ~30x owner
   earnings.'
 market:
-  price: 40.06  # USD per share
-  price_date: "2026-12-22"
+  price: 40.92  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 37.5
 history:

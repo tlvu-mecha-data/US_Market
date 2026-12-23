@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $159.2M (+12.6%), starts 7,362 (+14.2% on an adjusted base), net income $4.7M, EPS $0.15, adj. EBITDA $17.4M. 9M 2026: revenue $445.7M (+18.7%), net income $11.0M, EPS $0.35, adj. EBITDA $45.6M, operating cash flow $61.5M, capex $67.4M. FY2026 guide: revenue $600-605M, adj. EBITDA $76-80M incl. ~$10M new-campus losses, net income $23-26M, EPS $0.74-0.83, capex $95-100M, starts +10-12%, SBC ~$6.2M. New campuses: Hicksville NY (Nov 2026), Rowlett TX (building), Suitland MD (Q4 2027), Tempe AZ (Q1 2028), Houston. Cash $20.6M, revolver $10M drawn of $115M, debt incl. mortgage and finance leases ~$55.8M (30 Sep 2026). Buybacks ~$21M in Q3 (871k shares); authorization $70M, >$37M left."
 
 market:
-  price: 27.03  # USD per share
-  price_date: "2026-12-22"
+  price: 27.32  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 31.5   # 30.85M outstanding (Webull Q3 2026) plus ~0.65M dilution
 

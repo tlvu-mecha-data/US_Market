@@ -15,8 +15,8 @@ source: "SEC EDGAR companyfacts (repo file industries/electrical_equipment/data/
 notes: "Deep dive 2026-12-18. Record FY2026: orders $2.6B (2.0x book-to-bill), backlog $2.7B, ROE 34% on opening equity, no debt. But margins only lifted from 0-4% to 18-21% after FY2023; valued on through-cycle margins (13-14% operating), not FY2026's 21%. Retained test per share ~45c per $1 (FY2016-26) passes, mostly from the cycle turning. Cash $861M includes ~$400M+ of customer advance payments [Inference] that shrink in a downturn."
 
 market:
-  price: 165.78  # USD per share
-  price_date: "2026-12-22"
+  price: 169.16  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 36.6   # FY2026 diluted weighted average 36.581m (after the 3-for-1 split of 2 Apr 2026); 36.43m outstanding at 30 Sep 2026
 

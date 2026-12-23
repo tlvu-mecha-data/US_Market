@@ -14,8 +14,8 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: TTM EPS $1.63 (includes gains on property sales). Owner earnings [Inference] ~$440m before interest = operating cash flow $430m (FY2025) + $133m interest - ~$120m recurring leasing and maintenance
   capex (total capex $152m includes redevelopment), trimmed for 2025-26 asset sales. Sold ~$0.77bn of centers in 2025 and bought back ~$250m of stock. Operating cash flow per share $1.73-2.06 2022-25.
 market:
-  price: 24.05  # USD per share
-  price_date: "2026-12-22"
+  price: 24.17  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 198
 history:

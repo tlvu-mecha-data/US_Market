@@ -21,8 +21,8 @@ source: Webull annual and quarterly statements (SEC data site not used), checked
 notes: 'Lean deep dive 2026-12-21 (Duet). Largest US distributor of plumbing, HVAC, waterworks and fire/fabrication
   products, ~1,700 branches; about half residential, half non-residential. $1.6B FloWorks (valves/flow control) closed Aug 31 2026.'
 market:
-  price: 237.61  # USD per share
-  price_date: "2026-12-22"
+  price: 241.35  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 193.9
 balance_sheet:

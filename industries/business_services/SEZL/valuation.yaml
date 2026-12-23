@@ -13,9 +13,9 @@ notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$3
   net income -$38M -> $133M; TTM EPS $5.18. Receivables $339M funded partly by a $102M credit line, so valued on equity (levered owner earnings). Equity $278M; ROE very high now (~60%), which credit losses or rules could cut.
   Price $55.00-$195.71 in the last year.
 market:
-  price: 148.84
-  price_date: '2026-12-22'
-  price_source: Webull snapshot
+  price: 142.97  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 35.7
 balance_sheet:
   period: 'Q3 2026 - equity view: debt and cash set to 0'

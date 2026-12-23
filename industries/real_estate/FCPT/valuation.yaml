@@ -14,8 +14,8 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: 'TTM EPS $1.09 (21x), dividend ~$1.48 (6.5%). Owner earnings ~$255m before interest [Inference] = FY2025 operating cash flow ~$190m (tenants pay property costs under triple-net leases) + interest
   ~$65m. Sept 2026: debt $1.57bn, cash $7m, 109.8m shares, debt 48% of assets. Spun off from Darden Restaurants in 2015; Darden brands (Olive Garden, LongHorn) still pay about half the rent.'
 market:
-  price: 22.65  # USD per share
-  price_date: "2026-12-22"
+  price: 22.71  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 109.8
 history:

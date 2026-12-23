@@ -17,8 +17,8 @@ source: "Webull annual statements 2020-2025 (MXN), quarters Q4 2025-Q3 2026, bal
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Sells home goods (Betterware) and beauty products (Jafra, bought 2022) through ~1 million independent sellers in Mexico [Reference]. Bought Tupperware's Mexico and Brazil business, closed June 2026, paid with debt and new shares (capital stock MXN 321M to 929M; shares 37.3M to 39.5M) [Fact: 6-K]. Q3 2026: revenue MXN 4,832M (+43%, organic +2.3%), EBITDA MXN 1,008M (20.9%), net income MXN 390M; net debt MXN 6,818M = 1.65x EBITDA [Fact: 6-K]. 2026 guidance: revenue +24-26%, organic +4-5%, EBITDA margin 19%, tax rate mid-30s% [Fact: 6-K]. Pays nearly all profit as dividends (MXN 250M declared for Q4 2026)."
 
 market:
-  price: 13.80  # USD per share
-  price_date: "2026-12-22"
+  price: 13.67  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 39.5   # Q3 2026 weighted average
 

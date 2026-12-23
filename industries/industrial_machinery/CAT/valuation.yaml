@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: 'SEC EDGAR companyfacts; Caterpillar Q3 2026 release (8-K 2026-10-29, ex. 99.1: ME&P debt $36m + $10,614m, enterprise cash $7.9B); Webull price'
 notes: Lean deep dive 2026-12-18. Valued on normal-cycle margins. Stock -47% from its $1,069 high after the AI data-centre pause (Dec 2026).
 market:
-  price: 574.32  # USD per share
-  price_date: "2026-12-22"
+  price: 586.40  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 461
 balance_sheet:

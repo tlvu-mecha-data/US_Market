@@ -17,9 +17,9 @@ notes: 'TTM EPS $4.50 (9.1x); 2025 EPS was only $1.23 because non-interest incom
   Risk screen: news shows a pending purchase of Lincoln Bank Corp (Iowa) expected to close in Q4 2026 (pro forma assets ~$9.1bn per the Q3 call summary), many analyst notes (targets $52-60), and the buyback;
   no going-concern, delisting, auditor or regulator item found; did not read the filings.'
 market:
-  price: 40.92
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 41.52  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 20.62
 history:
 - year: 2016

@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Aircraft parts distr
   for airlines and the US military [Reference]. Bought Triumph's product support business in FY2024 (~729 with debt); sold ~285 of new
   shares in FY2026. Debt 880 vs cash 105; inventory ~1,009.
 market:
-  price: 111.50  # USD per share
-  price_date: "2026-12-22"
+  price: 111.51  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 39.9
 balance_sheet:

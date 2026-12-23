@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2025, cash flow quarters Q4 2025-Q3 2
 notes: "Deep dive 2026-12-22 (Duet, small US real estate). Revenue $196M (2022), 221M, 241M, 262M (2025). Cash from operations $120M (2023), 82M, 82M (2025), TTM $83M, after building up homes for sale and rent; interest paid ~$31-39M. Spends $140-170M a year buying communities and rental homes, paid with new shares and debt. Debt $850M, preferred $340M (counted as debt), cash $38M, REIT securities $60M (non-operating)."
 
 market:
-  price: 14.43  # USD per share
-  price_date: "2026-12-22"
+  price: 14.51  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 86
 

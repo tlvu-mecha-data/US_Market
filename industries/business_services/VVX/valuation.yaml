@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   logistics for the US military and other governments; formed by the Vectrus and Vertex merger in July 2022 [Reference].
   Losses 2022-23 from merger costs and interest, profit $78M in 2025 [Fact]. Debt $1.05B vs cash $261M.
 market:
-  price: 77.95  # USD per share
-  price_date: "2026-12-22"
+  price: 76.36  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 31.6
 balance_sheet:

@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts (industries/electrical_equipment/data/yearly_202
 notes: "Deep dive 2026-12-18 (Duet thread). Great franchise in electrical distribution, data-centre power and aerospace; ROE on opening equity 13-14% (2016-19) → 19-22% (2023-25); retained test per share 19-20c over 10 years (just under), 23c from 2019. Margins at a record (segment 24.5% vs ~17% before 2021). 2026: $11.1B of acquisitions on new debt (Boyd Thermal $9.55B, Ultra PCS $1.53B). Mobility (Vehicle + eMobility) goes to Dana in early 2027 (RMT, $1.1B cash to Eaton, shareholders get >=50.1% of combined co.)."
 
 market:
-  price: 329.44  # USD per share
-  price_date: "2026-12-22"
+  price: 335.89  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 389.6  # Q3 2026 weighted-average diluted (8-K Q3 2026); 388.5m outstanding (Webull)
 

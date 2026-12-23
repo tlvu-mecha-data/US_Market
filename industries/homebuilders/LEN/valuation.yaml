@@ -16,8 +16,8 @@ source: "Webull annual statements FY2017-FY2025 and quarters to Q3 FY2026 (data.
 notes: "Deep dive 2026-12-21 (Duet thread). Fiscal year ends 30 Nov. Net income = attributable to Lennar. FY2025 equity fell ~$5.9B from the Millrose spin-off (Feb 2025: $5.5B land + $1.0B cash put into Millrose, ~80% handed to shareholders, the last 20% swapped for Lennar shares Nov 2025). FY2026 D&A/capex not yet available (10-K due ~Jan 2027): left 0."
 
 market:
-  price: 62.76  # USD per share
-  price_date: "2026-12-22"
+  price: 63.32  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 235.5  # Q4 FY2026 weighted basic shares per release; 237.9m at 31 Aug 2026 (207.9m A + 30.0m B)
 

@@ -14,8 +14,8 @@ notes: 'TTM EPS $2.38 (8.0x), book $21.96/share (0.87x; no preferred stock), div
   rose from ~75m to ~130m in May 2024), 2025 back to 10.7%. Filing check (Q3 2026 10-Q, Dec 22): nine-month EPS $1.74 vs $1.59; equity $2.86bn on 130.4m shares; unrealized bond losses in book $175m (from
   $76m); goodwill and intangibles $756m (tangible book ~$16.16/share); provision $12.5m vs $4.8m, from loan growth and specific reserves; $10m of buybacks. Buy price unchanged.'
 market:
-  price: 19.08  # USD per share
-  price_date: "2026-12-22"
+  price: 19.17  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 130.4
 history:

@@ -11,7 +11,7 @@ updated: '2026-12-23'
 source: Webull annual statements FY2021-26 (Sep year end), Sep 2026 balance sheet, Webull price and TTM EPS
 notes: "Micro-cap (gap queue G-0836). Regulated natural gas utility for Roanoke, Virginia (Roanoke Gas), plus a small stake in the Mountain Valley Pipeline [Reference]. Caution checks: Deloitte audits it (FY2026 proxy); no related-party deals FY2024-25; insiders ~7%, Anita Zucker 12.8%; small share issuance through the dividend plan and an at-the-market program; no going-concern item found; reverse-split and delisting notices not searched [Reference: stocktitan, company annual report]. Average trading ~$0.27M a day. EPS FY2021-26 $1.22, 0.45 normalized (FY2022 had a $55M pipeline write-down), 1.14, 1.16, 1.29, 1.32 [Fact]."
 market:
-  price: 23.09  # USD per share
+  price: 23.00  # USD per share
   price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 10.44

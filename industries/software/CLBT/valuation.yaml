@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Reports in USD. Revenue $271M (2022) -> $476M (2025), ~$537M TTM. GAAP operating profit TTM ~$64M (~12%) with stock pay kept as a cost. Net losses in 2023-2024 came from non-cash changes in the value of warrants and earn-out shares from its 2021 listing. $594M cash and investments, no debt; customers prepay (~$296M other current liabilities, mostly deferred revenue)."
 
 market:
-  price: 11.98  # USD per share
-  price_date: "2026-12-22"
+  price: 11.70  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 254.4  # diluted average Q3 2026
 

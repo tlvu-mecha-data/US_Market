@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (30 Sep 
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. FY2026 adjusted EPS guide $14.45-14.65 (raised 3 times); includes ~$40M net tariff benefit (IEEPA refunds). GAAP 2025 loss came from $737M HEYDUDE impairments. Equity is small ($1.35B) because of $3.56B of buybacks, so ROE looks very high."
 
 market:
-  price: 142.53  # USD per share
-  price_date: "2026-12-22"
+  price: 141.87  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 46.5   # 45.7M total shares (Webull, Dec 2026); Q3 diluted 48.0M before Q3 buybacks
 

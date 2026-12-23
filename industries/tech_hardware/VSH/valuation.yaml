@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Recovering: quarterly operating profit $15M -> $22M -> $54M -> $92M over Q4 2025-Q3 2026. Owner earnings set at mid-cycle (2021-2025 average operating profit ~$320M), cut for capex running above depreciation. Convertible notes counted as debt, so basic shares used."
 
 market:
-  price: 25.82  # USD per share
-  price_date: "2026-12-22"
+  price: 26.40  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 154.5  # 153.4M basic + ~1M awards; convert shares excluded (notes counted as debt)
 

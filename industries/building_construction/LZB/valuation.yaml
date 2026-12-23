@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2026 (fiscal years end late April) an
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. No borrowings; cash $251M at Oct 2026. Webull shows one-off charges of $21.4M in Q1 FY2027, $20.0M in Q4 FY2026, $17.4M in FY2026 and $20.6M in FY2025 (reason not read). Operating leases sit in other liabilities (~$519M non-current) and are treated as rent, not debt, as for other lean passes. SBC not shown separately; APIC rose ~$15-17M a year [Inference: SBC near that]."
 
 market:
-  price: 22.23  # USD per share
-  price_date: "2026-12-22"
+  price: 22.46  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 39.0   # 39.4M shares out at Oct 2026; Q2 FY2027 diluted average 39.8M
 

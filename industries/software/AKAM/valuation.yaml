@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025, Q3 2026 balance sheet, snapshot TTM
 notes: "EPS 2018-25 $1.76, 2.90, 3.37, 3.93, 3.26, 3.52, 3.27, 3.07; TTM $2.58. Capex ~$820-850M a year since 2023 vs D&A ~$570-710M. 2025: operating cash 1,519, capex 849, buybacks 738. Q3 2026: debt 7,568 (incl. convertible notes and leases), cash and investments 3,519 plus long-term investments 719, equity 5,149, 144m shares."
 
 market:
-  price: 118.58  # USD per share
-  price_date: "2026-12-22"
+  price: 117.48  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 144.1
 

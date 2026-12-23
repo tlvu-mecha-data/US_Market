@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts (industries/utilities/data/yearly_2026-12-18.csv
 notes: "Deep dive 2026-12-18. Adjusted ROE on start-of-year common equity rose from 11% (2016) to 14% (2025). Retained test per share 2016-2025 about 19% (narrow fail); return on new common equity about 20%. Price for 20% a year $67-70; buy price $48 (value after 30% margin of safety). Watch."
 
 market:
-  price: 115.85  # USD per share
-  price_date: "2026-12-22"
+  price: 116.63  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 329.0  # 328,992,329 shares outstanding at 30 Sep 2026 (10-Q cover)
 

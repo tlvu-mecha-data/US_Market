@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Buys and runs makers
   roll-up), IPO April 2024 [Reference]. Bought LMB Fans & Motors in 2025 with ~$0.45B new debt [Reference; Fact for the debt].
   Q3 2026 debt 952, cash 159. Goodwill and intangibles 1,802 of 2,354 assets.
 market:
-  price: 80.95  # USD per share
-  price_date: "2026-12-22"
+  price: 80.66  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 96
 balance_sheet:

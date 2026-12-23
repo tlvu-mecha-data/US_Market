@@ -14,8 +14,8 @@ source: "Webull annual statements FY2023-FY2026 (June years), Q4 FY2026 and Q1 F
 notes: "Deep dive 2026-12-22 (Duet, mid/small consumer). Owns and runs Madison Square Garden, Radio City Music Hall, the Beacon and Chicago Theatre, and the Christmas Spectacular. Revenue $851M (FY2023), $959M, $943M, $1,061M (FY2026); operating profit $105M, $112M, $116M, $142M [Fact, Webull]. Equity was below zero until FY2026 ($45.8M) because of the 2023 spin-off debt; debt $571M, cash $294M at June 2026, much of it advance ticket money [Fact, Webull]. Q1 FY2027 (Sep 2026): revenue $217M, operating profit $9.7M [Fact, Webull]."
 
 market:
-  price: 79.93  # USD per share
-  price_date: "2026-12-22"
+  price: 81.37  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 48.0   # Q1 FY2027 diluted average
 

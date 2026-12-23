@@ -13,8 +13,8 @@ source: Webull FY2022-26 financial indicators, Dec 22 snapshot
 notes: Lean deep dive 2026-12-23 (Duet sixth group). Externally managed BDC (Golub Capital) lending first-lien loans to private-equity-owned mid-size US companies; fiscal year ends Sep 30 [Reference]. NAV
   per share $14.89 (FY2022) to $14.00 (FY2026); EPS incl. gains $0.90, $1.52, $1.36, $1.42, $0.37 (FY2026, big drop) [Fact, Webull]. Normalised ROE 8.5% [Inference].
 market:
-  price: 11.65  # USD per share
-  price_date: "2026-12-22"
+  price: 11.67  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 258.1
 history:

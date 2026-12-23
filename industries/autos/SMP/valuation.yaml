@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Bought Nissens (Denmark, heating and cooling parts) in late 2024 for ~$375M cash, funded with new debt (Webull 2024 investing outflow $375M, debt raised $393M). Every year Webull shows a charge below continuing profit (discontinued operations, $8-38M after tax; most likely old asbestos claims [Inference]); treated as an ongoing cost. Debt $487M at Sep 2026, down from $619M at Dec 2025."
 
 market:
-  price: 40.65  # USD per share
-  price_date: "2026-12-22"
+  price: 40.54  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 23.0   # Q3 2026 diluted average 22.97M
 

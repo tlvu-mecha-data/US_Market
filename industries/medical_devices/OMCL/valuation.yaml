@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet small cap / foreign lane). Medication dispensing cabinets and pharmacy automation for hospitals, plus software and services. Revenue $892m (2020) to $1.18B (2025), ~$1.24B TTM. Operating income $90m (2021), then near zero 2022-2025, $65m TTM. Owner earnings ~$80m = TTM operating income plus ~$40m amortization of bought products, after 23% tax [Inference]. Debt $169m (convertible notes), cash and investments $331m plus $67m long-term investments."
 
 market:
-  price: 32.46  # USD per share
-  price_date: "2026-12-22"
+  price: 31.50  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 46.5   # Q3 2026 diluted average
 

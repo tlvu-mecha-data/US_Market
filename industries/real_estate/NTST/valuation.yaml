@@ -15,8 +15,8 @@ notes: 'TTM EPS $0.21 (90x; held down by depreciation), book $15.95/share (1.20x
   paid = ~$154m, raised ~17% for 2026 property buying (shares rose from ~93m average in 2025 to 125.6m). Tenants pay upkeep under net leases. Sept 30, 2026: debt $1.20bn, cash $40m. EV ~$3.6bn is ~20x owner
   earnings. Operating cash flow per share rose from $0.45 (2020) to $1.18 (2025).'
 market:
-  price: 19.11  # USD per share
-  price_date: "2026-12-22"
+  price: 19.08  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 125.6
 history:

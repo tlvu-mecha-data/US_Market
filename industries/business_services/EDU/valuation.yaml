@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2026 (years end 31 May, USD), quarter
 notes: "Deep dive 2026-12-22 (Duet). Revenue $4.28B (FY2021) -> $3.11B (FY2022, after China's July 2021 ban on for-profit K-9 tutoring) -> $3.00B (FY2023) -> $4.31B -> $4.90B -> $5.66B (FY2026). Net income $334M, -$1,188M, $177M, $310M, $372M, $475M; Q1 FY2027 $273M. Cash + ST investments $5.16B, LT investments $0.85B, no debt; other current liabilities $2.40B (mostly tuition paid in advance [Inference]). Dividends ~$96M and buybacks ~$250M in FY2026. Diluted shares ~1,607M = ~161M ADS."
 
 market:
-  price: 45.62  # USD per share
-  price_date: "2026-12-22"
+  price: 45.40  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 157.0   # 6-K Q1 FY2027: $273.2M GAAP net income / $1.74 diluted EPS per ADS
 

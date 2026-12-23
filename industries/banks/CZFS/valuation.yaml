@@ -17,9 +17,9 @@ notes: 'Mansfield, Pennsylvania holding company for First Citizens Community Ban
   shows a small buyback (4,725 shares), no stock dividend in 2026, a reclassification of $79.4m of student loans to held for sale with no effect on income or equity, and no going-concern item; non-performing
   loans, legal proceedings and regulatory items were beyond the part read.'
 market:
-  price: 71.0
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 71.39  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 4.81
 history:
 - year: 2016

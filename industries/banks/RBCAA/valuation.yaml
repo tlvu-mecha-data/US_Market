@@ -17,9 +17,9 @@ notes: 'TTM EPS $6.51 (11.6x), 2025 EPS $6.63. Sept 30, 2026 book $59.31/share (
   first quarter [Reference]. Risk screen: news since Jan 2026 is earnings, dividend raise and the special dividend; filings list shows routine 10-Q and 10-K only; no going-concern, delisting, reverse split,
   auditor change or regulator action seen; I did not read the 10-Q or check the family control (the Trager family) and related-party leases in the proxy.'
 market:
-  price: 75.47
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 74.84  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 19.62
 history:
 - year: 2016

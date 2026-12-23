@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; Ameren Q3 2026 results (8-K Ex.
 notes: "Q3 2026 GAAP and adjusted EPS $2.42 (vs adjusted $2.17). 2026 EPS guide raised to $5.35-5.55; 2027 $5.70-5.90; long-term EPS growth 8-10% a year 2027-31 from $5.80. $38.1B infrastructure plan; rate base +13.3%/yr 2026-31. Dividend payout 45-55%. Missouri electric rate review filed June 2026; Illinois gas rate order under appeal; large-load (data-center) service agreements signed in Missouri. Shares 277M vs 247M in 2019."
 
 market:
-  price: 107.82  # USD per share
-  price_date: "2026-12-22"
+  price: 108.60  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 277
 

@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   tungsten carbide powders [Reference]. Profit jumped in 2026 with tungsten prices (gross margin 33% to 67% in a year) but the
   gain sits in inventory, not cash [Fact]. Debt $1.13B. Webull P/E ~3.3 on the windfall.
 market:
-  price: 24.75  # USD per share
-  price_date: "2026-12-22"
+  price: 25.35  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 78.1
 balance_sheet:

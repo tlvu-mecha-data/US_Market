@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2026 (fiscal years end 30 Sep) and FY
 notes: "FY2026: sales $25.7B (+9%, organic +8%), GAAP EPS $4.68 ($4.72 continuing), adjusted EPS $5.16 (vs $3.76), adjusted segment EBITA margin 18.8% (vs 17.1%), FCF $3.4B (adjusted $3.2B), buybacks $1.5B. Q4 orders +44% organic; backlog $23.0B (+43% organic). FY2027 guide: organic +11-12%, adjusted EPS $6.15-6.30, adjusted FCF conversion ~95%. FY2026 adjusting items: restructuring/impairment $311M, transformation $292M, AFFF insurance recoveries $149M. Residential & light commercial HVAC sold July 2025 (discontinued)."
 
 market:
-  price: 140.85  # USD per share
-  price_date: "2026-12-22"
+  price: 142.66  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 605
 

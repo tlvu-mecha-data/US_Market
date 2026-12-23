@@ -14,8 +14,8 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: 'TTM EPS $5.46 (20x). Shares = 62.5m diluted common + 20.0m convertible preferred issued to Amundi for Amundi US (2025), which share in profit. Owner earnings [Inference] ~$540m before interest:
   between ~$480m (Q3 2026 net income $91m x 4 + ~$60m after-tax amortisation of bought client contracts and deal costs + ~$43m after-tax interest) and ~$590m on company-style adjusted earnings [Reference].'
 market:
-  price: 109.22  # USD per share
-  price_date: "2026-12-22"
+  price: 107.71  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 82.5
 history:

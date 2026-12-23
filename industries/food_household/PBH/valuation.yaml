@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2026 (March years) and quarters to Se
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Debt rose to $2.10B by Sep 2026 and the Sep 2026 quarter's revenue jumped to $336m from ~$282m, so a large brand purchase closed mid-2026 (TODO name and price). FY2023 loss was a $375m brand write-down. Owner earnings use a run-rate including the new brands."
 
 market:
-  price: 48.41  # USD per share
-  price_date: "2026-12-22"
+  price: 48.53  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 47.6   # Sep 2026 quarter diluted average
 

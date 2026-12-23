@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026 (year ends late March/early Apri
 notes: "Deep dive 2026-12-21 (Duet thread). 2-for-1 split March 2021; Webull share counts before FY2020 look double-adjusted, so pre-FY2020 per-share figures use NI / ~21.2M shares. FY2018 includes a $39M impairment and a tax-reform gain."
 
 market:
-  price: 137.69  # USD per share
-  price_date: "2026-12-22"
+  price: 137.27  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 20.8   # Q2 FY2027 diluted average 20.78M; 20.67M outstanding
 

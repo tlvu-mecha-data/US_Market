@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 (income, cash flow, balance shee
 notes: "Deep dive 2026-12-21 (Duet thread). Valued on TANGIBLE book ($102.72/share at Q3 2026, per coverage of the release) because the all-stock Discover deal added ~$44B of goodwill and intangibles. equity_end below = total equity less preferred. ROTCE (start-of-year TCE) 2017-2024 averaged ~15%."
 
 market:
-  price: 169.88  # USD per share
-  price_date: "2026-12-22"
+  price: 170.83  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 609.5  # Q3 2026 diluted average (Webull); 601.5m outstanding
 

@@ -11,9 +11,9 @@ updated: '2026-12-23'
 source: "Webull annual indicators and Dec 23 snapshot; latest company release (see research.md)"
 notes: "Deep dive 2026-12-23 (Duet, gap queue). Book per share from the latest release or Webull. Sustainable ROE 11% [Inference] from the 2020-25 record."
 market:
-  price: 29.74
-  price_date: '2026-12-23'
-  price_source: Webull (Dec 23 snapshot)
+  price: 29.84  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 10.92
 history:
 - year: 2020

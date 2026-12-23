@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (30 Sep 
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Up-C structure: ~59M Class A public shares plus ~47M LLC units held by the Fertittas; valued on all 105.5M economic shares (Webull total), so the LLC minority interest is not added again. Q3 2026 net loss from $79.1M one-off 50th-anniversary stock awards; adjusted EBITDA $182.6M (-4.3%)."
 
 market:
-  price: 47.66  # USD per share
-  price_date: "2026-12-22"
+  price: 47.58  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 105.5  # Class A + Class B / LLC units (Webull total shares)
 

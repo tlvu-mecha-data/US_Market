@@ -14,8 +14,8 @@ source: SEC EDGAR companyfacts 10-K FY2026 (June), 10-Q Q3 2026; Webull price
 notes: Lean deep dive 2026-12-21. Dow Jones (WSJ, Factiva, risk data), 61% of REA Group (Australian property portal, listed), HarperCollins, News UK/Australia. Murdoch family trust control settled 2025
   (Lachlan).
 market:
-  price: 26.53  # USD per share
-  price_date: "2026-12-22"
+  price: 26.66  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 543
 balance_sheet:

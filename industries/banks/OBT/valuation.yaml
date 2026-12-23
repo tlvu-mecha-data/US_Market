@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual 2021-2025 income and balance sheets, snapshot (Webull close 2026-12-22, book value per share 23.04). TODO: need 10-K for loan mix, uninsured deposits and credit quality. Risk screen of filings not done (SEC site blocked)."
 notes: "Community bank in the Hudson Valley, New York (Orange Bank and Trust) with a wealth management arm (Hudson Valley Investment Advisors) [Inference from name; TODO: 10-K]. ROE on start-of-year equity 21% (2023), 17% (2024), 22% (2025), lifted by unrealised bond losses that shrank equity; we use 13% as the sustainable level [Inference]."
 market:
-  price: 33.44
-  price_date: "2026-12-22"
+  price: 33.42  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 13.4
 history: []

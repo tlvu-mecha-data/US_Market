@@ -15,8 +15,8 @@ source: "Webull annual statements FY2017-FY2026 (Webull fiscal year = year it en
 notes: "Deep dive 2026-12-18 (Duet thread). Operating lease liabilities are NOT counted as debt because rent is already inside operating income. FY2027 GAAP EPS guide $8.75-8.84 includes a one-off ~$0.60/share IEEPA tariff refund; normalized owner earnings leave it out."
 
 market:
-  price: 194.58  # USD per share
-  price_date: "2026-12-22"
+  price: 196.16  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 318.3  # Q3 FY2027 diluted average (Webull); 318.27m outstanding 31 Oct 2026
 

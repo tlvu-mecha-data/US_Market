@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Founder-era dual class (Class B). FY2024 net income lifted by a $54M tax benefit; FY2020-21 by gains from selling a business."
 
 market:
-  price: 207.12  # USD per share
-  price_date: "2026-12-22"
+  price: 202.21  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 35.6   # 35.46m outstanding Q3 2026; diluted average 35.58m
 

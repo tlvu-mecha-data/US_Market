@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Continuing revenue $2.41B (2022) -> $2.12B (2025), back to growth in 2026 (Q3 +15.6% y/y). GAAP operating profit tiny (~$52M TTM, ~2%); non-GAAP operating income $46.6M in Q3. Net cash $2,940.5M per release (cash, deposits, short-term and held-to-maturity investments, less loans). Equity investments $638M counted at zero. YY Live sold to Baidu (gain ~$1.9B in Q1 2025, discontinued). Returns: ~$900M dividends 2026-2028 plus $600M buyback."
 
 market:
-  price: 85.47  # USD per share
-  price_date: "2026-12-22"
+  price: 85.89  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 49.4   # 987.1M diluted average common shares in Q3 2026 / 20 (was 47.6 from shares outstanding; diluted is the rule)
 

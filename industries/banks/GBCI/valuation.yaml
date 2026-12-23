@@ -13,8 +13,8 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: TTM EPS $2.67 (14.6x), book $33.33/share (1.17x), dividend $1.32 (3.4%). ROE on start-of-year book 10-13% 2016-22, then 6.1-7.6% 2023-25 as deposit costs rose on a bond-heavy balance sheet; recovering
   in 2026. EPS $1.59 (2016) to a $2.86 peak (2021), $1.99 (2025), $2.67 TTM. Many share-issuing acquisitions (share count ~76m to ~130m). Normal ROE 10%.
 market:
-  price: 39.23  # USD per share
-  price_date: "2026-12-22"
+  price: 39.54  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 130
 history:

@@ -14,8 +14,8 @@ source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull Q3 2026 incom
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). ~100 shopping centres and mixed-use properties (Santana Row, Pike & Rose) in the richest US suburbs (DC, Boston, NY, Bay Area, LA, Miami). Dividend
   raised every year for 55+ years [Reference]. Preferred $160M counted as debt.
 market:
-  price: 108.94  # USD per share
-  price_date: "2026-12-22"
+  price: 109.49  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 86.6
 balance_sheet:

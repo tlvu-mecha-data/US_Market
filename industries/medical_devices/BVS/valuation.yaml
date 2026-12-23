@@ -13,8 +13,8 @@ source: "Webull annual 2021-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balan
 notes: "Deep dive 2026-12-23 (Duet gap queue). Knee joint injections (Durolane, Gelsyn), bone-healing devices and nerve and surgical products. Owner earnings about $65m = operating income about $57m over the last four quarters (stock pay already a cost in it) after 25% tax (about $43m), plus about half of the amortisation of bought products above capex (D&A $47m, capex $3m in 2025) [Inference]. We count all 84.3m shares including Class B units, so no minority deduction."
 
 market:
-  price: 10.51
-  price_date: "2026-12-22"
+  price: 11.01  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 84.3
 

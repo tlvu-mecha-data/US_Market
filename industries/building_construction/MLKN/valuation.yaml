@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Makes office, healthcare and home furniture (Herman Miller, Knoll, Design Within Reach) [Reference]. Losses in FY2022 and FY2025 came with write-downs [Fact]. On Dec 16, 2026 it cut FY2027 guidance to adjusted EPS $1.65-1.85 and sales $3.76-3.86B; the shares fell ~18% [Reference: Webull news]. Store leases are not in the debt figure (not checked)."
 market:
-  price: 13.43  # USD per share
-  price_date: "2026-12-22"
+  price: 13.60  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 68.8
 balance_sheet:

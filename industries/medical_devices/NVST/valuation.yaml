@@ -15,8 +15,8 @@ source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Q3 2026 operating income includes a ~$428m one-off gain (likely a business sale, TODO confirm). Write-downs ~$293m (2023) and ~$1,194m (2024). Owner earnings strip one-offs and add back deal amortization (~$60m [Inference])."
 
 market:
-  price: 23.33  # USD per share
-  price_date: "2026-12-22"
+  price: 23.54  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 163.4  # Q3 2026 diluted average
 

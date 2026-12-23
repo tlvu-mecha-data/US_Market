@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Owns ~230 offshore support vessels serving oil, gas and wind projects worldwide [Reference]. Lost money 2020-22; profitable since 2023 after buying a fleet in 2023 [Fact]. New CEO from Jan 1, 2027 [Reference: Webull news]. 2025 profit included a $113M tax benefit [Fact]."
 market:
-  price: 71.73  # USD per share
-  price_date: "2026-12-22"
+  price: 71.29  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 49.66
 balance_sheet:

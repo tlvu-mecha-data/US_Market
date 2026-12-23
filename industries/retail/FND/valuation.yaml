@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (24 Sep 
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Stock at its 52-week low ($42.58-$77.46). Q2 2026 gross margin 48.2% vs ~44-45% normal, likely tariff refunds [Inference]. Little debt ($196M) and $392M cash; started buying back shares in 2026 (107.8M -> 105.4M)."
 
 market:
-  price: 43.07  # USD per share
-  price_date: "2026-12-22"
+  price: 43.41  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 106.7  # Q3 2026 diluted average
 

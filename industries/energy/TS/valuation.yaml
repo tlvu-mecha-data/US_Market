@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet; Tenaris Q
 notes: "Q3 2026 sales $3.10B (+4%), EBITDA $756M (24.4%), net income $521M ($1.01/ADS), FCF $268M; 9M net income $1.58B ($3.02/ADS), FCF $1.17B. Net cash $3.8B. Q4 2026 and 2027 outlook up on North American OCTG prices and offshore. Dividend $606M paid May 2026; buybacks $90M in 9M 2026 (after $1.4B in each of 2024 and 2025). US tariff costs higher in 2026."
 
 market:
-  price: 61.48  # USD per share
-  price_date: "2026-12-22"
+  price: 62.11  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 505
 

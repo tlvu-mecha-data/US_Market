@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; Q3 2026 8-
 notes: "Deep dive 2026-12-18 (Duet thread). 15-for-1 stock split in June 2025: Webull shows FY2016-18 shares and EPS before the split; history below uses net income only. Book equity is negative since 2021 (buybacks larger than profits), so ROE and the tool's retained-earnings test do not work; research.md uses return on capital (debt + equity - cash, start of year) and a capital-based retained test instead. Operating lease liabilities ($2.58bn at 30 Sep 2026) are NOT counted as debt because rent is already inside operating income."
 
 market:
-  price: 88.13  # USD per share
-  price_date: "2026-12-22"
+  price: 88.65  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 807    # 804.6m outstanding 30 Sep 2026, less 2.3m bought back to late Oct, plus ~5m options/RSUs [Inference]
 

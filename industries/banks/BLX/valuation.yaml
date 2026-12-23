@@ -19,9 +19,9 @@ notes: 'TTM EPS $6.26 (7.9x), 2025 EPS $6.11; common book about $42.40/share (1.
   2026 shows only the investor-day targets; filings are regular 6-Ks (results, dividends, the name change) and the 20-F; no going-concern, delisting, reverse split or auditor change seen; I did not read
   the 20-F, so country exposures and the AT1 amount are not checked.'
 market:
-  price: 49.34
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 49.37  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 37.23
 history:
 - year: 2016

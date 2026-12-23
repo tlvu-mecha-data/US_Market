@@ -13,8 +13,8 @@ source: "Webull annual 2021-2025 income (USD), quarters Q4 2025-Q3 2026, Q2 2026
 notes: "Deep dive 2026-12-23 (Duet gap queue). Vyvgart (efgartigimod) for myasthenia gravis and CIDP, a fast-growing single product family. Owner earnings about $1,480m = operating income about $1,741m over the last four quarters (stock pay already a cost in it) after a 15% tax rate (Dutch and Belgian innovation tax rules; reported tax was a credit in 2024-25) [Inference]. Interest on $5.2bn cash is left out because cash is counted separately."
 
 market:
-  price: 1144.78
-  price_date: "2026-12-22"
+  price: 1155.00  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 65.0
 

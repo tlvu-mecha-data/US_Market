@@ -16,8 +16,8 @@ source: "Webull annual statements FY2016-FY2025 (from 10-K; SEC EDGAR could not 
 notes: "Deep dive 2026-12-18 (Duet thread). GAAP net income is noisy (hedge gains/losses, XPLR, tax law): 2017 includes the tax-reform gain, 2018 the NEP deconsolidation gain, TTM 2026 $3.0B pre-tax hedge gains. We value on ADJUSTED EPS ($3.71 FY2025, ~$4.0 TTM and 2026 guidance top end $4.02). Dominion merger (0.8138 NEE per D share, D holders 25.5%) expected to close H2 2027; not in the base case except through lower exit P/B and ROE."
 
 market:
-  price: 83.04  # USD per share
-  price_date: "2026-12-22"
+  price: 83.53  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 2092   # 2,091.8m outstanding (Webull, latest), before ~716m new shares for Dominion
 

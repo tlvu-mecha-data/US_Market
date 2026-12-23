@@ -12,9 +12,9 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-1192). Makes real-time 3D sonar (Echoscope) for underwater work and defense, plus defense engineering and acoustic sensors, Orlando, Florida [Reference]. Caution checks: no debt and $32M cash; insiders ~45% (CEO and chair Annmarie Gayle); $100M mixed shelf filed ~Mar 2026 but no offering found; Frazier & Deeter audits it; no going-concern, delisting or reverse-split items found; internal controls and related-party deals not checked [Reference: quartr, stockanalysis, Simply Wall St]. Average trading ~$0.4M a day."
 market:
-  price: 8.97
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 8.99  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 11.28
 balance_sheet:
   short_term_debt: 0

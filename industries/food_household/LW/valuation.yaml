@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (May years), indicators and Q1 F
 notes: "Deep dive 2026-12-22 (Duet). Spun off from Conagra in 2016 with debt (negative equity at first; ROE figures distorted). Bought the rest of its European joint venture in FY2023 (non-cash gain $460M that year). FY2024 peak: net income $726M, adjusted EPS ~$6.2 [Inference]. FY2026: net sales $6.61B, net income $290M, adjusted EPS ~$2.80 (Webull normalized). Q1 FY2027 (Aug 2026): net sales $1.67B (+1%; volume +2.2%, price/mix -1.8%); adjusted EBITDA $286M (-5%); North America EBITDA +11%, International -54%; adjusted EPS $0.75; $33M legal accrual excluded [Reference]. FY2027 guide raised: adjusted EBITDA $1.125-1.215B, adjusted EPS $3.05-3.35, capex $380-410M, interest $185-190M [Reference]. No buybacks in Q1; dividend $1.52/yr. Debt $3.93B, cash $166M."
 
 market:
-  price: 49.68  # USD per share
-  price_date: "2026-12-22"
+  price: 49.86  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 139
 

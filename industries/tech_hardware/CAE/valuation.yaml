@@ -16,8 +16,8 @@ source: "Webull annual statements FY2022-FY2026 (March years), cash flow FY2025-
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Fiscal year ends March 31. Revenue CAD 3.37B (FY2022) -> 4.91B (FY2026), ~4.96B TTM. GAAP operating profit TTM ~CAD 524M after ~CAD 155M of restructuring and other one-offs; FY2024 included ~CAD 729M of write-downs. Half of the one-offs kept as recurring cost. Capex CAD 361-444M a year; D&A CAD 415-460M. Equity stakes in training joint ventures (CAD 599M) counted at 80%."
 
 market:
-  price: 29.72  # USD per share
-  price_date: "2026-12-22"
+  price: 29.78  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 321.3  # diluted average Q2 FY2027
 

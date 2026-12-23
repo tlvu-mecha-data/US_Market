@@ -13,8 +13,8 @@ source: "Webull annual 2021-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balan
 notes: "Deep dive 2026-12-22 (Duet lane). Outpatient mental health clinics (psychiatrists, therapists). Profitable only since 2025. Owner earnings ~$90m = operating income ~$103m over the last four quarters (stock pay already a cost in it) after 25% tax, plus depreciation and amortisation (~$56m) above capex (~$40m) [Inference]. TPG and other buyout holders own much of the stock [Reference]."
 
 market:
-  price: 14.84  # USD per share
-  price_date: "2026-12-22"
+  price: 14.96  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 391.2
 

@@ -14,8 +14,8 @@ notes: TTM EPS $4.25 (13.0x), book $20.61/share (2.68x). Share counts and per-sh
   2020. ROE on start-of-year book 4.7-25.9% 2020-25 (~13% average), swinging with the deal cycle. Pays out most profit through regular and special dividends and buybacks. Stock fell from ~$92 to ~$55 in
   the past year. Normal ROE 14% through a cycle.
 market:
-  price: 54.24  # USD per share
-  price_date: "2026-12-22"
+  price: 54.47  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 70.3
 history:

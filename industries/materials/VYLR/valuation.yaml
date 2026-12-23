@@ -14,8 +14,8 @@ source: "Webull seed-business carve-out statements FY2023-FY2025 and quarterly 2
 notes: "Deep dive 2026-12-21 (Duet thread). History is the seed business carved out of Corteva, so equity_end before 2026 is not reported: we use Sep 30 2026 equity (~$14.7B, of which goodwill $5.26B and intangibles $6.87B from the 2017 Dow-DuPont deal) for every year [Guess], which makes the ROE rows meaningless. Dividends and buybacks before the spin were paid by Corteva."
 
 market:
-  price: 66.95  # USD per share
-  price_date: "2026-12-22"
+  price: 67.42  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 668    # 667.3M outstanding Nov 5 2026 + small dilution
 

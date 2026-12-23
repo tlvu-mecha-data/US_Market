@@ -14,8 +14,8 @@ source: "Webull FY2023-FY2025 income and cash flow, quarters Q4 2025-Q3 2026, Q3
 notes: "Second look 2026-12-22 (Duet, mid/small comm lane; was Too hard as too expensive to value). Revenue $3.13B, $3.55B, $3.17B (2023-2025; even years lifted by election ads); TTM ~$3.38B. GAAP operating profit -$316M (write-downs), $552M, $111M; TTM $308M. D&A ~$323M a year, capex $74-92M. Cash from operations $235M, $98M, $189M after interest of ~$300M a year. Debt $4.04B, cash $659M, other investments $381M. Diluted shares ~72.5M. Dividend $1.00 a year."
 
 market:
-  price: 18.14  # USD per share
-  price_date: "2026-12-22"
+  price: 17.81  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 72.5   # diluted average Q3 2026
 

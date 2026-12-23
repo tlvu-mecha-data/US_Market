@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (year ends Oct 31), FY2026 balan
 notes: "EPS FY2019-26 $2.07, 2.00, 5.36, 2.98, 3.26, 2.81, 2.65, 2.62. Net margin 4-6% (10% in FY2021). FY2026: operating cash 3,976, capex 791, dividends 1,095, buybacks 1,225. Equity was negative FY2019-25 after buybacks; FY2026 equity 527, debt 9,275, cash 4,392, 889m shares."
 
 market:
-  price: 31.78  # USD per share
-  price_date: "2026-12-22"
+  price: 32.02  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 889
 

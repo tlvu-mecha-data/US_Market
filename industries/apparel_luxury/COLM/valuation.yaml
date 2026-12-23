@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price; cash is the Q3 seasonal low (Jun 2026 $624M)
 notes: Lean deep dive 2026-12-21. Columbia, Sorel, Mountain Hardwear, prAna; Boyle family controls; no debt.
 market:
-  price: 64.49  # USD per share
-  price_date: "2026-12-22"
+  price: 66.04  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 50.9
 balance_sheet:

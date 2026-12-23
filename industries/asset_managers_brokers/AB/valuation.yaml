@@ -18,9 +18,9 @@ notes: 'Publicly traded partnership whose only asset is its stake in AllianceBer
   unit $3.82 in 2025, no capex); I use $300m, a bit under TTM $311.9m. Risk screen: news since Jan 2026 is yield lists and analyst ratings (TD Cowen Hold $35, Barclays Equal-Weight $37); no going-concern,
   delisting, reverse split or regulator action seen; I did not read the 10-Q.'
 market:
-  price: 31.05
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 31.60  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 91.83
 history:
 - year: 2016

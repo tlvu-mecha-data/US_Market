@@ -23,9 +23,9 @@ notes: 'Not an insurer: Waterdrop is a Beijing online insurance broker (health a
   Risk screen: Webull news shows only results, dividends and buybacks; filings are 20-F and 6-Ks; no going-concern, delisting, reverse-split or auditor item seen; the 20-F was not read, so the VIE structure,
   PCAOB status, China insurance and crowdfunding rules and controlling-holder voting power were not checked.'
 market:
-  price: 1.0
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 1.00  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 360.88
 history:
 - year: 2018

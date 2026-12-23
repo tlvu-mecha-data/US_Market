@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 (income, cash flow, balance shee
 notes: "Deep dive 2026-12-21 (Duet thread). Valued on the company's adjusted tangible book ($41.00/share at Q3 2026). GAAP ROTCE on start-of-year tangible common equity (Webull) averaged ~10% 2017-2025 (5-21%); core ROTCE 13.1% in Q3 2026 (company). equity_end below = total equity less preferred."
 
 market:
-  price: 37.22  # USD per share
-  price_date: "2026-12-22"
+  price: 37.81  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 308.1  # Q3 2026 diluted average (Webull); 300.5m outstanding
 

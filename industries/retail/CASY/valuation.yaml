@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026 and quarters to Q2 FY2027 (31 Oc
 notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends 30 April (FY2026 = May 2025-Apr 2026). FY2018 net income shown WITHOUT the $173m one-off tax-reform gain (reported $317.9m). Operating leases left out of debt (rent already inside operating income); finance leases are inside Webull total debt. FY2025 includes 6 months of Fikes/CEFCO (closed Nov 2024)."
 
 market:
-  price: 768.66  # USD per share
-  price_date: "2026-12-22"
+  price: 792.37  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 37.06  # Q2 FY2027 weighted-average diluted (Webull); 36.9m outstanding 31 Oct 2026
 

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025, quarterly Q4 2025-Q3 2026, bala
 notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $14.24B, op. income $766M after $826M of unusual items (Q4 2025 $704M, mostly EV-related [Reference]); before them ~$1.59B (11.2%). Net income TTM $478M; 9M 2026 EPS $3.58. 2024-25 unusual charges $747M and $925M. PHINIA (fuel systems) spun off July 2023. Debt $3.01B, cash $1.58B, LT investments $0.33B, minority $0.20B (30 Sep 2026). 200.8M shares (from 237M in 2022). Dividend $0.17/qtr."
 
 market:
-  price: 49.15  # USD per share
-  price_date: "2026-12-22"
+  price: 49.94  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 204.6
 

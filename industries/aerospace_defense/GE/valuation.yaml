@@ -14,8 +14,8 @@ source: "Webull annual + quarterly statements (FY2022-Q3 2026) and price; GE Aer
 notes: "Deep dive 2026-12-18 (Duet thread). Pure aerospace since GE Vernova spin-off (2 Apr 2024); GE HealthCare spun Jan 2023. FY2023 and earlier include the old conglomerate. Adjusted figures exclude run-off insurance (LTC), gains on equity stakes, restructuring and separation costs."
 
 market:
-  price: 347.91  # USD per share
-  price_date: "2026-12-22"
+  price: 356.07  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1041   # Q3 2026 weighted-average diluted (Webull); 1,033m outstanding
 

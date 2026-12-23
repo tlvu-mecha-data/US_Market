@@ -13,9 +13,9 @@ notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$3
   $0.24, $0.29, $0.35 (2025); TTM $0.45; net margin ~11%. No debt; cash and investments $273M. Pays large special dividends (book per share fell from $3.04 to $1.63). Controlled by Petrichor/Ajax holders (only ~50M of 208M
   shares trade freely) [Reference]. Stock up from $3.65 to $10.38 in a year.
 market:
-  price: 10.45
-  price_date: '2026-12-22'
-  price_source: Webull snapshot
+  price: 10.62  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 213.0
 balance_sheet:
   period: Q3 2026 (30 Sep 2026)

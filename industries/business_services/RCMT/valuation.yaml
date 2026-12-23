@@ -12,9 +12,9 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0880). Engineering design for utilities and industry, IT and life-sciences consulting, and staffing for schools and hospitals [Reference]. Caution checks: auditor moved from WithumSmith+Brown to EisnerAmper for FY2025 (both mid-size firms); no related-party deals disclosed; insiders ~29% (Vizi 19.8%); diluted shares cut from 12.2M (2020) to 7.6M by buybacks; going-concern and internal-control items not checked; reverse-split and delisting notices not searched [Reference: boardroomalpha 10-K/A]. Receivables $91M are large against equity $53M."
 market:
-  price: 31.49
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 31.44  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 7.13
 balance_sheet:
   short_term_debt: 0

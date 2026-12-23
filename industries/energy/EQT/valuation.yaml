@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; EQT Q3 2026 
 notes: "Q3 2026: net income to EQT $279M, adjusted EPS $0.42, adjusted EBITDA $1.14B; FCF to EQT $283M; production 583 Bcfe; realized $2.72/Mcfe (weak gas prices, 21 Bcfe curtailed). Net debt $5.5B (from $7.7B at end 2025). 2026 guide: 2,375-2,450 Bcfe; maintenance capex $2.02-2.10B, growth $0.58-0.64B. Range deal: 0.987 EQT share per Range share; EQT holders ~73%; close Q1 2027; synergies $325M base, >$600M long-term. Minority = Blackstone's stake in EQT midstream JV. Bought Equitrans (2024)."
 
 market:
-  price: 48.40  # USD per share
-  price_date: "2026-12-22"
+  price: 48.24  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 626
 

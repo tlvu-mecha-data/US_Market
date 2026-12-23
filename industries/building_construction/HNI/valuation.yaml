@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Office furniture (HN
   around year-end 2025) and residential fireplaces and stoves (Hearth & Home) [Reference]. Shares 48.9M to ~72.5M with the Steelcase
   deal; debt 1,368 [Fact]. Q1 2026 had an operating loss of 36 after 24 of one-offs [Fact].
 market:
-  price: 49.73  # USD per share
-  price_date: "2026-12-22"
+  price: 50.03  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 72.5
 balance_sheet:

@@ -13,9 +13,9 @@ notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$3
   listed in 2026; private-equity owner (Advent) still holds most shares [Reference]. Quarterly revenue $741M, $669M, $938M, $1,168M; operating income $78M, $63M, $45M (listing costs), $194M; TTM ~$380M. Debt $2.63B, cash $1.20B.
   P/B ~34 (book $338M). Price $42.95 high, $11.17 low this year.
 market:
-  price: 15.19
-  price_date: '2026-12-22'
-  price_source: Webull snapshot
+  price: 15.58  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 750
 balance_sheet:
   period: Q3 2026 (30 Sep 2026)

@@ -20,9 +20,9 @@ notes: 'Reports in Canadian dollars; fiscal year ends Oct 31. History rows are i
   of August 2027 to sell its cybersecurity unit (Digital Boundary Group), blockchain tokenized-deposit and stablecoin custody ventures, and reliance on a few point-of-sale finance partners; 6-K exhibits
   mostly not readable from the stored copies.'
 market:
-  price: 19.45
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 19.77  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 32.42
 history:
 - year: 2016

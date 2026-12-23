@@ -15,8 +15,8 @@ source: "Webull quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; 2025 annual 
 notes: "Deep dive 2026-12-22 (Duet, small US communication services). Revenue $189M (2025, loss $99M incl. legal costs); quarters $52M (Q4 2025), 52M, 54M, 69M (Q3 2026, midterm-election ads). Operating profit -$4.7M, -4.5M, +1.3M, +14.3M; TTM ~$6M. No debt; cash and short-term investments $138M. 129M shares."
 
 market:
-  price: 6.93  # USD per share
-  price_date: "2026-12-22"
+  price: 6.72  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 129.2
 

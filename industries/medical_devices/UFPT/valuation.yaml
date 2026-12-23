@@ -14,8 +14,8 @@ source: "Webull annual statements 2016-2025, Q1-Q3 2026 (data.sec.gov blocked fo
 notes: "Deep dive 2026-12-18 (Duet thread). No dividends, no buybacks: every dollar is retained and spent on acquisitions (Dielectrics 2021, DAS Medical/AQF/Marble 2024, AJR 2025) and plants. MedTech 92% of sales."
 
 market:
-  price: 325.87  # USD per share
-  price_date: "2026-12-22"
+  price: 318.57  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 7.81   # Q3 2026 diluted average 7.806m
 

@@ -13,8 +13,8 @@ source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, peer metric
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Phone and device protection (carrier programmes), vehicle service contracts, renters and lender-placed homeowners insurance. 10-yr ROE avg 12.2%, worst
   5.1%; 2025 17.1%. Normal ROE 16% x book = ~$19.50 [Inference].
 market:
-  price: 301.49  # USD per share
-  price_date: "2026-12-22"
+  price: 303.78  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 50.5
 history:

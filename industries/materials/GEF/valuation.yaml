@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (FY2025 missing: fiscal year mov
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Steel, plastic and fibre drums, intermediate bulk containers (IBCs), and closures for chemical and food customers. Sold the containerboard business to Packaging Corp (2025) and timberland, then cut debt (total debt $1.12B, Sep 2026) and bought back $225M of stock in FY2026. FY2026 operating income includes ~$98M of one-off gains."
 
 market:
-  price: 59.21  # USD per share
-  price_date: "2026-12-22"
+  price: 59.39  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 47.5
 

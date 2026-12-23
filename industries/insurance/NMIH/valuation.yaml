@@ -14,8 +14,8 @@ notes: 'TTM EPS $5.10 (7.3x), book $36.13/share (1.03x), no dividend (buys back 
   insurers (founded 2011), so it has never been through a national housing downturn. EPS $1.05 (2016) to $4.92 (2025). Normal ROE 12%, as for MGIC, Essent and Radian. Checked against the Sept 2026 10-Q:
   book $36.13/share on 74.8m shares; 9-month EPS $3.89; claims expense up to $63m (vs $36m) as defaults rise from very low levels; $87m of buybacks in 2026.'
 market:
-  price: 37.80  # USD per share
-  price_date: "2026-12-22"
+  price: 37.69  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 74.5
 history:

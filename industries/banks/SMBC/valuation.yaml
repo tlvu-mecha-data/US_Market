@@ -17,9 +17,9 @@ notes: 'Fiscal year ends June 30. TTM EPS $6.78 (8.6x), book $54.68/share (1.07x
   so it may be a sector move [Inference]; Webull news gave no company reason. Risk screen: Webull news since Jan 2026 shows only earnings beats and analyst notes; filings list shows only routine 10-Q/10-K;
   the Sept 2026 10-Q (stored copy, first 100k characters) showed no goodwill impairment and no credit-related bond losses; nonperforming loans, legal and regulatory sections were not read.'
 market:
-  price: 58.36
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 58.48  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 10.99
 history:
 - year: 2017

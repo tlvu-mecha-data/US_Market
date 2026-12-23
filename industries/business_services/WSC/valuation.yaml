@@ -16,8 +16,8 @@ source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balan
 notes: Lean deep dive 2026-12-22 (Duet eighth pass). Biggest US renter of mobile offices and storage boxes (after the 2020
   Mobile Mini merger). Bought back ~$2.3B of stock 2021-25 with borrowed money; debt 3.45B, cash 0.02B, equity 0.96B (Sep 2026).
 market:
-  price: 17.21  # USD per share
-  price_date: "2026-12-22"
+  price: 17.64  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 181.8
 balance_sheet:

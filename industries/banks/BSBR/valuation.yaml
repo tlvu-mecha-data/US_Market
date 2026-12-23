@@ -13,8 +13,8 @@ source: Webull annual financial indicators FY2020-25 (BRL), Dec 22 snapshot (USD
 notes: Lean deep dive 2026-12-22 (Duet third group). History in BRL per unit (1 ADR = 1 unit) FY2020-23 (Webull book missing for 2024-25); EPS 2024 BRL 1.79, 2025 BRL 1.68. ROE 13.2-14.6% (2020-22), 8.4%
   (2023), 11.4% (2024), 10.4% (2025). Valuation in USD (Webull book $3.11, EPS $0.31, TTM $0.32). Spain's Santander owns about 90% [Reference]. Sustainable ROE 12% [Inference]. 2019 book set equal to 2020.
 market:
-  price: 4.76  # USD per share
-  price_date: "2026-12-22"
+  price: 4.77  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 3813.0
 history:

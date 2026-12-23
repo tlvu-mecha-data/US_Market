@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2025 (RMB), quarterly to Q3 2026 (30 
 notes: "Deep dive 2026-12-22 (Duet). FY2025: revenue RMB1,309.1B (+13%), op. income RMB2.0B (FY2024 RMB36.1B) as food-delivery (JD Takeaway) losses hit; net income RMB19.6B. Q4 2025 net loss RMB2.7B. 2026 Q1-Q3 net income RMB5.1B / 7.1B / 6.5B; Q3 2026 revenue RMB309.6B. Cash + short-term investments RMB204.5B, LT investments RMB97.1B, debt RMB73.7B, accounts payable RMB199.3B (supplier float), minority interest RMB64.4B (listed JD Logistics, JD Health etc.). Buybacks RMB21.4B and dividends RMB10.4B in FY2025; diluted shares 3,107M (2021) -> 2,816M (Q3 2026)."
 
 market:
-  price: 26.85  # USD per share
-  price_date: "2026-12-22"
+  price: 26.96  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1408   # 2,816M diluted ordinary shares (Q3 2026) / 2
 

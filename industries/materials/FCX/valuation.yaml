@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Owner earnings are FCX's share only (partners own ~49% of PT-FI and ~46% of Cerro Verde [Reference]); minority interest set to 0 so it is not counted twice. Equity_end = book value per share x approx. shares [Inference]."
 
 market:
-  price: 50.80  # USD per share
-  price_date: "2026-12-22"
+  price: 51.53  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1435    # shares outstanding 30 Sep 2026 (Webull)
 

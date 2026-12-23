@@ -13,9 +13,9 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$
   Army and defense primes (customer concentration) [Inference]. Diluted EPS $0.16 (FY2022), $0.34, $0.55, $0.74, $0.82 (FY2026); net margin 6% to 13%; ROE 9%, 17%, 22%, 24%, 21%. Book per share $1.85 to $4.42 while EPS rose
   $0.66, so ~26 cents a year per $1 retained (passes). Cash $8.5M, debt $0.25M. Trades ~$170K a day [Fact: Webull Dec 23 volume]. Micro-cap caution checks: no dilution (shares ~7M for years), profitable 5 of 5 years.'
 market:
-  price: 7.36
-  price_date: '2026-12-22'
-  price_source: Webull snapshot
+  price: 7.27  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 7.0
 balance_sheet:
   period: Q4 FY2026 (27 Sep 2026)

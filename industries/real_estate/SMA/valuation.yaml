@@ -19,9 +19,9 @@ notes: 'Self-storage REIT that listed in 2025 after years as a non-traded REIT [
   intangibles $96m. EV ~$3.38bn is ~25x owner earnings. Risk screen: news shows JP Morgan upgrading to Neutral ($42) and Raymond James Strong Buy ($44) in Nov-Dec 2026; filings are routine 10-Q/10-K; no
   going-concern, delisting or auditor-change notice seen; did not check related-party dealings with its former external adviser or the managed REITs it sponsors.'
 market:
-  price: 39.23
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 39.39  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 55.37
 history:
 - year: 2019

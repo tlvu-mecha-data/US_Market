@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2025, quarterly Q4 2025-Q3 2026, bala
 notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $17.06B (Q3 $4.62B, +34% y/y incl. Deliveroo), op. income $896M (Q3 $442M, 9.6% margin), net income $1.06B, EPS $2.41. 2025: revenue $13.7B (+28%), op. income $723M, CFO $2.43B, capex $605M, ~$3.8B spent on acquisitions (Deliveroo), $2.0B new debt. Cash+ST inv $5.98B, LT inv $0.8B, debt $2.73B, goodwill $5.5B + intangibles $1.9B (30 Sep 2026). 436M shares."
 
 market:
-  price: 174.89  # USD per share
-  price_date: "2026-12-22"
+  price: 174.54  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 440
 

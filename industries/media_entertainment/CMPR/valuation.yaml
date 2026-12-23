@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2026 (June years), cash flow FY2024-F
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Fiscal year ends June 30. Revenue grew from $2.89B to $3.74B over four years; operating profit ~$225-250M in the last three years. Capex plus capitalized software (~$195M in FY2026) runs above D&A ($152M). Minority owners' equity ($98M) treated as a claim ahead of shareholders."
 
 market:
-  price: 51.12  # USD per share
-  price_date: "2026-12-22"
+  price: 50.30  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 25.0   # FY2026 diluted average 25.3; 24.6 shares out at Q1 FY2027
 

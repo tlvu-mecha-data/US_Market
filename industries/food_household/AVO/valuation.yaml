@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2026 (years end 31 October), quarters
 notes: "Deep dive 2026-12-22 (Duet, staples group 2). World's largest avocado sourcer, packer and distributor, with its own farms in Peru and growing blueberry and mango lines [Reference]. Revenue $892M (FY2021) to $1.47B (FY2026); operating profit $61M, -$37M (incl. $50M write-off), $7M, $66M, $65M, $23M (FY2026, incl. $35M one-off charges) [Fact, Webull]. During FY2026 goodwill rose by $211M and intangibles by $107M, shares by ~17M and debt from $127M to $378M [Fact, Webull; Inference: an acquisition paid with shares and debt; TODO: need 8-K for what was bought]."
 
 market:
-  price: 11.19  # USD per share
-  price_date: "2026-12-22"
+  price: 11.61  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 88.0   # 87.4M outstanding Oct 2026 plus a little dilution [Inference]
 

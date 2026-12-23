@@ -20,9 +20,9 @@ notes: 'TTM EPS $6.07 (7.1x), 2025 EPS $3.78; common book about $42.05/share (1.
   Morgan Stanley $65) and a Raymond James downgrade (July 1); filings are the usual 10-Qs and 10-K; no going-concern, delisting, reverse split or auditor change seen; I did not read the filings, so the
   cause of the 2025 losses and the Q3 2026 fee jump are not checked.'
 market:
-  price: 43.355
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 43.54  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 45.94
 history:
 - year: 2016

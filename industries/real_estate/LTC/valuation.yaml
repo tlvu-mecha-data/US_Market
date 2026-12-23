@@ -15,8 +15,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet sixth group). Healthcare REIT: senior ho
   operator-run (SHOP) arrangements in 2025-26 [Fact, Webull: cost of revenue rose from $13M (FY2024) to $53M in Q3 2026 alone]. Revenue $175M (FY2022) to $263M (FY2025), $115M in Q3 2026. Q3 2026 net income
   $348M includes a $324M sale gain. Debt $985M, cash $183M at Sep 30, 2026.'
 market:
-  price: 44.37  # USD per share
-  price_date: "2026-12-22"
+  price: 44.42  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 54.8
 balance_sheet:

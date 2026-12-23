@@ -15,8 +15,8 @@ source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small health care and staples lane). Not in S&P 500/400 (UK plc). Up-C-like: legacy holders' units are minority interest; Webull total shares 574m count them, so minority interest is set to 0 and earnings before minority interest are used. 'Capex' in the cash flow is royalty purchases (growth investment), not upkeep. Revenue is income from royalty assets after the asset runs down (effective interest), so GAAP profit already charges the decay."
 
 market:
-  price: 66.99  # USD per share
-  price_date: "2026-12-22"
+  price: 67.05  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 574    # Class A + legacy units (Webull total shares 573.6m)
 

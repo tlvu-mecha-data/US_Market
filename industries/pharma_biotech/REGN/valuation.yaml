@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue 5.12B (+36%); Sanofi collaboration revenue 2.72B (+68%) as the Sanofi development balance was fully repaid by end of Q2 2026 (structural, not one-off); Dupixent global sales 6.54B (+35%); US Eylea HD 699M (+62%), Eylea 400M (-41%); Libtayo 550M (+51%). GAAP EPS $18.45 (+35%), non-GAAP $20.07 (+70%); 9M non-GAAP $43.70 (+33%). Oct 2026: Sanofi alliance expanded ($1.0B upfront booked in Q4 2026, up to $7.0B milestones). 9M buybacks 2.3B; dividend $0.94/qtr. 30 Sep 2026: cash and marketable securities 18.86B, long-term debt 1.99B, finance leases 0.72B. Non-GAAP excludes stock pay (~$1B a year [Inference])."
 
 market:
-  price: 1032.19  # USD per share
-  price_date: "2026-12-22"
+  price: 1043.34  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 107     # 106.6m outstanding 30 Sep 2026 (Webull), small dilution
 

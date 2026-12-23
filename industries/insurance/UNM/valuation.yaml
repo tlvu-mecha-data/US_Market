@@ -15,8 +15,8 @@ notes: 'Second look 2026-12-22 (Duet; first put in Too hard: disability and long
   adjusted income (Q3 2026 Closed Block loss $135.6M pre-tax) [Fact]. Normalised EPS $7.00 = 2026 adjusted guidance $8.30-8.50 less the $0.33 notable item and a deduction for Closed Block losses [Inference].
   Part of the long-term care block moved to Fortitude Re (2026). History book is GAAP (Webull).'
 market:
-  price: 75.58  # USD per share
-  price_date: "2026-12-22"
+  price: 76.69  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 155.0
 history:

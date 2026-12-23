@@ -12,8 +12,8 @@ source: "Webull annual statements, latest quarters and Sep 2026 balance sheet (c
 notes: "KRW tn: operating profit 2020-25: 5.0, 12.4, 5.2, -7.7, 23.5, 47.1; last 4 quarters 19.1, 37.6, 60.5, 83.3 (TTM ~200.6). Capex TTM ~44.2, D&A ~15. Sep 2026 cash+short-term investments 114.5, debt 16.3 + leases 1.9, minority 0.6, equity 308.5. Normalized OE [Inference]: operating profit ~50 tn across a memory cycle (2021-TTM average ~47) x 0.76 = 38 tn, less ~5 tn growth capex above D&A = ~33 tn = ~$23.1B. Shares: 722.4M ordinary diluted (Q3 2026) = ~7,224M ADS at 10 ADS per share [Inference from Webull total shares 7,111M]."
 
 market:
-  price: 125.34
-  price_date: "2026-12-22"
+  price: 127.49  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 7224
 

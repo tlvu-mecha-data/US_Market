@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 (fiscal 2025 ended Jan 3, 2026) and 
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Turnaround: one-off charges $228M (2020), $339M (2022), $95M (2023); sold Sperry, Keds and other brands 2023-24 and paid debt down from ~$1.1B to $547M (Webull). Q3 2026 gross margin jumped to 54.6% from ~46-47% in other quarters; possibly tariff refunds like other shoe companies [Inference; TODO: need 10-Q], so ~$40M of that quarter is treated as one-off. GAAP operating profit is after stock-based pay."
 
 market:
-  price: 22.72  # USD per share
-  price_date: "2026-12-22"
+  price: 23.02  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 82.1   # Q3 2026 diluted average
 

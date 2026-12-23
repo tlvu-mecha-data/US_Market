@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2026 (March years) and quarters to Se
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). FY2026 had $91m of one-off charges (incl. $69m in the March 2026 quarter). Owner earnings strip one-offs and add back deal amortization (~$60m [Inference]). Stock up from ~$51 to ~$134 over the past year."
 
 market:
-  price: 133.54  # USD per share
-  price_date: "2026-12-22"
+  price: 133.90  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 46.5   # Sep 2026 quarter diluted average
 

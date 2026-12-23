@@ -12,9 +12,9 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0948). Makes seismic dampers for buildings and bridges and shock absorbers for aerospace, defense and industry, in North Tonawanda, New York [Reference]. Caution checks: no debt and $49M of cash and short-term investments; insiders ~2%, with insider sales only in 2026; Wax Asset Management 9%; no going-concern, delisting or reverse-split items found; auditor not checked [Reference: Simply Wall St]. Average trading ~$0.6-1.5M a day."
 market:
-  price: 58.74
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 58.93  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 3.23
 balance_sheet:
   short_term_debt: 0

@@ -13,8 +13,8 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: 'TTM EPS $7.29 (10.3x), book $54.79/share (1.37x; no preferred stock; $31m minority interest left out), dividend ~$1.80 (2.4%). ROE 8.8-12.7% 2016-25, 11.8-12.7% each year since 2021. Diluted shares
   fell from 25.9m (2016) to 24.5m (2025) with no share-funded deals. Sept 30, 2026: assets $9.3bn, intangibles $87m (tangible book ~$51.2/share). Price is down 17% from a 52-week high of $91.'
 market:
-  price: 75.15  # USD per share
-  price_date: "2026-12-22"
+  price: 75.02  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 24.08
 history:

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and Q3 2026; checked against Cro
 notes: "Deep dive 2026-12-21 (Duet thread). Net income is attributable to Crown (minority partners took ~$145M in 2025). equity_end = Webull book value per share x diluted shares (rough). Minority interest valued at ~12x its ~$150M share of profit, not at book ($526M). lease_liabilities line also carries asbestos ($170M) and pension/retiree liabilities ($296M) as debt-like items."
 
 market:
-  price: 119.63  # USD per share
-  price_date: "2026-12-22"
+  price: 121.02  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 108.6  # 108.05M outstanding Oct 26 2026 (10-Q cover) + ~0.5M dilution
 

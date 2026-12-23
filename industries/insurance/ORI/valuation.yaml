@@ -14,8 +14,8 @@ notes: 'TTM EPS $4.44 (8.5x), book $24.50/share (1.55x). ROE on start-of-year bo
   normal ROE 14%. Checked against the Sept 2026 10-Q: book $24.50/share on 239.8m shares; 9-month EPS $3.62 including $294m of investment gains and a $125m one-time gain on buying ECM Insurance Group (July
   2026); $335m of buybacks in 2026.'
 market:
-  price: 38.47  # USD per share
-  price_date: "2026-12-22"
+  price: 38.44  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 245
 history:

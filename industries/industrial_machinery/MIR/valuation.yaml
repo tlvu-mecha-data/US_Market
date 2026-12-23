@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Radiation detection 
   (radiation therapy and imaging), labs and defence [Reference]. Listed through a SPAC in 2021; losses until 2025; raised ~$425M of
   new shares and ~$510M of debt in 2025 for a deal. Debt 1,202 vs cash 416 at Q3 2026.
 market:
-  price: 19.94  # USD per share
-  price_date: "2026-12-22"
+  price: 20.35  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 275
 balance_sheet:

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; ONEOK
 notes: "Q3 2026: net income $1.38B ($1.35B to ONEOK), EPS $2.13, adjusted EBITDA $2.24B (+6%). FY2026 guide (midpoints): net income $4.18B ($3.985B to ONEOK), EPS $6.30, adjusted EBITDA $8.55B, capex ~$3.5B. Dividend $1.07/quarter ($4.28 a year). $9B minority equity investment (ONEOK Holdings transaction): noncontrolling interests $9.144B at 30 Sep 2026; ~$5.5B of debt retired Sep 2026; ratings raised to BBB+ (S&P, Fitch). Shares 415M (2019) -> 630M after Magellan (2023), EnLink and Medallion (2024-25) deals."
 
 market:
-  price: 92.38  # USD per share
-  price_date: "2026-12-22"
+  price: 93.24  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 631
 

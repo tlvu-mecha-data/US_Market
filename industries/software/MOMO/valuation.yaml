@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2025 (RMB), quarters Q4 2025-Q3 2026 
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue RMB12.7B (2022) -> RMB10.4B (2025) -> RMB9.86B TTM; Q3 2026 -9% (China -21%, overseas +39%); Q4 guide -13% to -17%. GAAP operating profit RMB1.08B TTM. Cash, deposits and short-term investments RMB8.98B ($1.26B) vs debt RMB0.41B. Cash counted at 70% because most of it sits in China and paying it out costs withholding tax; RMB1.56B long-term investments counted at zero. Buybacks $75M and dividends $42M in 9M 2026."
 
 market:
-  price: 4.11  # USD per share
-  price_date: "2026-12-22"
+  price: 4.14  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 143.6  # 287.3M ordinary / 2
 

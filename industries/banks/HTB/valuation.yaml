@@ -17,9 +17,9 @@ notes: 'TTM EPS $3.97 (10.0x), book $36.05/share (1.10x; Webull shows $0 preferr
   $52.18); no company news explains it. Risk screen: Webull news since Jan 2026 shows only earnings beats, analyst notes and buybacks; filings list shows only routine 10-Q/10-K; no going-concern, delisting,
   auditor or regulator item seen; filing text and credit quality not read.'
 market:
-  price: 39.68
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 39.68  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 15.82
 history:
 - year: 2016

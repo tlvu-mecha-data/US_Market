@@ -14,9 +14,9 @@ source: "Webull FY2022-FY2025 income, quarters Q4 2025-Q3 2026 and Q3 2026 balan
 notes: "Deep dive 2026-12-23 (Duet, mid/small tech lane, gap-queue micro-cap). Revenue $41.5M, 44.2M, 39.9M, 50.6M (2022-2025); TTM ~$51.8M. GAAP operating profit $1.8M, 2.4M, 1.4M, 2.9M; TTM ~$2.8M ($0.3M, $0.7M, $1.1M, $0.7M). Cash $11.4M, debt $2.4M. Record backlog $35M at Sep 30 2026 (+45% since Dec 2025), mainly defense orders; ~$24M due in 2027; company expects 2026 revenue and profit above 2025. Caution checks run today: an at-the-market share sale program of up to $4M (A.G.P., Sep 15 2025); shares out rose from ~6.3M (2025 average) to 7.07M (Sep 2026), about 12% in a year [Fact; Webull]. Searches for going-concern, reverse-split and delisting news found none [Search, 2026-12-23]. Not checked: auditor and related-party notes (SEC site blocked)."
 
 market:
-  price: 3.91             # Webull 2026-12-23
+  price: 3.85  # USD per share
   price_date: "2026-12-23"
-  price_source: "Webull"
+  price_source: "Webull close"
   diluted_shares_m: 7.21   # diluted average Q3 2026
 
 balance_sheet:

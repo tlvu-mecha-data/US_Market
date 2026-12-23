@@ -13,8 +13,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   and runs engine repair, parts and consulting; founder family controls it [Reference]. Profit to common rose from ~$0 (2021)
   to $108M (2025); TTM EPS $3.37 [Fact]. Debt $2.52B vs common equity ~$730M (after $98M of preferred) [Fact].
 market:
-  price: 38.03  # USD per share
-  price_date: "2026-12-22"
+  price: 39.04  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 22.8
 balance_sheet:

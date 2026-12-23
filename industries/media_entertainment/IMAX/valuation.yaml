@@ -14,8 +14,8 @@ source: "Webull annual statements 2021-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, mid/small consumer). Licenses its large-format cinema systems and remasters films, mostly through revenue sharing with cinemas. Revenue $255M (2021), $301M, $375M, $352M, $410M (2025); operating profit $11M, -$5M, $50M, $44M, $84M [Fact, Webull]. 2026 quarters: operating profit $10.0M, $20.8M, $74.9M (Q3, record box office); Q3 net income $113.8M includes a $43M tax benefit [Fact, Webull]. Debt $279M, cash $151M, minority interest $90M at Dec 2025 [Fact, Webull]."
 
 market:
-  price: 49.30  # USD per share
-  price_date: "2026-12-22"
+  price: 49.87  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 58.0   # Q3 2026 diluted average
 

@@ -16,8 +16,8 @@ source: "Webull annual statements FY2021-FY2025, Q3 2026 balance sheet"
 notes: "Deep dive 2026-12-22 (Duet, foreign real estate). Revenue $3.25B (2021), 3.75B, 4.33B, 5.22B, 5.50B (2025). Operating profit $214M (2021) to $338M (2025). Cash from operations $167M (2021), 106M, 280M, 286M, 446M (2025); capex $58-128M. Debt $1.55B, cash $161M. Managers of the subsidiaries own minority stakes ($542M on the balance sheet, ~$46M of 2025 profit), counted here like debt. Dividend $1.10 in 2025."
 
 market:
-  price: 152.54  # USD per share
-  price_date: "2026-12-22"
+  price: 153.39  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 45.8
 

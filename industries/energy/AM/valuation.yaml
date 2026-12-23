@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Gathering, compressi
   almost all for Antero Resources (AR, in our Too hard list) under long fixed-fee contracts [Reference]. A corporation (Form 1099,
   no K-1) [Reference]. Dividend $0.90 a year (~4.3%). Q3 2026 debt 3,154, no cash.
 market:
-  price: 21.17  # USD per share
-  price_date: "2026-12-22"
+  price: 21.48  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 474
 balance_sheet:

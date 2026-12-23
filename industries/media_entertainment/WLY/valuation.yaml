@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2026 (April year-end), quarters Q3 FY
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Sold University Services and other units in FY2024-25 (revenue $2.08B -> $1.68B), with $355M write-downs in FY2024. One-off restructuring charges most years (~$25-50M). AI content-licensing deals add income [Reference]."
 
 market:
-  price: 46.15  # USD per share
-  price_date: "2026-12-22"
+  price: 45.67  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 51.2   # Class A + Class B, diluted average Q2 FY2027
 

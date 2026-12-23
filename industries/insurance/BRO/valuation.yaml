@@ -12,8 +12,8 @@ source: SEC EDGAR companyfacts 10-K FY2015-FY2025; Webull close 2026-12-17 and b
 notes: 2026 revenue ~ $7.2bn with Accession (closed Aug 2025) [Inference]; ~34% EBITDAC margin less depreciation = ~$2,430m pre-tax pre-amortisation x 0.75 = $1,820m, less $400m/yr acquisitions = ~$1,420m.
   Organic growth only 1.2% in Q3 2026 [Reference] -> growth 5%.
 market:
-  price: 72.50  # USD per share
-  price_date: "2026-12-22"
+  price: 73.06  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 333
 type: operating

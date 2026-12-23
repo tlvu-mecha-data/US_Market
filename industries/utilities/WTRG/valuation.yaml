@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated water and 
   utility in Pennsylvania (bought 2020) [Reference]. Agreed in 2025 to an all-stock merger with American Water Works (AWK)
   [Reference; TODO confirm terms and timing from the 8-K]. Q3 2026 debt 8,700, cash 9.
 market:
-  price: 46.49  # USD per share
-  price_date: "2026-12-22"
+  price: 46.23  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 286.4
 balance_sheet:

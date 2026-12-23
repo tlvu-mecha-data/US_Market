@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Q3 2026 gross margin collapsed to ~5% (gross profit $47M vs $118M in Q2) and net income was $5M [Fact: Webull]; cause not checked (possibly chip/memory costs or a customer issue) [Inference]. 2023 net income included a ~$330M tax benefit (release of valuation allowance). Net cash ~$134M; minority interest $84M (China joint ventures)."
 
 market:
-  price: 84.26  # USD per share
-  price_date: "2026-12-22"
+  price: 84.12  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 25.0   # 24.7M total shares; Q3 diluted 26.0M (before Q3 buybacks)
 

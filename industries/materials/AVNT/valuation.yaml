@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Color and additive c
   Dyneema ultra-strong fiber (bought from DSM in 2022 for ~1.5B) [Reference]. Formerly PolyOne; sold distribution in 2022 (~620 gain).
   Debt 1,827 vs cash 446. 2025 had ~118 of one-off charges.
 market:
-  price: 41.21  # USD per share
-  price_date: "2026-12-22"
+  price: 40.93  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 92.4
 balance_sheet:

@@ -15,8 +15,8 @@ notes: 'TTM EPS $2.23 (9.5x), book $23.16/share (0.92x; no preferred stock), div
   $87-95m in earlier quarters, as the loan-loss provision rose to $20m (from $5-8m) and expenses jumped to $160m (from $125-130m); a $14m tax benefit kept EPS at $0.52 (Webull quarterly income statements).
   Why expenses jumped is not traced.'
 market:
-  price: 21.24  # USD per share
-  price_date: "2026-12-22"
+  price: 21.30  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 121.7
 history:

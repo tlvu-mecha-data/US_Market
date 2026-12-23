@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane, names only screened in an industry study). Revenue $2.16B (2021), $2.32B, $2.50B, $2.55B, $2.52B (2025), ~$2.53B TTM (flat). Operating profit (stock pay kept as a cost) $274M, $181M, $539M, $486M, $689M, ~$675M TTM (27%). Operating cash flow $784M-$952M a year, capex only ~$22M but ~$177M a year of data-centre finance lease payments. Debt $3.58B incl. leases, cash $1.14B, equity -$2.19B. Diluted shares 396M (2021) -> 225M (Q3 2026) after $1.2-1.7B a year of buybacks."
 
 market:
-  price: 35.45  # USD per share
-  price_date: "2026-12-22"
+  price: 35.80  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 225.1   # diluted average Q3 2026
 

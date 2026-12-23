@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025 (income, cash flow), Q3 2026 balance
 notes: "Q3 2026: revenue $4.89B, rental revenue $4.32B (+17.8%), adjusted EBITDA $2.33B (47.6%), GAAP EPS $14.77, adjusted EPS $15.55 (vs $11.70). 2026 outlook raised: revenue $18.0-18.2B, adjusted EBITDA $8.3-8.4B, net rental capex $3.75-4.05B (gross $5.2-5.5B), operating cash $6.25-6.85B, FCF $2.15-2.45B, buybacks $1.5B. Net leverage 1.8x. YTD $53M gain on partial sale of scaffolding unit; $527M spent on small acquisitions."
 
 market:
-  price: 1104.27  # USD per share
-  price_date: "2026-12-22"
+  price: 1131.42  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 62.5
 

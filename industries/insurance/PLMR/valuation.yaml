@@ -11,8 +11,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts 10-K FY2015-FY2025; Webull close 2026-12-17 and book value per share (Q3 2026)
 notes: 'TTM EPS $7.99; ROE 13-27% 2021-25 (3% in 2020). Earthquake and Hawaii hurricane writer: one large quake can wipe a year''s profit; 40% margin. Normal 20% x BVPS = $7.5.'
 market:
-  price: 171.55  # USD per share
-  price_date: "2026-12-22"
+  price: 173.29  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 27.0
 type: financial

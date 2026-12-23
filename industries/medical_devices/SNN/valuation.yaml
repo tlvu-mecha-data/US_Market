@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025 income (USD), FY2025 balance sheet, cash flow 2
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Owner earnings ~$0.95bn = free cash flow $0.85bn (2025) plus after-tax interest ~$0.1bn; cross-check: trading profit ~$1.2bn after 18% tax ~ $1.0bn [Inference]."
 
 market:
-  price: 31.99  # USD per share
-  price_date: "2026-12-22"
+  price: 32.10  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 436.5
 

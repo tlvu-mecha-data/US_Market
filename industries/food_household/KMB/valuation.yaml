@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; KMB Q3 20
 notes: "Deep dive 2026-12-22 (Duet). Standalone KMB: sales fell 18.5B (2018) to 16.4B (2025) after selling businesses; profit flat ~1.5-2.2B. IFP (international tissue) moved into Arbex joint venture with Suzano on Jul 1, 2026 (~$1.4B pre-tax gain) [Reference]. Q3 2026: sales $4.1B (-0.4%), organic -1.3% (China), adjusted EPS $1.70 [Reference]. Kenvue (Tylenol, Neutrogena, Listerine, Band-Aid) bought Nov 2, 2026 for $3.50 cash + 0.14625 KMB share per Kenvue share [Reference]; ~1.92B Kenvue shares implies ~281M new KMB shares and ~$6.7B cash [Inference]. Synergies target $2.1B a year ($1.9B cost in 3 years, $0.5B revenue less $0.3B reinvestment) [Reference]; integration program ~$3.1B [Reference]. Recast 2025 sales ~$31.6B combined [Reference]. Debt after close not yet reported: estimated KMB 6.5B + Kenvue ~8.6B + ~6.8B new for the cash part = ~21.9B [Inference; TODO check Q4 10-K]."
 
 market:
-  price: 101.20  # USD per share
-  price_date: "2026-12-22"
+  price: 101.52  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 614     # 332.6m + ~281m issued to Kenvue holders [Inference]
 

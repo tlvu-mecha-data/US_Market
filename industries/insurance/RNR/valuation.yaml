@@ -15,8 +15,8 @@ notes: 'TTM EPS $34.78 (P/E 9.2). ROE on start-of-year book 2017-25: -5.2%, 4.5%
   (Webull''s $277.97 included them) on 40.8m shares (down from 44.0m after ~$1.0bn of buybacks in 2026); Q3 2026 loss of $4.02 a share mainly from $880m of bond mark-downs and 2026 large-loss events; 9-month
   EPS $18.39.'
 market:
-  price: 325.38  # USD per share
-  price_date: "2026-12-22"
+  price: 327.96  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 40.8
 history:

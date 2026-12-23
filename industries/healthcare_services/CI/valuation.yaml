@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2025, quarterly Q4 2025-Q3 2026; chec
 notes: "Deep dive 2026-12-18 (Duet thread). 2026 adjusted EPS guide raised to at least $30.60 (Q3, Nov 5, 2026). 2027: at least 10% adjusted EPS growth on a ~$30 base that removes the ACA exchange business (exit at end of 2026). Express Scripts moves insured clients to the rebate-free Signature model in 2027, all clients from 2028."
 
 market:
-  price: 261.59  # USD per share
-  price_date: "2026-12-22"
+  price: 262.76  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 262.8  # Q3 2026 diluted average
 

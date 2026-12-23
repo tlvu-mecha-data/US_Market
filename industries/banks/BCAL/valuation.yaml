@@ -17,9 +17,9 @@ notes: 'TTM EPS $1.80 (11.0x; four quarters to Sept 2026: $0.50, $0.42, $0.44, $
   buybacks since 2023 total 1.04m shares for $19.7m, with 1.6m more shares authorized in November 2026. Risk screen: Webull news since Jan 2026 shows only analyst notes and the buyback; filings list shows
   only routine 10-Q/10-K; no going-concern, delisting, auditor or regulator item seen; filing text and credit quality not read; Webull files its statements in a non-bank layout.'
 market:
-  price: 19.71
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 19.80  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 31.95
 history:
 - year: 2021

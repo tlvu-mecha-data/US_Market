@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2026 (Jan year-end), quarters Q4 FY20
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Shares cut from 58.7m (FY2021) to 42.7m with buybacks. FY2024 profit lifted by a $216M gain on selling a business. Acquired-intangible amortization (~$90M/yr) added back."
 
 market:
-  price: 150.65  # USD per share
-  price_date: "2026-12-22"
+  price: 147.92  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 42.7   # diluted average Q3 FY2027
 

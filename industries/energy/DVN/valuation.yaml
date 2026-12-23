@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025 (Devon alone), Q3 2026 balance sheet
 notes: "Coterra merger closed mid-2026; Q3 2026 first full combined quarter. Q3: adjusted EPS $1.42, adjusted FCF $2.01B, production 1,668 MBoe/d; returned $1.53B (buybacks $617M); $8B buyback program ($7.4B left). Synergy target >= $1B/yr by end 2027. Pending $4.2B Eagle Ford sale (~$3.5B net for buybacks and debt). Gross debt target $9B early 2027. Shares 1,141M (633M for Devon alone in 2025)."
 
 market:
-  price: 42.74  # USD per share
-  price_date: "2026-12-22"
+  price: 42.86  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 1141
 

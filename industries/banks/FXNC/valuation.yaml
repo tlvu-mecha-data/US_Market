@@ -11,9 +11,9 @@ updated: '2026-12-23'
 source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
 notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: tangible book per share Sep 30, 2026 (book $21.59). Sustainable ROE 12.0% [Inference]: ROE 5-15% 2020-25; record Q3 2026 (ROE 14%).'
 market:
-  price: 25.84
-  price_date: '2026-12-23'
-  price_source: Webull (Dec 23 snapshot)
+  price: 25.76  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 9.057
 history:
 - year: 2020

@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Contract maker of electronic assemblies and aerostructures for defense programs and Boeing/Airbus jets [Reference]. 2025 loss of $34M came from a $110M one-off charge (cause not checked) [Fact]."
 market:
-  price: 152.43  # USD per share
-  price_date: "2026-12-22"
+  price: 150.84  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 15.1
 balance_sheet:

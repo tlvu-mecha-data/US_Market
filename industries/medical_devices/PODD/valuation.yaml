@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small health care and staples lane). S&P 500 member that the S&P 500 lane did not list. Owner earnings = after-tax operating income + D&A - maintenance capex (growth capex for new plants excluded, ~half of capex). Stock pay already a cost in operating income."
 
 market:
-  price: 138.73  # USD per share
-  price_date: "2026-12-22"
+  price: 141.85  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 69.5   # Q3 2026 diluted average
 

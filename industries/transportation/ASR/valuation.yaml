@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Runs C
   concessions to about 2048, plus San Juan (Puerto Rico) and six Colombian airports [Reference]. Debt rose to MXN 77.8B after a
   MXN 24B dividend and new borrowing in 2025 [Fact]. Profit flat since 2023 [Fact].
 market:
-  price: 249.99  # USD per share
-  price_date: "2026-12-22"
+  price: 251.37  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 30.0
 balance_sheet:

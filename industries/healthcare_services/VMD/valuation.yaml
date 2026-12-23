@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual 2021-2025, quarters Q1-Q3 2026, 30 Sep 2026 balance sheet, cash flow 2024-2025; snapshot (pre_close = close 2026-12-22). TODO: need 10-K for Medicare rate exposure and stock pay. Risk screen not done (SEC site blocked)."
 notes: "Home ventilator rental and sleep apnea supplies (Lafayette, Louisiana). Owner earnings about 15m = operating income about 21m over four quarters after 27% tax; rental capex taken as about D&A, the rest is growth [Inference]."
 market:
-  price: 9.36
-  price_date: "2026-12-22"
+  price: 9.24  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 41.2
 balance_sheet:

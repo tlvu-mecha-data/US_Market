@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; checked ag
 notes: "Deep dive 2026-12-18 (Duet thread). 52/53-week fiscal year ending late Dec/early Jan; FY2026 has 53 weeks (extra week ~$190m sales, ~$20m EBIT, $0.16 EPS per the Q3 2026 release). Operating lease liabilities ($1,860m at FY2025 end) are NOT counted as debt because rent is already inside operating income. Webull FY2017 net income includes $18.7m of extra items."
 
 market:
-  price: 48.67  # USD per share
-  price_date: "2026-12-22"
+  price: 48.84  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 93.7   # Q3 2026 weighted-average diluted (Webull); 92.7m outstanding 27 Sep 2026
 

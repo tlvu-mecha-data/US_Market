@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; FY2025 and
 notes: "Deep dive 2026-12-21 (Duet thread). Q3 2026 (30 Sep 2026): long-term debt 9,427 + current 8, cash 96, equity 7,884, 250.2m shares outstanding, 251.9m Q3 diluted average. 2026 guide (raised twice): revenue ~$10.09B, adjusted EBITDA ~$3.345B, operating cash flow $2.637-2.687B, capex ~$1.25B, adjusted free cash flow $1.40-1.45B. 9M 2026 buybacks $944M. FY2016 includes Progressive Waste merger (June 2016)."
 
 market:
-  price: 171.74  # USD per share
-  price_date: "2026-12-22"
+  price: 172.65  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 251.9  # Q3 2026 weighted-average diluted (Webull)
 

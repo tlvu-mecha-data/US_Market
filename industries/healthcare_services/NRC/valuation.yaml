@@ -13,8 +13,8 @@ source: "Webull annual 2021-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balan
 notes: "Deep dive 2026-12-23 (Duet lane). Patient-experience surveys and analytics sold to US hospitals by subscription. Owner earnings about $15m = operating income normalised at about $21m (the 2025 level; the last four quarters were $16m with a Q2 2026 loss we treat as unusual, TODO above) after 25% tax, less capex about $3m above depreciation [Inference]."
 
 market:
-  price: 26.62  # USD per share
-  price_date: "2026-12-22"
+  price: 26.29  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 21.9
 

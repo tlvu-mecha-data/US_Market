@@ -21,9 +21,9 @@ notes: "Not an insurer: Yuanbao is a Beijing online insurance distributor (broke
   \ neutral initiation ($21.80 target, Feb 2026); no going-concern, delisting, reverse-split or auditor items found; the Q3 6-K exhibits and the 20-F were not read, so the company structure (VIE), PCAOB\
   \ and China insurance-regulation risks were not checked; price fell 40% from the 52-week high of $19.98."
 market:
-  price: 12.0
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 12.01  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 46.08
 history:
 - year: 2023

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2023-FY2026 (years end Mar 31), quarters Q3 
 notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane, names only screened in an industry study). Revenue $14.43B (FY2023), $13.67B, $12.87B, $12.64B (FY2026), ~$12.36B TTM (shrinking ~4-5% a year). Operating profit $264M, $411M, $320M, $171M after $1.2-1.5B a year of D&A and restructuring; ~$257M TTM. Net income swings with pension and other non-operating items. Cash from operations $1.36B, $1.40B, $1.25B (FY2024-FY2026), capex $0.61B, $0.71B, $0.54B, so free cash flow ~$0.7B a year. Debt $3.06B, cash $1.60B, minority $0.26B. Diluted shares 229M (FY2023) -> 162M (Q2 FY2027) after buybacks."
 
 market:
-  price: 14.89  # USD per share
-  price_date: "2026-12-22"
+  price: 14.11  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 162.0   # diluted average Q2 FY2027
 

@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). No debt, ~$0.55B cash and investments. Stock pay is a real cost and already in operating income."
 
 market:
-  price: 325.79  # USD per share
-  price_date: "2026-12-22"
+  price: 326.33  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 39.6   # Q3 2026 diluted average
 

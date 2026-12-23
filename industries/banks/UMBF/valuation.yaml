@@ -14,8 +14,8 @@ notes: 'TTM EPS $13.20 (8.7x), common book $99.52/share (1.15x) after $294m pref
   bonds sit ~$0.8bn (~$10.60 a share) below cost, not in book). ROE on start-of-year book 8.2-14.9% 2016-25, rising (12.1-14.9% 2022-25). Bought Heartland Financial in 2025 with new shares (book per share
   jumped to $101). Normal ROE 12.5%.'
 market:
-  price: 114.83  # USD per share
-  price_date: "2026-12-22"
+  price: 115.24  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 76
 history:

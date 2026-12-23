@@ -18,9 +18,9 @@ notes: 'Raleigh, North Carolina bank holding company (First Carolina Bank) with 
   analyst initiations ($14-15 targets), a Hovde upgrade (Nov 2026) and the CFO and chief risk officer retiring Jan 1, 2027; filings list shows only two 10-Qs (Aug and Nov 2026); no going-concern, delisting
   or reverse-split item seen; BankMobile''s past ties to Customers Bancorp, the merger terms, filing text and auditor not checked.'
 market:
-  price: 12.18
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 12.20  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 31.07
 history:
 - year: 2023

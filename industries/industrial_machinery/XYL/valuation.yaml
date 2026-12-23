@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Xylem Q3 202
 notes: "Q3 2026: revenue $2.2B (-3%, organic flat), orders $2.3B (+10% organic), adjusted EBITDA margin 23.9%, GAAP EPS $1.25, adjusted $1.44 (+5%). 2026 guide cut: revenue ~$8.95B (organic flat), adjusted EPS $5.40-5.45 (from $5.55-5.70), FCF margin ~10.2%. Plans to sell Applied Water International and Specialty Flow Control; three segments from Jan 2027. Buybacks $1.58B in nine months. Evoqua bought in 2023 for shares (~60M new shares)."
 
 market:
-  price: 96.74  # USD per share
-  price_date: "2026-12-22"
+  price: 97.35  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 233
 

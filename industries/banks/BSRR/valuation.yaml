@@ -16,9 +16,9 @@ notes: 'TTM EPS $3.87 (9.0x), 2025 EPS $3.11; the last four quarters earned $0.7
   assets $3.68bn, loans $2.41bn, deposits $2.98bn, total debt $199m (incl. $113m short-term borrowings), unrealized losses and other equity -$42m. Risk screen: Webull news showed dividend raises and a new
   1m-share buyback for Nov 2026-Oct 2027; no going-concern, delisting, reverse split, auditor change, merger or regulator action seen; related-party deals and lawsuits in the 10-K were not checked.'
 market:
-  price: 34.995
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 34.90  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 12.97
 history:
 - year: 2016

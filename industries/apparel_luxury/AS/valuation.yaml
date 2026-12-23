@@ -14,8 +14,8 @@ source: "Webull annual statements FY2022-FY2025, quarterly to Q3 2026 (30 Sep 20
 notes: "Deep dive 2026-12-22 (Duet). Revenue $3.57B (2022) -> $6.57B (2025), TTM $7.85B. Op. income $51M (2022) -> $700M (2025), TTM $979M. Net income -$253M (2022), -$209M (2023, heavy pre-IPO interest), $73M (2024), $427M (2025), TTM $643M. Feb 2024 IPO used to cut debt (net debt repaid $2.8B in 2024). Now debt is only leases ($1.11B) vs cash $668M (30 Sep 2026). Diluted shares ~589M."
 
 market:
-  price: 30.36  # USD per share
-  price_date: "2026-12-22"
+  price: 30.93  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 589
 

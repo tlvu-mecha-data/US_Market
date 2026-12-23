@@ -12,9 +12,9 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0853). Sells and makes power and microwave tubes, ultracapacitor modules for wind turbines and other green-energy uses, and replacement CT scanner tubes [Reference]. Caution checks: BDO audits it with a clean internal-control opinion (May 2026); no related-party deals; controlled by Edward Richardson (~61% of votes through Class B shares); little dilution; no going-concern item found; reverse-split and delisting notices not searched [Reference: company 10-K and proxy]. No debt; inventory $103M."
 market:
-  price: 15.84
-  price_date: '2026-12-19'
-  price_source: Webull close
+  price: 16.07  # USD per share
+  price_date: "2026-12-23"
+  price_source: "Webull close"
   diluted_shares_m: 14.88
 balance_sheet:
   short_term_debt: 0

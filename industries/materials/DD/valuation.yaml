@@ -12,8 +12,8 @@ source: "Webull annual statements FY2022-FY2025 (restated after spin-offs and 1-
 notes: "Q3 2026 sales $1,868M (+4%, organic +5%), GAAP EPS cont. $1.24, adjusted $2.09, operating EBITDA $469M (25.1%), transaction-adjusted FCF $341M; YTD FCF ~$0.8B. 2026 guide raised: sales ~$7.19B, operating EBITDA ~$1.785B, adjusted EPS $7.47-7.52, organic ~4.5%. Aramids (Kevlar, Nomex) sold Apr 1 2026: ~$1.2B cash + $300M note + $325M Arclin stake. 1-for-3 reverse split June 24 2026 (history restated). Buybacks: $250M ASR + $100M in Q3, $250M planned Q4. PFAS liabilities not quantified in the release; cost sharing with Corteva and Chemours. Net debt ~$1.44B."
 
 market:
-  price: 150.38  # USD per share
-  price_date: "2026-12-22"
+  price: 151.11  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 134
 

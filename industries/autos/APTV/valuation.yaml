@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 (include EDS), quarterly Q4 2025
 notes: "Deep dive 2026-12-22 (Duet). Quarterly revenue fell from $5.09B (Q1 2026) to $3.27B (Q2) with discontinued items in Q2, so the EDS (wire harness) spin-off took effect in Q2 2026 [Inference]. Continuing Aptiv Q3 2026: revenue $3.199B (+2%), adj. EBITDA $567M (17.7%), adj. EPS $1.42, FCF $194M (9M: $44M). FY2026 guide: revenue $12.65-12.75B, adj. EBITDA $2.31-2.37B, adj. EPS $5.60-5.80, FCF $625-675M. Debt $5.36B, cash $0.67B, LT investments $1.34B (30 Sep 2026). 203.7M shares (279M in 2023: big buybacks 2024-25)."
 
 market:
-  price: 36.81  # USD per share
-  price_date: "2026-12-22"
+  price: 37.31  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 206
 

@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 (fiscal years end ~31 Jan of the
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). No debt; cash and investments ~$399M (incl. $295M long-term). Q2 FY2026 had a $29.4M unusual gain (excluded). Goodwill and trade name $675M from the 2013 buyout keep ROE low."
 
 market:
-  price: 95.99  # USD per share
-  price_date: "2026-12-22"
+  price: 99.76  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 59.3   # Q3 FY2026 diluted average
 

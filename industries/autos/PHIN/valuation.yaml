@@ -15,8 +15,8 @@ source: "Webull annual statements 2021-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. 2021-22 figures are carve-out financials from BorgWarner. Debt $1.09B; cash $436M. Tax rate jumps around (58% in 2024, 4% in Q3 2026). Unusual charges each year (spin costs, restructuring: $92M 2023, $59M 2024, $69M 2025). Shares 47.0M at spin -> 36.0M."
 
 market:
-  price: 69.83  # USD per share
-  price_date: "2026-12-22"
+  price: 70.87  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
   diluted_shares_m: 37.0   # Q3 2026 diluted 37.1M; 36.0M total shares
 
