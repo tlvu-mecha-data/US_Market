@@ -2172,7 +2172,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2160 | SCLX | Scilex Holding Co | pharma_biotech | 5 | 38 | no | 178K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2161 | YJ | Yunji Inc. | retail | 5 | 38 | no | 35K |  |  | losing money; thin trading ~$35K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2162 | WOK | WORK Medical Technology Group LTD | medical_devices | 5 | 2,776 | no | 65K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-2163 | MITQ | MOVING iMAGE TECHNOLOGIES INC. | industrial_machinery | 5 | 18 | no | 8K |  |  | losing money; thin trading ~$8K/day | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2163 | MITQ | MOVING iMAGE TECHNOLOGIES INC. | industrial_machinery | 5 | 18 | no | 8K |  |  | losing money; thin trading ~$8K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-2164 | APUS | Apimeds Pharmaceuticals US, Inc. | pharma_biotech | 5 | 3 | no | 11,500K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2165 | PULM | Pulmatrix, Inc. | pharma_biotech | 5 | 0 | no | 111K | yes |  |  | Duet tech large | done: Too hard |
 | G-2166 | VESI | Vesicor Therapeutics Holdings, Inc. | pharma_biotech | 5 |  | yes | 3,119K | yes | fail | buybacks -5%/yr; insiders 23% | Duet | done (HC small lane, Too hard) |
