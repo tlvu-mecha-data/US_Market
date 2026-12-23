@@ -1096,7 +1096,7 @@ G-1094,TPVG,TriplePoint Venture Growth BDC Corp.,asset_managers_brokers,"Fund, S
 G-1095,PLYX,"Polaryx Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,132,under $300M,,no,157270,yes,,,False,Duet tech large,done: Too hard
 G-1096,SUPA,"Superplanet, Inc.",it_services,IT services and systems,Nasdaq,132,under $300M,192,no,222024,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1097,MSLE,Satellos Bioscience Inc.,pharma_biotech,Pharma and biotech,Nasdaq,131,under $300M,0,no,704287,yes,,,True,Duet tech large,done: Too hard
-G-1098,EP,EMPIRE PETROLEUM CORP,energy,Oil and gas producers,NYSE,131,under $300M,31,no,108352,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1098,EP,EMPIRE PETROLEUM CORP,energy,Oil and gas producers,NYSE,131,under $300M,31,no,108352,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1099,LTBR,LIGHTBRIDGE Corp,materials,Chemicals,Nasdaq,131,under $300M,0,no,2429070,yes,,,False,Duet tech large,done: Too hard
 G-1100,GLDG,GoldMining Inc.,materials,Metals mining,NYSE,129,under $300M,,no,369684,yes,,,True,Duet tech large,done: Too hard
 G-1101,KLC,"KinderCare Learning Companies, Inc.",business_services,Personal and social services,NYSE,129,under $300M,"2,724",no,913027,,,losing money,False,Duet,claimed (HC small lane)

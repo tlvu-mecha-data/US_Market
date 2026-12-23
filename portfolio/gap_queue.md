@@ -1107,7 +1107,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1095 | PLYX | Polaryx Therapeutics, Inc. | pharma_biotech | 132 |  | no | 157K | yes |  |  | Duet tech large | done: Too hard |
 | G-1096 | SUPA | Superplanet, Inc. | it_services | 132 | 192 | no | 222K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1097 | MSLE | Satellos Bioscience Inc. | pharma_biotech | 131 | 0 | no | 704K | yes |  |  | Duet tech large | done: Too hard |
-| G-1098 | EP | EMPIRE PETROLEUM CORP | energy | 131 | 31 | no | 108K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1098 | EP | EMPIRE PETROLEUM CORP | energy | 131 | 31 | no | 108K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1099 | LTBR | LIGHTBRIDGE Corp | materials | 131 | 0 | no | 2,429K | yes |  |  | Duet tech large | done: Too hard |
 | G-1100 | GLDG | GoldMining Inc. | materials | 129 |  | no | 370K | yes |  |  | Duet tech large | done: Too hard |
 | G-1101 | KLC | KinderCare Learning Companies, Inc. | business_services | 129 | 2,724 | no | 913K |  |  | losing money | Duet | done (HC small lane, Too hard) |
