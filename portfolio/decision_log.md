@@ -2000,3 +2000,6 @@ Losing money; price $2.55, down from $11.69 in a year. Source: Webull snapshot a
 
 ## 2026-12-23 — ARBK (Argo Blockchain): Too hard (Duet, gap queue financial micro-caps)
 Bitcoin miner after a debt restructuring; share count up about 900% a year; balance sheet data stale; trading ~$31K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — PRHI (Presurance Holdings): Too hard (Duet, gap queue financial micro-caps)
+Small insurer losing money (last 12 months about -$8.45 a share); price $4.16 vs book $6.45. Source: Webull snapshot and statements, Dec 23.
