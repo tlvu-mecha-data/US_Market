@@ -1116,7 +1116,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1104 | JRVR | James River Group Holdings, Inc. | insurance | 129 | 634 | no | 823K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-1105 | BRLT | Brilliant Earth Group, Inc. | industrial_machinery | 129 | 452 | no | 86K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1106 | ZNTL | Zentalis Pharmaceuticals, Inc. | pharma_biotech | 128 | 23 | no | 1,723K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1107 | TII | Titan Mining Corp | materials | 128 | 93 | no | 758K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1107 | TII | Titan Mining Corp | materials | 128 | 93 | no | 758K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1108 | UNCY | Unicycive Therapeutics, Inc. | pharma_biotech | 128 | 21 | no | 3,378K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1109 | MINE | MAYFAIR GOLD CORP. | materials | 127 |  | no | 149K | yes |  |  | Duet tech large | done: Too hard |
 | G-1110 | TLSI | TriSalus Life Sciences, Inc. | medical_devices | 126 | 46 | no | 770K |  |  | losing money | Duet | done (HC small lane, Too hard) |

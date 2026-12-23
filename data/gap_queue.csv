@@ -1105,7 +1105,7 @@ G-1103,USDE,StableCoinX Inc.,banks,Specialty and consumer finance,Nasdaq,129,und
 G-1104,JRVR,"James River Group Holdings, Inc.",insurance,Property and casualty insurance,Nasdaq,129,under $300M,634,no,822977,,,losing money,False,Duet,open
 G-1105,BRLT,"Brilliant Earth Group, Inc.",industrial_machinery,Other manufacturing,Nasdaq,129,under $300M,452,no,85535,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1106,ZNTL,"Zentalis Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,128,under $300M,23,no,1723254,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-1107,TII,Titan Mining Corp,materials,Metals mining,NYSE,128,under $300M,93,no,758245,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1107,TII,Titan Mining Corp,materials,Metals mining,NYSE,128,under $300M,93,no,758245,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1108,UNCY,"Unicycive Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,128,under $300M,21,no,3378428,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1109,MINE,MAYFAIR GOLD CORP.,materials,Metals mining,NYSE,127,under $300M,,no,148551,yes,,,True,Duet tech large,done: Too hard
 G-1110,TLSI,"TriSalus Life Sciences, Inc.",medical_devices,Medical devices and supplies,Nasdaq,126,under $300M,46,no,769640,,,losing money,False,Duet,"done (HC small lane, Too hard)"
