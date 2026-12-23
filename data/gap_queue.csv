@@ -1158,7 +1158,7 @@ G-1156,FATE,FATE THERAPEUTICS INC,pharma_biotech,Pharma and biotech,Nasdaq,113,u
 G-1157,AVRX,"Avere Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,112,under $300M,138,no,1926069,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1158,AIBZ,Bitzero Holdings Inc.,banks,Specialty and consumer finance,Nasdaq,112,under $300M,23,no,931881,,,losing money,False,Duet,open
 G-1159,DLNG,Dynagas LNG Partners LP,transportation,Water transport,NYSE,112,under $300M,126,yes,97372,,pass,insiders 15%,True,Duet,claimed (IMS lane)
-G-1160,KLXE,"KLX Energy Services Holdings, Inc.",energy,Oilfield services,Nasdaq,112,under $300M,655,no,655402,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1160,KLXE,"KLX Energy Services Holdings, Inc.",energy,Oilfield services,Nasdaq,112,under $300M,655,no,655402,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1161,MF,MindForge Inc.,internet_platforms,Internet platforms and data processing,Nasdaq,111,under $300M,26,no,371345,,,losing money,True,Duet,done: Too hard (loss-making)
 G-1162,SFBC,"Sound Financial Bancorp, Inc.",banks,Banks,Nasdaq,111,under $300M,41,yes,93883,,pass,insiders 9%,False,Duet,claimed
 G-1163,SLSN,"SOLESENCE, INC.",food_household,Household and personal products,Nasdaq,111,under $300M,61,yes,963590,,fail,dilution 14%/yr; insiders 55%,False,Duet,"done (HC small lane, Too hard)"
