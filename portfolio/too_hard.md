@@ -3222,3 +3222,4 @@ by the screening code; move one here when a person has looked at it.
 | OSG | insurance | 2026-12-23 | unpredictable cash flow | Octave Specialty Group: Specialty insurer losing money (last 12 months about -$1.56 a share); price $4.75 vs book $15.19. (Webull, Duet) | n/a |
 | EFSI | banks | 2026-12-23 | pending deal | Eagle Financial Services: Berryville, Virginia bank (Bank of Clarke) with a proposed merger with John Marshall Bancorp; value depends on the deal terms. Price $40.00 vs book $36.08. (Webull, Duet) | n/a |
 | DGXX | banks | 2026-12-23 | unpredictable cash flow | Digi Power X: Crypto-mining and power company losing money. (Webull, Duet) | n/a |
+| OPHC | banks | 2026-12-23 | unpredictable cash flow | OptimumBank Holdings: Fast-growing Florida bank funded by repeated share sales (share count up about 58% a year); loss in 2020, strong profits only since 2024; only ~13M of 27M shares trade. (Webull, Duet) | n/a |
