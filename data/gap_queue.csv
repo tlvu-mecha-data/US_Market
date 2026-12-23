@@ -1715,7 +1715,7 @@ G-1713,AURE,Aurelion Inc.,banks,Specialty and consumer finance,Nasdaq,25,under $
 G-1714,NSPR,"InspireMD, Inc.",medical_devices,Medical devices and supplies,Nasdaq,25,under $300M,14,no,148982,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1715,CRWS,CROWN CRAFTS INC,apparel_luxury,Apparel and textiles,Nasdaq,25,under $300M,79,yes,102243,,pass,insiders 17%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1716,UPXI,"UPEXI, INC.",banks,Specialty and consumer finance,Nasdaq,25,under $300M,19,no,777607,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
-G-1717,INDO,Indonesia Energy Corp Ltd,energy,Oil and gas producers,NYSE,25,under $300M,3,no,255407,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1717,INDO,Indonesia Energy Corp Ltd,energy,Oil and gas producers,NYSE,25,under $300M,3,no,255407,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1718,SLND,"Southland Holdings, Inc.",building_construction,Heavy and infrastructure construction,NYSE,25,under $300M,624,no,73194,,,losing money,False,Duet tech large,done: Too hard
 G-1719,YI,"111, Inc.",retail,Drug and specialty stores,Nasdaq,25,under $300M,"1,447",no,21544,,,losing money; thin trading ~$22K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1720,SACH,Sachem Capital Corp.,real_estate,REITs and investment vehicles,NYSE,25,under $300M,41,no,111354,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"

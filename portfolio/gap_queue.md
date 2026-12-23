@@ -1726,7 +1726,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1714 | NSPR | InspireMD, Inc. | medical_devices | 25 | 14 | no | 149K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1715 | CRWS | CROWN CRAFTS INC | apparel_luxury | 25 | 79 | yes | 102K |  | pass | insiders 17% | Duet | done (consumer large lane, 2026-12-23) |
 | G-1716 | UPXI | UPEXI, INC. | banks | 25 | 19 | no | 778K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
-| G-1717 | INDO | Indonesia Energy Corp Ltd | energy | 25 | 3 | no | 255K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1717 | INDO | Indonesia Energy Corp Ltd | energy | 25 | 3 | no | 255K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1718 | SLND | Southland Holdings, Inc. | building_construction | 25 | 624 | no | 73K |  |  | losing money | Duet tech large | done: Too hard |
 | G-1719 | YI | 111, Inc. | retail | 25 | 1,447 | no | 22K |  |  | losing money; thin trading ~$22K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1720 | SACH | Sachem Capital Corp. | real_estate | 25 | 41 | no | 111K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
