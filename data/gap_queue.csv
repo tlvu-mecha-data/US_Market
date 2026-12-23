@@ -2030,7 +2030,7 @@ G-2028,WNW,Meiwu Technology Co Ltd,food_household,Household and personal product
 G-2029,LIQT,LIQTECH INTERNATIONAL INC,industrial_machinery,HVAC and other machinery,Nasdaq,8,under $300M,16,no,63493,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-2030,ENSC,"Ensysce Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,8,under $300M,6,no,69811,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2031,DDC,DDC Enterprise Ltd,food_household,Packaged food,NYSE,8,under $300M,50,yes,3612559,,fail,dilution 126%/yr; cash ~5 months of losses; insiders 49%; data gaps: CNY,True,Duet,"done (HC small lane, Too hard)"
-G-2032,MARPS,MARINE PETROLEUM TRUST,energy,Oil and gas royalty trusts,Nasdaq,8,under $300M,1,yes,14219,,pass,insiders 24%; thin trading ~$14K/day,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2032,MARPS,MARINE PETROLEUM TRUST,energy,Oil and gas royalty trusts,Nasdaq,8,under $300M,1,yes,14219,,pass,insiders 24%; thin trading ~$14K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2033,PLSM,Pulsenmore Ltd.,medical_devices,Medical devices and supplies,Nasdaq,8,under $300M,14,no,19405,,,losing money; thin trading ~$19K/day,True,Duet,"done (HC small lane, Too hard)"
 G-2034,EPSM,Epsium Enterprise Ltd,business_services,Industrial and other distribution,Nasdaq,8,under $300M,1,no,929021,,,losing money,True,Duet tech large,done: Too hard
 G-2035,ASTC,ASTROTECH Corp,industrial_machinery,Measurement and test instruments,Nasdaq,8,under $300M,1,no,70184,yes,,,False,Duet tech large,done: Too hard
