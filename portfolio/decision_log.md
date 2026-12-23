@@ -3056,3 +3056,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — PMEC — Too hard (Duet tech large, gap queue micro-cap)
 - PMEC: Too hard (unpredictable cash flow). revenue about $79M on the gap list; gap list screen: losing money; losses (EPS TTM -0.0634); Webull market value about $15M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — NXB — Too hard (Duet tech large, gap queue micro-cap)
+- NXB: Too hard (unpredictable cash flow). revenue about $177M on the gap list; gap list screen: losing money; thin trading ~$33K/day; losses (EPS TTM -0.5165); Webull market value about $13M.
+- Revisit: after two years of operating profit with a stable share count.
