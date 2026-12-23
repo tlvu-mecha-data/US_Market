@@ -2196,7 +2196,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2184 | GWAV | Greenwave Technology Solutions, Inc. | business_services | 5 | 63 | no | 18K |  |  | losing money; thin trading ~$18K/day | Duet tech large | done: Too hard |
 | G-2185 | POWB | POWERBANK Corp | building_construction | 5 | 25 | no | 65K |  |  | losing money | Duet tech large | done: Too hard |
 | G-2186 | EVGN | Evogene Ltd. | materials | 5 | 1 | no | 29K |  |  | losing money; thin trading ~$29K/day | Duet | done (consumer large lane, 2026-12-23) |
-| G-2187 | HIHO | HIGHWAY HOLDINGS LTD | industrial_machinery | 5 | 7 | no | 638K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2187 | HIHO | HIGHWAY HOLDINGS LTD | industrial_machinery | 5 | 7 | no | 638K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-2188 | LUCY | Innovative Eyewear Inc | medical_devices | 4 | 4 | no | 83K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2189 | MOBX | MOBIX LABS, INC | semiconductors | 4 | 8 | no | 18,042K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-2190 | GXAI | GAXOS.AI INC. | software | 4 | 8 | no | 277K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
