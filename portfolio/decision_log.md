@@ -3128,3 +3128,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — FGL — Too hard (Duet tech large, gap queue micro-cap)
 - FGL: Too hard (dilution). revenue about $13,324M on the gap list; gap list screen: dilution 23%/yr; insiders 0%; data gaps: no balance sheet (empty after retry); currency MYR; a reported profit that, next to the collapse in the share price, most likely came from one-off gains [Inference]; price $0.695 vs a 52-week high of $3163, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; share count up about 23% a year and price down about 99.9% from its 52-week high; Webull market value only about $7.9M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — TOPS — Too hard (Duet tech large, gap queue micro-cap)
+- TOPS: Too hard (dilution). revenue about $211M on the gap list; gap list screen: losing money; losses (EPS TTM -6.079); price $2.93 vs a 52-week high of $73.999, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $7.4M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
