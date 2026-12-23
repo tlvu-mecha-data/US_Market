@@ -1065,3 +1065,9 @@ Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net re
 - Not companies to study: ELC, TVE, GPJA, KTN, KTH are listed bonds or trust certificates, not common stock.
 - Handed back for a full study because they do have revenue: CDLR, NACB, CKX.
 - Reasons per company are in portfolio/too_hard.md; filings risk check not done (SEC site blocked).
+
+## 2026-12-23 — Gap queue micro-caps: WYHG, TXMD, CHSN, NIVF all Too hard (Duet)
+- WYHG (Wing Yip Food, China): cured-meat maker in Zhongshan; IPO 2025 at $4. Reports CNY 597M (~$82M) of cash and book value ~$16 a share, yet trades at $2.40 (Dec 23), ~$30M market value, down ~90% from a 52-week high of $26.17. Profit falling (CNY 85M in 2023 to 56M in 2025). Trading only ~$23K a day (below Murphy's $50K flag). Reported cash can't be checked from here; a market price this far below cash is a warning, not a bargain.
+- TXMD (TherapeuticsMD): no longer sells products; royalties ~$3M a year (2025), operating losses every year since 2023; "profit" comes from other income on a note receivable. Accumulated deficit ~$952M.
+- CHSN (Chanson International): price data show repeated reverse splits (52-week high $33,100 vs $2.96 now) and a ~$2M market value; per-share figures unusable.
+- NIVF (NewGen Global): trades at about $0.01 with ~54M shares changing hands a day; per-share data unusable; a 52-week high of $311,040 points to huge reverse splits.
