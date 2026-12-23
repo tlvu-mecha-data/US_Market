@@ -627,7 +627,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0615 | PBAM | Private Bancorp of America, Inc. | banks | 444 | 105 | yes | 7,808K |  |  |  | Duet | open |
 | G-0616 | CTMX | CytomX Therapeutics, Inc. | pharma_biotech | 444 | 14 | no | 6,739K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0617 | PEPG | PepGen Inc. | pharma_biotech | 439 |  | no | 9,710K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0618 | ASPI | ASP Isotopes Inc. | materials | 439 | 31 | no | 15,774K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0618 | ASPI | ASP Isotopes Inc. | materials | 439 | 31 | no | 15,774K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0619 | RGNX | REGENXBIO Inc. | pharma_biotech | 438 | 154 | no | 8,247K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0620 | HBCP | HOME BANCORP, INC. | banks | 437 | 154 | yes | 4,393K |  |  |  | Duet | open |
 | G-0621 | MASS | 908 Devices Inc. | industrial_machinery | 437 | 66 | no | 3,463K |  |  |  | Duet | open |

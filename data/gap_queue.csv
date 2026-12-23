@@ -616,7 +616,7 @@ G-0614,ALMS,ALUMIS INC.,pharma_biotech,Pharma and biotech,Nasdaq,445,$300M-$1B,7
 G-0615,PBAM,"Private Bancorp of America, Inc.",banks,Banks,Nasdaq,444,$300M-$1B,105,yes,7807503,,,,False,Duet,open
 G-0616,CTMX,"CytomX Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,444,$300M-$1B,14,no,6739103,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0617,PEPG,PepGen Inc.,pharma_biotech,Pharma and biotech,Nasdaq,439,$300M-$1B,,no,9710348,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0618,ASPI,ASP Isotopes Inc.,materials,Specialty chemicals and coatings,Nasdaq,439,$300M-$1B,31,no,15773582,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0618,ASPI,ASP Isotopes Inc.,materials,Specialty chemicals and coatings,Nasdaq,439,$300M-$1B,31,no,15773582,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0619,RGNX,REGENXBIO Inc.,pharma_biotech,Pharma and biotech,Nasdaq,438,$300M-$1B,154,no,8246896,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0620,HBCP,"HOME BANCORP, INC.",banks,Banks,Nasdaq,437,$300M-$1B,154,yes,4392644,,,,False,Duet,open
 G-0621,MASS,908 Devices Inc.,industrial_machinery,Measurement and test instruments,Nasdaq,437,$300M-$1B,66,no,3463415,,,,False,Duet,open
