@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: OFG
+name: OFG Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $5.25 (8.2x), book $31.83/share (1.35x; no preferred stock now), dividend ~$1.60 (3.7%). ROE 13.6-16.3% every year 2021-25, after 5-9% in 2016-20. Diluted shares cut from 51.6m (2020) to
+  44.8m (2025) by buybacks. Loan-loss provisions rose to $108m in 2025 from $60m in 2023. Sept 30, 2026: assets $12.1bn, goodwill and intangibles $160m (tangible book ~$28.0/share), unrealized bond losses
+  $139m.'
+market:
+  price: 42.83
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 42.0
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.03
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 20.96
+- year: 2017
+  revenue: null
+  net_income: 0.9
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 21.51
+- year: 2018
+  revenue: null
+  net_income: 1.52
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 19.49
+- year: 2019
+  revenue: null
+  net_income: 0.92
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 20.34
+- year: 2020
+  revenue: null
+  net_income: 1.32
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 21.13
+- year: 2021
+  revenue: null
+  net_income: 2.82
+  dividends: 0.35
+  buybacks_net: null
+  equity_end: 21.54
+- year: 2022
+  revenue: null
+  net_income: 3.43
+  dividends: 0.82
+  buybacks_net: null
+  equity_end: 21.91
+- year: 2023
+  revenue: null
+  net_income: 3.82
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 25.36
+- year: 2024
+  revenue: null
+  net_income: 4.23
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 27.6
+- year: 2025
+  revenue: null
+  net_income: 4.58
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 32.13
+financial:
+  bvps: 31.83
+  sustainable_roe: 0.14
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

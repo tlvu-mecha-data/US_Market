@@ -1958,14 +1958,14 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-175 | ~~NWBI~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $6.92 (~7%/yr at $12.66 on Dec 22) | 2026-12-23 |
 | FM-176 | ~~EFSC~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $38.79 (~13%/yr at $51.49 on Dec 22) | 2026-12-23 |
 | FM-177 | ~~SRCE~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $50.78 (~10.5%/yr at $75.15 on Dec 22) | 2026-12-23 |
-| FM-178 | UPST | consumer_finance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-179 | AGM | consumer_finance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-180 | OFG | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-181 | CHCO | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-182 | TRUP | insurance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-183 | UWMC | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-184 | TSLX | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-185 | GABC | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-178 | ~~UPST~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Too hard (losses 2022-24; profit depends on outside loan funding) | 2026-12-23 |
+| FM-179 | ~~AGM~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Watch, buy $122.73 (~12%/yr at $165.87 on Dec 22) | 2026-12-23 |
+| FM-180 | ~~OFG~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $29.20 (~10.5%/yr at $42.83 on Dec 22) | 2026-12-23 |
+| FM-181 | ~~CHCO~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $75.98 (~8%/yr at $123.44 on Dec 22) | 2026-12-23 |
+| FM-182 | ~~TRUP~~ | insurance | neutral | Duet | done | Done 2026-12-23: Too hard (first profit only in 2025; margins unproven) | 2026-12-23 |
+| FM-183 | UWMC | consumer_finance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-184 | TSLX | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-185 | GABC | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-186 | STBA | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
 | FM-187 | CSWC | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
 | FM-188 | SAFT | insurance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
@@ -1975,8 +1975,8 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-192 | DFIN | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
 | FM-193 | STC | insurance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
 | FM-194 | QCRH | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer mid/small lane as overflow) | 2026-12-23 |
-| FM-186 | STBA | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-187 | CSWC | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-186 | STBA | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-187 | CSWC | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-188 | SAFT | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-189 | OCFC | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-190 | ~~DCOM~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $19.12 vs $33.38 (~7.4%/yr) | 2026-12-23 |

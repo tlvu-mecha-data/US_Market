@@ -86,3 +86,18 @@ Amerant Bancorp: net losses in 2020 and 2024, ROE about 5% on average. Details: 
 
 ## 2026-12-23 — OCSL — Rejected (Duet, small financials overflow)
 Oaktree Specialty Lending: NAV per share $21.84 (FY2021) to $15.63 (FY2026); earnings below the dividend. Details: industries/asset_managers_brokers/OCSL/.
+
+## 2026-12-23 — UPST (Upstart) — Too hard (Duet)
+- Price $18.22 (Webull close 2026-12-22). Online lending marketplace; lost money 2022-24, thin profit in 2025, cash flow swings; depends on partners funding its loans. Write-up: industries/consumer_finance/UPST/.
+
+## 2026-12-23 — AGM (Farmer Mac) — Watch, buy $122.73 (Duet)
+- Price $165.87 (Webull close 2026-12-22). Farm-loan GSE at 8.8x earnings and 1.45x common book (after $605m preferred); return on common equity ~15-17%; close to passing the 20c test (~15c); very high leverage. Price down 32% from its high, cause not traced. ~12%/yr at today's price. Write-up: industries/consumer_finance/AGM/.
+
+## 2026-12-23 — OFG (OFG Bancorp) — Watch, buy $29.20 (Duet)
+- Price $42.83 (Webull close 2026-12-22). Puerto Rico bank at 8.2x earnings and 1.35x book; ROE 14-16% since 2021; close to passing the 20c test (~19c); loan-loss provisions rising. ~10.5%/yr at today's price. Write-up: industries/banks/OFG/.
+
+## 2026-12-23 — CHCO (City Holding) — Watch, buy $75.98 (Duet)
+- Price $123.44 (Webull close 2026-12-22). West Virginia bank with ROE 16-18% since 2022, no preferred, shrinking shares, at 2.2x book; close to passing the 20c test (~16c). ~8%/yr at today's price. Write-up: industries/banks/CHCO/.
+
+## 2026-12-23 — TRUP (Trupanion) — Too hard (Duet)
+- Price $39.28 (Webull close 2026-12-22). Pet insurer at 64x trailing earnings and 4.3x book; losses 2016-24, first profit 2025. Write-up: industries/insurance/TRUP/.

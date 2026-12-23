@@ -1,0 +1,79 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: UPST
+name: Upstart Holdings, Inc.
+industry: consumer_finance
+type: financial
+status: too_hard
+too_hard_reason: Lost money in 2022-24 and earned only $0.50 a share in 2025; profit depends on banks, credit unions and outside investors continuing to fund the loans its model approves, which dried up
+  sharply in 2022-23. Operating cash flow swings between plus and minus each year, so there is no steady owner earnings figure to value.
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $0.54 (34x), book $8.97/share (2.0x), no dividend. ROE 24% (2021), then -15%, -37% and -20% (2022-24), 7% (2025). Operating cash flow per share -$8.10 (2022), -$1.29 (2023), +$1.99 (2024),
+  -$1.51 (2025). Price is down 65% from a 52-week high of $52.10. Recent news: Citizens raised its rating to market perform on Dec 4 and Needham cut its target to $28 on Dec 3, 2026 (Webull news).'
+market:
+  price: 18.22
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 98.9
+history:
+- year: 2018
+  revenue: null
+  net_income: -0.17
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.26
+- year: 2019
+  revenue: null
+  net_income: -0.01
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.38
+- year: 2020
+  revenue: null
+  net_income: 0.08
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.1
+- year: 2021
+  revenue: null
+  net_income: 1.43
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.65
+- year: 2022
+  revenue: null
+  net_income: -1.31
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.28
+- year: 2023
+  revenue: null
+  net_income: -2.87
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.36
+- year: 2024
+  revenue: null
+  net_income: -1.44
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.77
+- year: 2025
+  revenue: null
+  net_income: 0.5
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.15
+financial:
+  bvps: 8.97
+  sustainable_roe: 0.06
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

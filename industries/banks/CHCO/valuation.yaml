@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CHCO
+name: City Holding Company
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $9.16 (13.5x), book $55.53/share (2.22x; no preferred stock), dividend ~$4.00 (3.2%), raised every year 2016-25 ($1.71 to $3.32). ROE 11.5-18.2% 2016-25, 16-18% each year since 2022. Diluted
+  shares fell from 16.3m (2019) to 14.5m (2025) by buybacks. Sept 30, 2026: assets $6.8bn, intangibles $156m (tangible book ~$44.4/share), unrealized bond losses $131m, no long-term debt.'
+market:
+  price: 123.44
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 14.08
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.45
+  dividends: 1.71
+  buybacks_net: null
+  equity_end: 28.94
+- year: 2017
+  revenue: null
+  net_income: 3.48
+  dividends: 1.75
+  buybacks_net: null
+  equity_end: 32.17
+- year: 2018
+  revenue: null
+  net_income: 4.49
+  dividends: 1.91
+  buybacks_net: null
+  equity_end: 36.29
+- year: 2019
+  revenue: null
+  net_income: 5.42
+  dividends: 2.2
+  buybacks_net: null
+  equity_end: 40.36
+- year: 2020
+  revenue: null
+  net_income: 5.55
+  dividends: 2.29
+  buybacks_net: null
+  equity_end: 44.47
+- year: 2021
+  revenue: null
+  net_income: 5.66
+  dividends: 2.34
+  buybacks_net: null
+  equity_end: 45.22
+- year: 2022
+  revenue: null
+  net_income: 6.8
+  dividends: 2.5
+  buybacks_net: null
+  equity_end: 39.08
+- year: 2023
+  revenue: null
+  net_income: 7.61
+  dividends: 2.73
+  buybacks_net: null
+  equity_end: 45.65
+- year: 2024
+  revenue: null
+  net_income: 7.89
+  dividends: 3.01
+  buybacks_net: null
+  equity_end: 49.69
+- year: 2025
+  revenue: null
+  net_income: 8.93
+  dividends: 3.32
+  buybacks_net: null
+  equity_end: 56.41
+financial:
+  bvps: 55.53
+  sustainable_roe: 0.16
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

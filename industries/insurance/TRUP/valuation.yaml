@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: TRUP
+name: Trupanion, Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: Lost money every year 2016-24 and earned only $0.45 a share in 2025 ($0.61 trailing, 64x); operating cash flow per share has risen to $2.06, but value depends on how far its pet-insurance
+  margins can expand, which has no track record yet.
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $0.61 (64x), book $9.23/share (4.3x; no preferred stock), no dividend. Losses every year 2016-24; first profit in 2025. Operating cash flow per share $0.17 (2016) to $2.06 (2025). Sept 30,
+  2026: cash and short-term investments $397m, debt $104m. Price is at its 52-week high ($40.99) after a low of $21.16.'
+market:
+  price: 39.28
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 43.26
+history:
+- year: 2016
+  revenue: null
+  net_income: -0.24
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.52
+- year: 2017
+  revenue: null
+  net_income: -0.05
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.61
+- year: 2018
+  revenue: null
+  net_income: -0.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.8
+- year: 2019
+  revenue: null
+  net_income: -0.05
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.91
+- year: 2020
+  revenue: null
+  net_income: -0.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.62
+- year: 2021
+  revenue: null
+  net_income: -0.89
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.21
+- year: 2022
+  revenue: null
+  net_income: -1.1
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.44
+- year: 2023
+  revenue: null
+  net_income: -1.08
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.26
+- year: 2024
+  revenue: null
+  net_income: -0.23
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.61
+- year: 2025
+  revenue: null
+  net_income: 0.45
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.85
+financial:
+  bvps: 9.23
+  sustainable_roe: 0.06
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

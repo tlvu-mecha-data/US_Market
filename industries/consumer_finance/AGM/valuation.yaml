@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: AGM
+name: Federal Agricultural Mortgage Corporation (Farmer Mac)
+industry: consumer_finance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $18.88 (8.8x), common book $114.02/share (1.45x) after taking out $605m of preferred stock (Webull''s $169.72 includes it), dividend ~$6.40 (3.9%), raised every year 2016-25 ($1.04 to $6.00).
+  Return on common equity about 15-17% (my estimate; Webull''s 12.9-14.9% counts the preferred as equity). Sept 30, 2026: assets $40.0bn against common equity $1.24bn (about 32x). Shares flat at ~10.9m.
+  Price is down 32% from a 52-week high of $244; cause not traced (no Webull news).'
+market:
+  price: 165.87
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 10.86
+history:
+- year: 2016
+  revenue: null
+  net_income: 5.97
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 61.05
+- year: 2017
+  revenue: null
+  net_income: 6.6
+  dividends: 1.44
+  buybacks_net: null
+  equity_end: 66.69
+- year: 2018
+  revenue: null
+  net_income: 8.83
+  dividends: 2.32
+  buybacks_net: null
+  equity_end: 70.54
+- year: 2019
+  revenue: null
+  net_income: 8.69
+  dividends: 2.8
+  buybacks_net: null
+  equity_end: 74.62
+- year: 2020
+  revenue: null
+  net_income: 8.8
+  dividends: 3.2
+  buybacks_net: null
+  equity_end: 92.43
+- year: 2021
+  revenue: null
+  net_income: 10.27
+  dividends: 3.52
+  buybacks_net: null
+  equity_end: 112.73
+- year: 2022
+  revenue: null
+  net_income: 13.87
+  dividends: 3.8
+  buybacks_net: null
+  equity_end: 117.76
+- year: 2023
+  revenue: null
+  net_income: 15.8
+  dividends: 4.4
+  buybacks_net: null
+  equity_end: 130.22
+- year: 2024
+  revenue: null
+  net_income: 16.44
+  dividends: 5.6
+  buybacks_net: null
+  equity_end: 136.72
+- year: 2025
+  revenue: null
+  net_income: 16.62
+  dividends: 6.0
+  buybacks_net: null
+  equity_end: 158.33
+financial:
+  bvps: 114.02
+  sustainable_roe: 0.15
+  retention: 0.62
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
