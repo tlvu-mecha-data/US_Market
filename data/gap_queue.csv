@@ -1760,7 +1760,7 @@ G-1758,NA,Nano Labs Ltd,semiconductors,Semiconductors,Nasdaq,22,under $300M,3,no
 G-1759,PLRZ,Polyrizon Ltd.,medical_devices,Medical devices and supplies,Nasdaq,22,under $300M,,no,117626,yes,,,True,Duet,open
 G-1760,ESLA,"Estrella Immunopharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,22,under $300M,,no,162936,yes,,,False,Duet,open
 G-1761,STAK,STAK Inc.,industrial_machinery,Construction and mining machinery,Nasdaq,22,under $300M,56,yes,5585809,,fail,dilution 24%/yr; data gaps: total_revenue is 2x revenue field (28206020 / 21146460); no ,True,Duet,open
-G-1762,FIEE,"FiEE, Inc.",software,Software,Nasdaq,22,under $300M,14,yes,56176,,fail,dilution 56%/yr; insiders 62%,False,Duet,claimed (mid/small tech lane)
+G-1762,FIEE,"FiEE, Inc.",software,Software,Nasdaq,22,under $300M,14,yes,56176,,fail,dilution 56%/yr; insiders 62%,False,Duet,done: Too hard (fails the micro-cap screen: dilution 56%/yr)
 G-1763,ELTX,"Elicio Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,22,under $300M,1,no,330266,yes,,,False,Duet,open
 G-1764,TANH,TANTECH HOLDINGS LTD,materials,Specialty chemicals and coatings,Nasdaq,22,under $300M,31,no,2755084,,,losing money,True,Duet,open
 G-1765,BHST,BIOHARVEST SCIENCES INC.,pharma_biotech,Pharma and biotech,Nasdaq,22,under $300M,34,no,37054,,,losing money; thin trading ~$37K/day,True,Duet,open
