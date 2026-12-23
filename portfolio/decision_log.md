@@ -3276,3 +3276,13 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — RENX — Too hard (Duet tech large, gap queue micro-cap)
 - RENX: Too hard (unpredictable cash flow). revenue about $17M on the gap list; gap list screen: losing money; losses (EPS TTM -26.2237); Webull market value only about $2.8M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+- 2026-12-23 (Duet, consumer large lane, gap queue) EU: Too hard (dilution; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) LODE: Too hard (dilution; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) LSE: Too hard (unpredictable cash flow; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) FSI: Too hard (unpredictable cash flow; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) WRAP: Too hard (dilution; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) AMTX: Too hard (leverage; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) NTIC: Too hard (unpredictable cash flow; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) CITR: Too hard (dilution; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) BSIN: Too hard (unpredictable cash flow; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) TGEN: Too hard (unpredictable cash flow; micro-cap caution check)
