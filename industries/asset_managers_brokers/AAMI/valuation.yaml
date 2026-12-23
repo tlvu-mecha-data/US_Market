@@ -1,0 +1,106 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: AAMI
+name: Acadian Asset Management Inc.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $3.42 (24x), book $3.55/share, dividend ~$0.40 (0.5%). Revenue for the four quarters to Sept 2026 ~$715m (vs $564m in 2025), operating income ~$181m; owner earnings ~$136m (my estimate)
+  = operating income taxed at ~25%, leaving out seed-investment gains. Sept 30, 2026: debt $233m, cash $150m; minority interest ($74m) is mostly outside money in consolidated funds and is not added. Share
+  count down from ~86m (2019, as BrightSphere) to 35.5m after selling other boutiques and buying back stock. EV ~$3.0bn is ~22x owner earnings. Price up from a 52-week low of $45.60.'
+market:
+  price: 82.56
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 35.5
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.06
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 1.44
+- year: 2017
+  revenue: null
+  net_income: 0.04
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 0.69
+- year: 2018
+  revenue: null
+  net_income: 1.26
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 0.98
+- year: 2019
+  revenue: null
+  net_income: 2.45
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 0.75
+- year: 2020
+  revenue: null
+  net_income: 3.5
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 3.81
+- year: 2021
+  revenue: null
+  net_income: 10.29
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: -0.38
+- year: 2022
+  revenue: null
+  net_income: 2.33
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: -0.52
+- year: 2023
+  revenue: null
+  net_income: 1.55
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 0.97
+- year: 2024
+  revenue: null
+  net_income: 2.22
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 0.53
+- year: 2025
+  revenue: null
+  net_income: 2.21
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 1.7
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 233
+  lease_liabilities: 0
+  cash: 150
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 136
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

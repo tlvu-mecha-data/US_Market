@@ -11984,3 +11984,12 @@ The last operating companies in data/company_industries.csv with no verdict anyw
 - Decision: Too hard (unpredictable earnings, falling NAV). $10.87 (Webull, Dec 22), 0.58x NAV.
 - Why: NAV per share fell from $27.17 (FY2021) to $18.83 (Sep 2026) and GAAP EPS was $0.04 in FY2025 and -$1.85 TTM
 - Review when: Two years with NAV per share flat or rising and non-accrual loans falling
+
+## 2026-12-23 — AAMI (Acadian Asset Management) — Watch, buy $37.23 (Duet)
+- Price $82.56 (Webull close 2026-12-22). Quant equity manager; owner earnings ~$136m, EV ~22x. ~1%/yr at today's price. Write-up: industries/asset_managers_brokers/AAMI/.
+
+## 2026-12-23 — DRH (DiamondRock Hospitality) — Rejected (Duet)
+- Price $14.06. Hotel REIT; cash flow and book per share no higher than 2016. Write-up: industries/real_estate/DRH/.
+
+## 2026-12-23 — NBTB (NBT Bancorp) — Watch, buy $29.69 (Duet)
+- Price $44.215. Steady upstate New York bank, ROE ~10.6%, no preferred. ~10%/yr at today's price. Write-up: industries/banks/NBTB/.

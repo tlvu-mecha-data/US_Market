@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: DRH
+name: DiamondRock Hospitality Company
+industry: real_estate
+type: financial
+status: rejected
+too_hard_reason: 'Rejected: operating cash flow per share was $1.20 in 2025, about the same as $1.08 in 2016, and book per share fell from $9.17 to $7.11; hotels need heavy renovation spending, so there
+  is little left for owners at a sober multiple. Same verdict as Sunstone and Park.'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: TTM EPS $0.78 (18x), book $7.54/share (1.86x), dividend ~$0.45 (3.2%). Lost money in 2020-21 (pandemic). Operating cash flow per share $1.08 (2016) to $1.20 (2025). Debt ~51% of assets.
+market:
+  price: 14.06
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 204.7
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.57
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 9.17
+- year: 2017
+  revenue: null
+  net_income: 0.46
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 9.15
+- year: 2018
+  revenue: null
+  net_income: 0.43
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 9.21
+- year: 2019
+  revenue: null
+  net_income: 0.9
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 9.55
+- year: 2020
+  revenue: null
+  net_income: -1.97
+  dividends: 0.13
+  buybacks_net: null
+  equity_end: 8.15
+- year: 2021
+  revenue: null
+  net_income: -0.96
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.19
+- year: 2022
+  revenue: null
+  net_income: 0.47
+  dividends: 0.09
+  buybacks_net: null
+  equity_end: 7.59
+- year: 2023
+  revenue: null
+  net_income: 0.36
+  dividends: 0.12
+  buybacks_net: null
+  equity_end: 7.83
+- year: 2024
+  revenue: null
+  net_income: 0.18
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 7.66
+- year: 2025
+  revenue: null
+  net_income: 0.44
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 7.11
+financial:
+  bvps: 7.54
+  sustainable_roe: 0.05
+  retention: 0.3
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

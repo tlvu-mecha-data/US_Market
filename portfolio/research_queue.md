@@ -1930,13 +1930,13 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-156 | ~~GBDC~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-3 (another Duet lane); not repeated | 2026-12-23 |
 | FM-157 | ~~WSBC~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $21.54 (~12%/yr at $31.05 on Dec 22) | 2026-12-23 |
 | FM-158 | ~~FSK~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-4 (another Duet lane); not repeated | 2026-12-23 |
-| FM-159 | AAMI | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-160 | DRH | real_estate | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-159 | ~~AAMI~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-23: Watch, buy $37.23 (~1%/yr at $82.56 on Dec 22) | 2026-12-23 |
+| FM-160 | ~~DRH~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Rejected (cash flow and book per share flat since 2016; heavy hotel capex) | 2026-12-23 |
 | FM-161 | ~~TOWN~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $20.49 (~10%/yr at $30.99 on Dec 22) | 2026-12-23 |
 | FM-162 | ~~FHB~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $15.70 (~12%/yr at $21.24 on Dec 22) | 2026-12-23 |
-| FM-163 | NTST | real_estate | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-163 | NTST | real_estate | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-164 | IVT | real_estate | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-165 | NBTB | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-165 | ~~NBTB~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $29.69 (~10%/yr at $44.22 on Dec 22) | 2026-12-23 |
 | FM-166 | PEB | real_estate | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-167 | FBNC | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-168 | BANR | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |

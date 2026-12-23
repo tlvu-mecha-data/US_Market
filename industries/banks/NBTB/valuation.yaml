@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: NBTB
+name: NBT Bancorp Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: TTM EPS $4.17 (10.6x), book $37.40/share (1.18x; no preferred stock), dividend ~$1.60 (3.6%). ROE on start-of-year book 8.7-12.7% every year 2016-25 (~10.6%); EPS $1.80 (2016) to $3.33 (2025). Bought
+  Salisbury Bancorp (2023) and Evans Bancorp (2025) with new shares.
+market:
+  price: 44.215
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 51.8
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.8
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 21.11
+- year: 2017
+  revenue: null
+  net_income: 1.87
+  dividends: 0.9
+  buybacks_net: null
+  equity_end: 22.01
+- year: 2018
+  revenue: null
+  net_income: 2.56
+  dividends: 0.99
+  buybacks_net: null
+  equity_end: 23.31
+- year: 2019
+  revenue: null
+  net_income: 2.74
+  dividends: 1.06
+  buybacks_net: null
+  equity_end: 25.58
+- year: 2020
+  revenue: null
+  net_income: 2.37
+  dividends: 1.08
+  buybacks_net: null
+  equity_end: 27.22
+- year: 2021
+  revenue: null
+  net_income: 3.54
+  dividends: 1.1
+  buybacks_net: null
+  equity_end: 28.97
+- year: 2022
+  revenue: null
+  net_income: 3.52
+  dividends: 1.16
+  buybacks_net: null
+  equity_end: 27.38
+- year: 2023
+  revenue: null
+  net_income: 2.65
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 30.26
+- year: 2024
+  revenue: null
+  net_income: 2.97
+  dividends: 1.32
+  buybacks_net: null
+  equity_end: 32.34
+- year: 2025
+  revenue: null
+  net_income: 3.33
+  dividends: 1.38
+  buybacks_net: null
+  equity_end: 36.32
+financial:
+  bvps: 37.4
+  sustainable_roe: 0.105
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
