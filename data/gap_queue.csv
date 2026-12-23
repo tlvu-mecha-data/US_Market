@@ -2042,7 +2042,7 @@ G-2040,SAEN,Genenta Science S.p.A.,pharma_biotech,Pharma and biotech,Nasdaq,8,un
 G-2041,BCDA,"BioCardia, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,8,under $300M,0,no,70419,yes,,,False,Duet tech large,done: Too hard
 G-2042,TPET,Trio Petroleum Corp,energy,Oil and gas producers,NYSE,8,under $300M,1,no,295205,yes,,,False,Duet tech large,done: Too hard
 G-2043,UZX,Linkage Global Inc,retail,E-commerce,Nasdaq,8,under $300M,10,no,132785,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-2044,JCSE,JE Cleantech Holdings Ltd,industrial_machinery,Other manufacturing,Nasdaq,8,under $300M,29,yes,14463,,pass,insiders 16%; data gaps: SGD; no balance sheet (empty twice); thin trading ~$14K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2044,JCSE,JE Cleantech Holdings Ltd,industrial_machinery,Other manufacturing,Nasdaq,8,under $300M,29,yes,14463,,pass,insiders 16%; data gaps: SGD; no balance sheet (empty twice); thin trading ~$14K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2045,MYND,"Mynd.ai, Inc.",tech_hardware,Networking and peripherals,NYSE,8,under $300M,555,no,4790397,,,losing money,True,Duet,done: Too hard (loss-making)
 G-2046,FGL,Founder Group Ltd,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,8,under $300M,"13,324",yes,22713799,,fail,dilution 23%/yr; insiders 0%; data gaps: no balance sheet (empty after retry); currency MYR,True,Duet tech large,done: Too hard
 G-2047,SFHG,SAMFINE CREATION HOLDINGS GROUP Ltd,media_entertainment,Publishing and printing,Nasdaq,8,under $300M,10,no,7762,,,losing money; thin trading ~$8K/day,True,Duet,done: Too hard (loss-making)
