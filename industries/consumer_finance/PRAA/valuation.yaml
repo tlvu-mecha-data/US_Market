@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: PRAA
+name: PRA Group, Inc.
+industry: consumer_finance
+type: financial
+status: too_hard
+too_hard_reason: 'unpredictable earnings plus a compliance red flag: buys and collects defaulted consumer debt; losses in 2023 and 2025 ($412.6M goodwill write-down in Q3 2025), ROE swinging from +13.6%
+  (2021) to -27% (2025); borrowings $3.71B vs equity $1.07B (Sep 30, 2026); the CFPB fined it in 2015 and again in 2023 (more than $24M) for violating the 2015 order (CFPB press release).'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot; Q3 2026 results 8-K (SEC, Nov 5, 2026); CFPB newsroom (2023 order).
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). 9M 2026 diluted EPS $2.64 (Q3 $0.39); cash collections $1.65B in 9M; portfolio purchases ~$746M;
+  estimated remaining collections $8.8B; total borrowings $3.71B plus $152.5M deposits; ~2.6x net debt/adjusted EBITDA (our calculation); book ~$28.33/share; 37.66M shares; $400M of 2033 notes issued Oct
+  2026. Price $11.29 = 0.40x book.
+market:
+  price: 11.29
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 37.66
+history:
+- year: 2021
+  revenue: null
+  net_income: 4.04
+  dividends: null
+  buybacks_net: null
+  equity_end: 31.37
+- year: 2022
+  revenue: null
+  net_income: 2.937
+  dividends: null
+  buybacks_net: null
+  equity_end: 31.49
+- year: 2023
+  revenue: null
+  net_income: -2.131
+  dividends: null
+  buybacks_net: null
+  equity_end: 29.74
+- year: 2024
+  revenue: null
+  net_income: 1.786
+  dividends: null
+  buybacks_net: null
+  equity_end: 28.73
+- year: 2025
+  revenue: null
+  net_income: -7.79
+  dividends: null
+  buybacks_net: null
+  equity_end: 25.48
+financial:
+  bvps: 28.33
+  sustainable_roe: 0.07
+  retention: 1.0
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.6
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

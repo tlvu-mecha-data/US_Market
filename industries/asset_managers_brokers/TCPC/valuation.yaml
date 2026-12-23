@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: TCPC
+name: BlackRock TCP Capital Corp.
+industry: asset_managers_brokers
+type: financial
+status: rejected
+too_hard_reason: 'Rejected: a BDC (business development company, a listed private-credit lender) whose lending record has destroyed value: net asset value per share fell from $14.36 (2021) to $5.61 (Sep
+  30, 2026); net losses in 2022, 2024, 2025 and Q3 2026 (-$0.80/share in Q3 after a $63.7M loss on selling $524M of loans to a Pantheon vehicle); non-accruals 14.2% of cost; net investment income $0.16
+  below the $0.17 dividend; board running a strategic review.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot; Q3 2026 results 8-K exhibit 99.1 (SEC, Nov 2026).
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Q3 2026: NAV $5.61 (Jun 30 $6.58, Dec 31 2025 $7.07); NII $0.16 GAAP; net decrease in net assets
+  -$0.80/share; 12 non-accrual companies (3.4% of fair value, 14.2% of cost); net leverage 0.16x after the Pantheon sale; 83.9M shares. Price $4.07 = 0.73x NAV.'
+market:
+  price: 4.07
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 83.9
+history:
+- year: 2021
+  revenue: null
+  net_income: 2.316
+  dividends: null
+  buybacks_net: null
+  equity_end: 14.36
+- year: 2022
+  revenue: null
+  net_income: -0.16
+  dividends: null
+  buybacks_net: null
+  equity_end: 12.93
+- year: 2023
+  revenue: null
+  net_income: 0.666
+  dividends: null
+  buybacks_net: null
+  equity_end: 11.9
+- year: 2024
+  revenue: null
+  net_income: -0.793
+  dividends: null
+  buybacks_net: null
+  equity_end: 9.23
+- year: 2025
+  revenue: null
+  net_income: -1.046
+  dividends: null
+  buybacks_net: null
+  equity_end: 7.07
+financial:
+  bvps: 5.61
+  sustainable_roe: 0.06
+  retention: 0.0
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

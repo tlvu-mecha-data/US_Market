@@ -12032,3 +12032,12 @@ The last operating companies in data/company_industries.csv with no verdict anyw
 Patrick Industries valued as the combined Patrick LCI (approved all-stock merger, 1.244 PATK per LCII). Combined mid-cycle operating profit ~$580M, owner earnings ~$440M, debt $2.23B, ~62.4M shares. Intrinsic $63.42, 20% price $24.52, price $77.82 (~16x). An LCII share is worth 1.244 of these. Details: industries/autos/PATK/.
 ## 2026-12-23 — AVAH (Aveanna) — Watch at $2.26 (Duet lane)
 - Price $13.30; about 19x owner earnings of about $228m; debt $1.5bn; first profit after Medicaid rate rises. About 0%/yr.
+
+## 2026-12-23 — TCPC (BlackRock TCP Capital): Rejected
+- BDC whose NAV per share fell from $14.36 (2021) to $5.61 (Sep 2026) on loan losses; NII below the dividend; non-accruals 14.2% of cost. Price $4.07 (0.73x NAV). Research: industries/asset_managers_brokers/TCPC/research.md. (Consumer large lane, overflow.)
+
+## 2026-12-23 — PRAA (PRA Group): Too hard
+- Defaulted-debt buyer; ROE +13.6% (2021) to -27% (2025, goodwill write-down); borrowings $3.71B vs equity $1.07B; CFPB orders in 2015 and 2023 (>$24M). Reference buy $9.58 vs $11.29. Research: industries/consumer_finance/PRAA/research.md.
+
+## 2026-12-23 — OPFI (OppFi): Too hard
+- High-cost online lender (~131% yield, charge-offs 52.6% of receivables); depends on bank-partner model and state rate caps (California fight), pending bank deal; earnings unpredictable. Reference buy $3.10 vs $5.39. Research: industries/consumer_finance/OPFI/research.md.
