@@ -2153,3 +2153,6 @@ Crypto staking and treasury company losing money; price $0.54, below the $1 list
 
 ## 2026-12-23 — WTF (Waton Financial): Too hard (Duet, gap queue financial micro-caps)
 Recent listing, losing money; only ~6M of 48M shares trade; price $0.54. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — AURE (Aurelion Inc.): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company losing money on about $1M of revenue; price $0.70. Source: Webull snapshot and statements, Dec 23.
