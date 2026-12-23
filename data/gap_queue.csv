@@ -2019,7 +2019,7 @@ G-2017,GLXG,Galaxy Payroll Group Ltd,business_services,"Business services (payme
 G-2018,MODD,"Modular Medical, Inc.",medical_devices,Medical devices and supplies,Nasdaq,9,under $300M,,no,129404,yes,,,False,Duet tech large,done: Too hard
 G-2019,SNSC,SunScout Holding Ltd,semiconductors,Semiconductors,NYSE,9,under $300M,5,,100146,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-2020,CLWT,EURO TECH HOLDINGS CO LTD,business_services,Industrial and other distribution,Nasdaq,9,under $300M,13,yes,17581,,pass,insiders 59%; data gaps: balance sheet dated 2020; thin trading ~$18K/day,True,Duet,"done (HC small lane, Too hard)"
-G-2021,CVR,CHICAGO RIVET & MACHINE CO,industrial_machinery,Industrial machinery,NYSE,9,under $300M,28,no,73362,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2021,CVR,CHICAGO RIVET & MACHINE CO,industrial_machinery,Industrial machinery,NYSE,9,under $300M,28,no,73362,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2022,XCUR,"EXICURE, INC.",pharma_biotech,Pharma and biotech,Nasdaq,9,under $300M,0,no,384114,yes,,,False,Duet tech large,done: Too hard
 G-2023,JL,J-Long Group Ltd,retail,Apparel retail,Nasdaq,9,under $300M,40,yes,38755,,pass,insiders 0%; data gaps: no balance sheet; thin trading ~$39K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2024,ATCX,ATLAS CRITICAL MINERALS Corp,materials,Metals mining,Nasdaq,9,under $300M,0,no,14296,yes,,thin trading ~$14K/day,True,Duet tech large,done: Too hard
