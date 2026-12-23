@@ -244,7 +244,7 @@ G-0235,BHVN,Biohaven Ltd.,pharma_biotech,Pharma and biotech,NYSE,"1,941",over $1
 G-0236,NUVB,Nuvation Bio Inc.,pharma_biotech,Pharma and biotech,NYSE,"1,915",over $1B,201,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0237,BLX,"BLADEX, INC.",banks,Banks,NYSE,"1,853",over $1B,374,yes,,,,,True,Duet (mid/small financials lane),done
 G-0238,KRSA,"Korsana Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,843",over $1B,1,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0239,COHU,COHU INC,industrial_machinery,Measurement and test instruments,Nasdaq,"1,838",over $1B,569,no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0239,COHU,COHU INC,industrial_machinery,Measurement and test instruments,Nasdaq,"1,838",over $1B,569,no,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0240,BCRX,BIOCRYST PHARMACEUTICALS INC,pharma_biotech,Pharma and biotech,Nasdaq,"1,829",over $1B,966,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0241,AGIO,"AGIOS PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"1,826",over $1B,141,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0242,UPBD,"UPBOUND GROUP, INC.",business_services,Equipment rental and business services,Nasdaq,"1,821",over $1B,"4,726",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
@@ -2760,7 +2760,7 @@ G-0235,BHVN,Biohaven Ltd.,pharma_biotech,Pharma and biotech,NYSE,"1,941",over $1
 G-0236,NUVB,Nuvation Bio Inc.,pharma_biotech,Pharma and biotech,NYSE,"1,915",over $1B,201,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0237,BLX,"BLADEX, INC.",banks,Banks,NYSE,"1,853",over $1B,374,yes,,,,,True,Duet (mid/small financials lane),done
 G-0238,KRSA,"Korsana Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,843",over $1B,1,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0239,COHU,COHU INC,industrial_machinery,Measurement and test instruments,Nasdaq,"1,838",over $1B,569,no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0239,COHU,COHU INC,industrial_machinery,Measurement and test instruments,Nasdaq,"1,838",over $1B,569,no,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0240,BCRX,BIOCRYST PHARMACEUTICALS INC,pharma_biotech,Pharma and biotech,Nasdaq,"1,829",over $1B,966,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0241,AGIO,"AGIOS PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"1,826",over $1B,141,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0242,UPBD,"UPBOUND GROUP, INC.",business_services,Equipment rental and business services,Nasdaq,"1,821",over $1B,"4,726",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"

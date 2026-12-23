@@ -1685,3 +1685,4 @@ Prices Dec 23 (Webull). None has a steady profit record, so none gets a buy pric
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) CNXN: Watch, buy $38.62 vs $82.96 (net cash, ~20x)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) AZTA: Too hard (losing money)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) RDWR: Rejected (ROE -6% to 5% in 2021-25, ~155x earnings)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) COHU: Too hard (losing money, cyclical)

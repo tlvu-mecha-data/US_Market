@@ -248,7 +248,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0236 | NUVB | Nuvation Bio Inc. | pharma_biotech | 1,915 | 201 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0237 | ~~BLX~~ | BLADEX, INC. | banks | 1,853 | 374 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0238 | KRSA | Korsana Biosciences, Inc. | pharma_biotech | 1,843 | 1 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0239 | COHU | COHU INC | industrial_machinery | 1,838 | 569 | no |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0239 | COHU | COHU INC | industrial_machinery | 1,838 | 569 | no |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0240 | BCRX | BIOCRYST PHARMACEUTICALS INC | pharma_biotech | 1,829 | 966 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0241 | AGIO | AGIOS PHARMACEUTICALS, INC. | pharma_biotech | 1,826 | 141 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0242 | UPBD | UPBOUND GROUP, INC. | business_services | 1,821 | 4,726 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
