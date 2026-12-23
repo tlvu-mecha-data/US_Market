@@ -2419,7 +2419,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2407 | GSUN | Golden Sun Technology Group Ltd. | business_services | 1 | 22 | no | 247K |  |  | losing money | Duet | open |
 | G-2408 | VBIO | Valion Bio, Inc. | pharma_biotech | 1 | 2 | no | 5,445K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2409 | ZYN | PTL Ltd | business_services | 1 | 1,271 | no | 4,201K |  |  | losing money | Duet | open |
-| G-2410 | ZBAO | Zhibao Technology Inc. | insurance | 1 | 46 | no | 2,960K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-2410 | ZBAO | Zhibao Technology Inc. | insurance | 1 | 46 | no | 2,960K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-2411 | GIPR | GENERATION INCOME PROPERTIES, INC. | real_estate | 1 | 9 | no | 300K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-2412 | TNMG | TNL Mediagene | media_entertainment | 1 | 107 | no | 17K |  |  | losing money; thin trading ~$17K/day | Duet | claimed (mid/small tech lane) |
 | G-2413 | OLOX | OLENOX INDUSTRIES INC. | business_services | 1 | 12 | no | 16,117K |  |  | losing money | Duet | open |

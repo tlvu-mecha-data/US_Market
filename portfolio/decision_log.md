@@ -1732,3 +1732,6 @@ Losing money; 52-week high $7,744 vs $1.15 now points to huge reverse splits; ~$
 
 ## 2026-12-23 — PW (Power REIT): Too hard (Duet, gap queue financial micro-caps)
 Greenhouse REIT losing money after tenant defaults; ~$1.4M market value; trading ~$54K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ZBAO (Zhibao Technology): Too hard (Duet, gap queue financial micro-caps)
+Insurance broker (China) losing money; 52-week high $1,815 vs $3.42 now points to huge reverse splits. Source: Webull snapshot and statements, Dec 23.
