@@ -773,10 +773,8 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0761 | FRAF | FRANKLIN FINANCIAL SERVICES CORP /PA/ | banks | 287 | 97 | yes | 5,369K |  | pass | insiders 7% | Duet | claimed |
 | G-0762 | IMSR | Terrestrial Energy Inc. /DE/ | industrial_machinery | 287 | 0 | no | 6,581K | yes |  |  | Duet | open |
 | G-0763 | TROX | Tronox Holdings plc | materials | 287 | 3,185 | no | 6,326K |  |  | losing money | Duet | open |
-| G-0764 | CDNL | Cardinal Infrastructure Group Inc. | building_construction | 285 | 742 | yes | 7,773K |  | pass | insiders 22%; data gaps: only 3 annual years | Duet | open |
 | G-0765 | JMSB | John Marshall Bancorp, Inc. | banks | 283 | 70 | yes | 2,850K |  | pass | insiders 18% | Duet | claimed |
 | G-0764 | CDNL | Cardinal Infrastructure Group Inc. | building_construction | 285 | 742 | yes | 7,773K |  | pass | insiders 22%; data gaps: only 3 annual years | Duet | claimed (IMS lane) |
-| G-0765 | JMSB | John Marshall Bancorp, Inc. | banks | 283 | 70 | yes | 2,850K |  | pass | insiders 18% | Duet | open |
 | G-0766 | PMA | PMA Graphene Technology Group Inc. | building_construction | 282 | 254 | no | 15K |  |  | losing money; thin trading ~$15K/day | Duet | open |
 | G-0767 | HWBK | HAWTHORN BANCSHARES, INC. | banks | 282 | 87 | yes | 2,449K |  | pass | insiders 26% | Duet | claimed |
 | G-0768 | XFOR | X4 Pharmaceuticals, Inc | pharma_biotech | 281 | 17 | no | 2,020K |  |  | losing money | Duet | open |
@@ -791,12 +789,9 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0777 | MEC | Mayville Engineering Company, Inc. | industrial_machinery | 273 | 612 | no | 6,940K |  |  | losing money | Duet | open |
 | G-0778 | PESI | PERMA FIX ENVIRONMENTAL SERVICES INC | business_services | 273 | 58 | no | 2,825K |  |  | losing money | Duet | open |
 | G-0779 | AGEN | AGENUS INC | pharma_biotech | 273 | 134 | yes | 4,607K |  | fail | dilution 28%/yr; insiders 2% | Duet | open |
-| G-0780 | ELLO | Ellomay Capital Ltd. | utilities | 273 | 52 | yes | 58K |  | pass | insiders 2%; data gaps: EUR | Duet | open |
-| G-0781 | FVRR | Fiverr International Ltd. | business_services | 269 | 414 | yes | 5,532K |  | pass | insiders 14% | Duet | open |
 | G-0782 | FCCO | FIRST COMMUNITY CORP /SC/ | banks | 269 | 95 | yes | 1,470K |  | pass | insiders 8% | Duet | claimed |
 | G-0780 | ELLO | Ellomay Capital Ltd. | utilities | 273 | 52 | yes | 58K |  | pass | insiders 2%; data gaps: EUR | Duet | claimed (IMS lane) |
 | G-0781 | FVRR | Fiverr International Ltd. | business_services | 269 | 414 | yes | 5,532K |  | pass | insiders 14% | Duet | claimed (IMS lane) |
-| G-0782 | FCCO | FIRST COMMUNITY CORP /SC/ | banks | 269 | 95 | yes | 1,470K |  | pass | insiders 8% | Duet | open |
 | G-0783 | AGMB | AgomAb Therapeutics NV | pharma_biotech | 268 |  | no | 1,220K | yes |  |  | Duet | open |
 | G-0784 | SLI | STANDARD LITHIUM LTD. | materials | 268 |  | no | 2,123K | yes |  |  | Duet | open |
 | G-0785 | BPRN | Princeton Bancorp, Inc. | banks | 266 | 87 | yes | 1,990K |  | pass | insiders 27% | Duet | claimed |
@@ -816,12 +811,8 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0799 | FIRY | Firy Inc. | it_services | 261 | 123 | no | 3,800K |  |  | losing money | Duet | open |
 | G-0800 | INO | INOVIO PHARMACEUTICALS, INC. | pharma_biotech | 261 | 1 | no | 8,175K | yes |  |  | Duet | open |
 | G-0801 | CMTV | COMMUNITY BANCORP /VT | banks | 261 | 53 | yes | 940K |  | pass | insiders 15% | Duet | claimed |
-| G-0802 | PPIH | Perma-Pipe International Holdings, Inc. | industrial_machinery | 260 | 236 | yes | 2,962K |  | pass | insiders 14% | Duet | open |
 | G-0803 | RWAY | Runway Growth Finance Corp. | asset_managers_brokers | 259 | 136 | yes | 2,541K |  | pass | buybacks -4%/yr; insiders 6% | Duet | claimed |
-| G-0804 | ACU | ACME UNITED CORP | industrial_machinery | 259 | 221 | yes | 1,907K |  | pass | insiders 12% | Duet | open |
-| G-0801 | CMTV | COMMUNITY BANCORP /VT | banks | 261 | 53 | yes | 940K |  | pass | insiders 15% | Duet | open |
 | G-0802 | PPIH | Perma-Pipe International Holdings, Inc. | industrial_machinery | 260 | 236 | yes | 2,962K |  | pass | insiders 14% | Duet | claimed (IMS lane) |
-| G-0803 | RWAY | Runway Growth Finance Corp. | asset_managers_brokers | 259 | 136 | yes | 2,541K |  | pass | buybacks -4%/yr; insiders 6% | Duet | open |
 | G-0804 | ACU | ACME UNITED CORP | industrial_machinery | 259 | 221 | yes | 1,907K |  | pass | insiders 12% | Duet | claimed (IMS lane) |
 | G-0805 | LXEO | Lexeo Therapeutics, Inc. | pharma_biotech | 258 |  | no | 6,996K | yes |  |  | Duet | open |
 | G-0806 | PACK | Ranpak Holdings Corp. | materials | 258 | 420 | no | 1,571K |  |  | losing money | Duet | open |
@@ -831,9 +822,6 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0810 | ALLO | Allogene Therapeutics, Inc. | pharma_biotech | 255 | 5 | no | 6,994K |  |  | losing money | Duet | open |
 | G-0811 | LCNB | LCNB CORP | banks | 254 | 98 | yes | 786K |  | pass | insiders 14% | Duet | claimed |
 | G-0812 | MVBF | MVB FINANCIAL CORP | banks | 254 | 167 | yes | 1,672K |  | pass | insiders 18% | Duet | claimed |
-| G-0813 | EVI | EVI INDUSTRIES, INC. | business_services | 254 | 512 | yes | 1,508K |  | pass | insiders 27% | Duet | open |
-| G-0811 | LCNB | LCNB CORP | banks | 254 | 98 | yes | 786K |  | pass | insiders 14% | Duet | open |
-| G-0812 | MVBF | MVB FINANCIAL CORP | banks | 254 | 167 | yes | 1,672K |  | pass | insiders 18% | Duet | open |
 | G-0813 | EVI | EVI INDUSTRIES, INC. | business_services | 254 | 512 | yes | 1,508K |  | pass | insiders 27% | Duet | claimed (IMS lane) |
 | G-0814 | TLRY | Tilray Brands, Inc. | pharma_biotech | 254 | 982 | no | 8,809K |  |  | losing money | Duet | open |
 | G-0815 | PYXS | Pyxis Oncology, Inc. | pharma_biotech | 254 | 16 | no | 3,793K |  |  | losing money | Duet | open |
