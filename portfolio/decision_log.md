@@ -272,3 +272,5 @@ Israeli antibody discovery company. Profitable only in 2025 ($35M) on partner mi
 Almost no operating business (revenue $2M in 2025; operating loss $15M). 2025's $64M profit came from gains on investments, mainly its holdings tied to Scilex (long-term investments $335M at Q3 2026 vs a ~$156M market value at $3.59). The value rests on hard-to-value holdings in another small company, not on a business.
 ## 2026-12-23 — SFD (Smithfield) — Watch at $7.68 (Duet gap queue)
 - Price $18.40; about 13x mid-cycle owner earnings of about $680m; pork cycle; controlled by WH Group. About 2.5%/yr.
+## 2026-12-23 — CAI (Caris) — Too hard (Duet gap queue)
+- Large losses until 2025, profit thin and uneven since.
