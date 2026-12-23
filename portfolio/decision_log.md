@@ -673,3 +673,5 @@ Buy price $5.57 vs $6.50 (Dec 23), ~12.5%/yr; intrinsic ~$7.96. No debt, cash $2
 
 ## 2026-12-23 — FTLF (FitLife Brands): Watch, high risk (Duet, gap queue micro-caps)
 Buy price $1.12 vs $6.80 (Dec 23), ~1%/yr; intrinsic ~$4.79. Debt-funded roll-up of supplement brands: legacy sales -24% in Q3 2026, net debt $38.6M vs cash $0.7M, fails the 20c test. Owner earnings ~$7.5M before interest.
+## 2026-12-23 — APMD, MGTX, AVZO, DCTH, OMDA — Too hard (Duet gap queue)
+- One-off partner payments or profits too small and new.
