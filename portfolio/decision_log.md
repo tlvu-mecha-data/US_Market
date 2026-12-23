@@ -1947,3 +1947,4 @@ Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable.
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) DMC (Fresh Del Monte): Rejected (ROE 4-7% for years)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) CCEC: Too hard ($3.2B debt, tiny float, related party)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) NUAI: Too hard (~$1M revenue, losses)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) GMRS: Too hard (loss TTM, reimbursement risk)

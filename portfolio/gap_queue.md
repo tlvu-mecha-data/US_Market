@@ -448,7 +448,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0436 | AGBK | AGI Inc | banks | 800 |  | yes | 845K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0437 | BTDR | Bitdeer Technologies Group | banks | 798 | 963 | no | 50,272K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0438 | PHAR | Pharming Group N.V. | pharma_biotech | 791 | 386 | yes | 501K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0439 | GMRS | GMR Solutions Inc. | transportation | 787 | 5,967 | no | 10,308K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0439 | GMRS | GMR Solutions Inc. | transportation | 787 | 5,967 | no | 10,308K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0440 | WHK | WhiteHawk Minerals Corp. | energy | 783 | 71 | no | 4,588K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0441 | SANA | Sana Biotechnology, Inc. | pharma_biotech | 782 |  | no | 9,351K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0442 | GLUE | Monte Rosa Therapeutics, Inc. | pharma_biotech | 781 | 70 | no | 16,258K |  |  |  | Duet | done (HC small lane, Too hard) |

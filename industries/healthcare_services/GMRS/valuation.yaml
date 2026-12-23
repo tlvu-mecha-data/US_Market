@@ -1,0 +1,17 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: GMRS
+name: GMR Solutions Inc. (Global Medical Response)
+industry: healthcare_services
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: ambulance and air-medical operator, newly listed, losing money over the last year (Webull EPS TTM -$0.38) on ~$6B revenue; payment depends on insurers, Medicare and surprise-billing rules.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot and company profile, Dec 23, 2026.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit after a full year of profit as a public company.
+market:
+  price: 11.77
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 66.7

@@ -437,7 +437,7 @@ G-0435,KBDC,"Kayne Anderson BDC, Inc.",asset_managers_brokers,"Fund, SPAC, shell
 G-0436,AGBK,AGI Inc,banks,Banks,NYSE,800,$300M-$1B,,yes,845126,,,,True,Duet (mid/small financials lane),claimed
 G-0437,BTDR,Bitdeer Technologies Group,banks,Specialty and consumer finance,Nasdaq,798,$300M-$1B,963,no,50271588,,,,True,Duet (mid/small financials lane),claimed
 G-0438,PHAR,Pharming Group N.V.,pharma_biotech,Pharma and biotech,Nasdaq,791,$300M-$1B,386,yes,500874,,,,True,Duet,"done (HC small lane, Too hard)"
-G-0439,GMRS,GMR Solutions Inc.,transportation,Logistics and travel services,NYSE,787,$300M-$1B,"5,967",no,10307658,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0439,GMRS,GMR Solutions Inc.,transportation,Logistics and travel services,NYSE,787,$300M-$1B,"5,967",no,10307658,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0440,WHK,WhiteHawk Minerals Corp.,energy,Oil and gas producers,NYSE,783,$300M-$1B,71,no,4588047,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0441,SANA,"Sana Biotechnology, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,782,$300M-$1B,,no,9351130,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0442,GLUE,"Monte Rosa Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,781,$300M-$1B,70,no,16258268,,,,False,Duet,"done (HC small lane, Too hard)"
