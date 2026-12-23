@@ -848,7 +848,7 @@ G-0846,FNRN,FIRST NORTHERN COMMUNITY BANCORP,banks,Banks,Nasdaq,241,under $300M,
 G-0847,ALTG,ALTA EQUIPMENT GROUP INC.,business_services,Industrial and other distribution,NYSE,241,under $300M,"1,999",no,3622006,,,losing money,False,Duet,"done: Too hard (negative equity, losses, heavy interest)"
 G-0848,RNTZ,Rantizo,building_construction,Heavy and infrastructure construction,Nasdaq,241,under $300M,266,no,196794,,,losing money,True,Duet,open
 G-0849,RCKT,"ROCKET PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,241,under $300M,0,no,3565957,yes,,,False,Duet tech large,done: Too hard
-G-0850,HLP,Hongli Group Inc.,industrial_machinery,Industrial machinery,Nasdaq,239,under $300M,13,yes,181112,,fail,dilution 83%/yr; insiders 16%; data gaps: no balance sheet (empty twice),True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0850,HLP,Hongli Group Inc.,industrial_machinery,Industrial machinery,Nasdaq,239,under $300M,13,yes,181112,,fail,dilution 83%/yr; insiders 16%; data gaps: no balance sheet (empty twice),True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0851,FBLA,"FB Bancorp, Inc. /MD/",banks,Banks,Nasdaq,239,under $300M,38,no,1357295,,,losing money,False,Duet,open
 G-0852,WNEB,"Western New England Bancorp, Inc.",banks,Banks,Nasdaq,238,under $300M,88,yes,934800,,pass,buybacks -3%/yr; insiders 8%,False,Duet,done
 G-0853,RELL,"RICHARDSON ELECTRONICS, LTD.",business_services,Industrial and other distribution,Nasdaq,238,under $300M,239,yes,2891635,,pass,insiders 3%,False,Duet,done: Watch buy 6.43
