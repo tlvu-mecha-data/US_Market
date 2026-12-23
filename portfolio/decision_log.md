@@ -3806,3 +3806,6 @@ Elmira, New York bank (Chemung Canal Trust, becoming Canal Bank & Trust) with RO
 
 ## 2026-12-23 — BRBS (Blue Ridge Bankshares): Too hard (Duet, gap queue financial micro-caps)
 Virginia bank with losses in 2023-24 after fintech-partner problems and a regulatory agreement, recapitalised in 2024 (share count about 90M); about breakeven in the last 12 months. Price $3.40 vs book $2.98. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — FRST (Primis Financial): Too hard (Duet, gap queue financial micro-caps)
+Virginia bank with losses in 2023-24 and restated results; 2025 profit (ROE 15.6%) includes one-off gains. Price $12.72 vs book $17.57. Revisit after two clean years. Source: Webull snapshot and statements, Dec 23.
