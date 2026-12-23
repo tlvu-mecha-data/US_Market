@@ -668,3 +668,8 @@ Texas cold-pressed juice maker; IPO January 2026 at $7.50 ($20M raised). Only th
 ## 2026-12-23 — BVS (Bioventus) — Watch at $3.10 (Duet gap queue)
 - Price $10.51; about 17x owner earnings of about $65m; losses 2022-24 with write-downs; $239m debt. About 0%/yr.
 ## 2026-12-23 — OMER, NUTX, CRON, PHAR — Too hard (Duet gap queue)
+## 2026-12-23 — APT (Alpha Pro Tech): Watch (Duet, gap queue micro-caps)
+Buy price $5.57 vs $6.50 (Dec 23), ~12.5%/yr; intrinsic ~$7.96. No debt, cash $25.5M (~$2.46 a share), profitable every year since 2019, buybacks. Owner earnings ~$4.0M before interest; EV ~$38M. Sales flat since 2022; fails the 20c test only because of the 2020 mask boom.
+
+## 2026-12-23 — FTLF (FitLife Brands): Watch, high risk (Duet, gap queue micro-caps)
+Buy price $1.12 vs $6.80 (Dec 23), ~1%/yr; intrinsic ~$4.79. Debt-funded roll-up of supplement brands: legacy sales -24% in Q3 2026, net debt $38.6M vs cash $0.7M, fails the 20c test. Owner earnings ~$7.5M before interest.

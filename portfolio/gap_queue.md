@@ -1368,7 +1368,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1352 | WFCF | Where Food Comes From, Inc. | software | 67 | 25 | yes | 136K |  | pass | buybacks -5%/yr; insiders 87% | Duet | skipped: a safety check stopped the save (mid/small tech lane); leave out |
 | G-1353 | NUCL | Eagle Nuclear Energy Corp. | materials | 67 |  | no | 923K | yes |  |  | Duet | open |
 | G-1354 | AIRS | Airsculpt Technologies, Inc. | healthcare_services | 67 | 148 | no | 745K |  |  | losing money | Duet | open |
-| G-1355 | APT | ALPHA PRO TECH LTD | medical_devices | 67 | 64 | yes | 255K |  | pass | buybacks -6%/yr; insiders 18% | Duet | claimed (HC large lane) |
+| G-1355 | APT | ALPHA PRO TECH LTD | medical_devices | 67 | 64 | yes | 255K |  | pass | buybacks -6%/yr; insiders 18% | Duet | done: Watch, buy $5.57 (Duet HC large lane) |
 | G-1356 | MDRN | Modern Mining Technology Corp. | business_services | 67 |  | no | 219K | yes |  |  | Duet | open |
 | G-1357 | AMTX | AEMETIS, INC | materials | 67 | 259 | no | 1,179K |  |  | losing money | Duet | open |
 | G-1358 | AISP | Airship AI Holdings, Inc. | software | 66 | 23 | yes | 503K |  | fail | dilution 19%/yr; insiders 4% | Duet | done: Too hard (fails the micro-cap screen: dilution 19%/yr) |
@@ -1384,7 +1384,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1368 | XBIT | XBiotech Inc. | pharma_biotech | 65 | 2 | no | 147K |  |  | losing money | Duet | open |
 | G-1369 | YTRA | Yatra Online, Inc. | transportation | 64 | 88 | no | 121K |  |  | losing money | Duet | open |
 | G-1370 | RDZN | Roadzen Inc. | insurance | 64 | 65 | no | 594K |  |  | losing money | Duet | open |
-| G-1371 | FTLF | FITLIFE BRANDS, INC. | pharma_biotech | 64 | 103 | yes | 81K |  | pass | insiders 16% | Duet | claimed (HC large lane) |
+| G-1371 | FTLF | FITLIFE BRANDS, INC. | pharma_biotech | 64 | 103 | yes | 81K |  | pass | insiders 16% | Duet | done: Watch, buy $1.12 (Duet HC large lane) |
 | G-1372 | MRLN | Merlin, Inc. | it_services | 64 | 10 | no | 1,124K |  |  | losing money | Duet | claimed (mid/small tech lane) |
 | G-1373 | CVU | CPI AEROSTRUCTURES INC | aerospace_defense | 64 | 74 | yes | 210K |  | pass | insiders 32% | Duet | open |
 | G-1374 | VIOT | Viomi Technology Co., Ltd | tech_hardware | 64 | 249 | no | 59K |  |  | losing money | Duet | claimed (mid/small tech lane) |

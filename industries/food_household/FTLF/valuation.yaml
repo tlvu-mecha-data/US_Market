@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "FTLF"
+name: "FitLife Brands, Inc."
+industry: "food_household"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # debt-funded roll-up of supplement brands; legacy wholesale (GNC) shrinking ~30%; whey and fish-oil costs; net debt ~2.8x EBITDA; MOS 40%
+tailwind: headwind
+updated: "2026-12-23"
+source: "Webull annual statements 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Q3 2026 results coverage (Earnings Whispers via finviz, Nov 2026); Webull price 2026-12-23."
+notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-1371). Sports nutrition and supplement brands (FitLife, MusclePharm, MRC, Irwin Naturals bought 2025), sold online and through GNC. Q3 2026 revenue $25.6M: legacy $12.6M (-24%), Irwin $13.0M; adjusted EBITDA $3.3M (TTM $13.7M); net debt $38.6M."
+
+market:
+  price: 6.80
+  price_date: "2026-12-23"
+  price_source: "Webull"
+  diluted_shares_m: 9.91
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 6.094
+  long_term_debt: 33.104
+  lease_liabilities: 0
+  cash: 0.689
+  short_term_investments: 0
+  operating_cash_needed: 0.5
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 22.1, net_income: 8.8, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 27.9, net_income: 5.4, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 28.8, net_income: 4.4, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 52.7, net_income: 5.3, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0.5, other_adjustments: 0}
+  - {year: 2024, revenue: 64.5, net_income: 9.0, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 1.2, other_adjustments: 0}
+  - {year: 2025, revenue: 81.5, net_income: 6.3, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 1.8, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 7.5    # UNLEVERED [Inference]. Last-12-month operating income ~$11.3M (2.27 + 3.06 + 3.36 + 2.66) x (1 - 24% tax)
+                                    # = ~$8.6M; cut to ~$7.5M because legacy wholesale keeps shrinking and input costs are rising.
+                                    # Capex is tiny; amortization of bought brands is not a cash cost.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.01                  # [Inference] organic decline, offset only by new deals
+  growth_6_10: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8                 # cash goes to debt paydown
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

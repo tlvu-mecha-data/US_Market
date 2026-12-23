@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "APT"
+name: "Alpha Pro Tech, Ltd."
+industry: "medical_devices"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # micro-cap but no debt, profitable every year 2019-2026, steady buybacks; sales flat since 2022; tariffs on imported product; MOS 30%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; Webull price 2026-12-23."
+notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-1355). Two businesses: building supply (housewrap, synthetic roof underlayment) about 2/3 of sales, and disposable protective apparel and face masks about 1/3. 2020 was a one-off mask boom. Q2-Q3 2026 sales $18.7M and $16.6M with operating income about $2.0M each; Q1 2026 weaker."
+
+market:
+  price: 6.50
+  price_date: "2026-12-23"
+  price_source: "Webull"
+  diluted_shares_m: 10.37
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 25.546
+  short_term_investments: 0
+  operating_cash_needed: 2
+  minority_interest: 0
+  non_operating_assets: 5.8    # long-term investment (equity stake in an Indian joint venture) [Inference]
+
+history:
+  - {year: 2019, revenue: 46.7, net_income: 3.0, dividends: 0, buybacks_net: , equity_end: , d_and_a: 0.6, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 102.7, net_income: 26.9, dividends: 0, buybacks_net: , equity_end: , d_and_a: 0.7, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 68.6, net_income: 6.8, dividends: 0, buybacks_net: , equity_end: , d_and_a: 0.8, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 62.0, net_income: 3.3, dividends: 0, buybacks_net: , equity_end: , d_and_a: 0.8, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 61.2, net_income: 4.2, dividends: 0, buybacks_net: , equity_end: , d_and_a: 0.9, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 57.8, net_income: 3.9, dividends: 0, buybacks_net: , equity_end: , d_and_a: 0.9, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 59.1, net_income: 3.5, dividends: 0, buybacks_net: , equity_end: , d_and_a: 0.9, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 4.0    # UNLEVERED [Inference]. Last-12-month operating income ~$5.5M (Q4 2025 $0.95M + 2026 $0.58M,
+                                    # $2.01M, $1.97M) x (1 - 24% tax) = ~$4.2M; trimmed a little because 2022-25 ran ~$3.4-4.1M a year.
+                                    # Interest on the cash left out (cash taken off EV). Capex ~ D&A.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.03                  # [Guess] sales flat 2022-25, better in 2026
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8                 # no dividend; buybacks (shares 14.0M in 2020 to 10.2M)
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
