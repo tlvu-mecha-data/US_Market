@@ -611,23 +611,23 @@ G-0609,NRIM,NORTHRIM BANCORP INC,banks,Banks,Nasdaq,459,$300M-$1B,215,yes,407448
 G-0610,MAGN,Magnera Corp,materials,Paper and packaging,NYSE,457,$300M-$1B,"3,296",no,4920359,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0611,BSRR,SIERRA BANCORP,banks,Banks,Nasdaq,454,$300M-$1B,157,yes,2532450,,,,False,Duet (mid/small financials lane),claimed
 G-0612,RZLT,"Rezolute, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,448,$300M-$1B,,no,8251802,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0613,OBT,"Orange County Bancorp, Inc. /DE/",banks,Banks,Nasdaq,448,$300M-$1B,128,yes,1798941,,,,False,Duet,open
+G-0613,OBT,"Orange County Bancorp, Inc. /DE/",banks,Banks,Nasdaq,448,$300M-$1B,128,yes,1798941,,,,False,Duet,claimed (HC small lane)
 G-0614,ALMS,ALUMIS INC.,pharma_biotech,Pharma and biotech,Nasdaq,445,$300M-$1B,7,no,8715390,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0615,PBAM,"Private Bancorp of America, Inc.",banks,Banks,Nasdaq,444,$300M-$1B,105,yes,7807503,,,,False,Duet,open
+G-0615,PBAM,"Private Bancorp of America, Inc.",banks,Banks,Nasdaq,444,$300M-$1B,105,yes,7807503,,,,False,Duet,claimed (HC small lane)
 G-0616,CTMX,"CytomX Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,444,$300M-$1B,14,no,6739103,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0617,PEPG,PepGen Inc.,pharma_biotech,Pharma and biotech,Nasdaq,439,$300M-$1B,,no,9710348,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0618,ASPI,ASP Isotopes Inc.,materials,Specialty chemicals and coatings,Nasdaq,439,$300M-$1B,31,no,15773582,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0619,RGNX,REGENXBIO Inc.,pharma_biotech,Pharma and biotech,Nasdaq,438,$300M-$1B,154,no,8246896,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0620,HBCP,"HOME BANCORP, INC.",banks,Banks,Nasdaq,437,$300M-$1B,154,yes,4392644,,,,False,Duet,open
+G-0620,HBCP,"HOME BANCORP, INC.",banks,Banks,Nasdaq,437,$300M-$1B,154,yes,4392644,,,,False,Duet,claimed (HC small lane)
 G-0621,MASS,908 Devices Inc.,industrial_machinery,Measurement and test instruments,Nasdaq,437,$300M-$1B,66,no,3463415,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0622,MFI,mF International Ltd,it_services,IT services,Nasdaq,436,$300M-$1B,4,no,13912,,,thin trading ~$14K/day,True,Duet tech large,done: Too hard
 G-0623,ASPE,"Aspen Neuroscience, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,435,$300M-$1B,,no,4617613,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0624,BTGO,"BITGO HOLDINGS, INC.",banks,Specialty and consumer finance,NYSE,433,$300M-$1B,"17,180",no,6753653,,,,False,Duet,open
+G-0624,BTGO,"BITGO HOLDINGS, INC.",banks,Specialty and consumer finance,NYSE,433,$300M-$1B,"17,180",no,6753653,,,,False,Duet,claimed (HC small lane)
 G-0625,DNA,"Ginkgo Bioworks Holdings, Inc.",pharma_biotech,Pharma and biotech,NYSE,433,$300M-$1B,101,no,11361671,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0626,CZNC,CITIZENS & NORTHERN CORP,banks,Banks,Nasdaq,431,$300M-$1B,152,yes,1805833,,,,False,Duet,open
+G-0626,CZNC,CITIZENS & NORTHERN CORP,banks,Banks,Nasdaq,431,$300M-$1B,152,yes,1805833,,,,False,Duet,claimed (HC small lane)
 G-0627,GOTU,Gaotu Techedu Inc.,business_services,Education,NYSE,430,$300M-$1B,"1,031",no,907263,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0628,CTEV,Claritev Corp,business_services,"Business services (payments, security, other)",NYSE,430,$300M-$1B,"1,018",no,3253788,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0629,FMAO,FARMERS & MERCHANTS BANCORP INC,banks,Banks,Nasdaq,428,$300M-$1B,134,yes,1865117,,,,False,Duet,open
+G-0629,FMAO,FARMERS & MERCHANTS BANCORP INC,banks,Banks,Nasdaq,428,$300M-$1B,134,yes,1865117,,,,False,Duet,claimed (HC small lane)
 G-0630,QVCG,"QVC Group, Inc.",retail,E-commerce,Nasdaq,428,$300M-$1B,"8,083",yes,5004802,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0631,PBFS,"Pioneer Bancorp, Inc./MD",banks,Banks,Nasdaq,427,$300M-$1B,107,yes,382183,,,,False,Duet,open
 G-0632,SPRY,"ARS Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,426,$300M-$1B,122,no,6188955,,,,False,Duet,"done (HC small lane, Too hard)"

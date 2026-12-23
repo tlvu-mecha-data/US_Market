@@ -622,23 +622,23 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0610 | MAGN | Magnera Corp | materials | 457 | 3,296 | no | 4,920K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0611 | BSRR | SIERRA BANCORP | banks | 454 | 157 | yes | 2,532K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0612 | RZLT | Rezolute, Inc. | pharma_biotech | 448 |  | no | 8,252K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0613 | OBT | Orange County Bancorp, Inc. /DE/ | banks | 448 | 128 | yes | 1,799K |  |  |  | Duet | open |
+| G-0613 | OBT | Orange County Bancorp, Inc. /DE/ | banks | 448 | 128 | yes | 1,799K |  |  |  | Duet | claimed (HC small lane) |
 | G-0614 | ALMS | ALUMIS INC. | pharma_biotech | 445 | 7 | no | 8,715K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0615 | PBAM | Private Bancorp of America, Inc. | banks | 444 | 105 | yes | 7,808K |  |  |  | Duet | open |
+| G-0615 | PBAM | Private Bancorp of America, Inc. | banks | 444 | 105 | yes | 7,808K |  |  |  | Duet | claimed (HC small lane) |
 | G-0616 | CTMX | CytomX Therapeutics, Inc. | pharma_biotech | 444 | 14 | no | 6,739K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0617 | PEPG | PepGen Inc. | pharma_biotech | 439 |  | no | 9,710K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0618 | ASPI | ASP Isotopes Inc. | materials | 439 | 31 | no | 15,774K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0619 | RGNX | REGENXBIO Inc. | pharma_biotech | 438 | 154 | no | 8,247K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0620 | HBCP | HOME BANCORP, INC. | banks | 437 | 154 | yes | 4,393K |  |  |  | Duet | open |
+| G-0620 | HBCP | HOME BANCORP, INC. | banks | 437 | 154 | yes | 4,393K |  |  |  | Duet | claimed (HC small lane) |
 | G-0621 | MASS | 908 Devices Inc. | industrial_machinery | 437 | 66 | no | 3,463K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0622 | MFI | mF International Ltd | it_services | 436 | 4 | no | 14K |  |  | thin trading ~$14K/day | Duet tech large | done: Too hard |
 | G-0623 | ASPE | Aspen Neuroscience, Inc. | pharma_biotech | 435 |  | no | 4,618K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0624 | BTGO | BITGO HOLDINGS, INC. | banks | 433 | 17,180 | no | 6,754K |  |  |  | Duet | open |
+| G-0624 | BTGO | BITGO HOLDINGS, INC. | banks | 433 | 17,180 | no | 6,754K |  |  |  | Duet | claimed (HC small lane) |
 | G-0625 | DNA | Ginkgo Bioworks Holdings, Inc. | pharma_biotech | 433 | 101 | no | 11,362K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0626 | CZNC | CITIZENS & NORTHERN CORP | banks | 431 | 152 | yes | 1,806K |  |  |  | Duet | open |
+| G-0626 | CZNC | CITIZENS & NORTHERN CORP | banks | 431 | 152 | yes | 1,806K |  |  |  | Duet | claimed (HC small lane) |
 | G-0627 | GOTU | Gaotu Techedu Inc. | business_services | 430 | 1,031 | no | 907K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0628 | CTEV | Claritev Corp | business_services | 430 | 1,018 | no | 3,254K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0629 | FMAO | FARMERS & MERCHANTS BANCORP INC | banks | 428 | 134 | yes | 1,865K |  |  |  | Duet | open |
+| G-0629 | FMAO | FARMERS & MERCHANTS BANCORP INC | banks | 428 | 134 | yes | 1,865K |  |  |  | Duet | claimed (HC small lane) |
 | G-0630 | QVCG | QVC Group, Inc. | retail | 428 | 8,083 | yes | 5,005K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0631 | PBFS | Pioneer Bancorp, Inc./MD | banks | 427 | 107 | yes | 382K |  |  |  | Duet | open |
 | G-0632 | SPRY | ARS Pharmaceuticals, Inc. | pharma_biotech | 426 | 122 | no | 6,189K |  |  |  | Duet | done (HC small lane, Too hard) |
