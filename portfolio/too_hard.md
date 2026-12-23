@@ -3226,3 +3226,4 @@ by the screening code; move one here when a person has looked at it.
 | BETR | banks | 2026-12-23 | unpredictable cash flow | Better Home & Finance: Online mortgage lender losing money (last 12 months about -$10 a share). (Webull, Duet) | n/a |
 | HRZN | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Horizon Technology Finance: Venture-debt lender losing money on loan write-downs; price $3.14 vs book $5.56; 23% dividend yield points to a cut. (Webull, Duet) | n/a |
 | ORBS | banks | 2026-12-23 | unpredictable cash flow | Eightco Holdings: Crypto-treasury company losing money; 383M shares; price $0.56. (Webull, Duet) | n/a |
+| HKD | banks | 2026-12-23 | hard to verify | AMTD Digital: Hong Kong group; balance sheet data stale (2021) and in HKD; share count up about 23% a year; price $0.63. (Webull, Duet) | n/a |

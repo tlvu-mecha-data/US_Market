@@ -3410,3 +3410,6 @@ Venture-debt lender losing money on loan write-downs; price $3.14 vs book $5.56;
 
 ## 2026-12-23 — ORBS (Eightco Holdings): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company losing money; 383M shares; price $0.56. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — HKD (AMTD Digital): Too hard (Duet, gap queue financial micro-caps)
+Hong Kong group; balance sheet data stale (2021) and in HKD; share count up about 23% a year; price $0.63. Source: Webull snapshot and statements, Dec 23.
