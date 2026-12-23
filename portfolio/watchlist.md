@@ -8,7 +8,7 @@ Rules: buy price = min(intrinsic value × (1 − margin of safety), highest pric
 adjusted by risk. ROE uses start-of-year equity; "$ per $1 retained" must be ≥ 20%.
 
 <!-- AUTO_TABLE:START -->
-_Generated 2026-12-22 by `tools/portfolio.py`. Do not edit between the markers._
+_Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 
 ### Holding
 
