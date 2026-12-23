@@ -2014,7 +2014,7 @@ G-2012,SINT,"Sintx Technologies, Inc.",medical_devices,Medical devices and suppl
 G-2013,CHOW,ChowChow Cloud International Holdings Ltd,software,Software,NYSE,9,under $300M,70,no,125941,,,losing money,True,Duet,open
 G-2014,ZTG,Zenta Group Co Ltd,business_services,Management consulting and services,Nasdaq,9,under $300M,2,no,118266,,,losing money,True,Duet,open
 G-2015,TURB,"Turbo Energy, S.A.",tech_hardware,Electronic components,Nasdaq,9,under $300M,14,yes,33363,,pass,insiders 0%; data gaps: no balance sheet; EUR; thin trading ~$33K/day,True,Duet,"done: Too hard (price under $1, profits too thin, data gaps)"
-G-2016,LZMH,LZ Technology Holdings Ltd,it_services,IT services,Nasdaq,9,under $300M,35,yes,19118,,pass,data gaps: no balance sheet data; no insider holdings data; thin trading ~$19K/day,True,Duet,claimed (mid/small tech lane)
+G-2016,LZMH,LZ Technology Holdings Ltd,it_services,IT services,Nasdaq,9,under $300M,35,yes,19118,,pass,data gaps: no balance sheet data; no insider holdings data; thin trading ~$19K/day,True,Duet,"done: Too hard (price collapse, under $1, data gaps)"
 G-2017,GLXG,Galaxy Payroll Group Ltd,business_services,"Business services (payments, security, other)",Nasdaq,9,under $300M,4,no,1310385,,,losing money,True,Duet,open
 G-2018,MODD,"Modular Medical, Inc.",medical_devices,Medical devices and supplies,Nasdaq,9,under $300M,,no,129404,yes,,,False,Duet,open
 G-2019,SNSC,SunScout Holding Ltd,semiconductors,Semiconductors,NYSE,9,under $300M,5,,100146,,,losing money,True,Duet,open

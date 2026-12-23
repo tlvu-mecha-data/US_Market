@@ -2025,7 +2025,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2013 | CHOW | ChowChow Cloud International Holdings Lt | software | 9 | 70 | no | 126K |  |  | losing money | Duet | open |
 | G-2014 | ZTG | Zenta Group Co Ltd | business_services | 9 | 2 | no | 118K |  |  | losing money | Duet | open |
 | G-2015 | TURB | Turbo Energy, S.A. | tech_hardware | 9 | 14 | yes | 33K |  | pass | insiders 0%; data gaps: no balance sheet; EUR; thin trading ~$33K/day | Duet | done: Too hard (price under $1, profits too thin, data gaps) |
-| G-2016 | LZMH | LZ Technology Holdings Ltd | it_services | 9 | 35 | yes | 19K |  | pass | data gaps: no balance sheet data; no insider holdings data; thin trading ~$19K/day | Duet | claimed (mid/small tech lane) |
+| G-2016 | LZMH | LZ Technology Holdings Ltd | it_services | 9 | 35 | yes | 19K |  | pass | data gaps: no balance sheet data; no insider holdings data; thin trading ~$19K/day | Duet | done: Too hard (price collapse, under $1, data gaps) |
 | G-2017 | GLXG | Galaxy Payroll Group Ltd | business_services | 9 | 4 | no | 1,310K |  |  | losing money | Duet | open |
 | G-2018 | MODD | Modular Medical, Inc. | medical_devices | 9 |  | no | 129K | yes |  |  | Duet | open |
 | G-2019 | SNSC | SunScout Holding Ltd | semiconductors | 9 | 5 |  | 100K |  |  | losing money | Duet | open |
