@@ -1001,7 +1001,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0985 | WHWK | Whitehawk Therapeutics, Inc. | pharma_biotech | 174 | 7 | no | 1,180K |  |  | losing money | Duet | open |
 | G-0986 | MSB | MESABI TRUST | real_estate | 174 | 11 | yes | 1,548K |  | pass | insiders 0% | Duet | open |
 | G-0987 | AEYE | AUDIOEYE INC | software | 173 | 43 | no | 3,422K |  |  | losing money | Duet | claimed (mid/small tech lane) |
-| G-0988 | AEHL | Antelope Enterprise Holdings Ltd | telecom_cable | 173 | 189,212 | no | 8,747K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-0988 | AEHL | Antelope Enterprise Holdings Ltd | telecom_cable | 173 | 189,212 | no | 8,747K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-0989 | ABLV | Able View Global Inc. | retail | 173 | 67 | yes | 144K |  | pass | insiders 0%; data gaps: balance sheet stale (2023-03-31) | Duet | done (consumer large lane, 2026-12-23) |
 | G-0990 | EPRX | EUPRAXIA PHARMACEUTICALS INC. | pharma_biotech | 172 | 0 | no | 9,583K | yes |  |  | Duet | open |
 | G-0991 | ABEO | ABEONA THERAPEUTICS INC. | pharma_biotech | 172 | 47 | no | 3,241K |  |  | losing money | Duet | open |
