@@ -749,7 +749,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0737 | FSBW | FS Bancorp, Inc. | banks | 301 | 159 | yes | 1,657K |  |  |  | Duet | open |
 | G-0738 | INFU | InfuSystem Holdings, Inc | medical_devices | 301 | 144 | yes | 2,420K |  |  |  | Duet | done (HC small lane, Watch $3.80) |
 | G-0739 | SNDL | SNDL Inc. | pharma_biotech | 299 | 639 | no | 1,774K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
-| G-0740 | TWI | TITAN INTERNATIONAL INC | materials | 299 | 1,737 | no | 3,079K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0740 | TWI | TITAN INTERNATIONAL INC | materials | 299 | 1,737 | no | 3,079K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-0741 | III | Information Services Group Inc. | business_services | 299 | 252 | yes | 1,778K |  | pass | insiders 20% | Duet | done: Watch buy 2.07 |
 | G-0742 | ALIT | Alight, Inc. / Delaware | business_services | 299 | 2,201 | no | 7,019K |  |  | losing money | Duet | done: Too hard (heavy debt after a $3.2B write-down) |
 | G-0743 | GBLI | Global Indemnity Group, LLC | insurance | 297 | 455 | yes | 190K |  | pass | insiders 36% | Duet | done |

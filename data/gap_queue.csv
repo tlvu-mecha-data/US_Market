@@ -738,7 +738,7 @@ G-0736,CFFI,C & F FINANCIAL CORP,banks,Banks,Nasdaq,301,$300M-$1B,151,yes,338722
 G-0737,FSBW,"FS Bancorp, Inc.",banks,Banks,Nasdaq,301,$300M-$1B,159,yes,1656744,,,,False,Duet,open
 G-0738,INFU,"InfuSystem Holdings, Inc",medical_devices,Medical devices and supplies,NYSE,301,$300M-$1B,144,yes,2419620,,,,False,Duet,"done (HC small lane, Watch $3.80)"
 G-0739,SNDL,SNDL Inc.,pharma_biotech,Pharma and biotech,Nasdaq,299,under $300M,639,no,1774216,,,losing money,True,Duet,"done: Too hard, losing money (Duet HC large lane)"
-G-0740,TWI,TITAN INTERNATIONAL INC,materials,Steel and primary metals,NYSE,299,under $300M,"1,737",no,3078513,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0740,TWI,TITAN INTERNATIONAL INC,materials,Steel and primary metals,NYSE,299,under $300M,"1,737",no,3078513,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0741,III,Information Services Group Inc.,business_services,Management consulting and services,Nasdaq,299,under $300M,252,yes,1778304,,pass,insiders 20%,False,Duet,done: Watch buy 2.07
 G-0742,ALIT,"Alight, Inc. / Delaware",business_services,"Business services (payments, security, other)",NYSE,299,under $300M,"2,201",no,7019190,,,losing money,False,Duet,claimed (mid/small tech lane)
 G-0743,GBLI,"Global Indemnity Group, LLC",insurance,Property and casualty insurance,Nasdaq,297,under $300M,455,yes,190090,,pass,insiders 36%,False,Duet,done
