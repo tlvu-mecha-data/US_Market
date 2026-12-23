@@ -1014,7 +1014,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1003 | BVFL | BV Financial, Inc. | banks | 165 | 40 | yes | 382K |  | pass | insiders 16% | Duet | done |
 | G-1002 | SMID | SMITH MIDLAND CORP | materials | 165 | 91 | yes | 1,365K |  | pass | insiders 15% | Duet | done: Too hard |
 | G-1004 | KRMD | KORU Medical Systems, Inc. | medical_devices | 164 | 43 | no | 1,799K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1005 | PAMT | PAMT CORP | transportation | 164 | 610 | no | 281K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1005 | PAMT | PAMT CORP | transportation | 164 | 610 | no | 281K |  |  | losing money | Duet | done: Too hard (losing money for two years) |
 | G-1006 | GPJA | GEORGIA POWER CO | utilities | 163 |  | no | 930K | yes |  |  | Duet tech large | excluded: not common stock |
 | G-1007 | RNAC | Cartesian Therapeutics, Inc. | pharma_biotech | 163 | 1 | no | 2,138K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1008 | SBFG | SB FINANCIAL GROUP, INC. | banks | 163 | 70 | yes | 1,766K |  | pass | buybacks -3%/yr; insiders 7% | Duet | done |

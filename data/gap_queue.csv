@@ -1003,7 +1003,7 @@ G-1001,NEN,NEW ENGLAND REALTY ASSOCIATES LIMITED PARTNERSHIP,real_estate,Real es
 G-1002,SMID,SMITH MIDLAND CORP,materials,"Glass, cement and stone",Nasdaq,165,under $300M,91,yes,1364918,,pass,insiders 15%,False,Duet,done: Too hard
 G-1003,BVFL,"BV Financial, Inc.",banks,Banks,Nasdaq,165,under $300M,40,yes,382309,,pass,insiders 16%,False,Duet,done
 G-1004,KRMD,"KORU Medical Systems, Inc.",medical_devices,Medical devices and supplies,Nasdaq,164,under $300M,43,no,1798797,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-1005,PAMT,PAMT CORP,transportation,Trucking and ground transport,Nasdaq,164,under $300M,610,no,280553,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1005,PAMT,PAMT CORP,transportation,Trucking and ground transport,Nasdaq,164,under $300M,610,no,280553,,,losing money,False,Duet,done: Too hard (losing money for two years)
 G-1006,GPJA,GEORGIA POWER CO,utilities,Electric and gas utilities,NYSE,163,under $300M,,no,929855,yes,,,False,Duet tech large,excluded: not common stock
 G-1007,RNAC,"Cartesian Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,163,under $300M,1,no,2138379,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1008,SBFG,"SB FINANCIAL GROUP, INC.",banks,Banks,Nasdaq,163,under $300M,70,yes,1766274,,pass,buybacks -3%/yr; insiders 7%,False,Duet,done
