@@ -410,6 +410,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CALM](../industries/food_household/CALM/research.md) | food_household | neutral | $64.13 | 2026-12-22 | $74.58 | **$40.78** | 57.3% above | 3.9% | — | 19.1% | EV/OE 13.0x | 2026-12-22 |
 |  | [TRMK](../industries/banks/TRMK/research.md) | banks | neutral | $37.34 | 2026-12-22 | $33.62 | **$23.72** | 57.4% above | 8.8% | 9.7% | 15.4% | P/B 1.03x | 2026-12-22 |
 |  | [PB](../industries/banks/PB/research.md) | banks | neutral | $61.90 | 2026-12-22 | $52.41 | **$39.30** | 57.5% above | 10.8% | 7.4% | 0.2% | P/B 0.76x | 2026-12-22 |
+|  | [ITIC](../industries/insurance/ITIC/research.md) | insurance | neutral | $222.68 | 2026-12-22 | $201.80 | **$141.26** | 57.6% above | 9.4% | — | — | P/B 1.43x | 2026-12-23 |
 |  | [AOS](../industries/building_construction/AOS/research.md) | building_construction | neutral | $61.06 | 2026-12-22 | $58.81 | **$38.70** | 57.8% above | 8.6% | — | 9.3% | EV/OE 17.2x | 2026-12-22 |
 |  | [PRK](../industries/banks/PRK/research.md) | banks | neutral | $155.20 | 2026-12-22 | $135.47 | **$98.29** | 57.9% above | 8.5% | 13.5% | 14.7% | P/B 1.64x | 2026-12-22 |
 |  | [FIVE](../industries/retail/FIVE/research.md) | retail | neutral | $175.45 | 2026-12-22 | $191.80 | **$111.09** | 57.9% above | 8.4% | 22.6% | 24.7% | EV/OE 22.9x | 2026-12-22 |

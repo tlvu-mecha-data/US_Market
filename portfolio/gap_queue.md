@@ -643,7 +643,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0631 | PBFS | Pioneer Bancorp, Inc./MD | banks | 427 | 107 | yes | 382K |  |  |  | Duet | claimed (HC small lane) |
 | G-0632 | SPRY | ARS Pharmaceuticals, Inc. | pharma_biotech | 426 | 122 | no | 6,189K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0633 | TLWR | Talawar Tx Inc. | pharma_biotech | 424 |  | no | 471K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0634 | ITIC | INVESTORS TITLE CO | insurance | 424 | 302 | yes | 7,167K |  |  |  | Duet | claimed (HC small lane) |
+| G-0634 | ITIC | INVESTORS TITLE CO | insurance | 424 | 302 | yes | 7,167K |  |  |  | Duet | done (HC small lane, Watch $141.26) |
 | G-0635 | GYRE | GYRE THERAPEUTICS, INC. | pharma_biotech | 422 | 131 | no | 1,824K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0636 | CSHR | CoinShares PLC | asset_managers_brokers | 421 | 63 | yes | 3,807K |  |  |  | Duet | claimed (HC small lane) |
 | G-0637 | STTK | Shattuck Labs, Inc. | pharma_biotech | 421 | 1 | no | 6,385K | yes |  |  | Duet | done (HC small lane, Too hard) |

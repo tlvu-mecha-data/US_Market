@@ -1,0 +1,23 @@
+# ITIC — Investors Title Company
+
+| | |
+|---|---|
+| Industry | insurance |
+| Updated | 2026-12-23 |
+| Status | **Watch** |
+| Buy price | **$141.26** (intrinsic $201.80, P/B on 12% ROE) vs $222.68 (Webull close 2026-12-22) |
+| Expected return at today's price | about 9.4%/yr |
+| Risk | Medium |
+
+> Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
+> Deep dive in Duet (2026-12-23), lean pass, from the gap queue. Valued as a financial (methodology/06_banks.md).
+
+## Risk screen
+Only about 1.9m shares, and about 25% don't trade [Fact: Webull], held by the founding Fine family [Reference; TODO: proxy]. Pays a small regular dividend ($1.84) plus occasional special dividends [Fact: Webull dps; Reference on specials]. Not checked (SEC site blocked): auditor changes, related-party loans, regulatory orders, loan quality.
+
+## Business and numbers
+Premiums earned $279m (2021), $250m, $172m, $205m, $216m (2025); claims costs $88-149m; investment income up from $20m to $34m [Fact: Webull]. A cyclical business, but it made money every year shown [Fact: Webull].
+
+## Valuation
+Book value $155.46 a share; sustainable ROE about 12%, keeping 85% of profit, exit at
+1.3x book: value $201.80, buy price $141.26.
