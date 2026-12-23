@@ -1811,7 +1811,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1799 | XOS | Xos, Inc. | autos | 19 | 27 | no | 127K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1800 | GRNQ | Greenpro Capital Corp. | business_services | 19 | 2 | no | 140K |  |  | losing money | Duet tech large | done: Too hard |
 | G-1801 | FGC | FG Communities Holdings Inc. | banks | 19 | 2 | no | 347K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
-| G-1802 | BCHT | Birchtech Corp. | industrial_machinery | 19 | 17 | no | 101K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1802 | BCHT | Birchtech Corp. | industrial_machinery | 19 | 17 | no | 101K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1804 | DCGO | DocGo Inc. | transportation | 19 | 328 | no | 1,347K |  |  | losing money | Duet tech large | claimed |
 | G-1803 | FEDU | Four Seasons Education (Cayman) Inc. | business_services | 19 | 37 | yes | 33K |  | pass | insiders 15%; data gaps: CNY; balance sheet dated 2021; thin trading ~$33K/day | Duet | done (HC small lane, Too hard) |
 | G-1805 | LSF | Laird Superfood, Inc. | food_household | 19 | 111 | no | 74K |  |  | losing money | Duet | done (HC small lane, Too hard) |
