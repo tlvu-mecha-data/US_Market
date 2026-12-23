@@ -3497,3 +3497,7 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 ## 2026-12-23 — FMAO — Watch at $18.30 (Duet gap queue)
 - P/B on 10% sustainable ROE; about 7.2% a year at $31.03.
 ## 2026-12-23 — BTGO (BitGo) — Too hard (Duet gap queue): losing money, crypto-linked
+
+## 2026-12-23 — ETS — Too hard (Duet, gap queue micro-cap)
+- ETS: Too hard. Losing money, tiny revenue, Nasdaq notice.
+- Revisit: after real revenue and a year of profit.
