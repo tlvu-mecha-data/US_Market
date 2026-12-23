@@ -2252,3 +2252,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — RBNE — Too hard (Duet tech large, gap queue micro-cap)
 - RBNE: Too hard (dilution). revenue about $891M on the gap list; gap list screen: losing money; losses (EPS TTM -52.36); price $1.14 vs a 52-week high of $1097.05, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.3M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — ZCMD — Too hard (Duet tech large, gap queue micro-cap)
+- ZCMD: Too hard (dilution). revenue about $497M on the gap list; gap list screen: losing money; losses (EPS TTM -26283.6); price $1.57 vs a 52-week high of $119799, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.2M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
