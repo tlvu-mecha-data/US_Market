@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: ASRV
+name: AmeriServ Financial, Inc. (Johnstown, Pennsylvania; parent of AmeriServ Financial Bank)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share (Webull). Sustainable ROE 6.0% [Inference]: ROE 3-7% 2020-25, 10% in Q3 2026.'
+market:
+  price: 4.5
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 16.989
+history:
+- year: 2020
+  net_income: 0.2695
+  dividends: null
+  buybacks_net: 0
+  equity_end: 6.1195
+- year: 2021
+  net_income: 0.4132
+  dividends: null
+  buybacks_net: 0
+  equity_end: 6.8231
+- year: 2022
+  net_income: 0.4344
+  dividends: null
+  buybacks_net: 0
+  equity_end: 6.2028
+- year: 2023
+  net_income: -0.1952
+  dividends: null
+  buybacks_net: 0
+  equity_end: 5.9646
+- year: 2024
+  net_income: 0.2143
+  dividends: null
+  buybacks_net: 0
+  equity_end: 6.4923
+- year: 2025
+  net_income: 0.3395
+  dividends: null
+  buybacks_net: 0
+  equity_end: 7.2213
+financial:
+  bvps: 7.18
+  sustainable_roe: 0.06
+  retention: 0.75
+  eps_normalized: 0.43
+  growth_1_5: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: SRBK
+name: SR Bancorp, Inc. (Somerset Regal Bank)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: tangible book per share Sep 30, 2026. Sustainable ROE 3.5% [Inference]: ROE about 1-3% since its 2023 conversion.'
+market:
+  price: 17.76
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 7.917
+history:
+- year: 2021
+  net_income: 0.1751
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.0789
+- year: 2022
+  net_income: 0.262
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.559
+- year: 2023
+  net_income: 0.2175
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.0986
+- year: 2024
+  net_income: -1.5892
+  dividends: null
+  buybacks_net: 0
+  equity_end: 20.9807
+- year: 2025
+  net_income: 0.6082
+  dividends: null
+  buybacks_net: 0
+  equity_end: 21.8339
+- year: 2026
+  net_income: 0.4391
+  dividends: null
+  buybacks_net: 0
+  equity_end: 22.9124
+financial:
+  bvps: 19.83
+  sustainable_roe: 0.035
+  retention: 0.9
+  eps_normalized: 0.69
+  growth_1_5: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

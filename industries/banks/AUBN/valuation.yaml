@@ -1,6 +1,6 @@
-# Input for tools/valuation.py (Duet, gap queue financial micro-caps, 2026-12-23). Per-share history.
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
 ticker: AUBN
-name: "Auburn National Bancorporation, Inc."
+name: Auburn National Bancorporation, Inc. (AuburnBank)
 industry: banks
 type: financial
 status: watch
@@ -8,8 +8,8 @@ too_hard_reason: ''
 risk: high
 tailwind: neutral
 updated: '2026-12-23'
-source: "Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (finviz copy)"
-notes: "Micro-cap deep dive 2026-12-23 (Duet). Book per share Sep 30, 2026, company release. Sustainable ROE 9% [Inference]: ROE 7-12% 2020-25 except 2023 (1.9%, securities sale), about 10% annualized in 9M 2026."
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026. Sustainable ROE 8.5% [Inference]: ROE 2-12% 2020-25, 10.7% in Q3 2026.'
 market:
   price: 27.49
   price_date: '2026-12-23'
@@ -48,13 +48,13 @@ history:
   equity_end: 26.3483
 financial:
   bvps: 25.74
-  sustainable_roe: 0.09
-  retention: 0.7
-  eps_normalized: 2.32
+  sustainable_roe: 0.085
+  retention: 0.5
+  eps_normalized: 2.19
   growth_1_5: 0.03
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.0
+  exit_pb: 0.63
   holding_years: 5
   target_return: 0.2
   margin_of_safety: 0.4

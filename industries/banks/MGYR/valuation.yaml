@@ -1,0 +1,55 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: MGYR
+name: Magyar Bancorp, Inc. (Magyar Bank)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026. Sustainable ROE 9.5% [Inference]: ROE 7-10% every year 2021-26, 9.6% in FY2026.'
+market:
+  price: 20.98
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 6.457
+history:
+- year: 2021
+  net_income: 1.0137
+  dividends: null
+  buybacks_net: 0
+  equity_end: 13.7565
+- year: 2022
+  net_income: 1.1677
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.6034
+- year: 2023
+  net_income: 1.1999
+  dividends: null
+  buybacks_net: 0
+  equity_end: 15.7008
+- year: 2024
+  net_income: 1.2273
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.9829
+- year: 2025
+  net_income: 1.5642
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.3397
+financial:
+  bvps: 19.85
+  sustainable_roe: 0.095
+  retention: 0.8
+  eps_normalized: 1.89
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.74
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

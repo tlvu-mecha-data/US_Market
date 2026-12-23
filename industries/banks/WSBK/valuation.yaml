@@ -1,0 +1,50 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: WSBK
+name: Winchester Bancorp, Inc. (Winchester Savings Bank)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026. Sustainable ROE 4.0% [Inference]: ROE about 4% (Q1 FY2027).'
+market:
+  price: 14.6
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 9.295
+history:
+- year: 2023
+  net_income: 0.4475
+  dividends: null
+  buybacks_net: 0
+  equity_end: 8.2886
+- year: 2024
+  net_income: 0.0846
+  dividends: null
+  buybacks_net: 0
+  equity_end: 8.6374
+- year: 2025
+  net_income: -0.0945
+  dividends: null
+  buybacks_net: 0
+  equity_end: 12.4096
+- year: 2026
+  net_income: 0.4928
+  dividends: null
+  buybacks_net: 0
+  equity_end: 12.9648
+financial:
+  bvps: 13.0
+  sustainable_roe: 0.04
+  retention: 1.0
+  eps_normalized: 0.52
+  growth_1_5: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: SFBC
+name: Sound Financial Bancorp, Inc. (Sound Community Bank)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026. Sustainable ROE 7.5% [Inference]: ROE 5-11% 2020-25, 8.1% in Q3 2026.'
+market:
+  price: 45.29
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 2.57
+history:
+- year: 2020
+  net_income: 3.4466
+  dividends: null
+  buybacks_net: 0
+  equity_end: 32.9724
+- year: 2021
+  net_income: 3.486
+  dividends: null
+  buybacks_net: 0
+  equity_end: 35.7178
+- year: 2022
+  net_income: 3.3454
+  dividends: null
+  buybacks_net: 0
+  equity_end: 37.8171
+- year: 2023
+  net_income: 2.8632
+  dividends: null
+  buybacks_net: 0
+  equity_end: 39.481
+- year: 2024
+  net_income: 1.7962
+  dividends: null
+  buybacks_net: 0
+  equity_end: 40.417
+- year: 2025
+  net_income: 2.7675
+  dividends: null
+  buybacks_net: 0
+  equity_end: 42.6017
+financial:
+  bvps: 44.36
+  sustainable_roe: 0.075
+  retention: 0.75
+  eps_normalized: 3.33
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.51
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

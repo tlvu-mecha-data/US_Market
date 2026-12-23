@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: BOTJ
+name: Bank of the James Financial Group, Inc. (Bank of the James)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: tangible book per share (equity less $5.7M intangibles; book $17.27). Sustainable ROE 14.0% [Inference]: ROE 11-16% 2021-25, 15.6% in Q3 2026.'
+market:
+  price: 22.925
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 4.543
+history:
+- year: 2020
+  net_income: 1.0428
+  dividends: null
+  buybacks_net: 0
+  equity_end: 13.98
+- year: 2021
+  net_income: 1.5984
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.6454
+- year: 2022
+  net_income: 1.907
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10.8511
+- year: 2023
+  net_income: 1.9078
+  dividends: null
+  buybacks_net: 0
+  equity_end: 13.2147
+- year: 2024
+  net_income: 1.7485
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.2769
+- year: 2025
+  net_income: 1.9858
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.6188
+financial:
+  bvps: 15.97
+  sustainable_roe: 0.14
+  retention: 0.8
+  eps_normalized: 2.24
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.26
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

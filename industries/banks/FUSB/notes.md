@@ -1,7 +1,2 @@
-# FUSB — Reading log
-
-Running notes, newest first: what was read, what changed, what it means for the thesis.
-
-| Date | Document | Key points | Effect on thesis |
-|---|---|---|---|
-| 2026-12-23 | Webull indicators 2020-25; Q3 2026 release | ROE 3-10%, buybacks 10% in 2026 | Watch, buy $7.47 |
+# FUSB notes
+- 2026-12-23 (Duet micro-cap financials lane): deep dive from the gap queue; raw data /home/claude/gq/data/FUSB.json (not in repo).

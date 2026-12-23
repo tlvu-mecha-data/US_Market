@@ -3624,3 +3624,176 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 ## 2026-12-23 — TORO — Too hard (Duet, gap queue micro-cap)
 - TORO: Too hard. Operating losses, related-party control.
 - Revisit: after a year of operating profit for common holders.
+## 2026-12-23 — HYNE (Hoyne Bancorp, Inc. (Hoyne Savings Bank)) — Watch at $? (Duet)
+
+- Decision: Watch. Buy $?; price $17.63; ?/yr at today's price.
+- Why: Earnings near zero since its Dec 2025 IPO (ROE under 1%). Earns almost nothing on its capital; worth only a deep discount to book.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — SRBK (SR Bancorp, Inc. (Somerset Regal Bank)) — Watch at $1.46 (Duet)
+
+- Decision: Watch. Buy $1.46; price $17.76; -7.7%/yr at today's price.
+- Why: ROE about 1-3% since its 2023 conversion. Very low returns.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — WSBK (Winchester Bancorp, Inc. (Winchester Savings Bank)) — Watch at $1.50 (Duet)
+
+- Decision: Watch. Buy $1.50; price $14.6; -11.5%/yr at today's price.
+- Why: ROE about 4% (Q1 FY2027). Very low returns, and minority holders cannot change control.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — MGYR (Magyar Bancorp, Inc. (Magyar Bank)) — Watch at $9.79 (Duet)
+
+- Decision: Watch. Buy $9.79; price $20.98; 2.3%/yr at today's price.
+- Why: ROE 7-10% every year 2021-26, 9.6% in FY2026. Clean bank with improving returns.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — SFBC (Sound Financial Bancorp, Inc. (Sound Community Bank)) — Watch at $14.68 (Duet)
+
+- Decision: Watch. Buy $14.68; price $45.29; -5.6%/yr at today's price.
+- Why: ROE 5-11% 2020-25, 8.1% in Q3 2026. Price near book; returns below cost of capital.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — PROV (Provident Financial Holdings, Inc. (Provident Savings Bank)) — Watch at $4.86 (Duet)
+
+- Decision: Watch. Buy $4.86; price $17.31; -3.7%/yr at today's price.
+- Why: ROE 5-7% every year 2021-26. Low returns.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — BOTJ (Bank of the James Financial Group, Inc. (Bank of the James)) — Watch at $15.36 (Duet)
+
+- Decision: Watch. Buy $15.36; price $22.925; 10.4%/yr at today's price.
+- Why: ROE 11-16% 2021-25, 15.6% in Q3 2026. Good returns and clean credit; find the reason for the Oct 29 drop before buying.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — AUBN (Auburn National Bancorporation, Inc. (AuburnBank)) — Watch at $11.53 (Duet)
+
+- Decision: Watch. Buy $11.53; price $27.49; -1.3%/yr at today's price.
+- Why: ROE 2-12% 2020-25, 10.7% in Q3 2026. Price above buy.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — FDSB (Fifth District Bancorp, Inc. (parent of Fifth District Savings Bank, New Orleans)) — Watch at $? (Duet)
+
+- Decision: Watch. Buy $?; price $16.8; ?/yr at today's price.
+- Why: ROE 1-3% core; 2025 profit lifted by a one-time insurance gain. Very low returns.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — CPBI (Central Plains Bancshares, Inc. (parent of Home Federal Savings and Loan Association of Grand Island, Nebraska)) — Watch at $4.30 (Duet)
+
+- Decision: Watch. Buy $4.30; price $20.3899; -7.6%/yr at today's price.
+- Why: ROE about 4-6% since its 2023 conversion. Low returns.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — FUSB (First US Bancshares, Inc. (Birmingham, Alabama; parent of First US Bank)) — Watch at $6.54 (Duet)
+
+- Decision: Watch. Buy $6.54; price $16.53; -1.6%/yr at today's price.
+- Why: ROE 3-10% 2020-25, 7.3% YTD 2026. Price above buy.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — HNNA (Hennessy Advisors, Inc. (mutual fund manager, Novato, California)) — Watch at $5.32 (Duet)
+
+- Decision: Watch. Buy $5.32; price $9.87; 4.0%/yr at today's price.
+- Why: ROE 5-11% on book 2021-26 (book is mostly fund-contract intangibles). A shrinking fund manager; the dividend is most of the return.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — ASRV (AmeriServ Financial, Inc. (Johnstown, Pennsylvania; parent of AmeriServ Financial Bank)) — Watch at $2.02 (Duet)
+
+- Decision: Watch. Buy $2.02; price $4.5; 2.5%/yr at today's price.
+- Why: ROE 3-7% 2020-25, 10% in Q3 2026. Low returns and a related-party share grant.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — TPVG (TriplePoint Venture Growth BDC Corp.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $3.21 on 2026-12-23 (Webull).
+- Why: BDC whose NAV fell from $14.01 to $8.32; income $0.16 vs $0.23 dividend; co-founder leaving.
+- Review when: NAV stable for a year and income covering the dividend.
+
+## 2026-12-23 — RILY (BRC Group Holdings, Inc. (formerly B. Riley Financial, Inc.)) — Too hard (Duet)
+
+- Decision: Too hard (management). $2.275 on 2026-12-23 (Webull).
+- Why: Negative common equity, a $243M Q3 loss, heavy debt maturities, auditor dismissal and an SEC probe.
+- Review when: Not expected.
+
+## 2026-12-23 — PFX (PhenixFIN Corporation (formerly Medley Capital Corporation)) — Too hard (Duet)
+
+- Decision: Too hard (hard to understand). $47.9999 on 2026-12-23 (Webull).
+- Why: Closed-end investment company: 79% of assets hard to value, one holding is 38% of NAV, and an affiliate supplies 86% of income.
+- Review when: Simpler portfolio and a named auditor.
+
+## 2026-12-23 — JYNT (The Joint Corp. (chiropractic clinic franchisor)) — Too hard (Duet)
+
+- Decision: Too hard (accounting red flag). $6.1 on 2026-12-23 (Webull).
+- Why: Chiropractic franchisor (not a financial) that restated FY2024 and Q1 2025 and expected a material weakness.
+- Review when: Two clean audits and stable clinic counts.
+
+## 2026-12-23 — BMHL (Bluemount Holdings Limited) — Too hard (Duet)
+
+- Decision: Too hard (accounting red flag). $4.2500 on 2026-12-23 (Webull).
+- Why: Hong Kong used-watch trader at ~10x book and 80x earnings; two law firms opened fraud investigations; one customer is 73% of watch revenue.
+- Review when: Not expected.
+
+## 2026-12-23 — BYFC (Broadway Financial Corporation (City First Bank)) — Too hard (Duet)
+
+- Decision: Too hard (accounting red flag). $9.7500 on 2026-12-23 (Webull).
+- Why: Repeated Nasdaq late-filing notices in 2025, corrected Q1 2025 results, a wire-fraud loss and a goodwill write-down.
+- Review when: Two clean audit years.
+
+## 2026-12-23 — MNSB (MainStreet Bancshares, Inc. (MainStreet Bank)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $16.1450 on 2026-12-23 (Webull).
+- Why: Nonperforming loans 4.71% of loans with reserves covering only 22%; CRE at the board limit.
+- Review when: Problem loans resolved and reserves rebuilt.
+
+## 2026-12-23 — PBHC (Pathfinder Bancorp, Inc. (Pathfinder Bank)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $17.7400 on 2026-12-23 (Webull).
+- Why: Heavy credit losses: 47 legacy problem borrowers found in a Q4 2025 review; nonperforming loans 3.47%.
+- Review when: Two clean credit years.
+
+## 2026-12-23 — UNB (Union Bankshares, Inc. (Union Bank, Vermont)) — Too hard (Duet)
+
+- Decision: Too hard (dilution). $21.4900 on 2026-12-23 (Webull).
+- Why: Selling new shares through a $40M at-the-market program (~8% of shares by Sep 30) while unrealized losses equal about half of book.
+- Review when: Share sales stop and capital rebuilds.
+
+## 2026-12-23 — WHG (Westwood Holdings Group, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $15.175 on 2026-12-23 (Webull).
+- Why: Asset manager with shrinking assets and net outflows; dividend often above GAAP EPS; intangibles ~43% of equity.
+- Review when: Flows turn positive for a year.
+
+## 2026-12-23 — SAMG (Silvercrest Asset Management Group Inc.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $10.12 on 2026-12-23 (Webull).
+- Why: Dividend $0.84 vs GAAP EPS ~$0.12; margins down to 13.5%; goodwill and intangibles larger than equity.
+- Review when: Margins back above 20% and earnings covering the dividend.
+
+## 2026-12-23 — BSBK (Bogota Financial Corp. (Bogota Savings Bank)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $9.05 on 2026-12-23 (Webull).
+- Why: Nonperforming assets jumped to 3.22% of assets with reserves covering ~9%; ROE ~1%; MHC-controlled.
+- Review when: Problem loans explained and resolved.
+
+## 2026-12-23 — HNVR (Hanover Bancorp, Inc. (Hanover Community Bank)) — Too hard (Duet)
+
+- Decision: Too hard (regulation / policy). $19.34 on 2026-12-23 (Webull).
+- Why: CRE 358% of capital incl. $193M of NYC rent-stabilized apartments; president left with $2.15M severance; release flags unexplained regulatory issues.
+- Review when: Regulatory issue explained and CRE concentration lower.
+
+## 2026-12-23 — UBCP (United Bancorp, Inc. (Martins Ferry, Ohio; parent of Unified Bank)) — Too hard (Duet)
+
+- Decision: Too hard (leverage). $15.63 on 2026-12-23 (Webull).
+- Why: Thin capital (equity 5.8% of assets), unrealized losses of $23.8M vs $52M equity, book per share down 21% in a year.
+- Review when: Capital rebuilt.
+
+## 2026-12-23 — HYNE (Hoyne Bancorp, Inc. (Hoyne Savings Bank)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $17.63 on 2026-12-23 (Webull).
+- Why: Earns almost nothing: ROE under 1% since its Dec 2025 IPO; no price gives 20% a year.
+- Review when: ROE above 8% for a year.
+
+## 2026-12-23 — FDSB (Fifth District Bancorp, Inc. (parent of Fifth District Savings Bank, New Orleans)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $16.8 on 2026-12-23 (Webull).
+- Why: Core ROE 1-3%; 2025 profit lifted by a one-time insurance gain; very rate-sensitive.
+- Review when: ROE above 8% for a year.

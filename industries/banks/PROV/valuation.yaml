@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: PROV
+name: Provident Financial Holdings, Inc. (Provident Savings Bank)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026. Sustainable ROE 5.5% [Inference]: ROE 5-7% every year 2021-26.'
+market:
+  price: 17.31
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 6.198
+history:
+- year: 2021
+  net_income: 1.003
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.8773
+- year: 2022
+  net_income: 1.2207
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.6591
+- year: 2023
+  net_income: 1.1947
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.4132
+- year: 2024
+  net_income: 1.0563
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.9755
+- year: 2025
+  net_income: 0.9252
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.5425
+- year: 2026
+  net_income: 1.0266
+  dividends: null
+  buybacks_net: 0
+  equity_end: 20.1499
+financial:
+  bvps: 20.24
+  sustainable_roe: 0.055
+  retention: 0.5
+  eps_normalized: 1.11
+  growth_1_5: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4
