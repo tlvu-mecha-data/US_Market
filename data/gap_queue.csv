@@ -892,7 +892,7 @@ G-0890,RPGL,Republic Power Group Ltd,software,Software,Nasdaq,217,under $300M,"9
 G-0891,ARCT,Arcturus Therapeutics Holdings Inc.,pharma_biotech,Pharma and biotech,Nasdaq,216,under $300M,31,no,4986501,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-0892,PCYO,PURE CYCLE CORP,utilities,Water utilities,Nasdaq,216,under $300M,36,yes,1203496,,pass,insiders 6%,False,Duet,done: Watch buy 3.24
 G-0893,FCAP,FIRST CAPITAL INC,banks,Banks,Nasdaq,215,under $300M,56,yes,2656917,,pass,insiders 5%,False,Duet,done
-G-0894,AMWL,American Well Corp,business_services,"Business services (payments, security, other)",NYSE,214,under $300M,212,no,2377519,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0894,AMWL,American Well Corp,business_services,"Business services (payments, security, other)",NYSE,214,under $300M,212,no,2377519,,,losing money,False,Duet,"done: Too hard (losing money, shares up ~5%/yr)"
 G-0895,DGXX,Digi Power X Inc.,banks,Specialty and consumer finance,Nasdaq,213,under $300M,26,no,6960944,,,losing money,False,Duet,open
 G-0896,IKT,"Inhibikase Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,212,under $300M,6,no,1087340,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-0897,ONIT,ONITY GROUP INC.,banks,Mortgage lenders,NYSE,209,under $300M,"1,135",yes,2121949,,pass,insiders 21%,False,Duet,done
