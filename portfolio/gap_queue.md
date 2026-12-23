@@ -580,7 +580,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0568 | XIFR | XPLR Infrastructure, LP | utilities | 518 | 1,219 | yes | 11,549K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0569 | WVE | Wave Life Sciences, Inc. | pharma_biotech | 516 | 71 | no | 10,887K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0570 | KMDA | KAMADA LTD | pharma_biotech | 516 | 192 | yes | 823K |  |  |  | Duet | done (HC small lane, Watch $4.90) |
-| G-0571 | PHOE | Phoenix Asia Holdings Ltd | building_construction | 514 | 7 | no | 58K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0571 | PHOE | Phoenix Asia Holdings Ltd | building_construction | 514 | 7 | no | 58K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0572 | AQST | Aquestive Therapeutics, Inc. | pharma_biotech | 513 | 49 | no | 9,930K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0573 | EOLS | Evolus, Inc. | pharma_biotech | 513 | 326 | no | 3,485K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0574 | SUPV | Grupo Supervielle S.A. | banks | 509 | 1,068 | no | 4,209K |  |  |  | Duet | open |

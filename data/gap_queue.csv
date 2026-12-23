@@ -569,7 +569,7 @@ G-0567,FDMT,"4D Molecular Therapeutics, Inc.",pharma_biotech,Pharma and biotech,
 G-0568,XIFR,"XPLR Infrastructure, LP",utilities,Electric and gas utilities,NYSE,518,$300M-$1B,"1,219",yes,11549370,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0569,WVE,"Wave Life Sciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,516,$300M-$1B,71,no,10886562,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0570,KMDA,KAMADA LTD,pharma_biotech,Pharma and biotech,Nasdaq,516,$300M-$1B,192,yes,822704,,,,True,Duet,"done (HC small lane, Watch $4.90)"
-G-0571,PHOE,Phoenix Asia Holdings Ltd,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,514,$300M-$1B,7,no,58347,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0571,PHOE,Phoenix Asia Holdings Ltd,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,514,$300M-$1B,7,no,58347,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0572,AQST,"Aquestive Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,513,$300M-$1B,49,no,9930366,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0573,EOLS,"Evolus, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,513,$300M-$1B,326,no,3484709,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0574,SUPV,Grupo Supervielle S.A.,banks,Banks,NYSE,509,$300M-$1B,"1,068",no,4209191,,,,True,Duet,open
