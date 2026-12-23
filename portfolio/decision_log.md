@@ -2928,3 +2928,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — USEA — Too hard (Duet tech large, gap queue micro-cap)
 - USEA: Too hard (unpredictable cash flow). revenue about $36M on the gap list; gap list screen: losing money; losses (EPS TTM -0.0204); Webull market value about $31M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — SFWL — Too hard (Duet tech large, gap queue micro-cap)
+- SFWL: Too hard (unpredictable cash flow). revenue about $621M on the gap list; gap list screen: insiders 10%; data gaps: no balance sheet; a reported profit (EPS TTM 2.2681); P/E about 2 and price about 0.2x book, but Webull has no balance sheet to check the cash and debt behind that, and it is a China-based foreign filer; Webull market value about $30M.
+- Revisit: after two years of operating profit with a stable share count.
