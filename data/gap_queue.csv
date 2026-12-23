@@ -1556,7 +1556,7 @@ G-1554,CCEL,CRYO CELL INTERNATIONAL INC,healthcare_services,Home health and othe
 G-1555,INCR,Intercure Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,40,under $300M,101,no,53182,,,losing money,True,Duet,"done (HC small lane, Too hard)"
 G-1556,TIL,"Instil Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,40,under $300M,0,no,251529,yes,,,False,Duet tech large,done: Too hard
 G-1557,IMA,"ImageneBio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,40,under $300M,0,no,142777,yes,,,False,Duet tech large,done: Too hard
-G-1558,AEC,ANFIELD ENERGY INC.,materials,Metals mining,Nasdaq,40,under $300M,2,no,86603,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1558,AEC,ANFIELD ENERGY INC.,materials,Metals mining,Nasdaq,40,under $300M,2,no,86603,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1559,AACG,ATA Creativity Global,business_services,Education,Nasdaq,39,under $300M,47,no,17413,,,losing money; thin trading ~$17K/day,True,Duet,claimed (HC small lane)
 G-1560,ONMD,OneMedNet Corp,life_science_tools,Research and testing services,Nasdaq,39,under $300M,2,no,89969,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1561,ACFN,"ACORN ENERGY, INC.",business_services,Engineering and construction services,Nasdaq,39,under $300M,10,yes,179029,,pass,insiders 29%,False,Duet,claimed (HC small lane)
