@@ -1694,7 +1694,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1682 | KG | Kestrel Group Ltd | insurance | 28 | 35 | no | 116K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1683 | NEXM | NexMetals Mining Corp. | materials | 27 |  | no | 91K | yes |  |  | Duet tech large | done: Too hard |
 | G-1684 | JVA | COFFEE HOLDING CO INC | food_household | 27 | 97 | yes | 225K |  | pass | insiders 13% | Duet | done: Too hard, coffee prices (Duet HC large lane) |
-| G-1685 | SLMT | Solmate Infrastructure PLC | banks | 27 | 4 | no | 77K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1685 | SLMT | Solmate Infrastructure PLC | banks | 27 | 4 | no | 77K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1686 | HIT | Health In Tech, Inc. | insurance | 27 | 38 | no | 310K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-1687 | VERI | Veritone, Inc. | it_services | 27 | 95 | no | 1,007K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-1688 | ORIO | Orion Digital Corp. | banks | 27 | 48 | no | 62K |  |  | losing money | Duet | claimed (HC large lane) |

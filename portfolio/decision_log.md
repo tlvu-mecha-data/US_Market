@@ -2135,3 +2135,6 @@ Fund manager whose fee revenue fell from $39M (FY2021) to $10M (FY2026); core bu
 
 ## 2026-12-23 — KG (Kestrel Group): Too hard (Duet, gap queue financial micro-caps)
 Specialty insurance manager after a 2025 merger; losing money (last 12 months about -$6.38 a share); price $3.12 vs book $11.20. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — SLMT (Solmate Infrastructure): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company losing money; price $2.33, down from $23.40 in a year. Source: Webull snapshot and statements, Dec 23.
