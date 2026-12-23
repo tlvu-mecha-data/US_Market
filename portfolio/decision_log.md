@@ -3244,3 +3244,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — DLXY — Too hard (Duet tech large, gap queue micro-cap)
 - DLXY: Too hard (dilution). revenue about $616M on the gap list; gap list screen: losing money; thin trading ~$9K/day; losses (EPS TTM -2.8523); price $1.0299 vs a 52-week high of $22.25, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $3.5M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — CGTL — Too hard (Duet tech large, gap queue micro-cap)
+- CGTL: Too hard (dilution). revenue about $18M on the gap list; gap list screen: losing money; losses (EPS TTM -2.1854); price $1.93 vs a 52-week high of $96, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $3.1M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
