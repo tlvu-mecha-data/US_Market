@@ -1,0 +1,28 @@
+ticker: "WTBA"
+name: "West Bancorporation, Inc."
+industry: "banks"
+type: financial
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2021-2025 income, snapshot (Webull close 2026-12-22, book value per share 15.94). TODO: need 10-K for deposit mix, commercial real estate share and credit quality. Risk screen of filings not done (SEC site blocked)."
+notes: "Business bank in central Iowa and Minnesota (West Bank). Net income fell from $50m (2021) to $24m (2023-2024) as deposit costs rose, then $33m in 2025; ROE now about 14% on book; we use 11.5% [Inference]."
+market:
+  price: 24.77
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 17.0
+history: []
+financial:
+  bvps: 15.94
+  sustainable_roe: 0.115
+  retention: 0.5
+  eps_normalized: 2.2
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

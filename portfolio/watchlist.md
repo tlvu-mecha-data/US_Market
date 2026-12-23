@@ -780,6 +780,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RVLV](../industries/apparel_luxury/RVLV/research.md) | apparel_luxury | neutral | $19.79 | 2026-12-22 | $14.49 | **$9.87** | 100.5% above | -0.7% | 20.6% | 1.8% | EV/OE 27.0x | 2026-12-22 |
 |  | [WSM](../industries/retail/WSM/research.md) | retail | neutral | $175.41 | 2026-12-22 | $129.04 | **$87.43** | 100.6% above | 1.8% | 59.1% | 45.9% | EV/OE 21.8x | 2026-12-18 |
 |  | [AMAT](../industries/semiconductors/AMAT/research.md) | semiconductors | tailwind | $299.94 | 2026-12-22 | $252.14 | **$149.34** | 100.8% above | 3.1% | 47.9% | 49.3% | EV/OE 28.2x | 2026-12-18 |
+|  | [WTBA](../industries/banks/WTBA/research.md) | banks | neutral | $24.77 | 2026-12-22 | $24.25 | **$12.33** | 100.9% above | 2.9% | — | — | P/B 1.55x | 2026-12-23 |
 |  | [SBH](../industries/retail/SBH/research.md) | retail | neutral | $16.87 | 2026-12-22 | $19.90 | **$8.39** | 101.2% above | 8.4% | 43.0% | -5.6% | EV/OE 10.0x | 2026-12-22 |
 |  | [IMKTA](../industries/retail/IMKTA/research.md) | retail | neutral | $70.60 | 2026-12-22 | $63.37 | **$35.08** | 101.2% above | 4.1% | — | -17.8% | EV/OE 13.5x | 2026-12-22 |
 |  | [SPXC](../industries/industrial_machinery/SPXC/research.md) | industrial_machinery | tailwind | $157.69 | 2026-12-22 | $123.02 | **$78.33** | 101.3% above | 5.9% | 10.0% | 37.2% | EV/OE 24.7x | 2026-12-22 |

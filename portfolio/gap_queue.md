@@ -651,7 +651,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0639 | AVTX | Avalo Therapeutics, Inc. | pharma_biotech | 420 | 0 | no | 12,867K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0640 | EMBC | Embecta Corp. | medical_devices | 419 | 1,070 | yes | 10,929K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0641 | TECX | Tectonic Therapeutic, Inc. | pharma_biotech | 419 |  | no | 4,186K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0642 | WTBA | WEST BANCORPORATION INC | banks | 418 | 107 | yes | 1,954K |  |  |  | Duet | claimed (HC small lane) |
+| G-0642 | WTBA | WEST BANCORPORATION INC | banks | 418 | 107 | yes | 1,954K |  |  |  | Duet | done (HC small lane, Watch $12.33) |
 | G-0643 | GBC | GEORGIA BANKING CO INC | banks | 413 | 71 | yes | 6,002K |  |  |  | Duet | claimed (HC small lane) |
 | G-0644 | ZOAR | Zoar Ltd | pharma_biotech | 412 |  |  | 71K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0645 | EVEX | Eve Holding, Inc. | aerospace_defense | 409 |  | no | 1,685K | yes |  |  | Duet tech large | done: Too hard |
