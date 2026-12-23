@@ -3164,3 +3164,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — XWEL — Too hard (Duet tech large, gap queue micro-cap)
 - XWEL: Too hard (unpredictable cash flow). revenue about $33M on the gap list; gap list screen: losing money; thin trading ~$26K/day; losses (EPS TTM -5.4231); negative equity; Webull market value only about $6.2M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — PSIG — Too hard (Duet tech large, gap queue micro-cap)
+- PSIG: Too hard (dilution). revenue about $27M on the gap list; gap list screen: losing money; losses (EPS TTM -0.7115); price $0.3886 vs a 52-week high of $12, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $5.7M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
