@@ -27,7 +27,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 | ✅ | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.48 | 2026-12-22 | $5.07 | **$2.59** | 4.3% below | 21.2% | 12.7% | 8.8% | P/B 0.73x | 2026-12-22 |
 | ✅ | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.23 | 2026-12-22 | $36.08 | **$22.79** | 2.4% below | 20.9% | 14.2% | -1.6% | EV/OE 7.6x | 2026-12-22 |
 |  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $6.00 | 2026-12-22 | $9.96 | **$5.98** | 0.4% above | 28.3% | — | 21.0% | EV/OE 3.5x | 2026-12-22 |
-|  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.27 | 2026-12-22 | $97.34 | **$60.18** | 3.5% above | 19.1% | 17.4% | 12.2% | P/B 0.91x | 2026-12-22 |
+|  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.25 | 2026-12-22 | $97.34 | **$60.18** | 3.4% above | 19.2% | 17.4% | 12.2% | P/B 0.91x | 2026-12-22 |
 |  | [DECK](../industries/apparel_luxury/DECK/research.md) | apparel_luxury | neutral | $75.24 | 2026-12-22 | $111.76 | **$72.64** | 3.6% above | 19.5% | 38.9% | 47.4% | EV/OE 11.4x | 2026-12-21 |
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $19.69 | 2026-12-22 | $31.11 | **$18.98** | 3.7% above | 18.8% | 17.8% | 10.3% | EV/OE 8.7x | 2026-12-21 |
 |  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.52 | 2026-12-22 | $16.72 | **$10.03** | 4.9% above | 23.3% | 11.8% | 107.7% | EV/OE 9.0x | 2026-12-22 |
