@@ -2817,3 +2817,6 @@ Parking-garage owner losing money with heavy debt. Source: Webull snapshot and s
 
 ## 2026-12-23 — STHO (Star Holdings): Too hard (Duet, gap queue financial micro-caps)
 Spin-off holding Safehold shares and land; losing money; value depends on asset sales. Price $6.74 vs book $19.56. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — SIEB (Siebert Financial): Too hard (Duet, gap queue financial micro-caps)
+Small retail broker; small losses in the last 12 months; only ~15M of 42M shares trade; trading ~$33K a day. Source: Webull snapshot and statements, Dec 23.
