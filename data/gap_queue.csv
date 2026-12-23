@@ -1938,7 +1938,7 @@ G-1936,ZDAI,"DirectBooking Technology Co., Ltd.",building_construction,Heavy and
 G-1937,TVRD,"Tvardi Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,12,under $300M,2,no,98030,,,losing money,False,Duet,open
 G-1938,OPHI,OptiPhi Computing Ltd.,medical_devices,Medical devices and supplies,Nasdaq,12,under $300M,1,no,212755,yes,,,True,Duet,open
 G-1939,MRNO,Murano Global Investments Plc,restaurants_leisure,Hotels and casinos,Nasdaq,12,under $300M,63,no,47423,,,losing money; thin trading ~$47K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-1940,AGMH,"AGM GROUP HOLDINGS, INC.",it_services,IT services,Nasdaq,12,under $300M,175,yes,43653,,fail,dilution 53%/yr; insiders 7%; thin trading ~$44K/day,True,Duet,claimed (mid/small tech lane)
+G-1940,AGMH,"AGM GROUP HOLDINGS, INC.",it_services,IT services,Nasdaq,12,under $300M,175,yes,43653,,fail,dilution 53%/yr; insiders 7%; thin trading ~$44K/day,True,Duet,done: Too hard (fails the micro-cap screen: dilution 53%/yr; thin trading ~$44K/day)
 G-1941,NNOX,Nano-X Imaging Ltd.,medical_devices,Medical devices and supplies,Nasdaq,12,under $300M,17,no,346580,,,losing money,True,Duet,open
 G-1942,GTEC,Greenland Technologies Holding Corp.,industrial_machinery,Industrial machinery,Nasdaq,12,under $300M,104,yes,95212,,fail,dilution 11%/yr; insiders 1%,False,Duet,open
 G-1943,ACTU,"ACTUATE THERAPEUTICS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,12,under $300M,,no,51619,yes,,,False,Duet,open
