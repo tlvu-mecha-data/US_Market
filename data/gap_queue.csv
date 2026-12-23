@@ -1560,7 +1560,7 @@ G-1558,AEC,ANFIELD ENERGY INC.,materials,Metals mining,Nasdaq,40,under $300M,2,n
 G-1559,AACG,ATA Creativity Global,business_services,Education,Nasdaq,39,under $300M,47,no,17413,,,losing money; thin trading ~$17K/day,True,Duet,claimed (HC small lane)
 G-1560,ONMD,OneMedNet Corp,life_science_tools,Research and testing services,Nasdaq,39,under $300M,2,no,89969,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1561,ACFN,"ACORN ENERGY, INC.",business_services,Engineering and construction services,Nasdaq,39,under $300M,10,yes,179029,,pass,insiders 29%,False,Duet,claimed (HC small lane)
-G-1562,ZOOZ,ZOOZ Strategy Ltd.,industrial_machinery,HVAC and other machinery,Nasdaq,39,under $300M,19,no,226734,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1562,ZOOZ,ZOOZ Strategy Ltd.,industrial_machinery,HVAC and other machinery,Nasdaq,39,under $300M,19,no,226734,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1563,PEW,GrabAGun Digital Holdings Inc.,retail,Specialty retail,NYSE,39,under $300M,100,no,417086,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1564,VHC,VirnetX Holding Corp,real_estate,REITs and investment vehicles,Nasdaq,38,under $300M,0,no,131054,yes,,,False,Duet tech large,done: Too hard
 G-1565,APWC,ASIA PACIFIC WIRE & CABLE CORP LTD,materials,Steel and primary metals,Nasdaq,38,under $300M,563,yes,7736,,pass,insiders 1%; thin trading ~$8K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
