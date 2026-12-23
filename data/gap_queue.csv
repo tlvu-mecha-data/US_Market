@@ -1421,7 +1421,7 @@ G-1419,AMPG,"AmpliTech Group, Inc.",tech_hardware,Communications equipment,Nasda
 G-1420,XLO,"Xilio Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,57,under $300M,59,no,66609,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1421,APXC,APEX CRITICAL METALS CORP.,materials,Metals mining,Nasdaq,56,under $300M,,no,48892,yes,,thin trading ~$49K/day,True,Duet tech large,done: Too hard
 G-1422,INSG,INSEEGO CORP.,tech_hardware,Communications equipment,Nasdaq,56,under $300M,179,no,858495,,,losing money,False,Duet,done: Too hard (loss-making)
-G-1423,DTI,Drilling Tools International Corp,industrial_machinery,Construction and mining machinery,Nasdaq,56,under $300M,155,no,206114,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1423,DTI,Drilling Tools International Corp,industrial_machinery,Construction and mining machinery,Nasdaq,56,under $300M,155,no,206114,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1424,PXS,Pyxis Tankers Inc.,transportation,Water transport,Nasdaq,56,under $300M,45,yes,483704,,pass,buybacks -6%/yr; insiders 2%,True,Duet,claimed (IMS lane)
 G-1425,HYPR,"Hyperfine, Inc.",medical_devices,Medical devices and supplies,Nasdaq,56,under $300M,19,no,492482,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1426,PDSB,PDS Biotechnology Corp,pharma_biotech,Pharma and biotech,Nasdaq,56,under $300M,,no,2222724,yes,,,False,Duet tech large,done: Too hard
@@ -1448,7 +1448,7 @@ G-1446,CANG,Cango Inc.,banks,Specialty and consumer finance,NYSE,53,under $300M,
 G-1447,INKT,"MiNK Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,53,under $300M,0,no,190259,yes,,,False,Duet tech large,done: Too hard
 G-1448,USIO,"Usio, Inc.",payments,Payment and transaction services,Nasdaq,53,under $300M,95,no,285320,,,losing money,False,Duet,claimed (HC large lane)
 G-1449,TCBS,"Texas Community Bancshares, Inc.",banks,Banks,Nasdaq,53,under $300M,17,yes,221716,,pass,insiders 26%,False,Duet,claimed
-G-1450,BWEN,"BROADWIND, INC.",materials,Steel and primary metals,Nasdaq,53,under $300M,118,no,347654,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1450,BWEN,"BROADWIND, INC.",materials,Steel and primary metals,Nasdaq,53,under $300M,118,no,347654,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1451,LNSR,"LENSAR, Inc.",medical_devices,Medical devices and supplies,Nasdaq,53,under $300M,60,yes,249222,,fail,cash ~4 months of losses; insiders 20%,False,Duet,"done (HC small lane, Too hard)"
 G-1452,AMBR,Amber International Holding Ltd,banks,Specialty and consumer finance,Nasdaq,52,under $300M,54,yes,2169639,,fail,dilution 20%/yr; insiders 0%; data gaps: no insider change given,True,Duet,claimed (HC large lane)
 G-1453,VIVO,VivoPower PLC,banks,Specialty and consumer finance,Nasdaq,52,under $300M,3,no,582604,,,losing money,True,Duet,claimed (HC large lane)
