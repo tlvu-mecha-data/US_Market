@@ -3624,12 +3624,6 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 ## 2026-12-23 — TORO — Too hard (Duet, gap queue micro-cap)
 - TORO: Too hard. Operating losses, related-party control.
 - Revisit: after a year of operating profit for common holders.
-## 2026-12-23 — HYNE (Hoyne Bancorp, Inc. (Hoyne Savings Bank)) — Watch at $? (Duet)
-
-- Decision: Watch. Buy $?; price $17.63; ?/yr at today's price.
-- Why: Earnings near zero since its Dec 2025 IPO (ROE under 1%). Earns almost nothing on its capital; worth only a deep discount to book.
-- Review on: next annual results (early 2027).
-
 ## 2026-12-23 — SRBK (SR Bancorp, Inc. (Somerset Regal Bank)) — Watch at $1.46 (Duet)
 
 - Decision: Watch. Buy $1.46; price $17.76; -7.7%/yr at today's price.
@@ -3670,12 +3664,6 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 
 - Decision: Watch. Buy $11.53; price $27.49; -1.3%/yr at today's price.
 - Why: ROE 2-12% 2020-25, 10.7% in Q3 2026. Price above buy.
-- Review on: next annual results (early 2027).
-
-## 2026-12-23 — FDSB (Fifth District Bancorp, Inc. (parent of Fifth District Savings Bank, New Orleans)) — Watch at $? (Duet)
-
-- Decision: Watch. Buy $?; price $16.8; ?/yr at today's price.
-- Why: ROE 1-3% core; 2025 profit lifted by a one-time insurance gain. Very low returns.
 - Review on: next annual results (early 2027).
 
 ## 2026-12-23 — CPBI (Central Plains Bancshares, Inc. (parent of Home Federal Savings and Loan Association of Grand Island, Nebraska)) — Watch at $4.30 (Duet)
@@ -3810,3 +3798,6 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 ## 2026-12-23 — SDA — Too hard (Duet tech large, gap queue)
 - SDA: Too hard (unpredictable cash flow). SunCar Technology (China.
 - Revisit: after two years of steady profit to the parent and lower debt.
+## 2026-12-23 — FLX — Too hard (Duet, gap queue micro-cap)
+- FLX: Too hard. Back to a loss, thin margins.
+- Revisit: after a year of operating profit above ~3% of sales.

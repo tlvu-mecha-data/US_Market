@@ -1147,7 +1147,7 @@ G-1145,BGM,BGM Group Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,115,under $30
 G-1146,TP,Ticketplus Ltd.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,115,under $300M,,yes,63537,yes,fail (dilution not checked),insiders 79%; data gaps: no balance sheet; only 1 income year,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1147,CVGI,"Commercial Vehicle Group, Inc.",autos,Trucks and auto parts,Nasdaq,115,under $300M,787,no,1365969,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1148,COOK,"Traeger, Inc.",tech_hardware,Appliances and consumer electronics,NYSE,114,under $300M,435,no,1548359,,,losing money,False,Duet,done: Too hard (loss-making)
-G-1149,FLX,BingEx Ltd,transportation,Trucking and ground transport,Nasdaq,114,under $300M,614,no,240594,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1149,FLX,BingEx Ltd,transportation,Trucking and ground transport,Nasdaq,114,under $300M,614,no,240594,,,losing money,True,Duet,"done: Too hard (back to a loss, thin margins)"
 G-1150,ZSQR,Z Squared Inc.,banks,Specialty and consumer finance,Nasdaq,114,under $300M,3,no,1082730,,,losing money,False,Duet,open
 G-1151,MNSB,"MainStreet Bancshares, Inc.",banks,Banks,Nasdaq,113,under $300M,75,yes,867207,,pass,insiders 11%,False,Duet,done
 G-1152,GLAS,Glass House Brands Inc.,pharma_biotech,Pharma and biotech,NYSE,113,under $300M,165,no,6697070,,,losing money,True,Duet,"done (HC small lane, Too hard)"
