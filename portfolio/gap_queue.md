@@ -41,12 +41,12 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0029 | PSO | PEARSON PLC | media_entertainment | 10,161 | 4,823 | yes |  |  |  |  | Duet tech large | claimed |
 | G-0030 | PAYP | PayPay Corp | business_services | 9,896 | 2,753 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0031 | SYRE | Spyre Therapeutics, Inc. | pharma_biotech | 9,698 | 177 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0032 | PTGX | Protagonist Therapeutics, Inc | pharma_biotech | 9,548 | 552 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0032 | PTGX | Protagonist Therapeutics, Inc | pharma_biotech | 9,548 | 552 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0033 | PRAX | Praxis Precision Medicines, Inc. | pharma_biotech | 9,160 | 10 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0034 | TXG | 10x Genomics, Inc. | industrial_machinery | 8,956 | 619 | no |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0035 | RYTM | RHYTHM PHARMACEUTICALS, INC. | pharma_biotech | 8,883 | 281 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0036 | MAAS | Maase Inc. | asset_managers_brokers | 8,662 | 1,225 | no |  |  |  |  | Duet (mid/small financials lane) | claimed |
-| G-0037 | KNSA | Kiniksa Pharmaceuticals International, p | pharma_biotech | 8,305 | 947 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0037 | KNSA | Kiniksa Pharmaceuticals International, p | pharma_biotech | 8,305 | 947 | yes |  |  |  |  | Duet | done (HC small lane, Watch $33.45) |
 | G-0038 | HQY | HEALTHEQUITY, INC. | business_services | 8,266 | 1,387 | yes |  |  |  |  | Duet | open |
 | G-0039 | TWST | Twist Bioscience Corp | pharma_biotech | 8,237 | 462 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0040 | OSCR | Oscar Health, Inc. | healthcare_services | 8,159 | 17,475 | yes |  |  |  |  | Duet | claimed (HC small lane) |

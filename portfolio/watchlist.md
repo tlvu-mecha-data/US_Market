@@ -1278,6 +1278,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CHH](../industries/restaurants_leisure/CHH/research.md) | restaurants_leisure | neutral | $115.30 | 2026-12-22 | $73.57 | **$37.04** | 211.3% above | 3.5% | 375.1% | — | EV/OE 20.7x | 2026-12-22 |
 |  | [ANDE](../industries/food_household/ANDE/research.md) | food_household | neutral | $42.57 | 2026-12-22 | $41.43 | **$13.67** | 211.5% above | 3.3% | — | 26.3% | EV/OE 14.0x | 2026-12-22 |
 |  | [AMT](../industries/real_estate/AMT/research.md) | real_estate | neutral | $200.66 | 2026-12-22 | $108.14 | **$64.41** | 211.5% above | 3.5% | 50.5% | 60.2% | EV/OE 23.3x | 2026-12-21 |
+|  | [KNSA](../industries/pharma_biotech/KNSA/research.md) | pharma_biotech | tailwind | $104.32 | 2026-12-22 | $56.32 | **$33.45** | 211.9% above | -7.1% | — | -80.5% | EV/OE 81.4x | 2026-12-23 |
 |  | [DUOL](../industries/software/DUOL/research.md) | software | neutral | $172.66 | 2026-12-22 | $92.25 | **$55.35** | 211.9% above | -4.6% | — | — | EV/OE 56.0x | 2026-12-22 |
 |  | [IDXX](../industries/pharma_biotech/IDXX/research.md) | pharma_biotech | neutral | $724.95 | 2026-12-22 | $309.58 | **$232.18** | 212.2% above | -1.7% | 96.3% | 44.2% | EV/OE 48.4x | 2026-12-21 |
 |  | [JAZZ](../industries/pharma_biotech/JAZZ/research.md) | pharma_biotech | neutral | $237.52 | 2026-12-22 | $189.49 | **$75.95** | 212.7% above | 0.3% | 1.0% | -179.2% | EV/OE 16.4x | 2026-12-22 |

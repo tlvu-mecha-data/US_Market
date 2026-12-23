@@ -123,3 +123,7 @@ Caution checks first (Murphy: small companies, high caution). 15 profitable cons
 ## 2026-12-23 — WIMI — Too hard (Duet, gap queue micro-cap)
 - WIMI: Too hard. Operating losses every year; 2025 profit came from CNY 385M of non-operating gains; share count history points to a large reverse split.
 - Revisit: after a year of operating profit.
+## 2026-12-23 — PTGX (Protagonist) — Too hard (Duet gap queue)
+- 2026 profit came from lumpy partner payments after years of losses.
+## 2026-12-23 — KNSA (Kiniksa) — Watch at $33.45 (Duet gap queue)
+- Price $104.32; about 80x owner earnings of about $103m; one drug shared with Regeneron; no debt. About -7%/yr.

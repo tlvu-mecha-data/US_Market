@@ -30,12 +30,12 @@ G-0028,LLYVA,"Liberty Live Holdings, Inc.",restaurants_leisure,"Leisure, gaming 
 G-0029,PSO,PEARSON PLC,media_entertainment,Publishing and printing,NYSE,"10,161",over $1B,"4,823",yes,,,,,True,Duet tech large,claimed
 G-0030,PAYP,PayPay Corp,business_services,"Business services (payments, security, other)",Nasdaq,"9,896",over $1B,"2,753",yes,,,,,True,Duet (IM large lane),claimed
 G-0031,SYRE,"Spyre Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"9,698",over $1B,177,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0032,PTGX,"Protagonist Therapeutics, Inc",pharma_biotech,Pharma and biotech,Nasdaq,"9,548",over $1B,552,yes,,,,,False,Duet,claimed (HC small lane)
+G-0032,PTGX,"Protagonist Therapeutics, Inc",pharma_biotech,Pharma and biotech,Nasdaq,"9,548",over $1B,552,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0033,PRAX,"Praxis Precision Medicines, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"9,160",over $1B,10,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0034,TXG,"10x Genomics, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,"8,956",over $1B,619,no,,,,,False,Duet (IM large lane),claimed
 G-0035,RYTM,"RHYTHM PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"8,883",over $1B,281,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0036,MAAS,Maase Inc.,asset_managers_brokers,Asset managers,Nasdaq,"8,662",over $1B,"1,225",no,,,,,True,Duet (mid/small financials lane),claimed
-G-0037,KNSA,"Kiniksa Pharmaceuticals International, plc",pharma_biotech,Pharma and biotech,Nasdaq,"8,305",over $1B,947,yes,,,,,False,Duet,claimed (HC small lane)
+G-0037,KNSA,"Kiniksa Pharmaceuticals International, plc",pharma_biotech,Pharma and biotech,Nasdaq,"8,305",over $1B,947,yes,,,,,False,Duet,"done (HC small lane, Watch $33.45)"
 G-0038,HQY,"HEALTHEQUITY, INC.",business_services,"Business services (payments, security, other)",Nasdaq,"8,266",over $1B,"1,387",yes,,,,,False,Duet,open
 G-0039,TWST,Twist Bioscience Corp,pharma_biotech,Pharma and biotech,Nasdaq,"8,237",over $1B,462,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0040,OSCR,"Oscar Health, Inc.",healthcare_services,Health insurers and managed care,NYSE,"8,159",over $1B,"17,475",yes,,,,,False,Duet,claimed (HC small lane)
