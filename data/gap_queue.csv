@@ -2354,7 +2354,7 @@ G-2352,CIIT,"Tianci International, Inc.",tech_hardware,Networking and peripheral
 G-2353,TOPP,Toppoint Holdings Inc.,transportation,Trucking and ground transport,NYSE,2,under $300M,18,no,10911817,,,losing money,False,Duet tech large,done: Too hard
 G-2354,MKZR,"MacKenzie Realty Capital, Inc.",real_estate,REITs and investment vehicles,Nasdaq,2,under $300M,21,no,20147,,,losing money; thin trading ~$20K/day,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-2355,TWG,Top Wealth Group Holding Ltd,food_household,Packaged food,Nasdaq,2,under $300M,4,yes,11955946,,fail,dilution 37%/yr; insiders 1%; data gaps: no balance sheet (empty twice),True,Duet,"done (HC small lane, Too hard)"
-G-2356,INLF,INLIF Ltd,industrial_machinery,Industrial machinery,Nasdaq,2,under $300M,244,yes,1310074,,pass (dilution not checked),insiders 0%; data gaps: no balance sheet (empty twice); share counts look wrong in s,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2356,INLF,INLIF Ltd,industrial_machinery,Industrial machinery,Nasdaq,2,under $300M,244,yes,1310074,,pass (dilution not checked),insiders 0%; data gaps: no balance sheet (empty twice); share counts look wrong in s,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2357,CHAI,"Core AI Holdings, Inc.",telecom_cable,Telecom carriers,Nasdaq,2,under $300M,48,no,142185,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-2358,JYD,Jayud Global Logistics Ltd,transportation,Logistics and travel services,Nasdaq,2,under $300M,160,no,819819,,,losing money,True,Duet tech large,done: Too hard
 G-2359,XRTX,XORTX Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,2,under $300M,,no,81261,yes,,,True,Duet tech large,done: Too hard
