@@ -772,7 +772,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0760 | UCFI | CN Healthy Food Tech Group Corp. | food_household | 288 | 25 | yes |  |  | fail | dilution 100%/yr; insiders 2% | Duet | done (HC small lane, Too hard) |
 | G-0761 | FRAF | FRANKLIN FINANCIAL SERVICES CORP /PA/ | banks | 287 | 97 | yes | 5,369K |  | pass | insiders 7% | Duet | done |
 | G-0762 | IMSR | Terrestrial Energy Inc. /DE/ | industrial_machinery | 287 | 0 | no | 6,581K | yes |  |  | Duet tech large | done: Too hard |
-| G-0763 | TROX | Tronox Holdings plc | materials | 287 | 3,185 | no | 6,326K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0763 | TROX | Tronox Holdings plc | materials | 287 | 3,185 | no | 6,326K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-0765 | JMSB | John Marshall Bancorp, Inc. | banks | 283 | 70 | yes | 2,850K |  | pass | insiders 18% | Duet | done |
 | G-0764 | CDNL | Cardinal Infrastructure Group Inc. | building_construction | 285 | 742 | yes | 7,773K |  | pass | insiders 22%; data gaps: only 3 annual years | Duet | done: Too hard |
 | G-0766 | PMA | PMA Graphene Technology Group Inc. | building_construction | 282 | 254 | no | 15K |  |  | losing money; thin trading ~$15K/day | Duet | open |

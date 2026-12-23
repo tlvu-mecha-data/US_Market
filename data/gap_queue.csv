@@ -761,7 +761,7 @@ G-0759,PSBD,Palmer Square Capital BDC Inc.,asset_managers_brokers,"Fund, SPAC, s
 G-0760,UCFI,CN Healthy Food Tech Group Corp.,food_household,Packaged food,Nasdaq,288,under $300M,25,yes,,,fail,dilution 100%/yr; insiders 2%,False,Duet,"done (HC small lane, Too hard)"
 G-0761,FRAF,FRANKLIN FINANCIAL SERVICES CORP /PA/,banks,Banks,Nasdaq,287,under $300M,97,yes,5368601,,pass,insiders 7%,False,Duet,done
 G-0762,IMSR,Terrestrial Energy Inc. /DE/,industrial_machinery,Fabricated metal products,Nasdaq,287,under $300M,0,no,6581105,yes,,,False,Duet tech large,done: Too hard
-G-0763,TROX,Tronox Holdings plc,materials,Chemicals,NYSE,287,under $300M,"3,185",no,6325632,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0763,TROX,Tronox Holdings plc,materials,Chemicals,NYSE,287,under $300M,"3,185",no,6325632,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0764,CDNL,Cardinal Infrastructure Group Inc.,building_construction,Heavy and infrastructure construction,Nasdaq,285,under $300M,742,yes,7772670,,pass,insiders 22%; data gaps: only 3 annual years,False,Duet,done: Too hard
 G-0765,JMSB,"John Marshall Bancorp, Inc.",banks,Banks,Nasdaq,283,under $300M,70,yes,2850230,,pass,insiders 18%,False,Duet,done
 G-0766,PMA,PMA Graphene Technology Group Inc.,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,282,under $300M,254,no,15181,,,losing money; thin trading ~$15K/day,True,Duet,open
