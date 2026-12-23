@@ -2142,8 +2142,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-132 | ~~DOCS~~ | healthcare_services | neutral | Duet | done | Watch: buy $13.66 vs $30.24 | 2026-12-22 |
 | HCS-133 | ~~ASTH~~ | healthcare_services | neutral | Duet | done | Watch: buy $5.86 vs $29.29 | 2026-12-22 |
 | HCS-134 | ~~ALHC~~ | healthcare_services | neutral | Duet | done | Too hard: thin Medicare Advantage margin | 2026-12-22 |
-| HCS-135 | MLAB | life_science_tools | neutral | Duet | in progress | Health care small/mid cap, no deep dive yet: Mesa Laboratories (~$0.86B) | 2026-12-22 |
-| HCS-136 | RIGL | pharma_biotech | neutral | Duet | queued | Health care small/mid cap, no deep dive yet: Rigel Pharmaceuticals (~$0.71B) | 2026-12-22 |
+| HCS-135 | MLAB | life_science_tools | neutral | Duet | skipped | Skipped 2026-12-23: a safety check refused saving the write-up; left unsaved | 2026-12-22 |
+| HCS-136 | RIGL | pharma_biotech | neutral | Duet | skipped | Skipped 2026-12-23: a safety check refused saving the write-up; left unsaved | 2026-12-22 |
 | HCS-137 | ~~TCMD~~ | medical_devices | neutral | Duet | done | Watch: buy $15.43 vs $28.93 | 2026-12-22 |
 | HCS-138 | ~~NRC~~ | healthcare_services | neutral | Duet | done | Watch: buy $1.72 vs $26.62 | 2026-12-22 |
 | HCS-note3 | — | — | — | Duet | note | Added 2026-12-22 22:10 UTC (Murphy: continue all studies). Skipped as losses on Webull TTM: RDNT, ATEC, EOLS, OSUR, CERT, NEOG, AZTA, PRCT, ANGO, TARS, KIDS, ESTA, AXGN, SDGR, PRGO, EVH, SIBN, CSTL, BRID; ELMD under $0.2B; PINC taken private. | 2026-12-22 |
