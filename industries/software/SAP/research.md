@@ -1,6 +1,7 @@
 # SAP (SAP) — research
 
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $122.65** (ADR price $201.15, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/3uPZP6UtzAupJi9edCVpWj
 
 ## 1. The answer
 SAP is the world's biggest maker of enterprise resource planning (ERP) software, the system large companies run their finance, supply chain and HR on. It is moving customers from licences to cloud subscriptions, which lifted cloud revenue and margins; 2025 net income was ~EUR 7.3B and TTM EPS ~$7.85. The stock is down from ~$252 to ~$201. On owner earnings of about $9.15B it costs about 25.0x, and the expected return is about 9.6% a year. Buy price $122.65.

@@ -1,6 +1,7 @@
 # United Microelectronics (UMC) — research
 
 Updated: 2026-12-22 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $8.58** (ADR price $13.26, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/6BKwJhQf56i3niUMdvUBcM
 
 ## 1. The answer
 UMC is the world's third or fourth largest contract chipmaker, focused on mature nodes (28nm and older) for display drivers, power, Wi-Fi and car chips. Profit fell from TWD 87B in 2022 to TWD 42B in 2025 as Chinese foundries added cheap capacity, and is recovering in 2026 (Q3 revenue +20% vs Q4 2025). It holds more cash and investments than debt and pays out most profit. On owner earnings of about $1.65B it costs about 16.1x, and the expected return is about 7.0% a year. Buy price $8.58.

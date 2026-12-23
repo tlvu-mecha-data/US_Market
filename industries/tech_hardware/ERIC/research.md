@@ -1,6 +1,7 @@
 # Ericsson (ERIC) — research
 
 Updated: 2026-12-22 · Industry: tech hardware, telecom equipment (neutral) · Outcome: **Watch, buy price $8.23** (ADR price $10.49, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/JsBAcn7ZuPhkA8eVXXM8MR
 
 ## 1. The answer
 Ericsson sells mobile network gear (radios, core networks) and earns patent royalties. Sales fell from SEK 272B in 2022 to SEK 237B in 2025 as telecom operators cut 5G spending, but cost cuts lifted underlying profit back to about SEK 7.4 per share in 2025. It holds more cash and investments than debt. On normalised owner earnings of about $2.6B it costs about 11.4x, and the expected return is about 12.1% a year. Buy price $8.23.

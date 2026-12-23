@@ -1,6 +1,7 @@
 # First Solar (FSLR) — research
 
 Updated: 2026-12-22 · Industry: semiconductors / solar (neutral) · Outcome: **Watch, buy price $100.09** (price $153.15, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/Xt2jEnrpBdxY5xQG2xS9uR
 
 ## 1. The answer
 First Solar is the largest US maker of solar panels, using its own thin-film technology instead of Chinese silicon supply chains. Profit has risen fast (EPS $17.28 TTM) with almost no debt, and the stock trades at ~9x earnings after halving from its 52-week high. The catch: a large share of profit comes from US manufacturing tax credits that step down after 2029 and end after 2032 under current law (TODO check the schedule), and demand depends on US energy policy. On owner earnings of about $1.5B (discounting the credits) it costs about 10.2x, and the expected return is about 7.0% a year. Buy price $100.09.

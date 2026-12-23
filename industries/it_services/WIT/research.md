@@ -1,6 +1,7 @@
 # Wipro (WIT) — research
 
 Updated: 2026-12-22 · Industry: IT services (neutral) · Outcome: **Watch, buy price $1.44** (ADR price $2.12, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/6s4KButH6GP53mYoaGEydH
 
 ## 1. The answer
 Wipro is India's fourth-largest IT services firm. It is a weaker cousin of Infosys: revenue has been flat at about INR 900B since FY2023, net margin 12-15%, ROE 14-20%. It holds far more cash and investments than debt and now pays out most profit. On owner earnings of about $1.43B it costs about 13.2x, and the expected return is about 8.3% a year. Buy price $1.44.

@@ -1,6 +1,7 @@
 # Infosys (INFY) — research
 
 Updated: 2026-12-22 · Industry: IT services (neutral) · Outcome: **Watch, buy price $7.57** (ADR price $12.13, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/3zdQuiYLDEANBbgz2USpsu
 
 ## 1. The answer
 Infosys is India's second-largest IT services firm. It earns 16-19% net margins and 27-32% on equity, has no borrowings, and pays out nearly everything as dividends and buybacks. The worry is AI: coding assistants and agents could shrink the billable hours that drive its revenue, and the ADR fell from about $19 to $12 this year. At about 15.7x owner earnings, the expected return is about 6.5% a year. Buy price $7.57.
