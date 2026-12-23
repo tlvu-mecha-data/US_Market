@@ -3812,3 +3812,6 @@ Virginia bank with losses in 2023-24 and restated results; 2025 profit (ROE 15.6
 
 ## 2026-12-23 — CD (Chaince Digital): Too hard (Duet, gap queue financial micro-caps)
 Losing money (last 12 months about -$10.82 a share); per-share data distorted; price $2.82, down from $12.61. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ABTC (American Bitcoin): Too hard (Duet, gap queue financial micro-caps)
+Bitcoin miner losing money (last 12 months about -$1.23 a share); price $4.57, down from $31.50. Source: Webull snapshot and statements, Dec 23.

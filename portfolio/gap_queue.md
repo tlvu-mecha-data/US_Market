@@ -722,7 +722,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0710 | TSBK | TIMBERLAND BANCORP INC | banks | 320 | 87 | yes | 1,718K |  |  |  | Duet | done: Watch, buy $29.40 (Duet HC large lane) |
 | G-0711 | KYTX | Kyverna Therapeutics, Inc. | pharma_biotech | 319 |  | no | 6,872K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0712 | SMTI | Sanara MedTech Inc. | medical_devices | 318 | 112 | no | 1,217K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0713 | ABTC | American Bitcoin Corp. | banks | 318 | 271 | no | 7,841K |  |  |  | Duet | claimed (HC large lane) |
+| G-0713 | ABTC | American Bitcoin Corp. | banks | 318 | 271 | no | 7,841K |  |  |  | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0714 | CD | Chaince Digital Holdings Inc. | banks | 316 | 1,002 | no | 3,518K |  |  |  | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0715 | VNDA | Vanda Pharmaceuticals Inc. | pharma_biotech | 315 | 229 | no | 19,549K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0716 | POWW | Outdoor Holding Co | business_services | 315 | 55 | yes | 3,605K |  |  |  | Duet | done (HC small lane, Too hard) |
