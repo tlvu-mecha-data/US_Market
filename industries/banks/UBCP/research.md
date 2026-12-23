@@ -7,6 +7,8 @@
 | Status | **Too hard** (leverage) |
 | Price | $15.63 on 2026-12-23 (Webull) |
 
+> Note (Dec 23, 2026): two runs disagreed on this company (Watch with buy $8.62 vs Too hard for thin capital); the more cautious result, Too hard, is kept here.
+
 > Labels: **[Fact]** company filings or SEC data · **[Inference]** ours · **[Reference]** third party, not verified.
 > Micro-cap caution check (Duet micro-cap financials lane). Numbers: Webull and the company's latest release; SEC site blocked from here.
 

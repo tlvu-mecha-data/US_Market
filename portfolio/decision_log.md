@@ -3889,3 +3889,5 @@ Heavily indebted hotel REIT; the NYSE began delisting proceedings in 2026 over i
 ## 2026-12-23 — UP — Too hard (Duet, gap queue micro-cap)
 - UP: Too hard. Losing money, negative equity, repeated reverse splits.
 - Revisit: after a year of operating profit and positive equity.
+## 2026-12-23 — Reconciled: HNNA, AUBN, FUSB, CPBI, UBCP (Duet)
+Two Duet runs wrote up these five micro-cap financials the same day with different numbers. The more cautious result is kept, and the folders, watchlist and gap queue now match it: Hennessy Advisors (HNNA) Watch, buy $5.32 (not $7.92); Auburn National (AUBN) Watch, buy $11.53 (not $13.65); First US Bancshares (FUSB) Watch, buy $6.54 (not $7.47); Central Plains Bancshares (CPBI) Watch, buy $3.81 (not $4.30); United Bancorp (UBCP) Too hard for thin capital (not Watch $8.62). The earlier entries above for these five are superseded.

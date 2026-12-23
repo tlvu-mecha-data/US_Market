@@ -1,6 +1,6 @@
-# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+# Input for tools/valuation.py (Duet, gap queue financial micro-caps, 2026-12-23). Per-share history.
 ticker: CPBI
-name: Central Plains Bancshares, Inc. (parent of Home Federal Savings and Loan Association of Grand Island, Nebraska)
+name: "Central Plains Bancshares, Inc."
 industry: banks
 type: financial
 status: watch
@@ -8,19 +8,14 @@ too_hard_reason: ''
 risk: high
 tailwind: neutral
 updated: '2026-12-23'
-source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
-notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share (Webull). Sustainable ROE 5.0% [Inference]: ROE about 4-6% since its 2023 conversion.'
+source: "Webull annual indicators (fiscal years end March 31) and Dec 23 snapshot"
+notes: "Micro-cap deep dive 2026-12-23 (Duet). Book per share from Webull snapshot ($21.57). Sustainable ROE 5% [Inference]: ROE 4.3-6.4% FY2023-26 after its 2023 stock offering."
 market:
-  price: 20.3899
+  price: 20.39
   price_date: '2026-12-23'
   price_source: Webull (Dec 23 snapshot)
-  diluted_shares_m: 4.166
+  diluted_shares_m: 4.15
 history:
-- year: 2022
-  net_income: 0.7621
-  dividends: null
-  buybacks_net: 0
-  equity_end: 9.2965
 - year: 2023
   net_income: 0.3985
   dividends: null
@@ -44,12 +39,12 @@ history:
 financial:
   bvps: 21.57
   sustainable_roe: 0.05
-  retention: 1.0
+  retention: 0.7
   eps_normalized: 1.08
-  growth_1_5: 0.02
+  growth_1_5: 0.03
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 0.5
+  exit_pb: 0.7
   holding_years: 5
   target_return: 0.2
   margin_of_safety: 0.4

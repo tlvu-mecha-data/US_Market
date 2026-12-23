@@ -11,6 +11,8 @@
 | Risk / margin of safety | high, 40% |
 | Expected return at today's price | -1.6% a year |
 
+> Note (Dec 23, 2026): two runs disagreed on this company (buy price $7.47 vs $6.54); the more cautious result, buy $6.54, is kept here.
+
 > Labels: **[Fact]** company filings or releases · **[Inference]** ours · **[Reference]** third party, not verified.
 > Micro-cap deep dive (Duet micro-cap financials lane, from the gap queue). Numbers: Webull copies of the filings and the Dec 23, 2026 snapshot; latest quarter from the company's own release. SEC site blocked from this workspace, so 10-K/10-Q/proxy text was not read.
 
