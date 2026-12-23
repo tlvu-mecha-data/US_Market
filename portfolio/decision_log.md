@@ -3815,3 +3815,22 @@ Losing money (last 12 months about -$10.82 a share); per-share data distorted; p
 
 ## 2026-12-23 — ABTC (American Bitcoin): Too hard (Duet, gap queue financial micro-caps)
 Bitcoin miner losing money (last 12 months about -$1.23 a share); price $4.57, down from $31.50. Source: Webull snapshot and statements, Dec 23.
+## 2026-12-23 — RAVE — Watch, buy $2.42 (Duet tech large, gap queue micro-cap)
+- Pizza Inn/Pie Five franchisor, $14.8M cash, no debt, ~7x EV to owner earnings; price $2.29 is below the buy price $2.42 (expected ~22.6% a year). Fails the 20-cent retained earnings test (cash piles up).
+
+## 2026-12-23 — EHLD — Watch, buy $3.49 (Duet tech large, gap queue micro-cap)
+- Small shipping company, cyclical; valued on cycle-average profit; thin trading (~$27K a day). Price $11.00.
+
+## 2026-12-23 — LFS — Watch, buy $1.18 (Duet tech large, gap queue micro-cap)
+- Japanese children's sports schools; profit fell in 2026 quarters; thin trading (~$29K a day). Price $1.25, about 6% above the buy price.
+
+## 2026-12-23 — SDA — Too hard (Duet tech large, gap queue)
+- SDA: Too hard (unpredictable cash flow). SunCar Technology (China.
+- Revisit: after two years of steady profit to the parent and lower debt.
+## 2026-12-23 — FLX — Too hard (Duet, gap queue micro-cap)
+- FLX: Too hard. Back to a loss, thin margins.
+- Revisit: after a year of operating profit above ~3% of sales.
+
+## 2026-12-23 — PAL — Too hard (Duet, gap queue micro-cap)
+- PAL: Too hard. Losing money, acquisition financed with convertible bonds.
+- Revisit: after a year of operating profit.
