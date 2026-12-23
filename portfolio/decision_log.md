@@ -2362,3 +2362,6 @@ Lender to cannabis companies; 2025 loss (about -$0.95 a share) from bad loans, p
 
 ## 2026-12-23 — PNBK (Patriot National Bancorp): Too hard (Duet, gap queue financial micro-caps)
 Connecticut bank losing money after a 2025 recapitalisation that multiplied the share count (124M shares); price $0.62, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — HSDT (Solana Co): Too hard (Duet, gap queue financial micro-caps)
+Former medical-device firm turned crypto treasury; last-12-month profit is crypto price gains; heavy share issuance. Source: Webull snapshot and statements, Dec 23.

@@ -1318,7 +1318,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1306 | VIRC | VIRCO MFG CORPORATION | building_construction | 78 | 191 | no | 198K |  |  | losing money | Duet | open |
 | G-1307 | HURA | TuHURA Biosciences, Inc./NV | pharma_biotech | 78 | 0 | no | 740K | yes |  |  | Duet tech large | done: Too hard |
 | G-1308 | ARMP | Armata Pharmaceuticals, Inc. | pharma_biotech | 77 | 8 | no | 372K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1309 | HSDT | Solana Co | banks | 77 | 15 | yes | 624K |  | fail (dilution not checked) | cash ~11 months of losses; insiders 4% | Duet | claimed (HC large lane) |
+| G-1309 | HSDT | Solana Co | banks | 77 | 15 | yes | 624K |  | fail (dilution not checked) | cash ~11 months of losses; insiders 4% | Duet | done: Too hard, crypto gains (Duet HC large lane) |
 | G-1310 | DFDV | DeFi Development Corp. | banks | 77 | 13 | no | 2,493K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-1311 | QMLS | QumulusAI, Inc. | it_services | 77 | 30 | no | 427K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-1312 | FATN | Fatpipe Inc/UT | software | 77 | 21 | yes | 217K |  | pass | insiders 47% | Duet | done: Too hard (earnings ahead of cash) |
