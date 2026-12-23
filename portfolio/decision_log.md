@@ -1077,3 +1077,5 @@ Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net re
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) PAY: Watch, buy $16.32 vs $35.31 (~53x owner earnings)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) CVSA: Watch, buy $65.20 vs $117.91 (~6%/yr; former Adtalem)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) DLO: Watch, buy $8.25 vs $12.70 (~9.5%/yr; EM payments)
+## 2026-12-23 — 13 screened HC/staples micro-caps (ELUT, DXR, ATNM, BYSI, SNWV, DDC, MBRX, BDMD, VESI, ADVB, TWG, IPST, ONCO) — Too hard (Duet gap queue)
+- The screen's 'profitable' came from one-offs or reverse-split per-share figures; all lose money from operations.
