@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~16-18% in FY2023-2026 (before the purchase); equity years approximate |
 | $ earned per $1 retained | ~13 cents (EPS $2.46 in FY2021 to $4.29 in FY2026 on ~$13.9/share kept); ~17 cents on Webull normalized EPS. Fails narrowly |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/5AENMtLvVEUz6d1xXPsAjg
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2021-2026 (years end July), Q1 FY2027 quarter and balance sheet; Q1 FY2027 10-Q read on sec.gov [Fact].
 

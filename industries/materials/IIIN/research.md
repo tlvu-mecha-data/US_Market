@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~9% FY2024, ~11% FY2025, ~8% FY2026 (equity approximate) |
 | $ earned per $1 retained | Not meaningful: it pays out most profit, often as special dividends |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/8zy54wAHDQ4ZYP34mFmz1P
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

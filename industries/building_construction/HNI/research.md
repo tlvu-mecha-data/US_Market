@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~8-20% 2021-2024 (equity and history D&A/capex approximate); low in 2025-26 because of deal costs |
 | $ earned per $1 retained | Fails: EPS $1.36 in 2021 vs $1.11 in 2025 (deal charges); the dividend takes most of the profit |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/2FRqSZAASrdvfCC1adS7am
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

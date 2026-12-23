@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~17-26% 2023-2025 (in BRL; includes some one-off gains) |
 | $ earned per $1 retained | Passes on a small base: EPS BRL 1.31 (2021) to 1.71 (2025) while paying out most profit |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/Kk9BSQmpjTdg6gbe5h2rUE
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull statements in Brazilian reais, converted at 5.73 per USD (FRED, Dec 11 2026) [Fact/Inference].
 

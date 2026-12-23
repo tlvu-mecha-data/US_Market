@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~18-22% in 2022-2025; equity years approximate |
 | $ earned per $1 retained | ~17 cents (continuing EPS $1.58 in 2020 to $5.91 in 2025 on ~$25.7/share kept, much of it spent on buybacks); ~18 cents normalized. Fails narrowly |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/BAEqochYV7p8dkPkNBLqGY
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2020-2025, quarters to Sep 2026 and Sep 2026 balance sheet; Q3 2026 10-Q read on sec.gov [Fact].
 
