@@ -2988,3 +2988,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — RYOJ — Too hard (Duet tech large, gap queue micro-cap)
 - RYOJ: Too hard (unpredictable cash flow). revenue about $9M on the gap list; gap list screen: buybacks -2%/yr; insiders 50%; data gaps: no balance sheet (empty twice); thin trading ~$22K/day; a reported profit (EPS TTM 0.0114); P/E about 170 and trading only about $22K a day; Webull market value about $22M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — SPPL — Too hard (Duet tech large, gap queue micro-cap)
+- SPPL: Too hard (unpredictable cash flow). revenue about $6M on the gap list; gap list screen: losing money; losses (EPS TTM -0.507); Webull market value about $21M.
+- Revisit: after two years of operating profit with a stable share count.
