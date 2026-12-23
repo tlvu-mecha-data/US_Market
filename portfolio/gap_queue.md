@@ -1907,7 +1907,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1895 | DSY | Big Tree Cloud Holdings Ltd | materials | 14 | 1 | no | 22K | yes |  | thin trading ~$22K/day | Duet tech large | done: Too hard |
 | G-1896 | DTSS | Datasea Intelligent Technology Ltd. | software | 14 | 42 | no | 4,625K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
 | G-1897 | KTCC | KEY TRONIC CORP | tech_hardware | 14 | 394 | no | 43K |  |  | losing money; thin trading ~$43K/day | Duet | done: Too hard (loss-making) |
-| G-1898 | ICMB | Investcorp Credit Management BDC, Inc. | asset_managers_brokers | 14 | 14 | no | 61K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1898 | ICMB | Investcorp Credit Management BDC, Inc. | asset_managers_brokers | 14 | 14 | no | 61K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1899 | ACET | Adicet Bio, Inc. | pharma_biotech | 14 | 10 | no | 602K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1900 | KSCP | Knightscope, Inc. | tech_hardware | 14 | 31 | no | 387K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-1901 | MBAI | MBody AI Ltd. | it_services | 14 |  | yes | 21K | yes | fail | insiders 46%; thin trading ~$21K/day | Duet | done: Too hard (fails the micro-cap screen: thin trading ~$21K/day) |

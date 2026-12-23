@@ -2702,3 +2702,4 @@ by the screening code; move one here when a person has looked at it.
 | BGDE | banks | 2026-12-23 | unpredictable cash flow | Big Digital Energy: Losing money; price $2.55, down from $11.69 in a year. (Webull, Duet) | n/a |
 | ARBK | banks | 2026-12-23 | reverse splits | Argo Blockchain: Bitcoin miner after a debt restructuring; share count up about 900% a year; balance sheet data stale; trading ~$31K a day. (Webull, Duet) | n/a |
 | PRHI | insurance | 2026-12-23 | unpredictable cash flow | Presurance Holdings: Small insurer losing money (last 12 months about -$8.45 a share); price $4.16 vs book $6.45. (Webull, Duet) | n/a |
+| ICMB | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Investcorp Credit Management BDC: Business-development lender with loan losses (last 12 months about -$1.65 a share); price $0.96 vs book $3.02; 50% dividend yield signals a cut. (Webull, Duet) | n/a |

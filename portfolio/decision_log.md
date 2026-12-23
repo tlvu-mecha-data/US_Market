@@ -2003,3 +2003,6 @@ Bitcoin miner after a debt restructuring; share count up about 900% a year; bala
 
 ## 2026-12-23 — PRHI (Presurance Holdings): Too hard (Duet, gap queue financial micro-caps)
 Small insurer losing money (last 12 months about -$8.45 a share); price $4.16 vs book $6.45. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ICMB (Investcorp Credit Management BDC): Too hard (Duet, gap queue financial micro-caps)
+Business-development lender with loan losses (last 12 months about -$1.65 a share); price $0.96 vs book $3.02; 50% dividend yield signals a cut. Source: Webull snapshot and statements, Dec 23.
