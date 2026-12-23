@@ -2138,7 +2138,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2126 | GURE | GULF RESOURCES, INC. | materials | 6 | 35 | no | 38K |  |  | losing money; thin trading ~$38K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-2127 | BMRA | BIOMERICA INC | pharma_biotech | 6 | 4 | no | 12K |  |  | losing money; thin trading ~$12K/day | Duet | done (HC small lane, Too hard) |
 | G-2128 | TCRX | TScan Therapeutics, Inc. | pharma_biotech | 6 | 5 | no | 84K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-2129 | WFF | WF Holding Ltd | industrial_machinery | 6 | 188 | no | 6,384K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2129 | WFF | WF Holding Ltd | industrial_machinery | 6 | 188 | no | 6,384K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-2130 | SNOA | Sonoma Pharmaceuticals, Inc. | medical_devices | 6 | 24 | no | 468K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2131 | MEDS | DataMeds AI, Inc. | healthcare_services | 6 | 15 | no | 10,107K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2132 | PCSA | Processa Pharmaceuticals, Inc. | pharma_biotech | 6 |  | no | 145K | yes |  |  | Duet tech large | done: Too hard |
