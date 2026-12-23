@@ -3484,3 +3484,7 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 - P/B on 14% sustainable ROE; about 10.4% a year at $76.81.
 ## 2026-12-23 — HBCP — Watch at $39.64 (Duet gap queue)
 - P/B on 11% sustainable ROE; about 11.7% a year at $55.91.
+
+## 2026-12-23 — SPCE — Too hard (Duet, gap queue micro-cap)
+- SPCE: Too hard. Going-concern warning, share count nearly doubled.
+- Revisit: after commercial flights produce revenue and the going-concern doubt is lifted.
