@@ -1551,7 +1551,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1539 | PRPO | Precipio, Inc. | industrial_machinery | 41 | 28 | no | 294K |  |  | losing money | Duet | open |
 | G-1540 | ENRD | Einride AB | it_services | 41 |  | yes | 336K | yes | fail | insiders 10% | Duet | done: Too hard (fails the micro-cap screen: no revenue in Webull data; profit likely from blank-check trust income [Inference]) |
 | G-1541 | BOF | BranchOut Food Inc. | food_household | 41 | 15 | no | 105K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1542 | CAN | Canaan Inc. | banks | 41 | 306 | no | 1,649K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1542 | CAN | Canaan Inc. | banks | 41 | 306 | no | 1,649K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1543 | MAMO | Massimo Group | autos | 41 | 63 | yes | 23K |  | pass | insiders 78%; thin trading ~$23K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-1544 | XBP | XBP Global Holdings, Inc. | business_services | 41 | 779 | no | 132K |  |  | losing money | Duet | open |
 | G-1545 | AVAT | Avalanche Treasury Corp | banks | 41 |  | yes | 247K |  | fail | dilution 1660%/yr; insiders 10%; data gaps: only 3 annual years | Duet | claimed (HC large lane) |

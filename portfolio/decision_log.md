@@ -2090,3 +2090,6 @@ Share count up about 750% a year; 52-week high $99.75 vs $0.59 now; cash covers 
 
 ## 2026-12-23 — OFS (OFS Capital): Too hard (Duet, gap queue financial micro-caps)
 Business-development lender with loan losses (last 12 months about -$2.12 a share); price $3.14 vs book $7.38; 22% dividend yield points to a cut. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — CAN (Canaan Inc.): Too hard (Duet, gap queue financial micro-caps)
+Bitcoin-mining machine maker (China) losing money; per-share data broken after a reverse split; price down from $23.75 to $1.45 in a year. Source: Webull snapshot and statements, Dec 23.
