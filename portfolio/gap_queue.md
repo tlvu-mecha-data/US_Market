@@ -1411,7 +1411,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1399 | SEV | Aptera Motors Corp | autos | 60 |  | no | 361K | yes |  |  | Duet | open |
 | G-1400 | TREO | Tactical Resources Corp. | materials | 59 |  |  | 341K | yes |  |  | Duet | open |
 | G-1401 | YIBO | Planet Image International Ltd | tech_hardware | 59 | 69 | no | 5K |  |  | losing money; thin trading ~$5K/day | Duet | open |
-| G-1402 | GNSS | Genasys Inc. | tech_hardware | 59 | 61 | yes | 259K |  | pass | insiders 11% | Duet | claimed (mid/small tech lane) |
+| G-1402 | GNSS | Genasys Inc. | tech_hardware | 59 | 61 | yes | 259K |  | pass | insiders 11% | Duet | done: Too hard (debt due within a year, thin equity) |
 | G-1403 | BSIN | BIG SKY INDUSTRIAL INC. | energy | 59 | 7 | no | 2,685K |  |  | losing money | Duet | open |
 | G-1404 | VAI | Valor Energy Inc | business_services | 59 | 2 | no | 135K |  |  | losing money | Duet | open |
 | G-1405 | NRT | NORTH EUROPEAN OIL ROYALTY TRUST | energy | 58 | 10 | yes | 188K |  | pass | insiders 3% | Duet | open |
