@@ -138,7 +138,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0126 | AKO-A | ANDINA BOTTLING CO INC | beverages | 3,643 | 516 | yes |  |  |  |  | Duet | skipped (HC small lane: no Webull statements) |
 | G-0127 | DLO | dLocal Ltd | business_services | 3,641 | 1,467 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0128 | SGRY | Surgery Partners, Inc. | healthcare_services | 3,608 | 3,361 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0129 | ELC | ENTERGY LOUISIANA, LLC | utilities | 3,605 |  | no |  | yes |  |  | Duet tech large | claimed |
+| G-0129 | ELC | ENTERGY LOUISIANA, LLC | utilities | 3,605 |  | no |  | yes |  |  | Duet tech large | excluded: not common stock |
 | G-0130 | ~~GLXY~~ | Galaxy Digital Inc. | asset_managers_brokers | 3,593 | 36,859 | no |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0131 | ~~HG~~ | Hamilton Insurance Group, Ltd. | insurance | 3,569 | 3,099 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0132 | ABCL | AbCellera Biologics Inc. | pharma_biotech | 3,567 | 68 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
@@ -827,7 +827,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0815 | PYXS | Pyxis Oncology, Inc. | pharma_biotech | 254 | 16 | no | 3,793K |  |  | losing money | Duet | open |
 | G-0816 | BRAI | Braiin Ltd | it_services | 253 |  | no | 3,378K | yes |  |  | Duet | done: Too hard (loss-making with no revenue, price collapse) |
 | G-0817 | ISBA | ISABELLA BANK CORP | banks | 253 | 89 | yes | 988K |  | pass | insiders 7% | Duet | done |
-| G-0818 | TVE | Tennessee Valley Authority | utilities | 253 |  | no | 266K | yes |  |  | Duet tech large | claimed |
+| G-0818 | TVE | Tennessee Valley Authority | utilities | 253 |  | no | 266K | yes |  |  | Duet tech large | excluded: not common stock |
 | G-0819 | OFIX | Orthofix Medical Inc. | medical_devices | 252 | 836 | no | 3,512K |  |  | losing money | Duet | open |
 | G-0820 | SMHI | SEACOR Marine Holdings Inc. | transportation | 252 | 208 | no | 4,066K |  |  | losing money | Duet | open |
 | G-0821 | NARA | Narragansett Bancorp, Inc. | banks | 251 | 143 | yes | 1,661K |  | pass | insiders 0%; data gaps: only 2 annual years; no 3m insider change given | Duet | done |
@@ -1022,7 +1022,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1003 | BVFL | BV Financial, Inc. | banks | 165 | 40 | yes | 382K |  | pass | insiders 16% | Duet | open |
 | G-1004 | KRMD | KORU Medical Systems, Inc. | medical_devices | 164 | 43 | no | 1,799K |  |  | losing money | Duet | open |
 | G-1005 | PAMT | PAMT CORP | transportation | 164 | 610 | no | 281K |  |  | losing money | Duet | open |
-| G-1006 | GPJA | GEORGIA POWER CO | utilities | 163 |  | no | 930K | yes |  |  | Duet tech large | claimed |
+| G-1006 | GPJA | GEORGIA POWER CO | utilities | 163 |  | no | 930K | yes |  |  | Duet tech large | excluded: not common stock |
 | G-1007 | RNAC | Cartesian Therapeutics, Inc. | pharma_biotech | 163 | 1 | no | 2,138K |  |  | losing money | Duet | open |
 | G-1008 | SBFG | SB FINANCIAL GROUP, INC. | banks | 163 | 70 | yes | 1,766K |  | pass | buybacks -3%/yr; insiders 7% | Duet | claimed |
 | G-1009 | KGEI | Kolibri Global Energy Inc. | energy | 162 | 75 | yes | 586K |  | pass | insiders 2% | Duet | open |
@@ -1551,7 +1551,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1532 | ESYN | EnerSyn Global Inc. | healthcare_services | 42 | 0 | no | 4,981K | yes |  |  | Duet | open |
 | G-1533 | TPCS | TECHPRECISION CORP | industrial_machinery | 42 | 32 | no | 275K |  |  | losing money | Duet | open |
 | G-1534 | OFS | OFS Capital Corp | asset_managers_brokers | 42 | 31 | no | 161K |  |  | losing money | Duet | open |
-| G-1535 | KTN | STRUCTURED PRODUCTS CORP CRED ENHANCE CO | banks | 42 |  | no | 60K | yes |  |  | Duet tech large | claimed |
+| G-1535 | KTN | STRUCTURED PRODUCTS CORP CRED ENHANCE CO | banks | 42 |  | no | 60K | yes |  |  | Duet tech large | excluded: not common stock |
 | G-1536 | CRDF | Cardiff Oncology, Inc. | pharma_biotech | 41 | 1 | no | 404K | yes |  |  | Duet | open |
 | G-1537 | IBIO | iBio, Inc. | pharma_biotech | 41 | 1 | no | 1,049K |  |  | losing money | Duet | open |
 | G-1538 | UG | UNITED GUARDIAN INC | food_household | 41 | 12 | yes | 115K |  | pass | insiders 36% | Duet | done: Watch, buy $5.75 (Duet HC large lane) |
@@ -1684,7 +1684,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1665 | COHN | Cohen & Co Inc. | asset_managers_brokers | 28 | 263 | yes | 97K |  | fail | dilution 62%/yr; insiders 25% | Duet | open |
 | G-1666 | SPHL | SPRINGVIEW HOLDINGS LTD | homebuilders | 28 | 7 | no | 31K |  |  | losing money; thin trading ~$31K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1667 | CLPS | CLPS Inc | software | 28 | 172 | no | 6K |  |  | losing money; thin trading ~$6K/day | Duet | open |
-| G-1668 | KTH | STRUCTURED PRODUCTS CORP CORTS TR FOR PE | banks | 28 |  | no | 26K | yes |  | thin trading ~$26K/day | Duet tech large | claimed |
+| G-1668 | KTH | STRUCTURED PRODUCTS CORP CORTS TR FOR PE | banks | 28 |  | no | 26K | yes |  | thin trading ~$26K/day | Duet tech large | excluded: not common stock |
 | G-1669 | MDAI | Spectral AI, Inc. | medical_devices | 28 | 14 | no | 195K |  |  | losing money | Duet | open |
 | G-1670 | LVO | LiveOne, Inc. | restaurants_leisure | 28 | 77 | no | 256K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1671 | CRVO | CervoMed Inc. | pharma_biotech | 28 | 0 | no | 643K | yes |  |  | Duet | open |

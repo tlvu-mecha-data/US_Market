@@ -127,7 +127,7 @@ G-0125,ELVN,"Enliven Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasda
 G-0126,AKO-A,ANDINA BOTTLING CO INC,beverages,Beverages,NYSE,"3,643",over $1B,516,yes,,,,,True,Duet,skipped (HC small lane: no Webull statements)
 G-0127,DLO,dLocal Ltd,business_services,"Business services (payments, security, other)",Nasdaq,"3,641",over $1B,"1,467",yes,,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0128,SGRY,"Surgery Partners, Inc.",healthcare_services,Hospitals and care facilities,Nasdaq,"3,608",over $1B,"3,361",no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0129,ELC,"ENTERGY LOUISIANA, LLC",utilities,Electric and gas utilities,NYSE,"3,605",over $1B,,no,,yes,,,False,Duet tech large,claimed
+G-0129,ELC,"ENTERGY LOUISIANA, LLC",utilities,Electric and gas utilities,NYSE,"3,605",over $1B,,no,,yes,,,False,Duet tech large,excluded: not common stock
 G-0130,GLXY,Galaxy Digital Inc.,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,"3,593",over $1B,"36,859",no,,,,,False,Duet (mid/small financials lane),done
 G-0131,HG,"Hamilton Insurance Group, Ltd.",insurance,Property and casualty insurance,NYSE,"3,569",over $1B,"3,099",yes,,,,,False,Duet (mid/small financials lane),done
 G-0132,ABCL,AbCellera Biologics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"3,567",over $1B,68,no,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -816,7 +816,7 @@ G-0814,TLRY,"Tilray Brands, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,254,u
 G-0815,PYXS,"Pyxis Oncology, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,254,under $300M,16,no,3793306,,,losing money,False,Duet,open
 G-0816,BRAI,Braiin Ltd,it_services,IT services and systems,Nasdaq,253,under $300M,,no,3378172,yes,,,True,Duet,"done: Too hard (loss-making with no revenue, price collapse)"
 G-0817,ISBA,ISABELLA BANK CORP,banks,Banks,Nasdaq,253,under $300M,89,yes,987967,,pass,insiders 7%,False,Duet,done
-G-0818,TVE,Tennessee Valley Authority,utilities,Electric and gas utilities,NYSE,253,under $300M,,no,265915,yes,,,False,Duet tech large,claimed
+G-0818,TVE,Tennessee Valley Authority,utilities,Electric and gas utilities,NYSE,253,under $300M,,no,265915,yes,,,False,Duet tech large,excluded: not common stock
 G-0819,OFIX,Orthofix Medical Inc.,medical_devices,Medical devices and supplies,Nasdaq,252,under $300M,836,no,3511932,,,losing money,False,Duet,open
 G-0820,SMHI,SEACOR Marine Holdings Inc.,transportation,Water transport,NYSE,252,under $300M,208,no,4065706,,,losing money,False,Duet,open
 G-0821,NARA,"Narragansett Bancorp, Inc.",banks,Banks,Nasdaq,251,under $300M,143,yes,1661266,,pass,insiders 0%; data gaps: only 2 annual years; no 3m insider change given,False,Duet,done
@@ -1011,7 +1011,7 @@ G-1002,SMID,SMITH MIDLAND CORP,materials,"Glass, cement and stone",Nasdaq,165,un
 G-1003,BVFL,"BV Financial, Inc.",banks,Banks,Nasdaq,165,under $300M,40,yes,382309,,pass,insiders 16%,False,Duet,open
 G-1004,KRMD,"KORU Medical Systems, Inc.",medical_devices,Medical devices and supplies,Nasdaq,164,under $300M,43,no,1798797,,,losing money,False,Duet,open
 G-1005,PAMT,PAMT CORP,transportation,Trucking and ground transport,Nasdaq,164,under $300M,610,no,280553,,,losing money,False,Duet,open
-G-1006,GPJA,GEORGIA POWER CO,utilities,Electric and gas utilities,NYSE,163,under $300M,,no,929855,yes,,,False,Duet tech large,claimed
+G-1006,GPJA,GEORGIA POWER CO,utilities,Electric and gas utilities,NYSE,163,under $300M,,no,929855,yes,,,False,Duet tech large,excluded: not common stock
 G-1007,RNAC,"Cartesian Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,163,under $300M,1,no,2138379,,,losing money,False,Duet,open
 G-1008,SBFG,"SB FINANCIAL GROUP, INC.",banks,Banks,Nasdaq,163,under $300M,70,yes,1766274,,pass,buybacks -3%/yr; insiders 7%,False,Duet,claimed
 G-1009,KGEI,Kolibri Global Energy Inc.,energy,Oil and gas producers,Nasdaq,162,under $300M,75,yes,585966,,pass,insiders 2%,True,Duet,open
@@ -1540,7 +1540,7 @@ G-1531,GRCE,"Grace Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,
 G-1532,ESYN,EnerSyn Global Inc.,healthcare_services,Medical and drug distribution,Nasdaq,42,under $300M,0,no,4980740,yes,,,False,Duet,open
 G-1533,TPCS,TECHPRECISION CORP,industrial_machinery,Fabricated metal products,Nasdaq,42,under $300M,32,no,274560,,,losing money,False,Duet,open
 G-1534,OFS,OFS Capital Corp,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,42,under $300M,31,no,161207,,,losing money,False,Duet,open
-G-1535,KTN,STRUCTURED PRODUCTS CORP CRED ENHANCE CORTS TR FOR AON CAP A,banks,Specialty and consumer finance,NYSE,42,under $300M,,no,59742,yes,,,False,Duet tech large,claimed
+G-1535,KTN,STRUCTURED PRODUCTS CORP CRED ENHANCE CORTS TR FOR AON CAP A,banks,Specialty and consumer finance,NYSE,42,under $300M,,no,59742,yes,,,False,Duet tech large,excluded: not common stock
 G-1536,CRDF,"Cardiff Oncology, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,41,under $300M,1,no,404066,yes,,,False,Duet,open
 G-1537,IBIO,"iBio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,41,under $300M,1,no,1048574,,,losing money,False,Duet,open
 G-1538,UG,UNITED GUARDIAN INC,food_household,Household and personal products,Nasdaq,41,under $300M,12,yes,114669,,pass,insiders 36%,False,Duet,claimed (HC large lane)
@@ -1673,7 +1673,7 @@ G-1664,CIRC,CIRCLE8 GROUP INC,business_services,Staffing,Nasdaq,28,under $300M,"
 G-1665,COHN,Cohen & Co Inc.,asset_managers_brokers,"Brokers, exchanges and trading",NYSE,28,under $300M,263,yes,96562,,fail,dilution 62%/yr; insiders 25%,False,Duet,open
 G-1666,SPHL,SPRINGVIEW HOLDINGS LTD,homebuilders,Homebuilders,Nasdaq,28,under $300M,7,no,30708,,,losing money; thin trading ~$31K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1667,CLPS,CLPS Inc,software,Software,Nasdaq,28,under $300M,172,no,6112,,,losing money; thin trading ~$6K/day,True,Duet,open
-G-1668,KTH,STRUCTURED PRODUCTS CORP CORTS TR FOR PECO ENERGY CAP TR III,banks,Specialty and consumer finance,NYSE,28,under $300M,,no,26165,yes,,thin trading ~$26K/day,False,Duet tech large,claimed
+G-1668,KTH,STRUCTURED PRODUCTS CORP CORTS TR FOR PECO ENERGY CAP TR III,banks,Specialty and consumer finance,NYSE,28,under $300M,,no,26165,yes,,thin trading ~$26K/day,False,Duet tech large,excluded: not common stock
 G-1669,MDAI,"Spectral AI, Inc.",medical_devices,Medical devices and supplies,Nasdaq,28,under $300M,14,no,194646,,,losing money,False,Duet,open
 G-1670,LVO,"LiveOne, Inc.",restaurants_leisure,Restaurants,Nasdaq,28,under $300M,77,no,255606,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1671,CRVO,CervoMed Inc.,pharma_biotech,Pharma and biotech,Nasdaq,28,under $300M,0,no,643110,yes,,,False,Duet,open
