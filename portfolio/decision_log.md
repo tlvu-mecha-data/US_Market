@@ -2356,3 +2356,6 @@ Steady Shreveport savings bank: ROE 7-11% FY2021-26, 12.7% in the Sep 2026 quart
 - Revisit: after real revenue and a year of profit.
 ## 2026-12-23 — SLNH (Soluna Holdings): Too hard (Duet, gap queue financial micro-caps)
 Data-center and crypto-mining company losing money; price $0.31, below the $1 listing minimum; share count about 259M. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — AFCG (Advanced Flower Capital): Too hard (Duet, gap queue financial micro-caps)
+Lender to cannabis companies; 2025 loss (about -$0.95 a share) from bad loans, profit again in the last 12 months; price $3.54 vs book $8.55. Credit results too uneven to value. Source: Webull snapshot and statements, Dec 23.
