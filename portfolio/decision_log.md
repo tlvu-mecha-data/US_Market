@@ -2324,3 +2324,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — FRGT — Too hard (Duet tech large, gap queue micro-cap)
 - FRGT: Too hard (dilution). revenue about $230M on the gap list; gap list screen: losing money; losses (EPS TTM -697.42); price $1.13 vs a 52-week high of $480, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.5M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — RUBI — Too hard (Duet tech large, gap queue micro-cap)
+- RUBI: Too hard (dilution). revenue about $13,034M on the gap list; gap list screen: losing money; losses (EPS TTM -1.80549e+06); price $1.2 vs a 52-week high of $4.19406e+06, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.5M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
