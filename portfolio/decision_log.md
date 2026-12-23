@@ -2114,3 +2114,6 @@ Hong Kong advisory firm losing money; only ~5M of 25M shares trade; trading ~$61
 
 ## 2026-12-23 — AAME (Atlantic American): Too hard (Duet, gap queue financial micro-caps)
 Life, health and property insurer controlled by one family (~80%). Cheap at $1.74 vs book about $6.02, but it got Nasdaq notices for late 10-K and 10-Q filings and a staff delisting determination; its 2025 annual figures were only published in Oct 2026. Profit uneven: 2020 $12.2M, 2023-24 losses, 2025 $6.0M. Revisit once filings are current. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — HYPD (Hyperion DeFi): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company losing money on about $2M of revenue. Source: Webull snapshot and statements, Dec 23.
