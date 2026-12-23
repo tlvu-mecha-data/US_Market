@@ -1304,7 +1304,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1292 | HNNA | HENNESSY ADVISORS INC | asset_managers_brokers | 80 | 33 | yes | 58K |  | pass | insiders 54% | Duet | open |
 | G-1293 | CAPR | CAPRICOR THERAPEUTICS, INC. | pharma_biotech | 80 | 1 | no | 12,897K | yes |  |  | Duet tech large | done: Too hard |
 | G-1294 | ASRV | AMERISERV FINANCIAL INC /PA/ | banks | 80 | 70 | yes | 55K |  | pass | insiders 20% | Duet | open |
-| G-1295 | SLNH | Soluna Holdings, Inc | banks | 79 | 49 | no | 5,977K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1295 | SLNH | Soluna Holdings, Inc | banks | 79 | 49 | no | 5,977K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1296 | AFCG | Advanced Flower Capital Inc. | real_estate | 79 | 32 | yes | 274K |  | pass | insiders 38% | Duet | claimed (HC large lane) |
 | G-1297 | JRSH | Jerash Holdings (US), Inc. | apparel_luxury | 79 | 185 | yes | 826K |  | pass | insiders 25% | Duet | done (consumer large lane, 2026-12-23) |
 | G-1298 | CLYD | Clywedog Therapeutics Holdings, Inc. | pharma_biotech | 79 |  |  | 77K | yes |  |  | Duet tech large | done: Too hard |
