@@ -2751,3 +2751,6 @@ Kentucky savings bank majority-owned by its mutual holding company; ROE under 4%
 
 ## 2026-12-23 — AUBN (Auburn National Bancorporation, Inc.): Watch, buy $13.65 (Duet, gap queue financial micro-caps)
 Steady community bank in Auburn, Alabama (AuburnBank, about $1.0B of assets) with almost no bad loans (0.02% of assets) and a 4% dividend. At about 1.07x book and 11x earnings it is fairly priced. Price $27.49 (Dec 23); intrinsic about $22.76; about 7.5% a year at today's price. 
+
+## 2026-12-23 — UBCP (United Bancorp, Inc. (Ohio)): Watch, buy $8.62 (Duet, gap queue financial micro-caps)
+Steady Martins Ferry, Ohio bank holding company (Unified Bank, about $0.9B of assets): profit every year, ROE 11-15%, and a dividend yield over 5%. At about 1.8x book (book is cut by bond-price losses) and 12x earnings it is fully priced. Price $15.63 (Dec 23); intrinsic about $14.71; about 5.1% a year at today's price. 
