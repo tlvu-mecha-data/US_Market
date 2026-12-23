@@ -289,3 +289,10 @@ Operating losses every year 2020-2025 ($3-10M). Q3 2026 profit of $78M is a one-
 
 ## 2026-12-23 — NAGE (Niagen Bioscience, formerly ChromaDex): Too hard (Duet, gap queue micro-caps)
 NR (nicotinamide riboside) supplements and ingredients. Losses 2020-2023, profit only 2024-25 ($8.6M, $17.4M); quarterly sales fell from $33.8M (Q4 2025) to $27.2M (Q3 2026) and Q3 2026 was a loss; Q1 2026 profit included ~$4.8M of one-time items. Shares grew from 61M (2020) to ~79-85M. Cash $69.4M (~$0.88 a share) vs $1.86 (Dec 23), no debt.
+
+## 2026-12-23: consumer micro-caps from the gap queue, batch 2 (Duet, consumer large lane)
+110 consumer micro-caps under $300M that lose money, have no revenue, or failed the gap-queue screen (retail, restaurants and leisure, autos, apparel, homebuilders). All Too hard, one row each in `portfolio/too_hard.md` with the evidence (Webull snapshot Dec 23 and the gap-queue data):
+- 59 losing money (no owner earnings to value); revisit after a full year of operating profit.
+- 43 with signs of reverse splits or heavy dilution (price down 10x or more in a year, or the screen's dilution flag).
+- 8 with no revenue (shells, development stage).
+- Filings were not read for these; the caution was applied from price history, profit and the screen. None is a buy.
