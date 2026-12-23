@@ -2375,7 +2375,7 @@ G-2373,GVH,Globavend Holdings Ltd,transportation,Logistics and travel services,N
 G-2374,ARTL,"ARTELO BIOSCIENCES, INC.",pharma_biotech,Pharma and biotech,Nasdaq,2,under $300M,,no,100779,yes,,,False,Duet tech large,done: Too hard
 G-2375,BJDX,"Bluejay Diagnostics, Inc.",medical_devices,Medical devices and supplies,Nasdaq,2,under $300M,0,no,90830,yes,,,False,Duet tech large,done: Too hard
 G-2376,HXHX,Haoxin Holdings Ltd,transportation,Trucking and ground transport,Nasdaq,1,under $300M,5,yes,152578,,pass,insiders 4%; data gaps: no balance sheet,True,Duet tech large,done: Too hard
-G-2377,MTEN,Mingteng International Corp Inc.,industrial_machinery,Fabricated metal products,Nasdaq,1,under $300M,"1,177",no,345266,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2377,MTEN,Mingteng International Corp Inc.,industrial_machinery,Fabricated metal products,Nasdaq,1,under $300M,"1,177",no,345266,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2378,ATPC,Agape ATP Corp,healthcare_services,Physician and outpatient services,Nasdaq,1,under $300M,1,no,3062888,yes,,,False,Duet tech large,done: Too hard
 G-2379,CMND,Clearmind Medicine Inc.,pharma_biotech,Pharma and biotech,Nasdaq,1,under $300M,,no,53721,yes,,,True,Duet tech large,done: Too hard
 G-2380,AQMS,"Aqua Metals, Inc.",materials,Steel and primary metals,Nasdaq,1,under $300M,0,no,145528,yes,,,False,Duet tech large,done: Too hard
