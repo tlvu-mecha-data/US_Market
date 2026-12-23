@@ -3192,3 +3192,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — CISO — Too hard (Duet tech large, gap queue micro-cap)
 - CISO: Too hard (unpredictable cash flow). revenue about $24M on the gap list; gap list screen: losing money; losses (EPS TTM -0.214); Webull market value only about $4.2M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — GWAV — Too hard (Duet tech large, gap queue micro-cap)
+- GWAV: Too hard (unpredictable cash flow). revenue about $63M on the gap list; gap list screen: losing money; thin trading ~$18K/day; losses (EPS TTM -16.9121); Webull market value only about $4.5M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
