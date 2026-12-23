@@ -114,7 +114,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0102 | CDNA | CareDx, Inc. | healthcare_services | 4,124 | 498 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0103 | ARQT | Arcutis Biotherapeutics, Inc. | pharma_biotech | 4,105 | 510 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0104 | NP | Neptune Insurance Holdings Inc. | insurance | 4,081 | 197 | yes |  |  |  |  | Duet (mid/small financials lane) | claimed |
-| G-0105 | STVN | Stevanato Group S.p.A. | medical_devices | 4,070 | 1,414 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0105 | STVN | Stevanato Group S.p.A. | medical_devices | 4,070 | 1,414 | yes |  |  |  |  | Duet | done (HC small lane, Watch $6.28) |
 | G-0106 | BATRA | Atlanta Braves Holdings, Inc. | restaurants_leisure | 4,070 | 763 | no |  |  |  |  | Duet | done 2026-12-23: Too hard |
 | G-0107 | IBRX | ImmunityBio, Inc. | pharma_biotech | 4,064 | 183 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0108 | IRTC | iRhythm Holdings, Inc. | medical_devices | 4,059 | 865 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |

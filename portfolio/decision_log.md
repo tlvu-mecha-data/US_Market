@@ -296,3 +296,5 @@ NR (nicotinamide riboside) supplements and ingredients. Losses 2020-2023, profit
 - 43 with signs of reverse splits or heavy dilution (price down 10x or more in a year, or the screen's dilution flag).
 - 8 with no revenue (shells, development stage).
 - Filings were not read for these; the caution was applied from price history, profit and the screen. None is a buy.
+## 2026-12-23 — STVN (Stevanato) — Watch at $6.28 (Duet gap queue)
+- Price $14.90; about 22x owner earnings of about $204m; heavy plant spending, EPS flat since 2021. About 3%/yr.

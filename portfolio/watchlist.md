@@ -911,6 +911,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [REG](../industries/real_estate/REG/research.md) | real_estate | neutral | $72.81 | 2026-12-22 | $53.41 | **$30.78** | 136.6% above | 6.5% | 6.7% | — | EV/OE 19.3x | 2026-12-22 |
 |  | [HXL](../industries/materials/HXL/research.md) | materials | tailwind | $80.24 | 2026-12-22 | $52.64 | **$33.86** | 136.9% above | 3.0% | 6.1% | — | EV/OE 28.1x | 2026-12-22 |
 |  | [DGII](../industries/tech_hardware/DGII/research.md) | tech_hardware | neutral | $61.24 | 2026-12-22 | $43.83 | **$25.83** | 137.1% above | 0.4% | 6.1% | 31.9% | EV/OE 26.8x | 2026-12-22 |
+|  | [STVN](../industries/medical_devices/STVN/research.md) | medical_devices | tailwind | $14.90 | 2026-12-22 | $15.29 | **$6.28** | 137.1% above | 3.0% | — | 1.0% | EV/OE 22.2x | 2026-12-23 |
 |  | [CUBE](../industries/real_estate/CUBE/research.md) | real_estate | neutral | $43.64 | 2026-12-22 | $31.05 | **$18.40** | 137.2% above | 6.1% | 12.3% | — | EV/OE 19.2x | 2026-12-22 |
 |  | [MATX](../industries/transportation/MATX/research.md) | transportation | neutral | $196.64 | 2026-12-22 | $148.76 | **$82.79** | 137.5% above | -0.2% | 42.0% | 14.1% | EV/OE 17.9x | 2026-12-18 |
 |  | [META](../industries/internet_platforms/META/research.md) | internet_platforms | tailwind | $732.04 | 2026-12-22 | $481.29 | **$308.10** | 137.6% above | 0.0% | 30.8% | 52.7% | EV/OE 31.6x | 2026-12-18 |

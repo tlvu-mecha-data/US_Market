@@ -103,7 +103,7 @@ G-0101,AMLX,"Amylyx Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nas
 G-0102,CDNA,"CareDx, Inc.",healthcare_services,Medical labs,Nasdaq,"4,124",over $1B,498,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0103,ARQT,"Arcutis Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,105",over $1B,510,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0104,NP,Neptune Insurance Holdings Inc.,insurance,Insurance brokers,NYSE,"4,081",over $1B,197,yes,,,,,False,Duet (mid/small financials lane),claimed
-G-0105,STVN,Stevanato Group S.p.A.,medical_devices,Medical devices and supplies,NYSE,"4,070",over $1B,"1,414",yes,,,,,True,Duet,claimed (HC small lane)
+G-0105,STVN,Stevanato Group S.p.A.,medical_devices,Medical devices and supplies,NYSE,"4,070",over $1B,"1,414",yes,,,,,True,Duet,"done (HC small lane, Watch $6.28)"
 G-0106,BATRA,"Atlanta Braves Holdings, Inc.",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,"4,070",over $1B,763,no,,,,,False,Duet,done 2026-12-23: Too hard
 G-0107,IBRX,"ImmunityBio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,064",over $1B,183,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0108,IRTC,"iRhythm Holdings, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"4,059",over $1B,865,no,,,,,False,Duet,"done (HC small lane, Too hard)"
