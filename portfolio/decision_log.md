@@ -2757,3 +2757,6 @@ Steady Martins Ferry, Ohio bank holding company (Unified Bank, about $0.9B of as
 
 ## 2026-12-23 — FUSB (First US Bancshares, Inc.): Watch, buy $7.47 (Duet, gap queue financial micro-caps)
 Alabama bank holding company (First US Bank, about $1.16B of assets) with profit every year since 2020 and few bad loans (0.14% of assets), buying back about 10% of its shares in 2026. Returns are modest (ROE about 7-8%); price is about 0.88x book. Price $16.53 (Dec 23); intrinsic about $12.45; about 8.3% a year at today's price. 
+
+## 2026-12-23 — CPBI (Central Plains Bancshares, Inc.): Watch, buy $3.81 (Duet, gap queue financial micro-caps)
+Grand Island, Nebraska savings bank (Home Federal Savings and Loan) that sold stock to the public in 2023. Profitable every year but with low returns (ROE about 5%), so it is worth well under book; price is about 0.95x book. Price $20.39 (Dec 23); intrinsic about $6.36; about -0.7% a year at today's price. 
