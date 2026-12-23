@@ -66,7 +66,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0054 | BLCO | Bausch & Lomb Corp | medical_devices | 7,003 | 5,420 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0055 | CYTK | CYTOKINETICS INC | pharma_biotech | 6,989 | 113 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0056 | ERAS | Erasca, Inc. | pharma_biotech | 6,875 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0057 | IDCC | InterDigital, Inc. | real_estate | 6,849 | 816 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0057 | IDCC | InterDigital, Inc. | real_estate | 6,849 | 816 | yes |  |  |  |  | Duet | done (HC small lane, Watch $114.75) |
 | G-0058 | CGON | CG Oncology, Inc. | pharma_biotech | 6,799 | 6 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0059 | ABVX | Abivax S.A. | pharma_biotech | 6,690 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0060 | TXNM | TXNM ENERGY INC | utilities | 6,528 | 2,320 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |

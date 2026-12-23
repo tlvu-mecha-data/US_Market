@@ -55,7 +55,7 @@ G-0053,PCVX,"Vaxcyte, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"7,036",ove
 G-0054,BLCO,Bausch & Lomb Corp,medical_devices,Medical devices and supplies,NYSE,"7,003",over $1B,"5,420",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0055,CYTK,CYTOKINETICS INC,pharma_biotech,Pharma and biotech,Nasdaq,"6,989",over $1B,113,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0056,ERAS,"Erasca, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"6,875",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0057,IDCC,"InterDigital, Inc.",real_estate,REITs and investment vehicles,Nasdaq,"6,849",over $1B,816,yes,,,,,False,Duet,claimed (HC small lane)
+G-0057,IDCC,"InterDigital, Inc.",real_estate,REITs and investment vehicles,Nasdaq,"6,849",over $1B,816,yes,,,,,False,Duet,"done (HC small lane, Watch $114.75)"
 G-0058,CGON,"CG Oncology, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"6,799",over $1B,6,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0059,ABVX,Abivax S.A.,pharma_biotech,Pharma and biotech,Nasdaq,"6,690",over $1B,,no,,yes,,,True,Duet,"done (HC small lane, Too hard)"
 G-0060,TXNM,TXNM ENERGY INC,utilities,Electric and gas utilities,NYSE,"6,528",over $1B,"2,320",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
