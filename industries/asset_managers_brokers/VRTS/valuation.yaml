@@ -1,0 +1,62 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: VRTS
+name: Virtus Investment Partners, Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: headwind
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot. Q3 2026 earnings release 8-K (SEC, Oct 2026).
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Multi-boutique asset manager (Kayne Anderson Rudnick, Duff & Phelps, NFJ, Stone Harbor and others),
+  mostly active equity and fixed income. Book includes consolidated CLO funds, so debt looks high (76% of assets) [Inference]. ROE 23% (2021), then 12-14% a year; EPS $26.01 (2021) to $19.97 (2025), TTM
+  $16.17. Book per share $110 (2021) to $144 now; shares down to 6.6M. Price $100.33 = 0.70x book, ~6x earnings, dividend yield ~9.8%. TODO: 10-K (assets under management trend, fund outflows). Q3 2026
+  [Fact, 8-K]: AUM $141.4B (-16% y/y), net outflows $6.1B in Q3 and $20.2B in 9M; revenue as adjusted $180.8M (-8%); adjusted operating margin 28.7% (33.0%); EPS GAAP $3.26, adjusted $5.86; gross debt $411M,
+  net debt $223.8M (0.9x EBITDA); dividend $2.45 a quarter; 6.77M diluted shares. Sustainable ROE cut to 9% because assets keep flowing out [Inference].'
+market:
+  price: 100.33
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 6.56
+history:
+- year: 2021
+  revenue: null
+  net_income: 26.007
+  dividends: null
+  buybacks_net: null
+  equity_end: 110.35
+- year: 2022
+  revenue: null
+  net_income: 15.503
+  dividends: null
+  buybacks_net: null
+  equity_end: 113.77
+- year: 2023
+  revenue: null
+  net_income: 17.711
+  dividends: null
+  buybacks_net: null
+  equity_end: 121.89
+- year: 2024
+  revenue: null
+  net_income: 16.886
+  dividends: null
+  buybacks_net: null
+  equity_end: 128.82
+- year: 2025
+  revenue: null
+  net_income: 19.973
+  dividends: null
+  buybacks_net: null
+  equity_end: 139.51
+financial:
+  bvps: 144.34
+  sustainable_roe: 0.09
+  retention: 0.4
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

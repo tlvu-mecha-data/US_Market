@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: PFLT
+name: PennantPark Floating Rate Capital Ltd.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'falling NAV and earnings: a BDC whose net asset value per share fell from $11.62 (FY2022) to $10.15 (FY2026) while EPS fell from $1.40 (FY2024) to $0.48 (FY2026, ROE 4.5%); a ~15% dividend
+  yield at 0.64x NAV signals the market expects a cut. We cannot say where earnings settle.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2022-FY2026 (years end Sep 30) and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Externally managed BDC (PennantPark) making floating-rate first-lien loans to middle-market companies.
+  ROE 0.7% (FY2022), 6.7%, 12.0%, 6.8%, 4.5% (FY2026). Price $6.53 = 0.64x NAV.
+market:
+  price: 6.53
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 99.2
+history:
+- year: 2022
+  revenue: null
+  net_income: 0.084
+  dividends: null
+  buybacks_net: null
+  equity_end: 11.62
+- year: 2023
+  revenue: null
+  net_income: 0.772
+  dividends: null
+  buybacks_net: null
+  equity_end: 11.13
+- year: 2024
+  revenue: null
+  net_income: 1.397
+  dividends: null
+  buybacks_net: null
+  equity_end: 11.31
+- year: 2025
+  revenue: null
+  net_income: 0.717
+  dividends: null
+  buybacks_net: null
+  equity_end: 10.83
+- year: 2026
+  revenue: null
+  net_income: 0.476
+  dividends: null
+  buybacks_net: null
+  equity_end: 10.15
+financial:
+  bvps: 10.15
+  sustainable_roe: 0.07
+  retention: 0.1
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

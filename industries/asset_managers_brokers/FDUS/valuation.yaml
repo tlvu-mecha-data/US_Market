@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: FDUS
+name: Fidus Investment Corporation
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Externally managed BDC (Fidus) lending to and taking small equity stakes in lower-middle-market
+  US companies. Profitable every year; NAV per share steady at $19.33-19.96 since 2021; ROE 7.4% (2022) to 25.8% (2021), 11.8-14.4% in 2023-25. Price $18.74 = 0.96x NAV, dividend yield ~11.6%.
+market:
+  price: 18.74
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 39.8
+history:
+- year: 2021
+  revenue: null
+  net_income: 4.751
+  dividends: null
+  buybacks_net: null
+  equity_end: 19.96
+- year: 2022
+  revenue: null
+  net_income: 1.464
+  dividends: null
+  buybacks_net: null
+  equity_end: 19.43
+- year: 2023
+  revenue: null
+  net_income: 2.926
+  dividends: null
+  buybacks_net: null
+  equity_end: 19.37
+- year: 2024
+  revenue: null
+  net_income: 2.403
+  dividends: null
+  buybacks_net: null
+  equity_end: 19.33
+- year: 2025
+  revenue: null
+  net_income: 2.322
+  dividends: null
+  buybacks_net: null
+  equity_end: 19.55
+financial:
+  bvps: 19.47
+  sustainable_roe: 0.1
+  retention: 0.1
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

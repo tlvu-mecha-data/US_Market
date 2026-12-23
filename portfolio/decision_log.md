@@ -12094,3 +12094,10 @@ BBB Foods. Overpricing alone is not a Too hard reason; the 20% price is positive
 
 ## 2026-12-23 — NAVI, GDOT, NMFC: Too hard
 - NAVI (Navient): run-off student-loan book, loss in 2025, state AG and CFPB actions; reference buy $7.85 is above the $6.27 price but the book shrinks. GDOT (Green Dot): losses 2024-25, Fed enforcement Dec 2024, split/sale announced [Reference]; reference $3.57 vs $10.36. NMFC (New Mountain Finance): NAV per share $13.49 to $10.67, TTM loss; reference $4.00 vs $6.26.
+
+## 2026-12-23 — VRTS, GSBC, EIG, FDUS: Watch; PFLT: Too hard (consumer large lane, overflow)
+- VRTS (Virtus): Watch $82.09 vs $100.33 (~16%/yr); asset manager at 0.70x book but AUM -16% with $20.2B of 9M 2026 outflows (8-K); fails 20c.
+- GSBC (Great Southern Bancorp): Watch $47.14 vs $67.61 (~11%/yr); steady ROE 10.5-13%; fails 20c (3.3c).
+- EIG (Employers Holdings): Watch $27.35 vs $40.22 (~11.5%/yr); 2025 ROE only 1.1%; fails 20c.
+- FDUS (Fidus): Watch $13.55 vs $18.74 (~11%/yr); BDC with steady NAV ~$19.5.
+- PFLT (PennantPark Floating Rate): Too hard; NAV per share $11.62 to $10.15, ROE down to 4.5%; reference buy $3.81 vs $6.53.

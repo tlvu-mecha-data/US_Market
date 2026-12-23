@@ -1168,3 +1168,4 @@ by the screening code; move one here when a person has looked at it.
 | NAVI | consumer_finance | 2026-12-23 | regulation | Navient: run-off student-loan book, 2025 loss, $1.85B state AG settlement (2022) and CFPB servicing ban (2024) [Reference]. Reference buy $7.85 vs $6.27 |
 | GDOT | banks | 2026-12-23 | regulation | Green Dot: losses 2024-25, Fed enforcement action Dec 2024, split and sale announced [Reference]. Reference buy $3.57 vs $10.36 |
 | NMFC | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | New Mountain Finance BDC: NAV per share $13.49 (2021) to $10.67, TTM loss, ~17% yield signals dividend risk. Reference buy $4.00 vs $6.26 |
+| PFLT | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | PennantPark Floating Rate BDC: NAV per share $11.62 (FY2022) to $10.15, ROE down to 4.5%, ~15% yield signals dividend risk. Reference buy $3.81 vs $6.53 |

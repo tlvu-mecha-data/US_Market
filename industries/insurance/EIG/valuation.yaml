@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: EIG
+name: Employers Holdings, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Workers'' compensation insurer for small businesses (EMPLOYERS, Cerity), mostly in California
+  and other western states. ROE 9.8% (2021), 4.5%, 12.1%, 11.4%, 1.1% (2025; TODO: likely reserve strengthening, check 10-K); TTM EPS $1.69. Book per share $43.73 (2021) to $46.98 (2025), $44.66 now (2022
+  dip from bond losses). Price $40.22 = 0.90x book.'
+market:
+  price: 40.22
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 17.5
+history:
+- year: 2021
+  revenue: null
+  net_income: 4.171
+  dividends: null
+  buybacks_net: null
+  equity_end: 43.73
+- year: 2022
+  revenue: null
+  net_income: 1.749
+  dividends: null
+  buybacks_net: null
+  equity_end: 34.76
+- year: 2023
+  revenue: null
+  net_income: 4.453
+  dividends: null
+  buybacks_net: null
+  equity_end: 39.96
+- year: 2024
+  revenue: null
+  net_income: 4.707
+  dividends: null
+  buybacks_net: null
+  equity_end: 43.52
+- year: 2025
+  revenue: null
+  net_income: 0.459
+  dividends: null
+  buybacks_net: null
+  equity_end: 46.98
+financial:
+  bvps: 44.66
+  sustainable_roe: 0.09
+  retention: 0.6
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

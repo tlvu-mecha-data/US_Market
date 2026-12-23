@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: GSBC
+name: Great Southern Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Springfield, Missouri community bank (Great Southern Bank), run by the Turner family for decades
+  [Reference]. Steady: ROE 10.5-13.2% every year 2021-25, EPS $5.26-6.19; book per share $46.98 (2021) to $57.50 (2025). Share count falls through buybacks. Price $67.61 = 1.19x book, ~11x TTM EPS $5.73.'
+market:
+  price: 67.61
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 10.67
+history:
+- year: 2021
+  revenue: null
+  net_income: 5.458
+  dividends: null
+  buybacks_net: null
+  equity_end: 46.98
+- year: 2022
+  revenue: null
+  net_income: 6.024
+  dividends: null
+  buybacks_net: null
+  equity_end: 43.58
+- year: 2023
+  revenue: null
+  net_income: 5.613
+  dividends: null
+  buybacks_net: null
+  equity_end: 48.44
+- year: 2024
+  revenue: null
+  net_income: 5.258
+  dividends: null
+  buybacks_net: null
+  equity_end: 51.14
+- year: 2025
+  revenue: null
+  net_income: 6.195
+  dividends: null
+  buybacks_net: null
+  equity_end: 57.5
+financial:
+  bvps: 56.97
+  sustainable_roe: 0.115
+  retention: 0.6
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
