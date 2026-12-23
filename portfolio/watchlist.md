@@ -24,12 +24,12 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 | ✅ | [TAL](../industries/business_services/TAL/research.md) | business_services | neutral | $10.12 | 2026-12-22 | $19.25 | **$11.55** | 12.4% below | 31.3% | — | — | EV/OE 8.9x | 2026-12-22 |
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $88.14 | 2026-12-22 | $162.41 | **$95.33** | 7.5% below | 22.1% | 98.4% | 25.9% | P/B 2.73x | 2026-12-22 |
 | ✅ | [ETD](../industries/building_construction/ETD/research.md) | building_construction | neutral | $13.39 | 2026-12-22 | $23.02 | **$14.44** | 7.3% below | 22.7% | 17.6% | -13.5% | EV/OE 6.8x | 2026-12-22 |
-| ✅ | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.48 | 2026-12-22 | $5.07 | **$2.59** | 4.3% below | 21.2% | 12.7% | 8.8% | P/B 0.73x | 2026-12-22 |
 | ✅ | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.23 | 2026-12-22 | $36.08 | **$22.79** | 2.4% below | 20.9% | 14.2% | -1.6% | EV/OE 7.6x | 2026-12-22 |
 |  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $6.00 | 2026-12-22 | $9.96 | **$5.98** | 0.4% above | 28.3% | — | 21.0% | EV/OE 3.5x | 2026-12-22 |
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.25 | 2026-12-22 | $97.34 | **$60.18** | 3.4% above | 19.2% | 17.4% | 12.2% | P/B 0.91x | 2026-12-22 |
 |  | [DECK](../industries/apparel_luxury/DECK/research.md) | apparel_luxury | neutral | $75.24 | 2026-12-22 | $111.76 | **$72.64** | 3.6% above | 19.5% | 38.9% | 47.4% | EV/OE 11.4x | 2026-12-21 |
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $19.69 | 2026-12-22 | $31.11 | **$18.98** | 3.7% above | 18.8% | 17.8% | 10.3% | EV/OE 8.7x | 2026-12-21 |
+|  | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.47 | 2026-12-22 | $4.71 | **$2.37** | 4.2% above | 18.9% | 12.7% | 8.8% | P/B 0.80x | 2026-12-22 |
 |  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.52 | 2026-12-22 | $16.72 | **$10.03** | 4.9% above | 23.3% | 11.8% | 107.7% | EV/OE 9.0x | 2026-12-22 |
 |  | [MNTN](../industries/media_entertainment/MNTN/research.md) | media_entertainment | tailwind | $6.27 | 2026-12-22 | $10.07 | **$5.96** | 5.3% above | 17.6% | — | — | EV/OE 8.0x | 2026-12-22 |
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $60.05 | 2026-12-22 | $91.34 | **$56.79** | 5.7% above | 18.5% | 17.7% | 42.8% | EV/OE 10.4x | 2026-12-18 |
