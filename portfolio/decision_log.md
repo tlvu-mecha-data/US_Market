@@ -2244,3 +2244,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — LOBO — Too hard (Duet tech large, gap queue micro-cap)
 - LOBO: Too hard (dilution). revenue about $5M on the gap list; gap list screen: losing money; losses (EPS TTM -0.73); price $0.925 vs a 52-week high of $14.8, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.5M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — MKDW — Too hard (Duet tech large, gap queue micro-cap)
+- MKDW: Too hard (dilution). revenue about $13M on the gap list; gap list screen: losing money; losses (EPS TTM -32.68); price $0.7399 vs a 52-week high of $258.8, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; negative equity; Webull market value only about $1.4M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
