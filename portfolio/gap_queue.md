@@ -1035,7 +1035,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1023 | ORMP | ORAMED PHARMACEUTICALS INC. | pharma_biotech | 155 | 2 | yes | 776K |  | pass | insiders 29% | Duet | done: Too hard, investment gains (Duet HC large lane) |
 | G-1024 | REED | REED'S, INC. | beverages | 155 | 71 | no | 534K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1025 | TONT | Graf Global Corp. | restaurants_leisure | 154 |  | yes | 122K | yes | fail | insiders 1% | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-1026 | EPSN | Epsilon Energy Ltd. | energy | 154 | 78 | no | 479K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1026 | EPSN | Epsilon Energy Ltd. | energy | 154 | 78 | no | 479K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1027 | ETS | Elite Express Holding Inc. | transportation | 154 | 3 | no | 85K |  |  | losing money | Duet | claimed (mid/small tech lane) |
 | G-1028 | FNWD | Finward Bancorp | banks | 154 | 70 | yes | 1,356K |  | pass | insiders 24% | Duet | done |
 | G-1029 | GMTL | Guardian Metal Resources PLC | materials | 154 |  | no | 937K | yes |  |  | Duet tech large | done: Too hard |
