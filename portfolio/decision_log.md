@@ -1693,3 +1693,6 @@ Prices Dec 23 (Webull). None has a steady profit record, so none gets a buy pric
 
 ## 2026-12-23 — EBON (Ebang International): Too hard (Duet, gap queue financial micro-caps)
 Bitcoin-mining machine maker (China) losing money; price $0.93, ~$6M market value; trading only ~$15K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — XHG (XChange TEC): Too hard (Duet, gap queue financial micro-caps)
+Losing money with negative book value; price $0.11, down from $10.59 in a year; below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
