@@ -2908,3 +2908,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — AOMC — Too hard (Duet, gap queue micro-cap)
 - AOMC: Too hard. Losing money, negative equity, merger just closed.
 - Revisit: after the merged company shows real revenue.
+- 2026-12-23 (Duet, consumer large lane, gap queue) CNEY: Too hard (dilution; micro-cap caution check)
