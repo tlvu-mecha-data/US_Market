@@ -1364,7 +1364,7 @@ G-1362,RC,Ready Capital Corp,real_estate,REITs and investment vehicles,NYSE,66,u
 G-1363,AIRT,AIR T INC,transportation,Airlines,Nasdaq,66,under $300M,454,yes,262469,,pass,insiders 51%,False,Duet,open
 G-1364,FURY,FURY GOLD MINES LTD,materials,Metals mining,NYSE,66,under $300M,,no,98123,yes,,,True,Duet tech large,done: Too hard
 G-1365,POM,POMDOCTOR Ltd,retail,Drug and specialty stores,Nasdaq,65,under $300M,128,no,8769940,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-1366,CSPI,CSP INC /MA/,it_services,IT services and systems,Nasdaq,65,under $300M,58,no,177031,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1366,CSPI,CSP INC /MA/,it_services,IT services and systems,Nasdaq,65,under $300M,58,no,177031,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1367,GLND,Greenland Energy Co,energy,Oilfield services,Nasdaq,65,under $300M,,no,999775,yes,,,False,Duet tech large,done: Too hard
 G-1368,XBIT,XBiotech Inc.,pharma_biotech,Pharma and biotech,Nasdaq,65,under $300M,2,no,147183,,,losing money,False,Duet,open
 G-1369,YTRA,"Yatra Online, Inc.",transportation,Logistics and travel services,Nasdaq,64,under $300M,88,no,120629,,,losing money,True,Duet,open

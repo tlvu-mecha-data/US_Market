@@ -1382,7 +1382,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1363 | AIRT | AIR T INC | transportation | 66 | 454 | yes | 262K |  | pass | insiders 51% | Duet | open |
 | G-1364 | FURY | FURY GOLD MINES LTD | materials | 66 |  | no | 98K | yes |  |  | Duet tech large | done: Too hard |
 | G-1365 | POM | POMDOCTOR Ltd | retail | 65 | 128 | no | 8,770K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-1366 | CSPI | CSP INC /MA/ | it_services | 65 | 58 | no | 177K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1366 | CSPI | CSP INC /MA/ | it_services | 65 | 58 | no | 177K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1367 | GLND | Greenland Energy Co | energy | 65 |  | no | 1,000K | yes |  |  | Duet tech large | done: Too hard |
 | G-1368 | XBIT | XBiotech Inc. | pharma_biotech | 65 | 2 | no | 147K |  |  | losing money | Duet | open |
 | G-1369 | YTRA | Yatra Online, Inc. | transportation | 64 | 88 | no | 121K |  |  | losing money | Duet | open |
