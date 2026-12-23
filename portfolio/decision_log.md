@@ -3140,3 +3140,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — TDIC — Too hard (Duet tech large, gap queue micro-cap)
 - TDIC: Too hard (dilution). revenue about $109M on the gap list; gap list screen: losing money; losses (EPS TTM -35.4866); price $1.42 vs a 52-week high of $750, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $7.0M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — AXNX — Too hard (Duet tech large, gap queue micro-cap)
+- AXNX: Too hard (dilution). revenue about $11M on the gap list; gap list screen: losing money; thin trading ~$24K/day; losses (EPS TTM -10.3799); price $1.09 vs a 52-week high of $18.355, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $5.6M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
