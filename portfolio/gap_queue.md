@@ -1141,7 +1141,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1129 | GCTS | GCT Semiconductor Holding, Inc. | semiconductors | 120 | 5 | no | 1,477K |  |  | losing money | Duet | open |
 | G-1130 | RVSB | RIVERVIEW BANCORP INC | banks | 120 | 46 | no | 546K |  |  | losing money | Duet | open |
 | G-1131 | ICCC | IMMUCELL CORP /DE/ | pharma_biotech | 120 | 33 | yes | 369K |  | pass | insiders 34% | Duet | claimed (HC large lane) |
-| G-1132 | GDEV | GDEV Inc. | it_services | 120 | 281 | yes | 202K |  | pass | buybacks -2%/yr; insiders 41% | Duet | claimed (mid/small tech lane) |
+| G-1132 | GDEV | GDEV Inc. | it_services | 120 | 281 | yes | 202K |  | pass | buybacks -2%/yr; insiders 41% | Duet | done: Too hard (fails caution checks (2022 trading halt, 2024 reverse split, shrinking bookings, founder control)) |
 | G-1133 | HURC | HURCO COMPANIES INC | industrial_machinery | 120 | 183 | no | 301K |  |  | losing money | Duet | open |
 | G-1134 | LDI | loanDepot, Inc. | banks | 120 | 1,568 | no | 1,037K |  |  | losing money | Duet | open |
 | G-1135 | VANI | Vivani Medical, Inc. | medical_devices | 119 | 3 | no | 408K |  |  | losing money | Duet | open |
