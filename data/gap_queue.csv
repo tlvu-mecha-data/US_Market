@@ -2149,7 +2149,7 @@ G-2147,NMTC,NEUROONE MEDICAL TECHNOLOGIES Corp,medical_devices,Medical devices a
 G-2148,AMOD,"ALPHA MODUS HOLDINGS, INC.",real_estate,REITs and investment vehicles,Nasdaq,5,under $300M,0,no,4356844,yes,,,False,Duet tech large,done: Too hard
 G-2149,FMST,Foremost Clean Energy Ltd.,materials,Metals mining,Nasdaq,5,under $300M,,no,42749,yes,,thin trading ~$43K/day,True,Duet tech large,done: Too hard
 G-2150,MTEX,MANNATECH INC,pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,103,no,28349,,,losing money; thin trading ~$28K/day,False,Duet,"done (HC small lane, Too hard)"
-G-2151,FRTT,Fort Technology Inc,materials,Specialty chemicals and coatings,Nasdaq,5,under $300M,12,no,112877,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2151,FRTT,Fort Technology Inc,materials,Specialty chemicals and coatings,Nasdaq,5,under $300M,12,no,112877,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2152,MSN,EMERSON RADIO CORP,tech_hardware,Appliances and consumer electronics,NYSE,5,under $300M,6,no,17712,,,losing money; thin trading ~$18K/day,False,Duet,"done: Too hard (loss-making, under $1)"
 G-2153,DTST,Data Storage Corp,it_services,IT services and systems,Nasdaq,5,under $300M,1,no,321649,,,losing money,False,Duet,done: Too hard (loss-making)
 G-2154,OPNW,"OpenWorld, Inc.",banks,Specialty and consumer finance,Nasdaq,5,under $300M,16,no,86882,,,losing money,False,Duet,"done: Too hard, reverse splits (Duet HC large lane)"
