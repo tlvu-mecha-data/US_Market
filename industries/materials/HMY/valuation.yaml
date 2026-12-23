@@ -1,0 +1,49 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HMY"
+name: "Harmony Gold Mining Company Limited"
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-22): South African gold miner and price taker with deep, ageing mines; profit rose from a loss (FY2022) to a record only as the gold price rose; now adding copper (MAC Copper, CSA mine). This write-up adds a reference buy price at a normal gold price"
+risk: high                 # deep-level South African gold mines plus Hidden Valley (PNG) and CSA copper (Australia); MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Harmony FY2026 results (year to 30 Jun 2026; 6-K, Aug 2026, sec.gov), which report US$ figures beside rand; Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Company US$ figures (FY to June): revenue FY2026 $5,876M (FY2025 $4,071M); headline earnings $1,613M ($800M); adjusted free cash flow FY2026 $1,015M (+54%, so FY2025 about $0.66B); net debt $52M at 30 Jun 2026 after buying MAC Copper (net cash $628M a year earlier); gold received $3,811/oz ($2,620/oz); output 1.43 Moz; AISC $2,195/oz. FY2026 dividends ~$503M. FY2027 guide: 1.30-1.40 Moz gold, 28-30 kt copper. ~625M shares (one ADS = one share)."
+
+market:
+  price: 14.37
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 625
+
+balance_sheet:
+  period: "30 Jun 2026 (FY2026 year-end)"
+  short_term_debt: 0
+  long_term_debt: 52
+  lease_liabilities: 0
+  cash: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+
+assumptions:
+  normalized_owner_earnings: 700  # [Inference] at a normal gold price: FY2025 adjusted free cash flow ~$0.66B at $2,620/oz; FY2026 $1.0B at $3,811/oz; ~$0.7B used, including some copper
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

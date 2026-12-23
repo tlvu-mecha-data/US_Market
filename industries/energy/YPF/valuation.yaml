@@ -1,0 +1,49 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "YPF"
+name: "YPF Sociedad Anonima"
+industry: "energy"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-22): the Argentine state owns 51% and has controlled fuel prices and currency in the past; losses in 2020, 2023 and 2025 (write-downs); five-to-ten-year earnings depend on Argentine policy. This write-up adds a reference buy price"
+risk: high                 # Argentina oil and gas (Vaca Muerta shale); state control; country and currency risk; MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "YPF Q3 2026 results in US dollars as the company reports them (6-K, Nov 2026, sec.gov); Webull Q3-free snapshot and close 2026-12-22. Webull statements are in pesos and were not used for the numbers. SEC EDGAR companyfacts not used."
+notes: "Company figures in US$ (no conversion needed). Q3 2026: revenue $6,557M, adjusted EBITDA $2,503M, net income to shareholders $1,181M, capex $1,287M, free cash flow $901M. 9M 2026: revenue $18,077M, adjusted EBITDA $6,901M, net income $2,786M, capex $3,607M, free cash flow $2,596M. 30 Sep 2026: total debt $10,250M, cash and short-term investments $3,654M, net debt $6,596M (0.81x). Shale oil target 215 kbbl/d average for 2026, 250 kbbl/d exit. ~393M shares (one ADS = one share). TODO: annual US$ history 2020-25 from the 20-F."
+
+market:
+  price: 38.7
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 393
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 10250
+  lease_liabilities: 0
+  cash: 3654
+  operating_cash_needed: 1000
+  minority_interest: 0
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+
+assumptions:
+  normalized_owner_earnings: 3000  # [Inference] unlevered, at normal oil prices: 9M 2026 free cash flow $2.6B (after heavy growth capex) annualises to ~$3.5B at high 2026 oil prices; trimmed to ~$2.5B plus after-tax interest ~$0.5B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.05  # [Inference] Vaca Muerta shale growth
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 7
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

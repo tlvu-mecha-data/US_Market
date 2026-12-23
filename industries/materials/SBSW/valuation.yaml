@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SBSW"
+name: "Sibanye Stillwater Limited"
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-22): platinum-group metals and gold miner; net losses of ZAR 37.8B (2023), 7.3B (2024) and 5.2B (2025) after write-downs; profit only recovered in 2026 as metal prices rose. This write-up adds a reference buy price at normal metal prices"
+risk: high                 # PGM and gold mines in South Africa and Montana, plus recycling, lithium (Finland) and zinc (Australia); MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual cash flow FY2020-FY2025 in rand, converted at ZAR 16.3938 per US$ (Federal Reserve H.10, 30 Jun 2026); Sibanye H1 2026 results (Sept 2026, via Pulse 2.0, reference); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Converted at ZAR 16.39 per US$ (30 Jun 2026). H1 2026 (reference): headline EPS R6.01 (+216%), normalised earnings R16.24bn (~$990M), net debt ~R9.7bn (~$0.6B), gross borrowings R32.1bn, cash R22.4bn, net debt/adjusted EBITDA 0.18x, operating cash before dividends R23.5bn, interim dividend 201 SA cents. Free cash flow (ZAR bn): 2021 19.5, 2022 -0.4, 2023 -15.3, 2024 -11.5, 2025 1.1. Webull balance sheet is from 2020, so the H1 2026 figures are used. ~707.6M ADS (one ADS = four shares)."
+
+market:
+  price: 7.67
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 708
+
+balance_sheet:
+  period: "30 Jun 2026 (H1 2026), converted at ZAR 16.39"
+  short_term_debt: 0
+  long_term_debt: 1958
+  lease_liabilities: 0
+  cash: 1366
+  operating_cash_needed: 200
+  minority_interest: 0
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: , net_income: 2062, dividends: , buybacks_net: , equity_end: , d_and_a: 506, capex: 777, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 1158, dividends: , buybacks_net: , equity_end: , d_and_a: 432, capex: 970, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: -2283, dividends: , buybacks_net: , equity_end: , d_and_a: 611, capex: 1367, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: -348, dividends: , buybacks_net: , equity_end: , d_and_a: 537, capex: 1316, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: -289, dividends: , buybacks_net: , equity_end: , d_and_a: 571, capex: 1239, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 700  # [Inference] at normal PGM and gold prices: free cash flow averaged about -R1.3bn in 2021-25 (big losses in 2023-24); H1 2026 cash after required investment ~R18.7bn (~$1.1B) at high prices; ~$0.7B a year used, plus after-tax interest ~$0.1B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 
