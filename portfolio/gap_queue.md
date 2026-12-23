@@ -665,7 +665,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0653 | WYFI | WhiteFiber, Inc. | banks | 391 | 98 | no | 15,589K |  |  |  | Duet | open |
 | G-0654 | SLTE | Fulcrum Therapeutics, Inc. | pharma_biotech | 389 | 76 | no | 1,266K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0655 | CCCC | C4 Therapeutics, Inc. | pharma_biotech | 389 | 32 | no | 11,034K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0656 | NNE | Nano Nuclear Energy Inc. | utilities | 387 | 1 | no | 20,555K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0656 | NNE | Nano Nuclear Energy Inc. | utilities | 387 | 1 | no | 20,555K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0657 | PRTA | PROTHENA CORP PUBLIC LTD CO | pharma_biotech | 385 | 53 | no | 3,213K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0658 | MPLT | MapLight Therapeutics, Inc. | pharma_biotech | 385 |  | no | 2,712K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0659 | BLDP | Ballard Power Systems Inc. | electrical_equipment | 382 | 96 | no | 3,375K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
