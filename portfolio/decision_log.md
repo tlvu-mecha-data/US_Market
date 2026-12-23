@@ -2922,3 +2922,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - 2026-12-23 (Duet, consumer large lane, gap queue) DTI: Too hard (leverage; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) BWEN: Too hard (unpredictable cash flow; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) VTSI: Too hard (unpredictable cash flow; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) DWSN: Too hard (unpredictable cash flow; micro-cap caution check)
