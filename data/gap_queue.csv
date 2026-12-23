@@ -1498,7 +1498,7 @@ G-1496,CTM,"Castellum, Inc.",business_services,Management consulting and service
 G-1497,RTB,"RTB Digital, Inc.",business_services,Management consulting and services,Nasdaq,45,under $300M,11,no,102342,,,losing money,False,Duet,claimed (HC small lane)
 G-1498,MBBC,"Marathon Bancorp, Inc. /MD/",banks,Banks,Nasdaq,45,under $300M,9,yes,33482,,fail,dilution 21%/yr; insiders 12%; thin trading ~$33K/day,False,Duet,claimed (HC large lane)
 G-1499,SKYA,"SkyAI, Inc.",banks,Specialty and consumer finance,Nasdaq,45,under $300M,13,no,784740,,,losing money,False,Duet,claimed (HC large lane)
-G-1500,CBUS,"Cibus, Inc.",materials,Specialty chemicals and coatings,Nasdaq,45,under $300M,5,no,216283,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1500,CBUS,"Cibus, Inc.",materials,Specialty chemicals and coatings,Nasdaq,45,under $300M,5,no,216283,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1501,POCI,"PRECISION OPTICS CORPORATION, INC.",medical_devices,Medical devices and supplies,Nasdaq,45,under $300M,33,no,98139,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1502,TLPH,"TALPHERA, INC.",pharma_biotech,Pharma and biotech,Nasdaq,45,under $300M,0,no,120439,yes,,,False,Duet tech large,done: Too hard
 G-1503,COCH,"Envoy Medical, Inc.",medical_devices,Medical devices and supplies,Nasdaq,45,under $300M,0,no,173839,yes,,,False,Duet tech large,done: Too hard
