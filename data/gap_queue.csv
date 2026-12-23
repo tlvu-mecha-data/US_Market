@@ -1372,7 +1372,7 @@ G-1370,RDZN,Roadzen Inc.,insurance,Insurance brokers,Nasdaq,64,under $300M,65,no
 G-1371,FTLF,"FITLIFE BRANDS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,64,under $300M,103,yes,80780,,pass,insiders 16%,False,Duet,claimed (HC large lane)
 G-1372,MRLN,"Merlin, Inc.",it_services,IT services and systems,Nasdaq,64,under $300M,10,no,1124309,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-1373,CVU,CPI AEROSTRUCTURES INC,aerospace_defense,Aerospace,NYSE,64,under $300M,74,yes,209502,,pass,insiders 32%,False,Duet,open
-G-1374,VIOT,"Viomi Technology Co., Ltd",tech_hardware,Appliances and consumer electronics,Nasdaq,64,under $300M,249,no,58672,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1374,VIOT,"Viomi Technology Co., Ltd",tech_hardware,Appliances and consumer electronics,Nasdaq,64,under $300M,249,no,58672,,,losing money,True,Duet,"done: Too hard (loss-making, under $1)"
 G-1375,HFBL,"Home Federal Bancorp, Inc. of Louisiana",banks,Banks,Nasdaq,63,under $300M,25,yes,55950,,pass,insiders 31%,False,Duet,open
 G-1376,QUCY,Quantum Cyber N.V.,pharma_biotech,Pharma and biotech,Nasdaq,63,under $300M,1,no,963367,yes,,,False,Duet,open
 G-1377,JFIN,Jiayin Group Inc.,banks,Specialty and consumer finance,Nasdaq,63,under $300M,442,no,51977,,,losing money,True,Duet,open
