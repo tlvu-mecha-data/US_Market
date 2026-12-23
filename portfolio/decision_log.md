@@ -4246,3 +4246,4 @@ Two Duet runs wrote up these five micro-cap financials the same day with differe
 - Why: Older New York commercial landlord with small losses every year and very thin trading.
 - Review when: Several years of steady profit and no new red flags.
 ## 2026-12-23 — YB second look (HC small lane): buy $17.21 (was $29.96), stress case owner earnings $80M, no growth; price $12.04 still below. Growth slowing, 'system services' fees at regulatory risk.
+## 2026-12-23 — WDH second look (HC small lane): buy $1.24 holds; marketing costs up 172%, technical service fees at regulatory risk; no NYSE notice found, ADS at $1.005.
