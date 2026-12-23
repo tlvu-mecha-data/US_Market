@@ -3621,3 +3621,6 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 
 ## 2026-12-23 — YB (Yuanbao Inc.) — Watch, buy $29.96 (Duet)
 - Price $12.00 (Webull, Dec 23). Chinese online insurance distributor (not an insurer) at 2.6x TTM earnings with net cash of ~$440m after current liabilities vs an ~$553m market value; numbers say very cheap, but China regulation, offshore-structure and US-listing risks were not checked and need reading before any buy. ~108%/yr at today's price. Write-up: industries/insurance/YB/.
+## 2026-12-23 — TORO — Too hard (Duet, gap queue micro-cap)
+- TORO: Too hard. Operating losses, related-party control.
+- Revisit: after a year of operating profit for common holders.
