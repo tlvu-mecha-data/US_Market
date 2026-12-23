@@ -2254,7 +2254,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2242 | NUWE | Nuwellis, Inc. | medical_devices | 4 | 9 | no | 84K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2243 | CXAI | CXApp Inc. | software | 4 | 7 | no | 76K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-2244 | BMGL | Basel Medical Group Ltd | healthcare_services | 4 | 109 | no | 78K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-2245 | FCUV | FOCUS UNIVERSAL INC. | industrial_machinery | 4 | 2 | no | 3,614K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2245 | FCUV | FOCUS UNIVERSAL INC. | industrial_machinery | 4 | 2 | no | 3,614K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-2246 | MIRA | MIRA PHARMACEUTICALS, INC. | pharma_biotech | 4 |  | no | 3,092K | yes |  |  | Duet tech large | done: Too hard |
 | G-2247 | IZM | ICZOOM Group Inc. | retail | 3 | 48 | yes | 949K |  | pass | insiders 5%; data gaps: no balance sheet | Duet | done (consumer large lane, 2026-12-23) |
 | G-2248 | DFNS | T3 Defense Inc. | business_services | 3 | 22 | no | 4,100K |  |  | losing money | Duet tech large | done: Too hard |
