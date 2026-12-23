@@ -13,24 +13,24 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0001 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | internet_platforms | 2,139,493 | 32,047 | no |  |  |  |  | Duet tech large | done: Too hard |
 | G-0002 | ANT | Anthropic, PBC | software | 2,007,570 | 35,341 | no |  |  |  |  | Duet tech large | done: Too hard |
 | G-0003 | SKHY | SK hynix Inc. | semiconductors | 888,611 | 188,536 | yes |  |  |  |  | Duet tech large | claimed |
-| G-0004 | RELX | RELX PLC | business_services | 74,294 | 12,819 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0004 | RELX | RELX PLC | business_services | 74,294 | 12,819 | yes |  |  |  | Watch, buy $20.98 (industries/business_services/RELX) | Duet (IM large lane) | done |
 | G-0005 | ARGX | ARGENX SE | pharma_biotech | 71,730 | 5,820 | yes |  |  |  |  | Duet | done (HC small lane, Watch $564.67) |
-| G-0006 | HONA | Honeywell Aerospace Inc. | aerospace_defense | 54,289 | 18,028 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0006 | HONA | Honeywell Aerospace Inc. | aerospace_defense | 54,289 | 18,028 | yes |  |  |  | Watch, buy $80.13 (industries/aerospace_defense/HONA) | Duet (IM large lane) | done |
 | G-0007 | GMAB | GENMAB A/S | pharma_biotech | 32,988 | 4,360 | yes |  |  |  |  | Duet | done (HC small lane, Watch $10.40) |
 | G-0008 | CBRS | Cerebras Systems Inc. | semiconductors | 31,214 | 755 | no |  |  |  |  | Duet tech large | done: Too hard |
 | G-0009 | BSP | Bending Spoons S.p.A. | internet_platforms | 27,090 | 2,559 | yes |  |  |  |  | Duet tech large | claimed |
-| G-0010 | TECK | TECK RESOURCES LTD | materials | 23,735 | 10,623 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0010 | TECK | TECK RESOURCES LTD | materials | 23,735 | 10,623 | yes |  |  |  | Skipped: merging with Anglo American (research queue IM-119); value the combined company after it closes | Duet (IM large lane) | done |
 | G-0011 | BNTX | BioNTech SE | pharma_biotech | 20,566 | 2,744 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0012 | SW | Smurfit Westrock plc | materials | 19,995 | 31,484 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0012 | SW | Smurfit Westrock plc | materials | 19,995 | 31,484 | yes |  |  |  | Already Too hard (packaging study 2026-12-21, industries/materials/_packaging.md; queue IM-57) | Duet (IM large lane) | done |
 | G-0013 | ASND | Ascendis Pharma A/S | pharma_biotech | 17,597 | 1,368 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0014 | QNT | Quantinuum Inc. | it_services | 16,470 | 180 | no |  |  |  |  | Duet tech large | done: Too hard |
 | G-0015 | GKOS | GLAUKOS Corp | medical_devices | 16,280 | 691 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0016 | MAIR | Madison Air Solutions Corp | industrial_machinery | 16,116 | 3,042 | yes |  |  |  |  | Duet (IM large lane) | claimed |
-| G-0017 | IP | INTERNATIONAL PAPER CO /NEW/ | materials | 15,427 | 24,183 | no |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0017 | IP | INTERNATIONAL PAPER CO /NEW/ | materials | 15,427 | 24,183 | no |  |  |  | Already Too hard (packaging study 2026-12-21, industries/materials/_packaging.md; queue IM-51) | Duet (IM large lane) | done |
 | G-0018 | ~~PS~~ | PERSHING SQUARE INC. | asset_managers_brokers | 15,072 | 759 | no |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0019 | WSE | Wise Group plc | business_services | 15,025 | 1,456 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0020 | KYMR | Kymera Therapeutics, Inc. | pharma_biotech | 14,753 | 118 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0021 | MOD | MODEXUS SOLUTIONS, INC. | industrial_machinery | 13,469 | 3,628 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0021 | MOD | MODEXUS SOLUTIONS, INC. | industrial_machinery | 13,469 | 3,628 | yes |  |  |  | Skipped: research queue row (US_Market) waits for a full year after the Nov 2026 spin-off | Duet (IM large lane) | done |
 | G-0022 | ~~FRHC~~ | Freedom Holding Corp. | asset_managers_brokers | 12,353 | 2,575 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0023 | RTO | RENTOKIL INITIAL PLC /FI | business_services | 12,290 | 7,090 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0024 | ~~JAN~~ | Janus Living, Inc. | real_estate | 12,183 | 1,207 | yes |  |  |  |  | Duet (mid/small financials lane) | done |

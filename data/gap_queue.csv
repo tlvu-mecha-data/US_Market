@@ -2,24 +2,24 @@ id,ticker,name,industry,sub_industry,exchange,market_cap_musd,size,revenue_musd,
 G-0001,SPCX,SPACE EXPLORATION TECHNOLOGIES CORP,internet_platforms,Internet platforms and data processing,Nasdaq,"2,139,493",over $1B,"32,047",no,,,,,False,Duet tech large,done: Too hard
 G-0002,ANT,"Anthropic, PBC",software,Software,Nasdaq,"2,007,570",over $1B,"35,341",no,,,,,False,Duet tech large,done: Too hard
 G-0003,SKHY,SK hynix Inc.,semiconductors,Semiconductors,Nasdaq,"888,611",over $1B,"188,536",yes,,,,,False,Duet tech large,claimed
-G-0004,RELX,RELX PLC,business_services,"Business services (payments, security, other)",NYSE,"74,294",over $1B,"12,819",yes,,,,,True,Duet (IM large lane),claimed
+G-0004,RELX,RELX PLC,business_services,"Business services (payments, security, other)",NYSE,"74,294",over $1B,"12,819",yes,,,,,True,Duet (IM large lane),done
 G-0005,ARGX,ARGENX SE,pharma_biotech,Pharma and biotech,Nasdaq,"71,730",over $1B,"5,820",yes,,,,,True,Duet,"done (HC small lane, Watch $564.67)"
-G-0006,HONA,Honeywell Aerospace Inc.,aerospace_defense,Aerospace,Nasdaq,"54,289",over $1B,"18,028",yes,,,,,False,Duet (IM large lane),claimed
+G-0006,HONA,Honeywell Aerospace Inc.,aerospace_defense,Aerospace,Nasdaq,"54,289",over $1B,"18,028",yes,,,,,False,Duet (IM large lane),done
 G-0007,GMAB,GENMAB A/S,pharma_biotech,Pharma and biotech,Nasdaq,"32,988",over $1B,"4,360",yes,,,,,True,Duet,"done (HC small lane, Watch $10.40)"
 G-0008,CBRS,Cerebras Systems Inc.,semiconductors,Semiconductors,Nasdaq,"31,214",over $1B,755,no,,,,,False,Duet tech large,done: Too hard
 G-0009,BSP,Bending Spoons S.p.A.,internet_platforms,Internet platforms and data processing,Nasdaq,"27,090",over $1B,"2,559",yes,,,,,False,Duet tech large,claimed
-G-0010,TECK,TECK RESOURCES LTD,materials,Construction materials (aggregates),NYSE,"23,735",over $1B,"10,623",yes,,,,,True,Duet (IM large lane),claimed
+G-0010,TECK,TECK RESOURCES LTD,materials,Construction materials (aggregates),NYSE,"23,735",over $1B,"10,623",yes,,,,,True,Duet (IM large lane),done
 G-0011,BNTX,BioNTech SE,pharma_biotech,Pharma and biotech,Nasdaq,"20,566",over $1B,"2,744",no,,,,,True,Duet,"done (HC small lane, Too hard)"
-G-0012,SW,Smurfit Westrock plc,materials,Paper and packaging,NYSE,"19,995",over $1B,"31,484",yes,,,,,False,Duet (IM large lane),claimed
+G-0012,SW,Smurfit Westrock plc,materials,Paper and packaging,NYSE,"19,995",over $1B,"31,484",yes,,,,,False,Duet (IM large lane),done
 G-0013,ASND,Ascendis Pharma A/S,pharma_biotech,Pharma and biotech,Nasdaq,"17,597",over $1B,"1,368",yes,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0014,QNT,Quantinuum Inc.,it_services,IT services and systems,Nasdaq,"16,470",over $1B,180,no,,,,,False,Duet tech large,done: Too hard
 G-0015,GKOS,GLAUKOS Corp,medical_devices,Medical devices and supplies,NYSE,"16,280",over $1B,691,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0016,MAIR,Madison Air Solutions Corp,industrial_machinery,Industrial machinery,NYSE,"16,116",over $1B,"3,042",yes,,,,,False,Duet (IM large lane),claimed
-G-0017,IP,INTERNATIONAL PAPER CO /NEW/,materials,Paper and packaging,NYSE,"15,427",over $1B,"24,183",no,,,,,False,Duet (IM large lane),claimed
+G-0017,IP,INTERNATIONAL PAPER CO /NEW/,materials,Paper and packaging,NYSE,"15,427",over $1B,"24,183",no,,,,,False,Duet (IM large lane),done
 G-0018,PS,PERSHING SQUARE INC.,asset_managers_brokers,Asset managers,NYSE,"15,072",over $1B,759,no,,,,,False,Duet (mid/small financials lane),done
 G-0019,WSE,Wise Group plc,business_services,"Business services (payments, security, other)",Nasdaq,"15,025",over $1B,"1,456",yes,,,,,True,Duet (IM large lane),claimed
 G-0020,KYMR,"Kymera Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"14,753",over $1B,118,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0021,MOD,"MODEXUS SOLUTIONS, INC.",industrial_machinery,HVAC and other machinery,NYSE,"13,469",over $1B,"3,628",yes,,,,,False,Duet (IM large lane),claimed
+G-0021,MOD,"MODEXUS SOLUTIONS, INC.",industrial_machinery,HVAC and other machinery,NYSE,"13,469",over $1B,"3,628",yes,,,,,False,Duet (IM large lane),done
 G-0022,FRHC,Freedom Holding Corp.,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,"12,353",over $1B,"2,575",yes,,,,,False,Duet (mid/small financials lane),done
 G-0023,RTO,RENTOKIL INITIAL PLC /FI,business_services,Management consulting and services,NYSE,"12,290",over $1B,"7,090",yes,,,,,True,Duet (IM large lane),claimed
 G-0024,JAN,"Janus Living, Inc.",real_estate,REITs and investment vehicles,NYSE,"12,183",over $1B,"1,207",yes,,,,,False,Duet (mid/small financials lane),done

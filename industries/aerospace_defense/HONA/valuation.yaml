@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HONA"
+name: "Honeywell Aerospace"
+industry: "aerospace_defense"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium                 # aircraft engines (APUs, business-jet and helicopter engines), avionics, defense electronics; spun off from Honeywell in 2026 with $15.9B of debt and negative equity; MOS 30%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual carve-out statements FY2023-FY2025 (published Jun 2026), quarters to Q3 2026 and Q3 2026 balance sheet; Webull close 2026-12-22. SEC EDGAR companyfacts not used; Form 10 and 10-Q not read (TODO)."
+notes: "Spun off from Honeywell in 2026. Q3 2026 (to Sep 26): revenue $4,644M, operating result $901M after ~$181M interest, net income $726M, first dividend $0.40. Debt $15,853M, cash $1,558M, equity -$2,489M at Q3. Carve-out years carry no interest and only allocated corporate costs."
+
+market:
+  price: 169.71  # USD per share
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 318
+
+balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 15853
+  lease_liabilities: 0
+  cash: 1558
+  short_term_investments: 0
+  operating_cash_needed: 500
+  minority_interest: 83
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 13790, net_income: 2886, dividends: 0, buybacks_net: 2454, equity_end: , d_and_a: 302, capex: 387, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 15445, net_income: 2817, dividends: 0, buybacks_net: -176, equity_end: , d_and_a: 346, capex: 488, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 17404, net_income: 2687, dividends: 0, buybacks_net: 3194, equity_end: , d_and_a: 412, capex: 504, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 3100  # [Inference] unlevered: Q3 2026 operating result $901M + interest $181M = ~$1.08B a quarter = ~$4.2B a year before tax; less ~20% tax = ~$3.4B; less ~$0.3B for full stand-alone costs and stock pay = ~$3.1B; 2025 carve-out FCF $3.2B (CFO 3,705 - capex 504) had no interest. Capex ~ D&A
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.2
+  growth_1_5: 0.07  # [Inference] flying hours, defense budgets, aftermarket
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: 

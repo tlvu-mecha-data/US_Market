@@ -522,3 +522,10 @@ Texas cold-pressed juice maker; IPO January 2026 at $7.50 ($20M raised). Only th
 ## 2026-12-23 — ELPW — Too hard (Duet, gap queue micro-cap)
 - ELPW: Too hard. Fails the micro-cap screen: cash ~0 months of losses; data gaps: balance sheet stale (2024-09-30); share counts look odd in s.
 - Revisit: after the flagged problem is gone for a full year.
+## 2026-12-23 — RELX — Watch at $20.98 (Duet, gap queue)
+- RELX: Watch. Science, legal and risk data with ~35% margins and steady 7-9% growth, nearly all earnings paid out; net debt GBP8.7B after debt-funded buybacks. At $42.49 it returns ~5.9% a year; buy price $20.98.
+- Revisit: price near the buy price, or signs that AI tools cut what customers pay.
+
+## 2026-12-23 — HONA — Watch at $80.13 (Duet, gap queue)
+- HONA (Honeywell Aerospace): Watch. Engines, avionics and spare parts with a long installed base; spun off in 2026 with $15.9B debt and negative equity. At $169.71 it returns ~6.8% a year; buy price $80.13.
+- Revisit: after the first full stand-alone year (FY2026 10-K), or price near the buy price.
