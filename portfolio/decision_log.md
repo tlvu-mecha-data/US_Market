@@ -3812,3 +3812,5 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 - VIRC (Virco) has profit in each of the last four fiscal years, so it got a full value: Watch, buy $3.31 ($4.74, ~10%/yr). Revenue history and capex not pulled.
 ## 2026-12-23 — WTBA — Watch at $12.33 (Duet gap queue)
 - P/B on 12% sustainable ROE; about 2.9% a year at $24.77.
+## 2026-12-23 — CBK — Watch at $19.25 (Duet gap queue)
+- P/B on 12% sustainable ROE; about 9.8% a year at $29.58.

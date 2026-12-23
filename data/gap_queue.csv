@@ -5700,7 +5700,7 @@ G-0642,WTBA,WEST BANCORPORATION INC,banks,Banks,Nasdaq,418,$300M-$1B,107,yes,195
 G-0643,GBC,GEORGIA BANKING CO INC,banks,Banks,Nasdaq,413,$300M-$1B,71,yes,6002078,,,,False,Duet,claimed (HC small lane)
 G-0644,ZOAR,Zoar Ltd,pharma_biotech,Pharma and biotech,NYSE,412,$300M-$1B,,,71084,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0645,EVEX,"Eve Holding, Inc.",aerospace_defense,Aerospace,NYSE,409,$300M-$1B,,no,1685398,yes,,,False,Duet tech large,done: Too hard
-G-0646,CBK,"Commercial Bancgroup, Inc.",banks,Banks,Nasdaq,408,$300M-$1B,96,yes,1218556,,,,False,Duet,claimed (HC small lane)
+G-0646,CBK,"Commercial Bancgroup, Inc.",banks,Banks,Nasdaq,408,$300M-$1B,96,yes,1218556,,,,False,Duet,"done (HC small lane, Watch $19.25)"
 G-0647,GLAD,GLADSTONE CAPITAL CORP,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,403,$300M-$1B,100,yes,2546542,,,,False,Duet,open
 G-0648,BWAY,Brainsway Ltd.,medical_devices,Medical devices and supplies,Nasdaq,401,$300M-$1B,33,yes,1110072,,,,True,Duet,"done (HC small lane, Watch $4.47)"
 G-0649,PSNY,Polestar Automotive Holding UK PLC,autos,Auto makers,Nasdaq,399,$300M-$1B,"1,360",no,1626080,,,,True,Duet,"done (consumer large lane, 2026-12-23)"

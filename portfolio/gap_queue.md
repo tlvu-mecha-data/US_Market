@@ -655,7 +655,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0643 | GBC | GEORGIA BANKING CO INC | banks | 413 | 71 | yes | 6,002K |  |  |  | Duet | claimed (HC small lane) |
 | G-0644 | ZOAR | Zoar Ltd | pharma_biotech | 412 |  |  | 71K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0645 | EVEX | Eve Holding, Inc. | aerospace_defense | 409 |  | no | 1,685K | yes |  |  | Duet tech large | done: Too hard |
-| G-0646 | CBK | Commercial Bancgroup, Inc. | banks | 408 | 96 | yes | 1,219K |  |  |  | Duet | claimed (HC small lane) |
+| G-0646 | CBK | Commercial Bancgroup, Inc. | banks | 408 | 96 | yes | 1,219K |  |  |  | Duet | done (HC small lane, Watch $19.25) |
 | G-0647 | GLAD | GLADSTONE CAPITAL CORP | asset_managers_brokers | 403 | 100 | yes | 2,547K |  |  |  | Duet | open |
 | G-0648 | BWAY | Brainsway Ltd. | medical_devices | 401 | 33 | yes | 1,110K |  |  |  | Duet | done (HC small lane, Watch $4.47) |
 | G-0649 | PSNY | Polestar Automotive Holding UK PLC | autos | 399 | 1,360 | no | 1,626K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |

@@ -360,6 +360,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RHI](../industries/business_services/RHI/research.md) | business_services | headwind | $35.07 | 2026-12-22 | $38.09 | **$22.85** | 53.5% above | 10.0% | 29.8% | — | EV/OE 12.0x | 2026-12-22 |
 |  | [EQBK](../industries/banks/EQBK/research.md) | banks | neutral | $40.92 | 2026-12-23 | $42.40 | **$26.66** | 53.5% above | 9.7% | 8.6% | — | P/B 1.03x | 2026-12-23 |
 |  | [TBBK](../industries/banks/TBBK/research.md) | banks | neutral | $44.76 | 2026-12-22 | $45.68 | **$29.12** | 53.7% above | 8.9% | 24.9% | 26.7% | P/B 2.66x | 2026-12-22 |
+|  | [CBK](../industries/banks/CBK/research.md) | banks | neutral | $29.58 | 2026-12-22 | $33.03 | **$19.25** | 53.7% above | 9.8% | — | — | P/B 1.30x | 2026-12-23 |
 |  | [MKL](../industries/insurance/MKL/research.md) | insurance | neutral | $1,858.09 | 2026-12-22 | $1,726.67 | **$1,208.67** | 53.7% above | 10.3% | 12.4% | 20.5% | P/B 1.23x | 2026-12-22 |
 |  | [SGHC](../industries/restaurants_leisure/SGHC/research.md) | restaurants_leisure | neutral | $11.30 | 2026-12-22 | $15.76 | **$7.35** | 53.8% above | 8.6% | — | — | EV/OE 14.1x | 2026-12-22 |
 |  | [RNR](../industries/insurance/RNR/research.md) | insurance | neutral | $325.38 | 2026-12-22 | $333.77 | **$211.53** | 53.8% above | 9.8% | 14.2% | 59.6% | P/B 1.25x | 2026-12-22 |
