@@ -1266,7 +1266,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1250 | LUCD | Lucid Diagnostics Inc. | medical_devices | 87 | 6 | no | 1,325K |  |  | losing money | Duet | open |
 | G-1251 | DOYU | DouYu International Holdings Ltd | internet_platforms | 87 | 521 | no | 76K |  |  | losing money | Duet | claimed (mid/small tech lane) |
 | G-1252 | PZG | Paramount Gold Nevada Corp. | materials | 86 | 0 | no | 439K | yes |  |  | Duet | open |
-| G-1253 | LGL | LGL GROUP INC | tech_hardware | 86 | 3 | no | 73K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1253 | LGL | LGL GROUP INC | tech_hardware | 86 | 3 | no | 73K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1254 | ATOM | Atomera Inc | semiconductors | 86 | 0 | no | 2,206K | yes |  |  | Duet | claimed (mid/small tech lane) |
 | G-1255 | PARK | Park Dental Partners, Inc. | healthcare_services | 86 | 279 | no | 395K |  |  | losing money | Duet | open |
 | G-1256 | LENZ | LENZ Therapeutics, Inc. | pharma_biotech | 86 | 12 | no | 1,919K |  |  | losing money | Duet | open |
