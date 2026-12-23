@@ -1776,7 +1776,7 @@ G-1774,MGX,"Metagenomi Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nas
 G-1775,RECT,Rectitude Holdings Ltd.,industrial_machinery,Fabricated metal products,Nasdaq,21,under $300M,43,yes,10770,,pass,insiders 121%; data gaps: SGD; no balance sheet (empty twice); insider pct over 100 as; thin trading ~$11K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1776,TXMD,"TherapeuticsMD, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,21,under $300M,4,yes,35122,,pass,insiders 15%; thin trading ~$35K/day,False,Duet,claimed (HC large lane)
 G-1777,VRM,"Vroom, Inc.",retail,Auto dealers and parts retail,Nasdaq,21,under $300M,125,no,55858,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-1778,AVD,AMERICAN VANGUARD CORP,materials,Specialty chemicals and coatings,NYSE,20,under $300M,508,no,296777,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1778,AVD,AMERICAN VANGUARD CORP,materials,Specialty chemicals and coatings,NYSE,20,under $300M,508,no,296777,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1779,MI,NFT Ltd,banks,Specialty and consumer finance,NYSE,20,under $300M,41,no,160229,,,losing money,True,Duet,"done: Too hard, reverse splits (Duet HC large lane)"
 G-1780,NIPG,NIP Group Inc.,restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,20,under $300M,361,no,62407,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1781,ROLR,"High Roller Technologies, Inc.",restaurants_leisure,"Leisure, gaming and fitness",NYSE,20,under $300M,9,no,77120,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"

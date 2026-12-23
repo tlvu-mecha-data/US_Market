@@ -3313,3 +3313,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - 2026-12-23 (Duet, consumer large lane, gap queue) EYPT: Too hard (dilution; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) TANH: Too hard (dilution; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) RCON: Too hard (dilution; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) AVD: Too hard (leverage; micro-cap caution check)
