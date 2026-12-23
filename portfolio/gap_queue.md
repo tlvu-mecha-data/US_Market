@@ -1508,7 +1508,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1496 | CTM | Castellum, Inc. | business_services | 46 | 55 | no | 245K |  |  | losing money | Duet | open |
 | G-1497 | RTB | RTB Digital, Inc. | business_services | 45 | 11 | no | 102K |  |  | losing money | Duet | open |
 | G-1498 | MBBC | Marathon Bancorp, Inc. /MD/ | banks | 45 | 9 | yes | 33K |  | fail | dilution 21%/yr; insiders 12%; thin trading ~$33K/day | Duet | done: Too hard, thin, uneven profit (Duet HC large lane) |
-| G-1499 | SKYA | SkyAI, Inc. | banks | 45 | 13 | no | 785K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1499 | SKYA | SkyAI, Inc. | banks | 45 | 13 | no | 785K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1500 | CBUS | Cibus, Inc. | materials | 45 | 5 | no | 216K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1501 | POCI | PRECISION OPTICS CORPORATION, INC. | medical_devices | 45 | 33 | no | 98K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1502 | TLPH | TALPHERA, INC. | pharma_biotech | 45 | 0 | no | 120K | yes |  |  | Duet tech large | done: Too hard |

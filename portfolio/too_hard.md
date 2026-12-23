@@ -2874,3 +2874,4 @@ by the screening code; move one here when a person has looked at it.
 | VIVO | banks | 2026-12-23 | unpredictable cash flow | VivoPower: Losing money (about -$2.56 a share) on about $3M of revenue. (Webull, Duet) | n/a |
 | CLPR | real_estate | 2026-12-23 | leverage | Clipper Realty: New York apartment owner with negative book value and heavy mortgage debt; losing money. (Webull, Duet) | n/a |
 | MBBC | banks | 2026-12-23 | unpredictable cash flow | Marathon Bancorp: Wisconsin savings bank after a 2025 second-step stock sale; ROE 0-5% FY2021-26 with a loss in FY2024; trading ~$33K a day. Price $14.71 vs book $16.10. (Webull, Duet) | n/a |
+| SKYA | banks | 2026-12-23 | unpredictable cash flow | SkyAI: Losing money; price $0.89, below the $1 listing minimum. (Webull, Duet) | n/a |
