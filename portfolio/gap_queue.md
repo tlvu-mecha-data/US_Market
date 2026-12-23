@@ -1412,7 +1412,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1400 | TREO | Tactical Resources Corp. | materials | 59 |  |  | 341K | yes |  |  | Duet tech large | done: Too hard |
 | G-1401 | YIBO | Planet Image International Ltd | tech_hardware | 59 | 69 | no | 5K |  |  | losing money; thin trading ~$5K/day | Duet | done: Too hard (loss-making) |
 | G-1402 | GNSS | Genasys Inc. | tech_hardware | 59 | 61 | yes | 259K |  | pass | insiders 11% | Duet | done: Too hard (debt due within a year, thin equity) |
-| G-1403 | BSIN | BIG SKY INDUSTRIAL INC. | energy | 59 | 7 | no | 2,685K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1403 | BSIN | BIG SKY INDUSTRIAL INC. | energy | 59 | 7 | no | 2,685K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1404 | VAI | Valor Energy Inc | business_services | 59 | 2 | no | 135K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1405 | NRT | NORTH EUROPEAN OIL ROYALTY TRUST | energy | 58 | 10 | yes | 188K |  | pass | insiders 3% | Duet | done (consumer large lane, 2026-12-23) |
 | G-1406 | BYRN | Byrna Technologies Inc. | tech_hardware | 58 | 96 | no | 573K |  |  | losing money | Duet | done: Too hard (loss-making) |
