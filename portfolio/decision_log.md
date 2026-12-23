@@ -2240,3 +2240,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — SUGP — Too hard (Duet tech large, gap queue micro-cap)
 - SUGP: Too hard (dilution). revenue about $92M on the gap list; gap list screen: losing money; losses (EPS TTM -55.34); price $0.98 vs a 52-week high of $291, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.5M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — LOBO — Too hard (Duet tech large, gap queue micro-cap)
+- LOBO: Too hard (dilution). revenue about $5M on the gap list; gap list screen: losing money; losses (EPS TTM -0.73); price $0.925 vs a 52-week high of $14.8, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.5M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
