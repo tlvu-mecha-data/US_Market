@@ -769,7 +769,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0757 | AFRI | Forafric Global PLC | food_household | 289 | 177 | no | 745K |  |  | losing money | Duet | open |
 | G-0758 | EBS | Emergent BioSolutions Inc. | pharma_biotech | 288 | 651 | no | 4,986K |  |  | losing money | Duet | open |
 | G-0759 | PSBD | Palmer Square Capital BDC Inc. | asset_managers_brokers | 288 | 109 | no | 1,983K |  |  | losing money | Duet | open |
-| G-0760 | UCFI | CN Healthy Food Tech Group Corp. | food_household | 288 | 25 | yes |  |  | fail | dilution 100%/yr; insiders 2% | Duet | open |
+| G-0760 | UCFI | CN Healthy Food Tech Group Corp. | food_household | 288 | 25 | yes |  |  | fail | dilution 100%/yr; insiders 2% | Duet | claimed (HC small lane) |
 | G-0761 | FRAF | FRANKLIN FINANCIAL SERVICES CORP /PA/ | banks | 287 | 97 | yes | 5,369K |  | pass | insiders 7% | Duet | done |
 | G-0762 | IMSR | Terrestrial Energy Inc. /DE/ | industrial_machinery | 287 | 0 | no | 6,581K | yes |  |  | Duet tech large | done: Too hard |
 | G-0763 | TROX | Tronox Holdings plc | materials | 287 | 3,185 | no | 6,326K |  |  | losing money | Duet | open |
@@ -788,7 +788,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0776 | MYFW | First Western Financial Inc | banks | 274 | 111 | yes | 926K |  | pass | insiders 15% | Duet | done |
 | G-0777 | MEC | Mayville Engineering Company, Inc. | industrial_machinery | 273 | 612 | no | 6,940K |  |  | losing money | Duet | open |
 | G-0778 | PESI | PERMA FIX ENVIRONMENTAL SERVICES INC | business_services | 273 | 58 | no | 2,825K |  |  | losing money | Duet | open |
-| G-0779 | AGEN | AGENUS INC | pharma_biotech | 273 | 134 | yes | 4,607K |  | fail | dilution 28%/yr; insiders 2% | Duet | open |
+| G-0779 | AGEN | AGENUS INC | pharma_biotech | 273 | 134 | yes | 4,607K |  | fail | dilution 28%/yr; insiders 2% | Duet | claimed (HC small lane) |
 | G-0782 | FCCO | FIRST COMMUNITY CORP /SC/ | banks | 269 | 95 | yes | 1,470K |  | pass | insiders 8% | Duet | done |
 | G-0780 | ELLO | Ellomay Capital Ltd. | utilities | 273 | 52 | yes | 58K |  | pass | insiders 2%; data gaps: EUR | Duet | done: Too hard |
 | G-0781 | FVRR | Fiverr International Ltd. | business_services | 269 | 414 | yes | 5,532K |  | pass | insiders 14% | Duet | done: Too hard |
@@ -944,7 +944,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0927 | TG | TREDEGAR CORP | materials | 197 | 794 | yes | 1,214K |  | pass | insiders 33% | Duet | claimed (IMS lane) |
 | G-0928 | IMRX | Immuneering Corp | pharma_biotech | 197 | 0 | no | 2,396K | yes |  |  | Duet tech large | claimed |
 | G-0929 | FINW | Finwise Bancorp | banks | 196 | 245 | yes | 534K |  | pass | insiders 41% | Duet | claimed |
-| G-0930 | LCTX | Lineage Cell Therapeutics, Inc. | pharma_biotech | 196 | 11 | yes | 1,359K |  | fail | dilution 11%/yr; cash ~9 months of losses; insiders 9% | Duet | open |
+| G-0930 | LCTX | Lineage Cell Therapeutics, Inc. | pharma_biotech | 196 | 11 | yes | 1,359K |  | fail | dilution 11%/yr; cash ~9 months of losses; insiders 9% | Duet | claimed (HC small lane) |
 | G-0931 | PHOS | First Phosphate Corp. | materials | 196 |  | no | 130K | yes |  |  | Duet tech large | done: Too hard |
 | G-0932 | GWRS | Global Water Resources, Inc. | utilities | 196 | 61 | yes | 900K |  | pass | insiders 17% | Duet | claimed (IMS lane) |
 | G-0933 | NKLR | Terra Innovatum Global N.V. | industrial_machinery | 196 |  | yes | 1,167K | yes | fail | dilution 46%/yr; insiders 36% | Duet tech large | done: Too hard |
@@ -1132,7 +1132,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1113 | GVAI | Goodvision AI Holding Ltd | it_services | 126 |  | yes | 789K | yes | fail | data gaps: no insider holdings data | Duet | done: Too hard (fails the micro-cap screen: no revenue in Webull data; profit likely from blank-check trust income [Inference]) |
 | G-1114 | ABAT | AMERICAN BATTERY TECHNOLOGY Co | materials | 125 | 23 | no | 4,218K |  |  | losing money | Duet | open |
 | G-1115 | ATGL | Alpha Technology Group Ltd | it_services | 125 | 1 | no | 60K | yes |  |  | Duet | done: Too hard (loss-making with no revenue) |
-| G-1116 | FHTX | Foghorn Therapeutics Inc. | pharma_biotech | 124 | 112 | yes | 1,662K |  | fail | dilution 15%/yr; insiders 9% | Duet | open |
+| G-1116 | FHTX | Foghorn Therapeutics Inc. | pharma_biotech | 124 | 112 | yes | 1,662K |  | fail | dilution 15%/yr; insiders 9% | Duet | claimed (HC small lane) |
 | G-1117 | ENGN | enGene Therapeutics Inc. | pharma_biotech | 123 |  | no | 1,178K | yes |  |  | Duet tech large | claimed |
 | G-1118 | QTRX | Quanterix Corp | industrial_machinery | 123 | 148 | no | 2,864K |  |  | losing money | Duet | open |
 | G-1119 | NXH | NEIGHBORHOOD INTELLIGENCE, INC. | retail | 123 | 1,552 | no | 3,865K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
@@ -1179,7 +1179,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1160 | KLXE | KLX Energy Services Holdings, Inc. | energy | 112 | 655 | no | 655K |  |  | losing money | Duet | open |
 | G-1161 | MF | MindForge Inc. | internet_platforms | 111 | 26 | no | 371K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1162 | SFBC | Sound Financial Bancorp, Inc. | banks | 111 | 41 | yes | 94K |  | pass | insiders 9% | Duet | open |
-| G-1163 | SLSN | SOLESENCE, INC. | food_household | 111 | 61 | yes | 964K |  | fail | dilution 14%/yr; insiders 55% | Duet | open |
+| G-1163 | SLSN | SOLESENCE, INC. | food_household | 111 | 61 | yes | 964K |  | fail | dilution 14%/yr; insiders 55% | Duet | claimed (HC small lane) |
 | G-1164 | ACNT | ASCENT INDUSTRIES CO. | materials | 111 | 91 | no | 392K |  |  | losing money | Duet | open |
 | G-1165 | PBHC | Pathfinder Bancorp, Inc. | banks | 110 | 47 | yes | 41K |  | pass | insiders 26% | Duet | open |
 | G-1166 | RSSS | Research Solutions, Inc. | business_services | 110 | 50 | yes | 3,323K |  | pass | insiders 20% | Duet | open |
@@ -1250,7 +1250,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1231 | CATX | Perspective Therapeutics, Inc. | pharma_biotech | 91 | 0 | no | 2,426K | yes |  |  | Duet tech large | claimed |
 | G-1232 | OTLK | Outlook Therapeutics, Inc. | pharma_biotech | 90 | 1 | no | 1,709K |  |  | losing money | Duet | open |
 | G-1233 | PFX | PhenixFIN Corp | asset_managers_brokers | 90 | 24 | yes | 91K |  | pass | buybacks -2%/yr; insiders 28% | Duet | open |
-| G-1234 | ATRA | Atara Biotherapeutics, Inc. | pharma_biotech | 90 | 124 | yes | 332K |  | fail | dilution 46%/yr; insiders 5% | Duet | open |
+| G-1234 | ATRA | Atara Biotherapeutics, Inc. | pharma_biotech | 90 | 124 | yes | 332K |  | fail | dilution 46%/yr; insiders 5% | Duet | claimed (HC small lane) |
 | G-1235 | KMRK | K-TECH SOLUTIONS CO LTD | industrial_machinery | 90 | 35 | no | 28K |  |  | losing money; thin trading ~$28K/day | Duet | open |
 | G-1236 | HOVR | New Horizon Aircraft Ltd. | aerospace_defense | 90 |  | no | 707K | yes |  |  | Duet tech large | done: Too hard |
 | G-1237 | INSE | Inspired Entertainment, Inc. | software | 89 | 257 | no | 2,065K |  |  | losing money | Duet | done: Too hard (loss-making) |
@@ -1338,7 +1338,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1319 | LSE | Leishen Energy Holding Co., Ltd. | industrial_machinery | 75 | 21 | no | 35K |  |  | losing money; thin trading ~$35K/day | Duet | open |
 | G-1320 | CIGL | Concorde International Group Ltd. | business_services | 74 | 10 | no | 662K |  |  | losing money | Duet | open |
 | G-1321 | QXL | QUANTUM X LABS INC. | software | 74 | 1 | no | 36,105K | yes |  |  | Duet | done: Too hard (loss-making with no revenue) |
-| G-1322 | OGI | ORGANIGRAM GLOBAL INC. | pharma_biotech | 74 | 238 | yes | 472K |  | fail | dilution 22%/yr; insiders 4% | Duet | open |
+| G-1322 | OGI | ORGANIGRAM GLOBAL INC. | pharma_biotech | 74 | 238 | yes | 472K |  | fail | dilution 22%/yr; insiders 4% | Duet | claimed (HC small lane) |
 | G-1323 | CING | Cingulate Inc. | pharma_biotech | 74 |  | no | 1,719K | yes |  |  | Duet tech large | claimed |
 | G-1324 | GLBS | GLOBUS MARITIME LTD | transportation | 73 | 55 | yes | 393K |  | pass | insiders 0% | Duet | open |
 | G-1325 | FNWB | First Northwest Bancorp | banks | 73 | 67 | no | 328K |  |  | losing money | Duet | open |
@@ -1402,7 +1402,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1383 | GRML | Greenland Mines Ltd | pharma_biotech | 62 |  | no | 3,203K | yes |  |  | Duet tech large | claimed |
 | G-1384 | HERE | Here Group Ltd | retail | 62 | 84 | yes | 27K |  | fail | dilution 16%/yr; insiders 4%; data gaps: CNY; thin trading ~$27K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1385 | ASPS | ALTISOURCE PORTFOLIO SOLUTIONS S.A. | business_services | 62 | 193 | no | 66K |  |  | losing money | Duet | open |
-| G-1386 | FBIO | Fortress Biotech, Inc. | pharma_biotech | 62 | 71 | yes | 390K |  | fail | dilution 68%/yr; insiders 32% | Duet | open |
+| G-1386 | FBIO | Fortress Biotech, Inc. | pharma_biotech | 62 | 71 | yes | 390K |  | fail | dilution 68%/yr; insiders 32% | Duet | claimed (HC small lane) |
 | G-1387 | CITR | CitroTech Inc. | materials | 62 | 2 | no | 96K |  |  | losing money | Duet | open |
 | G-1388 | MMLP | MARTIN MIDSTREAM PARTNERS L.P. | utilities | 61 | 807 | no | 156K |  |  | losing money | Duet | open |
 | G-1389 | CTW | CTW | it_services | 61 | 83 | no | 13K |  |  | losing money; thin trading ~$13K/day | Duet | done: Too hard (loss-making) |
@@ -1467,7 +1467,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1448 | USIO | Usio, Inc. | payments | 53 | 95 | no | 285K |  |  | losing money | Duet | open |
 | G-1449 | TCBS | Texas Community Bancshares, Inc. | banks | 53 | 17 | yes | 222K |  | pass | insiders 26% | Duet | open |
 | G-1450 | BWEN | BROADWIND, INC. | materials | 53 | 118 | no | 348K |  |  | losing money | Duet | open |
-| G-1451 | LNSR | LENSAR, Inc. | medical_devices | 53 | 60 | yes | 249K |  | fail | cash ~4 months of losses; insiders 20% | Duet | open |
+| G-1451 | LNSR | LENSAR, Inc. | medical_devices | 53 | 60 | yes | 249K |  | fail | cash ~4 months of losses; insiders 20% | Duet | claimed (HC small lane) |
 | G-1452 | AMBR | Amber International Holding Ltd | banks | 52 | 54 | yes | 2,170K |  | fail | dilution 20%/yr; insiders 0%; data gaps: no insider change given | Duet | open |
 | G-1453 | VIVO | VivoPower PLC | banks | 52 | 3 | no | 583K |  |  | losing money | Duet | open |
 | G-1454 | OPXS | Optex Systems Holdings Inc | industrial_machinery | 52 | 45 | yes | 288K |  | pass | insiders 20% | Duet | open |

@@ -758,7 +758,7 @@ G-0756,ADV,Advantage Solutions Inc.,business_services,"Business services (paymen
 G-0757,AFRI,Forafric Global PLC,food_household,Packaged food,Nasdaq,289,under $300M,177,no,744695,,,losing money,True,Duet,open
 G-0758,EBS,Emergent BioSolutions Inc.,pharma_biotech,Pharma and biotech,NYSE,288,under $300M,651,no,4986355,,,losing money,False,Duet,open
 G-0759,PSBD,Palmer Square Capital BDC Inc.,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,288,under $300M,109,no,1982545,,,losing money,False,Duet,open
-G-0760,UCFI,CN Healthy Food Tech Group Corp.,food_household,Packaged food,Nasdaq,288,under $300M,25,yes,,,fail,dilution 100%/yr; insiders 2%,False,Duet,open
+G-0760,UCFI,CN Healthy Food Tech Group Corp.,food_household,Packaged food,Nasdaq,288,under $300M,25,yes,,,fail,dilution 100%/yr; insiders 2%,False,Duet,claimed (HC small lane)
 G-0761,FRAF,FRANKLIN FINANCIAL SERVICES CORP /PA/,banks,Banks,Nasdaq,287,under $300M,97,yes,5368601,,pass,insiders 7%,False,Duet,done
 G-0762,IMSR,Terrestrial Energy Inc. /DE/,industrial_machinery,Fabricated metal products,Nasdaq,287,under $300M,0,no,6581105,yes,,,False,Duet tech large,done: Too hard
 G-0763,TROX,Tronox Holdings plc,materials,Chemicals,NYSE,287,under $300M,"3,185",no,6325632,,,losing money,False,Duet,open
@@ -777,7 +777,7 @@ G-0775,CLNE,Clean Energy Fuels Corp.,utilities,Electric and gas utilities,Nasdaq
 G-0776,MYFW,First Western Financial Inc,banks,Banks,Nasdaq,274,under $300M,111,yes,926367,,pass,insiders 15%,False,Duet,done
 G-0777,MEC,"Mayville Engineering Company, Inc.",industrial_machinery,Fabricated metal products,NYSE,273,under $300M,612,no,6939564,,,losing money,False,Duet,open
 G-0778,PESI,PERMA FIX ENVIRONMENTAL SERVICES INC,business_services,Waste management,Nasdaq,273,under $300M,58,no,2824758,,,losing money,False,Duet,open
-G-0779,AGEN,AGENUS INC,pharma_biotech,Pharma and biotech,Nasdaq,273,under $300M,134,yes,4606842,,fail,dilution 28%/yr; insiders 2%,False,Duet,open
+G-0779,AGEN,AGENUS INC,pharma_biotech,Pharma and biotech,Nasdaq,273,under $300M,134,yes,4606842,,fail,dilution 28%/yr; insiders 2%,False,Duet,claimed (HC small lane)
 G-0780,ELLO,Ellomay Capital Ltd.,utilities,Electric and gas utilities,NYSE,273,under $300M,52,yes,57577,,pass,insiders 2%; data gaps: EUR,True,Duet,done: Too hard
 G-0781,FVRR,Fiverr International Ltd.,business_services,"Business services (payments, security, other)",NYSE,269,under $300M,414,yes,5531986,,pass,insiders 14%,True,Duet,done: Too hard
 G-0782,FCCO,FIRST COMMUNITY CORP /SC/,banks,Banks,Nasdaq,269,under $300M,95,yes,1470168,,pass,insiders 8%,False,Duet,done
@@ -928,7 +928,7 @@ G-0926,FWDI,"Forward Industries, Inc.",banks,Specialty and consumer finance,Nasd
 G-0927,TG,TREDEGAR CORP,materials,Steel and primary metals,NYSE,197,under $300M,794,yes,1213914,,pass,insiders 33%,False,Duet,claimed (IMS lane)
 G-0928,IMRX,Immuneering Corp,pharma_biotech,Pharma and biotech,Nasdaq,197,under $300M,0,no,2395708,yes,,,False,Duet tech large,claimed
 G-0929,FINW,Finwise Bancorp,banks,Banks,Nasdaq,196,under $300M,245,yes,534060,,pass,insiders 41%,False,Duet,claimed
-G-0930,LCTX,"Lineage Cell Therapeutics, Inc.",pharma_biotech,Pharma and biotech,NYSE,196,under $300M,11,yes,1358721,,fail,dilution 11%/yr; cash ~9 months of losses; insiders 9%,False,Duet,open
+G-0930,LCTX,"Lineage Cell Therapeutics, Inc.",pharma_biotech,Pharma and biotech,NYSE,196,under $300M,11,yes,1358721,,fail,dilution 11%/yr; cash ~9 months of losses; insiders 9%,False,Duet,claimed (HC small lane)
 G-0931,PHOS,First Phosphate Corp.,materials,Construction materials (aggregates),Nasdaq,196,under $300M,,no,129734,yes,,,True,Duet tech large,done: Too hard
 G-0932,GWRS,"Global Water Resources, Inc.",utilities,Water utilities,Nasdaq,196,under $300M,61,yes,900236,,pass,insiders 17%,False,Duet,claimed (IMS lane)
 G-0933,NKLR,Terra Innovatum Global N.V.,industrial_machinery,Fabricated metal products,Nasdaq,196,under $300M,,yes,1167117,yes,fail,dilution 46%/yr; insiders 36%,False,Duet tech large,done: Too hard
@@ -1114,7 +1114,7 @@ G-1112,EXFY,"Expensify, Inc.",software,Software,Nasdaq,126,under $300M,136,no,17
 G-1113,GVAI,Goodvision AI Holding Ltd,it_services,IT services and systems,Nasdaq,126,under $300M,,yes,789151,yes,fail,data gaps: no insider holdings data,False,Duet,done: Too hard (fails the micro-cap screen: no revenue in Webull data; profit likely from blank-check trust income [Inference])
 G-1114,ABAT,AMERICAN BATTERY TECHNOLOGY Co,materials,Construction materials (aggregates),Nasdaq,125,under $300M,23,no,4218194,,,losing money,False,Duet,open
 G-1115,ATGL,Alpha Technology Group Ltd,it_services,IT services,Nasdaq,125,under $300M,1,no,60371,yes,,,True,Duet,done: Too hard (loss-making with no revenue)
-G-1116,FHTX,Foghorn Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,124,under $300M,112,yes,1661753,,fail,dilution 15%/yr; insiders 9%,False,Duet,open
+G-1116,FHTX,Foghorn Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,124,under $300M,112,yes,1661753,,fail,dilution 15%/yr; insiders 9%,False,Duet,claimed (HC small lane)
 G-1117,ENGN,enGene Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,123,under $300M,,no,1178235,yes,,,False,Duet tech large,claimed
 G-1118,QTRX,Quanterix Corp,industrial_machinery,Measurement and test instruments,Nasdaq,123,under $300M,148,no,2864242,,,losing money,False,Duet,open
 G-1119,NXH,"NEIGHBORHOOD INTELLIGENCE, INC.",retail,E-commerce,Nasdaq,123,under $300M,"1,552",no,3865023,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
@@ -1161,7 +1161,7 @@ G-1159,DLNG,Dynagas LNG Partners LP,transportation,Water transport,NYSE,112,unde
 G-1160,KLXE,"KLX Energy Services Holdings, Inc.",energy,Oilfield services,Nasdaq,112,under $300M,655,no,655402,,,losing money,False,Duet,open
 G-1161,MF,MindForge Inc.,internet_platforms,Internet platforms and data processing,Nasdaq,111,under $300M,26,no,371345,,,losing money,True,Duet,done: Too hard (loss-making)
 G-1162,SFBC,"Sound Financial Bancorp, Inc.",banks,Banks,Nasdaq,111,under $300M,41,yes,93883,,pass,insiders 9%,False,Duet,open
-G-1163,SLSN,"SOLESENCE, INC.",food_household,Household and personal products,Nasdaq,111,under $300M,61,yes,963590,,fail,dilution 14%/yr; insiders 55%,False,Duet,open
+G-1163,SLSN,"SOLESENCE, INC.",food_household,Household and personal products,Nasdaq,111,under $300M,61,yes,963590,,fail,dilution 14%/yr; insiders 55%,False,Duet,claimed (HC small lane)
 G-1164,ACNT,ASCENT INDUSTRIES CO.,materials,Chemicals,Nasdaq,111,under $300M,91,no,392492,,,losing money,False,Duet,open
 G-1165,PBHC,"Pathfinder Bancorp, Inc.",banks,Banks,Nasdaq,110,under $300M,47,yes,40670,,pass,insiders 26%,False,Duet,open
 G-1166,RSSS,"Research Solutions, Inc.",business_services,"Business services (payments, security, other)",Nasdaq,110,under $300M,50,yes,3323459,,pass,insiders 20%,False,Duet,open
@@ -1232,7 +1232,7 @@ G-1230,DAVA,Endava plc,it_services,IT services,NYSE,91,under $300M,963,no,690549
 G-1231,CATX,"Perspective Therapeutics, Inc.",pharma_biotech,Pharma and biotech,NYSE,91,under $300M,0,no,2425566,yes,,,False,Duet tech large,claimed
 G-1232,OTLK,"Outlook Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,90,under $300M,1,no,1708550,,,losing money,False,Duet,open
 G-1233,PFX,PhenixFIN Corp,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,90,under $300M,24,yes,91444,,pass,buybacks -2%/yr; insiders 28%,False,Duet,open
-G-1234,ATRA,"Atara Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,90,under $300M,124,yes,331939,,fail,dilution 46%/yr; insiders 5%,False,Duet,open
+G-1234,ATRA,"Atara Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,90,under $300M,124,yes,331939,,fail,dilution 46%/yr; insiders 5%,False,Duet,claimed (HC small lane)
 G-1235,KMRK,K-TECH SOLUTIONS CO LTD,industrial_machinery,Other manufacturing,Nasdaq,90,under $300M,35,no,27886,,,losing money; thin trading ~$28K/day,True,Duet,open
 G-1236,HOVR,New Horizon Aircraft Ltd.,aerospace_defense,Aerospace,Nasdaq,90,under $300M,,no,706600,yes,,,False,Duet tech large,done: Too hard
 G-1237,INSE,"Inspired Entertainment, Inc.",software,Software,Nasdaq,89,under $300M,257,no,2065238,,,losing money,False,Duet,done: Too hard (loss-making)
@@ -1320,7 +1320,7 @@ G-1318,CPSH,CPS TECHNOLOGIES CORP/DE/,materials,"Glass, cement and stone",Nasdaq
 G-1319,LSE,"Leishen Energy Holding Co., Ltd.",industrial_machinery,Construction and mining machinery,Nasdaq,75,under $300M,21,no,35081,,,losing money; thin trading ~$35K/day,True,Duet,open
 G-1320,CIGL,Concorde International Group Ltd.,business_services,"Business services (payments, security, other)",Nasdaq,74,under $300M,10,no,662176,,,losing money,True,Duet,open
 G-1321,QXL,QUANTUM X LABS INC.,software,Software,Nasdaq,74,under $300M,1,no,36105285,yes,,,False,Duet,done: Too hard (loss-making with no revenue)
-G-1322,OGI,ORGANIGRAM GLOBAL INC.,pharma_biotech,Pharma and biotech,Nasdaq,74,under $300M,238,yes,472132,,fail,dilution 22%/yr; insiders 4%,True,Duet,open
+G-1322,OGI,ORGANIGRAM GLOBAL INC.,pharma_biotech,Pharma and biotech,Nasdaq,74,under $300M,238,yes,472132,,fail,dilution 22%/yr; insiders 4%,True,Duet,claimed (HC small lane)
 G-1323,CING,Cingulate Inc.,pharma_biotech,Pharma and biotech,Nasdaq,74,under $300M,,no,1718741,yes,,,False,Duet tech large,claimed
 G-1324,GLBS,GLOBUS MARITIME LTD,transportation,Water transport,Nasdaq,73,under $300M,55,yes,393109,,pass,insiders 0%,True,Duet,open
 G-1325,FNWB,First Northwest Bancorp,banks,Banks,Nasdaq,73,under $300M,67,no,327920,,,losing money,False,Duet,open
@@ -1384,7 +1384,7 @@ G-1382,NMAD,"NOMAD POWER SOLUTIONS, INC.",pharma_biotech,Pharma and biotech,Nasd
 G-1383,GRML,Greenland Mines Ltd,pharma_biotech,Pharma and biotech,Nasdaq,62,under $300M,,no,3203342,yes,,,False,Duet tech large,claimed
 G-1384,HERE,Here Group Ltd,retail,Specialty retail,Nasdaq,62,under $300M,84,yes,26910,,fail,dilution 16%/yr; insiders 4%; data gaps: CNY; thin trading ~$27K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1385,ASPS,ALTISOURCE PORTFOLIO SOLUTIONS S.A.,business_services,"Business services (payments, security, other)",Nasdaq,62,under $300M,193,no,65836,,,losing money,False,Duet,open
-G-1386,FBIO,"Fortress Biotech, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,62,under $300M,71,yes,390201,,fail,dilution 68%/yr; insiders 32%,False,Duet,open
+G-1386,FBIO,"Fortress Biotech, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,62,under $300M,71,yes,390201,,fail,dilution 68%/yr; insiders 32%,False,Duet,claimed (HC small lane)
 G-1387,CITR,CitroTech Inc.,materials,Chemicals,NYSE,62,under $300M,2,no,96014,,,losing money,False,Duet,open
 G-1388,MMLP,MARTIN MIDSTREAM PARTNERS L.P.,utilities,Electric and gas utilities,Nasdaq,61,under $300M,807,no,156353,,,losing money,False,Duet,open
 G-1389,CTW,CTW,it_services,IT services and systems,Nasdaq,61,under $300M,83,no,12551,,,losing money; thin trading ~$13K/day,True,Duet,done: Too hard (loss-making)
@@ -1449,7 +1449,7 @@ G-1447,INKT,"MiNK Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,5
 G-1448,USIO,"Usio, Inc.",payments,Payment and transaction services,Nasdaq,53,under $300M,95,no,285320,,,losing money,False,Duet,open
 G-1449,TCBS,"Texas Community Bancshares, Inc.",banks,Banks,Nasdaq,53,under $300M,17,yes,221716,,pass,insiders 26%,False,Duet,open
 G-1450,BWEN,"BROADWIND, INC.",materials,Steel and primary metals,Nasdaq,53,under $300M,118,no,347654,,,losing money,False,Duet,open
-G-1451,LNSR,"LENSAR, Inc.",medical_devices,Medical devices and supplies,Nasdaq,53,under $300M,60,yes,249222,,fail,cash ~4 months of losses; insiders 20%,False,Duet,open
+G-1451,LNSR,"LENSAR, Inc.",medical_devices,Medical devices and supplies,Nasdaq,53,under $300M,60,yes,249222,,fail,cash ~4 months of losses; insiders 20%,False,Duet,claimed (HC small lane)
 G-1452,AMBR,Amber International Holding Ltd,banks,Specialty and consumer finance,Nasdaq,52,under $300M,54,yes,2169639,,fail,dilution 20%/yr; insiders 0%; data gaps: no insider change given,True,Duet,open
 G-1453,VIVO,VivoPower PLC,banks,Specialty and consumer finance,Nasdaq,52,under $300M,3,no,582604,,,losing money,True,Duet,open
 G-1454,OPXS,Optex Systems Holdings Inc,industrial_machinery,Measurement and test instruments,Nasdaq,52,under $300M,45,yes,288248,,pass,insiders 20%,False,Duet,open
@@ -1551,9 +1551,6 @@ G-1549,SUIG,SUI Group Holdings Ltd.,banks,Specialty and consumer finance,Nasdaq,
 G-1550,MBOT,Microbot Medical Inc.,medical_devices,Medical devices and supplies,Nasdaq,40,under $300M,0,no,789431,yes,,,False,Duet tech large,claimed
 G-1551,DXR,DAXOR CORP,medical_devices,Medical devices and supplies,Nasdaq,40,under $300M,0,yes,86072,yes,fail,insiders 50%,False,Duet,claimed (HC small lane)
 G-1552,NMRA,"Neumora Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,40,under $300M,,no,1015895,yes,,,False,Duet tech large,claimed
-G-1550,MBOT,Microbot Medical Inc.,medical_devices,Medical devices and supplies,Nasdaq,40,under $300M,0,no,789431,yes,,,False,Duet,open
-G-1551,DXR,DAXOR CORP,medical_devices,Medical devices and supplies,Nasdaq,40,under $300M,0,yes,86072,yes,fail,insiders 50%,False,Duet,"done (HC small lane, Too hard)"
-G-1552,NMRA,"Neumora Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,40,under $300M,,no,1015895,yes,,,False,Duet,open
 G-1553,TROO,"Troops, Inc. /Cayman Islands/",banks,Consumer and commercial lenders,Nasdaq,40,under $300M,11,no,2042505,,,losing money,True,Duet,open
 G-1554,CCEL,CRYO CELL INTERNATIONAL INC,healthcare_services,Home health and other health services,NYSE,40,under $300M,31,no,54091,,,losing money,False,Duet,open
 G-1555,INCR,Intercure Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,40,under $300M,101,no,53182,,,losing money,True,Duet,open
@@ -1800,8 +1797,6 @@ G-1795,NOMA,Nomadar Corp.,restaurants_leisure,"Leisure, gaming and fitness",Nasd
 G-1796,FFR,FF EAI Robotics Ecosystem Inc.,banks,Specialty and consumer finance,Nasdaq,19,under $300M,0,no,1302455,yes,,,False,Duet tech large,done: Too hard
 G-1797,BCTX,BriaCell Therapeutics Corp.,pharma_biotech,Pharma and biotech,Nasdaq,19,under $300M,,no,831165,yes,,,False,Duet tech large,claimed
 G-1798,BYSI,BeyondSpring Inc.,pharma_biotech,Pharma and biotech,Nasdaq,19,under $300M,0,yes,3374174,yes,fail,cash ~7 months of losses; insiders 18%,False,Duet,claimed (HC small lane)
-G-1797,BCTX,BriaCell Therapeutics Corp.,pharma_biotech,Pharma and biotech,Nasdaq,19,under $300M,,no,831165,yes,,,False,Duet,open
-G-1798,BYSI,BeyondSpring Inc.,pharma_biotech,Pharma and biotech,Nasdaq,19,under $300M,0,yes,3374174,yes,fail,cash ~7 months of losses; insiders 18%,False,Duet,"done (HC small lane, Too hard)"
 G-1799,XOS,"Xos, Inc.",autos,Trucks and auto parts,Nasdaq,19,under $300M,27,no,126652,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1800,GRNQ,Greenpro Capital Corp.,business_services,Management consulting and services,Nasdaq,19,under $300M,2,no,139822,,,losing money,False,Duet,open
 G-1801,FGC,FG Communities Holdings Inc.,banks,Specialty and consumer finance,Nasdaq,19,under $300M,2,no,347378,,,losing money,False,Duet,open
@@ -2113,11 +2108,6 @@ G-2106,NDRA,ENDRA Life Sciences Inc.,medical_devices,Medical devices and supplie
 G-2107,LIMN,"Liminatus Pharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,,no,111452,yes,,,False,Duet tech large,claimed
 G-2108,RGNT,REGENTIS BIOMATERIALS LTD.,medical_devices,Medical devices and supplies,NYSE,6,under $300M,,no,34920,yes,,thin trading ~$35K/day,True,Duet tech large,claimed
 G-2109,DAVI,DAVION HEALTHCARE PLC,medical_devices,Medical devices and supplies,Nasdaq,6,under $300M,,,116861,yes,,,True,Duet tech large,claimed
-G-2105,MBRX,"Moleculin Biotech, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,0,yes,256051,yes,fail,dilution 150%/yr; cash ~3 months of losses; insiders 7%,False,Duet,"done (HC small lane, Too hard)"
-G-2106,NDRA,ENDRA Life Sciences Inc.,medical_devices,Medical devices and supplies,Nasdaq,6,under $300M,0,no,34224,yes,,thin trading ~$34K/day,False,Duet,open
-G-2107,LIMN,"Liminatus Pharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,,no,111452,yes,,,False,Duet,open
-G-2108,RGNT,REGENTIS BIOMATERIALS LTD.,medical_devices,Medical devices and supplies,NYSE,6,under $300M,,no,34920,yes,,thin trading ~$35K/day,True,Duet,open
-G-2109,DAVI,DAVION HEALTHCARE PLC,medical_devices,Medical devices and supplies,Nasdaq,6,under $300M,,,116861,yes,,,True,Duet,open
 G-2110,XTLB,XTL BIOPHARMACEUTICALS LTD,pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,4,no,4588715,,,losing money,True,Duet,open
 G-2111,REBN,"Reborn Coffee, Inc.",restaurants_leisure,Restaurants,Nasdaq,6,under $300M,18,no,24111,,,losing money; thin trading ~$24K/day,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-2112,CURX,Curanex Pharmaceuticals Inc,pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,,no,48258,yes,,thin trading ~$48K/day,False,Duet tech large,claimed
@@ -2145,8 +2135,6 @@ G-2133,CABR,"Caring Brands, Inc.",food_household,Household and personal products
 G-2134,CNSY,"CERENOME, INC.",pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,4,no,148822,,,losing money,False,Duet,open
 G-2135,BDMD,Baird Medical Investment Holdings Ltd,medical_devices,Medical devices and supplies,Nasdaq,6,under $300M,18,yes,530169,,fail,cash ~0 months of losses; insiders 33%,True,Duet,claimed (HC small lane)
 G-2136,ACXP,"Acurx Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,,no,55583,yes,,,False,Duet tech large,claimed
-G-2135,BDMD,Baird Medical Investment Holdings Ltd,medical_devices,Medical devices and supplies,Nasdaq,6,under $300M,18,yes,530169,,fail,cash ~0 months of losses; insiders 33%,True,Duet,"done (HC small lane, Too hard)"
-G-2136,ACXP,"Acurx Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,,no,55583,yes,,,False,Duet,open
 G-2137,VMAR,Vision Marine Technologies Inc.,aerospace_defense,"Defense, ships and missiles",Nasdaq,6,under $300M,72,no,56529,,,losing money,False,Duet,open
 G-2138,TDTH,Trident Digital Tech Holdings Ltd,business_services,"Business services (payments, security, other)",Nasdaq,5,under $300M,574,no,59233,,,losing money,True,Duet,open
 G-2139,RKTO,Rocket One Inc.,pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,,no,1102563,yes,,,False,Duet tech large,claimed
@@ -2177,8 +2165,6 @@ G-2163,MITQ,MOVING iMAGE TECHNOLOGIES INC.,industrial_machinery,Other manufactur
 G-2164,APUS,"Apimeds Pharmaceuticals US, Inc.",pharma_biotech,Pharma and biotech,NYSE,5,under $300M,3,no,11499698,,,losing money,False,Duet,open
 G-2165,PULM,"Pulmatrix, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,0,no,111340,yes,,,False,Duet tech large,claimed
 G-2166,VESI,"Vesicor Therapeutics Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,,yes,3119191,yes,fail,buybacks -5%/yr; insiders 23%,False,Duet,claimed (HC small lane)
-G-2165,PULM,"Pulmatrix, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,0,no,111340,yes,,,False,Duet,open
-G-2166,VESI,"Vesicor Therapeutics Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,,yes,3119191,yes,fail,buybacks -5%/yr; insiders 23%,False,Duet,"done (HC small lane, Too hard)"
 G-2167,ATXG,ADDENTAX GROUP CORP.,business_services,Equipment rental and business services,Nasdaq,5,under $300M,11,no,26970,,,losing money; thin trading ~$27K/day,False,Duet,open
 G-2168,PPCB,"Propanc Biopharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,,no,20920916,yes,,,False,Duet tech large,claimed
 G-2169,VTGN,"Vistagen Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,5,under $300M,2,no,127810,,,losing money,False,Duet,open
@@ -2297,8 +2283,6 @@ G-2281,TNON,"Tenon Medical, Inc.",medical_devices,Medical devices and supplies,N
 G-2282,YCBD,"cbdMD, Inc.",food_household,Household and personal products,NYSE,3,under $300M,21,no,726760,,,losing money,False,Duet,open
 G-2283,APRE,"Aprea Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,3,under $300M,0,no,88928,yes,,,False,Duet tech large,claimed
 G-2284,ADVB,Advanced Biomed Inc.,healthcare_services,Medical labs,Nasdaq,3,under $300M,0,yes,60482,yes,fail,insiders 61%,False,Duet,claimed (HC small lane)
-G-2283,APRE,"Aprea Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,3,under $300M,0,no,88928,yes,,,False,Duet,open
-G-2284,ADVB,Advanced Biomed Inc.,healthcare_services,Medical labs,Nasdaq,3,under $300M,0,yes,60482,yes,fail,insiders 61%,False,Duet,"done (HC small lane, Too hard)"
 G-2285,RENX,RenX Enterprises Corp.,business_services,Waste management,Nasdaq,3,under $300M,17,no,71807,,,losing money,False,Duet,open
 G-2286,XBIO,"Xenetic Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,3,under $300M,3,no,35745,,,losing money; thin trading ~$36K/day,False,Duet,open
 G-2287,DFLI,Dragonfly Energy Holdings Corp.,tech_hardware,Electronic components,Nasdaq,3,under $300M,50,no,61307,,,losing money,False,Duet,open
