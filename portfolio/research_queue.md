@@ -1912,11 +1912,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-151 | NNI | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-152 | LMND | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-153 | PFSI | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-154 | NHI | real_estate | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-155 | HTGC | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-156 | GBDC | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-154 | ~~NHI~~ | real_estate | neutral | Duet | done | Covered by row 87-1 (another Duet lane); not repeated | 2026-12-23 |
+| FM-155 | ~~HTGC~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-2 (another Duet lane); not repeated | 2026-12-23 |
+| FM-156 | ~~GBDC~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-3 (another Duet lane); not repeated | 2026-12-23 |
 | FM-157 | WSBC | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-158 | FSK | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-158 | ~~FSK~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-4 (another Duet lane); not repeated | 2026-12-23 |
 | FM-159 | AAMI | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-160 | DRH | real_estate | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-161 | TOWN | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
@@ -1980,7 +1980,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-219 | TRST | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-220 | CGBD | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-221 | FDUS | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-222 | PSEC | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-222 | ~~PSEC~~ | asset_managers_brokers | neutral | Duet | done | Covered by row 87-6 (another Duet lane); not repeated | 2026-12-23 |
 | FM-223 | GSBC | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-224 | EIG | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-225 | VRTS | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
