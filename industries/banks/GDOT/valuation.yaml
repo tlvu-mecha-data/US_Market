@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: GDOT
+name: Green Dot Corporation
+industry: banks
+type: financial
+status: too_hard
+too_hard_reason: 'losses and a regulatory cloud: prepaid-card and banking-as-a-service company (Walmart MoneyCard, Apple Cash partner) that lost money in 2024 and 2025 (EPS -$0.50, -$1.79); ROE fell from
+  7% to -11%; the Federal Reserve took enforcement action against it in Dec 2024 over consumer-protection and risk-management failures [Reference, TODO filings], and the company agreed in 2025 to split
+  and sell itself [Reference].'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot; enforcement and sale from news reports [Reference].
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). EPS $0.85 (2021), $1.19, $0.13, -$0.50, -$1.79 (2025); TTM -$0.08. Book per share $19.51 to $16.02;
+  $15.87 now. Price $10.36 = 0.65x book. TODO: status of the announced split and sale.'
+market:
+  price: 10.36
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 57.0
+history:
+- year: 2021
+  revenue: null
+  net_income: 0.852
+  dividends: null
+  buybacks_net: null
+  equity_end: 19.51
+- year: 2022
+  revenue: null
+  net_income: 1.189
+  dividends: null
+  buybacks_net: null
+  equity_end: 15.12
+- year: 2023
+  revenue: null
+  net_income: 0.128
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.27
+- year: 2024
+  revenue: null
+  net_income: -0.499
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.11
+- year: 2025
+  revenue: null
+  net_income: -1.794
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.02
+financial:
+  bvps: 15.87
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

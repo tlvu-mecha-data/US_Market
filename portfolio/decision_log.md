@@ -12085,3 +12085,12 @@ BBB Foods. Overpricing alone is not a Too hard reason; the 20% price is positive
 
 ## 2026-12-23 — BGC, WSBC, TOWN, FHB, AAMI, DRH, NBTB, NTST, IVT, PEB, MCY, NNI, PFSI — dividend history corrected (Duet)
 - Replaced estimated dividends per share with the figures from Webull's annual income statements; verdicts and buy prices rechecked and unchanged.
+
+## 2026-12-23 — SLRC (SLR Investment): Watch, buy price $9.42
+- BDC, profitable every year, NAV per share ~$18 (0.62x at $11.08); fails 20c (5.8c), return mostly the ~11% dividend; ~18%/yr expected. Research: industries/asset_managers_brokers/SLRC/research.md. (Consumer large lane, overflow.)
+
+## 2026-12-23 — WASH (Washington Trust): Watch, buy price $19.47
+- Rhode Island bank and wealth manager; ROE ~10% normal (2024 loss on securities sale); fails 20c; price $32.29 = 1.16x book, ~8%/yr. Research: industries/banks/WASH/research.md.
+
+## 2026-12-23 — NAVI, GDOT, NMFC: Too hard
+- NAVI (Navient): run-off student-loan book, loss in 2025, state AG and CFPB actions; reference buy $7.85 is above the $6.27 price but the book shrinks. GDOT (Green Dot): losses 2024-25, Fed enforcement Dec 2024, split/sale announced [Reference]; reference $3.57 vs $10.36. NMFC (New Mountain Finance): NAV per share $13.49 to $10.67, TTM loss; reference $4.00 vs $6.26.

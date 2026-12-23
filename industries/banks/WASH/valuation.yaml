@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: WASH
+name: Washington Trust Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Rhode Island community bank and wealth manager founded 1800. ROE 14% (2021-22), 10.4% (2023),
+  -5.8% (2024, after selling low-yield securities at a loss and raising capital [Inference]), 10.0% (2025); TTM EPS $3.33. Book per share $32.59 (2021) to $28.56 (2025), $27.82 now. Price $32.29 = 1.16x
+  book; dividend yield ~6.9%.
+market:
+  price: 32.29
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 19.1
+history:
+- year: 2021
+  revenue: null
+  net_income: 4.391
+  dividends: null
+  buybacks_net: null
+  equity_end: 32.59
+- year: 2022
+  revenue: null
+  net_income: 4.113
+  dividends: null
+  buybacks_net: null
+  equity_end: 26.4
+- year: 2023
+  revenue: null
+  net_income: 2.819
+  dividends: null
+  buybacks_net: null
+  equity_end: 27.75
+- year: 2024
+  revenue: null
+  net_income: -1.635
+  dividends: null
+  buybacks_net: null
+  equity_end: 25.93
+- year: 2025
+  revenue: null
+  net_income: 2.71
+  dividends: null
+  buybacks_net: null
+  equity_end: 28.56
+financial:
+  bvps: 27.82
+  sustainable_roe: 0.1
+  retention: 0.35
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

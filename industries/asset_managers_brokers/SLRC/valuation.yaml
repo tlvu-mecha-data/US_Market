@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: SLRC
+name: SLR Investment Corp.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Externally managed BDC (SLR Capital Partners) focused on asset-based and specialty-finance loans
+  (equipment, life sciences) plus sponsor cash-flow loans. Profitable every year; NAV per share $19.93 (2021) to $18.26 (2025), $17.83 now; ROE 7-10% since 2023 (Webull). Debt about 61% of assets. Price
+  $11.08 = 0.62x NAV, dividend yield ~11%. TODO: Q3 2026 release (non-accruals, NII vs dividend).'
+market:
+  price: 11.08
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 53.7
+history:
+- year: 2021
+  revenue: null
+  net_income: 1.41
+  dividends: null
+  buybacks_net: null
+  equity_end: 19.93
+- year: 2022
+  revenue: null
+  net_income: 0.355
+  dividends: null
+  buybacks_net: null
+  equity_end: 18.33
+- year: 2023
+  revenue: null
+  net_income: 1.4
+  dividends: null
+  buybacks_net: null
+  equity_end: 18.09
+- year: 2024
+  revenue: null
+  net_income: 1.755
+  dividends: null
+  buybacks_net: null
+  equity_end: 18.2
+- year: 2025
+  revenue: null
+  net_income: 1.696
+  dividends: null
+  buybacks_net: null
+  equity_end: 18.26
+financial:
+  bvps: 17.83
+  sustainable_roe: 0.085
+  retention: 0.1
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.85
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

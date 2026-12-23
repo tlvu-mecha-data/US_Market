@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: NAVI
+name: Navient Corporation
+industry: consumer_finance
+type: financial
+status: too_hard
+too_hard_reason: 'shrinking legacy book plus regulatory history: the old Sallie Mae student-loan servicer/holder runs off government-guaranteed loans while trying to grow private refinancing (Earnest);
+  ROE fell from 28% (2021) to -3% (2025, a loss); debt is 95% of assets; it settled with about 40 state attorneys general for $1.85B in 2022 and the CFPB banned it from federal loan servicing in 2024 [Reference,
+  TODO filings].'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). EPS $4.17 (2021), $4.48, $1.85, $1.18, -$0.81 (2025); TTM $0.55. Book per share $16.86 to $24.99;
+  $26.18 now. Price $6.27 = 0.24x book; dividend yield ~10%.
+market:
+  price: 6.27
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 92.9
+history:
+- year: 2021
+  revenue: null
+  net_income: 4.169
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.86
+- year: 2022
+  revenue: null
+  net_income: 4.479
+  dividends: null
+  buybacks_net: null
+  equity_end: 22.9
+- year: 2023
+  revenue: null
+  net_income: 1.854
+  dividends: null
+  buybacks_net: null
+  equity_end: 24.21
+- year: 2024
+  revenue: null
+  net_income: 1.18
+  dividends: null
+  buybacks_net: null
+  equity_end: 25.64
+- year: 2025
+  revenue: null
+  net_income: -0.808
+  dividends: null
+  buybacks_net: null
+  equity_end: 24.99
+financial:
+  bvps: 26.18
+  sustainable_roe: 0.06
+  retention: 0.6
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

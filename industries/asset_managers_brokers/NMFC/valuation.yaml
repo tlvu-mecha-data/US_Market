@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: NMFC
+name: New Mountain Finance Corporation
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'falling NAV and earnings: a BDC whose net asset value per share fell from $13.49 (2021) to $10.67 now, with EPS down from $1.91 (2021) to $0.25 (2025) and a TTM loss (-$0.54); the market
+  prices it at 0.59x NAV with a ~17% dividend yield, a sign the dividend is at risk. We cannot say where losses stop.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Externally managed BDC (New Mountain Capital) lending to defensive-growth private companies. ROE
+  15.6% (2021) to 1.3% (2025). Price $6.26 = 0.59x NAV.
+market:
+  price: 6.26
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 94.5
+history:
+- year: 2021
+  revenue: null
+  net_income: 1.911
+  dividends: null
+  buybacks_net: null
+  equity_end: 13.49
+- year: 2022
+  revenue: null
+  net_income: 0.743
+  dividends: null
+  buybacks_net: null
+  equity_end: 13.02
+- year: 2023
+  revenue: null
+  net_income: 1.244
+  dividends: null
+  buybacks_net: null
+  equity_end: 12.87
+- year: 2024
+  revenue: null
+  net_income: 1.029
+  dividends: null
+  buybacks_net: null
+  equity_end: 12.55
+- year: 2025
+  revenue: null
+  net_income: 0.247
+  dividends: null
+  buybacks_net: null
+  equity_end: 11.52
+financial:
+  bvps: 10.67
+  sustainable_roe: 0.07
+  retention: 0.1
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

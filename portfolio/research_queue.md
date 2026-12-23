@@ -1998,11 +1998,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-224 | EIG | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-225 | VRTS | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-226 | PFLT | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-227 | WASH | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
-| FM-228 | SLRC | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
-| FM-229 | NMFC | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
-| FM-230 | GDOT | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
-| FM-231 | NAVI | consumer_finance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-227 | ~~WASH~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $19.47 (price $32.29, ~8%/yr) | 2026-12-23 |
+| FM-228 | ~~SLRC~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $9.42 (price $11.08, 0.62x NAV, ~18%/yr) | 2026-12-23 |
+| FM-229 | ~~NMFC~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (NAV falling, TTM loss); reference buy $4.00 vs $6.26 | 2026-12-23 |
+| FM-230 | ~~GDOT~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (losses, Fed enforcement, sale pending); reference buy $3.57 vs $10.36 | 2026-12-23 |
+| FM-231 | ~~NAVI~~ | consumer_finance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (run-off book, regulatory history); reference buy $7.85 vs $6.27 | 2026-12-23 |
 | FM-232 | ~~ROOT~~ | insurance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (profitable only since 2024); reference buy $17.21 vs $37.87 | 2026-12-23 |
 | FM-233 | ~~CCB~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (banking-as-a-service partner losses, fails 20c); reference buy $18.77 vs $35.62 | 2026-12-23 |
 | FM-234 | ~~GAIN~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $11.93 (price $13.51, 0.82x NAV, ~16%/yr) | 2026-12-23 |
