@@ -2586,3 +2586,16 @@ Murphy said "Continue all studies" (2026-12-22, 22:01 UTC). Names worth $5B+ (We
 | 86-16 | ~~ARE~~ | real_estate | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: kept Too hard (reference value ~$24 vs $38.85; heavy debt, lab-office glut) | 2026-12-22 |
 | 86-17 | ~~BXP~~ | real_estate | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: kept Too hard (reference value ~$42 vs $62.72; heavy debt, office demand) | 2026-12-22 |
 | 86-18 | ~~CRBG~~ | insurance | neutral | Duet | done | Second look at a Too hard name, 2026-12-22: kept Too hard (pending merger with Equitable; GAAP swings with reinsurance derivative marks) | 2026-12-22 |
+
+## Duet lane (sixth group): financials and REITs ~$2.5-3.2B with no write-up yet (added 2026-12-23)
+
+Murphy said "Continue all studies" (2026-12-23, 00:23 UTC). Largest names left in financials and real estate that no queue row, folder or too-hard row covers (Webull, Dec 22). Other lanes: skip these rows.
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| 87-1 | NHI | real_estate | neutral | Duet | in progress | No write-up yet: National Health Investors (senior housing and nursing REIT), $3.2B | 2026-12-23 |
+| 87-2 | HTGC | asset_managers_brokers | neutral | Duet | open | No write-up yet: Hercules Capital (venture-lending BDC), $3.0B | 2026-12-23 |
+| 87-3 | GBDC | asset_managers_brokers | neutral | Duet | open | No write-up yet: Golub Capital BDC, $3.0B | 2026-12-23 |
+| 87-4 | FSK | asset_managers_brokers | neutral | Duet | open | No write-up yet: FS KKR Capital (BDC), $3.0B | 2026-12-23 |
+| 87-5 | LTC | real_estate | neutral | Duet | open | No write-up yet: LTC Properties (senior housing REIT), $2.5B | 2026-12-23 |
+| 87-6 | PSEC | asset_managers_brokers | neutral | Duet | open | No write-up yet: Prospect Capital (BDC), $0.7B after a big fall | 2026-12-23 |
