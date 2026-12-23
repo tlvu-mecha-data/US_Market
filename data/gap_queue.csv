@@ -85,7 +85,7 @@ G-0083,NSIT,INSIGHT ENTERPRISES INC,retail,E-commerce,Nasdaq,"4,885",over $1B,"8
 G-0084,RDNT,"RadNet, Inc.",healthcare_services,Medical labs,Nasdaq,"4,864",over $1B,"2,385",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0085,SEZL,Sezzle Inc.,business_services,"Business services (payments, security, other)",Nasdaq,"4,831",over $1B,582,yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0086,NIQ,NIQ Global Intelligence plc,business_services,Research and data,NYSE,"4,818",over $1B,"4,455",no,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
-G-0087,DLB,"Dolby Laboratories, Inc.",real_estate,REITs and investment vehicles,NYSE,"4,779",over $1B,"1,416",yes,,,,,False,Duet,claimed (HC small lane)
+G-0087,DLB,"Dolby Laboratories, Inc.",real_estate,REITs and investment vehicles,NYSE,"4,779",over $1B,"1,416",yes,,,,,False,Duet,"done (HC small lane, Watch $29.97)"
 G-0088,CAI,"Caris Life Sciences, Inc.",healthcare_services,Medical labs,Nasdaq,"4,766",over $1B,"1,048",yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0089,PBLS,"Parabilis Medicines, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,757",over $1B,2,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0090,EWTX,"Edgewise Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,639",over $1B,,yes,,yes,,,False,Duet,"done (HC small lane, Too hard)"

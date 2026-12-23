@@ -2834,3 +2834,5 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - 2026-12-23 (Duet, consumer large lane, gap queue) TRT: Rejected (thin returns, ~68x)
 ## 2026-12-23 — IDCC (InterDigital) — Watch at $114.75 (Duet gap queue)
 - 27x normalised owner earnings; licensing swings with settlements.
+## 2026-12-23 — DLB (Dolby) — Watch at $29.97 (Duet gap queue)
+- 18x owner earnings, no debt, about 5%/yr plus 3% dividend.
