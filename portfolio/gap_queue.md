@@ -1293,7 +1293,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1277 | SWVL | Swvl Holdings Corp | business_services | 82 | 54 | yes | 111K |  | fail | dilution 17%/yr; insiders 50%; data gaps: balance sheet dated 2021 | Duet | open |
 | G-1278 | CNEY | CN ENERGY GROUP. INC. | materials | 82 | 89 | no | 48,918K |  |  | losing money | Duet | open |
 | G-1279 | VSA | VisionSys AI Inc | business_services | 82 | 38 | no | 35K |  |  | losing money; thin trading ~$35K/day | Duet | open |
-| G-1280 | BNAI | Brand Engagement Network Inc. | it_services | 82 | 2 | no | 64,704K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1280 | BNAI | Brand Engagement Network Inc. | it_services | 82 | 2 | no | 64,704K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-1281 | EU | enCore Energy Corp. | materials | 82 | 64 | no | 1,796K |  |  | losing money | Duet | open |
 | G-1282 | WW | WW INTERNATIONAL, INC. | business_services | 82 | 646 | no | 2,332K |  |  | losing money | Duet | open |
 | G-1283 | ORGO | Organogenesis Holdings Inc. | pharma_biotech | 82 | 352 | no | 994K |  |  | losing money | Duet | open |
