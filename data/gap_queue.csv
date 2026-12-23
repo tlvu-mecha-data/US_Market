@@ -949,7 +949,7 @@ G-0947,NEGG,"Newegg Commerce, Inc.",retail,Specialty retail,Nasdaq,188,under $30
 G-0948,TAYD,"TAYLOR DEVICES, INC.",industrial_machinery,Industrial machinery,Nasdaq,188,under $300M,39,yes,671752,,pass,buybacks -3%/yr; insiders 4%,False,Duet,done: Watch buy 26.82
 G-0949,MDWD,MediWound Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,187,under $300M,11,no,3025140,,,losing money,True,Duet,"done (HC small lane, Too hard)"
 G-0950,EMP,"ENTERGY MISSISSIPPI, LLC",utilities,Electric and gas utilities,NYSE,186,under $300M,"1,413",yes,560301,,pass (dilution not checked),data gaps: no income statement; no balance sheet; no insider holdings,False,Duet,open
-G-0951,BOOM,DMC Global Inc.,materials,Steel and primary metals,Nasdaq,186,under $300M,609,no,3525281,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0951,BOOM,DMC Global Inc.,materials,Steel and primary metals,Nasdaq,186,under $300M,609,no,3525281,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0952,HITI,High Tide Inc.,retail,Specialty retail,Nasdaq,185,under $300M,515,no,802323,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-0953,ACOG,Alpha Cognition Inc.,pharma_biotech,Pharma and biotech,Nasdaq,185,under $300M,20,no,1253420,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-0954,BZUN,Baozun Inc.,retail,E-commerce,Nasdaq,185,under $300M,"1,588",no,985330,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"

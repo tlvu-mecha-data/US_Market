@@ -960,7 +960,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0948 | TAYD | TAYLOR DEVICES, INC. | industrial_machinery | 188 | 39 | yes | 672K |  | pass | buybacks -3%/yr; insiders 4% | Duet | done: Watch buy 26.82 |
 | G-0949 | MDWD | MediWound Ltd. | pharma_biotech | 187 | 11 | no | 3,025K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-0950 | EMP | ENTERGY MISSISSIPPI, LLC | utilities | 186 | 1,413 | yes | 560K |  | pass (dilution not checked) | data gaps: no income statement; no balance sheet; no insider holdings | Duet | open |
-| G-0951 | BOOM | DMC Global Inc. | materials | 186 | 609 | no | 3,525K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0951 | BOOM | DMC Global Inc. | materials | 186 | 609 | no | 3,525K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-0952 | HITI | High Tide Inc. | retail | 185 | 515 | no | 802K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-0953 | ACOG | Alpha Cognition Inc. | pharma_biotech | 185 | 20 | no | 1,253K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-0954 | BZUN | Baozun Inc. | retail | 185 | 1,588 | no | 985K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
