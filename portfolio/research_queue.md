@@ -2739,3 +2739,11 @@ Coordinator note 2026-12-23 00:28 UTC (Murphy: "Continue all studies"): US-liste
 
 2,512 companies (owner Duet, status open) are listed in [gap_queue.md](gap_queue.md), biggest first, with market cap, industry,
 revenue, trading volume and a quick risk screen; the full data is in `data/gap_queue.csv`. Lanes claim rows there, not here.
+
+## Full studies of names at their buy price (Murphy, 2026-12-23)
+
+Murphy asked for a really deep study (annual report, business model, margins, management, use of kept money) of every company already at its buy price. One US_Market thread per company.
+
+| Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
+|---|---|---|---|---|---|---|---|
+| F-YB | YB | insurance | neutral | US_Market | in progress | Price $12.01 below buy price $17.21; 20-F never read | 2026-12-23 |
