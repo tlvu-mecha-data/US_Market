@@ -1,0 +1,69 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: TTM operating income ~$229M (after stock pay) x 0.79 tax + D&A ~$27M - capex ~$45M [Inference]. Operating cash 300 held back for money in transit.
+ticker: RELY
+name: Remitly Global, Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-23'
+source: Webull quarterly income statements Q4 2025-Q3 2026, cash flow FY2024-25, balance sheet 30 Sep 2026, Dec 23 snapshot. Filings not read.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). App for sending money abroad (US to Mexico, India, Philippines and others). Revenue +15% (Q3 2026
+  $510M). Operating income $38.8M, $53.7M, $66.7M, $69.4M (last four quarters); first full profitable year 2025 ($68M). Q2 2026 net income included a $141M tax benefit (valuation allowance release) [Inference]. Stock pay is
+  large (non-cash items ~$158M in 2025) and is already an expense in operating income. Cash $669M, almost no debt. Retained earnings -$138M.
+market:
+  price: 26.47
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 223.6
+balance_sheet:
+  period: Q3 2026 (30 Sep 2026)
+  short_term_debt: 3
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 669
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2024
+  revenue: 1264
+  net_income: -37
+  dividends: 0
+  buybacks_net: -18
+  equity_end: null
+  d_and_a: 18
+  capex: 18
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 1650
+  net_income: 68
+  dividends: 0
+  buybacks_net: 6
+  equity_end: null
+  d_and_a: 47
+  capex: 42
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 165
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.18
+  growth_6_10: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
