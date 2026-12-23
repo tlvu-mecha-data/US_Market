@@ -836,7 +836,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0824 | HQI | HireQuest, Inc. | business_services | 251 | 30 | yes | 647K |  | pass | insiders 44% | Duet | done: Too hard |
 | G-0825 | OVLY | Oak Valley Bancorp | banks | 250 | 84 | yes | 616K |  | pass | insiders 22% | Duet | done |
 | G-0826 | CDZI | CADIZ INC | utilities | 250 | 10 | no | 2,454K |  |  | losing money | Duet | open |
-| G-0827 | NOA | North American Construction Group Ltd. | energy | 250 | 1,013 | no | 1,419K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0827 | NOA | North American Construction Group Ltd. | energy | 250 | 1,013 | no | 1,419K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-0828 | BCBP | BCB BANCORP INC | banks | 249 | 102 | no | 3,417K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-0829 | FUNC | FIRST UNITED CORP/MD/ | banks | 249 | 96 | yes | 691K |  | pass | insiders 10% | Duet | done |
 | G-0830 | GALT | GALECTIN THERAPEUTICS INC | pharma_biotech | 249 |  | no | 631K | yes |  |  | Duet tech large | done: Too hard |

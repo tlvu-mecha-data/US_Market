@@ -825,7 +825,7 @@ G-0823,BNTC,Benitec Biopharma Inc.,pharma_biotech,Pharma and biotech,Nasdaq,251,
 G-0824,HQI,"HireQuest, Inc.",business_services,Staffing,Nasdaq,251,under $300M,30,yes,646785,,pass,insiders 44%,False,Duet,done: Too hard
 G-0825,OVLY,Oak Valley Bancorp,banks,Banks,Nasdaq,250,under $300M,84,yes,615653,,pass,insiders 22%,False,Duet,done
 G-0826,CDZI,CADIZ INC,utilities,Water utilities,Nasdaq,250,under $300M,10,no,2454062,,,losing money,False,Duet,open
-G-0827,NOA,North American Construction Group Ltd.,energy,Oilfield services,NYSE,250,under $300M,"1,013",no,1418638,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0827,NOA,North American Construction Group Ltd.,energy,Oilfield services,NYSE,250,under $300M,"1,013",no,1418638,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0828,BCBP,BCB BANCORP INC,banks,Banks,Nasdaq,249,under $300M,102,no,3416515,,,losing money,False,Duet,open
 G-0829,FUNC,FIRST UNITED CORP/MD/,banks,Banks,Nasdaq,249,under $300M,96,yes,690641,,pass,insiders 10%,False,Duet,done
 G-0830,GALT,GALECTIN THERAPEUTICS INC,pharma_biotech,Pharma and biotech,Nasdaq,249,under $300M,,no,630632,yes,,,False,Duet tech large,done: Too hard
