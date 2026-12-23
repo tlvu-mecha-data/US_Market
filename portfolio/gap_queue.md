@@ -1530,7 +1530,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1518 | BRID | BRIDGFORD FOODS CORP | food_household | 43 | 228 | no | 19K |  |  | losing money; thin trading ~$19K/day | Duet | done (HC small lane, Too hard) |
 | G-1519 | SGLD | Scorpio Gold Corp | materials | 43 |  | no | 48K | yes |  | thin trading ~$48K/day | Duet tech large | done: Too hard |
 | G-1520 | SDEV | Stablecoin Development Corp | banks | 43 | 42 | yes | 1,006K |  | fail | dilution 758%/yr; cash ~4 months of losses; insiders 5% | Duet | done: Too hard, dilution (Duet HC large lane) |
-| G-1521 | TRT | TRIO-TECH INTERNATIONAL | industrial_machinery | 43 | 66 | yes | 468K |  | pass | insiders 36% | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1521 | TRT | TRIO-TECH INTERNATIONAL | industrial_machinery | 43 | 66 | yes | 468K |  | pass | insiders 36% | Duet | done (consumer large lane, 2026-12-23) |
 | G-1522 | MNTS | Momentus Inc. | aerospace_defense | 43 | 9 | no | 1,403K |  |  | losing money | Duet | open |
 | G-1523 | SORA | AsiaStrategy | business_services | 43 | 11 | yes | 7K |  | pass | data gaps: no balance sheet (empty twice); no insider data; thin trading ~$7K/day | Duet | done (HC small lane, Too hard) |
 | G-1524 | SCOR | COMSCORE, INC. | business_services | 42 | 334 | yes | 94K |  | pass | insiders 6% | Duet | done (HC small lane, Too hard) |

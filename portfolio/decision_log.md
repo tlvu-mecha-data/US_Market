@@ -2831,3 +2831,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - 2026-12-23 (Duet, consumer large lane, gap queue) KEQU: Too hard (cyclical; value ~$26 vs $34.76)
 - 2026-12-23 (Duet, consumer large lane, gap queue) CPSH: Rejected (barely profitable)
 - 2026-12-23 (Duet, consumer large lane, gap queue) SOTK: Rejected (ROE 4-10%, ~32x)
+- 2026-12-23 (Duet, consumer large lane, gap queue) TRT: Rejected (thin returns, ~68x)

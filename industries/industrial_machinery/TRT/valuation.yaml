@@ -1,0 +1,17 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: TRT
+name: Trio-Tech International
+industry: industrial_machinery
+type: operating
+status: rejected
+too_hard_reason: 'Rejected: semiconductor test services; EPS TTM $0.06 (~68x); thin returns for years.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2022-FY2026 and Dec 23 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit if ROE reaches 10%.
+market:
+  price: 4.28
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 10.3
