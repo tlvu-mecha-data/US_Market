@@ -2386,3 +2386,6 @@ Louisiana savings bank with ROE under 3% in every year 2020-25 and losses in 202
 
 ## 2026-12-23 — RC (Ready Capital): Too hard (Duet, gap queue financial micro-caps)
 Commercial mortgage REIT with large loan losses (last 12 months about -$17 a share after a reverse split); price $4.32 vs book $71.62; heavy debt. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — RDZN (Roadzen): Too hard (Duet, gap queue financial micro-caps)
+Insurance technology firm losing money with negative book value; price $0.73, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
