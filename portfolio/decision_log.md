@@ -12010,3 +12010,12 @@ The last operating companies in data/company_industries.csv with no verdict anyw
 ## 2026-12-23 — SUNB — Watch at $20.16 vs $81.10 (about -2%/yr)
 - Biggest risk: construction cycle with $8.8B debt
 - Write-up: see the company folder (Duet tech lane).
+
+## 2026-12-23 — NTST (NETSTREIT) — Watch, buy $5.74 (Duet)
+- Price $19.11 (Webull close 2026-12-22). Net-lease REIT; owner earnings ~$180m before interest, EV ~20x. ~4%/yr at today's price. Write-up: industries/real_estate/NTST/.
+
+## 2026-12-23 — IVT (InvenTrust Properties) — Watch, buy $9.03 (Duet)
+- Price $30.42. Sun Belt grocery-anchored centers; owner earnings ~$170m before interest, EV ~20x. ~3%/yr at today's price. Write-up: industries/real_estate/IVT/.
+
+## 2026-12-23 — PEB (Pebblebrook Hotel Trust) — Rejected (Duet)
+- Price $20.20. Losses every year 2020-25; cash flow per share down since 2016. Write-up: industries/real_estate/PEB/.

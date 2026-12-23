@@ -1934,11 +1934,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-160 | ~~DRH~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Rejected (cash flow and book per share flat since 2016; heavy hotel capex) | 2026-12-23 |
 | FM-161 | ~~TOWN~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $20.49 (~10%/yr at $30.99 on Dec 22) | 2026-12-23 |
 | FM-162 | ~~FHB~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $15.70 (~12%/yr at $21.24 on Dec 22) | 2026-12-23 |
-| FM-163 | NTST | real_estate | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-164 | IVT | real_estate | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-163 | ~~NTST~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Watch, buy $5.74 (~4%/yr at $19.11 on Dec 22) | 2026-12-23 |
+| FM-164 | ~~IVT~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Watch, buy $9.03 (~3%/yr at $30.42 on Dec 22) | 2026-12-23 |
 | FM-165 | ~~NBTB~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $29.69 (~10%/yr at $44.22 on Dec 22) | 2026-12-23 |
-| FM-166 | PEB | real_estate | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-167 | FBNC | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-166 | ~~PEB~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Rejected (losses every year 2020-25; cash flow per share down since 2016) | 2026-12-23 |
+| FM-167 | FBNC | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-168 | BANR | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-169 | FBK | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-170 | ECPG | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |

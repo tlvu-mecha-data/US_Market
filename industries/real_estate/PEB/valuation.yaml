@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PEB
+name: Pebblebrook Hotel Trust
+industry: real_estate
+type: financial
+status: rejected
+too_hard_reason: 'Rejected: lost money every year 2020-25; operating cash flow per share fell from $3.34 (2016) to $2.21 (2025) and book per share from $28.85 (2018, after buying LaSalle) to $21.81; urban
+  hotels need heavy renovation spending. Same verdict as Sunstone, Park and DiamondRock.'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: TTM EPS -$0.88, book $20.93/share (0.97x), dividend $0.04 (0.2%). Debt ~52% of assets. Losses every year 2020-25 (EPS -$3.25 in 2020, -$0.90 in 2025).
+market:
+  price: 20.2
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 111.7
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.65
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 22.33
+- year: 2017
+  revenue: null
+  net_income: 1.2
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 21.78
+- year: 2018
+  revenue: null
+  net_income: -0.05
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 28.85
+- year: 2019
+  revenue: null
+  net_income: 0.63
+  dividends: 1.52
+  buybacks_net: null
+  equity_end: 27.75
+- year: 2020
+  revenue: null
+  net_income: -3.25
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 24.93
+- year: 2021
+  revenue: null
+  net_income: -1.8
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 24.13
+- year: 2022
+  revenue: null
+  net_income: -0.95
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 23.72
+- year: 2023
+  revenue: null
+  net_income: -0.93
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 22.99
+- year: 2024
+  revenue: null
+  net_income: -0.39
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 22.61
+- year: 2025
+  revenue: null
+  net_income: -0.9
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 21.81
+financial:
+  bvps: 20.93
+  sustainable_roe: 0.05
+  retention: 0.5
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
