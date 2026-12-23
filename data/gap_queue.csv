@@ -1015,7 +1015,7 @@ G-1013,FMBM,F&M BANK CORP,banks,Banks,NYSE,160,under $300M,61,yes,199149,,pass,i
 G-1014,SUPX,SuperX AI Technology Ltd,business_services,Management consulting and services,Nasdaq,160,under $300M,21,no,1813695,,,losing money,True,Duet,claimed (HC small lane)
 G-1015,TMCR,Metals Royalty Co Inc.,materials,Metals mining,Nasdaq,160,under $300M,,no,653916,yes,,,True,Duet tech large,done: Too hard
 G-1016,RR,RICHTECH ROBOTICS INC.,industrial_machinery,Industrial machinery,Nasdaq,160,under $300M,5,no,3922643,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
-G-1017,URG,UR-ENERGY INC,materials,Metals mining,NYSE,159,under $300M,41,no,7824446,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1017,URG,UR-ENERGY INC,materials,Metals mining,NYSE,159,under $300M,41,no,7824446,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1018,IFRX,InflaRx N.V.,pharma_biotech,Pharma and biotech,Nasdaq,158,under $300M,0,no,1194685,yes,,,True,Duet tech large,done: Too hard
 G-1019,TUSK,"MAMMOTH ENERGY SERVICES, INC.",energy,Oilfield services,Nasdaq,157,under $300M,72,yes,1312526,,pass,insiders 18%,False,Duet,"done (consumer large lane, 2026-12-23: already studied Dec 22 (KGEI, TUSK, AMPY Too hard; INTT Watch), no new write-up)"
 G-1020,GEMI,"Gemini Space Station, Inc.",banks,Specialty and consumer finance,Nasdaq,157,under $300M,199,no,3653627,,,losing money,False,Duet,open
