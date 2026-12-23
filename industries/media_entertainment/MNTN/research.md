@@ -49,7 +49,7 @@ See valuation.md. EV ~$0.25B (market value ~$0.48B − ~$222M excess cash).
 
 **Watch (close to buy).** Profitable, cash-rich and cheap on today's numbers; the question is whether growth holds against much bigger rivals. Main risk: growth stalling as Amazon and others sell streaming ads to small businesses.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "MNTN (MNTN) research"): https://claude.ai/artifact/79kL3DvQomyxq5aL3D1NcJ
 
 ## Annual-report check (2026-12-22)
 
