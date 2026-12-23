@@ -713,27 +713,27 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0701 | PRLD | Prelude Therapeutics Inc | pharma_biotech | 328 | 22 | no | 2,445K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0702 | PKBK | PARKE BANCORP, INC. | banks | 328 | 94 | yes | 1,454K |  |  |  | Duet | open |
 | G-0703 | BALY | Bally's Corp | restaurants_leisure | 328 | 3,196 | no | 698K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
-| G-0704 | CHMG | CHEMUNG FINANCIAL CORP | banks | 328 | 124 | yes | 2,926K |  |  |  | Duet | open |
-| G-0705 | NWFL | NORWOOD FINANCIAL CORP | banks | 328 | 111 | yes | 2,349K |  |  |  | Duet | open |
+| G-0704 | CHMG | CHEMUNG FINANCIAL CORP | banks | 328 | 124 | yes | 2,926K |  |  |  | Duet | claimed (HC large lane) |
+| G-0705 | NWFL | NORWOOD FINANCIAL CORP | banks | 328 | 111 | yes | 2,349K |  |  |  | Duet | claimed (HC large lane) |
 | G-0706 | SHOE | SHOE STATION GROUP INC | retail | 327 | 1,089 | no | 14,166K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0707 | DRUG | BRIGHT MINDS BIOSCIENCES INC. | pharma_biotech | 326 |  | no | 6,792K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0708 | ZH | Zhihu Inc. | business_services | 324 | 548 | no | 1,067K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0709 | TJGC | TJGC GROUP Ltd | media_entertainment | 322 | 7 | no | 3,111K |  |  |  | Duet tech large | done: Too hard |
-| G-0710 | TSBK | TIMBERLAND BANCORP INC | banks | 320 | 87 | yes | 1,718K |  |  |  | Duet | open |
+| G-0710 | TSBK | TIMBERLAND BANCORP INC | banks | 320 | 87 | yes | 1,718K |  |  |  | Duet | claimed (HC large lane) |
 | G-0711 | KYTX | Kyverna Therapeutics, Inc. | pharma_biotech | 319 |  | no | 6,872K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0712 | SMTI | Sanara MedTech Inc. | medical_devices | 318 | 112 | no | 1,217K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0713 | ABTC | American Bitcoin Corp. | banks | 318 | 271 | no | 7,841K |  |  |  | Duet | open |
-| G-0714 | CD | Chaince Digital Holdings Inc. | banks | 316 | 1,002 | no | 3,518K |  |  |  | Duet | open |
+| G-0713 | ABTC | American Bitcoin Corp. | banks | 318 | 271 | no | 7,841K |  |  |  | Duet | claimed (HC large lane) |
+| G-0714 | CD | Chaince Digital Holdings Inc. | banks | 316 | 1,002 | no | 3,518K |  |  |  | Duet | claimed (HC large lane) |
 | G-0715 | VNDA | Vanda Pharmaceuticals Inc. | pharma_biotech | 315 | 229 | no | 19,549K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0716 | POWW | Outdoor Holding Co | business_services | 315 | 55 | yes | 3,605K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0717 | FRST | Primis Financial Corp. | banks | 315 | 232 | yes | 2,122K |  |  |  | Duet | open |
+| G-0717 | FRST | Primis Financial Corp. | banks | 315 | 232 | yes | 2,122K |  |  |  | Duet | claimed (HC large lane) |
 | G-0718 | MTC | MMTEC, INC. | asset_managers_brokers | 315 | 1 | no | 105K | yes |  |  | Duet tech large | done: Too hard |
 | G-0719 | QTTB | Q32 Bio Inc. | pharma_biotech | 312 | 54 | yes | 5,384K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0720 | RPAY | Repay Holdings Corp | payments | 312 | 421 | no | 2,422K |  |  |  | Duet tech large | done: Too hard |
 | G-0721 | ALOY | REALLOYS INC. | materials | 312 | 3 | no | 6,645K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0722 | HCKT | HACKETT GROUP, INC. | business_services | 312 | 284 | yes | 2,973K |  |  |  | Duet | done (HC small lane, Watch $3.09) |
 | G-0723 | SUJA | SUJA LIFE, INC. | beverages | 311 | 357 | no | 1,218K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0724 | USCB | USCB FINANCIAL HOLDINGS, INC. | banks | 310 | 99 | yes | 2,170K |  |  |  | Duet | open |
+| G-0724 | USCB | USCB FINANCIAL HOLDINGS, INC. | banks | 310 | 99 | yes | 2,170K |  |  |  | Duet | claimed (HC large lane) |
 | G-0725 | ANNX | Annexon, Inc. | pharma_biotech | 310 |  | no | 22,078K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0726 | NPCE | NeuroPace Inc | medical_devices | 309 | 95 | no | 3,299K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0727 | NAUT | Nautilus Biotechnology, Inc. | industrial_machinery | 309 | 0 | no | 6,395K | yes |  |  | Duet tech large | done: Too hard |
@@ -742,11 +742,11 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0730 | VCRE | Vicore Pharma Holding AB | pharma_biotech | 307 | 0 | no | 46K | yes |  | thin trading ~$46K/day | Duet | done (HC small lane, Too hard) |
 | G-0731 | PLX | Protalix BioTherapeutics, Inc. | pharma_biotech | 306 | 87 | yes | 4,363K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0732 | FRD | FRIEDMAN INDUSTRIES INC | materials | 306 | 886 | yes | 1,579K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
-| G-0733 | BRBS | BLUE RIDGE BANKSHARES, INC. | banks | 305 | 79 | no | 965K |  |  |  | Duet | open |
+| G-0733 | BRBS | BLUE RIDGE BANKSHARES, INC. | banks | 305 | 79 | no | 965K |  |  |  | Duet | claimed (HC large lane) |
 | G-0734 | AVIR | Atea Pharmaceuticals, Inc. | pharma_biotech | 305 | 217 | no | 1,441K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0735 | SMRT | SmartRent, Inc. | it_services | 305 | 157 | no | 2,593K |  |  |  | Duet tech large | done: Too hard |
-| G-0736 | CFFI | C & F FINANCIAL CORP | banks | 301 | 151 | yes | 3,387K |  |  |  | Duet | open |
-| G-0737 | FSBW | FS Bancorp, Inc. | banks | 301 | 159 | yes | 1,657K |  |  |  | Duet | open |
+| G-0736 | CFFI | C & F FINANCIAL CORP | banks | 301 | 151 | yes | 3,387K |  |  |  | Duet | claimed (HC large lane) |
+| G-0737 | FSBW | FS Bancorp, Inc. | banks | 301 | 159 | yes | 1,657K |  |  |  | Duet | claimed (HC large lane) |
 | G-0738 | INFU | InfuSystem Holdings, Inc | medical_devices | 301 | 144 | yes | 2,420K |  |  |  | Duet | done (HC small lane, Watch $3.80) |
 | G-0739 | SNDL | SNDL Inc. | pharma_biotech | 299 | 639 | no | 1,774K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0740 | TWI | TITAN INTERNATIONAL INC | materials | 299 | 1,737 | no | 3,079K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
