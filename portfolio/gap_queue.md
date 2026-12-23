@@ -528,7 +528,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0514 | NVCT | Nuvectis Pharma, Inc. | pharma_biotech | 613 |  | no | 4,240K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0515 | SENS | Senseonics Holdings, Inc. | industrial_machinery | 612 | 60 | no | 8,666K |  |  |  | Duet | open |
 | G-0516 | CASS | CASS INFORMATION SYSTEMS INC | business_services | 611 | 217 | yes | 3,901K |  |  |  | Duet | open |
-| G-0517 | JMIA | Jumia Technologies AG | retail | 609 | 226 | no | 16,533K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0517 | JMIA | Jumia Technologies AG | retail | 609 | 226 | no | 16,533K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0518 | ACRS | Aclaris Therapeutics, Inc. | pharma_biotech | 598 | 7 | no | 7,022K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0519 | ABX | Abacus Global Management, Inc. | asset_managers_brokers | 598 | 281 | yes | 7,021K |  |  |  | Duet | open |
 | G-0520 | RRBI | RED RIVER BANCSHARES INC | banks | 597 | 135 | yes | 6,129K |  |  |  | Duet | open |

@@ -1,0 +1,18 @@
+# Quick verdict; not valued. Units USD millions.
+ticker: JMIA
+name: Jumia Technologies AG
+industry: retail
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: losing money every year (Webull EPS TTM -$0.47 on ~$226M revenue); book value is nearly zero (P/B ~640); price $2.27-$14.72 in the last year. African e-commerce (Nigeria, Egypt
+  and others) with weak currencies.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026 and quarterly/annual income statements; gap-queue screen. Filings not read (SEC site blocked).
+notes: Quick verdict 2026-12-23 (Duet, consumer large lane, gap queue $300-600M).
+market:
+  price: 4.69
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 133.6

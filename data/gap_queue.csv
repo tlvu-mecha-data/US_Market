@@ -515,7 +515,7 @@ G-0513,BCAX,Bicara Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,61
 G-0514,NVCT,"Nuvectis Pharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,613,$300M-$1B,,no,4240007,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0515,SENS,"Senseonics Holdings, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,612,$300M-$1B,60,no,8665959,,,,False,Duet,open
 G-0516,CASS,CASS INFORMATION SYSTEMS INC,business_services,"Business services (payments, security, other)",Nasdaq,611,$300M-$1B,217,yes,3900700,,,,False,Duet,open
-G-0517,JMIA,Jumia Technologies AG,retail,E-commerce,NYSE,609,$300M-$1B,226,no,16533346,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0517,JMIA,Jumia Technologies AG,retail,E-commerce,NYSE,609,$300M-$1B,226,no,16533346,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0518,ACRS,"Aclaris Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,598,$300M-$1B,7,no,7022398,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0519,ABX,"Abacus Global Management, Inc.",asset_managers_brokers,Asset managers,NYSE,598,$300M-$1B,281,yes,7021234,,,,False,Duet,open
 G-0520,RRBI,RED RIVER BANCSHARES INC,banks,Banks,Nasdaq,597,$300M-$1B,135,yes,6129160,,,,False,Duet,open
