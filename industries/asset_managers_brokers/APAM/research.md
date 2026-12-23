@@ -32,3 +32,11 @@ EV / owner earnings: ~$300m, growth 2% a year (cut from 3% after Q3 outflows), e
 
 ## 6. Decision
 **Watch, buy price $31.36** (price $31.25 is -0% above).
+
+## Second look (2026-12-23, Duet)
+
+- **Latest report** [Reference: Benzinga summary of the Q3 2026 call and release, Oct 27-28, 2026]: assets under management $169B at Sep 30, 2026, down 8% in the quarter, with $10.6B of net outflows, $7.8B of it from two events (the U.S. Value team being wound down and a Global Value client rebalancing). Revenue $313M (+1%), adjusted EPS $1.03; credit and alternatives took in $1.1B (credit's 17th straight quarter of inflows); $352M of cash, credit line renewed at $150M.
+- **Since then** [Reference: QuiverQuant headline on the company's monthly release, Dec 9, 2026]: preliminary AUM $164.2B at Nov 30, another ~3% lower. 10-Q not read (SEC site blocked from here).
+- **Insiders and buybacks** [Fact, Webull insider records]: no open-market buying by insiders in 2026; the 2026 "buys" are yearly stock awards at no cost (Jan and Mar 2026). The only open-market sale in the last 6 months is 7,000 shares by Gregory Ramirez at $42.59 (Aug 19, 2026). Artisan pays out about all its cash as dividends rather than buying back stock.
+- **Biggest risk** [Inference]: client money keeps leaving active equity funds, and losing a whole team (U.S. Value) shows the "talent walks out the door" risk is real. Credit is growing but is still a small part of fees.
+- **Change**: owner earnings cut from $300M to $275M to match AUM about 8% below the Q3 average. **Buy price $31.36 → $28.74**; intrinsic $47.08; price $31.18 on Dec 23 (about 8% above the buy price, ~17.7% a year).

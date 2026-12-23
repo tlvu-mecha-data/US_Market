@@ -19,8 +19,8 @@ notes: 'TTM EPS $4.23 (7.4x), dividend ~$3.52 (11.3%; pays out about all profit,
   ~70bp is ~$1.17bn of fees plus ~$30m performance fees, about 5% below TTM revenue of $1.26bn; at a 33% margin that is ~$395m of operating income, so owner earnings of ~$300m still hold. Growth cut from
   3% to 2% because equity strategies keep losing money to index funds. GAAP 9-month operating income $289m vs $268m a year earlier.'
 market:
-  price: 31.25  # USD per share
-  price_date: "2026-12-22"
+  price: 31.18
+  price_date: '2026-12-23'
   price_source: "Webull close"
   diluted_shares_m: 81.1
 history:
@@ -92,7 +92,7 @@ balance_sheet:
   short_term_investments: 0
   minority_interest: 0
 assumptions:
-  normalized_owner_earnings: 300
+  normalized_owner_earnings: 275
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
