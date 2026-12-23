@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: COSO
+name: CoastalSouth Bancshares, Inc. (Coastal States Bank)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026. Sustainable ROE 12.0% [Inference]: ROE 11-18% 2022-25 and 12.9% in Q3 2026.'
+market:
+  price: 25.17
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 11.734
+history:
+- year: 2020
+  net_income: 0.7973
+  dividends: null
+  buybacks_net: 0
+  equity_end: 12.7586
+- year: 2021
+  net_income: 1.4804
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.5192
+- year: 2022
+  net_income: 2.0545
+  dividends: null
+  buybacks_net: 0
+  equity_end: 13.2595
+- year: 2023
+  net_income: 2.5754
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.3568
+- year: 2024
+  net_income: 2.0919
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.0097
+- year: 2025
+  net_income: 2.1607
+  dividends: null
+  buybacks_net: 0
+  equity_end: 21.6628
+financial:
+  bvps: 22.32
+  sustainable_roe: 0.12
+  retention: 0.95
+  eps_normalized: 2.68
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.03
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

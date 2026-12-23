@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: FCCO
+name: First Community Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: tangible book per share Sep 30, 2026 (book $24.49). Sustainable ROE 12.5% [Inference]: ROE 10-12% on book 2021-25, 16% on tangible book in Q3 2026.'
+market:
+  price: 28.6
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 9.4
+history:
+- year: 2020
+  net_income: 1.3498
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.1774
+- year: 2021
+  net_income: 2.0486
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.6786
+- year: 2022
+  net_income: 1.9207
+  dividends: null
+  buybacks_net: 0
+  equity_end: 15.6192
+- year: 2023
+  net_income: 1.5487
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.2306
+- year: 2024
+  net_income: 1.8119
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.9019
+- year: 2025
+  net_income: 2.4746
+  dividends: null
+  buybacks_net: 0
+  equity_end: 21.7798
+financial:
+  bvps: 21.09
+  sustainable_roe: 0.125
+  retention: 0.75
+  eps_normalized: 2.64
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.09
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

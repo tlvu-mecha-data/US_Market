@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: FCAP
+name: First Capital, Inc. (First Capital Bank)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share (Webull). Sustainable ROE 12.0% [Inference]: ROE 10-13% every year 2020-25, 14.4% in Q3 2026.'
+market:
+  price: 64.24
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 3.345
+history:
+- year: 2020
+  net_income: 3.0248
+  dividends: null
+  buybacks_net: 0
+  equity_end: 32.7745
+- year: 2021
+  net_income: 3.4137
+  dividends: null
+  buybacks_net: 0
+  equity_end: 33.7458
+- year: 2022
+  net_income: 3.5475
+  dividends: null
+  buybacks_net: 0
+  equity_end: 25.2592
+- year: 2023
+  net_income: 3.8209
+  dividends: null
+  buybacks_net: 0
+  equity_end: 31.4066
+- year: 2024
+  net_income: 3.5683
+  dividends: null
+  buybacks_net: 0
+  equity_end: 34.1913
+- year: 2025
+  net_income: 4.8886
+  dividends: null
+  buybacks_net: 0
+  equity_end: 41.2335
+financial:
+  bvps: 40.58
+  sustainable_roe: 0.12
+  retention: 0.75
+  eps_normalized: 4.87
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.03
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

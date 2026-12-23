@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: MYFW
+name: First Western Financial, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026 (tangible $26.28). Sustainable ROE 7.0% [Inference]: ROE fell from 11-17% (2020-21) to 2-5% (2023-25); 8.4% in Q3 2026.'
+market:
+  price: 28.02
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 9.772
+history:
+- year: 2020
+  net_income: 3.0814
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.4877
+- year: 2021
+  net_income: 2.5027
+  dividends: null
+  buybacks_net: 0
+  equity_end: 23.2546
+- year: 2022
+  net_income: 2.2338
+  dividends: null
+  buybacks_net: 0
+  equity_end: 25.3663
+- year: 2023
+  net_income: 0.5372
+  dividends: null
+  buybacks_net: 0
+  equity_end: 25.3349
+- year: 2024
+  net_income: 0.8685
+  dividends: null
+  buybacks_net: 0
+  equity_end: 26.101
+- year: 2025
+  net_income: 1.3416
+  dividends: null
+  buybacks_net: 0
+  equity_end: 27.3049
+financial:
+  bvps: 29.48
+  sustainable_roe: 0.07
+  retention: 1.0
+  eps_normalized: 2.06
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

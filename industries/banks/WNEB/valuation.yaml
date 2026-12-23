@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: WNEB
+name: Western New England Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026 (tangible $11.67). Sustainable ROE 7.0% [Inference]: ROE 5-11% 2020-25, 10% in Q3 2026.'
+market:
+  price: 12.0
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 19.831
+history:
+- year: 2020
+  net_income: 0.4475
+  dividends: null
+  buybacks_net: 0
+  equity_end: 8.9665
+- year: 2021
+  net_income: 1.0171
+  dividends: null
+  buybacks_net: 0
+  equity_end: 9.873
+- year: 2022
+  net_income: 1.18
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10.2689
+- year: 2023
+  net_income: 0.6973
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10.9573
+- year: 2024
+  net_income: 0.5551
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11.3007
+- year: 2025
+  net_income: 0.7514
+  dividends: null
+  buybacks_net: 0
+  equity_end: 12.1553
+financial:
+  bvps: 12.34
+  sustainable_roe: 0.07
+  retention: 0.75
+  eps_normalized: 0.86
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

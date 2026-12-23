@@ -855,3 +855,182 @@ Hearing protection earbuds (~94% of sales, mostly direct-to-consumer via Shopify
 - INIO: Watch, buy $5.33 vs $15.19 (~31x owner earnings, PE-owned, gas engines for data centers)
 ## 2026-12-23 — NEPH (Nephros): Too hard (Duet, gap queue micro-caps)
 Water filters for hospitals and commercial buildings. Losses every year 2020-2023 (up to $7.4M); small profits since: 2024 $0.1M, 2025 $1.2M, 9M 2026 $1.85M (on $16.9M of sales). Accumulated deficit $141M from earlier years. No debt, cash $4.5M. Price $3.05 (Dec 23), ~$34M market value. Revisit after two more full profitable years.
+## 2026-12-23 — GBLI (Global Indemnity Group, LLC (Class A)) — Watch at $8.44 (Duet)
+
+- Decision: Watch. Buy $8.44; price $20.32; 10.3%/yr at today's price.
+- Why: ROE 4-6% in good years 2021-25, combined ratio about 95% in 2026. Cheap at about 0.42x book, but returns are low; only worth buying well below book.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — COSO (CoastalSouth Bancshares, Inc. (Coastal States Bank)) — Watch at $16.33 (Duet)
+
+- Decision: Watch. Buy $16.33; price $25.17; 10.0%/yr at today's price.
+- Why: ROE 11-18% 2022-25 and 12.9% in Q3 2026. Good returns and clean credit so far; concentration risk keeps the margin of safety high.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — BCML (BayCom Corp (United Business Bank)) — Watch at $10.37 (Duet)
+
+- Decision: Watch. Buy $10.37; price $26.6; -2.1%/yr at today's price.
+- Why: ROE 7-9% 2021-25; 2026 hurt by a $10.5M management change and a securities loss. Below book but earns under its cost of capital; buy only deep below book.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — FRAF (Franklin Financial Services Corporation (F&M Trust)) — Watch at $25.18 (Duet)
+
+- Decision: Watch. Buy $25.18; price $63.95; -1.4%/yr at today's price.
+- Why: ROE 8-13% 2021-25, 18.5% in Q3 helped by recoveries. Solid record; price is above our buy price.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — MYFW (First Western Financial, Inc.) — Watch at $8.31 (Duet)
+
+- Decision: Watch. Buy $8.31; price $28.02; -5.9%/yr at today's price.
+- Why: ROE fell from 11-17% (2020-21) to 2-5% (2023-25); 8.4% in Q3 2026. Below book but returns are weak.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — FCCO (First Community Corporation) — Watch at $16.76 (Duet)
+
+- Decision: Watch. Buy $16.76; price $28.6; 7.2%/yr at today's price.
+- Why: ROE 10-12% on book 2021-25, 16% on tangible book in Q3 2026. Clean credit and good returns; price above buy.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — BPRN (Princeton Bancorp, Inc.) — Watch at $15.06 (Duet)
+
+- Decision: Watch. Buy $15.06; price $38.91; -2.2%/yr at today's price.
+- Why: ROE 4-12% 2021-25; Q3 2026 only 1.4% after $8.3M of charge-offs. Below book, but credit losses keep coming.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — VABK (Virginia National Bankshares Corporation) — Watch at $22.54 (Duet)
+
+- Decision: Watch. Buy $22.54; price $44.63; 3.6%/yr at today's price.
+- Why: ROE 8-16% 2021-25; trailing EPS includes a one-time $4.7M gain. Fair returns; small related-party lease noted.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — CMTV (Community Bancorp. (Vermont)) — Watch at $22.97 (Duet)
+
+- Decision: Watch. Buy $22.97; price $46.365; 3.5%/yr at today's price.
+- Why: ROE 14-17% every year 2020-25, 16.5% in Q3 2026. High-quality small bank, but the price is far above our buy price.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — LCNB (LCNB Corp.) — Watch at $9.79 (Duet)
+
+- Decision: Watch. Buy $9.79; price $17.84; 5.0%/yr at today's price.
+- Why: ROE 6-10% on book 2021-25; 15.5% on tangible book in Q3 2026. Watch; check the cyber incident before buying.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — ISBA (Isabella Bank Corporation) — Watch at $15.44 (Duet)
+
+- Decision: Watch. Buy $15.44; price $33.285; 1.8%/yr at today's price.
+- Why: ROE 7-11% on book 2021-25; 10.4% in Q3 2026. Watch; dilution from share sales is the thing to track.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — OVLY (Oak Valley Bancorp) — Watch at $19.15 (Duet)
+
+- Decision: Watch. Buy $19.15; price $29.7; 9.4%/yr at today's price.
+- Why: ROE 11-21% 2020-25, 12.2% in Q3 2026. Strong record, but explain the book drop before buying.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — FUNC (First United Corporation) — Watch at $26.35 (Duet)
+
+- Decision: Watch. Buy $26.35; price $38.6; 10.7%/yr at today's price.
+- Why: ROE 10-17% 2021-25, 12.4% YTD 2026. Clean credit (NPL 0.23%); price near the buy range.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — FNRN (First Northern Community Bancorp) — Watch at $7.98 (Duet)
+
+- Decision: Watch. Buy $7.98; price $14.89; 5.6%/yr at today's price.
+- Why: ROE 9-15% 2020-25. Buyback of about 6%; price above buy.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — WNEB (Western New England Bancorp, Inc.) — Watch at $3.91 (Duet)
+
+- Decision: Watch. Buy $3.91; price $12.0; -5.5%/yr at today's price.
+- Why: ROE 5-11% 2020-25, 10% in Q3 2026. Buybacks help, but returns are low.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — RMBI (Richmond Mutual Bancorporation, Inc. (First Bank Midwest)) — Watch at $4.19 (Duet)
+
+- Decision: Watch. Buy $4.19; price $13.49; -7.4%/yr at today's price.
+- Why: ROE 5-8% 2020-25; Q3 2026 EPS only $0.11. Credit is weakening; buy only deep below tangible book.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — FCAP (First Capital, Inc. (First Capital Bank)) — Watch at $30.07 (Duet)
+
+- Decision: Watch. Buy $30.07; price $64.24; 2.3%/yr at today's price.
+- Why: ROE 10-13% every year 2020-25, 14.4% in Q3 2026. Steady record; price above buy.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — NODK (NI Holdings, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (accounting red flag). $14.495 on 2026-12-23 (Webull).
+- Why: Restated Q2 2024 results and disclosed a material weakness in 2024; lost money FY2022-25; controlled by Nodak Mutual.
+- Review when: Two clean audit years and a return to steady profit.
+
+## 2026-12-23 — KINS (Kingstone Companies, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (management). $20.01 on 2026-12-23 (Webull).
+- Why: A 2024 New York regulator exam found $7.95M of prohibited loans to the parent and a $1.25M dividend paid without approval.
+- Review when: Several years of clean regulator exams and steady results.
+
+## 2026-12-23 — HWBK (Hawthorn Bancshares, Inc. (Hawthorn Bank)) — Too hard (Duet)
+
+- Decision: Too hard (accounting red flag). $38.51 on 2026-12-23 (Webull).
+- Why: Material weakness disclosed in 2026; Q1 2026 results revised down $1.1M.
+- Review when: Weakness fixed and a clean audit for FY2026.
+
+## 2026-12-23 — NEWT (NewtekOne, Inc. (Newtek Bank)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $9.62 on 2026-12-23 (Webull).
+- Why: Credit getting worse, loan-sale gains gone, guidance cut, and the company is exploring strategic alternatives.
+- Review when: Credit stabilises and the strategic review ends.
+
+## 2026-12-23 — JMSB (John Marshall Bancorp, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (hard to understand). $20.1 on 2026-12-23 (Webull).
+- Why: Being merged into Eagle Financial Services in an all-stock deal closing Q1 2027.
+- Review when: After the merger closes: study the combined company.
+
+## 2026-12-23 — NARA (Narragansett Bancorp, Inc. (holding company of BayCoast Bank)) — Too hard (Duet)
+
+- Decision: Too hard (hard to understand). $11.7350 on 2026-12-23 (Webull).
+- Why: Listed Nov 2, 2026 as a partial mutual-holding-company IPO; only pre-IPO numbers exist and non-accrual loans jumped.
+- Review when: After the first full quarter as a public company (early 2027).
+
+## 2026-12-23 — FVCB (FVCBankcorp, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (regulation / policy). $14.7300 on 2026-12-23 (Webull).
+- Why: About 12% of loans tied to cannabis businesses (unverified) and loans to insiders of ~22% of equity.
+- Review when: Filings readable and cannabis exposure confirmed small.
+
+## 2026-12-23 — RWAY (Runway Growth Finance Corp.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $6.2900 on 2026-12-23 (Webull).
+- Why: BDC whose NAV fell from $13.42 to $11.94 in 2026 with $44M of realized losses; core income below the dividend.
+- Review when: NAV stops falling and income covers the dividend for a year.
+
+## 2026-12-23 — MVBF (MVB Financial Corp.) — Too hard (Duet)
+
+- Decision: Too hard (management). $19.5950 on 2026-12-23 (Webull).
+- Why: Q3 2026 profit nearly wiped out by a land loan where management suspects misrepresented appraisals; CEO paid $2.1M through his own firm.
+- Review when: Credit cleans up and pay arrangements are simpler.
+
+## 2026-12-23 — WSBF (Waterstone Financial, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (accounting red flag). $16.165 on 2026-12-23 (Webull).
+- Why: A summary of the Q3 2026 10-Q reports a material weakness tied to $8.5M of mortgage loans with document problems; returns low since 2022.
+- Review when: 10-Q read and the weakness confirmed fixed; ROE back near 10%.
+
+## 2026-12-23 — ATLO (Ames National Corporation) — Too hard (Duet)
+
+- Decision: Too hard (leverage). $27.40 on 2026-12-23 (Webull).
+- Why: Breached a covenant on its holding-company credit line (waived); problem loans about twice Iowa peers; dividend cut.
+- Review when: Credit back to peer levels and holding-company debt paid down.
+
+## 2026-12-23 — SNFCA (Security National Financial Corporation (Class A)) — Too hard (Duet)
+
+- Decision: Too hard (management). $8.6450 on 2026-12-23 (Webull).
+- Why: Long-running material weakness in IT controls, covenant breaches at the mortgage unit, and family control through 10-vote shares.
+- Review when: Weakness fixed, mortgage unit profitable, simpler control.
+
+## 2026-12-23 — HTT (High Templar Tech Limited (formerly Qudian Inc., ADS; renamed 2025-12-22)) — Too hard (Duet)
+
+- Decision: Too hard (related parties). $1.4250 on 2026-12-23 (Webull).
+- Why: Almost no business left, a RMB603M derivatives loss, and the company agreed to pay about RMB790M of the CEO personal tax bill.
+- Review when: Not expected.

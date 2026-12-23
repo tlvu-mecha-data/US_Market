@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: FRAF
+name: Franklin Financial Services Corporation (F&M Trust)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026 (tangible $37.48). Sustainable ROE 11.0% [Inference]: ROE 8-13% 2021-25, 18.5% in Q3 helped by recoveries.'
+market:
+  price: 63.95
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 4.501
+history:
+- year: 2020
+  net_income: 2.9378
+  dividends: null
+  buybacks_net: 0
+  equity_end: 33.0745
+- year: 2021
+  net_income: 4.418
+  dividends: null
+  buybacks_net: 0
+  equity_end: 35.3635
+- year: 2022
+  net_income: 3.3606
+  dividends: null
+  buybacks_net: 0
+  equity_end: 26.0106
+- year: 2023
+  net_income: 3.1039
+  dividends: null
+  buybacks_net: 0
+  equity_end: 30.2286
+- year: 2024
+  net_income: 2.5145
+  dividends: null
+  buybacks_net: 0
+  equity_end: 32.6867
+- year: 2025
+  net_income: 4.7422
+  dividends: null
+  buybacks_net: 0
+  equity_end: 39.1065
+financial:
+  bvps: 39.48
+  sustainable_roe: 0.11
+  retention: 0.75
+  eps_normalized: 4.34
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.91
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

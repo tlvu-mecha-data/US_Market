@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: FNRN
+name: First Northern Community Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share (Webull). Sustainable ROE 11.0% [Inference]: ROE 9-15% 2020-25.'
+market:
+  price: 14.89
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 16.289
+history:
+- year: 2020
+  net_income: 0.6681
+  dividends: null
+  buybacks_net: 0
+  equity_end: 8.2455
+- year: 2021
+  net_income: 0.791
+  dividends: null
+  buybacks_net: 0
+  equity_end: 8.538
+- year: 2022
+  net_income: 0.8998
+  dividends: null
+  buybacks_net: 0
+  equity_end: 7.0206
+- year: 2023
+  net_income: 1.2146
+  dividends: null
+  buybacks_net: 0
+  equity_end: 8.8851
+- year: 2024
+  net_income: 1.1844
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10.5334
+- year: 2025
+  net_income: 1.2143
+  dividends: null
+  buybacks_net: 0
+  equity_end: 12.3076
+financial:
+  bvps: 12.76
+  sustainable_roe: 0.11
+  retention: 0.9
+  eps_normalized: 1.4
+  growth_1_5: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.91
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

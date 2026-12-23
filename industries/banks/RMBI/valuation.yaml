@@ -1,0 +1,61 @@
+# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
+ticker: RMBI
+name: Richmond Mutual Bancorporation, Inc. (First Bank Midwest)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: tangible book per share Sep 30, 2026 (book $13.66 less $24.5M intangibles). Sustainable ROE 7.0% [Inference]: ROE 5-8% 2020-25; Q3 2026 EPS only
+  $0.11.'
+market:
+  price: 13.49
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 16.759
+history:
+- year: 2020
+  net_income: 0.8153
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.6064
+- year: 2021
+  net_income: 0.9581
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.5547
+- year: 2022
+  net_income: 1.1725
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11.234
+- year: 2023
+  net_income: 0.9078
+  dividends: null
+  buybacks_net: 0
+  equity_end: 12.0319
+- year: 2024
+  net_income: 0.9168
+  dividends: null
+  buybacks_net: 0
+  equity_end: 12.2859
+- year: 2025
+  net_income: 1.1692
+  dividends: null
+  buybacks_net: 0
+  equity_end: 13.8822
+financial:
+  bvps: 12.2
+  sustainable_roe: 0.07
+  retention: 0.55
+  eps_normalized: 0.85
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4
