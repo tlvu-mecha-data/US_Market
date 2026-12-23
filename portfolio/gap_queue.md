@@ -235,7 +235,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0223 | ~~DHC~~ | DIVERSIFIED HEALTHCARE TRUST | real_estate | 2,018 | 1,479 | no |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0224 | NYAX | Nayax Ltd. | software | 2,016 | 487 | yes |  |  |  |  | Duet tech large | done: Too hard |
 | G-0225 | ~~NTB~~ | Bank of N.T. Butterfield & Son Ltd | banks | 2,011 | 637 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
-| G-0226 | RDWR | RADWARE LTD | business_services | 2,001 | 327 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0226 | RDWR | RADWARE LTD | business_services | 2,001 | 327 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0227 | SNDA | SONIDA SENIOR LIVING, INC. | healthcare_services | 1,990 | 648 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0228 | ~~MBIN~~ | Merchants Bancorp | banks | 1,989 | 768 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0229 | ETON | Eton Pharmaceuticals, Inc. | pharma_biotech | 1,987 | 141 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |

@@ -1,0 +1,18 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: RDWR
+name: Radware Ltd.
+industry: business_services
+type: operating
+status: rejected
+too_hard_reason: 'Rejected: low returns for years. ROE -6.2% (2023), 0.0% (2022), 1.8% (2024), 5.4% (2025) and EPS TTM $0.31, so the stock is ~155x earnings; growth in cloud security has not turned into profit. Israeli network-security
+  vendor with cash but little owner earnings.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 23 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit if operating margin reaches 15%.
+market:
+  price: 46.79
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 42.1
