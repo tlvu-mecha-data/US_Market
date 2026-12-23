@@ -1899,7 +1899,7 @@ G-1897,KTCC,KEY TRONIC CORP,tech_hardware,Electronic components,Nasdaq,14,under 
 G-1898,ICMB,"Investcorp Credit Management BDC, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,14,under $300M,14,no,61073,,,losing money,False,Duet,open
 G-1899,ACET,"Adicet Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,14,under $300M,10,no,602499,,,losing money,False,Duet,open
 G-1900,KSCP,"Knightscope, Inc.",tech_hardware,Communications equipment,Nasdaq,14,under $300M,31,no,387330,,,losing money,False,Duet,open
-G-1901,MBAI,MBody AI Ltd.,it_services,IT services and systems,Nasdaq,14,under $300M,,yes,20778,yes,fail,insiders 46%; thin trading ~$21K/day,True,Duet,claimed (mid/small tech lane)
+G-1901,MBAI,MBody AI Ltd.,it_services,IT services and systems,Nasdaq,14,under $300M,,yes,20778,yes,fail,insiders 46%; thin trading ~$21K/day,True,Duet,done: Too hard (fails the micro-cap screen: thin trading ~$21K/day)
 G-1902,NXB,NextBoat Inc.,aerospace_defense,"Defense, ships and missiles",NYSE,14,under $300M,177,no,32839,,,losing money; thin trading ~$33K/day,False,Duet,open
 G-1903,IMUX,"IMMUNIC, INC.",pharma_biotech,Pharma and biotech,Nasdaq,14,under $300M,,no,4755934,yes,,,False,Duet,open
 G-1904,ARTW,ARTS WAY MANUFACTURING CO INC,industrial_machinery,Engines and farm machinery,Nasdaq,14,under $300M,25,no,27731,,,losing money; thin trading ~$28K/day,False,Duet,open
