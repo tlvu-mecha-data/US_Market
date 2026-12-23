@@ -2996,3 +2996,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — QRHC — Too hard (Duet tech large, gap queue micro-cap)
 - QRHC: Too hard (unpredictable cash flow). revenue about $248M on the gap list; gap list screen: losing money; thin trading ~$24K/day; losses (EPS TTM -0.7834); Webull market value about $24M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — EZGO — Too hard (Duet tech large, gap queue micro-cap)
+- EZGO: Too hard (dilution). revenue about $1,866M on the gap list; gap list screen: losing money; losses (EPS TTM -13415.7); price $4.89 vs a 52-week high of $1345.5, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value about $19M.
+- Revisit: after two years of operating profit with a stable share count.
