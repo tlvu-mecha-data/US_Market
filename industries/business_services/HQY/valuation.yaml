@@ -1,0 +1,102 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: TTM operating income ~$379M plus amortization of acquired intangibles (~$75M a year, non-cash) after 24% tax, less capex ~$50M; trimmed for lower interest rates on HSA cash [Inference]. SBC inside operating income.
+ticker: HQY
+name: HealthEquity, Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements FY2022-FY2026 (years end Jan 31), quarterly Q4 FY2026-Q3 FY2027, balance sheet 31 Oct 2026, cash flow FY2024-26, Dec 22 snapshot. Filings not read (SEC site blocked).
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Largest US health savings account (HSA) custodian. Revenue $757M (FY2022) -> $1,313M (FY2026); operating
+  income -$39M -> $322M; TTM ~$379M. Much of the profit is interest earned on clients' HSA cash, so it falls when rates fall. Debt $931M, cash $258M. Buybacks $288M in FY2026. Goodwill and intangibles $2.67B from acquisitions
+  (WageWorks 2019).
+market:
+  price: 100.86
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 83.3
+balance_sheet:
+  period: Q3 FY2027 (31 Oct 2026)
+  short_term_debt: 0
+  long_term_debt: 931
+  lease_liabilities: 0
+  cash: 258
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2022
+  revenue: 757
+  net_income: -44
+  dividends: 0
+  buybacks_net: null
+  equity_end: null
+  d_and_a: 159
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2023
+  revenue: 862
+  net_income: -26
+  dividends: 0
+  buybacks_net: null
+  equity_end: null
+  d_and_a: 151
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: 1000
+  net_income: 56
+  dividends: 0
+  buybacks_net: -6
+  equity_end: null
+  d_and_a: 153
+  capex: 46
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 1200
+  net_income: 97
+  dividends: 0
+  buybacks_net: 112
+  equity_end: null
+  d_and_a: 162
+  capex: 505
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2026
+  revenue: 1313
+  net_income: 215
+  dividends: 0
+  buybacks_net: 288
+  equity_end: null
+  d_and_a: 155
+  capex: 49
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 370
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.24
+  growth_1_5: 0.09
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

@@ -36,7 +36,7 @@ G-0034,TXG,"10x Genomics, Inc.",industrial_machinery,Measurement and test instru
 G-0035,RYTM,"RHYTHM PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"8,883",over $1B,281,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0036,MAAS,Maase Inc.,asset_managers_brokers,Asset managers,Nasdaq,"8,662",over $1B,"1,225",no,,,,,True,Duet (mid/small financials lane),done
 G-0037,KNSA,"Kiniksa Pharmaceuticals International, plc",pharma_biotech,Pharma and biotech,Nasdaq,"8,305",over $1B,947,yes,,,,,False,Duet,"done (HC small lane, Watch $33.45)"
-G-0038,HQY,"HEALTHEQUITY, INC.",business_services,"Business services (payments, security, other)",Nasdaq,"8,266",over $1B,"1,387",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0038,HQY,"HEALTHEQUITY, INC.",business_services,"Business services (payments, security, other)",Nasdaq,"8,266",over $1B,"1,387",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0039,TWST,Twist Bioscience Corp,pharma_biotech,Pharma and biotech,Nasdaq,"8,237",over $1B,462,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0040,OSCR,"Oscar Health, Inc.",healthcare_services,Health insurers and managed care,NYSE,"8,159",over $1B,"17,475",yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0041,PACS,"PACS Group, Inc.",healthcare_services,Hospitals and care facilities,NYSE,"8,120",over $1B,"5,705",yes,,,,,False,Duet,"done (HC small lane, Too hard)"
