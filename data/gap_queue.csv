@@ -1781,7 +1781,7 @@ G-1779,MI,NFT Ltd,banks,Specialty and consumer finance,NYSE,20,under $300M,41,no
 G-1780,NIPG,NIP Group Inc.,restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,20,under $300M,361,no,62407,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1781,ROLR,"High Roller Technologies, Inc.",restaurants_leisure,"Leisure, gaming and fitness",NYSE,20,under $300M,9,no,77120,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1782,ARAY,ACCURAY INC,medical_devices,Medical devices and supplies,Nasdaq,20,under $300M,396,no,973357,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-1783,LNZA,"LanzaTech Global, Inc.",materials,Specialty chemicals and coatings,Nasdaq,20,under $300M,59,yes,185436,,fail,dilution 127%/yr; cash ~8 months of losses; insiders 3%,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1783,LNZA,"LanzaTech Global, Inc.",materials,Specialty chemicals and coatings,Nasdaq,20,under $300M,59,yes,185436,,fail,dilution 127%/yr; cash ~8 months of losses; insiders 3%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1784,JF,J & Friends Holdings Ltd,internet_platforms,Internet platforms and data processing,Nasdaq,20,under $300M,2,no,9366,,,losing money; thin trading ~$9K/day,True,Duet,done: Too hard (loss-making)
 G-1785,CMCT,Creative Media & Community Trust Corp,real_estate,REITs and investment vehicles,Nasdaq,20,under $300M,115,no,150055,,,losing money,False,Duet,"done: Too hard, reverse splits (Duet HC large lane)"
 G-1786,TRSG,Tungray Technologies Inc,industrial_machinery,Construction and mining machinery,Nasdaq,20,under $300M,16,no,2357,,,losing money; thin trading ~$2K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
