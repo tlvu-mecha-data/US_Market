@@ -13,37 +13,37 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0001 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | internet_platforms | 2,139,493 | 32,047 | no |  |  |  |  | Duet tech large | claimed |
 | G-0002 | ANT | Anthropic, PBC | software | 2,007,570 | 35,341 | no |  |  |  |  | Duet tech large | claimed |
 | G-0003 | SKHY | SK hynix Inc. | semiconductors | 888,611 | 188,536 | yes |  |  |  |  | Duet tech large | claimed |
-| G-0004 | RELX | RELX PLC | business_services | 74,294 | 12,819 | yes |  |  |  |  | Duet | open |
+| G-0004 | RELX | RELX PLC | business_services | 74,294 | 12,819 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0005 | ARGX | ARGENX SE | pharma_biotech | 71,730 | 5,820 | yes |  |  |  |  | Duet | open |
-| G-0006 | HONA | Honeywell Aerospace Inc. | aerospace_defense | 54,289 | 18,028 | yes |  |  |  |  | Duet | open |
+| G-0006 | HONA | Honeywell Aerospace Inc. | aerospace_defense | 54,289 | 18,028 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0007 | GMAB | GENMAB A/S | pharma_biotech | 32,988 | 4,360 | yes |  |  |  |  | Duet | open |
 | G-0008 | CBRS | Cerebras Systems Inc. | semiconductors | 31,214 | 755 | no |  |  |  |  | Duet tech large | claimed |
 | G-0009 | BSP | Bending Spoons S.p.A. | internet_platforms | 27,090 | 2,559 | yes |  |  |  |  | Duet tech large | claimed |
-| G-0010 | TECK | TECK RESOURCES LTD | materials | 23,735 | 10,623 | yes |  |  |  |  | Duet | open |
+| G-0010 | TECK | TECK RESOURCES LTD | materials | 23,735 | 10,623 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0011 | BNTX | BioNTech SE | pharma_biotech | 20,566 | 2,744 | no |  |  |  |  | Duet | open |
-| G-0012 | SW | Smurfit Westrock plc | materials | 19,995 | 31,484 | yes |  |  |  |  | Duet | open |
+| G-0012 | SW | Smurfit Westrock plc | materials | 19,995 | 31,484 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0013 | ASND | Ascendis Pharma A/S | pharma_biotech | 17,597 | 1,368 | yes |  |  |  |  | Duet | open |
 | G-0014 | QNT | Quantinuum Inc. | it_services | 16,470 | 180 | no |  |  |  |  | Duet tech large | claimed |
 | G-0015 | GKOS | GLAUKOS Corp | medical_devices | 16,280 | 691 | no |  |  |  |  | Duet | open |
-| G-0016 | MAIR | Madison Air Solutions Corp | industrial_machinery | 16,116 | 3,042 | yes |  |  |  |  | Duet | open |
-| G-0017 | IP | INTERNATIONAL PAPER CO /NEW/ | materials | 15,427 | 24,183 | no |  |  |  |  | Duet | open |
+| G-0016 | MAIR | Madison Air Solutions Corp | industrial_machinery | 16,116 | 3,042 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0017 | IP | INTERNATIONAL PAPER CO /NEW/ | materials | 15,427 | 24,183 | no |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0018 | PS | PERSHING SQUARE INC. | asset_managers_brokers | 15,072 | 759 | no |  |  |  |  | Duet | open |
-| G-0019 | WSE | Wise Group plc | business_services | 15,025 | 1,456 | yes |  |  |  |  | Duet | open |
+| G-0019 | WSE | Wise Group plc | business_services | 15,025 | 1,456 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0020 | KYMR | Kymera Therapeutics, Inc. | pharma_biotech | 14,753 | 118 | no |  |  |  |  | Duet | open |
-| G-0021 | MOD | MODEXUS SOLUTIONS, INC. | industrial_machinery | 13,469 | 3,628 | yes |  |  |  |  | Duet | open |
+| G-0021 | MOD | MODEXUS SOLUTIONS, INC. | industrial_machinery | 13,469 | 3,628 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0022 | FRHC | Freedom Holding Corp. | asset_managers_brokers | 12,353 | 2,575 | yes |  |  |  |  | Duet | open |
-| G-0023 | RTO | RENTOKIL INITIAL PLC /FI | business_services | 12,290 | 7,090 | yes |  |  |  |  | Duet | open |
+| G-0023 | RTO | RENTOKIL INITIAL PLC /FI | business_services | 12,290 | 7,090 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0024 | JAN | Janus Living, Inc. | real_estate | 12,183 | 1,207 | yes |  |  |  |  | Duet | open |
-| G-0025 | INIO | INNIO N.V. | electrical_equipment | 11,471 | 3,515 | yes |  |  |  |  | Duet | open |
-| G-0026 | SOLS | Solstice Advanced Materials Inc. | materials | 11,077 | 4,095 | yes |  |  |  |  | Duet | open |
+| G-0025 | INIO | INNIO N.V. | electrical_equipment | 11,471 | 3,515 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0026 | SOLS | Solstice Advanced Materials Inc. | materials | 11,077 | 4,095 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0027 | ORKA | Oruka Therapeutics, Inc. | pharma_biotech | 10,590 |  | no |  | yes |  |  | Duet | open |
 | G-0028 | LLYVA | Liberty Live Holdings, Inc. | restaurants_leisure | 10,378 | 451 | no |  |  |  |  | Duet | open |
 | G-0029 | PSO | PEARSON PLC | media_entertainment | 10,161 | 4,823 | yes |  |  |  |  | Duet tech large | claimed |
-| G-0030 | PAYP | PayPay Corp | business_services | 9,896 | 2,753 | yes |  |  |  |  | Duet | open |
+| G-0030 | PAYP | PayPay Corp | business_services | 9,896 | 2,753 | yes |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0031 | SYRE | Spyre Therapeutics, Inc. | pharma_biotech | 9,698 | 177 | no |  |  |  |  | Duet | open |
 | G-0032 | PTGX | Protagonist Therapeutics, Inc | pharma_biotech | 9,548 | 552 | yes |  |  |  |  | Duet | open |
 | G-0033 | PRAX | Praxis Precision Medicines, Inc. | pharma_biotech | 9,160 | 10 | no |  |  |  |  | Duet | open |
-| G-0034 | TXG | 10x Genomics, Inc. | industrial_machinery | 8,956 | 619 | no |  |  |  |  | Duet | open |
+| G-0034 | TXG | 10x Genomics, Inc. | industrial_machinery | 8,956 | 619 | no |  |  |  |  | Duet (IM large lane) | claimed |
 | G-0035 | RYTM | RHYTHM PHARMACEUTICALS, INC. | pharma_biotech | 8,883 | 281 | no |  |  |  |  | Duet | open |
 | G-0036 | MAAS | Maase Inc. | asset_managers_brokers | 8,662 | 1,225 | no |  |  |  |  | Duet | open |
 | G-0037 | KNSA | Kiniksa Pharmaceuticals International, p | pharma_biotech | 8,305 | 947 | yes |  |  |  |  | Duet | open |
