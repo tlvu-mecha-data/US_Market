@@ -1629,13 +1629,13 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1617 | HHS | HARTE HANKS INC | business_services | 33 | 155 | no | 616K |  |  | losing money | Duet tech large | claimed |
 | G-1618 | ANGH | Anghami Inc | telecom_cable | 33 | 99 | no | 14K |  |  | losing money; thin trading ~$14K/day | Duet | done: Too hard (loss-making) |
 | G-1619 | MYO | MYOMO, INC. | medical_devices | 32 | 46 | no | 190K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1620 | RAVE | RAVE RESTAURANT GROUP, INC. | business_services | 32 | 13 | yes | 116K |  | pass | buybacks -3%/yr; insiders 7% | Duet tech large | claimed (HC small lane) |
+| G-1620 | RAVE | RAVE RESTAURANT GROUP, INC. | business_services | 32 | 13 | yes | 116K |  | pass | buybacks -3%/yr; insiders 7% | Duet tech large | claimed |
 | G-1621 | CVV | CVD EQUIPMENT CORP | industrial_machinery | 32 | 10 | yes | 181K |  | pass | insiders 22% | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1622 | SRTS | Sensus Healthcare, Inc. | medical_devices | 32 | 17 | no | 253K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1623 | ADBT | Advasa Holdings, Inc. | software | 32 | 20 | no | 141K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-1624 | PLRX | PLIANT THERAPEUTICS, INC. | pharma_biotech | 32 | 2 | no | 384K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1625 | IPWR | Ideal Power Inc. | semiconductors | 32 | 0 | no | 205K | yes |  |  | Duet tech large | done: Too hard |
-| G-1626 | LFS | LEIFRAS Co., Ltd. | business_services | 32 | 76 | yes | 29K |  | pass | insiders 29%; data gaps: currency JPY; thin trading ~$29K/day | Duet tech large | claimed (HC small lane) |
+| G-1626 | LFS | LEIFRAS Co., Ltd. | business_services | 32 | 76 | yes | 29K |  | pass | insiders 29%; data gaps: currency JPY; thin trading ~$29K/day | Duet tech large | claimed |
 | G-1627 | USEA | United Maritime Corp | transportation | 32 | 36 | no | 580K |  |  | losing money | Duet tech large | claimed |
 | G-1628 | ARBE | Arbe Robotics Ltd. | it_services | 32 | 2 | no | 261K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
 | G-1629 | BZAI | Blaize Holdings, Inc. | semiconductors | 32 | 51 | no | 17,187K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
@@ -1686,7 +1686,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1674 | CNF | CNFinance Holdings Ltd. | banks | 28 | 113 | no | 21K |  |  | losing money; thin trading ~$21K/day | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1675 | CZZL | Cizzle Brands Corp | food_household | 28 | 48 | no | 76K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1676 | NCT | Intercont (Cayman) Ltd | transportation | 28 | 372 | no | 1,584K |  |  | losing money | Duet tech large | claimed |
-| G-1677 | SDA | SunCar Technology Group Inc. | business_services | 28 | 566 | yes | 1,386K |  | pass | insiders 4% | Duet tech large | claimed (HC small lane) |
+| G-1677 | SDA | SunCar Technology Group Inc. | business_services | 28 | 566 | yes | 1,386K |  | pass | insiders 4% | Duet tech large | claimed |
 | G-1678 | GROW | U S GLOBAL INVESTORS INC | asset_managers_brokers | 28 | 11 | yes | 144K |  | pass | buybacks -5%/yr; insiders 7% | Duet | done: Too hard, profit from investments (Duet HC large lane) |
 | G-1679 | ZONE | Zone Frontier Inc. | food_household | 28 | 4 | no | 351K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1680 | STI | Solidion Technology Inc. | tech_hardware | 28 | 0 | no | 1,027K | yes |  |  | Duet tech large | done: Too hard |
@@ -1736,12 +1736,12 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1724 | BCG | Binah Capital Group, Inc. | banks | 25 | 196 | yes | 70K |  | pass | insiders 5% | Duet | done: Too hard, short profit record (Duet HC large lane) |
 | G-1725 | YRD | Yiren Digital Ltd. | banks | 25 | 638 | no | 57K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1726 | SCWO | 374Water Inc. | electrical_equipment | 24 | 3 | no | 114K |  |  | losing money | Duet tech large | claimed |
-| G-1727 | ACCL | Acco Group Holdings Ltd | business_services | 24 | 5 | yes | 7K |  | pass | insiders 5%; data gaps: no balance sheet (empty twice); thin trading ~$7K/day | Duet tech large | claimed (HC small lane) |
+| G-1727 | ACCL | Acco Group Holdings Ltd | business_services | 24 | 5 | yes | 7K |  | pass | insiders 5%; data gaps: no balance sheet (empty twice); thin trading ~$7K/day | Duet tech large | claimed |
 | G-1728 | MNDO | MIND CTI LTD | it_services | 24 | 18 | no | 87K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1729 | YQ | 17 Education & Technology Group Inc. | business_services | 24 | 51 | no | 20K |  |  | losing money; thin trading ~$20K/day | Duet tech large | claimed |
 | G-1730 | RAND | RAND CAPITAL CORP | asset_managers_brokers | 24 | 5 | yes | 28K |  | fail | cash ~0 months of losses; insiders 5%; thin trading ~$28K/day | Duet | done: Too hard, results swing with loan values (Duet HC large lane) |
 | G-1731 | STKE | SOL Strategies Inc. | banks | 24 |  | no | 164K | yes |  |  | Duet tech large | done: Too hard |
-| G-1732 | RYOJ | rYojbaba Co., Ltd. | business_services | 24 | 9 | yes | 22K |  | pass | buybacks -2%/yr; insiders 50%; data gaps: no balance sheet (empty twice); thin trading ~$22K/day | Duet tech large | claimed (HC small lane) |
+| G-1732 | RYOJ | rYojbaba Co., Ltd. | business_services | 24 | 9 | yes | 22K |  | pass | buybacks -2%/yr; insiders 50%; data gaps: no balance sheet (empty twice); thin trading ~$22K/day | Duet tech large | claimed |
 | G-1733 | LASE | LASE Corp. | tech_hardware | 24 | 6 | no | 396K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-1734 | HYFT | MindWalk Holdings Corp. | pharma_biotech | 24 | 11 | no | 207K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1735 | RMTI | ROCKWELL MEDICAL, INC. | pharma_biotech | 24 | 73 | no | 85K |  |  | losing money | Duet | done (HC small lane, Too hard) |
