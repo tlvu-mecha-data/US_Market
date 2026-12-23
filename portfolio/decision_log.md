@@ -21,3 +21,6 @@
 
 ## 2026-12-23 — WSBC, FHB — filing checks, buy prices unchanged (Duet)
 - WSBC: 2026 quarterly EPS steady ($0.88-0.91). FHB: Q3 2026 pre-tax profit fell to $50m on a $20m provision and a $30m jump in expenses, offset by a tax benefit; cause of the cost jump not traced.
+
+## 2026-12-23 — OFG, SRCE, NBTB, TOWN — filing checks, buy prices unchanged (Duet)
+- 2026 quarterly EPS: OFG $1.26-1.39 steady; SRCE rising to $2.03 (Q3); NBTB rising to $1.11 (Q3); TOWN ~$0.88 underlying with a one-off gain in Q2 already noted. No change to buy prices.
