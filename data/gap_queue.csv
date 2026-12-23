@@ -792,7 +792,7 @@ G-0790,MEI,METHODE ELECTRONICS INC,tech_hardware,Electronic components,NYSE,264,
 G-0791,RNGR,"Ranger Energy Services, Inc.",energy,Oilfield services,NYSE,264,under $300M,649,yes,2812397,,pass,insiders 7%,False,Duet,done: Watch buy 4.11
 G-0792,AUTL,Autolus Therapeutics plc,pharma_biotech,Pharma and biotech,Nasdaq,264,under $300M,16,no,3056659,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-0793,CION,CION Investment Corp,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,264,under $300M,201,no,2922101,,,losing money,False,Duet,open
-G-0794,ROMA,Roma Green Finance Ltd,business_services,Management consulting and services,Nasdaq,263,under $300M,1,no,98471,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-0794,ROMA,Roma Green Finance Ltd,business_services,Management consulting and services,Nasdaq,263,under $300M,1,no,98471,,,losing money,True,Duet,"done: Too hard (tiny revenue, heavy dilution, thin trading)"
 G-0795,WRN,Western Copper & Gold Corp,materials,Metals mining,NYSE,262,under $300M,,no,1603875,yes,,,True,Duet tech large,done: Too hard
 G-0796,AUNA,AUNA S.A.,healthcare_services,Physician and outpatient services,NYSE,262,under $300M,"1,421",no,662149,,,losing money,True,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-0797,CAMP,Camp4 Therapeutics Corp,pharma_biotech,Pharma and biotech,Nasdaq,262,under $300M,5,no,2536932,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
