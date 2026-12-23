@@ -50,7 +50,7 @@ See valuation.md. EV ~$0.33B (diluted market value ~$1.05B − ~$722M excess cas
 
 **Watch (at buy price).** Very cash-rich and still highly profitable, priced at our buy level; the risk is that profit keeps slipping. Main risk: falling profit as growth stalls, and dependence on a few apps in one region.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Yalla Group (YALA) research"): https://claude.ai/artifact/XA94ZFW5SUy9of7jCjrLgU
 
 ## Annual-report check (2026-12-22)
 
