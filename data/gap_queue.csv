@@ -2027,7 +2027,7 @@ G-2025,HIND,"Vyome Holdings, Inc",pharma_biotech,Pharma and biotech,Nasdaq,9,und
 G-2026,CCTG,CCSC Technology International Holdings Ltd,tech_hardware,Appliances and consumer electronics,Nasdaq,9,under $300M,18,no,13478580,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-2027,SNWV,"SANUWAVE Health, Inc.",medical_devices,Medical devices and supplies,Nasdaq,9,under $300M,41,yes,85771,,fail,dilution 84%/yr; insiders 8%,False,Duet,"done (HC small lane, Too hard)"
 G-2028,WNW,Meiwu Technology Co Ltd,food_household,Household and personal products,Nasdaq,8,under $300M,6,no,767339,,,losing money,True,Duet,"done (HC small lane, Too hard)"
-G-2029,LIQT,LIQTECH INTERNATIONAL INC,industrial_machinery,HVAC and other machinery,Nasdaq,8,under $300M,16,no,63493,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2029,LIQT,LIQTECH INTERNATIONAL INC,industrial_machinery,HVAC and other machinery,Nasdaq,8,under $300M,16,no,63493,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2030,ENSC,"Ensysce Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,8,under $300M,6,no,69811,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2031,DDC,DDC Enterprise Ltd,food_household,Packaged food,NYSE,8,under $300M,50,yes,3612559,,fail,dilution 126%/yr; cash ~5 months of losses; insiders 49%; data gaps: CNY,True,Duet,"done (HC small lane, Too hard)"
 G-2032,MARPS,MARINE PETROLEUM TRUST,energy,Oil and gas royalty trusts,Nasdaq,8,under $300M,1,yes,14219,,pass,insiders 24%; thin trading ~$14K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
