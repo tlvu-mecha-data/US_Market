@@ -1136,7 +1136,7 @@ G-1134,LDI,"loanDepot, Inc.",banks,Specialty and consumer finance,NYSE,120,under
 G-1135,VANI,"Vivani Medical, Inc.",medical_devices,Medical devices and supplies,Nasdaq,119,under $300M,3,no,407919,,,losing money,False,Duet,open
 G-1136,EDRY,EuroDry Ltd.,transportation,Water transport,Nasdaq,118,under $300M,67,yes,2737067,,pass,insiders 11%,True,Duet,open
 G-1137,HCHL,Happy City Holdings Ltd,restaurants_leisure,Restaurants,Nasdaq,118,under $300M,11,no,4450679,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-1138,SWMR,"Swarmer, Inc",software,Software,Nasdaq,118,under $300M,0,no,3570565,yes,,,False,Duet,claimed (mid/small tech lane)
+G-1138,SWMR,"Swarmer, Inc",software,Software,Nasdaq,118,under $300M,0,no,3570565,yes,,,False,Duet,"done: Too hard (loss-making with no revenue, price collapse)"
 G-1139,HUMA,"Humacyte, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,118,under $300M,2,no,1336686,,,losing money,False,Duet,open
 G-1140,NVA,Nova Minerals Corp,materials,Metals mining,NYSE,117,under $300M,0,no,2110190,yes,,,False,Duet,open
 G-1141,CNDT,CONDUENT Inc,business_services,"Business services (payments, security, other)",Nasdaq,116,under $300M,"2,558",no,1700343,,,losing money,False,Duet,open
