@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SUN"
+name: "Sunoco LP"
+industry: "energy"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-22): Energy Transfer controls the general partner and takes incentive distributions; units roughly doubled after the 2025 Parkland deal (two listed classes); debt $13.2B plus $1.5B preferred; K-1 tax form. This write-up adds a reference buy price"
+risk: high                 # fuel distribution, terminals and a refinery (from Parkland); partnership with incentive distributions to the controlling owner; MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and Q3 2026 balance sheet; Sunoco Q3 2026 results release (8-K Ex. 99.1, Nov 2026, sec.gov); Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Q3 2026: net income $499M, adjusted EBITDA $1,049M ($1,060M before one-off deal costs), distributable cash flow as adjusted $588M; capex $237M ($121M growth, $116M maintenance). 2026 adjusted EBITDA expected above $3.5-3.7B. Distribution $1.0148 a quarter (+10% a year). Debt ~$13.2B, ~3.5x leverage. Units: 136.9M SUN common + 51.5M Class D held by SunocoCorp (SUNC); Webull counts ~204.8M. Incentive distributions to the general partner (Energy Transfer) not netted in the company cash flow figure."
+
+market:
+  price: 66.97
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 205
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 7
+  long_term_debt: 13156
+  lease_liabilities: 1477     # preferred units (rank ahead of common)
+  cash: 760
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: , net_income: 212, dividends: 354, buybacks_net: 0, equity_end: , d_and_a: 189, capex: 124, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: , net_income: 524, dividends: 357, buybacks_net: 0, equity_end: , d_and_a: 177, capex: 174, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 475, dividends: 359, buybacks_net: 0, equity_end: , d_and_a: 193, capex: 186, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 394, dividends: 371, buybacks_net: 0, equity_end: , d_and_a: 187, capex: 215, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 874, dividends: 566, buybacks_net: 784, equity_end: , d_and_a: 368, capex: 344, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 527, dividends: 657, buybacks_net: 0, equity_end: , d_and_a: 688, capex: 577, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 2600  # [Inference] unlevered: distributable cash flow ~$2.35B a year (Q3 $588M x 4, after interest and upkeep capex), less ~$0.6B of incentive distributions to the general partner, plus ~$0.85B interest (little cash tax)
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.10
+  growth_1_5: 0.03
+  growth_6_10: 0.01
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
