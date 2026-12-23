@@ -1996,7 +1996,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1984 | ENGS | Energys Group Ltd | building_construction | 10 | 19 | yes | 126K |  | fail | dilution 20%/yr; insiders 0%; data gaps: no balance sheet (empty after retry); currency GBP | Duet | open |
 | G-1985 | TKLF | Tokyo Lifestyle Co., Ltd. | retail | 10 | 492 | yes | 5,974K |  | fail | dilution 127%/yr; insiders 71%; data gaps: no balance sheet | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1986 | ATYR | aTYR PHARMA INC | pharma_biotech | 10 | 0 | no | 229K | yes |  |  | Duet tech large | done: Too hard |
-| G-1987 | PLUT | Plutus Financial Group Ltd | asset_managers_brokers | 10 | 1 | no | 10K |  |  | losing money; thin trading ~$10K/day | Duet | claimed (HC large lane) |
+| G-1987 | PLUT | Plutus Financial Group Ltd | asset_managers_brokers | 10 | 1 | no | 10K |  |  | losing money; thin trading ~$10K/day | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1988 | BSEM | BioStem Technologies, Inc. | pharma_biotech | 10 | 33 | no | 110K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1989 | QH | QUHUO Ltd | business_services | 10 | 7,083 | no | 27K |  |  | losing money; thin trading ~$27K/day | Duet | open |
 | G-1990 | YOUL | Youlife Group Inc. | business_services | 10 | 303 | yes | 301K |  | pass | insiders 8%; data gaps: currency CNY; income stmt has duplicate FY2024 (CNY and USD  | Duet | open |
