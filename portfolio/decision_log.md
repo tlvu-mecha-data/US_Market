@@ -2793,3 +2793,6 @@ Investment bank and holding company with negative book value and heavy debt afte
 
 ## 2026-12-23 — PFX (PhenixFIN): Too hard (Duet, gap queue financial micro-caps)
 Business-development company (former Medley Capital); results swing with the value of its loans and stakes. Price $48.00 vs book $86.04; trading ~$91K a day. Reference only. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — FDSB (Fifth District Bancorp): Too hard (Duet, gap queue financial micro-caps)
+New Orleans savings bank that sold stock in 2024; ROE about 1.5-3%; price $16.80 vs book $24.38. Returns too thin to value. Source: Webull snapshot and statements, Dec 23.
