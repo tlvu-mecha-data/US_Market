@@ -3443,3 +3443,6 @@ Crypto-treasury company; profit is crypto price gains; share count up about 84% 
 
 ## 2026-12-23 — SAR (Saratoga Investment): Too hard (Duet, gap queue financial micro-caps)
 Business-development lender with a loss in the last 12 months; price $9.52 vs book $22.15; 32% yield points to a cut. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — FUFU (BitFuFu): Too hard (Duet, gap queue financial micro-caps)
+Bitcoin cloud-mining firm losing money; only 17M of 167M shares trade; trading ~$69K a day. Source: Webull snapshot and statements, Dec 23.

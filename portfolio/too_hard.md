@@ -3237,3 +3237,4 @@ by the screening code; move one here when a person has looked at it.
 | GEMI | banks | 2026-12-23 | unpredictable cash flow | Gemini Space Station: Crypto exchange (2025 IPO) losing money; price $1.25, down from $12.04. (Webull, Duet) | n/a |
 | CYPH | banks | 2026-12-23 | profit from investments | Cypherpunk Technologies: Crypto-treasury company; profit is crypto price gains; share count up about 84% a year. (Webull, Duet) | n/a |
 | SAR | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Saratoga Investment: Business-development lender with a loss in the last 12 months; price $9.52 vs book $22.15; 32% yield points to a cut. (Webull, Duet) | n/a |
+| FUFU | banks | 2026-12-23 | unpredictable cash flow | BitFuFu: Bitcoin cloud-mining firm losing money; only 17M of 167M shares trade; trading ~$69K a day. (Webull, Duet) | n/a |
