@@ -2734,3 +2734,4 @@ by the screening code; move one here when a person has looked at it.
 | OFS | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | OFS Capital: Business-development lender with loan losses (last 12 months about -$2.12 a share); price $3.14 vs book $7.38; 22% dividend yield points to a cut. (Webull, Duet) | n/a |
 | CAN | banks | 2026-12-23 | reverse splits | Canaan Inc.: Bitcoin-mining machine maker (China) losing money; per-share data broken after a reverse split; price down from $23.75 to $1.45 in a year. (Webull, Duet) | n/a |
 | AVAT | banks | 2026-12-23 | reverse splits | Avalanche Treasury: Crypto-treasury company; share count up over 1,600% a year; only 3 years of data; profit is crypto price gains. (Webull, Duet) | n/a |
+| SUIG | banks | 2026-12-23 | unpredictable cash flow | SUI Group Holdings: Crypto-treasury company losing money on about $2M of revenue; price $0.56, below the $1 listing minimum. (Webull, Duet) | n/a |

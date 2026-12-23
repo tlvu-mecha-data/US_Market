@@ -2096,3 +2096,6 @@ Bitcoin-mining machine maker (China) losing money; per-share data broken after a
 
 ## 2026-12-23 — AVAT (Avalanche Treasury): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company; share count up over 1,600% a year; only 3 years of data; profit is crypto price gains. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — SUIG (SUI Group Holdings): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company losing money on about $2M of revenue; price $0.56, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
