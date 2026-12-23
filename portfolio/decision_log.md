@@ -3088,3 +3088,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — ZDAI — Too hard (Duet tech large, gap queue micro-cap)
 - ZDAI: Too hard (unpredictable cash flow). revenue about $9M on the gap list; gap list screen: losing money; thin trading ~$23K/day; losses (EPS TTM -4.129); Webull market value about $12M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — CETY — Too hard (Duet tech large, gap queue micro-cap)
+- CETY: Too hard (unpredictable cash flow). revenue about $2M on the gap list; gap list screen: losing money; thin trading ~$37K/day; losses (EPS TTM -0.7491); Webull market value about $11M.
+- Revisit: after two years of operating profit with a stable share count.
