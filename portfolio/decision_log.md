@@ -3488,3 +3488,7 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 ## 2026-12-23 — SPCE — Too hard (Duet, gap queue micro-cap)
 - SPCE: Too hard. Going-concern warning, share count nearly doubled.
 - Revisit: after commercial flights produce revenue and the going-concern doubt is lifted.
+
+## 2026-12-23 — PAMT — Too hard (Duet, gap queue micro-cap)
+- PAMT: Too hard. Losing money for two years.
+- Revisit: after a year of operating profit.
