@@ -2778,3 +2778,6 @@ Crypto-treasury company losing money on about $5M of revenue; price $1.26, down 
 
 ## 2026-12-23 — TONX (TON Strategy): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company losing money (last 12 months about -$4.45 a share). Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BKKT (Bakkt): Too hard (Duet, gap queue financial micro-caps)
+Crypto trading platform losing money on thin margins (last 12 months about -$2.04 a share); price $2.12, down from $22.11. Source: Webull snapshot and statements, Dec 23.

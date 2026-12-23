@@ -2947,3 +2947,4 @@ by the screening code; move one here when a person has looked at it.
 | BMHL | banks | 2026-12-23 | hard to verify | Bluemount Holdings: Hong Kong financial firm; Webull has no balance sheet; only ~1.1M of 25.5M shares trade; trading ~$6K a day; P/E about 82. (Webull, Duet) | n/a |
 | CNTN | banks | 2026-12-23 | unpredictable cash flow | Canton Strategic Holdings: Crypto-treasury company losing money on about $5M of revenue; price $1.26, down from $5.83. (Webull, Duet) | n/a |
 | TONX | banks | 2026-12-23 | unpredictable cash flow | TON Strategy: Crypto-treasury company losing money (last 12 months about -$4.45 a share). (Webull, Duet) | n/a |
+| BKKT | banks | 2026-12-23 | unpredictable cash flow | Bakkt: Crypto trading platform losing money on thin margins (last 12 months about -$2.04 a share); price $2.12, down from $22.11. (Webull, Duet) | n/a |
