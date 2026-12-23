@@ -2467,7 +2467,7 @@ G-2465,YMAT,"J-Star Holding Co., Ltd.",industrial_machinery,Other manufacturing,
 G-2466,NEXR,Nexera Technologies Ltd,retail,Drug and specialty stores,Nasdaq,1,under $300M,169,yes,20744,,fail (dilution not checked),cash ~5 months of losses; insiders 0%; data gaps: share counts look odd in source; thin trading ~$21K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-2467,PMAX,Powell Max Ltd,business_services,"Business services (payments, security, other)",Nasdaq,1,under $300M,76,no,460282,,,losing money,True,Duet tech large,done: Too hard
 G-2468,ENLV,Enlivex Ltd.,banks,Specialty and consumer finance,Nasdaq,1,under $300M,,yes,61894,,fail,dilution 38%/yr; insiders 3%,True,Duet,"done: Too hard, reverse splits (Duet HC large lane)"
-G-2469,EDBL,Edible Garden AG Inc,materials,Agriculture,Nasdaq,1,under $300M,16,no,189424,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2469,EDBL,Edible Garden AG Inc,materials,Agriculture,Nasdaq,1,under $300M,16,no,189424,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2470,OGEN,ORAGENICS INC,pharma_biotech,Pharma and biotech,NYSE,1,under $300M,0,no,65009,yes,,,False,Duet tech large,done: Too hard
 G-2471,WHLR,"Wheeler Real Estate Investment Trust, Inc.",real_estate,REITs and investment vehicles,Nasdaq,1,under $300M,"19,124",no,2690409,,,losing money,False,Duet,"done: Too hard, reverse splits (Duet HC large lane)"
 G-2472,AXG,"Solowin Holdings, Ltd.",asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,1,under $300M,1,no,394618,yes,,,True,Duet tech large,done: Too hard
