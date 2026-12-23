@@ -2093,3 +2093,6 @@ Business-development lender with loan losses (last 12 months about -$2.12 a shar
 
 ## 2026-12-23 — CAN (Canaan Inc.): Too hard (Duet, gap queue financial micro-caps)
 Bitcoin-mining machine maker (China) losing money; per-share data broken after a reverse split; price down from $23.75 to $1.45 in a year. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — AVAT (Avalanche Treasury): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company; share count up over 1,600% a year; only 3 years of data; profit is crypto price gains. Source: Webull snapshot and statements, Dec 23.
