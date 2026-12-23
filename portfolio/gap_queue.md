@@ -633,7 +633,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0621 | MASS | 908 Devices Inc. | industrial_machinery | 437 | 66 | no | 3,463K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0622 | MFI | mF International Ltd | it_services | 436 | 4 | no | 14K |  |  | thin trading ~$14K/day | Duet tech large | done: Too hard |
 | G-0623 | ASPE | Aspen Neuroscience, Inc. | pharma_biotech | 435 |  | no | 4,618K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0624 | BTGO | BITGO HOLDINGS, INC. | banks | 433 | 17,180 | no | 6,754K |  |  |  | Duet | claimed (HC small lane) |
+| G-0624 | BTGO | BITGO HOLDINGS, INC. | banks | 433 | 17,180 | no | 6,754K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0625 | DNA | Ginkgo Bioworks Holdings, Inc. | pharma_biotech | 433 | 101 | no | 11,362K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0626 | CZNC | CITIZENS & NORTHERN CORP | banks | 431 | 152 | yes | 1,806K |  |  |  | Duet | done (HC small lane, Watch $11.88) |
 | G-0627 | GOTU | Gaotu Techedu Inc. | business_services | 430 | 1,031 | no | 907K |  |  |  | Duet | done (HC small lane, Too hard) |
