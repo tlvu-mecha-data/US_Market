@@ -896,7 +896,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0884 | OSG | OCTAVE SPECIALTY GROUP INC | insurance | 219 | 325 | no | 1,754K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0885 | ALTO | Alto Ingredients, Inc. | materials | 218 | 960 | yes | 2,646K |  | pass | insiders 7% | Duet | done: Too hard |
 | G-0886 | VOGX | Vogenx, Inc. | pharma_biotech | 217 |  | no | 2,321K | yes |  |  | Duet tech large | done: Too hard |
-| G-0887 | EFSI | EAGLE FINANCIAL SERVICES INC | banks | 217 | 91 | yes | 1,121K |  | fail | dilution 14%/yr; insiders 19% | Duet | claimed (HC large lane) |
+| G-0887 | EFSI | EAGLE FINANCIAL SERVICES INC | banks | 217 | 91 | yes | 1,121K |  | fail | dilution 14%/yr; insiders 19% | Duet | done: Too hard, pending merger (Duet HC large lane) |
 | G-0888 | OFLX | Omega Flex, Inc. | industrial_machinery | 217 | 98 | yes | 954K |  | pass | insiders 41% | Duet | done: Watch buy 11.27 |
 | G-0889 | CLPT | ClearPoint Neuro, Inc. | medical_devices | 217 | 45 | no | 3,962K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-0890 | RPGL | Republic Power Group Ltd | software | 217 | 9,831 | no | 1,339K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |

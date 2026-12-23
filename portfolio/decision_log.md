@@ -3392,3 +3392,6 @@ Holding company buying small service businesses; losing money; book value about 
 
 ## 2026-12-23 — OSG (Octave Specialty Group): Too hard (Duet, gap queue financial micro-caps)
 Specialty insurer losing money (last 12 months about -$1.56 a share); price $4.75 vs book $15.19. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — EFSI (Eagle Financial Services): Too hard (Duet, gap queue financial micro-caps)
+Berryville, Virginia bank (Bank of Clarke) with a proposed merger with John Marshall Bancorp; value depends on the deal terms. Price $40.00 vs book $36.08. Source: Webull snapshot and statements, Dec 23.
