@@ -2483,7 +2483,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2471 | WHLR | Wheeler Real Estate Investment Trust, In | real_estate | 1 | 19,124 | no | 2,690K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-2472 | AXG | Solowin Holdings, Ltd. | asset_managers_brokers | 1 | 1 | no | 395K | yes |  |  | Duet tech large | done: Too hard |
 | G-2473 | CRIS | CURIS INC | pharma_biotech | 1 | 3 | no | 388K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-2474 | SRTM | Stratum Holdings Corp. | real_estate | 0 | 8,172 | no | 2,963K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-2474 | SRTM | Stratum Holdings Corp. | real_estate | 0 | 8,172 | no | 2,963K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-2475 | FRGT | Freight Technologies, Inc. | transportation | 0 | 230 | no | 171K |  |  | losing money | Duet | open |
 | G-2476 | RUBI | Rubico Inc. | transportation | 0 | 13,034 | no | 733K |  |  | losing money | Duet | open |
 | G-2477 | VIVK | Vivakor, Inc. | business_services | 0 | 6,510 | no | 824K |  |  | losing money | Duet | open |

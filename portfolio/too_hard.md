@@ -2624,3 +2624,4 @@ by the screening code; move one here when a person has looked at it.
 | PWCM | banks | 2026-12-23 | reverse splits | PowerCompute: Losing money; 52-week high $91.76 vs $1.93 now; ~$0.8M market value. (Webull, Duet) | n/a |
 | ENLV | banks | 2026-12-23 | reverse splits | Enlivex Therapeutics: Clinical biotech with no revenue (filed under banks); 52-week high $316.80 vs $0.32 now; share data unusable. (Webull, Duet) | n/a |
 | WHLR | real_estate | 2026-12-23 | reverse splits | Wheeler REIT: Shopping-center REIT with repeated reverse splits (52-week high $372,502 vs $0.28 now); heavy preferred stock and debt. (Webull, Duet) | n/a |
+| SRTM | real_estate | 2026-12-23 | reverse splits | Stratum Holdings: Price $0.05, 52-week high $6,750; huge reverse splits; per-share data unusable. (Webull, Duet) | n/a |

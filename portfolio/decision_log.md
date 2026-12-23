@@ -1750,3 +1750,6 @@ Clinical biotech with no revenue (filed under banks); 52-week high $316.80 vs $0
 
 ## 2026-12-23 — WHLR (Wheeler REIT): Too hard (Duet, gap queue financial micro-caps)
 Shopping-center REIT with repeated reverse splits (52-week high $372,502 vs $0.28 now); heavy preferred stock and debt. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — SRTM (Stratum Holdings): Too hard (Duet, gap queue financial micro-caps)
+Price $0.05, 52-week high $6,750; huge reverse splits; per-share data unusable. Source: Webull snapshot and statements, Dec 23.
