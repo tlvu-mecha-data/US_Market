@@ -3806,3 +3806,7 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 
 ## 2026-12-23 — LFS — Watch, buy $1.18 (Duet tech large, gap queue micro-cap)
 - Japanese children's sports schools; profit fell in 2026 quarters; thin trading (~$29K a day). Price $1.25, about 6% above the buy price.
+
+## 2026-12-23 — SDA — Too hard (Duet tech large, gap queue)
+- SDA: Too hard (unpredictable cash flow). SunCar Technology (China.
+- Revisit: after two years of steady profit to the parent and lower debt.
