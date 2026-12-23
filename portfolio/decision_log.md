@@ -1074,3 +1074,4 @@ Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net re
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) PAGP: Watch, buy $5.01 vs $26.10 (valued as one PAA unit; PAA buy $5.01)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) SEZL: Watch, buy $70.50 vs $148.84 (equity view, ~31x)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) NIQ: Too hard (losses, PE-era debt)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) PAY: Watch, buy $16.32 vs $35.31 (~53x owner earnings)

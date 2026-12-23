@@ -1,0 +1,79 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: TTM operating income ~$100M (after stock pay) x 0.79 tax; D&A roughly covers capex and capitalized software [Inference].
+ticker: PAY
+name: Paymentus Holdings, Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-23'
+source: Webull annual statements FY2022-FY2025, balance sheet 30 Sep 2026, Dec 23 snapshot. Filings not read.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Online bill payment for utilities, insurers and governments. Revenue $497M (2022) -> $1,197M (2025);
+  operating income -$3M -> $76M; TTM EPS $0.73. Cash $408M, no debt. Gross margin ~25% (card fees pass through). Founder-led; ~48x earnings.
+market:
+  price: 35.31
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 129.1
+balance_sheet:
+  period: Q3 2026 (30 Sep 2026)
+  short_term_debt: 1.5
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 408
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2023
+  revenue: 614
+  net_income: 22
+  dividends: 0
+  buybacks_net: 0
+  equity_end: null
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: 872
+  net_income: 44
+  dividends: 0
+  buybacks_net: 0
+  equity_end: null
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 1197
+  net_income: 67
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 643
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 80
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.2
+  growth_6_10: 0.12
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.0
+  holding_years: 5
+  exit_ev_oe: 22
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

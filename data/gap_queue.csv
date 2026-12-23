@@ -93,7 +93,7 @@ G-0091,DFTX,"Definium Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasd
 G-0092,VRDN,"Viridian Therapeutics, Inc.\DE",pharma_biotech,Pharma and biotech,Nasdaq,"4,591",over $1B,26,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0093,COGT,"Cogent Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,533",over $1B,8,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0094,TNGX,"Tango Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,480",over $1B,59,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0095,PAY,"Paymentus Holdings, Inc.",business_services,"Business services (payments, security, other)",NYSE,"4,452",over $1B,"1,422",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0095,PAY,"Paymentus Holdings, Inc.",business_services,"Business services (payments, security, other)",NYSE,"4,452",over $1B,"1,422",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0096,MRX,Marex Group Ltd,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,"4,404",over $1B,"4,757",yes,,,,,True,Duet (mid/small financials lane),done
 G-0097,ARX,Accelerant Holdings,insurance,Insurance brokers,NYSE,"4,357",over $1B,"1,129",yes,,,,,False,Duet (mid/small financials lane),done
 G-0098,IONS,IONIS PHARMACEUTICALS INC,pharma_biotech,Pharma and biotech,Nasdaq,"4,324",over $1B,961,no,,,,,False,Duet,"done (HC small lane, Too hard)"

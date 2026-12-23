@@ -104,7 +104,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0092 | VRDN | Viridian Therapeutics, Inc.\DE | pharma_biotech | 4,591 | 26 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0093 | COGT | Cogent Biosciences, Inc. | pharma_biotech | 4,533 | 8 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0094 | TNGX | Tango Therapeutics, Inc. | pharma_biotech | 4,480 | 59 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0095 | PAY | Paymentus Holdings, Inc. | business_services | 4,452 | 1,422 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0095 | PAY | Paymentus Holdings, Inc. | business_services | 4,452 | 1,422 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0096 | ~~MRX~~ | Marex Group Ltd | asset_managers_brokers | 4,404 | 4,757 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0097 | ~~ARX~~ | Accelerant Holdings | insurance | 4,357 | 1,129 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0098 | IONS | IONIS PHARMACEUTICALS INC | pharma_biotech | 4,324 | 961 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
