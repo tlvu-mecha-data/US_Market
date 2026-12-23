@@ -1345,7 +1345,7 @@ G-1343,HOST,Host Digital Inc.,retail,Grocery,NYSE,69,under $300M,55,no,223229,,,
 G-1344,MHH,"Mastech Digital, Inc.",business_services,Management consulting and services,NYSE,68,under $300M,170,yes,86810,,pass,insiders 71%,False,Duet,claimed (HC small lane)
 G-1345,NFE,New Fortress Energy Inc.,utilities,Electric and gas utilities,Nasdaq,68,under $300M,"1,281",no,1304430,,,losing money,False,Duet,open
 G-1346,CLST,"Catalyst Bancorp, Inc.",banks,Banks,Nasdaq,68,under $300M,14,yes,80151,,pass,buybacks -9%/yr; insiders 8%,False,Duet,claimed
-G-1347,WRAP,"WRAP TECHNOLOGIES, INC.",industrial_machinery,Fabricated metal products,Nasdaq,68,under $300M,6,no,436691,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1347,WRAP,"WRAP TECHNOLOGIES, INC.",industrial_machinery,Fabricated metal products,Nasdaq,68,under $300M,6,no,436691,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1348,CLNN,Clene Inc.,pharma_biotech,Pharma and biotech,Nasdaq,68,under $300M,0,no,325439,yes,,,False,Duet tech large,done: Too hard
 G-1349,BDTX,"Black Diamond Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,67,under $300M,28,no,1308543,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1350,VYGR,"Voyager Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,67,under $300M,25,no,1645479,,,losing money,False,Duet,"done (HC small lane, Too hard)"
