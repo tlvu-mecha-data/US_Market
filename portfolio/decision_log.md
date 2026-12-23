@@ -1726,3 +1726,6 @@ REIT losing money; price $0.68 vs book $14.48 a share; ~$2M market value; tradin
 
 ## 2026-12-23 — AIRE (reAlpha Tech): Too hard (Duet, gap queue financial micro-caps)
 Losing money; price $0.21, down from $15.02 in a year; below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ZNB (Zeta Network Group): Too hard (Duet, gap queue financial micro-caps)
+Losing money; 52-week high $7,744 vs $1.15 now points to huge reverse splits; ~$1.4M market value. Source: Webull snapshot and statements, Dec 23.
