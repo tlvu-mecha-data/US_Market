@@ -11933,3 +11933,10 @@ Meritage Homes. Interest earned on $677M cash was in the net-margin owner earnin
 - Why: Venture-lending BDC at 1.25x NAV
 - Method: P/B tied to sustainable ROE (financial)
 - Review on: next annual results (early 2027).
+
+## 2026-12-22 — GBDC (Golub Capital BDC, Inc.) — Watch at $7.55 (Duet)
+
+- Decision: Watch. Buy price $7.55. Price $11.65; ~~10%/yr expected.
+- Why: First-lien BDC at 0.83x NAV with falling earnings
+- Method: P/B tied to sustainable ROE (financial)
+- Review on: next annual results (early 2027).
