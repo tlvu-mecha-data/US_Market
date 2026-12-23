@@ -1,42 +1,41 @@
-# FXNC — First National Corporation (Virginia)
-
-Claude Doc: TODO (make after the Doc limit resets)
+# FXNC — First National Corporation (parent of First Bank, Strasburg, Virginia)
 
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $25.63 (10% discount rate) |
-| Buy price (USD/share) | **$15.38** (price $25.78 on 2026-12-23) |
-| Market cap | about $234M (micro-cap) |
+| Intrinsic value (USD/share) | $26.79 (10% discount rate) |
+| Buy price (USD/share) | **$14.78** (price $25.84 on 2026-12-23) |
+| Market cap | $234M (micro-cap) |
 | Risk / margin of safety | high, 40% |
-| Expected return at today's price | about 8.8% a year |
+| Expected return at today's price | 6.6% a year |
 
 > Labels: **[Fact]** company filings or releases · **[Inference]** ours · **[Reference]** third party, not verified.
-> Micro-cap deep dive (Duet, gap queue financial micro-caps). Numbers: Webull copies of the filings and the Dec 23, 2026 snapshot; latest quarter from the company's own release. SEC site blocked from this workspace, so 10-K/10-Q/proxy text was not read.
+> Micro-cap deep dive (Duet micro-cap financials lane, from the gap queue). Numbers: Webull copies of the filings and the Dec 23, 2026 snapshot; latest quarter from the company's own release. SEC site blocked from this workspace, so 10-K/10-Q/proxy text was not read.
 
-## 1. The answer
-**Watch. Buy price $15.38 vs $25.78.** Strasburg, Virginia bank holding company (First Bank, about $2.1B of assets) that bought Touchstone Bank in 2024 (the cause of the share-count jump). Profit every year, record results in 2026, few bad loans (0.26% of assets). At about 1.2x book and 10x earnings it is fairly priced. About 8.8% a year at today's price.
+## 1. Business
+Holding company for First Bank, a community bank in the Shenandoah Valley and central Virginia (about $2.1B assets, $1.83B deposits, $1.49B loans), with wealth management services. Grew by acquisition in 2024 and exited North Carolina branches in 2026.
 
 ## 2. Record and returns
-[Fact, Webull] Per share (EPS / book / ROE): 2020 $1.82 / $17.47 / 10.9%; 2021 $1.86 / $18.79 / 10.3%; 2022 $2.68 / $17.30 / 14.9%; 2023 $1.53 / $18.56 / 8.6%; 2024 $1.00 / $18.56 / 4.9% (merger costs); 2025 $1.96 / $20.63 / 10.0%.
-[Fact, company release] Q3 2026: record net income $6.9M ($0.76 a share), nine months $1.93 a share; ROE 14.0%; tangible book $19.94; nonperforming assets 0.26% of assets; dividend $0.17 a quarter; merger accretion added 18bp to the 4.38% margin; two North Carolina branches sold in Oct 2026 (one-time gain in Q4).
+[Fact, Webull] Per share by year (ROE as Webull reports it / book / EPS / dividend): 2020: 0.1093 / 17.4710 / 1.8151 / None; 2021: 0.1026 / 18.7918 / 1.8634 / None; 2022: 0.1490 / 17.2963 / 2.6835 / None; 2023: 0.0857 / 18.5644 / 1.5327 / None; 2024: 0.0493 / 18.5568 / 0.9993 / None; 2025: 0.1004 / 20.6302 / 1.9636 / None.
+[Reference: latest quarter] quarter Q3 2026; summary Record net income $6.9M ($0.76/diluted share); 9M 2026 $17.53M ($1.93); Q3 ROA 1.32%, ROE 14.02%; NIM 4.38% (18 bps from purchase accretion); no provision; NPAs $5.4M = 0.26% of assets; tangible book $19.94; CET1 12.98%, leverage 10.0%. Closed 3 branches; sold North Carolina branches in Oct 2026 with a Q4 gain expected. (source: [Fact] First National Corp Q3 2026 press release (finviz.com copy))
 
 ## 3. Caution checks (micro-cap)
-- **Reverse splits, exchange notices, going concern, regulators:** none found (company release and news search, Dec 23, 2026).
-- **Dilution:** shares rose about 45% in 2024 from the Touchstone merger (one-time); flat since.
-- **Insiders:** about 16% (queue screen).
-- **Trading:** about $934K a day.
-- **Not checked:** auditor name, related-party loans and proxy (sec.gov blocked here).
+- **Reverse splits:** nothing found
+- **Exchange notices:** nothing found
+- **Auditor:** not checked (needs 10-K; SEC blocked)
+- **Going concern / regulators:** nothing found
+- **Related parties:** not checked
+- **Other flags:** None found. Q3 NIM boosted by purchase-accounting accretion (18 bps) that will fade. Source: Q3 2026 release
+- **Insiders:** No open-market insider trades found in Webull for the last 12 months (or none reported).
+- **Not checked:** 10-K (SEC blocked): auditor, CRE concentration, acquisition details; Q4 2026 branch sale gain size; no separate lawsuit/regulatory search.
 
-## 4. Valuation
-Financial model: book $21.59, sustainable ROE 11% [Inference], normal EPS $2.37, growth 4%, exit 1.1x book, discount rate 10%, margin of safety 40% (high-risk micro-cap). Intrinsic value $25.63; buy price $15.38 (the 20%-a-year price is $16.25). Details in valuation.md.
+## 4. Risks
+Share count up ~45% from the 2024 Touchstone merger (all-stock), which fails the 10%-a-year dilution screen; branch closures and sales in 2026.
 
-## 5. Risks
-Part of today's profit is merger accounting that fades; ROE fell to 5% in the merger year; Shenandoah Valley and North Carolina markets.
+## 5. Valuation
+Financial model: book $19.94 a share (tangible book per share Sep 30, 2026 (book $21.59)), sustainable ROE 12.0% [Inference: ROE 5-15% 2020-25; record Q3 2026 (ROE 14%).], normal EPS $2.39, growth 4%, exit P/B 1.03x, margin of safety 40% (high-risk micro-cap). Intrinsic value $26.79; buy price $14.78; price $25.84; 6.6% a year at today's price.
 
-## 6. What would change my mind
-ROE staying near 13-14% after merger accretion fades, or the price falling toward about 0.7x book.
-
-Sources: Webull (indicators, Dec 23 snapshot); [company Q3 2026 release](https://finviz.com/news/407233/first-national-corporation-reports-record-third-quarter-and-year-to-date-2026-financial-performance).
+## 6. Decision
+Watch with a buy price of $14.78. Dilution came from one merger that now earns well; price is above buy.

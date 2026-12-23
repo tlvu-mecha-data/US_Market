@@ -3957,3 +3957,291 @@ Two Duet runs wrote up these five micro-cap financials the same day with differe
 
 ## 2026-12-23 — WYFI (WhiteFiber, Inc.) — Too hard (Duet)
 - Price $9.26 (Webull, Dec 23). Not a financial or real estate company: an AI data-center and GPU cloud provider (filed under real estate as closest), losing money (TTM EPS -$3.18) with only three years of figures and $403m of debt; no expected return set. Write-up: industries/real_estate/WYFI/.
+
+## 2026-12-23 — QNBC (QNB Corp. (parent of QNB Bank, Quakertown, Pennsylvania)) — Watch at $26.93 (Duet)
+
+- Decision: Watch. Buy $26.93; price $38.99; 10.7%/yr at today's price.
+- Why: ROE 9-15% 2020-25; the 2026 loss is a one-off $29M loss from selling low-yield bonds (adjusted Q3 EPS $1.30). The loss is a one-time bond sale and the new shares were sold near book, so not harmful; watch the merger.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — FXNC (First National Corporation (parent of First Bank, Strasburg, Virginia)) — Watch at $14.78 (Duet)
+
+- Decision: Watch. Buy $14.78; price $25.84; 6.6%/yr at today's price.
+- Why: ROE 5-15% 2020-25; record Q3 2026 (ROE 14%). Dilution came from one merger that now earns well; price is above buy.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — RVSB (Riverview Bancorp, Inc.) — Watch at $1.65 (Duet)
+
+- Decision: Watch. Buy $1.65; price $6.125; -7.8%/yr at today's price.
+- Why: ROE 2-14% 2021-26, about 3% lately; the FY2026 loss was a one-off bond sale ($8.7M after tax). Low returns; buy only deep below tangible book.
+- Review on: next annual results (early 2027).
+
+## 2026-12-23 — PSBD (Palmer Square Capital BDC Inc.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $9.5700 on 2026-12-23 (Webull).
+- Why: BDC whose NAV fell from $16.50 (2024) to $13.34; GAAP loss in 2026 from loan mark-downs.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — CION (CION Investment Corporation) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $5.3600 on 2026-12-23 (Webull).
+- Why: BDC with rising non-accruals (4.85% at cost) and income below the distribution; distribution cut for Q1 2027.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — ALTI (AlTi Global, Inc. (Class A)) — Too hard (Duet)
+
+- Decision: Too hard (management). $1.7100 on 2026-12-23 (Webull).
+- Why: Wealth manager losing money since its 2023 SPAC merger; CEO fired, sale process stalled, negative tangible common equity.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — BCBP (BCB Bancorp, Inc. (parent of BCB Community Bank, Bayonne, New Jersey)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $8.2600 on 2026-12-23 (Webull).
+- Why: Bayonne NJ bank: $115M provision to clear ~$305M of problem loans, dividend suspended, ~70% dilution from a $98M offering.
+- Review when: Two clean quarters after the clean-up.
+
+## 2026-12-23 — FBLA (FB Bancorp, Inc. (parent of Fidelity Bank, New Orleans, Louisiana)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $15.1800 on 2026-12-23 (Webull).
+- Why: Converted savings bank that barely breaks even (efficiency ~92%); problem loans 2.19%.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — KWY (Kingsway Corporation (formerly Kingsway Financial Services, ex-ticker KFS)) — Too hard (Duet)
+
+- Decision: Too hard (hard to understand). $7.5549 on 2026-12-23 (Webull).
+- Why: Warranty businesses plus a small-business acquisition platform; GAAP losses, negative tangible equity, $380M accumulated deficit.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — OSG (Octave Specialty Group, Inc. (formerly Ambac Financial Group, ex-ticker AMBC; not Overseas Shipholding)) — Too hard (Duet)
+
+- Decision: Too hard (hard to understand). $4.7600 on 2026-12-23 (Webull).
+- Why: The renamed Ambac: insurance distribution agencies plus a specialty insurer; goodwill and intangibles ($970M) exceed equity ($684M).
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — EFSI (Eagle Financial Services, Inc. (parent of Bank of Clarke, Berryville, Virginia)) — Too hard (Duet)
+
+- Decision: Too hard (hard to understand). $40.1100 on 2026-12-23 (Webull).
+- Why: Being merged into John Marshall Bancorp (2.0 JMSB per share); price now tracks JMSB.
+- Review when: After the merger closes: study the combined bank.
+
+## 2026-12-23 — DGXX (Digi Power X Inc. (formerly Digihost Technology; not a financial company)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $2.1474 on 2026-12-23 (Webull).
+- Why: Bitcoin miner pivoting to AI data centers (not a financial company); negative gross profit three years running.
+- Review when: Not expected.
+
+## 2026-12-23 — OPHC (OptimumBank Holdings, Inc. (parent of OptimumBank, Fort Lauderdale, Florida)) — Too hard (Duet)
+
+- Decision: Too hard (dilution). $7.6400 on 2026-12-23 (Webull).
+- Why: Fast-growing Florida bank funding itself with repeated share sales (58%/yr dilution) and 10% holding-company notes.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — BETR (Better Home & Finance Holding Company) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $10.7800 on 2026-12-23 (Webull).
+- Why: Online mortgage lender burning cash; equity $24M, tangible equity below zero.
+- Review when: Not expected.
+
+## 2026-12-23 — HRZN (Horizon Technology Finance Corporation) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $3.1500 on 2026-12-23 (Webull).
+- Why: Venture-lending BDC whose NAV fell from $11.56 (2021) to $5.56.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — ORBS (Eightco Holdings Inc. (formerly Cryptyde; ticker formerly OCTO)) — Too hard (Duet)
+
+- Decision: Too hard (dilution). $0.5650 on 2026-12-23 (Webull).
+- Why: Worldcoin crypto-treasury company; shares up 86-109% in 2026 from share sales; its operating business lost a 99% customer.
+- Review when: Not expected.
+
+## 2026-12-23 — HKD (AMTD Digital Inc. (ADS)) — Too hard (Duet)
+
+- Decision: Too hard (related parties). $0.6424 on 2026-12-23 (Webull).
+- Why: AMTD Digital: $251M owed by its parent (~42% of equity), small Singapore auditor after Deloitte left, regulator search of the group in 2021.
+- Review when: Not expected.
+
+## 2026-12-23 — FWDI (Forward Industries, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $2.4800 on 2026-12-23 (Webull).
+- Why: Solana crypto-treasury company with a $548M FY2026 loss and negative working capital.
+- Review when: Not expected.
+
+## 2026-12-23 — LIEN (Chicago Atlantic BDC, Inc. (formerly Silver Spike Investment Corp.)) — Too hard (Duet)
+
+- Decision: Too hard (dilution). $8.4950 on 2026-12-23 (Webull).
+- Why: Cannabis-lending BDC; share count up ~54% a year; merger with a sister vehicle delayed into 2027.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — LX (LexinFintech Holdings Ltd. (ADS)) — Too hard (Duet)
+
+- Decision: Too hard (regulation / policy). $1.0650 on 2026-12-23 (Webull).
+- Why: Chinese consumer-credit platform that swung to a loss on guaranteed-loan losses after cutting new loans 76%.
+- Review when: Not expected.
+
+## 2026-12-23 — SCM (Stellus Capital Investment Corporation) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $6.1350 on 2026-12-23 (Webull).
+- Why: BDC with non-accruals at 9.6% of cost and a dividend cut; NAV down to $12.40.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — FOA (Finance of America Companies Inc.) — Too hard (Duet)
+
+- Decision: Too hard (leverage). $9.1300 on 2026-12-23 (Webull).
+- Why: Reverse-mortgage lender with equity 0.8% of assets; tangible book per share fell from $13.31 to $8.29 in one quarter.
+- Review when: Not expected.
+
+## 2026-12-23 — BAFN (BayFirst Financial Corp. (BayFirst National Bank)) — Too hard (Duet)
+
+- Decision: Too hard (accounting red flag). $5.1500 on 2026-12-23 (Webull).
+- Why: Florida bank that said its FY2024, FY2025 and Q1 2026 statements should no longer be relied on; recapitalized with ~7x more shares.
+- Review when: Two clean audits after the restatement.
+
+## 2026-12-23 — NEN (New England Realty Associates Limited Partnership (Depositary Receipts)) — Too hard (Duet)
+
+- Decision: Too hard (leverage). $48.5000 on 2026-12-23 (Webull).
+- Why: Boston apartment partnership with negative partners capital (-$85M), affiliate management fees and very thin trading.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — GEMI (Gemini Space Station, Inc. (Gemini crypto exchange)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $1.2400 on 2026-12-23 (Webull).
+- Why: Crypto exchange with costs far above shrinking revenue; IPO class action and senior departures.
+- Review when: Not expected.
+
+## 2026-12-23 — CYPH (Cypherpunk Technologies Inc. (formerly Leap Therapeutics)) — Too hard (Duet)
+
+- Decision: Too hard (dilution). $11.7100 on 2026-12-23 (Webull).
+- Why: Zcash crypto-treasury company (formerly a biotech); 1-for-10 reverse split Dec 11, 2026; shares up ~72% in nine months.
+- Review when: Not expected.
+
+## 2026-12-23 — SAR (Saratoga Investment Corp.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $9.5050 on 2026-12-23 (Webull).
+- Why: BDC losing money on loan write-downs; dividend above earnings; trades at ~43% of book for reasons not found.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — FUFU (BitFuFu Inc.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $0.8699 on 2026-12-23 (Webull).
+- Why: Singapore bitcoin miner/cloud-mining seller; customer revenue down 79%; price under $1.
+- Review when: Not expected.
+
+## 2026-12-23 — BNC (BNB Standard Corporation (formerly CEA Industries Inc.)) — Too hard (Duet)
+
+- Decision: Too hard (management). $3.0650 on 2026-12-23 (Webull).
+- Why: BNB-token treasury company with a margin call on its crypto loan, a lawsuit with its outside manager and a control weakness.
+- Review when: Not expected.
+
+## 2026-12-23 — GSIW (Garden Stage Limited) — Too hard (Duet)
+
+- Decision: Too hard (dilution). $12.67 on 2026-12-23 (Webull).
+- Why: Tiny Hong Kong broker moving into robotics; 200-for-1 reverse split in Mar 2026; almost no trading.
+- Review when: Not expected.
+
+## 2026-12-23 — CNCK (Coincheck Group N.V.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $0.6901 on 2026-12-23 (Webull).
+- Why: Japanese crypto exchange (Monex-controlled) with volume down 56%, a write-off on a French deal, price under $1 and thin trading.
+- Review when: Not expected.
+
+## 2026-12-23 — JRVR (James River Group Holdings, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $2.7400 on 2026-12-23 (Webull).
+- Why: Specialty casualty insurer that keeps adding to old reserves; $181.8M goodwill write-off; combined ratio 115.6%.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — OZ (Belpointe PREP, LLC) — Too hard (Duet)
+
+- Decision: Too hard (related parties). $29.5550 on 2026-12-23 (Webull).
+- Why: Opportunity-zone real-estate fund run by an outside manager; fees to the manager and fraud/self-dealing lawsuits.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — LDI (loanDepot, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $0.3327 on 2026-12-23 (Webull).
+- Why: Mortgage lender losing money every year since 2022; NYSE under-$1 notice; debt $3.87B vs equity $311M.
+- Review when: Not expected.
+
+## 2026-12-23 — ZSQR (Z Squared Inc. (formerly Coeptis Therapeutics Holdings / Bull Horn Holdings)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $2.2750 on 2026-12-23 (Webull).
+- Why: Crypto miner turned AI data-center hopeful with almost no revenue, going-concern doubt and a $300M share program.
+- Review when: Not expected.
+
+## 2026-12-23 — AIBZ (Bitzero Holdings Inc. (formerly WBM Capital Corp.)) — Too hard (Duet)
+
+- Decision: Too hard (accounting red flag). $1.9650 on 2026-12-23 (Webull).
+- Why: Norwegian bitcoin miner with going-concern doubt, refiled accounts after a regulator review and a dispute with its former CEO.
+- Review when: Not expected.
+
+## 2026-12-23 — CNTN (Canton Strategic Holdings, Inc. (formerly Tharimmune, Inc.)) — Too hard (Duet)
+
+- Decision: Too hard (related parties). $1.2550 on 2026-12-23 (Webull).
+- Why: Former biotech now holding one token (~94% of assets); 79% of coin purchases went through a firm controlled by a 5%+ holder.
+- Review when: Not expected.
+
+## 2026-12-23 — TONX (TON Strategy Company (formerly Verb Technology Company)) — Too hard (Duet)
+
+- Decision: Too hard (management). $1.6911 on 2026-12-23 (Webull).
+- Why: Toncoin treasury company reprimanded by Nasdaq for skipping a shareholder vote on its $272M token purchase.
+- Review when: Not expected.
+
+## 2026-12-23 — BKKT (Bakkt, Inc. (formerly Bakkt Holdings)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $2.0808 on 2026-12-23 (Webull).
+- Why: Crypto platform with ~1% gross margin, cash burn of ~$18M a quarter and $37M left; 1-for-25 reverse split (2024).
+- Review when: Not expected.
+
+## 2026-12-23 — DEFT (DeFi Technologies Inc.) — Too hard (Duet)
+
+- Decision: Too hard (dilution). $0.2488 on 2026-12-23 (Webull).
+- Why: Crypto ETP issuer facing a Nasdaq $1 deadline (Mar 1, 2027); weak controls and a US class action; dilution 28%/yr.
+- Review when: Not expected.
+
+## 2026-12-23 — RPT (Rithm Property Trust Inc. (formerly Great Ajax Corp.)) — Too hard (Duet)
+
+- Decision: Too hard (related parties). $10.6200 on 2026-12-23 (Webull).
+- Why: Externally managed mortgage REIT buying loans from its manager's affiliate; 1-for-6 reverse split (Dec 2025); book down from ~$129 to $29.82.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — EXOD (Exodus Movement, Inc. (Class A)) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $2.8800 on 2026-12-23 (Webull).
+- Why: Crypto wallet company with falling swap fees, a Q3 loss, and tangible equity of only ~$17M after acquisitions.
+- Review when: Not expected.
+
+## 2026-12-23 — MGLD (The Marygold Companies, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (hard to understand). $1.9750 on 2026-12-23 (Webull).
+- Why: Agreed to be bought by Madison Dearborn for $2.00 cash a share (Sep 25, 2026); price $1.975.
+- Review when: Not needed: being bought out.
+
+## 2026-12-23 — GHI (Greystone Housing Impact Investors LP (BUCs)) — Too hard (Duet)
+
+- Decision: Too hard (leverage). $3.6600 on 2026-12-23 (Webull).
+- Why: Partnership holding apartment-financing bonds; payout cut from $0.30 to $0.14; took back four properties; debt ~3x equity.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — BEEP (Mobile Infrastructure Corporation) — Too hard (Duet)
+
+- Decision: Too hard (leverage). $2.0100 on 2026-12-23 (Webull).
+- Why: Parking-garage owner with a going-concern warning: $35.4M due within a year vs $10.6M cash.
+- Review when: Not expected.
+
+## 2026-12-23 — STHO (Star Holdings (iStar legacy assets spin-off)) — Too hard (Duet)
+
+- Decision: Too hard (related parties). $6.7450 on 2026-12-23 (Webull).
+- Why: iStar leftover-asset spin-off managed by Safehold; losses from marking down its Safehold stake; margin loan tied to Safehold's price.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — SIEB (Siebert Financial Corp.) — Too hard (Duet)
+
+- Decision: Too hard (management). $1.9600 on 2026-12-23 (Webull).
+- Why: Family-run discount broker that turned to losses in 2026; cash down 59%; a $20M credit line matured without a disclosed renewal.
+- Review when: Several years of steady profit and no new red flags.
+
+## 2026-12-23 — MAYS (J.W. Mays, Inc.) — Too hard (Duet)
+
+- Decision: Too hard (unpredictable cash flow). $40.03 on 2026-12-23 (Webull).
+- Why: Older New York commercial landlord with small losses every year and very thin trading.
+- Review when: Several years of steady profit and no new red flags.
