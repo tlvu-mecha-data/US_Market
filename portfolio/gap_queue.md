@@ -869,7 +869,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0857 | MAGH | Magnitude International Ltd | building_construction | 237 | 15 | no |  |  |  | losing money | Duet | open |
 | G-0858 | QSI | Quantum-Si Inc | industrial_machinery | 236 | 1 | no | 6,337K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-0859 | BMM | Blue Moon Metals Inc. | materials | 236 |  | no | 1,041K | yes |  |  | Duet tech large | done: Too hard |
-| G-0860 | FXNC | FIRST NATIONAL CORP /VA/ | banks | 235 | 96 | yes | 934K |  | fail | dilution 13%/yr; insiders 16% | Duet | claimed (HC large lane) |
+| G-0860 | FXNC | FIRST NATIONAL CORP /VA/ | banks | 235 | 96 | yes | 934K |  | fail | dilution 13%/yr; insiders 16% | Duet | done: Watch, buy $15.38 (Duet HC large lane) |
 | G-0861 | KROS | Keros Therapeutics, Inc. | pharma_biotech | 234 | 40 | no | 3,342K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0862 | AENT | ALLIANCE ENTERTAINMENT HOLDING CORP | business_services | 233 | 1,174 | yes | 160K |  | pass | insiders 96% | Duet | done: Too hard |
 | G-0863 | SND | Smart Sand, Inc. | materials | 233 | 452 | yes | 925K |  | pass | buybacks -2%/yr; insiders 19% | Duet | done: Too hard |

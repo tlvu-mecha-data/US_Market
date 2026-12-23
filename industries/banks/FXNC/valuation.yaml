@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet, gap queue financial micro-caps, 2026-12-23). Per-share history.
+ticker: FXNC
+name: "First National Corporation (Virginia)"
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: "Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (finviz copy)"
+notes: "Micro-cap deep dive 2026-12-23 (Duet). Book per share Sep 30, 2026 ($21.59 = $195.6M equity / 9.057M shares, from the release). Sustainable ROE 11% [Inference]: ROE 5-15% 2020-25 (2024 cut by merger costs), 14% in Q3 2026 helped by merger accretion (18bp of margin)."
+market:
+  price: 25.78
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 9.06
+history:
+- year: 2020
+  net_income: 1.8151
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.471
+- year: 2021
+  net_income: 1.8634
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.7918
+- year: 2022
+  net_income: 2.6835
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.2963
+- year: 2023
+  net_income: 1.5327
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.5644
+- year: 2024
+  net_income: 0.9993
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.5568
+- year: 2025
+  net_income: 1.9636
+  dividends: null
+  buybacks_net: 0
+  equity_end: 20.6302
+financial:
+  bvps: 21.59
+  sustainable_roe: 0.11
+  retention: 0.7
+  eps_normalized: 2.37
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

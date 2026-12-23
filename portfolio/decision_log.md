@@ -3366,3 +3366,5 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - Watch: CODA $6.00 ($8.97, ~9%/yr).
 - Too hard: MNTK (expected loan default), AIRT (losses, debt), CVU (restatement, cash burn), EDRY, DLNG, HMR, GLBS, PXS (shipping).
 - Slice total (Duet IMS lane): 49 screened profitable micro-caps, 20 Watch, 29 Too hard; none at a buy price. Other lanes took the rest of the sector rows as overflow.
+## 2026-12-23 — FXNC (First National Corporation (Virginia)): Watch, buy $15.38 (Duet, gap queue financial micro-caps)
+Strasburg, Virginia bank holding company (First Bank, about $2.1B of assets) that bought Touchstone Bank in 2024 (the cause of the share-count jump). Profit every year, record results in 2026, few bad loans (0.26% of assets). At about 1.2x book and 10x earnings it is fairly priced. Price $25.78 (Dec 23); intrinsic about $25.63; about 8.8% a year at today's price. 
