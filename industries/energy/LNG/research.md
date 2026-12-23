@@ -14,7 +14,8 @@
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass, S&P 500 energy lane. Valued on distributable cash flow to Cheniere shareholders (levered).
-> Webull FY2019–25 and Q3 2026 balance sheet; Cheniere Q3 2026 results (8-K). SEC EDGAR companyfacts not used. Claude Doc not made (limit); TODO.
+> Webull FY2019–25 and Q3 2026 balance sheet; Cheniere Q3 2026 results (8-K). SEC EDGAR companyfacts not used.
+> Plain-English write-up for Murphy (Claude Doc "Cheniere Energy (LNG) deep dive"): https://claude.ai/artifact/GXDq2g7fmbeFbYF9NDdTD2
 
 ## 0. Thesis summary
 

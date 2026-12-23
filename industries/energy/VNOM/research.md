@@ -14,7 +14,8 @@
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass, large lane (US companies worth $5–15B). Webull FY2020–25, 2026 quarters and Q3 2026
-> balance sheet; no company release read. Claude Doc not made (daily Doc limit reached); TODO.
+> balance sheet; no company release read.
+> Plain-English write-up for Murphy (Claude Doc "Viper Energy (VNOM) deep dive"): https://claude.ai/artifact/2gS1vCS4Tsp4WzxbCriCoc
 
 ## 0. Thesis summary
 

@@ -14,7 +14,8 @@
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass, S&P 500 industrials lane. Webull 2019–25 annual, Q3 2026 balance sheet; Cummins Q3 2026 8-K.
-> SEC EDGAR companyfacts not used. Claude Doc not made (daily Doc limit reached); TODO.
+> SEC EDGAR companyfacts not used.
+> Plain-English write-up for Murphy (Claude Doc "Cummins (CMI) deep dive"): https://claude.ai/artifact/E5K1ej9PFkEoQz8tiMezCc
 
 ## 0. Thesis summary
 

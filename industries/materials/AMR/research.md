@@ -14,7 +14,8 @@
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass, fifth pass (US company worth $1-5B outside the S&P 400). Webull annual and
-> quarterly statements only; no 10-K read (TODO). Claude Doc not made yet (daily Doc limit); TODO.
+> quarterly statements only; no 10-K read (TODO).
+> Plain-English write-up for Murphy (Claude Doc "Alpha Metallurgical Resources (AMR) deep dive"): https://claude.ai/artifact/NoRYsUiNL2bAZw7AN3mwYQ
 
 ## 0. Thesis summary
 

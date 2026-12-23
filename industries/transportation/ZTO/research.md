@@ -14,7 +14,8 @@
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass, large US-listed industrials (second pass). Webull FY2019–25 (CNY) and Q3 2026
-> balance sheet; ZTO Q3 2026 results (6-K on sec.gov). Claude Doc not made (daily Doc limit reached); TODO.
+> balance sheet; ZTO Q3 2026 results (6-K on sec.gov).
+> Plain-English write-up for Murphy (Claude Doc "ZTO Express (ZTO) deep dive"): https://claude.ai/artifact/RrHCeGzd1f6Dz3hLmp85EW
 
 ## 0. Thesis summary
 

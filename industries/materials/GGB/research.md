@@ -14,7 +14,8 @@
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Deep dive done in Duet (2026-12-22), lean pass, large lane (foreign companies worth $8–15B). Webull FY2019–25 and Q3 2026
-> balance sheet (BRL at 5.2); no company release read. Claude Doc not made (daily Doc limit reached); TODO.
+> balance sheet (BRL at 5.2); no company release read.
+> Plain-English write-up for Murphy (Claude Doc "Gerdau (GGB) deep dive"): https://claude.ai/artifact/QCGipasPk2o2KRhC8WAx8F
 
 ## 0. Thesis summary
 
