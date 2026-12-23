@@ -2637,3 +2637,7 @@ Kentucky savings bank majority-owned by its mutual holding company; ROE under 4%
 - TTEC: Too hard. Losses from write-downs, debt.
 - Revisit: after two years of profit with debt falling.
 ## 2026-12-23 — 28 money-losing business services / machinery micro-caps — quick Too hard (Duet gap queue)
+
+## 2026-12-23 — UXIN — Too hard (Duet, gap queue micro-cap)
+- UXIN: Too hard. Losing money, very heavy dilution, negative equity.
+- Revisit: after a year of profit without new shares.
