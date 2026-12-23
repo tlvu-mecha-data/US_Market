@@ -2855,3 +2855,4 @@ by the screening code; move one here when a person has looked at it.
 | HSDT | banks | 2026-12-23 | profit from investments | Solana Co: Former medical-device firm turned crypto treasury; last-12-month profit is crypto price gains; heavy share issuance. (Webull, Duet) | n/a |
 | DFDV | banks | 2026-12-23 | unpredictable cash flow | DeFi Development: Crypto-treasury company losing money (last 12 months about -$7.80 a share). (Webull, Duet) | n/a |
 | AGPU | banks | 2026-12-23 | unpredictable cash flow | Axe Compute: Losing money (last 12 months about -$9.37 a share) on about $11M of revenue. (Webull, Duet) | n/a |
+| FNWB | banks | 2026-12-23 | unpredictable cash flow | First Northwest Bancorp: Washington state bank with losses in 2025 and about breakeven in the last 12 months; price $7.70 vs book $15.65. Revisit after a year of steady profit. (Webull, Duet) | n/a |
