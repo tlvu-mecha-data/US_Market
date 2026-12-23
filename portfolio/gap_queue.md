@@ -753,7 +753,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0741 | III | Information Services Group Inc. | business_services | 299 | 252 | yes | 1,778K |  | pass | insiders 20% | Duet | done: Watch buy 2.07 |
 | G-0742 | ALIT | Alight, Inc. / Delaware | business_services | 299 | 2,201 | no | 7,019K |  |  | losing money | Duet | done: Too hard (heavy debt after a $3.2B write-down) |
 | G-0743 | GBLI | Global Indemnity Group, LLC | insurance | 297 | 455 | yes | 190K |  | pass | insiders 36% | Duet | done |
-| G-0744 | OPTX | SYNTEC OPTICS HOLDINGS, INC. | industrial_machinery | 296 | 31 | no | 3,647K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0744 | OPTX | SYNTEC OPTICS HOLDINGS, INC. | industrial_machinery | 296 | 31 | no | 3,647K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-0745 | AOMC | ODYSSEY MARINE EXPLORATION INC | transportation | 296 | 3 | no | 430K |  |  | losing money | Duet | claimed (mid/small tech lane) |
 | G-0746 | CSIQ | Canadian Solar Inc. | electrical_equipment | 295 | 4,917 | no | 20,425K |  |  | losing money | Duet | open |
 | G-0747 | NODK | NI Holdings, Inc. | insurance | 294 | 258 | yes | 378K |  | pass | insiders 7% | Duet | done |

@@ -2865,3 +2865,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - 2026-12-23 (Duet, consumer large lane, gap queue) INLF: Too hard (unpredictable cash flow; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) HCAI: Too hard (dilution; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) TWI: Too hard (cyclical; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) OPTX: Too hard (unpredictable cash flow; micro-cap caution check)
