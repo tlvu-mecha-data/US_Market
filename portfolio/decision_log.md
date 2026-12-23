@@ -1711,3 +1711,6 @@ Losing money; price $0.54, ~$3M market value, below the $1 listing minimum. Sour
 
 ## 2026-12-23 — CWD (CaliberCos): Too hard (Duet, gap queue financial micro-caps)
 Real estate fund manager losing money with negative book value; price $0.24, ~$3M market value. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — XGPU (Reliance Global Group): Too hard (Duet, gap queue financial micro-caps)
+Insurance agency roll-up losing money; 52-week high $25.88 vs $1.36 now; ~$2.5M market value. Source: Webull snapshot and statements, Dec 23.

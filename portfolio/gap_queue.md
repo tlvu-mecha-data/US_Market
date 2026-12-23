@@ -2313,7 +2313,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2301 | TOVX | Theriva Biologics, Inc. | pharma_biotech | 3 | 0 | no | 54K | yes |  |  | Duet tech large | done: Too hard |
 | G-2302 | IVDA | Iveda Solutions, Inc. | software | 3 | 5 | no | 49K |  |  | losing money; thin trading ~$49K/day | Duet | claimed (mid/small tech lane) |
 | G-2303 | EHGO | Eshallgo International Inc | business_services | 2 | 28 | no | 6,642K |  |  | losing money | Duet | open |
-| G-2304 | XGPU | Reliance Global Group, Inc. | insurance | 2 | 11 | no | 76K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-2304 | XGPU | Reliance Global Group, Inc. | insurance | 2 | 11 | no | 76K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-2305 | MDCX | Medicus Pharma Ltd. | pharma_biotech | 2 |  | no | 48K | yes |  | thin trading ~$48K/day | Duet tech large | done: Too hard |
 | G-2306 | SMX | SMX (Security Matters) Public Ltd Co | industrial_machinery | 2 |  | no | 5,658K | yes |  |  | Duet tech large | done: Too hard |
 | G-2307 | GELS | Gelteq Ltd | pharma_biotech | 2 | 0 | no | 161K | yes |  |  | Duet tech large | done: Too hard |
