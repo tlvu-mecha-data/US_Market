@@ -3470,3 +3470,6 @@ Mortgage lender losing money; price $0.33, below the $1 listing minimum. Source:
 
 ## 2026-12-23 — ZSQR (Z Squared): Too hard (Duet, gap queue financial micro-caps)
 Losing money on about $3M of revenue; price $2.24, down from $18.80; 5x book. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — AIBZ (Bitzero Holdings): Too hard (Duet, gap queue financial micro-caps)
+Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, Dec 23.

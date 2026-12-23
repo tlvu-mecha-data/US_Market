@@ -1167,7 +1167,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1155 | NTHI | NEONC TECHNOLOGIES HOLDINGS, INC. | pharma_biotech | 113 | 0 | no | 3,485K | yes |  |  | Duet tech large | done: Too hard |
 | G-1156 | FATE | FATE THERAPEUTICS INC | pharma_biotech | 113 | 5 | no | 2,847K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1157 | AVRX | Avere Therapeutics, Inc. | pharma_biotech | 112 | 138 | no | 1,926K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1158 | AIBZ | Bitzero Holdings Inc. | banks | 112 | 23 | no | 932K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1158 | AIBZ | Bitzero Holdings Inc. | banks | 112 | 23 | no | 932K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1159 | DLNG | Dynagas LNG Partners LP | transportation | 112 | 126 | yes | 97K |  | pass | insiders 15% | Duet | done: Too hard |
 | G-1160 | KLXE | KLX Energy Services Holdings, Inc. | energy | 112 | 655 | no | 655K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1161 | MF | MindForge Inc. | internet_platforms | 111 | 26 | no | 371K |  |  | losing money | Duet | done: Too hard (loss-making) |
