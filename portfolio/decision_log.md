@@ -43,3 +43,4 @@ Murphy asked to continue studying; these four had been left out because Webull r
 
 ## 2026-12-23 — PDEX (Pro-Dex): Watch, high risk (Duet, gap queue micro-caps)
 Buy price $30.25 vs $70.26 (Dec 23), ~0%/yr; intrinsic ~$50. Owner earnings ~$10.3M before interest. Caution checks: no going concern, no reverse split or delisting found, buybacks (no dilution); flags: one customer ~75% of sales, spare cash invested in companies tied to two directors (~39% of votes). Passes 20c test (55c, helped by investment gains).
+- 2026-12-23: 6 more quick Too hard (no or tiny revenue): EWTX, VOR, OBX, AIIR, NNNN, YDES. RIGL row skipped (earlier save refused).
