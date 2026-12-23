@@ -2340,3 +2340,5 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — BOXL — Too hard (Duet tech large, gap queue micro-cap)
 - BOXL: Too hard (dilution). revenue about $105M on the gap list; gap list screen: losing money; losses (EPS TTM -76.33); price $0.1441 vs a 52-week high of $25.18, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.1M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+## 2026-12-23 — HFBL (Home Federal Bancorp of Louisiana): Watch, buy $12.03 (Duet, gap queue financial micro-caps)
+Steady Shreveport savings bank: ROE 7-11% FY2021-26, 12.7% in the Sep 2026 quarter, nonperforming assets 0.24%. Price $21.17 (Dec 23) is about 1.1x book of $19.39; intrinsic about $20.05; about 8% a year at today's price. No caution flags found; auditor and related-party loans not checked (sec.gov blocked).

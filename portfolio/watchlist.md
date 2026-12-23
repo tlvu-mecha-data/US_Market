@@ -518,6 +518,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NGVC](../industries/retail/NGVC/research.md) | retail | neutral | $28.23 | 2026-12-22 | $27.63 | **$16.07** | 75.6% above | 6.6% | 19.7% | 35.0% | EV/OE 14.6x | 2026-12-22 |
 |  | [SLF](../industries/insurance/SLF/research.md) | insurance | neutral | $67.92 | 2026-12-22 | $55.76 | **$38.67** | 75.6% above | 6.2% | 13.6% | 7.8% | P/B 2.00x | 2026-12-22 |
 |  | [NGG](../industries/utilities/NGG/research.md) | utilities | tailwind | $80.67 | 2026-12-22 | $65.61 | **$45.93** | 75.6% above | 8.5% | 14.1% | 9.4% | P/B 1.54x | 2026-12-22 |
+|  | [HFBL](../industries/banks/HFBL/research.md) | banks | neutral | $21.17 | 2026-12-23 | $20.05 | **$12.03** | 76.0% above | 8.0% | 9.3% | 6.2% | P/B 1.09x | 2026-12-23 |
 |  | [ARES](../industries/asset_managers_brokers/ARES/research.md) | asset_managers_brokers | neutral | $130.21 | 2026-12-22 | $123.25 | **$73.95** | 76.1% above | 10.4% | 22.5% | — | EV/OE 32.1x | 2026-12-22 |
 |  | [EXE](../industries/energy/EXE/research.md) | energy | neutral | $85.89 | 2026-12-22 | $100.86 | **$48.78** | 76.1% above | 8.3% | 29.0% | -45.6% | EV/OE 11.7x | 2026-12-23 |
 |  | [CSWC](../industries/asset_managers_brokers/CSWC/research.md) | asset_managers_brokers | neutral | $23.09 | 2026-12-22 | $18.72 | **$13.10** | 76.2% above | 7.1% | 9.4% | -2.5% | P/B 1.39x | 2026-12-23 |

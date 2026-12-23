@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet, gap queue financial micro-caps, 2026-12-23). Per-share history.
+ticker: HFBL
+name: Home Federal Bancorp, Inc. of Louisiana
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual indicators (fiscal years end June 30) and Dec 23 snapshot; company release for quarter ended Sep 30, 2026 (finviz copy of GlobeNewswire)
+notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026, company release. Sustainable ROE 10% [Inference]: ROE 7-11% FY2021-26, 12.7% in the Sep 2026 quarter, no loss year.'
+market:
+  price: 21.17
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 3.03
+history:
+- year: 2021
+  net_income: 1.5659
+  dividends: null
+  buybacks_net: 0
+  equity_end: 15.7343
+- year: 2022
+  net_income: 1.4064
+  dividends: null
+  buybacks_net: 0
+  equity_end: 15.4514
+- year: 2023
+  net_income: 1.8091
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.1303
+- year: 2024
+  net_income: 1.1656
+  dividends: null
+  buybacks_net: 0
+  equity_end: 16.8046
+- year: 2025
+  net_income: 1.2630
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.8960
+- year: 2026
+  net_income: 2.0151
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.3124
+financial:
+  bvps: 19.39
+  sustainable_roe: 0.10
+  retention: 0.7
+  eps_normalized: 1.94
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4
