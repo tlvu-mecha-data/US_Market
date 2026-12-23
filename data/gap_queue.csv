@@ -1482,7 +1482,7 @@ G-1480,DWSN,DAWSON GEOPHYSICAL CO,energy,Oilfield services,Nasdaq,48,under $300M
 G-1481,LXEH,Lixiang Education Holding Co. Ltd.,business_services,Education,Nasdaq,48,under $300M,63,no,33880,,,losing money; thin trading ~$34K/day,True,Duet,claimed (HC small lane)
 G-1482,MREO,Mereo BioPharma Group plc,pharma_biotech,Pharma and biotech,Nasdaq,48,under $300M,1,no,185401,yes,,,False,Duet tech large,done: Too hard
 G-1483,SPAI,Safe Pro Group Inc.,software,Software,Nasdaq,47,under $300M,5,no,302643,,,losing money,False,Duet,done: Too hard (loss-making)
-G-1484,WETO,Wetour Robotics Ltd,transportation,Trucking and ground transport,Nasdaq,47,under $300M,136,no,15381210,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1484,WETO,Wetour Robotics Ltd,transportation,Trucking and ground transport,Nasdaq,47,under $300M,136,no,15381210,,,losing money,True,Duet,"done: Too hard (share consolidation and heavy issuance, exiting its old business)"
 G-1485,UP,Wheels Up Experience Inc.,transportation,Airlines,NYSE,47,under $300M,701,no,252576,,,losing money,False,Duet,claimed (mid/small tech lane)
 G-1486,FTEK,"FUEL TECH, INC.",industrial_machinery,Industrial machinery,Nasdaq,47,under $300M,28,no,111987,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1487,OSTX,OS Therapies Inc,pharma_biotech,Pharma and biotech,NYSE,47,under $300M,,no,294329,yes,,,False,Duet tech large,done: Too hard
