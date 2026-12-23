@@ -2350,3 +2350,7 @@ Steady Shreveport savings bank: ROE 7-11% FY2021-26, 12.7% in the Sep 2026 quart
 - PESI: Too hard. Losing money, shares up ~12%/yr.
 - Revisit: after a year of operating profit without new shares.
 ## 2026-12-23 — 17 profitable-screened business services micro-caps (CLIK ... MNY) — Too hard (Duet gap queue): data gaps, broken price records, thin trading, one-off profits
+
+## 2026-12-23 — ROMA — Too hard (Duet, gap queue micro-cap)
+- ROMA: Too hard. Tiny revenue, heavy dilution, thin trading.
+- Revisit: after real revenue and a year of profit.
