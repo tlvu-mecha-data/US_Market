@@ -298,3 +298,5 @@ NR (nicotinamide riboside) supplements and ingredients. Losses 2020-2023, profit
 - Filings were not read for these; the caution was applied from price history, profit and the screen. None is a buy.
 ## 2026-12-23 — STVN (Stevanato) — Watch at $6.28 (Duet gap queue)
 - Price $14.90; about 22x owner earnings of about $204m; heavy plant spending, EPS flat since 2021. About 3%/yr.
+## 2026-12-23 — ICCC (ImmuCell): Too hard (Duet, gap queue micro-caps)
+Dairy-calf health products (First Defense). Net losses every year 2020-2025; 2026 is its first profitable year (9M net income $4.7M, including a $2.0M one-off gain in Q2). Debt $7.9M, cash $7.9M. Price $13.07 (Dec 23), ~$119M market value, about 25x the 2026 run-rate profit. Revisit after two full profitable years.
