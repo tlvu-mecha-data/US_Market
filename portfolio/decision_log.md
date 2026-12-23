@@ -1976,3 +1976,6 @@ Chinese online lender; Webull balance sheet stale (2020), per-share figures look
 
 ## 2026-12-23 — MI (NFT Ltd): Too hard (Duet, gap queue financial micro-caps)
 Losing money; 52-week high $536 vs $0.25 now; below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — CMCT (Creative Media & Community Trust): Too hard (Duet, gap queue financial micro-caps)
+Office and hotel REIT losing money; 52-week high $592 vs $6.12 now points to huge reverse splits; heavy preferred stock and debt. Source: Webull snapshot and statements, Dec 23.
