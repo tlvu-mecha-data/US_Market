@@ -1,0 +1,65 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: HG
+name: Hamilton Insurance Group, Ltd.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Bermuda specialty insurer and reinsurer whose float is largely invested in the Two Sigma Hamilton Fund. TTM EPS $5.22 (6.9x), book $29.80/share (1.21x; common equity $2.94bn on 98.5m shares, no
+  preferred, minority interest $133m left out), intangibles $82m. ROE -5.7% (2022), 13.9% (2023), 18.3% (2024), 22.4% (2025); losses in 2020 and 2022. Much of the profit is investment gains: 2025 realized
+  gains $517m versus underwriting (premiums $2,136m less losses $1,259m, acquisition costs $507m and expenses $279m, about $92m) and net investment income $88m, so earnings swing with the Two Sigma fund
+  (Webull income statement; split is my arithmetic) [Inference]. Q3 2026 combined ratio 97.3% with Ukraine and Middle East losses; fund up 16.3% year to date (Benzinga call summary). No regular dividend;
+  Webull shows no dps, but a $200m special dividend was declared in Q1 2026 (Benzinga) and diluted shares fell from 110.0m (2022) to 98.5m now through buybacks. Debt only $150m. Risk screen: Webull stock
+  news was empty; search news showed earnings and analyst targets ($35-43), the special dividend and buybacks; filings list is routine 10-K and 10-Qs; no going-concern, delisting, reverse split or auditor
+  items seen; I did not read the filings or check reserve adequacy.'
+market:
+  price: 36.16
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 98.52
+history:
+- year: 2021
+  revenue: null
+  net_income: 1.71
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.25
+- year: 2022
+  revenue: null
+  net_income: -0.89
+  dividends: 0
+  buybacks_net: null
+  equity_end: 15.13
+- year: 2023
+  revenue: null
+  net_income: 2.44
+  dividends: 0
+  buybacks_net: null
+  equity_end: 18.58
+- year: 2024
+  revenue: null
+  net_income: 3.67
+  dividends: 0
+  buybacks_net: null
+  equity_end: 22.95
+- year: 2025
+  revenue: null
+  net_income: 5.55
+  dividends: 0
+  buybacks_net: null
+  equity_end: 28.5
+financial:
+  bvps: 29.8
+  sustainable_roe: 0.12
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

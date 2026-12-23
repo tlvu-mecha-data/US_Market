@@ -1,0 +1,71 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: OTF
+name: Blue Owl Technology Finance Corp.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Business development company lending mainly to software and tech companies, externally managed by Blue Owl. NAV $16.62/share at Sept 30, 2026 (equity $7.52bn on 452.6m shares, no preferred), price
+  0.52x NAV. TTM EPS $0.78 (11x) after a $391m loss on investments in Q1 2026; net investment income (Webull operating income) was $564m over the four quarters to Sept 2026, about $1.23 a share, falling
+  to $130.6m in Q3 (about $1.15 a share a year). Benzinga reported adjusted EPS of 29c for Q1 2026 (about $1.16 a year). Dividend $0.35 a quarter ($1.40 a year, 16.3% yield), which is more than recent earnings,
+  so a cut is possible [Inference]. ROE 0.5-16.9% 2021-25 (12.4% in 2025); core earnings now about 7% of NAV. Webull per-share history before 2025 uses a flat 465m share count and shows NAV ~$7.3-7.8, so
+  it is not comparable with 2025 ($17.33) [Inference: share basis changed with the 2025 listing and merger with its sister fund; not checked]. Debt $7.17bn, about 47% of assets; investments $14.8bn, cash
+  $199m. Risk screen: Webull showed no stock news and the filings list holds only routine 10-K and 10-Qs; no going-concern, delisting, reverse split or auditor items seen, but I did not read the filings
+  or check non-accruals; the deep discount to NAV says the market doubts the software-loan marks.'
+market:
+  price: 8.61
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 452.61
+history:
+- year: 2020
+  revenue: null
+  net_income: 0.26
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.22
+- year: 2021
+  revenue: null
+  net_income: 0.91
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.59
+- year: 2022
+  revenue: null
+  net_income: 0.04
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.28
+- year: 2023
+  revenue: null
+  net_income: 0.79
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.59
+- year: 2024
+  revenue: null
+  net_income: 0.69
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.79
+- year: 2025
+  revenue: null
+  net_income: 1.76
+  dividends: 1.05
+  buybacks_net: null
+  equity_end: 17.33
+financial:
+  bvps: 16.62
+  sustainable_roe: 0.07
+  retention: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

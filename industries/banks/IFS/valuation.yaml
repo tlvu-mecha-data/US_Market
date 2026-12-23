@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: IFS
+name: Intercorp Financial Services Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Peruvian bank, insurer and wealth group; accounts in PEN. TTM EPS $5.52 (8.5x), book $34.81/share (1.35x) per Webull snapshot in USD; in PEN, shareholders'' equity PEN 13,089m over 109.6m shares
+  is PEN 119.42/share (no preferred stock; PEN 78m minority interest left out). Dividend US$1.80 a share paid May 2026 on 2025 profit (3.8%); 2026 policy is to pay at least 20% of profit (6-K). ROE 11.1-19.3%
+  2016-25 except 4.3% in pandemic 2020; 16.5% in 2025 and ~15.9% TTM (TTM EPS over book). Intangibles PEN 1,576m (tangible book ~PEN 105/share, 88% of book). Sept 30, 2026: assets PEN 104.7bn, deposits
+  PEN 60.6bn, loans PEN 55.2bn. Diluted shares 108.4m (2016), 115.4m (2019-22), 111.7m (2025) after buybacks (treasury stock PEN 723m). Loan-loss provisions PEN 1.98bn (2023), 1.72bn (2024), 1.14bn (2025).
+  History rows are in PEN. Risk screen: Webull news empty; 6-Ks show the April 2026 purchase with InRetail Peru of IXP Holding (InFinance XP, formerly Financiera Oh!) from IFH Retail Corp for US$130m in
+  total, likely within the Intercorp group (not confirmed), new auditor Tanaka, Valdivia, Arribas for 2027-29; no going-concern, delisting or lawsuit items seen; Q3 6-K and 20-F not read.'
+market:
+  price: 46.96
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 109.61
+history:
+- year: 2016
+  revenue: null
+  net_income: 7.6408
+  dividends: 0
+  buybacks_net: null
+  equity_end: 45.6282
+- year: 2017
+  revenue: null
+  net_income: 9.6254
+  dividends: 0
+  buybacks_net: null
+  equity_end: 53.8669
+- year: 2018
+  revenue: null
+  net_income: 9.8182
+  dividends: 0
+  buybacks_net: null
+  equity_end: 63.6723
+- year: 2019
+  revenue: null
+  net_income: 12.7784
+  dividends: 5.7943
+  buybacks_net: null
+  equity_end: 76.7185
+- year: 2020
+  revenue: null
+  net_income: 3.3198
+  dividends: 5.139
+  buybacks_net: null
+  equity_end: 77.178
+- year: 2021
+  revenue: null
+  net_income: 15.5101
+  dividends: 6.9741
+  buybacks_net: null
+  equity_end: 82.3448
+- year: 2022
+  revenue: null
+  net_income: 14.3875
+  dividends: 4.4875
+  buybacks_net: null
+  equity_end: 80.9974
+- year: 2023
+  revenue: null
+  net_income: 9.3271
+  dividends: 3.704
+  buybacks_net: null
+  equity_end: 86.9161
+- year: 2024
+  revenue: null
+  net_income: 11.3756
+  dividends: 3.7539
+  buybacks_net: null
+  equity_end: 96.3488
+- year: 2025
+  revenue: null
+  net_income: 17.2985
+  dividends: 6.0527
+  buybacks_net: null
+  equity_end: 111.1657
+financial:
+  bvps: 34.81
+  sustainable_roe: 0.145
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

@@ -1,0 +1,97 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: MAAS
+name: Maase Inc.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: Former Chinese wealth manager that sold that business and now runs bird's nest and ginseng products, EV charging and a computing-power VIE; it has lost money every year since fiscal 2020,
+  had no revenue in fiscal 2025 and only RMB183m in fiscal 2026, and Webull's per-share history is broken by share-count changes. Market value of $8.66bn sits on RMB4.66bn of equity that is mostly inventory
+  and goodwill.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Figures in CNY except price. Fiscal years end June 30. Book per share CNY 10.55 = CNY 4,663.6m shareholders'' equity (June 30, 2026 annual balance sheet; no preferred, CNY 0.8m minority interest
+  left out) over 442.2m shares (20-F and Webull snapshot); not converted to USD because no exchange rate came from the tools. Webull''s balance sheet shows 877.6m shares and its snapshot shows book $70.49/share
+  (P/B 0.28), which do not fit the 442.2m shares, so neither is used. Of that equity, inventory is CNY 2,409m and goodwill CNY 2,018m. Fiscal 2026: revenue CNY 183m, net loss to common CNY 189m (CNY 166m
+  of it from discontinued items). Webull EPS per share swings from CNY 3,400 (FY2019) to CNY -10,109 (FY2024) because diluted shares moved from 1.5m to 295m. Latest quarterly balance sheet on Webull is
+  from 2019. Price $19.59 vs 52-week range $4.62-24.90. Risk screen: 20-F (Oct 2026) shows Moonlit Group Ltd with ~50.4% of votes (Class B shares carry 100 votes), a VIE for the computing business, ADS
+  program ended June 2025, a warning it may be unable to meet Nasdaq listing rules, and an arbitration with GEM Global Yield over US$1bn investment agreements the board calls void (US$13.5m security ordered,
+  hearing March 2027); no going-concern doubt stated; auditor not named in the part read; dozens of 6-Ks since April 2025 not read.'
+market:
+  price: 19.59
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 442.18
+history:
+- year: 2017
+  revenue: null
+  net_income: 36.6238
+  dividends: 0
+  buybacks_net: null
+  equity_end: 144.0349
+- year: 2018
+  revenue: null
+  net_income: 62.5644
+  dividends: 0
+  buybacks_net: null
+  equity_end: 178.9811
+- year: 2019
+  revenue: null
+  net_income: 3400.2089
+  dividends: 0
+  buybacks_net: null
+  equity_end: 398.314
+- year: 2020
+  revenue: null
+  net_income: -1963.4855
+  dividends: 0
+  buybacks_net: null
+  equity_end: 366.0363
+- year: 2021
+  revenue: null
+  net_income: -2767.1284
+  dividends: 0
+  buybacks_net: null
+  equity_end: 318.63
+- year: 2022
+  revenue: null
+  net_income: -3620.3014
+  dividends: 0
+  buybacks_net: null
+  equity_end: 258.6943
+- year: 2023
+  revenue: null
+  net_income: -2600.4562
+  dividends: 0
+  buybacks_net: null
+  equity_end: 51.596
+- year: 2024
+  revenue: null
+  net_income: -10109.1314
+  dividends: 0
+  buybacks_net: null
+  equity_end: 316.4018
+- year: 2025
+  revenue: null
+  net_income: -2342.9472
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2446.0736
+- year: 2026
+  revenue: null
+  net_income: -57.7485
+  dividends: 0
+  buybacks_net: null
+  equity_end: 478.2411
+financial:
+  bvps: 10.55
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

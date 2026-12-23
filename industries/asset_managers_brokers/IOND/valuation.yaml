@@ -1,0 +1,59 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: IOND
+name: Ionic Digital Inc.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'Bitcoin miner, not a financial firm: lost money in 2022, 2023 and 2025 (EPS -$9.71, -$3.15, -$5.51), operating cash flow negative every year 2022-25, and results ride on bitcoin prices
+  and impairments; can''t pin down normal earnings.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Filed under financials in this lane, but it is a bitcoin miner (no better industry in the list). TTM EPS -$4.37, book $19.64/share (2.8x; equity $883.6m / 45.0m shares, no preferred), no dividend.
+  Revenue $150.1m (2021), $146.7m (2022), $115.4m (2023), $153.8m (2024), $141.4m (2025). 2025 loss included $232m of unusual charges (impairments [Inference]). Operating cash flow per share -$2.12 (2022),
+  -$1.89 (2023), -$2.58 (2024), -$2.15 (2025). Sept 30, 2026: cash and short-term investments $628m, no debt, goodwill $162m (tangible book ~$16.0/share). Share count reported flat at 44.9m in every year
+  2021-25. Book was negative in 2022-23 before a recapitalization in 2024 [Inference]. Price down 38% from a 52-week high of $89.36. Risk screen: Webull shows only two filings (10-Qs from Sept and Nov 2026),
+  so it listed recently; news is Roth (Buy, $124) and KeyBanc (Sector Weight) initiations in Dec 2026; no going-concern or delisting notice seen; did not read the filings, and could not check auditor history
+  or related-party dealings with its former parent.'
+market:
+  price: 55.27
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 45.0
+history:
+- year: 2022
+  revenue: null
+  net_income: -9.708
+  dividends: 0
+  buybacks_net: null
+  equity_end: -8.45
+- year: 2023
+  revenue: null
+  net_income: -3.15
+  dividends: 0
+  buybacks_net: null
+  equity_end: -11.6
+- year: 2024
+  revenue: null
+  net_income: 0.662
+  dividends: 0
+  buybacks_net: null
+  equity_end: 17.53
+- year: 2025
+  revenue: null
+  net_income: -5.515
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.1
+financial:
+  bvps: 19.64
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

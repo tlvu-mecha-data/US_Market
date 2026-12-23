@@ -1,0 +1,63 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ARX
+name: Accelerant Holdings
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: Agreed on Aug 13, 2026 to be bought by Thoma Bravo affiliates for $20.25 a share in cash (plus about $0.0033 a share a day from a set start date), closing expected in the first half of
+  2027; the price ($20.03) now tracks the deal, and the company only listed in July 2025 with losses in four of five years.
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $0.28 (72.7x), book $3.37/share (5.95x; $29m minority interest left out, no preferred), no dividend. 2025 EPS -$7.49 because of a $1.38bn non-cash charge for profits-interest awards settled
+  at the July 2025 listing (10-Q); 2024 EPS $0.12. Nine months 2026: revenue $909m, net income $66.7m, EPS $0.28; Q3 2026 loss of $9.2m. Sept 30, 2026: assets $9.46bn, cash $2.10bn, debt $120m, policy liabilities
+  $8.03bn. Deal spread about 1.1% to $20.25 before the daily ticking amount. Risk screen: merger agreement with Cherry Tree BidCo (Thoma Bravo Discover Fund V affiliates), needs shareholder and regulatory
+  approvals; break fees $136.5m (company) and $295.8m (buyer); an out-of-period adjustment added $8.6m to the Q3 2026 loss (10-Q); legal proceedings and related-party notes not read.'
+market:
+  price: 20.03
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 217.32
+history:
+- year: 2021
+  revenue: null
+  net_income: -0.0977
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.1723
+- year: 2022
+  revenue: null
+  net_income: -0.4168
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.6115
+- year: 2023
+  revenue: null
+  net_income: -0.2218
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.4115
+- year: 2024
+  revenue: null
+  net_income: 0.1236
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.8578
+- year: 2025
+  revenue: null
+  net_income: -7.4897
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.1453
+financial:
+  bvps: 3.37
+  sustainable_roe: 0.1
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

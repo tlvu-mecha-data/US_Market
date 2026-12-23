@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: DX
+name: Dynex Capital, Inc.
+industry: real_estate
+type: financial
+status: rejected
+too_hard_reason: 'Rejected: mortgage REIT whose book per share fell from $28.51 (2016) to $14.08 (2025) and about $10.91 now, and operating cash flow per share from $12.85 to $0.69, while shares grew from
+  16.4m to 258.4m; high payouts are funded partly by shrinking book and constant share sales, and results are ruled by hedge marks.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Agency mortgage REIT. TTM EPS $0.20 (51x), 2025 EPS $2.47; common book about $10.91/share (0.93x) after taking out $231.5m of redeemable preferred stock (Webull''s $11.81 includes it; a -$7.9m non-redeemable
+  preferred line was left as is). Dividend yield 20.2% per Webull (about $2.04 a year); DPS $2.52 (2016) to $2.00 (2025). ROE -27.5% to +29.2% 2016-25 (losses in 2018, 2019 and 2023). Diluted shares 16.4m
+  (2016) to 125.1m (2025), 258.4m common now. Sept 30, 2026: investments $25.9bn funded by $24.2bn of short-term borrowings (about 8x equity), cash $993m. Risk screen: news since Jan 2026 is analyst notes
+  only (KBW Outperform, target $13); heavy share issuance is the main finding; no going-concern, delisting or regulator action seen; I did not read the 10-Q.'
+market:
+  price: 10.11
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 258.43
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.07
+  dividends: 2.52
+  buybacks_net: null
+  equity_end: 28.51
+- year: 2017
+  revenue: null
+  net_income: 1.37
+  dividends: 2.16
+  buybacks_net: null
+  equity_end: 29.93
+- year: 2018
+  revenue: null
+  net_income: -0.25
+  dividends: 2.16
+  buybacks_net: null
+  equity_end: 25.18
+- year: 2019
+  revenue: null
+  net_income: -7.01
+  dividends: 2.01
+  buybacks_net: null
+  equity_end: 25.41
+- year: 2020
+  revenue: null
+  net_income: 6.93
+  dividends: 1.66
+  buybacks_net: null
+  equity_end: 26.73
+- year: 2021
+  revenue: null
+  net_income: 2.78
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 21.04
+- year: 2022
+  revenue: null
+  net_income: 3.17
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 16.8
+- year: 2023
+  revenue: null
+  net_income: -0.25
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 15.27
+- year: 2024
+  revenue: null
+  net_income: 1.49
+  dividends: 1.6
+  buybacks_net: null
+  equity_end: 14.02
+- year: 2025
+  revenue: null
+  net_income: 2.47
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 14.08
+financial:
+  bvps: 10.91
+  sustainable_roe: 0.08
+  retention: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

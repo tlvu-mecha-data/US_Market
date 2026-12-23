@@ -1,0 +1,51 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CBC
+name: Central Bancompany, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.89 (17.9x), book $16.04/share (2.11x; no preferred stock), dividend $0.12 a quarter or $0.48 a year (1.4%). ROE 10.5% (2024) and 11.3% (2025); TTM net income $448.7m on $3.84bn equity
+  is ~11.7% (my calc). Very high capital: equity is 19% of assets. Sept 30, 2026: assets $20.2bn, deposits $15.3bn, loans $11.6bn, short-term borrowings $932m, goodwill and intangibles $349m (tangible book
+  ~$14.58/share), gross unrealized bond losses $270m, nonperforming loans $62.9m (0.54% of loans, up from 0.40%). Diluted shares 238.4m (2023-24), 222.4m average in 2025, 239.6m in Q3 2026; $43m of buybacks
+  in the first nine months of 2026 and a new $100m program (10-Q). Only three years of figures on Webull since it listed recently. Risk screen: Webull news empty; Q3 2026 10-Q shows the bank well capitalized,
+  no going-concern doubt, no regulatory actions or pending acquisitions described; legal proceedings item and family control details were in the part not read.'
+market:
+  price: 33.8
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 239.38
+history:
+- year: 2023
+  revenue: null
+  net_income: 1.1453
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.5071
+- year: 2024
+  revenue: null
+  net_income: 1.282
+  dividends: 9.0
+  buybacks_net: null
+  equity_end: 13.0457
+- year: 2025
+  revenue: null
+  net_income: 1.7548
+  dividends: 0.1661
+  buybacks_net: null
+  equity_end: 15.6942
+financial:
+  bvps: 16.04
+  sustainable_roe: 0.115
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

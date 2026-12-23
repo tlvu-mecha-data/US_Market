@@ -1,0 +1,69 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: NP
+name: Neptune Insurance Holdings Inc.
+industry: insurance
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'Flood-insurance managing general agent (fee business, risk passed to reinsurers), listed on NYSE in Oct 2025. Webull''s TTM EPS $1.38 (21x) is wrong: Q4 2025 used 3.9m diluted shares instead of
+  ~138m. Real trailing net income is $44.7m for the four quarters to Sept 2026 (about $0.32 a share, ~91x); 2025 diluted EPS was -$0.26 after $64.6m of IPO-related adjustments to common holders. Revenue
+  $84.9m (2023), $119.3m (2024), $159.6m (2025), $197.0m trailing; company guided $204m for 2026 and $238m for 2027 (Benzinga, Oct 20). Operating income for the four quarters to Sept 2026 was $81.3m; taxed
+  at ~25% that is ~$61m, and capex (~$4.3m) about equals D&A (~$4.0m), so owner earnings ~$61m for all holders [Inference]. Operating cash flow was $82.0m but includes ~$32m of non-cash items, which look
+  like stock pay [Inference]. Book -$1.53/share (negative equity after a debt-funded payout; retained earnings -$474m), no dividend. Sept 30, 2026: debt $215m, cash $17m, goodwill and intangibles $10.5m.
+  Market value ~$4.07bn, EV ~$4.27bn, about 70x owner earnings and ~20x sales. Diluted shares 146m in 2026 quarters vs 138m common shares out (options/units). Risk screen: no going-concern, delisting, reverse
+  split or auditor items found in Webull news or filings list (10-K Feb 2026, three 10-Qs); selling holders sold 7.39m shares at $26.05 on Dec 2, 2026 while the company bought back 386,847, so the sponsor
+  is still selling down; Piper Sandler downgraded Dec 15; I did not read the filings themselves.'
+market:
+  price: 29.47
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 138.17
+history:
+- year: 2023
+  revenue: null
+  net_income: 0.07
+  dividends: 0
+  buybacks_net: null
+  equity_end: -1.16
+- year: 2024
+  revenue: null
+  net_income: 0.11
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.91
+- year: 2025
+  revenue: null
+  net_income: -0.26
+  dividends: 0
+  buybacks_net: null
+  equity_end: -1.65
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 215
+  lease_liabilities: 0
+  cash: 17
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 61
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.15
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 20
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

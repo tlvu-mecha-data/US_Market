@@ -1,0 +1,35 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PURR
+name: Hyperliquid Strategies Inc
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'Crypto treasury company holding HYPE tokens: results are ruled by token price marks (net income -$304m in the Dec 2025 quarter, +$621m in the Sept 2026 quarter), under two years of history,
+  and it keeps selling new shares to buy more tokens.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS -$3.87 (per Webull snapshot), book $12.49/share (0.64x; equity $3.403bn less $2,000 of preferred stock, / 272.48m shares), no dividend. Sept 30, 2026: long-term investments $3.51bn (mainly
+  HYPE tokens), cash $255m, no debt, deferred tax liability $355m on token gains. Held about 29.3-29.4m HYPE in late Aug 2026 (Webull news). Fiscal year ends June 30; Webull shows no annual EPS. Revenue
+  $12.3m in the Sept 2026 quarter (staking-type income [Inference]). Share count is rising: diluted average shares 41.0m (Dec 2025 quarter), 124.0m (Mar 2026), 217.4m (Sept 2026); it has sold ~$647m of
+  stock under an equity facility now raised to $2.5bn, while also running a $100m buyback (Webull news). Price is down 46% from a 52-week high of $14.76. Risk screen: news on the equity facility notes Nasdaq
+  limits on issuing more than ~20% of shares below $12.02 without a vote; filings are 10-Q/10-K only; no going-concern or delisting notice seen; did not read the filings or the token custody and related-party
+  terms.'
+market:
+  price: 8.02
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 272.48
+history: []
+financial:
+  bvps: 12.49
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

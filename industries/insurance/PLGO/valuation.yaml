@@ -1,0 +1,70 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PLGO
+name: Pelagos Insurance Capital Ltd (formerly Fidelis Insurance Holdings)
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Renamed from Fidelis Insurance Holdings (ticker FIHL) on May 11-12, 2026 (Webull news). TTM EPS $3.58 (7.5x), book $26.99/share (1.00x; no preferred stock, total equity $2.14bn / 79.35m shares),
+  dividend raised in Nov 2026 from $0.15 to $0.22 a quarter, $0.88 a year (3.3%). ROE 2.6-9.3% 2021-25, apart from 2023, when a one-off gain gave EPS $18.65 and ROE 96%; quarterly EPS in the last year ran
+  $1.17, $1.15, $0.52 and $0.74. Book per share rose from $16.97 (2020) to $24.83 (2025) and $26.99 now. Heavy buybacks: diluted shares fell from 116.5m (2021-22) to 106.7m (2025) and 83.0m (Q3 2026); it
+  bought back ~$481m of stock in the four quarters to Sept 2026 and renewed a $400m authorization. Webull''s snapshot lists 50.8m shares outstanding against 79.35m total, which I could not explain. Sept
+  30, 2026: assets $13.4bn, debt $721m, investments $3.72bn. Risk screen: Q2 2026 had $162m of catastrophe and large losses (Middle East conflict, a Qatar gas pipe explosion) and a 99.5% combined ratio
+  (call summary); 6-K titles in Aug and Sept 2026 point to a director or officer resignation and a new appointment (not read); no going-concern, delisting or auditor-change notice seen.'
+market:
+  price: 26.915
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 79.35
+history:
+- year: 2020
+  revenue: null
+  net_income: 1.086
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.97
+- year: 2021
+  revenue: null
+  net_income: 0.586
+  dividends: 0
+  buybacks_net: null
+  equity_end: 17.29
+- year: 2022
+  revenue: null
+  net_income: 0.452
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.97
+- year: 2023
+  revenue: null
+  net_income: 18.653
+  dividends: 0
+  buybacks_net: null
+  equity_end: 20.78
+- year: 2024
+  revenue: null
+  net_income: 0.98
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 23.28
+- year: 2025
+  revenue: null
+  net_income: 2.113
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 24.83
+financial:
+  bvps: 26.99
+  sustainable_roe: 0.1
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

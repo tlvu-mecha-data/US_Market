@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FRHC
+name: Freedom Holding Corp.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'The SEC charged the company and CEO Timur Turlov with fraud on Dec 4, 2026, alleging its overseas brokers showed customers US shares and IPO allocations they never bought (about $4bn of
+  US shares owed to customers by 2026); earnings and book value can''t be trusted until that is settled. Profits also swing widely: EPS $6.39 in fiscal 2024, $1.26 in 2025, $2.51 in 2026.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Fiscal years end March 31. TTM EPS $2.65 (72.7x), book $31.60/share (6.1x; no preferred stock, tiny minority interest left out), no dividend. ROE 5.8-74% fiscal 2017-26 (11.3% in fiscal 2026, 6.4%
+  in 2025). Operating cash flow per share swings from -$17.64 (fiscal 2024) to +$27.56 (fiscal 2025). Diluted shares 58.2m (fiscal 2019) to 61.1m (fiscal 2026). Sept 30, 2026: assets $16.6bn, total debt
+  $2.68bn, cash $1.10bn, goodwill and intangibles $196m (tangible book ~$28.5/share). Price $192.74 vs 52-week range $107.98-200.35; Benzinga reported the stock fell about 29% to $125.49 on Dec 7 after
+  the charges. Risk screen: SEC fraud lawsuit (Dec 2026) seeking disgorgement, penalties and a bar on the CEO; Wells notices in March 2026 and SEC inquiries since 2021 (company statements reported by Benzinga);
+  the company disputes the claims and the CEO sees a good chance of settling (Bloomberg via Benzinga). Filings themselves were not read.'
+market:
+  price: 192.74
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 63.79
+history:
+- year: 2017
+  revenue: null
+  net_income: 0.5606
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.9136
+- year: 2018
+  revenue: null
+  net_income: 0.5759
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.189
+- year: 2019
+  revenue: null
+  net_income: 0.1227
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.026
+- year: 2020
+  revenue: null
+  net_income: 0.4264
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.2501
+- year: 2021
+  revenue: null
+  net_income: 2.5606
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.745
+- year: 2022
+  revenue: null
+  net_income: 3.8313
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.2977
+- year: 2023
+  revenue: null
+  net_income: 3.4475
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.0288
+- year: 2024
+  revenue: null
+  net_income: 6.3863
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.2907
+- year: 2025
+  revenue: null
+  net_income: 1.2611
+  dividends: 0
+  buybacks_net: null
+  equity_end: 20.0749
+- year: 2026
+  revenue: null
+  net_income: 2.5087
+  dividends: 0
+  buybacks_net: null
+  equity_end: 24.2979
+financial:
+  bvps: 31.6
+  sustainable_roe: 0.12
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

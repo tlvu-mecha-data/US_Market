@@ -1,0 +1,59 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BULL
+name: Webull Corporation
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'Online broker that has only just turned profitable: per-share losses every year 2022-25 (-$1.23 in 2025 after $512m of charges to common holders), profit in only the last two quarters,
+  and results swing with retail and crypto trading; under three years as a listed company.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Conflict to note: Webull is also the data source for this write-up. TTM EPS $0.067 (59x), book $1.97/share (2.0x; equity $1.04bn at June 30, 2026, Webull''s latest balance sheet; $0.14m minority
+  interest left out), no dividend. Shares 540.67m from the snapshot (529.76m at June 30). Revenue $388.3m (2022), $389.6m (2023), $390.2m (2024), $571.0m (2025) and $742.7m TTM; operating income $46.4m
+  and $45.5m in Q3 and Q2 2026 after a small loss in Q1. Net income before charges to common holders was positive in 2022, 2023 and 2025, but adjustments of -$51m, -$340m, -$495m and -$512m (2022-25) made
+  EPS negative [Inference: preferred and listing-related items]. Liabilities $3.07bn are mostly customer money (debt only $68m). Price down 61% from a 52-week high of $10.19. Risk screen: news ties the
+  stock to bitcoin moves and to prediction-market rules (House ban for members and staff, Dec 18, 2026); filings include a 20-F/A amendment (Dec 2025) and many 6-Ks; no going-concern or delisting notice
+  seen; did not read the filings, and could not check regulator actions, the 20-F/A reason or insider control.'
+market:
+  price: 3.9509
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 540.67
+history:
+- year: 2022
+  revenue: null
+  net_income: -0.003
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.11
+- year: 2023
+  revenue: null
+  net_income: -0.724
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.22
+- year: 2024
+  revenue: null
+  net_income: -1.122
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.31
+- year: 2025
+  revenue: null
+  net_income: -1.228
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.94
+financial:
+  bvps: 1.97
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 2.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

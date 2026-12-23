@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CLBK
+name: Columbia Financial, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'New Jersey savings bank holding company. On July 20, 2026 it finished a second-step conversion (sold 167.2m shares at $10.00 for $1.7bn gross, $39.5m costs; old public shares exchanged at 2.2000
+  each) and bought Northfield Bancorp for $580.3m, 70% in stock, booking a $25.7m bargain-purchase gain and $30.6m of Q3 merger costs (Q3 2026 10-Q). TTM EPS $0.21 (45x); Q3 2026 EPS $0.02 with a $13.9m
+  loss in non-interest income. Book $11.75/share (0.83x; no preferred; ESOP loan of $76.0m already deducted), intangibles $191.7m (tangible book ~$11.04, 0.88x). Dividend started at $0.05 a quarter in Q2
+  2026 ($0.20 a year, 2.1%). ROE -1.1% to 8.8% 2016-25, 4.6% in 2025; equity is now 18% of assets of $17.56bn, so ROE will stay low until capital is put to work or returned. Webull''s per-share history
+  seems to mix bases (book $8.39-8.64 in 2018-19 versus $4.14-5.07 later); I used it as shown. Risk screen: CFO resigned effective Dec 18, 2026 (no disagreement stated; former CFO named interim); a 10-K/A
+  (Apr 2026) and 10-Q/A (Jun 2026) were filed, reason not read; the Q3 10-Q excerpt shows no going-concern language; legal proceedings not read.'
+market:
+  price: 9.72
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 269.55
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.28
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.79
+- year: 2017
+  revenue: null
+  net_income: 0.27
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.11
+- year: 2018
+  revenue: null
+  net_income: 0.2
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.39
+- year: 2019
+  revenue: null
+  net_income: 0.49
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.64
+- year: 2020
+  revenue: null
+  net_income: 0.24
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.14
+- year: 2021
+  revenue: null
+  net_income: 0.4
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.57
+- year: 2022
+  revenue: null
+  net_income: 0.37
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.39
+- year: 2023
+  revenue: null
+  net_income: 0.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.51
+- year: 2024
+  revenue: null
+  net_income: -0.05
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.69
+- year: 2025
+  revenue: null
+  net_income: 0.23
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.07
+financial:
+  bvps: 11.75
+  sustainable_roe: 0.05
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

@@ -1,0 +1,110 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BNL
+name: Broadstone Net Lease, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'Net-lease equity REIT (industrial, healthcare, restaurant and retail buildings leased long term with tenants paying upkeep), valued on cash earnings. TTM EPS $0.76 (24x), book $14.95/share (1.22x),
+  dividend $1.16 in 2025 (yield 6.4% per Webull). GAAP EPS is held down by depreciation ($129m in 2025) and impairments ($40m in 2025). Operating cash flow for the four quarters to Sept 2026 was $306.5m
+  after $98.3m of interest paid (Webull quarterly cash flow); because tenants pay maintenance, I add the interest back and take ~$404m as owner earnings for all holders, including lenders and the operating-partnership
+  units (minority interest $128m) [Inference]; capex of $843m over the same period was mostly buying and building new properties, funded with $544m of new debt. Dividends paid ~$222m, about 73% of that
+  cash flow. Revenue $142.9m (2016) to $454.1m (2025); operating cash flow per share $0.43 (2016) to $1.56 (2025). Sept 30, 2026: debt $2.89bn, cash $12m, goodwill $340m and intangibles $271m. Shares out
+  192.0m (diluted 156m in 2016-19, 197.6m in 2025). EV about $6.5bn, ~16x owner earnings. Risk screen: Webull news shows only JP Morgan cutting its target to $24 (Dec 10, 2026); the filings list includes
+  a 10-Q/A for Q2 2026 filed the same day as the original 10-Q (reason not checked); no going-concern, delisting, reverse split or auditor items seen; I did not read the filings or check tenant concentration.'
+market:
+  price: 18.27
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 191.95
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.23
+  dividends: 0
+  buybacks_net: null
+  equity_end: 5.83
+- year: 2017
+  revenue: null
+  net_income: 0.35
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.59
+- year: 2018
+  revenue: null
+  net_income: 0.44
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.06
+- year: 2019
+  revenue: null
+  net_income: 0.51
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.66
+- year: 2020
+  revenue: null
+  net_income: 0.44
+  dividends: 0.385
+  buybacks_net: null
+  equity_end: 15.79
+- year: 2021
+  revenue: null
+  net_income: 0.67
+  dividends: 1.02
+  buybacks_net: null
+  equity_end: 15.87
+- year: 2022
+  revenue: null
+  net_income: 0.72
+  dividends: 1.01
+  buybacks_net: null
+  equity_end: 16.62
+- year: 2023
+  revenue: null
+  net_income: 0.83
+  dividends: 0.94
+  buybacks_net: null
+  equity_end: 16.25
+- year: 2024
+  revenue: null
+  net_income: 0.86
+  dividends: 1.155
+  buybacks_net: null
+  equity_end: 15.92
+- year: 2025
+  revenue: null
+  net_income: 0.5
+  dividends: 1.16
+  buybacks_net: null
+  equity_end: 15.16
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 2886
+  lease_liabilities: 0
+  cash: 12
+  short_term_investments: 0
+  minority_interest: 128
+assumptions:
+  normalized_owner_earnings: 404
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.75
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

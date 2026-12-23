@@ -1,0 +1,46 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: JAN
+name: Janus Living, Inc.
+industry: real_estate
+type: financial
+status: too_hard
+too_hard_reason: Senior-housing REIT that listed on March 23, 2026 and raised about $2.2bn in three offerings in 2026; Webull shows only two years of figures (EPS -$0.28 in 2024, $0.04 in 2025, $0.03 TTM),
+  so normal per-share earnings of the enlarged company cannot be pinned down yet.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $0.03 (about 1,300x), book $13.28/share (2.73x; $1,012m minority interest, mainly Healthpeak''s operating partnership units, left out), dividend $0.0475 a month or $0.57 a year (1.6%). ROE
+  0.5% in 2025. Operating cash flow per share $0.71 (2024) and $0.76 (2025). Sept 30, 2026: assets $5.22bn, no debt shown by Webull, cash $338m, property $4.10bn net, goodwill and intangibles $423m. Q3
+  2026 revenue $268m (vs $150m a year earlier) and a $5.6m net loss; nine-month net income $37.1m included a $46.3m gain on a joint-venture buyout (10-Q). Price $36.31 is at its 52-week high ($22.41-36.63);
+  four brokers raised targets to $38-42 in December. Risk screen: the Q3 2026 10-Q shows no going-concern doubt and no material lawsuits; external management by a Healthpeak subsidiary ($3.8m fee in Q3),
+  Healthpeak holds 138.8m shares and 75.9m operating units; the last 20% of the 10-Q was not read.'
+market:
+  price: 36.31
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 234.37
+history:
+- year: 2024
+  revenue: null
+  net_income: -0.2789
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.2343
+- year: 2025
+  revenue: null
+  net_income: 0.0351
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.0876
+financial:
+  bvps: 13.28
+  sustainable_roe: 0.05
+  retention: 0.3
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

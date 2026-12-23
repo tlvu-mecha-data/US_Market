@@ -1,0 +1,77 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: HGTY
+name: Hagerty, Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: 'Changed its model on Jan 1, 2026: under a new Markel fronting arrangement its reinsurer now keeps 100% of the risk instead of 80%, commission income fell from $381m to $62m in nine months
+  and net income fell from $121m to $32m, so steady-state earnings of the new model cannot be read yet; even 2025 profit was only about 36x for all holders at today''s price.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $0.07 (211x), 2025 EPS $0.37. Book per Class A share $0.75 = shareholders'' equity $344.1m less $86.8m Series A convertible preferred, over 343.6m shares; the $408.1m minority interest (Class
+  V holders'' share of the operating company) is left out. For all holders together, common equity is about $665m or $1.94 per share (8.1x). No common dividend; $5.6m of preferred dividends in nine months
+  2026. ROE 3.1-10.1% 2020-25 except -23.9% in 2021. Operating cash flow per share rose from $0.15 (2019) to $0.64 (2025); nine-month 2026 operating cash flow $280m vs $190m. 2025 net income for all holders
+  $149m (after a tax benefit) on $5.37bn market value for 343.7m shares. Shares: 120.6m Class A and 223.1m Class V (10-Q); 18.9m Class A issued in 2026 on exchange of units. Sept 30, 2026: debt $246m, cash
+  $461m, investments $716m, goodwill and intangibles $205m. Risk screen: Webull news empty; Q3 2026 10-Q shows no going-concern language, Markel as a related party, and no buybacks; legal proceedings item
+  not read.'
+market:
+  price: 15.625
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 343.65
+history:
+- year: 2019
+  revenue: null
+  net_income: 0.0511
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.3314
+- year: 2020
+  revenue: null
+  net_income: 0.1235
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.3516
+- year: 2021
+  revenue: null
+  net_income: -0.5631
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.9713
+- year: 2022
+  revenue: null
+  net_income: 0.0954
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.1773
+- year: 2023
+  revenue: null
+  net_income: 0.0934
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.523
+- year: 2024
+  revenue: null
+  net_income: 0.1011
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.689
+- year: 2025
+  revenue: null
+  net_income: 0.3674
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.8997
+financial:
+  bvps: 0.75
+  sustainable_roe: 0.1
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

@@ -1,0 +1,92 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SMA
+name: SmartStop Self Storage REIT, Inc.
+industry: real_estate
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'Self-storage REIT that listed in 2025 after years as a non-traded REIT [Reference]. TTM EPS $0.58 (68x, after $78.6m of depreciation), book $20.65/share (1.9x; $104.5m minority interest, mainly
+  operating partnership units, left out of book and added to EV), dividends $1.60 in the last four quarters (4.1%). Owner earnings build: TTM operating income $72.5m plus depreciation $78.6m is ~$151m before
+  interest; less ~$15m for upkeep spending I assume, ~$135m for all holders [Inference]; cross-check, TTM operating cash flow $93.2m plus interest paid $49.3m is ~$142m. Revenue $109.5m (2019) to $281.1m
+  (2025) and $317.6m TTM, mostly from buying more stores. 2025 listing raised ~$731m of new stock and repaid $251m of debt; Webull''s per-share rows before 2025 look unadjusted for a share consolidation
+  at listing (book jumps from $6.08 to $21.32 while diluted shares fall from 96.6m to 47.3m) [Inference], so the per-share record is not comparable. Sept 30, 2026: debt $1.14bn, cash $31m, goodwill and
+  intangibles $96m. EV ~$3.38bn is ~25x owner earnings. Risk screen: news shows JP Morgan upgrading to Neutral ($42) and Raymond James Strong Buy ($44) in Nov-Dec 2026; filings are routine 10-Q/10-K; no
+  going-concern, delisting or auditor-change notice seen; did not check related-party dealings with its former external adviser or the managed REITs it sponsors.'
+market:
+  price: 39.23
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 55.37
+history:
+- year: 2019
+  revenue: null
+  net_income: -0.424
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.84
+- year: 2020
+  revenue: null
+  net_income: -0.914
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.21
+- year: 2021
+  revenue: null
+  net_income: -0.373
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.17
+- year: 2022
+  revenue: null
+  net_income: 0.066
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.64
+- year: 2023
+  revenue: null
+  net_income: -0.032
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.94
+- year: 2024
+  revenue: null
+  net_income: -0.195
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.08
+- year: 2025
+  revenue: null
+  net_income: -0.198
+  dividends: 1.205
+  buybacks_net: null
+  equity_end: 21.32
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 1138
+  lease_liabilities: 0
+  cash: 31
+  short_term_investments: 0
+  minority_interest: 104
+assumptions:
+  normalized_owner_earnings: 135
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 17
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

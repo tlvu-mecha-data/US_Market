@@ -1,0 +1,77 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PRCH
+name: Porch Group, Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: Lost money every year 2020-25 and common equity is only about $7.5m; profits now flow through a reciprocal insurance exchange it manages, two acquisitions are pending, and 16.2m shares
+  held by that exchange are registered for resale, so normal earnings per share cannot be pinned down.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $0.07 (348x), 2025 EPS -$0.03; common book $0.07/share ($7.5m; $22.1m minority interest left out), no dividend. Q3 2026 EPS $0.10 on revenue $143.9m; company raised 2026 revenue guidance
+  to $518-523m [Reference: Benzinga]. Book per share fell from $2.22 (2021) to -$0.23 (2025). Operating cash flow per share $0.63 in 2025, negative in 2020-22 and 2024. Sept 30, 2026: debt $404.3m, cash
+  and short-term investments $85.3m, goodwill $191.9m and intangibles $40.8m (tangible book negative). Webull snapshot shows 132.6m total shares versus 113.6m common shares on the Sept 30 balance sheet;
+  diluted shares rose from 36.3m (2020) to 103.7m (2025). Price is up from a 52-week low of $6.36. Risk screen: Oct 2026 prospectus registers 16,220,158 shares held by Porch Reciprocal Exchange for resale
+  (overhang) and Porch agreed in Oct 2026 to buy Allied Trust''s carrier and agency ($55m cash plus $50m deferred for the carrier, $95m for the agency, partly in PRCH shares) [Reference: Benzinga]; no going-concern
+  or delisting notice seen; I did not read the 10-Q.'
+market:
+  price: 22.82
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 113.61
+history:
+- year: 2019
+  revenue: null
+  net_income: 0.0
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.8
+- year: 2020
+  revenue: null
+  net_income: -1.96
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.31
+- year: 2021
+  revenue: null
+  net_income: -1.14
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.22
+- year: 2022
+  revenue: null
+  net_income: -1.61
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.81
+- year: 2023
+  revenue: null
+  net_income: -1.39
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.37
+- year: 2024
+  revenue: null
+  net_income: -0.33
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.36
+- year: 2025
+  revenue: null
+  net_income: -0.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.23
+financial:
+  bvps: 0.07
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

@@ -1,0 +1,87 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: GCMG
+name: GCM Grosvenor Inc.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'Up-C structure: Webull''s 202.88m shares (Sept 30, 2026) include the founders'' partnership units; only 59.5m are Class A shares that trade, and most of the profit is booked as minority interest
+  (2025: $96.7m of $142.0m), so EPS undercounts what each unit earns [Inference]. Shares here include the units, so minority interest is left at 0. TTM EPS $0.55 (22.5x), book $0.16/share (75x, not meaningful;
+  book was negative 2018-24), dividend $0.12 a quarter, $0.48 a year (3.9%). Owner earnings build: operating income for the four quarters to Sept 2026 was $157.6m ($54.7m, $20.5m, $35.5m, $46.9m) after
+  stock pay; taxed at a normal 25% that is ~$118m for all holders [Inference]. Cross-check: operating cash flow less capex was $175m in 2025 and ~$200m over the last four quarters, but that includes carried
+  interest timing and pays little tax. Revenue $430m (2020) to $558m (2025). Sept 30, 2026: debt $361m (term loan), cash $196m, goodwill $29m. EV ~$2.67bn is ~22.6x owner earnings. 2016-19 rows on Webull
+  are the SPAC shell and pre-listing share counts, so history starts in 2020. Risk screen: Webull news shows only an RBC initiation (Sector Perform, $15 target, Dec 10, 2026); filings list shows routine
+  10-Q/10-K only, no going-concern, delisting, auditor-change or reverse-split notice seen; did not read the 10-K''s related-party section (founder Michael Sacks controls the vote) or check daily dollar
+  volume beyond today''s 26,555 shares (~$0.3m).'
+market:
+  price: 12.345
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 202.88
+history:
+- year: 2020
+  revenue: null
+  net_income: 0.099
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.159
+- year: 2021
+  revenue: null
+  net_income: 0.282
+  dividends: 0.33
+  buybacks_net: null
+  equity_end: -0.137
+- year: 2022
+  revenue: null
+  net_income: 0.281
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: -0.107
+- year: 2023
+  revenue: null
+  net_income: 0.068
+  dividends: 0.55
+  buybacks_net: null
+  equity_end: -0.148
+- year: 2024
+  revenue: null
+  net_income: 0.098
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: -0.146
+- year: 2025
+  revenue: null
+  net_income: 0.417
+  dividends: 0.45
+  buybacks_net: null
+  equity_end: 0.133
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 361
+  lease_liabilities: 0
+  cash: 196
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 118
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.07
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.25
+  buy_price_override: null

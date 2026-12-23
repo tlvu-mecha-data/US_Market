@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BBAR
+name: Banco BBVA Argentina S.A.
+industry: banks
+type: financial
+status: too_hard
+too_hard_reason: Argentine bank reporting in pesos restated for very high inflation; earnings in US dollars can't be read from Webull's peso figures, and peso devaluation and rate swings rule results; Q3
+  2026 EPS of $0.18 missed estimates by more than half.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Price and shares are per ADS (204.24m ADS equivalents per the snapshot; 612.71m ordinary shares). TTM EPS $1.12 per ADS (9.2x), book $15.10 per ADS (0.68x, Webull snapshot figure in dollars), yield
+  1.5%. Peso figures: ROE 8.1-27.9% 2016-25 (8.1% in 2025, down from 17.5% in 2024); loan loss provisions rose from ARS 218bn (2024) to ARS 805bn (2025); Sept 30, 2026 assets ARS 30.3tn, loans ARS 14.3tn,
+  deposits ARS 20.4tn, minority interest ARS 151bn left out. Webull''s history below is in pesos (EPS and book per ADS from the indicators table, DPS per ordinary share from the income statement), so it
+  can''t be compared with the dollar price. Price down 54% from a 52-week high of $22.30. Risk screen: news shows UBS cutting its target to $11 (Dec 17, 2026) and the Q3 miss; filings are routine 6-K/20-F
+  for a foreign issuer; no delisting or going-concern notice seen; did not read the filings; controlled by Spain''s BBVA [Reference].'
+market:
+  price: 10.27
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 204.24
+history:
+- year: 2016
+  revenue: null
+  net_income: 20.36
+  dividends: 2.42
+  buybacks_net: null
+  equity_end: 91.98
+- year: 2017
+  revenue: null
+  net_income: 23.58
+  dividends: 1.49
+  buybacks_net: null
+  equity_end: 146.55
+- year: 2018
+  revenue: null
+  net_income: 47.08
+  dividends: 0
+  buybacks_net: null
+  equity_end: 188.78
+- year: 2019
+  revenue: null
+  net_income: 96.52
+  dividends: 0
+  buybacks_net: null
+  equity_end: 495.13
+- year: 2020
+  revenue: null
+  net_income: 81.61
+  dividends: 0
+  buybacks_net: null
+  equity_end: 751.0
+- year: 2021
+  revenue: null
+  net_income: 202.04
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1520.35
+- year: 2022
+  revenue: null
+  net_income: 287.97
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1765.01
+- year: 2023
+  revenue: null
+  net_income: 805.64
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6885.0
+- year: 2024
+  revenue: null
+  net_income: 1729.57
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12626.84
+- year: 2025
+  revenue: null
+  net_income: 1224.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16807.75
+financial:
+  bvps: 15.1
+  sustainable_roe: 0.08
+  retention: 0.8
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

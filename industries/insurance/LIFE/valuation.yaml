@@ -1,0 +1,53 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: LIFE
+name: Ethos Technologies Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: Online life-insurance seller that listed in 2026 with only three years of figures (EPS $0.03, $0.78, $1.14 for 2023-25), a trailing loss after a $163m operating loss in Q1 2026 (likely
+  listing-related stock pay), and an operating margin that fell to under 2% in Q3 2026 while revenue doubled; normal earnings cannot be pinned down yet.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Webull snapshot: TTM EPS -$2.82, book $7.88/share (5.9x; equity $512m on 65.0m shares, no preferred), no dividend; 52-week range $9.45-49.98; market value ~$3.0bn. Revenue $159.8m (2023), $254.9m
+  (2024), $387.6m (2025) and $728.0m for the four quarters to Sept 2026 (Q3 2026 $235.2m vs Q4 2025 $110.1m). Operating income $72.9m in 2025, then -$163.3m (Q1 2026, with operating costs of $353m), $18.1m
+  (Q2) and $3.8m (Q3). The Q1 loss is probably stock pay tied to the listing [Inference; not checked]. Sept 30, 2026: cash and short-term investments $221m, long-term receivables $315m (likely commissions
+  expected on future renewals [Inference]), debt $15m. ROE 18.0% (2024) and 21.0% (2025). Diluted shares 62.6m (2023-25), 69.2m in Q3 2026. Risk screen: Webull news shows only its addition to the Russell
+  3000 in Dec 2026; filings are one 10-K (Mar 2026) and three 10-Qs; no going-concern, delisting, reverse split or auditor items seen; I could not check how the long-term commission receivable is estimated
+  or read the filings.'
+market:
+  price: 46.6
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 64.98
+history:
+- year: 2023
+  revenue: null
+  net_income: 0.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.91
+- year: 2024
+  revenue: null
+  net_income: 0.78
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.75
+- year: 2025
+  revenue: null
+  net_income: 1.14
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.07
+financial:
+  bvps: 7.88
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

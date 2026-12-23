@@ -1,0 +1,109 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SII
+name: Sprott Inc.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'TTM EPS $4.43 (21.9x), book $15.59/share (6.2x; goodwill and intangibles $196m, so tangible book ~$7.9/share), dividend now $0.50 a quarter after $0.40, $2.00 a year (2.1%). ROE 3.8-19.5% 2016-25
+  (19.5% in 2025). EPS rose from $0.95 (2016) to $2.61 (2025) with shares about flat (24.8m to 25.8m diluted). Revenue swings with gold, silver and uranium prices and fund flows: quarterly revenue was $142.9m
+  (Q1 2026), $80.2m (Q2) and $75.1m (Q3). Price is down 42% from a 52-week high of $167.74. Owner earnings build: TTM net income $114.2m was boosted by a strong Q1; 2025 net income was $67.3m and 2025 operating
+  cash flow less capex $95.8m; I use ~$90m as a normal year for all holders [Inference]. No debt, cash $203m (Sept 30, 2026). EV ~$2.30bn is ~25.5x owner earnings. Risk screen: news shows Sprott''s Physical
+  Uranium Trust (a fund it manages, not Sprott itself) in talks for an all-share merger with Yellow Cake (Dec 18, 2026), which would grow assets it manages; filings are routine 6-Ks for a Canadian issuer;
+  no going-concern, delisting, auditor-change or reverse-split notice seen; did not read the 6-K texts or check insider ownership.'
+market:
+  price: 97.21
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 25.7
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.945
+  dividends: 0.89
+  buybacks_net: null
+  equity_end: 10.99
+- year: 2017
+  revenue: null
+  net_income: 1.1
+  dividends: 0.87
+  buybacks_net: null
+  equity_end: 10.6
+- year: 2018
+  revenue: null
+  net_income: 0.883
+  dividends: 0.86
+  buybacks_net: null
+  equity_end: 11.01
+- year: 2019
+  revenue: null
+  net_income: 0.398
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 11.12
+- year: 2020
+  revenue: null
+  net_income: 1.046
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 11.74
+- year: 2021
+  revenue: null
+  net_income: 1.281
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 11.65
+- year: 2022
+  revenue: null
+  net_income: 0.673
+  dividends: 1.25
+  buybacks_net: null
+  equity_end: 10.95
+- year: 2023
+  revenue: null
+  net_income: 1.603
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 12.03
+- year: 2024
+  revenue: null
+  net_income: 1.905
+  dividends: 1.1
+  buybacks_net: null
+  equity_end: 12.54
+- year: 2025
+  revenue: null
+  net_income: 2.608
+  dividends: 1.4
+  buybacks_net: null
+  equity_end: 14.24
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 203
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 90
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.06
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

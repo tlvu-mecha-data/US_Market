@@ -1,0 +1,76 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: DAVE
+name: Dave Inc.
+industry: consumer_finance
+type: financial
+status: too_hard
+too_hard_reason: Lost money every year 2020-23 and has only two profitable years (2024-25, and 2025 was helped by a $27.8m tax benefit); profits rest on fees from small cash advances to stretched consumers,
+  and a Department of Justice lawsuit against the company is still open, so normal earnings cannot be pinned down yet.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $13.66 (17.1x), 2025 EPS $13.53 on net income $195.9m after an income tax credit of $27.8m (pre-tax profit $168.0m); book $21.40/share (10.9x; no preferred), no dividend. Revenue grew from
+  $76.2m (2019) to $554.2m (2025). ROE -177% to +73% 2020-25 (negative 2020-23). Operating cash flow per share $2.78 (2023), $9.61 (2024), $21.40 (2025). Sept 30, 2026: cash and short-term investments $313.3m,
+  debt $268.5m ($75.0m credit facility plus $193.5m of convertible notes issued in 2026), intangibles $14.7m. Bought back 1,010,312 shares for $213.3m in the first nine months of 2026; 12.79m shares (11.48m
+  Class A plus 1.31m Class V per the Q3 10-Q). Price is down 49% from a 52-week high of $458.25. Risk screen: the Q3 2026 10-Q names a Department of Justice lawsuit against Dave and shows a legal settlement
+  accrual of $10.0m (up from $7.8m); no going-concern language, reverse split or pending merger seen; I could not read the legal proceedings section itself.'
+market:
+  price: 233.71
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 12.79
+history:
+- year: 2019
+  revenue: null
+  net_income: 0.07
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.94
+- year: 2020
+  revenue: null
+  net_income: -0.6
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.85
+- year: 2021
+  revenue: null
+  net_income: -1.72
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.66
+- year: 2022
+  revenue: null
+  net_income: -11.12
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.03
+- year: 2023
+  revenue: null
+  net_income: -4.07
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.17
+- year: 2024
+  revenue: null
+  net_income: 4.19
+  dividends: 0
+  buybacks_net: null
+  equity_end: 14.07
+- year: 2025
+  revenue: null
+  net_income: 13.53
+  dividends: 0
+  buybacks_net: null
+  equity_end: 26.03
+financial:
+  bvps: 21.4
+  sustainable_roe: 0.2
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 2.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

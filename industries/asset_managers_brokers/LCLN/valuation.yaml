@@ -1,0 +1,53 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: LCLN
+name: Lincoln International
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: Listed only on May 20, 2026; Webull has three years of pre-IPO results (2023-25) when it was a partnership paying partners differently, and the public company owns only part of the business
+  (Up-C structure with $322.5m minority interest), so normal per-share earnings after IPO costs and new stock pay cannot be pinned down yet.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Mid-market investment bank (M&A and capital advisory, valuations and opinions). TTM EPS $0.35 (78x); quarterly EPS $1.60 (Q3 2025, pre-IPO), $0.06 (Q1 2026), $0.01 (Q2 2026, IPO quarter with an
+  operating loss of $15.9m) and $0.27 (Q3 2026). Pre-IPO EPS $5.15 (2023), $5.08 (2024), $6.76 (2025) on a fixed 31.66m shares. Revenue $518.3m (2023) to $783.8m (2025); Q3 2026 revenue $293.7m. Class A
+  book $4.09/share ($148.8m; $322.5m minority interest left out), 6.6x. First dividend $0.07 a quarter (Q3 2026; Webull yield 1.0%). Sept 30, 2026: cash $363.1m, debt $101.9m, goodwill $277.9m and intangibles
+  $65.7m. Webull snapshot shows 103.8m total shares versus 36.4m Class A on the balance sheet, so most of the company is held through partner units [Inference]. Thin trading: 2,153 shares (about $58K) had
+  traded by the snapshot on Dec 23; check volume before buying. Risk screen: Webull stock news empty; news search since Jan 2026 shows the IPO, analyst initiations (targets $24-30) and Q2 results; no going-concern,
+  delisting, reverse split or regulator action seen; I did not read its filings.'
+market:
+  price: 27.07
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 36.37
+history:
+- year: 2023
+  revenue: null
+  net_income: 5.15
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.41
+- year: 2024
+  revenue: null
+  net_income: 5.08
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.08
+- year: 2025
+  revenue: null
+  net_income: 6.76
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.62
+financial:
+  bvps: 4.09
+  sustainable_roe: 0.2
+  retention: 0.8
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 3.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

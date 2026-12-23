@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: TFSL
+name: TFS Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Holding company of Third Federal Savings, a Cleveland mortgage savings bank; fiscal year ends Sept 30. FY2026 EPS $0.354 (39x), book $7.15/share (1.94x; equity $2.01bn on 280.4m shares, no preferred,
+  intangibles only $8.8m so tangible book is about the same), dividend $1.165 in FY2026 (Webull yield 9.1%). The dividend per share is about 3x EPS, yet book per share still rose from $6.01 (2017) to $7.15
+  (2026), which fits a majority holder (a mutual holding company) waiving its dividends [Inference; the waiver is my general knowledge, not checked in filings], so I set kept share at 30%. ROE 4.0-5.3%
+  every year FY2017-26 (5.2% in FY2026). Net interest income $322m on $18.2bn of assets; loan-loss provisions near zero or negative every year. Funding: $10.2bn deposits plus $5.7bn of other borrowings.
+  Shares 279-280m for a decade. Risk screen: Webull news shows only a new CFO (James LaRocca from Jan 5, 2027) and the filings list is routine 10-K and 10-Qs; no going-concern, delisting, reverse split
+  or auditor items seen; I did not read the filings or check the mutual-holding-company conversion status.'
+market:
+  price: 13.91
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 280.42
+history:
+- year: 2017
+  revenue: null
+  net_income: 0.32
+  dividends: 0.545
+  buybacks_net: null
+  equity_end: 6.01
+- year: 2018
+  revenue: null
+  net_income: 0.3
+  dividends: 0.76
+  buybacks_net: null
+  equity_end: 6.27
+- year: 2019
+  revenue: null
+  net_income: 0.28
+  dividends: 1.02
+  buybacks_net: null
+  equity_end: 6.06
+- year: 2020
+  revenue: null
+  net_income: 0.29
+  dividends: 1.11
+  buybacks_net: null
+  equity_end: 5.97
+- year: 2021
+  revenue: null
+  net_income: 0.29
+  dividends: 1.1225
+  buybacks_net: null
+  equity_end: 6.17
+- year: 2022
+  revenue: null
+  net_income: 0.26
+  dividends: 1.13
+  buybacks_net: null
+  equity_end: 6.57
+- year: 2023
+  revenue: null
+  net_income: 0.26
+  dividends: 1.13
+  buybacks_net: null
+  equity_end: 6.87
+- year: 2024
+  revenue: null
+  net_income: 0.28
+  dividends: 1.13
+  buybacks_net: null
+  equity_end: 6.64
+- year: 2025
+  revenue: null
+  net_income: 0.32
+  dividends: 1.13
+  buybacks_net: null
+  equity_end: 6.75
+- year: 2026
+  revenue: null
+  net_income: 0.35
+  dividends: 1.165
+  buybacks_net: null
+  equity_end: 7.15
+financial:
+  bvps: 7.15
+  sustainable_roe: 0.05
+  retention: 0.3
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.7
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

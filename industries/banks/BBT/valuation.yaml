@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BBT
+name: Beacon Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Formed when Berkshire Hills Bancorp and Brookline Bancorp combined in 2025 [Reference]. TTM EPS $3.21 (8.4x), but that includes Q4 2025, when a $59.1m release of loan loss reserves lifted EPS to
+  $1.17; the first nine months of 2026 earned $2.05 ($0.55, $0.77, $0.73), about $2.75-3.00 a year, ~10% on book in Q2-Q3. Book $29.88/share (0.90x; no preferred stock, total equity $2.52bn / 84.32m shares).
+  Goodwill and intangibles $522m, so tangible book ~$23.69/share (1.14x). Unrealized losses in equity $92m. Dividend $0.3225 a quarter, $1.29 a year (4.8%). ROE 4.3-10.0% 2016-25 apart from a 2020 loss
+  (goodwill write-down; EPS -$10.61), 4.9% in 2025 with merger costs. Webull''s history mixes the two predecessors: 2016-23 match Berkshire Hills (43-50m shares), the 2024 row (89.3m shares, $68.7m profit)
+  looks like Brookline''s, and 2025 is the combined bank [Inference]. Sept 30, 2026: assets $21.9bn, loans $17.4bn, deposits $18.2bn. Risk screen: news shows new CEO Sean Gray from Sept 21, 2026, a $125m
+  buyback plan, Q1 2026 adjusted EPS missing estimates, and a CRE-to-capital ratio cut to 295% (Q3 call summary); filings list is routine 10-Q/10-K; no going-concern, delisting or auditor-change notice
+  seen; did not read the filings.'
+market:
+  price: 26.89
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 84.32
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.88
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 30.65
+- year: 2017
+  revenue: null
+  net_income: 1.39
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 33.04
+- year: 2018
+  revenue: null
+  net_income: 2.27
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 34.19
+- year: 2019
+  revenue: null
+  net_income: 1.95
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 35.47
+- year: 2020
+  revenue: null
+  net_income: -10.61
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 23.37
+- year: 2021
+  revenue: null
+  net_income: 2.39
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 24.3
+- year: 2022
+  revenue: null
+  net_income: 2.02
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 21.51
+- year: 2023
+  revenue: null
+  net_income: 1.6
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 23.27
+- year: 2024
+  revenue: null
+  net_income: 0.77
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 25.15
+- year: 2025
+  revenue: null
+  net_income: 1.03
+  dividends: 1.005
+  buybacks_net: null
+  equity_end: 29.7
+financial:
+  bvps: 29.88
+  sustainable_roe: 0.09
+  retention: 0.55
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

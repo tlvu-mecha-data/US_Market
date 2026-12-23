@@ -1,0 +1,65 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: MRX
+name: Marex Group Ltd
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Commodities and financial-markets broker and clearer; valued on book like a financial because its $23.7bn of debt is mostly client financing and repo, not enterprise debt. TTM EPS $6.17 (9.8x),
+  or $5.69 without a $35.4m one-off gain in Q2 2026; latest quarter $1.67. Common book $20.30/share (2.99x) after taking out $500m shown by Webull as other equity, which I take to be Additional Tier 1 notes
+  because Webull also deducts their coupons from common profit ($13.3m a year 2023-25, $9.8m in Q3 2026) [Inference; amount not confirmed in a filing]; Webull''s $27.21 includes it. Dividend $0.16 a quarter
+  or $0.64 a year (1.1%). ROE 17.0-27.5% 2022-25 on Webull book; TTM common profit ~$427m on $1.47bn common book is ~29% (my calc). Sept 30, 2026: assets $45.4bn, cash and short-term investments $25.5bn,
+  goodwill and intangibles $391m (tangible common ~$14.90/share). Diluted shares 70.8m (2021-23), 76.1m (2025 average), 72.5m (Q3 2026). Earnings have been helped by high interest rates and volatile markets.
+  Risk screen: Webull news empty; filings list shows the company renamed from Marex Group plc to Marex Group Ltd in mid-2026; 2025 20-F risk factors mention a US$28.9m close-out claim by Ocean Freight Trident
+  in the English High Court, an arbitration with DK Trading over crude oil, and regulator requests after FTX; the Q3 2026 release exhibit and the rest of the 20-F were not read.'
+market:
+  price: 60.74
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 72.35
+history:
+- year: 2021
+  revenue: null
+  net_income: 0.7978
+  dividends: 0
+  buybacks_net: null
+  equity_end: 6.7455
+- year: 2022
+  revenue: null
+  net_income: 1.2935
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.5696
+- year: 2023
+  revenue: null
+  net_income: 1.8074
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.9562
+- year: 2024
+  revenue: null
+  net_income: 2.7192
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.7948
+- year: 2025
+  revenue: null
+  net_income: 3.8738
+  dividends: 0.59
+  buybacks_net: null
+  equity_end: 16.3987
+financial:
+  bvps: 20.3
+  sustainable_roe: 0.2
+  retention: 0.8
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.6
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

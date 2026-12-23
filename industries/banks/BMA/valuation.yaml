@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BMA
+name: Banco Macro S.A.
+industry: banks
+type: financial
+status: too_hard
+too_hard_reason: 'Argentine bank reporting in inflation-adjusted pesos: Webull''s history is in ARS (book per ADS rose from 427 to 81,828 pesos 2016-25 mostly from inflation), so earnings and book in US
+  dollars over a cycle cannot be read from the tools, and ROE swings from 5.6% to 45% with currency and policy moves.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'ADS (10 Class B shares) of a large private Argentine bank. Webull snapshot in USD: TTM EPS $5.90 (10.2x), book $73.70 per ADS (0.82x), yield 2.4%; 52-week range $46.86-103.02. Q3 2026 EPS $0.80
+  per ADS vs $1.44 expected (Benzinga, Nov 27). Sept 30, 2026 (ARS): equity 6.73 trillion on 639.4m shares (about 10,528 pesos a share), assets 26.5 trillion, net loans 12.0 trillion, deposits 15.2 trillion,
+  intangibles 212bn, minority interest 3.8bn (left out); no preferred shown. ROE in pesos 5.6-45.3% 2016-25 (5.6% in 2025, 9.9% in 2024). Shares about 639-661m since 2018. Risk screen: Webull news shows
+  analyst target cuts (UBS to $70, JP Morgan to $73, Dec 2026) and an earnings miss; no going-concern, delisting or reverse split items seen; I did not check the filings list or Argentine regulatory, currency-control
+  or sovereign-debt exposure.'
+market:
+  price: 60.13
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 63.94
+history:
+- year: 2016
+  revenue: null
+  net_income: 111.89
+  dividends: 14.9
+  buybacks_net: null
+  equity_end: 427.17
+- year: 2017
+  revenue: null
+  net_income: 159.89
+  dividends: 12.0
+  buybacks_net: null
+  equity_end: 694.9
+- year: 2018
+  revenue: null
+  net_income: 237.91
+  dividends: 50.0
+  buybacks_net: null
+  equity_end: 1904.82
+- year: 2019
+  revenue: null
+  net_income: 414.07
+  dividends: 100.0
+  buybacks_net: null
+  equity_end: 2232.57
+- year: 2020
+  revenue: null
+  net_income: 575.24
+  dividends: 200.0
+  buybacks_net: null
+  equity_end: 3495.59
+- year: 2021
+  revenue: null
+  net_income: 826.27
+  dividends: 156.4
+  buybacks_net: null
+  equity_end: 7267.84
+- year: 2022
+  revenue: null
+  net_income: 673.09
+  dividends: 530.7
+  buybacks_net: null
+  equity_end: 8013.76
+- year: 2023
+  revenue: null
+  net_income: 9059.28
+  dividends: 0
+  buybacks_net: null
+  equity_end: 31969.36
+- year: 2024
+  revenue: null
+  net_income: 4739.13
+  dividends: 0
+  buybacks_net: null
+  equity_end: 63331.76
+- year: 2025
+  revenue: null
+  net_income: 4077.47
+  dividends: 0
+  buybacks_net: null
+  equity_end: 81828.38
+financial:
+  bvps: 73.7
+  sustainable_roe: 0.05
+  retention: 0.5
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

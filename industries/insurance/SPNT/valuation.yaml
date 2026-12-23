@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SPNT
+name: SiriusPoint Ltd.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.98 (6.5x) includes a $222.4m one-off gain in Q4 2025; 2025 EPS $3.64, Webull normalized 2025 EPS $2.09; 2026 EPS $0.82, $0.58 and $0.75 for Q1-Q3 ($2.14 for nine months). Book $19.37/share
+  (1.33x), no dividend. Preferred: Webull income statements deduct $16.3m (2025) and $2.7m (Q1 2026) before common profit and nothing in Q2-Q3 2026, and the Sept 30 balance sheet shows no preferred line,
+  so nothing was taken out of book; $1.1m minority interest left out. ROE -21% to +21% 2016-25 (losses in 2018 and 2022); book per share $13.28 (2016) to $21.11 (2025), $19.37 now. Diluted shares cut from
+  169.5m (2024) to 121.6m (2025) and 117.2m (Q3 2026). Sept 30, 2026: assets $12.62bn, debt $667.5m, goodwill $46.0m and intangibles $158.8m (tangible book ~$17.59/share). Q3 2026 call: operating ROE 17.6%
+  year to date, a loss portfolio transfer with RiverStone on old run-off reserves freeing over $200m, $300m returned in 2026 [Reference: Benzinga call summary]. Risk screen: Webull stock news empty; news
+  search since Jan 2026 shows reorganization and the RiverStone deal, no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read the 10-Q.'
+market:
+  price: 25.83
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 115.03
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.26
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.28
+- year: 2017
+  revenue: null
+  net_income: 2.64
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.03
+- year: 2018
+  revenue: null
+  net_income: -3.27
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.86
+- year: 2019
+  revenue: null
+  net_income: 2.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 15.01
+- year: 2020
+  revenue: null
+  net_income: 1.53
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.36
+- year: 2021
+  revenue: null
+  net_income: 0.3
+  dividends: 0
+  buybacks_net: null
+  equity_end: 15.46
+- year: 2022
+  revenue: null
+  net_income: -2.51
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.79
+- year: 2023
+  revenue: null
+  net_income: 2.0
+  dividends: 0
+  buybacks_net: null
+  equity_end: 14.95
+- year: 2024
+  revenue: null
+  net_income: 1.04
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.64
+- year: 2025
+  revenue: null
+  net_income: 3.64
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.11
+financial:
+  bvps: 19.37
+  sustainable_roe: 0.11
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

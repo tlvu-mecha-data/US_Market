@@ -1,0 +1,82 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: COMP
+name: Compass, Inc.
+industry: real_estate
+type: financial
+status: too_hard
+too_hard_reason: Lost money every year 2016-2025 (EPS -$0.16 to -$1.51) and only turned profitable in 2026 right after buying Anywhere Real Estate for $2.57bn (162.1m new shares), so normal earnings of
+  the combined brokerage cannot be read yet; goodwill and intangibles exceed equity, so tangible book is negative.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $0.14 (71x), book $4.10/share (2.51x; $8m minority interest left out, no preferred), no dividend. Nine months to Sept 2026: revenue $10.9bn, net income $177m, operating cash flow $282m (10-Q).
+  Operating cash flow per share $0.24 (2024) and $0.38 (2025) after negative years 2018-23. Sept 30, 2026: debt $3.33bn, cash $841m, goodwill $2.64bn and intangibles $3.02bn, so tangible book is about -$2.5bn
+  (-$3.29/share). Shares rose from 326m diluted (2021) to 765.5m after the Anywhere deal (Jan 9, 2026) and smaller share-paid deals (Christie''s 3.7m shares). Price $10.29 vs 52-week range $6.37-13.96.
+  Risk screen: Webull news shows a delayed $380m asset-backed deal after a data-center outage (Bloomberg via Benzinga) and analyst upgrades; the 10-Q lists antitrust class actions over commissions and merger
+  review as risks; legal proceedings item not read; no going-concern language seen.'
+market:
+  price: 10.29
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 765.48
+history:
+- year: 2018
+  revenue: null
+  net_income: -0.5784
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.1795
+- year: 2019
+  revenue: null
+  net_income: -1.0028
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.1816
+- year: 2020
+  revenue: null
+  net_income: -0.6983
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.6122
+- year: 2021
+  revenue: null
+  net_income: -1.5141
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.0617
+- year: 2022
+  revenue: null
+  net_income: -1.4048
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.1803
+- year: 2023
+  revenue: null
+  net_income: -0.6887
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.8841
+- year: 2024
+  revenue: null
+  net_income: -0.3079
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.7978
+- year: 2025
+  revenue: null
+  net_income: -0.1041
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.3878
+financial:
+  bvps: 4.1
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 2.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

@@ -323,3 +323,123 @@ Dairy-calf health products (First Defense). Net losses every year 2020-2025; 202
 ## 2026-12-23 — LGCL — Too hard (Duet, gap queue micro-cap)
 - LGCL: Too hard. Price down from $311 to $0.91 in a year; no balance sheet data.
 - Revisit: not soon.
+
+## 2026-12-23 — AB (AllianceBernstein Holding) — Watch, buy $28.31 (Duet)
+- Price $31.05 (Webull, Dec 23). No-debt pass-through of AllianceBernstein profits paying out ~all of TTM EPS $3.38 (9.2x, 11.2% yield); price ~10% above buy. ~17%/yr at today's price. Write-up: industries/asset_managers_brokers/AB/.
+
+## 2026-12-23 — ARX (Accelerant Holdings) — Too hard (Duet)
+- Price $20.03 (Webull, Dec 23). Agreed to a $20.25 cash takeover by Thoma Bravo affiliates (plus a daily ticking amount), closing expected H1 2027; price tracks the deal. Write-up: industries/insurance/ARX/.
+
+## 2026-12-23 — BBAR (Banco BBVA Argentina) — Too hard (Duet)
+- Price $10.27 (Webull, Dec 23). Argentine bank at 0.68x book and 9.2x TTM EPS, but peso figures restated for inflation can't be read in dollars and ROE fell to 8% in 2025. Write-up: industries/banks/BBAR/.
+
+## 2026-12-23 — BBT (Beacon Financial) — Watch, buy $17.69 (Duet)
+- Price $26.89 (Webull, Dec 23). New England bank from the 2025 Berkshire Hills-Brookline combination at 0.90x book, but ROE has been under 10% for most of the decade and TTM EPS is flattered by a reserve release. ~9%/yr at today's price. Write-up: industries/banks/BBT/.
+
+## 2026-12-23 — BLSH (Bullish) — Too hard (Duet)
+- Price $24.85 (Webull, Dec 23). Crypto exchange whose profits and losses swing by billions with crypto prices while the exchange itself loses money at the operating line. Write-up: industries/asset_managers_brokers/BLSH/.
+
+## 2026-12-23 — BMA (Banco Macro) — Too hard (Duet)
+- Price $60.13 (Webull, Dec 23). Argentine bank at 0.82x book, but its history is in inflation-adjusted pesos, so earnings and book in dollars over a cycle cannot be read and ROE swings 5-45%. Write-up: industries/banks/BMA/.
+
+## 2026-12-23 — BNL (Broadstone Net Lease) — Watch, buy $3.34 (Duet)
+- Price $18.27 (Webull, Dec 23). Steady net-lease REIT with a 6.4% yield, but about 16x owner earnings with $2.9bn of debt and slow growth leaves little room. About 5%/yr at today's price. Write-up: industries/real_estate/BNL/.
+
+## 2026-12-23 — BULL (Webull Corp) — Too hard (Duet)
+- Price $3.95 (Webull, Dec 23). Online broker with per-share losses every year 2022-25 and profit only in the last two quarters; 59x TTM EPS. Webull is also the data source. Write-up: industries/asset_managers_brokers/BULL/.
+
+## 2026-12-23 — CBC (Central Bancompany) — Watch, buy $13.29 (Duet)
+- Price $33.80 (Webull, Dec 23). Well-capitalized Missouri bank earning ~11% on book, but at 2.1x book the price is far above value. ~-1%/yr at today's price. Write-up: industries/banks/CBC/.
+
+## 2026-12-23 — CLBK (Columbia Financial) — Watch, buy $2.52 (Duet)
+- Price $9.72 (Webull, Dec 23). Just finished a second-step conversion and bought Northfield (July 2026); 0.83x book but ROE has been ~5% for a decade and equity is 18% of assets; CFO resigned Dec 18. ~5%/yr at today's price. Write-up: industries/banks/CLBK/.
+
+## 2026-12-23 — COMP (Compass Inc.) — Too hard (Duet)
+- Price $10.29 (Webull, Dec 23). Lost money every year to 2025 and turned profitable only after the Jan 2026 Anywhere merger; tangible book is negative. Write-up: industries/real_estate/COMP/.
+
+## 2026-12-23 — DAVE (Dave Inc.) — Too hard (Duet)
+- Price $233.71 (Webull, Dec 23). Cash-advance app with only two profitable years after four loss years, 2025 helped by a tax credit, and an open DOJ lawsuit; normal earnings can't be pinned down. Write-up: industries/consumer_finance/DAVE/.
+
+## 2026-12-23 — DX (Dynex Capital) — Rejected (Duet)
+- Price $10.11 (Webull, Dec 23). Mortgage REIT whose book per share fell by more than half since 2016 while share count rose ~16x; 20% yield paid partly out of shrinking book. Write-up: industries/real_estate/DX/.
+
+## 2026-12-23 — FRHC (Freedom Holding) — Too hard (Duet)
+- Price $192.74 (Webull, Dec 23). SEC charged the company and its CEO with fraud on Dec 4, 2026 over US shares shown to overseas customers but never bought; figures can't be relied on until that is settled. Write-up: industries/asset_managers_brokers/FRHC/.
+
+## 2026-12-23 — GCMG (GCM Grosvenor) — Watch, buy $5.78 (Duet)
+- Price $12.35 (Webull, Dec 23). Steady alternatives fee manager, but EV is ~23x taxed operating income (~$118m) and founders control it through an Up-C. ~3%/yr at today's price. Write-up: industries/asset_managers_brokers/GCMG/.
+
+## 2026-12-23 — GLXY (Galaxy Digital) — Too hard (Duet)
+- Price $9.41 (Webull, Dec 23). Crypto dealer and asset manager building a debt-funded AI data-center campus; profits swing with crypto prices and a court just awarded BitGo $100m against it. Write-up: industries/asset_managers_brokers/GLXY/.
+
+## 2026-12-23 — HG (Hamilton Insurance Group) — Watch, buy $23.37 (Duet)
+- Price $36.16 (Webull, Dec 23). Specialty insurer and reinsurer at 1.21x book with ROE of 14-22% in 2023-25, but much of the profit is Two Sigma fund gains and catastrophe losses can swing results. About 9%/yr at today's price. Write-up: industries/insurance/HG/.
+
+## 2026-12-23 — HGTY (Hagerty) — Too hard (Duet)
+- Price $15.62 (Webull, Dec 23). New Markel fronting deal from Jan 2026 means Hagerty Re keeps all the risk; nine-month profit fell from $121m to $32m and steady earnings can't be read yet. Write-up: industries/insurance/HGTY/.
+
+## 2026-12-23 — IFS (Intercorp Financial Services) — Watch, buy $34.70 (Duet)
+- Price $46.96 (Webull, Dec 23). Peruvian bank group with ROE mostly 15-19% at 8.5x earnings and 1.35x book; emerging-market discount used. ~12%/yr at today's price. Write-up: industries/banks/IFS/.
+
+## 2026-12-23 — IOND (Ionic Digital) — Too hard (Duet)
+- Price $55.27 (Webull, Dec 23). Bitcoin miner with losses in 2022, 2023 and 2025 and negative operating cash flow every year; 2.8x book. Write-up: industries/asset_managers_brokers/IOND/.
+
+## 2026-12-23 — JAN (Janus Living) — Too hard (Duet)
+- Price $36.31 (Webull, Dec 23). New senior-housing REIT (Healthpeak-managed) with two years of figures and about $2.2bn raised in 2026; normal per-share earnings not readable yet. Write-up: industries/real_estate/JAN/.
+
+## 2026-12-23 — LCLN (Lincoln International) — Too hard (Duet)
+- Price $27.07 (Webull, Dec 23). Mid-market investment bank listed May 2026; only three pre-IPO partnership years, TTM EPS $0.35 (78x) after IPO costs, most of the company held through partner units, thin trading. Write-up: industries/asset_managers_brokers/LCLN/.
+
+## 2026-12-23 — LIFE (Ethos Technologies) — Too hard (Duet)
+- Price $46.60 (Webull, Dec 23). Fast-growing online life-insurance seller, but only three years of figures, a trailing loss after a big Q1 2026 charge and a Q3 margin under 2%, so normal earnings cannot be pinned down. Write-up: industries/insurance/LIFE/.
+
+## 2026-12-23 — MAAS (Maase Inc.) — Too hard (Duet)
+- Price $19.59 (Webull, Dec 23). Chinese company that dropped wealth management for bird's nest, EV charging and computing; losses since fiscal 2020, per-share history broken by share changes, $8.7bn value on RMB4.7bn mostly inventory and goodwill. Write-up: industries/asset_managers_brokers/MAAS/.
+
+## 2026-12-23 — MCHB (Mechanics Bancorp) — Watch, buy $7.95 (Duet)
+- Price $12.46 (Webull, Dec 23). Mechanics Bank + HomeStreet (2025) earns ~10% on book at 1.07x book and pays out more than it earns (TTM $1.56 incl. a $0.70 special); pre-2025 record is HomeStreet's. ~8%/yr at today's price. Write-up: industries/banks/MCHB/.
+
+## 2026-12-23 — MRP (Millrose Properties) — Watch, buy $19.38 (Duet)
+- Price $23.52 (Webull, Dec 23). Land-banking REIT at 0.67x book with steady option-fee earnings and a 13% yield, but under two years of record and heavy reliance on Lennar in a soft housing market. About 17%/yr at today's price. Write-up: industries/real_estate/MRP/.
+
+## 2026-12-23 — MRX (Marex Group) — Watch, buy $30.58 (Duet)
+- Price $60.74 (Webull, Dec 23). Fast-growing commodities broker earning ~29% on common book, but profits are lifted by high rates and volatility and it trades near 3x common book. ~4%/yr at today's price. Write-up: industries/asset_managers_brokers/MRX/.
+
+## 2026-12-23 — NIC (Nicolet Bankshares) — Watch, buy $86.98 (Duet)
+- Price $142.89 (Webull, Dec 23). Well-run Wisconsin acquirer (book/share $32 to $107 in ten years, ROE ~11%) but at 1.33x book and 2.4x tangible after a 2026 share-funded deal. ~8%/yr at today's price. Write-up: industries/banks/NIC/.
+
+## 2026-12-23 — NP (Neptune Insurance Holdings) — Watch, buy $7.26 (Duet)
+- Price $29.47 (Webull, Dec 23). Fast-growing, high-margin flood-insurance agency, but at ~70x owner earnings of ~$61m the price already assumes years of growth. About -8%/yr at today's price. Write-up: industries/insurance/NP/.
+
+## 2026-12-23 — OTF (Blue Owl Technology Finance) — Watch, buy $6.17 (Duet)
+- Price $8.61 (Webull, Dec 23). Tech-lending BDC at 0.52x NAV of $16.62 with a 16% yield, but core earnings (~7% of NAV) no longer cover the dividend and software-loan marks are in doubt. About 20%/yr at today's price if NAV holds. Write-up: industries/asset_managers_brokers/OTF/.
+
+## 2026-12-23 — PLGO (Pelagos Insurance Capital) — Watch, buy $17.93 (Duet)
+- Price $26.92 (Webull, Dec 23). Former Fidelis specialty insurer at 1.0x book and 7.5x TTM EPS, buying back stock fast, but ROE was 3-9% in normal years and catastrophe losses swing results. ~10%/yr at today's price. Write-up: industries/insurance/PLGO/.
+
+## 2026-12-23 — PRCH (Porch Group) — Too hard (Duet)
+- Price $22.82 (Webull, Dec 23). Losses every year 2020-25, common equity only $7.5m, profits run through a reciprocal exchange it manages, 16.2m-share resale overhang and the Allied Trust deals pending. Write-up: industries/insurance/PRCH/.
+
+## 2026-12-23 — PS (Pershing Square Inc.) — Too hard (Duet)
+- Price $38.17 (Webull, Dec 23). Listed in April 2026 with three years of figures and profits that swing with performance fees and the value of its fund and Howard Hughes stakes; about 67x annualized management fees. Write-up: industries/asset_managers_brokers/PS/.
+
+## 2026-12-23 — PURR (Hyperliquid Strategies) — Too hard (Duet)
+- Price $8.02 (Webull, Dec 23). Holds HYPE tokens, under two years old, results are token marks and it keeps issuing shares; trades at 0.64x book. Write-up: industries/asset_managers_brokers/PURR/.
+
+## 2026-12-23 — SII (Sprott Inc.) — Watch, buy $45.95 (Duet)
+- Price $97.21 (Webull, Dec 23). Debt-free precious-metals and uranium fund manager with ROE up to 19.5%, but ~25x normal owner earnings and fees ride on metal prices. ~-1%/yr at today's price. Write-up: industries/asset_managers_brokers/SII/.
+
+## 2026-12-23 — SMA (SmartStop Self Storage REIT) — Watch, buy $5.68 (Duet)
+- Price $39.23 (Webull, Dec 23). Self-storage REIT listed in 2025; EV is ~25x owner earnings of ~$135m before interest, with $1.14bn of debt. ~1%/yr at today's price. Write-up: industries/real_estate/SMA/.
+
+## 2026-12-23 — SPNT (SiriusPoint) — Watch, buy $14.43 (Duet)
+- Price $25.83 (Webull, Dec 23). Specialty insurer/reinsurer improving (6.5x TTM EPS, but that includes a $222m one-off gain) with a volatile ten-year record (ROE -21% to +21%); 1.33x book. ~7%/yr at today's price. Write-up: industries/insurance/SPNT/.
+
+## 2026-12-23 — TFSL (TFS Financial) — Watch, buy $1.53 (Duet)
+- Price $13.91 (Webull, Dec 23). Very safe mortgage lender but ROE has sat at 4-5% for a decade and the stock trades at 1.94x book, with the high yield resting on the majority holder waiving its dividend. About -14%/yr at today's price. Write-up: industries/banks/TFSL/.
+
+## 2026-12-23 — WT (WisdomTree) — Watch, buy $8.34 (Duet)
+- Price $17.71 (Webull, Dec 23). Growing ETF sponsor ($16.6bn 2026 inflows) but EV ~19x owner earnings of ~$180m, $1.07bn of debt and negative tangible book after deals. ~7%/yr at today's price. Write-up: industries/asset_managers_brokers/WT/.
+
+## 2026-12-23 — XXI (Twenty One Capital) — Too hard (Duet)
+- Price $4.40 (Webull, Dec 23). Holds ~44,035 bitcoin, no revenue, results are bitcoin price marks; trades at 0.76x book. Write-up: industries/asset_managers_brokers/XXI/.
