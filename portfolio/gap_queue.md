@@ -2038,7 +2038,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2026 | CCTG | CCSC Technology International Holdings L | tech_hardware | 9 | 18 | no | 13,479K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-2027 | SNWV | SANUWAVE Health, Inc. | medical_devices | 9 | 41 | yes | 86K |  | fail | dilution 84%/yr; insiders 8% | Duet | done (HC small lane, Too hard) |
 | G-2028 | WNW | Meiwu Technology Co Ltd | food_household | 8 | 6 | no | 767K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-2029 | LIQT | LIQTECH INTERNATIONAL INC | industrial_machinery | 8 | 16 | no | 63K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2029 | LIQT | LIQTECH INTERNATIONAL INC | industrial_machinery | 8 | 16 | no | 63K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-2030 | ENSC | Ensysce Biosciences, Inc. | pharma_biotech | 8 | 6 | no | 70K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2031 | DDC | DDC Enterprise Ltd | food_household | 8 | 50 | yes | 3,613K |  | fail | dilution 126%/yr; cash ~5 months of losses; insiders 49%; data gaps: CNY | Duet | done (HC small lane, Too hard) |
 | G-2032 | MARPS | MARINE PETROLEUM TRUST | energy | 8 | 1 | yes | 14K |  | pass | insiders 24%; thin trading ~$14K/day | Duet | done (consumer large lane, 2026-12-23) |
