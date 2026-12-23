@@ -736,7 +736,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0714 | CD | Chaince Digital Holdings Inc. | banks | 316 | 1,002 | no | 3,518K |  |  |  | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0715 | VNDA | Vanda Pharmaceuticals Inc. | pharma_biotech | 315 | 229 | no | 19,549K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0716 | POWW | Outdoor Holding Co | business_services | 315 | 55 | yes | 3,605K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0717 | FRST | Primis Financial Corp. | banks | 315 | 232 | yes | 2,122K |  |  |  | Duet | done: Too hard, losses, restatement (Duet HC large lane) |
+| G-0717 | FRST | Primis Financial Corp. | banks | 315 | 232 | yes | 2,122K |  |  |  | Duet | done: Too hard, losses 2023-24 (Duet HC large lane) |
 | G-0718 | MTC | MMTEC, INC. | asset_managers_brokers | 315 | 1 | no | 105K | yes |  |  | Duet tech large | done: Too hard |
 | G-0719 | QTTB | Q32 Bio Inc. | pharma_biotech | 312 | 54 | yes | 5,384K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0720 | RPAY | Repay Holdings Corp | payments | 312 | 421 | no | 2,422K |  |  |  | Duet tech large | done: Too hard |
@@ -752,7 +752,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0730 | VCRE | Vicore Pharma Holding AB | pharma_biotech | 307 | 0 | no | 46K | yes |  | thin trading ~$46K/day | Duet | done (HC small lane, Too hard) |
 | G-0731 | PLX | Protalix BioTherapeutics, Inc. | pharma_biotech | 306 | 87 | yes | 4,363K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0732 | FRD | FRIEDMAN INDUSTRIES INC | materials | 306 | 886 | yes | 1,579K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
-| G-0733 | BRBS | BLUE RIDGE BANKSHARES, INC. | banks | 305 | 79 | no | 965K |  |  |  | Duet | done: Too hard, losses, recapitalised (Duet HC large lane) |
+| G-0733 | BRBS | BLUE RIDGE BANKSHARES, INC. | banks | 305 | 79 | no | 965K |  |  |  | Duet | done: Too hard, losses 2023-24 (Duet HC large lane) |
 | G-0734 | AVIR | Atea Pharmaceuticals, Inc. | pharma_biotech | 305 | 217 | no | 1,441K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0735 | SMRT | SmartRent, Inc. | it_services | 305 | 157 | no | 2,593K |  |  |  | Duet tech large | done: Too hard |
 | G-0736 | CFFI | C & F FINANCIAL CORP | banks | 301 | 151 | yes | 3,387K |  |  |  | Duet | done: Watch, buy $62.21 (Duet HC large lane) |

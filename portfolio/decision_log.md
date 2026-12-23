@@ -3805,10 +3805,10 @@ Honesdale, Pennsylvania bank (Wayne Bank). Profitable every year except 2024, wh
 Elmira, New York bank (Chemung Canal Trust, becoming Canal Bank & Trust) with ROE 10-15% 2020-24; 2025 was cut by a $17.5M bond-sale loss and 2026 is strong (ROE 15% in nine months, helped by a loan recovery). At about 1.2x book it is fairly priced. Price $68.515 (Dec 23); intrinsic about $67.04; about 8.5% a year at today's price. 
 
 ## 2026-12-23 — BRBS (Blue Ridge Bankshares): Too hard (Duet, gap queue financial micro-caps)
-Virginia bank with losses in 2023-24 after fintech-partner problems and a regulatory agreement, recapitalised in 2024 (share count about 90M); about breakeven in the last 12 months. Price $3.40 vs book $2.98. Source: Webull snapshot and statements, Dec 23.
+Virginia bank with losses in 2023-24 (Webull) and a much larger share count since 2024 (about 90M shares); about breakeven in the last 12 months. Price $3.40 vs book $2.98. Source: Webull snapshot and statements, Dec 23.
 
 ## 2026-12-23 — FRST (Primis Financial): Too hard (Duet, gap queue financial micro-caps)
-Virginia bank with losses in 2023-24 and restated results; 2025 profit (ROE 15.6%) includes one-off gains. Price $12.72 vs book $17.57. Revisit after two clean years. Source: Webull snapshot and statements, Dec 23.
+Virginia bank with losses in 2023-24 (Webull); 2025 ROE of 15.6% follows two loss years, so the record is too uneven to value. Price $12.72 vs book $17.57. Revisit after two clean years. Source: Webull snapshot and statements, Dec 23.
 
 ## 2026-12-23 — CD (Chaince Digital): Too hard (Duet, gap queue financial micro-caps)
 Losing money (last 12 months about -$10.82 a share); per-share data distorted; price $2.82, down from $12.61. Source: Webull snapshot and statements, Dec 23.
