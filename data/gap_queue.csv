@@ -1367,7 +1367,7 @@ G-1365,POM,POMDOCTOR Ltd,retail,Drug and specialty stores,Nasdaq,65,under $300M,
 G-1366,CSPI,CSP INC /MA/,it_services,IT services and systems,Nasdaq,65,under $300M,58,no,177031,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1367,GLND,Greenland Energy Co,energy,Oilfield services,Nasdaq,65,under $300M,,no,999775,yes,,,False,Duet tech large,done: Too hard
 G-1368,XBIT,XBiotech Inc.,pharma_biotech,Pharma and biotech,Nasdaq,65,under $300M,2,no,147183,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-1369,YTRA,"Yatra Online, Inc.",transportation,Logistics and travel services,Nasdaq,64,under $300M,88,no,120629,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1369,YTRA,"Yatra Online, Inc.",transportation,Logistics and travel services,Nasdaq,64,under $300M,88,no,120629,,,losing money,True,Duet,"done: Too hard (losing money, Nasdaq bid-price notice)"
 G-1370,RDZN,Roadzen Inc.,insurance,Insurance brokers,Nasdaq,64,under $300M,65,no,593921,,,losing money,False,Duet,claimed (HC large lane)
 G-1371,FTLF,"FITLIFE BRANDS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,64,under $300M,103,yes,80780,,pass,insiders 16%,False,Duet,claimed (HC large lane)
 G-1372,MRLN,"Merlin, Inc.",it_services,IT services and systems,Nasdaq,64,under $300M,10,no,1124309,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
@@ -3880,7 +3880,7 @@ G-1365,POM,POMDOCTOR Ltd,retail,Drug and specialty stores,Nasdaq,65,under $300M,
 G-1366,CSPI,CSP INC /MA/,it_services,IT services and systems,Nasdaq,65,under $300M,58,no,177031,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1367,GLND,Greenland Energy Co,energy,Oilfield services,Nasdaq,65,under $300M,,no,999775,yes,,,False,Duet tech large,done: Too hard
 G-1368,XBIT,XBiotech Inc.,pharma_biotech,Pharma and biotech,Nasdaq,65,under $300M,2,no,147183,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-1369,YTRA,"Yatra Online, Inc.",transportation,Logistics and travel services,Nasdaq,64,under $300M,88,no,120629,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1369,YTRA,"Yatra Online, Inc.",transportation,Logistics and travel services,Nasdaq,64,under $300M,88,no,120629,,,losing money,True,Duet,"done: Too hard (losing money, Nasdaq bid-price notice)"
 G-1370,RDZN,Roadzen Inc.,insurance,Insurance brokers,Nasdaq,64,under $300M,65,no,593921,,,losing money,False,Duet,claimed (HC large lane)
 G-1371,FTLF,"FITLIFE BRANDS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,64,under $300M,103,yes,80780,,pass,insiders 16%,False,Duet,claimed (HC large lane)
 G-1372,MRLN,"Merlin, Inc.",it_services,IT services and systems,Nasdaq,64,under $300M,10,no,1124309,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
@@ -6393,7 +6393,7 @@ G-1365,POM,POMDOCTOR Ltd,retail,Drug and specialty stores,Nasdaq,65,under $300M,
 G-1366,CSPI,CSP INC /MA/,it_services,IT services and systems,Nasdaq,65,under $300M,58,no,177031,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1367,GLND,Greenland Energy Co,energy,Oilfield services,Nasdaq,65,under $300M,,no,999775,yes,,,False,Duet tech large,done: Too hard
 G-1368,XBIT,XBiotech Inc.,pharma_biotech,Pharma and biotech,Nasdaq,65,under $300M,2,no,147183,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-1369,YTRA,"Yatra Online, Inc.",transportation,Logistics and travel services,Nasdaq,64,under $300M,88,no,120629,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1369,YTRA,"Yatra Online, Inc.",transportation,Logistics and travel services,Nasdaq,64,under $300M,88,no,120629,,,losing money,True,Duet,"done: Too hard (losing money, Nasdaq bid-price notice)"
 G-1370,RDZN,Roadzen Inc.,insurance,Insurance brokers,Nasdaq,64,under $300M,65,no,593921,,,losing money,False,Duet,claimed (HC large lane)
 G-1371,FTLF,"FITLIFE BRANDS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,64,under $300M,103,yes,80780,,pass,insiders 16%,False,Duet,claimed (HC large lane)
 G-1372,MRLN,"Merlin, Inc.",it_services,IT services and systems,Nasdaq,64,under $300M,10,no,1124309,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
