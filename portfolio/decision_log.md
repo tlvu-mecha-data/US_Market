@@ -3425,3 +3425,6 @@ Chinese consumer lender; losing money in the last 12 months; price $1.07 vs book
 
 ## 2026-12-23 — SCM (Stellus Capital): Too hard (Duet, gap queue financial micro-caps)
 Business-development lender; profit fell (last 12 months about $0.57 a share) with loan write-downs; price $6.15 vs book $12.40; 16% yield. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — FOA (Finance of America): Too hard (Duet, gap queue financial micro-caps)
+Reverse-mortgage lender losing money (last 12 months about -$5.27 a share); heavy debt; only ~6M of 17M shares trade. Source: Webull snapshot and statements, Dec 23.

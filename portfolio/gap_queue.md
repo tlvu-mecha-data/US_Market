@@ -1006,7 +1006,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0994 | STIM | Neuronetics, Inc. | medical_devices | 169 | 198 | no | 3,261K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-0995 | TTRX | Turn Therapeutics Inc. | pharma_biotech | 168 |  | no | 1,517K | yes |  |  | Duet tech large | done: Too hard |
 | G-0996 | INGN | Inogen Inc | medical_devices | 168 | 337 | no | 1,258K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-0997 | FOA | Finance of America Companies Inc. | banks | 167 | 2,360 | no | 665K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-0997 | FOA | Finance of America Companies Inc. | banks | 167 | 2,360 | no | 665K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0998 | DH | Definitive Healthcare Corp. | software | 166 | 228 | no | 949K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0999 | SANG | Sangoma Technologies Corp | internet_platforms | 166 | 198 | no | 516K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1000 | BAFN | BayFirst Financial Corp. | banks | 166 | 43 | no | 724K |  |  | losing money | Duet | claimed (HC large lane) |
