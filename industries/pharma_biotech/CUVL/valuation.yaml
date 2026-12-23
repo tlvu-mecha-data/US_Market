@@ -24,7 +24,7 @@ balance_sheet:
   lease_liabilities: 0
   cash: 19.3
   short_term_investments: 232.8
-  operating_cash_needed: 10
+  operating_cash_needed: 126   # [Inference] Dec 23 second look: count only half of the A$252M cash, because management has kept it rather than returned it (second pay strike Nov 2026, move to BVI law planned April 2027)
   minority_interest: 0
   non_operating_assets: 0
 

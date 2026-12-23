@@ -2073,3 +2073,6 @@ Bitcoin miner losing money; price $0.56. Source: Webull snapshot and statements,
 ## 2026-12-23 — Micro-caps batch 3 (gap queue, Duet)
 - Watch: TAYD $26.82 ($58.74), CMT $7.66 ($19.62), EML $7.77 ($34.02), PCYO $3.24 ($8.85). None near a buy price.
 - Too hard: OMSE (short record, Aramco), SIF (pending $32.34 cash buyout), TG (losses), GWRS (weak returns, dilution), ANNA (de-SPAC, controlled, material weakness), SMID (material weaknesses, late 10-K).
+## 2026-12-23 — CUVL — Watch, buy cut to A$5.42 (Duet tech large, second look)
+- Vitiligo Phase III miss (Dec 16) does not hit current EPP sales but removes the growth case; second pay strike at the Nov 2026 AGM; plan to move under BVI law and leave the ASX in April 2027 with a conditional A$0.50 special dividend.
+- Now count only half of the A$252M cash as reachable: buy price A$6.79 → A$5.42 vs about A$5.80, so no longer below the buy price.
