@@ -845,7 +845,7 @@ G-0843,OSUR,ORASURE TECHNOLOGIES INC,medical_devices,Medical devices and supplie
 G-0844,NMG,Nouveau Monde Graphite Inc.,materials,Metals mining,NYSE,242,under $300M,,yes,249175,yes,fail,dilution 40%/yr; insiders 1%,True,Duet tech large,done: Too hard
 G-0845,SEG,Seaport Entertainment Group Inc.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,242,under $300M,109,no,1863315,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-0846,FNRN,FIRST NORTHERN COMMUNITY BANCORP,banks,Banks,Nasdaq,241,under $300M,78,yes,1576302,,pass,insiders 11%,False,Duet,done
-G-0847,ALTG,ALTA EQUIPMENT GROUP INC.,business_services,Industrial and other distribution,NYSE,241,under $300M,"1,999",no,3622006,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0847,ALTG,ALTA EQUIPMENT GROUP INC.,business_services,Industrial and other distribution,NYSE,241,under $300M,"1,999",no,3622006,,,losing money,False,Duet,"done: Too hard (negative equity, losses, heavy interest)"
 G-0848,RNTZ,Rantizo,building_construction,Heavy and infrastructure construction,Nasdaq,241,under $300M,266,no,196794,,,losing money,True,Duet,open
 G-0849,RCKT,"ROCKET PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,241,under $300M,0,no,3565957,yes,,,False,Duet tech large,done: Too hard
 G-0850,HLP,Hongli Group Inc.,industrial_machinery,Industrial machinery,Nasdaq,239,under $300M,13,yes,181112,,fail,dilution 83%/yr; insiders 16%; data gaps: no balance sheet (empty twice),True,Duet,"claimed (consumer large lane, 2026-12-23)"
