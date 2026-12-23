@@ -461,6 +461,7 @@ below are free for whichever worker runs out first (rule 5).
 | 92c | ~~NIO~~ | autos | see industry | Duet | done | Too hard (losses every year) | 2026-12-22 |
 | 92d | ~~GIL~~ | apparel_luxury | see industry | Duet | done | Watch $6.05 (price $34.46) | 2026-12-22 |
 | 92e | ~~TAL~~ | business_services | see industry | Duet | done | Watch $11.55 (interest fix; was $12.45) (price $9.97, below buy; checked vs 6-K) | 2026-12-22 |
+| 92e-full | TAL | business_services | see industry | US_Market | in progress | Full deep dive asked for by Murphy 2026-12-23 (names at the buy price): 20-Fs, segment data, management, capital use | 2026-12-23 |
 | 92f | ~~VIPS~~ | internet_platforms | see industry | Duet | done | Watch $11.10 (interest fix; was $11.87) (price $11.50, ~4% above buy; checked vs 6-K) Annual-report check 12-22: figures confirmed; buy $11.10 after the consumer lane's interest fix. | 2026-12-22 |
 | 92g | ~~ATAT~~ | restaurants_leisure | see industry | Duet | done | Watch $28.95 (interest fix; was $29.70) (price $38.02) | 2026-12-22 |
 | 92h | ~~BIRK~~ | apparel_luxury | see industry | Duet | done | Watch $18.49 (price $26.92) | 2026-12-22 |
