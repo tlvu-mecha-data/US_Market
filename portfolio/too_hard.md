@@ -3213,3 +3213,4 @@ by the screening code; move one here when a person has looked at it.
 | HMR | transportation | 2026-12-23 | Shipping, short record | Heidmar Maritime: tanker pool manager listed 2025; profit follows tanker rates (Webull, Duet) | Clean caution checks and steady profit |
 | GLBS | transportation | 2026-12-23 | Shipping (dry bulk) | Globus Maritime: Greek dry-bulk ship owner; profit follows charter rates (Webull, Duet) | Clean caution checks and steady profit |
 | PXS | transportation | 2026-12-23 | Shipping (tankers) | Pyxis Tankers: Greek product-tanker and dry-bulk owner; profit follows charter rates (Webull, Duet) | Clean caution checks and steady profit |
+| CSTE | materials | 2026-12-23 | unpredictable cash flow | Caesarstone Ltd.: losing money. Webull has no data for this ticker (likely delisted or renamed). (Duet micro-cap caution check: Webull share counts, losses, cash, debt). | after a full year of profit with no share issuance |
