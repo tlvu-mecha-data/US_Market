@@ -3229,3 +3229,4 @@ by the screening code; move one here when a person has looked at it.
 | HKD | banks | 2026-12-23 | hard to verify | AMTD Digital: Hong Kong group; balance sheet data stale (2021) and in HKD; share count up about 23% a year; price $0.63. (Webull, Duet) | n/a |
 | FWDI | banks | 2026-12-23 | unpredictable cash flow | Forward Industries: Crypto-treasury company losing money; price $2.50, down from $8.82. (Webull, Duet) | n/a |
 | LIEN | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Chicago Atlantic BDC: Lender to cannabis companies; shares more than doubled in a 2025 merger; results swing with loan values. Price $8.50 vs book $13.27; 16% yield. (Webull, Duet) | n/a |
+| LX | banks | 2026-12-23 | unpredictable cash flow | LexinFintech: Chinese consumer lender; losing money in the last 12 months; price $1.07 vs book $10.35 a share. (Webull, Duet) | n/a |

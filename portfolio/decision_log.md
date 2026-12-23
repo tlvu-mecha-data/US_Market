@@ -3419,3 +3419,6 @@ Crypto-treasury company losing money; price $2.50, down from $8.82. Source: Webu
 
 ## 2026-12-23 — LIEN (Chicago Atlantic BDC): Too hard (Duet, gap queue financial micro-caps)
 Lender to cannabis companies; shares more than doubled in a 2025 merger; results swing with loan values. Price $8.50 vs book $13.27; 16% yield. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — LX (LexinFintech): Too hard (Duet, gap queue financial micro-caps)
+Chinese consumer lender; losing money in the last 12 months; price $1.07 vs book $10.35 a share. Source: Webull snapshot and statements, Dec 23.
