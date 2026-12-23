@@ -972,7 +972,7 @@ G-0970,UXIN,Uxin Ltd,business_services,"Business services (payments, security, o
 G-0971,DHX,"DHI GROUP, INC.",business_services,"Business services (payments, security, other)",NYSE,178,under $300M,124,yes,1920533,,fail,cash ~3 months of losses; insiders 25%,False,Duet,open
 G-0972,CMT,CORE MOLDING TECHNOLOGIES INC,materials,Rubber and plastics,NYSE,177,under $300M,296,yes,632883,,pass,insiders 13%,False,Duet,open
 G-0973,LX,LexinFintech Holdings Ltd.,banks,Specialty and consumer finance,Nasdaq,176,under $300M,"1,763",no,1553078,,,losing money,True,Duet,open
-G-0974,ELVA,Electrovaya Inc.,tech_hardware,Electronic components,Nasdaq,176,under $300M,70,yes,2210194,,fail,dilution 15%/yr; insiders 31%,True,Duet,claimed (mid/small tech lane)
+G-0974,ELVA,Electrovaya Inc.,tech_hardware,Electronic components,Nasdaq,176,under $300M,70,yes,2210194,,fail,dilution 15%/yr; insiders 31%,True,Duet,done: Too hard (fails the micro-cap screen: dilution 15%/yr)
 G-0975,MRBK,Meridian Corp,banks,Banks,Nasdaq,176,under $300M,127,yes,1302298,,pass,insiders 17%,False,Duet,open
 G-0976,SCM,Stellus Capital Investment Corp,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,176,under $300M,93,yes,1590339,,fail,dilution 13%/yr; insiders 5%,False,Duet,open
 G-0977,AMRO,Amaero Inc.,materials,Steel and primary metals,Nasdaq,175,under $300M,0,no,1089456,yes,,,False,Duet,open
