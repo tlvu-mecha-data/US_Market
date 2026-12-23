@@ -3805,3 +3805,4 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 ## 2026-12-23 — PAL — Too hard (Duet, gap queue micro-cap)
 - PAL: Too hard. Losing money, acquisition financed with convertible bonds.
 - Revisit: after a year of operating profit.
+- 2026-12-23 (Duet, consumer large lane, gap queue) DSWL second look: buy cut $3.01 -> $2.57 vs $2.83 (about half the cash is in mainland China, listed shares haircut 15%, PFIC tax, related-party section not read; MOS 45%).
