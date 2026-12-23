@@ -2316,3 +2316,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — TRNR — Too hard (Duet tech large, gap queue micro-cap)
 - TRNR: Too hard (dilution). revenue about $187M on the gap list; gap list screen: losing money; losses (EPS TTM -8340.76); price $1.325 vs a 52-week high of $2494.65, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.7M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — PMAX — Too hard (Duet tech large, gap queue micro-cap)
+- PMAX: Too hard (dilution). revenue about $76M on the gap list; gap list screen: losing money; losses (EPS TTM -48.58); price $1.09 vs a 52-week high of $124.88, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.7M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
