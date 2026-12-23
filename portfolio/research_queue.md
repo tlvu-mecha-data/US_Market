@@ -461,6 +461,7 @@ below are free for whichever worker runs out first (rule 5).
 | 92c | ~~NIO~~ | autos | see industry | Duet | done | Too hard (losses every year) | 2026-12-22 |
 | 92d | ~~GIL~~ | apparel_luxury | see industry | Duet | done | Watch $6.05 (price $34.46) | 2026-12-22 |
 | 92e | ~~TAL~~ | business_services | see industry | Duet | done | Watch $11.55 (interest fix; was $12.45) (price $9.97, below buy; checked vs 6-K) | 2026-12-22 |
+| 92e-full | TAL | business_services | see industry | US_Market | in progress | Full deep dive asked for by Murphy 2026-12-23 (names at the buy price): 20-Fs, segment data, management, capital use | 2026-12-23 |
 | 92f | ~~VIPS~~ | internet_platforms | see industry | Duet | done | Watch $11.10 (interest fix; was $11.87) (price $11.50, ~4% above buy; checked vs 6-K) Annual-report check 12-22: figures confirmed; buy $11.10 after the consumer lane's interest fix. | 2026-12-22 |
 | 92g | ~~ATAT~~ | restaurants_leisure | see industry | Duet | done | Watch $28.95 (interest fix; was $29.70) (price $38.02) | 2026-12-22 |
 | 92h | ~~BIRK~~ | apparel_luxury | see industry | Duet | done | Watch $18.49 (price $26.92) | 2026-12-22 |
@@ -1452,7 +1453,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M166 | ~~YALA~~ | internet_platforms | see industry | Duet | done | Watch (at buy price), buy $5.98 vs $6.03 (~28%/yr) Annual-report check 12-22: buy $5.98 held. | 2026-12-22 |
 | M167 | ~~DDI~~ | it_services | see industry | Duet | done | Too hard (being bought out at $16.25), buy $17.97 vs $16.22 (~0.2% to the deal price) | 2026-12-22 |
 | M168 | ~~CGNT~~ | software | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
-| M169 | ~~MOMO~~ | software | see industry | Duet | done | Buy (price below buy price), buy $5.48 vs $4.085 (above 20%/yr (EV is negative, so the tool gives no figure)) | 2026-12-22 |
+| M169 | MOMO | software | headwind | US_Market | in progress | Full deep dive from the SEC filings, asked by Murphy 2026-12-23 (Duet: please skip). Earlier Duet study: Buy (price below buy price), buy $5.48 vs $4.085 (above 20%/yr (EV is negative, so the tool gives no figure)) | 2026-12-22 |
 | M170 | ~~NEXN~~ | internet_platforms | see industry | Duet | done | Watch, buy $8.28 vs $10.17 (~14%/yr) Annual-report check 12-22: buy $8.28 held. | 2026-12-22 |
 | M171 | ~~VTEX~~ | software | see industry | Duet | done | Watch, buy $2.43 vs $3.135 (~16%/yr) Annual-report check 12-22: buy $2.43 held. | 2026-12-22 |
 | M172 | ~~GRVY~~ | it_services | see industry | Duet | done | Watch (close to buy price), buy $68.99 vs $72.98 (~33%/yr) Annual-report check 12-22: buy $68.99 held. | 2026-12-22 |
