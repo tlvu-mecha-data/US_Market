@@ -1,0 +1,106 @@
+# PAGP: valued as one PAA unit per share (copy of industries/energy/PAA/valuation.yaml, Dec 23).
+# Input for tools/valuation.py. USD millions; price USD/unit; units millions (PAA units, including those PAGP holds).
+# OE basis: [Inference] MLP, little entity tax. 2025 operating profit 1,434 (still including the NGL business sold to Keyera in
+# early 2026 [Reference]) less ~$250M NGL profit plus ~$150M from Epic Crude (bought 2025) = ~1,330; reported maintenance capex
+# (~$250M [Reference]) is far below depreciation (953), so the gap is credited (cross-check: EBITDA ~2.45B after the NGL sale,
+# less ~250 maintenance and ~50 tax): OE ~2,100 before interest, of which ~330 a
+# year goes to the minority partners (Plains Oryx) carried below as minority interest.
+ticker: PAGP
+name: Plains GP Holdings, L.P. (Class A)
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull price; equity = Webull book value per unit x units
+notes: 'Duet 2026-12-23 (gap queue): PAGP owns the general partner and LP interests of Plains All American (PAA); each Class A share is economically about one PAA unit [Reference], so this file reuses the PAA valuation (owner
+  earnings, debt, 708M units) with the PAGP price. PAGP pays a 1099 instead of a K-1 and trades ~7% above PAA ($26.19 vs $24.51 on Dec 23). PAA notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Crude oil pipelines,
+  terminals and storage, mostly in the Permian; sold its Canadian NGL business to Keyera and bought Epic Crude [Reference]. Q3 2026 debt 9,920, preferred 800, minority interest 3,190, cash 879. Distribution ~$1.64 a year.'
+market:
+  price: 26.1
+  price_date: '2026-12-22'
+  price_source: Webull snapshot (PAGP)
+  diluted_shares_m: 708
+balance_sheet:
+  short_term_debt: 809
+  long_term_debt: 9911
+  lease_liabilities: 0
+  cash: 879
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 3190
+  non_operating_assets: 0
+history:
+- year: 2020
+  revenue: 23290
+  net_income: -2790
+  dividends: 853
+  buybacks_net: 50
+  equity_end: 9300
+  d_and_a: 653
+  capex: 752
+  sbc: 0
+- year: 2021
+  revenue: 42078
+  net_income: 393
+  dividends: 715
+  buybacks_net: 178
+  equity_end: 9000
+  d_and_a: 774
+  capex: 336
+  sbc: 0
+- year: 2022
+  revenue: 57342
+  net_income: 831
+  dividends: 782
+  buybacks_net: 74
+  equity_end: 9100
+  d_and_a: 965
+  capex: 539
+  sbc: 0
+- year: 2023
+  revenue: 47336
+  net_income: 976
+  dividends: 989
+  buybacks_net: 0
+  equity_end: 9200
+  d_and_a: 909
+  capex: 582
+  sbc: 0
+- year: 2024
+  revenue: 48889
+  net_income: 514
+  dividends: 1145
+  buybacks_net: 0
+  equity_end: 9100
+  d_and_a: 901
+  capex: 640
+  sbc: 0
+- year: 2025
+  revenue: 44262
+  net_income: 1169
+  dividends: 1295
+  buybacks_net: 341
+  equity_end: 9300
+  d_and_a: 953
+  capex: 670
+  sbc: 0
+assumptions:
+  normalized_owner_earnings: 2100
+  normalize_years: 2
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.0
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

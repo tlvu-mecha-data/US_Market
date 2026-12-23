@@ -75,7 +75,7 @@ G-0073,ANDG,Andersen Group Inc.,business_services,"Business services (payments, 
 G-0074,OCTV,Octave Intelligence plc,software,Software,Nasdaq,"5,498",over $1B,"1,649",no,,,,,False,Duet tech large,done: Watch
 G-0075,SRRK,Scholar Rock Holding Corp,pharma_biotech,Pharma and biotech,Nasdaq,"5,422",over $1B,1,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0076,HGTY,"Hagerty, Inc.",insurance,Insurance brokers,NYSE,"5,351",over $1B,"1,409",yes,,,,,False,Duet (mid/small financials lane),done
-G-0077,PAGP,PLAINS GP HOLDINGS LP,energy,Oil and products pipelines,Nasdaq,"5,190",over $1B,"15,642",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0077,PAGP,PLAINS GP HOLDINGS LP,energy,Oil and products pipelines,Nasdaq,"5,190",over $1B,"15,642",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0078,IFS,Intercorp Financial Services Inc.,banks,Banks,NYSE,"5,184",over $1B,"2,433",yes,,,,,True,Duet (mid/small financials lane),done
 G-0079,BLTE,"BELITE BIO, INC",pharma_biotech,Pharma and biotech,Nasdaq,"5,184",over $1B,,no,,yes,,,True,Duet,"done (HC small lane, Too hard)"
 G-0080,XENE,Xenon Pharmaceuticals Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"5,043",over $1B,8,no,,,,,False,Duet,"done (HC small lane, Too hard)"

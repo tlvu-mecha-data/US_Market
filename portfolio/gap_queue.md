@@ -86,7 +86,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0074 | OCTV | Octave Intelligence plc | software | 5,498 | 1,649 | no |  |  |  |  | Duet tech large | done: Watch |
 | G-0075 | SRRK | Scholar Rock Holding Corp | pharma_biotech | 5,422 | 1 | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0076 | ~~HGTY~~ | Hagerty, Inc. | insurance | 5,351 | 1,409 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
-| G-0077 | PAGP | PLAINS GP HOLDINGS LP | energy | 5,190 | 15,642 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0077 | PAGP | PLAINS GP HOLDINGS LP | energy | 5,190 | 15,642 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0078 | ~~IFS~~ | Intercorp Financial Services Inc. | banks | 5,184 | 2,433 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0079 | BLTE | BELITE BIO, INC | pharma_biotech | 5,184 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0080 | XENE | Xenon Pharmaceuticals Inc. | pharma_biotech | 5,043 | 8 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |

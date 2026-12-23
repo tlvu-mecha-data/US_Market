@@ -1071,3 +1071,4 @@ Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net re
 - TXMD (TherapeuticsMD): no longer sells products; royalties ~$3M a year (2025), operating losses every year since 2023; "profit" comes from other income on a note receivable. Accumulated deficit ~$952M.
 - CHSN (Chanson International): price data show repeated reverse splits (52-week high $33,100 vs $2.96 now) and a ~$2M market value; per-share figures unusable.
 - NIVF (NewGen Global): trades at about $0.01 with ~54M shares changing hands a day; per-share data unusable; a 52-week high of $311,040 points to huge reverse splits.
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) PAGP: Watch, buy $5.01 vs $26.10 (valued as one PAA unit; PAA buy $5.01)
