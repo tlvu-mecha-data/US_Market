@@ -39,3 +39,19 @@ Financial model: book $15.97 a share (tangible book per share (equity less $5.7M
 
 ## 6. Decision
 Watch with a buy price of $15.36. Good returns and clean credit; find the reason for the Oct 29 drop before buying.
+
+## Third look (2026-12-23, Duet): deepest review
+
+Sources: Bank of the James Q3 2026 release (Oct 30, 2026) [Fact]; call-report data via visbanking.com (id 2787770) [Reference]; Quiver for insider trades [Reference]; Webull hourly price bars. 10-K and the Oct 27 8-K not read (SEC site blocked).
+
+- **Oct 29 drop (-18.5%) still unexplained**: steady selling all day from $29.12 to $23.67 on 72,677 shares, no news; the Q3 release next day showed record EPS $0.73 and a dividend raised to $0.15 from $0.10, but also book per share down from $18.30 to $17.27 as bond losses widened $7.6M. [Inference] Possibly one holder selling into a thin market; unproven.
+- **Highest CRE of the three** [Reference: call report]: CRE ~409% of Tier 1 plus allowance (Sep 30, 2026): $317M nonfarm nonresidential, $62M construction, $55M multifamily on ~$100M Tier 1. No office data.
+- **Large bond losses** [Fact]: $24.5M of unrealized losses in book value (~31% of $78.5M equity); total AFS+HTM loss ~$31.5M (~32% of Tier 1) [Reference]. Securities ~21% of assets.
+- **Credit clean, with a caveat** [Fact]: nonperforming loans $1.70M → $548K (0.08%), mostly loans returned to accrual; charge-offs small; results helped by allowance releases in 2024-25; allowance ~0.94% of loans.
+- **Thin capital** [Reference]: average equity/assets 7.93%; bank Tier 1 risk-based 11.78%; holding-company ratios not disclosed.
+- **Management**: CFO moved to CIO Jan 1, 2026; the co-founder left the boards and his executive roles Jan 5, 2026 with no reason given; the new CFO is the former general counsel.
+- **Insiders** [Reference]: 6 small open-market buys (~$61K) and no sales in the last 6 months; insiders own 16.1%. No buybacks; deposits: noninterest-bearing 15.6%, time 25.8%, loans/deposits ~72%.
+
+**Bear case:** CRE about 4x capital; bond losses a third of equity; thin capital; earnings flattered by reserve releases; an unexplained co-founder exit and an unexplained 18% one-day fall.
+
+**Buy price change:** sustainable ROE 14% → 12% (the 15% reported ROE is inflated by equity shrunk by bond losses) and margin of safety 40% → 45% for the CRE and thin capital. **Buy price $15.36 → $11.80**; price $22.96 (~4.4% a year). Verdict: **pass** for now.

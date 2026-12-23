@@ -39,3 +39,19 @@ Financial model: book $33.15 a share (book per share Sep 30, 2026 (tangible $31.
 
 ## 6. Decision
 Watch with a buy price of $26.35. Clean credit (NPL 0.23%); price near the buy range.
+
+## Third look (2026-12-23, Duet): deepest review
+
+Sources: First United Q3 2026 release and 2Q26 investor deck [Fact]; call-report data via visbanking.com (id 61122) [Reference]; Webull insider records. 10-K not read (SEC site blocked).
+
+- **CRE within the guide** [Fact]: CRE 248% of total capital, construction 41% (2Q26 deck); call-report measure 282% (Sep 30, 2026). Office $98.3M (6.25% of loans; $72.0M non-owner-occupied; no metro or 4+-story offices). Hotels ~12% of commercial loans; out-of-market loans ~$207M.
+- **Credit clean** [Fact]: nonaccrual loans $4.9M → $4.2M → $3.2M; allowance up to 1.36% of loans; charge-offs near zero (releases and deck disagree on the sign for 2025-26). A $1.6M write-down on an old foreclosed property (Q4 2025); a $5.9M business loan extended (Q3 2026).
+- **Bond losses** [Fact]: unrealized losses ~$38.9M (HTM ~$24.0M not in book, AFS ~$14.9M) at 2Q26; marking everything would take CET1 from 13.48% to 12.03%.
+- **Strong capital and funding** [Fact]: CET1 13.59%, total risk-based 16.60%, leverage 12.83%, tangible equity 9.72% of assets, tangible book $31.41. Noninterest-bearing deposits 25%, brokered 0%, uninsured 23% (17% uncollateralized), loans/deposits 90%, $615.6M of available liquidity.
+- **Management and insiders**: Jason Rush became CEO Jan 1, 2026; Rodeheaver retired after May 2026. July 2026 insider sales of ~$0.5M (Sanders 5,000 at $43.68, Rudy 1,000 at $44.58, Fisher 5,250 at $45.29); no meaningful buying; insiders own 9.7% [Fact, Webull].
+- **Returns to owners** [Fact]: dividends $0.96 (2025) and $0.80 for 9M 2026; buyback of up to 1.0M shares (15.4%) authorized from Jan 2026 [Reference], only ~43K retired so far. CRA Satisfactory; no enforcement found.
+- The stock fell from ~$46-47 to $38.12 since early November, in line with regional banks (KRE about -16%).
+
+**Bear case:** hotel and out-of-market loans; bond losses that would cut CET1 ~1.5 points if sold; insider selling in July; a new CEO; an unused buyback.
+
+**Buy price:** unchanged at **$26.35** (intrinsic $47.14); price $38.12 (~11% a year). The cleanest of the three banks. Verdict: **wait**.

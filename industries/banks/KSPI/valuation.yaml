@@ -6,16 +6,16 @@ status: watch
 too_hard_reason: ''
 risk: high
 tailwind: neutral
-updated: '2026-12-22'
+updated: '2026-12-23'
 source: Webull annual financial indicators FY2020-25 (KZT), Dec 22 snapshot (USD); Kaspi Q3 2026 release
 notes: 'Deep dive 2026-12-22 (Duet), filing check same day. History in KZT per ADR (1 ADR = 1 share); valuation in USD (Webull book $32.32, FY2025 EPS $11.18, TTM $12.84). Q3 2026 net income KZT 281B ($637M;
   ~$13.40 per ADR annualized), quarterly dividend KZT 1,000 per ADS; 2026 guide: adjusted EBITDA +~5%, marketplace GMV growth cut to ~12% [Fact: Q3 2026 release via GlobeNewswire/Morningstar]. Growth cut
   from 8% to 5% in dollars to match the slower guide and tenge weakness [Inference]. ROE 76-96% (2020-24), 51% (2025) after buying control of Hepsiburada [Reference]. Sustainable ROE 35% [Inference]. 2019
   book set equal to 2020.'
 market:
-  price: 88.89  # USD per share
-  price_date: "2026-12-23"
-  price_source: "Webull close"
+  price: 88.89
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
   diluted_shares_m: 190.0
 history:
 - year: 2020
@@ -53,7 +53,7 @@ financial:
   sustainable_roe: 0.35
   retention: 0.5
   eps_normalized: 11.0
-  growth_1_5: 0.05
+  growth_1_5: 0.03
   terminal_growth: 0.03
   discount_rate: 0.1
   exit_pb: 2.5

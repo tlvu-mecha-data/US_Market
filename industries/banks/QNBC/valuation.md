@@ -26,25 +26,25 @@ Retained earnings test 2020–2025: retained 18, net income grew 0 → **2.0% pe
 
 | Item | Value |
 |---|---|
-| Price | $38.99 |
-| Book value per share | $33.74 → P/B 1.16x |
-| Sustainable ROE / retention | 12.5% / 60% → book value growth 7.5% |
+| Price | $37.92 |
+| Book value per share | $33.74 → P/B 1.12x |
+| Sustainable ROE / retention | 12.0% / 60% → book value growth 7.2% |
 | Discount rate / terminal growth | 10.0% / 3.0% |
-| Normalised EPS / growth yrs 1–5 / yrs 6–10 | $4.22 / 4.0% / 3.5% (payout each year = 1 − growth ÷ ROE) |
-| Fair P/B (two-stage earnings model) | 1.42x |
-| Cross-check: one-stage P/B = (ROE − g) / (r − g) | 1.36x → $45.79 |
-| Intrinsic value per share | $48.05 |
-| After 40% margin of safety | $28.83 |
-| Highest price for 20% a year (hold 5 years, exit P/B 1.09x) | $26.93 |
-| **Buy price** | **$26.93** (price is 44.8% above the buy price) |
-| Expected return at today's price | 10.7% |
+| Normalised EPS / growth yrs 1–5 / yrs 6–10 | $4.05 / 4.0% / 3.5% (payout each year = 1 − growth ÷ ROE) |
+| Fair P/B (two-stage earnings model) | 1.35x |
+| Cross-check: one-stage P/B = (ROE − g) / (r − g) | 1.29x → $43.38 |
+| Intrinsic value per share | $45.40 |
+| After 45% margin of safety | $24.97 |
+| Highest price for 20% a year (hold 5 years, exit P/B 1.03x) | $25.23 |
+| **Buy price** | **$24.97** (price is 51.8% above the buy price) |
+| Expected return at today's price | 9.8% |
 
 ## Sensitivity: highest price for 20% a year
 
-| ROE \ exit P/B | 0.7x | 0.9x | 1.1x | 1.3x | 1.5x |
+| ROE \ exit P/B | 0.6x | 0.8x | 1.0x | 1.2x | 1.4x |
 |---|---|---|---|---|---|
-| 8% | $15.73 | $19.21 | $22.68 | $26.16 | $29.64 |
-| 10% | $17.40 | $21.08 | $24.76 | $28.44 | $32.12 |
-| 12% | $19.14 | $23.03 | $26.93 | $30.82 | $34.71 |
-| 14% | $20.95 | $25.07 | $29.19 | $33.30 | $37.42 |
-| 16% | $22.84 | $27.19 | $31.54 | $35.89 | $40.23 |
+| 8% | $14.29 | $17.72 | $21.15 | $24.58 | $28.01 |
+| 10% | $15.89 | $19.52 | $23.15 | $26.77 | $30.40 |
+| 12% | $17.55 | $21.39 | $25.23 | $29.07 | $32.90 |
+| 14% | $19.28 | $23.34 | $27.39 | $31.45 | $35.51 |
+| 16% | $21.08 | $25.37 | $29.65 | $33.94 | $38.23 |

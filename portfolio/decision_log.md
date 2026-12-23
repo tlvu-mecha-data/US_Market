@@ -4277,3 +4277,10 @@ Two Duet runs wrote up these five micro-cap financials the same day with differe
 ## 2026-12-23 — Deeper looks: BCSF and PKBK (Duet industrials mid/small lane, Murphy "Deeper look at closest")
 - BCSF (Bain Capital Specialty Finance; the coordinator called it "Barings Capital Investment"): Wait. Buy price cut to $7.66 from $9.19 (sustainable ROE 9% -> 8%): NAV down five quarters running, non-accruals 3.3% of cost (from 1.5%), dividend only just covered and likely to be cut as funding costs reset and the incentive fee returns.
 - PKBK (Parke Bancorp): Wait. Buy price stays $25.90 ($27.83): clean credit and strong capital, but construction/CRE concentration, rising brokered and FHLB funding, consent orders open since 2020, CEO 74 with no visible successor.
+
+## 2026-12-23 — KSPI, QNBC, FUNC, BOTJ — third look (Duet)
+
+- KSPI: buy $95.33 → $88.79 (growth 5% → 3%: flat 2026 profit, higher bank tax, tighter consumer-credit rules). Price $88.89, at the buy price. Wait for Q4 results (late Jan 2027): bad loans 6.9% with falling coverage, co-founder selling, tenge flattered 2026.
+- QNBC: buy $26.93 → $24.97 (ROE 12%, margin of safety 45% for CRE ~429% of capital). Price $37.92. Wait.
+- FUNC: buy $26.35 unchanged; cleanest of the banks (CRE 248%, CET1 13.6%). Price $38.12. Wait.
+- BOTJ: buy $15.36 → $11.80 (ROE 12%, margin of safety 45%: CRE ~409% of capital, bond losses ~31% of equity, thin capital). Price $22.96. Pass for now.

@@ -39,3 +39,18 @@ Financial model: book $33.74 a share (tangible book per share Sep 30, 2026 (book
 
 ## 6. Decision
 Watch with a buy price of $26.93. The loss is a one-time bond sale and the new shares were sold near book, so not harmful; watch the merger.
+
+## Third look (2026-12-23, Duet): deepest review
+
+Sources: QNB Corp Q3 2026 release and offering/merger releases [Fact]; call-report data via visbanking.com (bank id 852713) [Reference]; Webull insider records. 10-K not read (SEC site blocked): office loans, criticized loans and holding-company capital are TODO.
+
+- **Commercial real estate is concentrated** [Reference: call report]: CRE ~429% of Tier 1 plus allowance at Sep 30, 2026, above the 300% regulatory guide; the company says CRE is 56% of average earning assets (46% a year earlier). Office exposure not disclosed.
+- **Credit getting worse from a low base** [Fact]: nonperforming loans $2.0M (2024) → $8.8M (2025) → $11.7M (Sep 2026, 0.66%); substandard/doubtful commercial loans $34.3M → $39.5M → $44.6M (~18% of Tier 1). Allowance only 0.74% of loans; charge-offs tiny so far.
+- **Bond sale** [Fact]: sold $254.4M of 1.59%-yield securities on Sep 8, 2026 and unwound $162M of swaps: net $27.7M loss, reinvested at ~5.45%, earn-back under 4 years. About $41.6M of unrealized losses remain (~16% of Tier 1) [Reference].
+- **New shares** [Fact]: 1,232,142 shares at $42.00 (Aug 19, 2026, net $48.3M, ~25% more shares) to fund the bond sale, repay sub debt ($54.0M → $41.1M) and grow; moved from OTC to Nasdaq; joined the Russell 2000 on Dec 11. The Victory Bancorp all-stock merger (0.55 QNB per share) closed Apr 1, 2026 ($408M loans, $409M deposits).
+- **Capital and funding** [Reference]: bank CET1 13.16%, total risk-based 13.85%, leverage 10.41%; tangible book $33.74. Noninterest-bearing deposits 12.2%, time 20.8%, loans/deposits ~86%, no FHLB or brokered funding.
+- **Insiders** [Fact, Webull]: small sales (2,650 and 2,933 shares at ~$37.7, Jan-Feb 2026); insiders own 15.7%. The stock fell 8.3% on Dec 23 with no news found.
+
+**Bear case:** CRE far above the 300% guide with reserves of only 0.74%; problem loans rising for two years; two big share issues in a year (merger and offering); a thin core margin even after the bond sale; low noninterest-bearing deposits.
+
+**Buy price change:** sustainable ROE 12.5% → 12% and margin of safety 40% → 45% for the CRE concentration. **Buy price $26.93 → $24.97**; price $37.92 (~9.8% a year). Verdict: **wait**.

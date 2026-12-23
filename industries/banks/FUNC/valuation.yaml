@@ -1,4 +1,3 @@
-# Input for tools/valuation.py (Duet micro-cap financials lane, 2026-12-23). Per-share history.
 ticker: FUNC
 name: First United Corporation
 industry: banks
@@ -7,13 +6,13 @@ status: watch
 too_hard_reason: ''
 risk: high
 tailwind: neutral
-updated: '2026-12-23'
+updated: '2026-12-22'
 source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
 notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share Sep 30, 2026 (tangible $31.41). Sustainable ROE 12.5% [Inference]: ROE 10-17% 2021-25, 12.4% YTD 2026.'
 market:
-  price: 38.12  # USD per share
-  price_date: "2026-12-23"
-  price_source: "Webull close"
+  price: 38.12
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
   diluted_shares_m: 6.456
 history:
 - year: 2020
