@@ -136,7 +136,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0124 | HTFL | Heartflow, Inc. | medical_devices | 3,737 | 239 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0125 | ELVN | Enliven Therapeutics, Inc. | pharma_biotech | 3,671 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0126 | AKO-A | ANDINA BOTTLING CO INC | beverages | 3,643 | 516 | yes |  |  |  |  | Duet | skipped (HC small lane: no Webull statements) |
-| G-0127 | DLO | dLocal Ltd | business_services | 3,641 | 1,467 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0127 | DLO | dLocal Ltd | business_services | 3,641 | 1,467 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0128 | SGRY | Surgery Partners, Inc. | healthcare_services | 3,608 | 3,361 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0129 | ELC | ENTERGY LOUISIANA, LLC | utilities | 3,605 |  | no |  | yes |  |  | Duet tech large | excluded: not common stock |
 | G-0130 | ~~GLXY~~ | Galaxy Digital Inc. | asset_managers_brokers | 3,593 | 36,859 | no |  |  |  |  | Duet (mid/small financials lane) | done |

@@ -1,0 +1,91 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: TTM operating income ~$240M x 0.85 tax (low-tax structure); capex small. Operating cash 1,000 held back because merchants' money sits in cash [Inference].
+ticker: DLO
+name: dLocal Limited
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements FY2022-FY2025, balance sheet 30 Sep 2026, Dec 23 snapshot. Filings not read.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Payments for global merchants (Amazon, Netflix-type clients) selling in Latin America, Africa and
+  Asia; Uruguay-based foreign filer. Revenue $419M (2022) -> $1,094M (2025); operating income $128M -> $220M; net income $197M (2025); take rate falling. Cash $1,114M but $1,533M owed to merchants (payables), so most cash
+  is not ours. Debt $167M. A 2022 short-seller report questioned its accounts [Reference]; emerging-market currency and capital-control risk.
+market:
+  price: 12.7
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 300.0
+balance_sheet:
+  period: Q3 2026 (30 Sep 2026)
+  short_term_debt: 56
+  long_term_debt: 111
+  lease_liabilities: 0
+  cash: 1114
+  short_term_investments: 0
+  operating_cash_needed: 1000
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2022
+  revenue: 419
+  net_income: 109
+  dividends: 0
+  buybacks_net: null
+  equity_end: null
+  d_and_a: 3
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2023
+  revenue: 650
+  net_income: 149
+  dividends: 0
+  buybacks_net: null
+  equity_end: null
+  d_and_a: 4
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: 746
+  net_income: 120
+  dividends: 0
+  buybacks_net: null
+  equity_end: null
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 1094
+  net_income: 197
+  dividends: 0
+  buybacks_net: null
+  equity_end: 577
+  d_and_a: 2
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 200
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.14
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

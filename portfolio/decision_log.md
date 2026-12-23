@@ -1076,3 +1076,4 @@ Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net re
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) NIQ: Too hard (losses, PE-era debt)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) PAY: Watch, buy $16.32 vs $35.31 (~53x owner earnings)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) CVSA: Watch, buy $65.20 vs $117.91 (~6%/yr; former Adtalem)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) DLO: Watch, buy $8.25 vs $12.70 (~9.5%/yr; EM payments)
