@@ -1439,7 +1439,7 @@ G-1437,SNT,Senstar Technologies Corp,tech_hardware,Communications equipment,Nasd
 G-1438,NAKA,Nakamoto Inc.,banks,Specialty and consumer finance,Nasdaq,54,under $300M,43,no,766656,,,losing money,False,Duet,claimed (HC large lane)
 G-1439,LINK,INTERLINK ELECTRONICS INC,tech_hardware,Networking and peripherals,Nasdaq,54,under $300M,13,no,239110,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1440,AASE,Agassi Sports Entertainment Corp.,retail,Drug and specialty stores,Nasdaq,54,under $300M,,no,352216,yes,,,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-1441,KBSX,FST Corp.,industrial_machinery,Other manufacturing,Nasdaq,54,under $300M,39,yes,7542,,pass,insiders 7%; thin trading ~$8K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1441,KBSX,FST Corp.,industrial_machinery,Other manufacturing,Nasdaq,54,under $300M,39,yes,7542,,pass,insiders 7%; thin trading ~$8K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1442,EDHL,Everbright Digital Holding Ltd.,media_entertainment,Advertising agencies,Nasdaq,54,under $300M,2,no,8258573,,,losing money,True,Duet,done: Too hard (loss-making)
 G-1443,IMDX,Insight Molecular Diagnostics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,53,under $300M,2,no,321018,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1444,APLM,Apollomics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,53,under $300M,12,no,97247,,,losing money,True,Duet,"done (HC small lane, Too hard)"
