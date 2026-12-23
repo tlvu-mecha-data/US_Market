@@ -2284,3 +2284,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — CETX — Too hard (Duet tech large, gap queue micro-cap)
 - CETX: Too hard (dilution). revenue about $221M on the gap list; gap list screen: losing money; losses (EPS TTM -2291.49); price $1.5969 vs a 52-week high of $245.4, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.1M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — SGLY — Too hard (Duet tech large, gap queue micro-cap)
+- SGLY: Too hard (dilution). revenue about $2M on the gap list; gap list screen: dilution 44%/yr; insiders 8%; a reported profit that, next to the collapse in the share price, most likely came from one-off gains [Inference]; price $1.74 vs a 52-week high of $142.8, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.1M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
