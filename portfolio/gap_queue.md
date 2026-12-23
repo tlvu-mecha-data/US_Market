@@ -815,7 +815,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0802 | PPIH | Perma-Pipe International Holdings, Inc. | industrial_machinery | 260 | 236 | yes | 2,962K |  | pass | insiders 14% | Duet | done: Too hard |
 | G-0804 | ACU | ACME UNITED CORP | industrial_machinery | 259 | 221 | yes | 1,907K |  | pass | insiders 12% | Duet | done: Watch buy 15.91 |
 | G-0805 | LXEO | Lexeo Therapeutics, Inc. | pharma_biotech | 258 |  | no | 6,996K | yes |  |  | Duet tech large | done: Too hard |
-| G-0806 | PACK | Ranpak Holdings Corp. | materials | 258 | 420 | no | 1,571K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0806 | PACK | Ranpak Holdings Corp. | materials | 258 | 420 | no | 1,571K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-0807 | ACB | AURORA CANNABIS INC | pharma_biotech | 257 | 209 | no | 2,517K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0808 | QNBC | QNB CORP. | banks | 257 | 46 | no | 7,410K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-0809 | ENTA | ENANTA PHARMACEUTICALS INC | pharma_biotech | 257 | 63 | no | 2,880K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |

@@ -804,7 +804,7 @@ G-0802,PPIH,"Perma-Pipe International Holdings, Inc.",industrial_machinery,Indus
 G-0803,RWAY,Runway Growth Finance Corp.,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,259,under $300M,136,yes,2541031,,pass,buybacks -4%/yr; insiders 6%,False,Duet,done
 G-0804,ACU,ACME UNITED CORP,industrial_machinery,Fabricated metal products,NYSE,259,under $300M,221,yes,1906506,,pass,insiders 12%,False,Duet,done: Watch buy 15.91
 G-0805,LXEO,"Lexeo Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,258,under $300M,,no,6996304,yes,,,False,Duet tech large,done: Too hard
-G-0806,PACK,Ranpak Holdings Corp.,materials,Paper and packaging,NYSE,258,under $300M,420,no,1570976,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0806,PACK,Ranpak Holdings Corp.,materials,Paper and packaging,NYSE,258,under $300M,420,no,1570976,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0807,ACB,AURORA CANNABIS INC,pharma_biotech,Pharma and biotech,Nasdaq,257,under $300M,209,no,2516743,,,losing money,True,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-0808,QNBC,QNB CORP.,banks,Banks,Nasdaq,257,under $300M,46,no,7409620,,,losing money,False,Duet,open
 G-0809,ENTA,ENANTA PHARMACEUTICALS INC,pharma_biotech,Pharma and biotech,Nasdaq,257,under $300M,63,no,2879954,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
