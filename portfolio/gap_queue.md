@@ -1766,7 +1766,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1754 | QRHC | Quest Resource Holding Corp | business_services | 23 | 248 | no | 24K |  |  | losing money; thin trading ~$24K/day | Duet | open |
 | G-1755 | XTNT | Xtant Medical Holdings, Inc. | medical_devices | 22 | 101 | no | 41K |  |  | losing money; thin trading ~$41K/day | Duet | done (HC small lane, Too hard) |
 | G-1756 | BVC | BitVentures Ltd | asset_managers_brokers | 22 | 1 | yes | 95K |  | pass | buybacks -47%/yr; insiders 1%; data gaps: FY2023 and balance sheet in CNY; balance sheet stale (2021); | Duet | done: Too hard, data can't be checked (Duet HC large lane) |
-| G-1757 | JFU | 9F Inc. | banks | 22 | 32 | yes | 9K |  | pass | insiders 2%; data gaps: figures in CNY; balance sheet stale (2020); thin trading ~$9K/day | Duet | claimed (HC large lane) |
+| G-1757 | JFU | 9F Inc. | banks | 22 | 32 | yes | 9K |  | pass | insiders 2%; data gaps: figures in CNY; balance sheet stale (2020); thin trading ~$9K/day | Duet | done: Too hard, data can't be checked (Duet HC large lane) |
 | G-1758 | NA | Nano Labs Ltd | semiconductors | 22 | 3 | no | 24K |  |  | losing money; thin trading ~$24K/day | Duet | done: Too hard (loss-making, under $1) |
 | G-1759 | PLRZ | Polyrizon Ltd. | medical_devices | 22 |  | no | 118K | yes |  |  | Duet tech large | done: Too hard |
 | G-1760 | ESLA | Estrella Immunopharma, Inc. | pharma_biotech | 22 |  | no | 163K | yes |  |  | Duet tech large | done: Too hard |

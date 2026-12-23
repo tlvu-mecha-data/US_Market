@@ -2691,3 +2691,4 @@ by the screening code; move one here when a person has looked at it.
 | HUIZ | insurance | 2026-12-23 | unpredictable cash flow | Huize Holding: Online insurance broker (China); losses in 2021, 2022 and 2024, small profits in 2023 and 2025 (CNY 4M on CNY 1.58B of sales). Price $2.34 vs book $6.32; trading ~$30K a day. (Webull, Duet) | n/a |
 | LITS | banks | 2026-12-23 | unpredictable cash flow | Lite Strategy: Losing money; price $0.75, below the $1 listing minimum. (Webull, Duet) | n/a |
 | BVC | asset_managers_brokers | 2026-12-23 | hard to verify | BitVentures: About $1M of revenue; balance sheet data stale (2021); only ~0.7M of 8.5M shares trade; price down from $18.20 to $2.65 in a year. (Webull, Duet) | n/a |
+| JFU | banks | 2026-12-23 | hard to verify | 9F Inc.: Chinese online lender; Webull balance sheet stale (2020), per-share figures look broken (P/E 0.2); trading ~$9K a day. (Webull, Duet) | n/a |
