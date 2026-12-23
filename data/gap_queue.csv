@@ -1176,7 +1176,7 @@ G-1174,GUNN,Gunnison Copper Corp.,materials,Metals mining,NYSE,107,under $300M,8
 G-1175,ANVS,"Annovis Bio, Inc.",pharma_biotech,Pharma and biotech,NYSE,106,under $300M,0,no,5671881,yes,,,False,Duet tech large,done: Too hard
 G-1176,BNR,Burning Rock Biotech Ltd,healthcare_services,Medical labs,Nasdaq,106,under $300M,77,no,272293,,,losing money,True,Duet,"done (HC small lane, Too hard)"
 G-1177,PROV,PROVIDENT FINANCIAL HOLDINGS INC,banks,Banks,Nasdaq,106,under $300M,40,yes,222391,,pass,buybacks -3%/yr; insiders 16%,False,Duet,claimed
-G-1178,OWLT,"Owlet, Inc.",industrial_machinery,Measurement and test instruments,NYSE,106,under $300M,117,no,517145,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1178,OWLT,"Owlet, Inc.",industrial_machinery,Measurement and test instruments,NYSE,106,under $300M,117,no,517145,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1179,SPRB,"SPRUCE BIOSCIENCES, INC.",pharma_biotech,Pharma and biotech,Nasdaq,105,under $300M,2,no,3565805,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1180,BXBL,BOXABL Inc.,homebuilders,Homebuilders,Nasdaq,105,under $300M,2,no,288891,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1181,BOTJ,BANK OF THE JAMES FINANCIAL GROUP INC,banks,Banks,Nasdaq,104,under $300M,53,yes,347171,,pass,insiders 16%,False,Duet,claimed
