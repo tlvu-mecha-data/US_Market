@@ -1455,7 +1455,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1443 | IMDX | Insight Molecular Diagnostics Inc. | pharma_biotech | 53 | 2 | no | 321K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1444 | APLM | Apollomics Inc. | pharma_biotech | 53 | 12 | no | 97K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1445 | SPRO | Spero Therapeutics, Inc. | pharma_biotech | 53 | 42 | no | 460K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1446 | CANG | Cango Inc. | banks | 53 | 117 | no | 1,318K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1446 | CANG | Cango Inc. | banks | 53 | 117 | no | 1,318K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1447 | INKT | MiNK Therapeutics, Inc. | pharma_biotech | 53 | 0 | no | 190K | yes |  |  | Duet tech large | done: Too hard |
 | G-1448 | USIO | Usio, Inc. | payments | 53 | 95 | no | 285K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-1449 | TCBS | Texas Community Bancshares, Inc. | banks | 53 | 17 | yes | 222K |  | pass | insiders 26% | Duet | claimed (HC large lane) |

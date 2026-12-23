@@ -2867,3 +2867,4 @@ by the screening code; move one here when a person has looked at it.
 | SLQT | insurance | 2026-12-23 | leverage | SelectQuote: Medicare insurance broker losing money with heavy debt; price $6.91, down from $35.20 in a year after a reverse split. (Webull, Duet) | n/a |
 | NCTY | banks | 2026-12-23 | hard to verify | The9 Ltd: Chinese crypto-mining firm; trading shows as halted on Webull (Dec 23); share count up about 47% a year; data in CNY. (Webull, Duet) | n/a |
 | NAKA | banks | 2026-12-23 | unpredictable cash flow | Nakamoto Inc.: Bitcoin-treasury company losing money (last 12 months about -$10 a share); price $2.96, down from $20.80. (Webull, Duet) | n/a |
+| CANG | banks | 2026-12-23 | reverse splits | Cango: Chinese firm turned bitcoin miner; losing money; per-share data broken; price down from $17.60 to $1.25. (Webull, Duet) | n/a |

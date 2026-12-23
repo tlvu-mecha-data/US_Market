@@ -2407,3 +2407,6 @@ Chinese crypto-mining firm; trading shows as halted on Webull (Dec 23); share co
 
 ## 2026-12-23 — NAKA (Nakamoto Inc.): Too hard (Duet, gap queue financial micro-caps)
 Bitcoin-treasury company losing money (last 12 months about -$10 a share); price $2.96, down from $20.80. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — CANG (Cango): Too hard (Duet, gap queue financial micro-caps)
+Chinese firm turned bitcoin miner; losing money; per-share data broken; price down from $17.60 to $1.25. Source: Webull snapshot and statements, Dec 23.
