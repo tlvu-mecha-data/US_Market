@@ -2084,3 +2084,6 @@ Bitcoin miner losing money; price $0.56. Source: Webull snapshot and statements,
 
 ## 2026-12-23 — MATH (Metalpha Technology): Too hard (Duet, gap queue financial micro-caps)
 Crypto financial-services firm (Hong Kong); balance sheet data stale (2020); share count up about 17% a year; price $0.89, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — SDEV (Stablecoin Development): Too hard (Duet, gap queue financial micro-caps)
+Share count up about 750% a year; 52-week high $99.75 vs $0.59 now; cash covers about 4 months of losses. Source: Webull snapshot and statements, Dec 23.
