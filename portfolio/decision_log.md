@@ -3216,3 +3216,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — PRZO — Too hard (Duet tech large, gap queue micro-cap)
 - PRZO: Too hard (dilution). revenue about $1M on the gap list; gap list screen: losing money; losses (EPS TTM -3.4804); price $2.42 vs a 52-week high of $30.3, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $3.9M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — NHTC — Too hard (Duet tech large, gap queue micro-cap)
+- NHTC: Too hard (unpredictable cash flow). revenue about $34M on the gap list; gap list screen: losing money; thin trading ~$47K/day; losses (EPS TTM -0.1459); Webull market value only about $4.0M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
