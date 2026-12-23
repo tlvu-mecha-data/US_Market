@@ -72,7 +72,7 @@ history:
   equity_end: 17.2258
 financial:
   bvps: 16.49
-  sustainable_roe: 0.09
+  sustainable_roe: 0.08   # DEEPER LOOK Dec 23: NII ~$0.43/qtr falls ~4c when 2.55% notes refinance and the incentive fee returns; 2026 NAV down ~$0.74 (4.5%). ~9.7% NII on NAV less ~1.7% credit losses. Was 0.09.
   retention: 0.1
   terminal_growth: 0.03
   discount_rate: 0.1
