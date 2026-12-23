@@ -3797,3 +3797,6 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 - Decision: Too hard (unpredictable cash flow). $16.8 on 2026-12-23 (Webull).
 - Why: Core ROE 1-3%; 2025 profit lifted by a one-time insurance gain; very rate-sensitive.
 - Review when: ROE above 8% for a year.
+
+## 2026-12-23 — RAVE — Watch, buy $2.42 (Duet tech large, gap queue micro-cap)
+- Pizza Inn/Pie Five franchisor, $14.8M cash, no debt, ~7x EV to owner earnings; price $2.29 is below the buy price $2.42 (expected ~22.6% a year). Fails the 20-cent retained earnings test (cash piles up).
