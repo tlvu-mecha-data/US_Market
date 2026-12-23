@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "AGI"
+name: "Alamos Gold Inc."
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-22): gold price taker; net income -$67M (2021) to $886M (2025, incl. a $227M sale gain); this write-up adds a reference buy price at a normal gold price"
+risk: high                 # gold miner in Canada and Mexico (Island Gold, Young-Davidson, Magino); MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and latest quarterly balance sheet; Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Free cash flow: 2021 -$8M, 2022 -$15M, 2023 $124M, 2024 $244M, 2025 $288M (big growth spending on Island Gold Phase 3). Sep 2026: debt $0.23B, cash $0.64B, 418.6M shares."
+
+market:
+  price: 27.53
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 419
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 9
+  long_term_debt: 217
+  lease_liabilities: 0
+  cash: 642
+  operating_cash_needed: 100
+  minority_interest: 0
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: , net_income: 144, dividends: 24, buybacks_net: 0, equity_end: , d_and_a: 154, capex: 301, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: , net_income: -67, dividends: 35, buybacks_net: 0, equity_end: , d_and_a: 171, capex: 364, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 37, dividends: 35, buybacks_net: 0, equity_end: , d_and_a: 172, capex: 314, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 210, dividends: 35, buybacks_net: 0, equity_end: , d_and_a: 190, capex: 349, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 284, dividends: 35, buybacks_net: 0, equity_end: , d_and_a: 218, capex: 418, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 886, dividends: 40, buybacks_net: 35, equity_end: , d_and_a: 210, capex: 507, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 450  # [Inference] mid-cycle gold, after Island Gold Phase 3 lifts output and capex falls; recent free cash flow only $0.1-0.3B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

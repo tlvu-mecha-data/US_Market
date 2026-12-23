@@ -1,0 +1,54 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "SQM"
+name: "Sociedad Quimica y Minera de Chile S.A."
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-21 metals study, with ALB): lithium price swings; Chile brine rights pass to a joint venture led by state-owned Codelco from 2031; this write-up adds a reference buy price"
+risk: high                 # lithium, iodine and fertilizer producer in Chile; MOS 40%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and latest quarterly balance sheet; Webull close 2026-12-22. Shares counted as ADS (market value / price). SEC EDGAR companyfacts not used."
+notes: "Free cash flow (operations less capex): 2021 $0.36B, 2022 $3.17B (lithium peak), 2023 -$1.28B (huge 2022 taxes paid), 2024 $0.30B, 2025 $0.44B. Sep 2026: debt $5.59B, cash and investments $4.91B, minority $2.37B. TODO: net income history, Codelco JV terms."
+
+market:
+  price: 48.96
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 286
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 775
+  long_term_debt: 4817
+  lease_liabilities: 0
+  cash: 4912
+  operating_cash_needed: 500
+  minority_interest: 2368
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: , net_income: 0, dividends: 572, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 465, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 0, dividends: 2238, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 905, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 0, dividends: 1471, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 1104, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 0, dividends: 67, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 972, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 0, dividends: 4, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 877, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 800  # [Inference] unlevered at ~$15/kg lithium plus steady iodine profits; free cash flow averaged ~$0.6B in 2021-25 with huge swings
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

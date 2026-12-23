@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LTM"
+name: "LATAM Airlines Group S.A."
+industry: "transportation"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-22): airline that went through Chapter 11 in 2020-22; debt and leases ~$9.2B vs equity ~$2.2B; fuel, currency and demand swings; this write-up adds a reference buy price"
+risk: high                 # largest Latin American airline (Chile, Brazil, Peru, Colombia); MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and latest quarterly balance sheet; Webull close 2026-12-22. Shares counted as ADS (market value / price). SEC EDGAR companyfacts not used."
+notes: "Cash from operations: 2023 $2.26B, 2024 $3.11B, 2025 $3.74B; capex $0.86B, $1.42B, $1.88B. 2025: dividends $0.61B, buybacks $0.58B. Sep 2026: debt $3.61B plus leases $4.57B plus current $1.06B (total $9.24B), cash and investments $2.91B. Net income 2025 $1.46B (earlier Duet note)."
+
+market:
+  price: 50.21
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 287
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1060
+  long_term_debt: 3608
+  lease_liabilities: 4569
+  cash: 2914
+  operating_cash_needed: 1000
+  minority_interest: 0
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: , net_income: 582, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 864, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 977, dividends: 175, buybacks_net: 0, equity_end: , d_and_a: 0, capex: 1420, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 1460, dividends: 605, buybacks_net: 585, equity_end: , d_and_a: 0, capex: 1880, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1500  # [Inference] unlevered: 2025 free cash flow $1.86B at good demand; normal ~$1.2B + after-tax interest ~$0.3B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

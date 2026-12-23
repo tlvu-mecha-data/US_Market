@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "FRO"
+name: "Frontline plc"
+industry: "transportation"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-22): tanker owner on spot rates; profit swings from losses to $656M; this write-up adds a reference buy price"
+risk: high                 # crude and product tankers (VLCC, Suezmax, LR2) on spot charters; controlled by John Fredriksen; MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and latest quarterly balance sheet; Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Net income: 2020 $413M, 2021 -$15M, 2022 $476M, 2023 $656M, 2024 $496M, 2025 $379M; trailing EPS ~$9.4 in Dec 2026 after a rate spike. Pays out most profit. Sep 2026: debt $2.64B, cash $0.28B, 222.6M shares."
+
+market:
+  price: 50.45
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 223
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 217
+  long_term_debt: 2427
+  lease_liabilities: 0
+  cash: 281
+  operating_cash_needed: 100
+  minority_interest: 0
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: , net_income: 413, dividends: 312, buybacks_net: 0, equity_end: , d_and_a: 139, capex: 191, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: , net_income: -15, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 165, capex: 474, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 476, dividends: 33, buybacks_net: 0, equity_end: , d_and_a: 165, capex: 336, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 656, dividends: 639, buybacks_net: 0, equity_end: , d_and_a: 231, capex: 1631, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 496, dividends: 434, buybacks_net: 0, equity_end: , d_and_a: 339, capex: 915, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 379, dividends: 207, buybacks_net: 0, equity_end: , d_and_a: 328, capex: 13, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 600  # [Inference] unlevered mid-cycle: net income averaged ~$0.4B in 2020-25 + after-tax interest ~$0.18B; fleet renewal capex roughly equals depreciation over time
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

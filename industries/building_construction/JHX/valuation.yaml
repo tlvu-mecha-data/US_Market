@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "JHX"
+name: "James Hardie Industries plc"
+industry: "building_construction"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-18 building study): bought AZEK in 2025 against strong shareholder opposition; debt about 4.5x EBITDA; this write-up adds a reference buy price"
+risk: high                 # fiber-cement siding (Hardie) plus AZEK decking; US housing; MOS 40%
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and latest quarterly balance sheet; Webull close 2026-12-22. Fiscal years end March. SEC EDGAR companyfacts not used."
+notes: "Free cash flow (operations less capex): FY2021 $676M, FY2022 $499M, FY2023 $16M, FY2024 $465M, FY2025 $381M, FY2026 $206M (AZEK deal costs, March 2026 year-end). Sep 2026: debt $4.12B, cash $0.32B, 581.7M shares (shares issued for AZEK). TODO: FY2027 guidance, AZEK synergy progress."
+
+market:
+  price: 24.28
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 582
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 60
+  long_term_debt: 4059
+  lease_liabilities: 0
+  cash: 323
+  operating_cash_needed: 200
+  minority_interest: 0
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: , net_income: 263, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 135, capex: 111, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: 459, dividends: 484, buybacks_net: 0, equity_end: , d_and_a: 162, capex: 258, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: 512, dividends: 130, buybacks_net: 78, equity_end: , d_and_a: 173, capex: 591, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 510, dividends: 0, buybacks_net: 271, equity_end: , d_and_a: 185, capex: 449, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 424, dividends: 0, buybacks_net: 150, equity_end: , d_and_a: 216, capex: 422, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: , net_income: 104, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 494, capex: 384, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 1100  # [Inference] unlevered: Hardie alone ~$0.5-0.6B normal free cash flow + AZEK ~$0.3B + after-tax interest ~$0.2B
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.05
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 

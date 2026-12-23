@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PAAS"
+name: "Pan American Silver Corp."
+industry: "materials"
+type: operating
+status: too_hard
+too_hard_reason: "Kept in the too hard pile (2026-12-21 metals study): silver and gold price taker; losses in 2022-23; this write-up adds a reference buy price at a normal metal price"
+risk: high                 # silver and gold mines in Latin America and Canada; MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2025 and latest quarterly balance sheet; Webull close 2026-12-22. SEC EDGAR companyfacts not used."
+notes: "Free cash flow: 2021 $0.15B, 2022 -$0.24B, 2023 $0.07B, 2024 $0.40B, 2025 $1.02B as silver rose; net income $99M, -$340M, -$105M, $113M, $980M. Sep 2026: debt $0.84B, cash and investments $1.70B, 412.3M shares."
+
+market:
+  price: 33.34
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 412
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 51
+  long_term_debt: 793
+  lease_liabilities: 0
+  cash: 1700
+  operating_cash_needed: 200
+  minority_interest: 3
+  short_term_investments: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: , net_income: 176, dividends: 46, buybacks_net: 0, equity_end: , d_and_a: 272, capex: 179, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: , net_income: 99, dividends: 72, buybacks_net: 0, equity_end: , d_and_a: 303, capex: 243, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: , net_income: -340, dividends: 95, buybacks_net: 0, equity_end: , d_and_a: 316, capex: 275, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: , net_income: -105, dividends: 130, buybacks_net: 0, equity_end: , d_and_a: 484, capex: 379, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: , net_income: 113, dividends: 145, buybacks_net: 23, equity_end: , d_and_a: 572, capex: 323, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: , net_income: 980, dividends: 175, buybacks_net: 43, equity_end: , d_and_a: 497, capex: 314, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 600  # [Inference] mid-cycle silver and gold: free cash flow averaged ~$0.28B in 2021-25 and was $1.02B in 2025; ~$0.6B used
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: true
+  tax_rate: 0.21
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: 
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: 
