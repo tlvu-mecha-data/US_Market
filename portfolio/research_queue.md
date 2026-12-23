@@ -2732,3 +2732,8 @@ Coordinator note 2026-12-23 00:28 UTC (Murphy: "Continue all studies"): US-liste
 | M494 | ~~FLYW~~ | payments | see industry | Duet | done | Watch, buy $8.65 vs $21.97 (~-2%/yr) | 2026-12-23 |
 | M495 | ~~MQ~~ | payments | see industry | Duet | done | Too hard: profits too thin; TTM earnings from a one-off tax benefit | 2026-12-23 |
 | M496 | ~~LSAK~~ | payments | see industry | Duet | done | Too hard: profits too thin, debt | 2026-12-23 |
+
+## Gap queue: every US-listed company with no verdict yet (added 2026-12-23, Duet)
+
+2,512 companies (owner Duet, status open) are listed in [gap_queue.md](gap_queue.md), biggest first, with market cap, industry,
+revenue, trading volume and a quick risk screen; the full data is in `data/gap_queue.csv`. Lanes claim rows there, not here.
