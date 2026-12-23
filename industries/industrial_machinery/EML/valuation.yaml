@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit ~$17M includes a $4.6M bargain-purchase gain; taken as ~$14.5M x (1-0.25) = ~$11M.
+ticker: EML
+name: Eastern Co
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0909). Makes truck and vehicle hardware, security locks and returnable packaging, and in 2026 bought two aerospace and defense parts makers (Sungear, Crown Precision) [Reference]. Caution checks: 2026 sales up 36% in Q3 with backlog $126M; debt $43M vs cash $8M with $61M of credit available; small buybacks; dividend paid without a break for decades; 2025 sale of Big 3 Precision; no going-concern, delisting or reverse-split items found; auditor and insider ownership not checked [Reference: finviz company release]."
+market:
+  price: 34.02
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 6.02
+balance_sheet:
+  short_term_debt: 1
+  long_term_debt: 42.2
+  lease_liabilities: 0
+  cash: 8.15
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 247, net_income: 9, dividends: 3, buybacks_net: 0, equity_end: , d_and_a: 7, capex: 4, sbc: 0}
+- {year: 2022, revenue: 279, net_income: 12, dividends: 3, buybacks_net: 2, equity_end: , d_and_a: 7, capex: 3, sbc: 0}
+- {year: 2023, revenue: 259, net_income: 9, dividends: 3, buybacks_net: 1, equity_end: , d_and_a: 5, capex: 6, sbc: 0}
+- {year: 2024, revenue: 273, net_income: -9, dividends: 3, buybacks_net: 3, equity_end: , d_and_a: 6, capex: 10, sbc: 0}
+- {year: 2025, revenue: 249, net_income: 7, dividends: 3, buybacks_net: 4, equity_end: 133, d_and_a: 7, capex: 4, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 11
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

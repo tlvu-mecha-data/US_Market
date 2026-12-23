@@ -2069,3 +2069,7 @@ Bitcoin miner losing money; price $0.56. Source: Webull snapshot and statements,
 
 ## 2026-12-23 — TIGR (UP Fintech Holding) — Too hard (Duet)
 - Price $4.20 (Webull, Dec 23). Online broker (Tiger Brokers) fined about RMB 411m by China's securities regulator in May 2026, which also said it will eliminate illegal cross-border trading by offshore brokers; how much of the business that removes is unknown and profit has swung from losses to 22% ROE. No expected return set. Write-up: industries/asset_managers_brokers/TIGR/.
+
+## 2026-12-23 — Micro-caps batch 3 (gap queue, Duet)
+- Watch: TAYD $26.82 ($58.74), CMT $7.66 ($19.62), EML $7.77 ($34.02), PCYO $3.24 ($8.85). None near a buy price.
+- Too hard: OMSE (short record, Aramco), SIF (pending $32.34 cash buyout), TG (losses), GWRS (weak returns, dilution), ANNA (de-SPAC, controlled, material weakness), SMID (material weaknesses, late 10-K).

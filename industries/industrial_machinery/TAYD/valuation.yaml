@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Operating profit FY2024-26 $7-10M, but the last four quarters only ~$5M as orders fell; taken as ~$7M x (1-0.25) = ~$5.2M. Interest on cash is left out because cash is added separately.
+ticker: TAYD
+name: Taylor Devices
+industry: industrial_machinery
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0948). Makes seismic dampers for buildings and bridges and shock absorbers for aerospace, defense and industry, in North Tonawanda, New York [Reference]. Caution checks: no debt and $49M of cash and short-term investments; insiders ~2%, with insider sales only in 2026; Wax Asset Management 9%; no going-concern, delisting or reverse-split items found; auditor not checked [Reference: Simply Wall St]. Average trading ~$0.6-1.5M a day."
+market:
+  price: 58.74
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 3.23
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 3.6
+  short_term_investments: 45.5
+  operating_cash_needed: 4
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 31, net_income: 2, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 2, capex: 2, sbc: 0}
+- {year: 2023, revenue: 40, net_income: 6, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 1, capex: 3, sbc: 0}
+- {year: 2024, revenue: 45, net_income: 9, dividends: 0, buybacks_net: 9, equity_end: , d_and_a: 2, capex: 1, sbc: 0}
+- {year: 2025, revenue: 46, net_income: 9, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 2, capex: 3, sbc: 0}
+- {year: 2026, revenue: 42, net_income: 9, dividends: 0, buybacks_net: 0, equity_end: 73, d_and_a: 2, capex: 2, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 5.2
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
