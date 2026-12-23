@@ -1947,19 +1947,19 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-167 | FBNC | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-168 | BANR | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-169 | FBK | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-170 | ECPG | consumer_finance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-170 | ~~ECPG~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Watch, buy $49.96 (~5%/yr at $99.09 on Dec 22) | 2026-12-23 |
 | FM-171 | FRME | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-172 | ~~SYBT~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $41.08 (~9%/yr at $65.24 on Dec 22) | 2026-12-23 |
 | FM-173 | ~~BUSE~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $16.46 (~10%/yr at $24.36 on Dec 22) | 2026-12-23 |
-| FM-174 | XHR | real_estate | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-174 | ~~XHR~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Rejected (hotel REIT; cash flow and book per share below 2016) | 2026-12-23 |
 | FM-175 | ~~NWBI~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $6.92 (~7%/yr at $12.66 on Dec 22) | 2026-12-23 |
 | FM-176 | ~~EFSC~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $38.79 (~13%/yr at $51.49 on Dec 22) | 2026-12-23 |
 | FM-177 | ~~SRCE~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $50.78 (~10.5%/yr at $75.15 on Dec 22) | 2026-12-23 |
 | FM-178 | UPST | consumer_finance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-179 | AGM | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-180 | OFG | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-181 | CHCO | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-182 | TRUP | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-179 | AGM | consumer_finance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-180 | OFG | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-181 | CHCO | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-182 | TRUP | insurance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-183 | UWMC | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-184 | TSLX | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-185 | GABC | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |

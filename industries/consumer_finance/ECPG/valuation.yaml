@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ECPG
+name: Encore Capital Group, Inc.
+industry: consumer_finance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $15.61 (6.3x), book $51.51/share (1.92x; no preferred stock), no dividend (Webull shows none paid). Net losses in 2023 (-$8.72) and 2024 (-$5.83) came with $257m and $127m of unusual charges
+  (my estimate: mostly goodwill write-downs in Europe); before tax and those charges it stayed profitable. ROE 12-29% in profitable years. Sept 30, 2026: debt $4.24bn against equity $1.08bn, goodwill $528m
+  (tangible book ~$26.3/share). Shares cut from 31.2m diluted (2021) to 20.9m (Sept 2026) by buybacks. Price is down 22% from a 52-week high of $127.'
+market:
+  price: 99.09
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 20.94
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.96
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.85
+- year: 2017
+  revenue: null
+  net_income: 3.15
+  dividends: 0
+  buybacks_net: null
+  equity_end: 22.55
+- year: 2018
+  revenue: null
+  net_income: 4.06
+  dividends: 0
+  buybacks_net: null
+  equity_end: 26.49
+- year: 2019
+  revenue: null
+  net_income: 5.33
+  dividends: 0
+  buybacks_net: null
+  equity_end: 32.87
+- year: 2020
+  revenue: null
+  net_income: 6.68
+  dividends: 0
+  buybacks_net: null
+  equity_end: 38.85
+- year: 2021
+  revenue: null
+  net_income: 11.26
+  dividends: 0
+  buybacks_net: null
+  equity_end: 48.3
+- year: 2022
+  revenue: null
+  net_income: 7.46
+  dividends: 0
+  buybacks_net: null
+  equity_end: 50.58
+- year: 2023
+  revenue: null
+  net_income: -8.72
+  dividends: 0
+  buybacks_net: null
+  equity_end: 39.78
+- year: 2024
+  revenue: null
+  net_income: -5.83
+  dividends: 0
+  buybacks_net: null
+  equity_end: 32.39
+- year: 2025
+  revenue: null
+  net_income: 10.91
+  dividends: 0
+  buybacks_net: null
+  equity_end: 45.04
+financial:
+  bvps: 51.51
+  sustainable_roe: 0.15
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

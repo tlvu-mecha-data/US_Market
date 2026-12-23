@@ -39,3 +39,9 @@ Murphy asked to continue all studies. These had only a one-line Too hard reason;
 - HBNC (Horizon Bancorp): Watch $10.66 vs $17.45 (~8%/yr); 2025 loss from securities repositioning.
 - EGBN (Eagle Bancorp): Too hard; DC office-loan losses 2024-25; reference buy $14.25 vs $28.64.
 - ESRT (Empire State Realty Trust): Too hard; net debt 6.7x EBITDA, observatory NOI falling; equity worth ~$2 on rough owner earnings vs $5.37.
+
+## 2026-12-23 — ECPG (Encore Capital) — Watch, buy $49.96 (Duet)
+- Price $99.09 (Webull close 2026-12-22). Debt buyer at 6.3x trailing earnings but 1.9x book and $4.2bn of debt; loss years in 2023-24 from large charges; passes the 20c test on paper. ~5%/yr at today's price. Write-up: industries/consumer_finance/ECPG/.
+
+## 2026-12-23 — XHR (Xenia Hotels) — Rejected (Duet)
+- Price $20.21 (Webull close 2026-12-22). Hotel REIT at 1.7x book; operating cash flow and book per share are lower than in 2016 despite buybacks. Same verdict as DiamondRock and Pebblebrook. Write-up: industries/real_estate/XHR/.
