@@ -2960,3 +2960,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — SVRN — Too hard (Duet tech large, gap queue micro-cap)
 - SVRN: Too hard (unpredictable cash flow). revenue about $340M on the gap list; gap list screen: losing money; losses (EPS TTM -181.79); Webull market value about $29M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — JOB — Too hard (Duet tech large, gap queue micro-cap)
+- JOB: Too hard (unpredictable cash flow). revenue about $84M on the gap list; gap list screen: losing money; losses (EPS TTM -0.0238); Webull market value about $28M.
+- Revisit: after two years of operating profit with a stable share count.
