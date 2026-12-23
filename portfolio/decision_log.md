@@ -3373,3 +3373,5 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - Revisit: after a year with no new common shares and a dividend or buyback for common holders.
 ## 2026-12-23 — OBT — Watch at $21.87 (Duet gap queue)
 - P/B on 13% sustainable ROE; about 9.9% a year at $33.44.
+## 2026-12-23 — PBAM — Watch at $48.43 (Duet gap queue)
+- P/B on 14% sustainable ROE; about 10.4% a year at $76.81.

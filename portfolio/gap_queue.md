@@ -624,7 +624,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0612 | RZLT | Rezolute, Inc. | pharma_biotech | 448 |  | no | 8,252K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0613 | OBT | Orange County Bancorp, Inc. /DE/ | banks | 448 | 128 | yes | 1,799K |  |  |  | Duet | done (HC small lane, Watch $21.87) |
 | G-0614 | ALMS | ALUMIS INC. | pharma_biotech | 445 | 7 | no | 8,715K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0615 | PBAM | Private Bancorp of America, Inc. | banks | 444 | 105 | yes | 7,808K |  |  |  | Duet | claimed (HC small lane) |
+| G-0615 | PBAM | Private Bancorp of America, Inc. | banks | 444 | 105 | yes | 7,808K |  |  |  | Duet | done (HC small lane, Watch $48.43) |
 | G-0616 | CTMX | CytomX Therapeutics, Inc. | pharma_biotech | 444 | 14 | no | 6,739K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0617 | PEPG | PepGen Inc. | pharma_biotech | 439 |  | no | 9,710K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0618 | ASPI | ASP Isotopes Inc. | materials | 439 | 31 | no | 15,774K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
