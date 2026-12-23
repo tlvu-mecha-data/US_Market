@@ -3446,3 +3446,6 @@ Business-development lender with a loss in the last 12 months; price $9.52 vs bo
 
 ## 2026-12-23 — FUFU (BitFuFu): Too hard (Duet, gap queue financial micro-caps)
 Bitcoin cloud-mining firm losing money; only 17M of 167M shares trade; trading ~$69K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BNC (BNB Standard): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury company losing money in the last 12 months. Source: Webull snapshot and statements, Dec 23.
