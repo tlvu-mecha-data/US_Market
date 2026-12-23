@@ -457,7 +457,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0445 | ~~THFF~~ | FIRST FINANCIAL CORP /IN/ | banks | 768 | 286 | yes | 7,289K |  |  |  | Duet (mid/small financials lane) | done |
 | G-0446 | SLDB | Solid Biosciences Inc. | pharma_biotech | 766 | 89 | no | 12,480K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0447 | ~~TIGR~~ | UP Fintech Holding Ltd | asset_managers_brokers | 761 | 685 | yes | 10,565K |  |  |  | Duet (mid/small financials lane) | done |
-| G-0448 | PXED | Phoenix Education Partners, Inc. | business_services | 761 | 1,028 | yes | 3,407K |  |  |  | Duet | done (HC small lane, Watch $18.34) |
+| G-0448 | PXED | Phoenix Education Partners, Inc. | business_services | 761 | 1,028 | yes | 3,407K |  |  |  | Duet | done (HC small lane, Watch $17.00) |
 | G-0449 | LTGO | Latigo Biotherapeutics, Inc. | pharma_biotech | 758 |  | no | 6,625K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0450 | QMCO | QUANTUM CORP /DE/ | tech_hardware | 758 | 323 | no | 27,769K |  |  |  | Duet tech large | done: Too hard |
 | G-0451 | ~~CCBG~~ | CAPITAL CITY BANK GROUP INC | banks | 757 | 255 | yes | 3,835K |  |  |  | Duet (mid/small financials lane) | done |

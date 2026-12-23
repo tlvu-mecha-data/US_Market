@@ -2076,7 +2076,7 @@ Bitcoin miner losing money; price $0.56. Source: Webull snapshot and statements,
 ## 2026-12-23 — CUVL — Watch, buy cut to A$5.42 (Duet tech large, second look)
 - Vitiligo Phase III miss (Dec 16) does not hit current EPP sales but removes the growth case; second pay strike at the Nov 2026 AGM; plan to move under BVI law and leave the ASX in April 2027 with a conditional A$0.50 special dividend.
 - Now count only half of the A$252M cash as reachable: buy price A$6.79 → A$5.42 vs about A$5.80, so no longer below the buy price.
-## 2026-12-23 — PXED Watch $18.34 (closest, ~16%/yr), ITRN Watch $30.70, SCSC Watch $11.89, CLMB Watch $16.13; PAYS, KPLT, MAX, CYD, ELMT, PHR Too hard (Duet gap queue)
+## 2026-12-23 — PXED Watch $18.34 (closest, ~16%/yr; second look same day: $17.00), ITRN Watch $30.70, SCSC Watch $11.89, CLMB Watch $16.13; PAYS, KPLT, MAX, CYD, ELMT, PHR Too hard (Duet gap queue)
 
 ## 2026-12-23 — BOSC — Watch, buy $3.53 held (Duet tech large, second look)
 - Record $35M backlog (about $11M for Q4 2026, $24M for 2027), mostly defense; 91% of revenue from Israel; up to $4M at-the-market share program, shares about 12% higher in a year.
@@ -2768,3 +2768,4 @@ Small mutual fund manager (Hennessy Funds, $3.96B of assets) with $38M of net ca
 - Price $5.42 (Webull 2026-12-23). Deep dive: server-rack integration for data centers at ~17.5x owner earnings. Expected ~-6%/yr.
 - Main risk: its main customer moving rack work elsewhere or in-house
 - Write-up: industries/business_services/TSSI/.
+## 2026-12-23 — PXED second look: buy $17.00 (was $18.34). Federal aid 88.6% of cash revenue (90% limit), ~$37M loan-discharge recoupment risk, AI-search hit to new students; still Watch, high risk.

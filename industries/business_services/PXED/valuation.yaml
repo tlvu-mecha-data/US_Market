@@ -7,7 +7,7 @@ risk: high
 tailwind: neutral
 updated: "2026-12-23"
 source: "Webull annual FY2023-FY2026 (Aug year end), 31 Aug 2026 balance sheet, cash flow FY2025-FY2026; snapshot. TODO: need 10-K for federal student aid share of revenue, regulatory cases and the sponsors stake. Risk screen of filings not done (SEC site blocked)."
-notes: "University of Phoenix, online degrees for working adults; listed in 2025. Owner earnings about 85m: FY2026 operating income 123m (about 92m after 25% tax) cut about 8% for the FY2027 guide (adjusted EBITDA 225-240m vs 249m) (after about 46m of yearly charges we treat as recurring) after 25% tax; capex about D&A. About 100m of cash held back for student deposits [Inference]."
+notes: "University of Phoenix, online degrees for working adults; listed in 2025. Owner earnings about 85m: FY2026 operating income 123m (about 92m after 25% tax) cut about 8% for the FY2027 guide (adjusted EBITDA 225-240m vs 249m) (after about 46m of yearly charges we treat as recurring) after 25% tax; capex about D&A. About 100m of cash held back for student deposits [Inference]. Second look 2026-12-23: 60m more held back for possible claims (Department of Education may seek about 37m back for discharged student loans; a 22.5m tax item) [Fact: FY2025 10-K; Reference: Panabee for the tax item]; risk kept high because federal aid was 88.6% of cash revenue in FY2025, close to the 90% limit [Fact: FY2025 10-K]."
 market:
   price: 20.69
   price_date: "2026-12-22"
@@ -20,7 +20,7 @@ balance_sheet:
   lease_liabilities: 0
   cash: 296
   short_term_investments: 0
-  operating_cash_needed: 100
+  operating_cash_needed: 160
   minority_interest: 2
   non_operating_assets: 0
 history: []
