@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FDBC
+name: Fidelity D & D Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Dunmore, Pennsylvania (Scranton area) holding company for Fidelity Bank. TTM EPS $5.51 (10.6x), book $42.52/share (1.37x; no preferred stock shown), dividend ~$1.84 (3.2%; $1.63 paid in 2025, 34%
+  of EPS). ROE 9.5-16.0% in 2016-25 (12.7% in 2025, ~13% TTM). Sept 30, 2026: assets $3.03bn, loans $2.15bn, deposits $2.61bn, short-term borrowings $132.7m, goodwill and intangibles $20.1m (tangible book
+  ~$39.06/share, 1.50x), unrealized bond losses $39.9m. Diluted shares rose from 3.69m (2016) to 5.80m (2025), mostly in 2020-21 share-funded acquisitions ([Reference] MNB Corporation and Landmark Bancorp);
+  since then nearly flat. Nine-month 2026 net income $24.2m vs $20.3m. Price is down 18% from a 52-week high of $71.47. Risk screen: Webull news empty; the Sept 2026 10-Q excerpt shows no buyback program
+  (only 1,579 shares withheld for taxes), foreclosed assets down to zero, and no going-concern, regulatory action or merger item; legal proceedings and the MD&A were beyond the part read.'
+market:
+  price: 58.4
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 5.81
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.08
+  dividends: 0.83
+  buybacks_net: null
+  equity_end: 21.91
+- year: 2017
+  revenue: null
+  net_income: 2.33
+  dividends: 0.86
+  buybacks_net: null
+  equity_end: 23.4
+- year: 2018
+  revenue: null
+  net_income: 2.93
+  dividends: 0.95
+  buybacks_net: null
+  equity_end: 24.89
+- year: 2019
+  revenue: null
+  net_income: 3.06
+  dividends: 1.06
+  buybacks_net: null
+  equity_end: 28.25
+- year: 2020
+  revenue: null
+  net_income: 2.62
+  dividends: 1.14
+  buybacks_net: null
+  equity_end: 33.48
+- year: 2021
+  revenue: null
+  net_income: 4.48
+  dividends: 1.23
+  buybacks_net: null
+  equity_end: 37.5
+- year: 2022
+  revenue: null
+  net_income: 5.29
+  dividends: 1.35
+  buybacks_net: null
+  equity_end: 28.94
+- year: 2023
+  revenue: null
+  net_income: 3.19
+  dividends: 1.46
+  buybacks_net: null
+  equity_end: 33.22
+- year: 2024
+  revenue: null
+  net_income: 3.6
+  dividends: 1.54
+  buybacks_net: null
+  equity_end: 35.56
+- year: 2025
+  revenue: null
+  net_income: 4.86
+  dividends: 1.63
+  buybacks_net: null
+  equity_end: 41.39
+financial:
+  bvps: 42.52
+  sustainable_roe: 0.115
+  retention: 0.66
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

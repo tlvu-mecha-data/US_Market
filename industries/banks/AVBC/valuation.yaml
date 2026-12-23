@@ -1,0 +1,52 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: AVBC
+name: Avidia Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Hudson, Massachusetts savings bank holding company that sold stock to the public in 2025 (mutual-to-stock conversion [Reference]). TTM EPS $1.47 (13.5x): quarterly EPS rose from $0.29 (Q4 2025)
+  to $0.32, $0.39 and $0.47 (Q3 2026); 2025 EPS -$0.18 after a $21.4m loan-loss provision (vs $1.8-1.9m in 2023-24). Book $19.05/share (1.04x; no preferred stock; equity already net of $14.7m unearned ESOP
+  shares). Goodwill $11.9m and intangibles $3.4m (tangible book ~$18.26/share). Dividend $0.06 a quarter since July 2026 (1.2% yield). ROE 6.1% in 2024, -1.2% in 2025; TTM about 7.4% on today''s equity
+  and Q3 2026 annualized ~9.4% [Inference]. Sept 30, 2026: assets $2.78bn, loans $2.24bn, deposits $2.21bn, equity 13% of assets. Only three years of figures (2023-25); 2023-24 per-share figures use Webull''s
+  20.08m share count before the stock sale. Diluted shares 18.2-18.6m in 2026 quarters, down from 18.53m average in 2025. Risk screen: news showed a dividend increase (July 2026) and Hovde initiating at
+  Outperform with a $26 target (Oct 2026); filings list shows regular 10-K and 10-Qs; no going-concern, delisting or merger item seen; the cause of the 2025 provision, filing text and auditor not checked.'
+market:
+  price: 19.75
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 19.24
+history:
+- year: 2023
+  revenue: null
+  net_income: 0.62
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.01
+- year: 2024
+  revenue: null
+  net_income: 0.57
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.65
+- year: 2025
+  revenue: null
+  net_income: -0.18
+  dividends: 0.05
+  buybacks_net: null
+  equity_end: 18.88
+financial:
+  bvps: 19.05
+  sustainable_roe: 0.075
+  retention: 0.85
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

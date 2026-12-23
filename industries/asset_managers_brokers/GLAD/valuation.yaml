@@ -1,0 +1,88 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: GLAD
+name: Gladstone Capital Corporation
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Business development company, fiscal year ends Sept 30. TTM and FY2026 EPS $1.42 (12.6x), hurt by $10.5m of net investment losses; operating income was $45.1m in FY2026 and $45.2m in FY2025, which
+  after $2.6m of preferred dividends is about $1.88 a share of net investment income [Inference from Webull income statement]. Book $20.77/share common (0.86x): Webull''s total equity $520.4m includes $51.1m
+  of redeemable preferred stock, taken out here (Webull''s NAV $23.03 includes it). Dividend $1.98 in FY2026 (Webull), yield 10.1% on the current rate per snapshot (about $1.80 a year); FY2025 DPS $2.48.
+  ROE 6-30% 2018-26 (one loss year, FY2020: -0.7%; FY2026 6.8%). Debt $441m, 47% of assets. Diluted shares rose from 13.6m (FY2018) to 22.6m (FY2026). FY2017 is left out of the history because Webull''s
+  FY2017 per-share figures (EPS $0.67, book $10.30, 25.5m shares) do not appear adjusted for the 2024 1-for-2 reverse split [Inference]. Risk screen: Webull showed no news for 2026 and the filing list shows
+  only regular 10-K and 10-Q reports (latest 10-K Nov 17, 2026); the reverse split looks like the 2024 share consolidation, not a sign of distress [Inference]; filing text, auditor and lawsuits not checked.'
+market:
+  price: 17.86
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 22.59
+history:
+- year: 2018
+  revenue: null
+  net_income: 1.38
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 20.15
+- year: 2019
+  revenue: null
+  net_income: 1.36
+  dividends: 1.68
+  buybacks_net: null
+  equity_end: 19.75
+- year: 2020
+  revenue: null
+  net_income: -0.12
+  dividends: 1.62
+  buybacks_net: null
+  equity_end: 14.81
+- year: 2021
+  revenue: null
+  net_income: 5.07
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 18.57
+- year: 2022
+  revenue: null
+  net_income: 1.16
+  dividends: 1.59
+  buybacks_net: null
+  equity_end: 18.17
+- year: 2023
+  revenue: null
+  net_income: 2.29
+  dividends: 1.85
+  buybacks_net: null
+  equity_end: 18.79
+- year: 2024
+  revenue: null
+  net_income: 4.34
+  dividends: 2.02
+  buybacks_net: null
+  equity_end: 21.54
+- year: 2025
+  revenue: null
+  net_income: 2.55
+  dividends: 2.48
+  buybacks_net: null
+  equity_end: 22.19
+- year: 2026
+  revenue: null
+  net_income: 1.42
+  dividends: 1.98
+  buybacks_net: null
+  equity_end: 23.03
+financial:
+  bvps: 20.77
+  sustainable_roe: 0.09
+  retention: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

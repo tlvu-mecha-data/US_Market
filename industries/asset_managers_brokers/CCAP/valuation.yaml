@@ -1,0 +1,77 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CCAP
+name: Crescent Capital BDC, Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Business development company. TTM EPS about $0 (Webull -$0.004) because of net investment losses of $31.0m in Q1 2026 and $16.3m in Q2 2026; adjusted EPS (net investment income) was $0.45 (Q4 2025),
+  $0.42, $0.36 and $0.37 (Q3 2026) per Webull news, so about $1.48 a year at the latest pace (6.7x). NAV $17.72/share (0.56x; no preferred stock), down from $21.12 (2021) and $19.10 (end-2025). Dividend
+  cut from $0.42 a quarter to $0.34 in Q2 2026 ($1.36 a year, 13.6%); 2025 DPS $1.68. ROE 2.5-13.8% 2019-25, 4.8% in 2025. Sept 30, 2026: investments $1.56bn, debt $909m (57% of assets), cash $12m. Shares
+  rose from 20.9m (2019) to 37.0m after a 2023 share-funded deal [Reference], now 36.8m. 2016-18 are left out of the history: Webull shows the same 20.86m shares for 2016-19 and book of $6-12 a share while
+  the fund was still raising private capital, so those per-share figures are not comparable [Inference]. Risk screen: news showed falling quarterly income, the dividend cut, several analyst downgrades in
+  2026 (targets $10-16), and on the Q3 call a $50m buyback, a $25m share purchase commitment from parent Sun Life and a new joint venture to cut leverage; filings list shows regular 10-K and 10-Qs; no going-concern,
+  delisting or merger item seen; filing text, non-accruals and auditor not checked.'
+market:
+  price: 9.98
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 36.85
+history:
+- year: 2019
+  revenue: null
+  net_income: 1.4
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.5
+- year: 2020
+  revenue: null
+  net_income: 1.98
+  dividends: 1.64
+  buybacks_net: null
+  equity_end: 19.88
+- year: 2021
+  revenue: null
+  net_income: 2.94
+  dividends: 1.64
+  buybacks_net: null
+  equity_end: 21.12
+- year: 2022
+  revenue: null
+  net_income: 0.5
+  dividends: 1.64
+  buybacks_net: null
+  equity_end: 19.83
+- year: 2023
+  revenue: null
+  net_income: 2.33
+  dividends: 1.81
+  buybacks_net: null
+  equity_end: 20.04
+- year: 2024
+  revenue: null
+  net_income: 1.99
+  dividends: 2.04
+  buybacks_net: null
+  equity_end: 19.98
+- year: 2025
+  revenue: null
+  net_income: 0.93
+  dividends: 1.68
+  buybacks_net: null
+  equity_end: 19.1
+financial:
+  bvps: 17.72
+  sustainable_roe: 0.075
+  retention: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.85
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

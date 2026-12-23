@@ -1,0 +1,102 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: WDH
+name: Waterdrop Inc.
+industry: insurance
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'Not an insurer: Waterdrop is a Beijing online insurance broker (health and life products) that also runs a medical crowdfunding platform and digital clinical-trial and health services (Webull profile),
+  filed under insurance as the closest allowed industry. Reports in yuan (CNY); price is per ADS. Shares 360.88m are ADS equivalents (3,608.8m ordinary shares / 10 [Inference: Webull''s per-ADS indicators
+  are exactly 10x the per-share income statement figures]); rate ~7.0 yuan per dollar implied by Webull''s USD and CNY 2025 EPS per ADS ($0.2191 vs CNY 1.5321, my calculation). TTM EPS $0.22 per ADS (4.6x);
+  four quarters to Sept 30, 2026: revenue CNY 5,471m, operating income CNY 412.5m, net income CNY 535.0m (Q4 2025 had a CNY 41.7m tax credit). Revenue grew 65-73% a year in Q1-Q2 2026 (call summaries);
+  2026 target: over 40% revenue growth and over 10% operating profit growth. Book CNY 14.40 per ADS (about $2.06 at 7.0; snapshot $2.15, ~0.47x), with goodwill CNY 85m and intangibles CNY 182m; CNY 110m
+  minority interest left out. Dividend $0.03 per ADS twice a year (6.0% yield per snapshot); Webull''s annual statements show no DPS, though cash dividends paid were CNY 159m (2024) and CNY 130m (2025);
+  share buybacks CNY 515m (2023), 100m (2024), 85m (2025) and a sixth program of up to $50m (Q2 2026). ROE -44% to 14% 2019-25 (losses 2018-21, profits since 2022). Owner earnings build: TTM operating income
+  CNY 412.5m taxed at 25% (actual rate much lower) = CNY 309m, about $44m; interest and investment income left out because cash is counted separately [Inference]. Sept 30, 2026: cash and short-term investments
+  CNY 1,593m (~$228m), short-term debt CNY 381m (~$54m), plus long-term investments CNY 1,359m not counted; receivables CNY 2,579m against payables and accruals CNY 1,827m. EV about $200m, ~4.6x owner earnings.
+  Risk screen: Webull news shows only results, dividends and buybacks; filings are 20-F and 6-Ks; no going-concern, delisting, reverse-split or auditor item seen; the 20-F was not read, so the VIE structure,
+  PCAOB status, China insurance and crowdfunding rules and controlling-holder voting power were not checked.'
+market:
+  price: 1.0
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 360.88
+history:
+- year: 2018
+  revenue: null
+  net_income: -0.5872
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.7059
+- year: 2019
+  revenue: null
+  net_income: -1.163
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.8097
+- year: 2020
+  revenue: null
+  net_income: -2.8107
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.0693
+- year: 2021
+  revenue: null
+  net_income: -5.7728
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.0777
+- year: 2022
+  revenue: null
+  net_income: 1.5108
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.1898
+- year: 2023
+  revenue: null
+  net_income: 0.4309
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.7283
+- year: 2024
+  revenue: null
+  net_income: 0.988
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.2351
+- year: 2025
+  revenue: null
+  net_income: 1.5321
+  dividends: 0
+  buybacks_net: null
+  equity_end: 14.2759
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 54
+  lease_liabilities: 0
+  cash: 228
+  short_term_investments: 0
+  minority_interest: 16
+assumptions:
+  normalized_owner_earnings: 44
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

@@ -1,0 +1,111 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: VALU
+name: Value Line, Inc.
+industry: asset_managers_brokers
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
+  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
+notes: 'Not a bank or lender: an investment-research publisher (The Value Line Investment Survey) that also holds a non-voting stake in the EAM asset manager that runs the Value Line funds [Reference];
+  filed under asset managers and brokers as the closest allowed industry. Fiscal year ends April 30. TTM EPS $1.91 (20.8x), FY2026 EPS $2.30; Q2 FY2027 EPS $0.41 vs $0.60 a year earlier on sales of $7.9m
+  vs $8.6m (Webull news). Book $11.68/share (3.40x; no preferred, no debt). Dividend $1.325 in FY2026 (3.3%). ROE 21-39% FY2017-26. Publishing revenue fell from $40.5m (FY2022) to $33.4m (FY2026) and operating
+  income from $13.1m to $4.0m; most pretax profit now comes from $25.4m of non-operating income in FY2026, which is mainly the EAM stake [Inference]. Owner earnings build: FY2026 net income $21.6m with
+  D&A $1.3m and no capex, but TTM EPS of $1.91 implies about $18m [Inference], so ~$19m is used. Oct 31, 2026: cash and short-term investments $87.4m, long-term investments $59.6m, no debt, deferred tax
+  liability $14.2m. Diluted shares fell slowly from 9.72m (FY2017) to 9.40m (FY2026). Very thinly traded: 619 shares on Dec 23 (about $25K), under the $50K-a-day flag, and Webull lists only 0.74m shares
+  as float out of 9.38m, consistent with a controlling holder [Inference]. Risk screen: news showed only the weaker Q2 results; filings list shows regular 10-K and 10-Qs; no going-concern, delisting or
+  reverse-split item seen; filing text, related-party terms with the controlling holder and EAM, and auditor not checked.'
+market:
+  price: 39.75
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 9.38
+history:
+- year: 2017
+  revenue: null
+  net_income: 1.07
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 3.9
+- year: 2018
+  revenue: null
+  net_income: 1.52
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 4.49
+- year: 2019
+  revenue: null
+  net_income: 1.24
+  dividends: 0.76
+  buybacks_net: null
+  equity_end: 4.92
+- year: 2020
+  revenue: null
+  net_income: 1.55
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 5.57
+- year: 2021
+  revenue: null
+  net_income: 2.43
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 7.01
+- year: 2022
+  revenue: null
+  net_income: 2.5
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 8.38
+- year: 2023
+  revenue: null
+  net_income: 1.91
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 8.87
+- year: 2024
+  revenue: null
+  net_income: 2.02
+  dividends: 1.42
+  buybacks_net: null
+  equity_end: 9.64
+- year: 2025
+  revenue: null
+  net_income: 2.2
+  dividends: 1.225
+  buybacks_net: null
+  equity_end: 10.59
+- year: 2026
+  revenue: null
+  net_income: 2.3
+  dividends: 1.325
+  buybacks_net: null
+  equity_end: 11.49
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 87
+  short_term_investments: 0
+  minority_interest: 0
+assumptions:
+  normalized_owner_earnings: 19
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.01
+  growth_6_10: null
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

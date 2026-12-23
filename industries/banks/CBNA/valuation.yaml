@@ -1,0 +1,59 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CBNA
+name: Chain Bridge Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'McLean, Virginia holding company for Chain Bridge Bank, N.A., a branchless bank that serves individuals, businesses, nonprofits and political organizations nationwide (10-Q). TTM EPS $5.01 (10.2x;
+  quarters $0.81, $1.08, $1.45, $1.66), book $29.24/share (1.75x; no preferred, no goodwill line), no dividend. EPS was $1.29 (2022), $1.38 (2023), $3.19 (2024), $3.08 (2025); ROE 11.6% (2023), 18.4% (2024),
+  12.9% (2025), ~17% TTM. Profits rise in US election years: the 10-Q names deposit inflows and outflows around the November 2026 elections and early 2027 as a risk, so 2026 earnings are likely a cyclical
+  high [Inference]. Sept 30, 2026: assets $2.27bn but loans only $300m; securities $871.8m at fair value; deposits $2.06bn; no borrowings; unrealized bond losses $8.4m. Shares 6.56m (3.40m Class A trading,
+  3.16m Class B); book per share jumped in 2024 when it listed ([Reference] IPO Oct 2024). Price is near its 52-week high of $54.11 (low $30.63). Risk screen: Webull news empty; the Sept 2026 10-Q excerpt
+  shows no going-concern, regulatory action, merger, dividend or buyback, and its Class B-to-Class A conversion figures do not add up (106,250 vs 46,750 shares); share of deposits from political campaigns
+  was not read.'
+market:
+  price: 51.2
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 6.56
+history:
+- year: 2022
+  revenue: null
+  net_income: 1.29
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.72
+- year: 2023
+  revenue: null
+  net_income: 1.38
+  dividends: 0
+  buybacks_net: null
+  equity_end: 13.0
+- year: 2024
+  revenue: null
+  net_income: 3.19
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.98
+- year: 2025
+  revenue: null
+  net_income: 3.08
+  dividends: 0
+  buybacks_net: null
+  equity_end: 25.79
+financial:
+  bvps: 29.24
+  sustainable_roe: 0.13
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

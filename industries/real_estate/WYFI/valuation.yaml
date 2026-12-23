@@ -1,0 +1,54 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: WYFI
+name: WhiteFiber, Inc.
+industry: real_estate
+type: financial
+status: too_hard
+too_hard_reason: 'Not a financial or real estate company: an AI data-center and GPU cloud provider, filed under real estate as the closest allowed industry because it owns data centers. Losing money (TTM
+  EPS -$3.18), only three years of figures (2023 had no revenue), and results depend on a few AI customers and heavy debt-funded building, so earnings cannot be pinned down.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Not a bank, insurer, lender, asset manager or REIT: WhiteFiber owns high-performance computing data centers and rents GPU cloud capacity and colocation space to AI developers (Webull profile); filed
+  under real estate as the closest allowed industry. TTM EPS -$3.18 (no P/E); 2025 EPS -$0.78 on revenue of $79.2m, 2024 EPS $0.04 on revenue of $47.6m, 2023 no revenue. Book $8.71/share (1.06x; no preferred
+  stock), with goodwill $19.5m and intangibles $11.9m. No dividend (Webull shows no dividend for any year). Sept 30, 2026: total assets $1.27bn, of which property and equipment $974m; total debt $403m,
+  cash $139m, other long-term liabilities $322m. Retained earnings were -$153m at Sept 30, 2026, against a 2025 net loss of $24.7m, so 2026 losses have been large [Inference]. Shares out 45.3m (snapshot
+  total), while Webull lists only 17.6m as outstanding float. Price is down 80% from a 52-week high of $46.87; on Dec 21, 2026 Cantor Fitzgerald downgraded it to Neutral with a $12 target and Barclays cut
+  its target to $17 (Webull news headlines). Risk screen: news showed analyst downgrades and target cuts, no going-concern, delisting or reverse-split item in the headlines seen; filings list shows regular
+  10-K and 10-Qs; filing text, related-party dealings with its former parent, debt terms and auditor not checked.'
+market:
+  price: 9.26
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 45.28
+history:
+- year: 2023
+  revenue: null
+  net_income: -0.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.36
+- year: 2024
+  revenue: null
+  net_income: 0.04
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.66
+- year: 2025
+  revenue: null
+  net_income: -0.78
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.58
+financial:
+  bvps: 8.71
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

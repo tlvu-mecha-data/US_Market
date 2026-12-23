@@ -1,0 +1,76 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: NECB
+name: NorthEast Community Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'White Plains, New York savings bank holding company (NorthEast Community Bank) that completed its second-step stock conversion in 2021 [Reference]. TTM EPS $3.03 (8.4x): quarterly EPS $0.79 (Q4
+  2025), $0.74, $0.72 and $0.79 (Q3 2026). Book $26.92/share (0.95x; no preferred stock, no goodwill; equity net of $4.8m unearned ESOP shares). Dividend $0.25 a quarter since Q2 2026 ($1.00 a year, 3.9%),
+  up from $0.30 a year in 2023. ROE 5.9-9.7% in 2020-22, then 17.1% (2023), 15.8% (2024), 13.3% (2025); TTM about 11.1% [Inference]. Very high capital: equity is 16.7% of assets. Sept 30, 2026: assets $2.22bn,
+  loans $2.02bn, deposits $1.82bn (loans 111% of deposits), almost no debt. Net interest income fell from $102.8m (2024) to $100.7m (2025) as interest costs rose. Diluted shares fell from 15.9m (2021) to
+  13.6m by buybacks. History starts in 2019: Webull''s 2015-18 figures are missing and 2012-14 are too old; 2019-20 per-share figures use the 21.6m pre-conversion share count [Inference]. Risk screen: Webull
+  showed no news for 2026; filings list shows regular 10-K and 10-Qs; no going-concern, delisting, reverse-split or merger item seen; loan mix (construction lending), filing text and auditor not checked.'
+market:
+  price: 25.5
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 13.77
+history:
+- year: 2019
+  revenue: null
+  net_income: 0.6
+  dividends: 0.067
+  buybacks_net: null
+  equity_end: 8.7
+- year: 2020
+  revenue: null
+  net_income: 0.57
+  dividends: 0.067
+  buybacks_net: null
+  equity_end: 9.41
+- year: 2021
+  revenue: null
+  net_income: 0.75
+  dividends: 0.165
+  buybacks_net: null
+  equity_end: 15.35
+- year: 2022
+  revenue: null
+  net_income: 1.61
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 16.32
+- year: 2023
+  revenue: null
+  net_income: 3.32
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: 19.75
+- year: 2024
+  revenue: null
+  net_income: 3.52
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 22.71
+- year: 2025
+  revenue: null
+  net_income: 3.25
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 25.19
+financial:
+  bvps: 26.92
+  sustainable_roe: 0.11
+  retention: 0.67
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

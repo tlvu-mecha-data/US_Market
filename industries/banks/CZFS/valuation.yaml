@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CZFS
+name: Citizens Financial Services Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Mansfield, Pennsylvania holding company for First Citizens Community Bank. TTM EPS $8.95 (7.9x), book $73.02/share (0.97x; Webull shows non-redeemable preferred $0), dividend ~$2.04 (2.9%; $1.52
+  declared in the first nine months of 2026). ROE 7.4-14.4% in 2016-25 (11.5% in 2025, ~12% TTM). Sept 30, 2026: assets $3.41bn, loans $2.36bn, deposits $2.51bn, borrowed funds $512.5m (up from $309.4m
+  at Dec 31, 2025), goodwill and intangibles $87.6m (tangible book ~$54.82/share, 1.30x), unrealized bond losses $26.1m. Diluted shares rose from 3.69m (2016) to 4.80m (2025), mostly with a 2023 acquisition
+  ([Reference] HV Bancorp) and yearly 1% stock dividends; 2023 EPS dipped to $3.98 in the deal year. Price is down 20% from a 52-week high of $88.29. Risk screen: Webull news empty; the Sept 2026 10-Q excerpt
+  shows a small buyback (4,725 shares), no stock dividend in 2026, a reclassification of $79.4m of student loans to held for sale with no effect on income or equity, and no going-concern item; non-performing
+  loans, legal proceedings and regulatory items were beyond the part read.'
+market:
+  price: 71.0
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 4.81
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.43
+  dividends: 1.5
+  buybacks_net: null
+  equity_end: 33.98
+- year: 2017
+  revenue: null
+  net_income: 3.52
+  dividends: 1.54
+  buybacks_net: null
+  equity_end: 34.85
+- year: 2018
+  revenue: null
+  net_income: 4.84
+  dividends: 1.63
+  buybacks_net: null
+  equity_end: 37.43
+- year: 2019
+  revenue: null
+  net_income: 5.21
+  dividends: 1.67
+  buybacks_net: null
+  equity_end: 41.36
+- year: 2020
+  revenue: null
+  net_income: 6.27
+  dividends: 0
+  buybacks_net: null
+  equity_end: 47.13
+- year: 2021
+  revenue: null
+  net_income: 7.09
+  dividends: 0
+  buybacks_net: null
+  equity_end: 51.77
+- year: 2022
+  revenue: null
+  net_income: 7.11
+  dividends: 2.3
+  buybacks_net: null
+  equity_end: 48.92
+- year: 2023
+  revenue: null
+  net_income: 3.98
+  dividends: 1.9
+  buybacks_net: null
+  equity_end: 58.24
+- year: 2024
+  revenue: null
+  net_income: 5.79
+  dividends: 1.93
+  buybacks_net: null
+  equity_end: 62.35
+- year: 2025
+  revenue: null
+  net_income: 7.62
+  dividends: 1.98
+  buybacks_net: null
+  equity_end: 70.32
+financial:
+  bvps: 73.02
+  sustainable_roe: 0.115
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PLBC
+name: Plumas Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Northern California and Nevada community bank. TTM EPS $5.97 (8.6x): quarterly EPS $1.57 (Q4 2025), $1.38, $1.41 and $1.61 (Q3 2026). Book $37.80/share (1.36x; no preferred stock). Goodwill $24.2m
+  and intangibles $9.4m: tangible book ~$32.96/share (1.56x). Dividend $0.33 a quarter ($1.32 a year, 2.6%), raised every year from $0.10 (2016). ROE 13.5-22.8% every year 2016-25 (13.5% in 2025 after a
+  share-funded deal); TTM about 16% [Inference]. Sept 30, 2026: assets $2.27bn, loans $1.48bn, deposits $1.87bn, short-term borrowings $78.2m, unrealized losses in equity about $31m (other equity). Diluted
+  shares were flat at 5.1-5.2m in 2016-20, rose to 5.9-6.0m by 2022-24 and to 7.07m in 2026 (bank acquisitions [Reference: Feather River Bancorp 2021, Cornerstone Community Bancorp 2025]). Price is down
+  21% from a 52-week high of $65.10. Risk screen: news showed analyst target raises ($59-69) in 2026 and a Stephens downgrade to Equal-Weight on Dec 16, 2026; filings list shows regular 10-K and 10-Qs;
+  no going-concern, delisting, reverse-split or pending-merger item seen; filing text and auditor not checked.'
+market:
+  price: 51.31
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 6.94
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.47
+  dividends: 0.1
+  buybacks_net: null
+  equity_end: 9.8
+- year: 2017
+  revenue: null
+  net_income: 1.58
+  dividends: 0.28
+  buybacks_net: null
+  equity_end: 11.0
+- year: 2018
+  revenue: null
+  net_income: 2.68
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 13.03
+- year: 2019
+  revenue: null
+  net_income: 2.97
+  dividends: 0.46
+  buybacks_net: null
+  equity_end: 16.36
+- year: 2020
+  revenue: null
+  net_income: 2.77
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 19.33
+- year: 2021
+  revenue: null
+  net_income: 3.76
+  dividends: 0.58
+  buybacks_net: null
+  equity_end: 23.05
+- year: 2022
+  revenue: null
+  net_income: 4.47
+  dividends: 0.73
+  buybacks_net: null
+  equity_end: 20.34
+- year: 2023
+  revenue: null
+  net_income: 5.02
+  dividends: 0.75
+  buybacks_net: null
+  equity_end: 25.09
+- year: 2024
+  revenue: null
+  net_income: 4.8
+  dividends: 1.08
+  buybacks_net: null
+  equity_end: 30.14
+- year: 2025
+  revenue: null
+  net_income: 4.54
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 37.52
+financial:
+  bvps: 37.8
+  sustainable_roe: 0.15
+  retention: 0.78
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

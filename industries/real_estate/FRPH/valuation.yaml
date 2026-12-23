@@ -1,0 +1,86 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FRPH
+name: FRP Holdings, Inc.
+industry: real_estate
+type: financial
+status: too_hard
+too_hard_reason: 'Value rests on land, mining royalty leases and development projects whose worth shows up only when they are sold or built out, not in earnings: owner earnings for all holders are only
+  ~$18m against an enterprise value of ~$530m (~29x), which gives a negative buy price on the owner-earnings method, while ROE has been under 1.5% a year since 2022 and joint-venture development losses
+  ($7.5m in nine months of 2026) swing results. Valuing it needs an asset-by-asset appraisal that the figures here can''t provide.'
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Real estate holding and development company (mining royalty land, multifamily, industrial and commercial property, land development), looked at on owner earnings like an equity REIT. TTM EPS -$0.04
+  and 2025 EPS $0.18, so P/E is not useful; book $22.35/share after leaving out $25.6m of minority interest (0.78x); Webull shows no dividend. Nine months to Sept 30, 2026 (10-Q): revenue $32.6m; segment
+  operating profit before G&A $14.5m, of which mining royalty land $10.8m, multifamily $2.9m; G&A $11.1m; equity loss from joint ventures $7.5m; net loss to the company $1.1m. Owner earnings build [Inference]:
+  operating cash flow was $33.0m (2023), $29.0m (2024), $29.7m (2025) and includes D&A of about $11m a year; capex of $51m a year in 2024-25 is mostly new development, so taking out an assumed ~$11m of
+  upkeep and leasing costs leaves ~$18m for all holders. Sept 30, 2026: debt $231.7m, cash $62.1m, investments in joint ventures $165.8m, goodwill $6.9m. EV ~$530m is ~29x owner earnings. ROE under 1.5%
+  a year in 2022-25 (big gains on property sales in 2017-18 and 2021). Diluted shares 18.8-20.2m since 2018. Price is down 32% from a 52-week high of $25.74. Risk screen: Webull news empty; the Sept 2026
+  10-Q excerpt says the company was in compliance with all debt covenants and shows no going-concern or pending merger; the 2025 10-K was filed April 15, 2026, later than in earlier years (reason not checked);
+  legal proceedings and buybacks were beyond the part read.'
+market:
+  price: 17.43
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 19.2
+history:
+- year: 2018
+  revenue: null
+  net_income: 6.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 18.29
+- year: 2019
+  revenue: null
+  net_income: 0.81
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.09
+- year: 2020
+  revenue: null
+  net_income: 0.66
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.63
+- year: 2021
+  revenue: null
+  net_income: 1.5
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.06
+- year: 2022
+  revenue: null
+  net_income: 0.24
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.52
+- year: 2023
+  revenue: null
+  net_income: 0.28
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.85
+- year: 2024
+  revenue: null
+  net_income: 0.34
+  dividends: 0
+  buybacks_net: null
+  equity_end: 22.21
+- year: 2025
+  revenue: null
+  net_income: 0.18
+  dividends: 0
+  buybacks_net: null
+  equity_end: 22.42
+financial:
+  bvps: 22.35
+  sustainable_roe: 0.05
+  retention: 0.9
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

@@ -1,0 +1,53 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FCBM
+name: First Carolina Financial Services, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Raleigh, North Carolina bank holding company (First Carolina Bank) with a second segment, BM Tech, that runs the BankMobile digital-banking and student refund-disbursement platform for colleges
+  (Webull profile); newly listed on the NYSE in 2026 (52-week range only $11.97-14.00) [Inference]. TTM EPS $0.76 (16.1x): quarterly EPS $0.11 (Q4 2025), $0.20, $0.20 and $0.26 (Q3 2026); 2025 EPS $0.40,
+  2024 $0.69, 2023 $0.65. Book $13.93/share (0.87x; no preferred stock). Goodwill $46.3m and intangibles $22.1m (tangible book ~$11.73/share, 1.04x). No dividend (Webull shows no dividend for any year;
+  $0 per quarter in 2026). ROE 6.9% (2024), 3.6% (2025); TTM about 5.5% and Q3 2026 annualized ~7.3% [Inference]. Sept 30, 2026: assets $3.67bn, loans and notes receivable $2.88bn, equity 11.8% of assets.
+  Diluted share counts jump around (25.2m to 46.6m by quarter) and Webull shows the same 30.25m for 2023-25, so per-share history is rough [Inference]. Only three years of figures. Risk screen: news showed
+  analyst initiations ($14-15 targets), a Hovde upgrade (Nov 2026) and the CFO and chief risk officer retiring Jan 1, 2027; filings list shows only two 10-Qs (Aug and Nov 2026); no going-concern, delisting
+  or reverse-split item seen; BankMobile''s past ties to Customers Bancorp, the merger terms, filing text and auditor not checked.'
+market:
+  price: 12.18
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 31.07
+history:
+- year: 2023
+  revenue: null
+  net_income: 0.65
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.87
+- year: 2024
+  revenue: null
+  net_income: 0.69
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.15
+- year: 2025
+  revenue: null
+  net_income: 0.4
+  dividends: 0
+  buybacks_net: null
+  equity_end: 11.47
+financial:
+  bvps: 13.93
+  sustainable_roe: 0.07
+  retention: 0.95
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.85
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

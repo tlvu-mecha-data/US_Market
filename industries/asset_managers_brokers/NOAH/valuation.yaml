@@ -1,0 +1,56 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: NOAH
+name: Noah Holdings Limited
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: Shanghai wealth manager whose business is shrinking (revenue CNY 4.29bn in 2021, CNY 2.49bn in the last four quarters; Q3 2026 adjusted EPS $0.22 vs $0.46 a year earlier), with quarterly
+  profit swung by equity-method fund stakes (CNY -122m to +55m a quarter) and a CNY 1.8bn charge in 2020; Webull's per-share history breaks at the 2022 share change, and the ADS trades at about half its
+  cash and short-term investments, a China capital-return and governance question that the figures here can't settle.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Not a bank or insurer: a Chinese high-net-worth wealth manager and private fund manager listed in New York by ADS (Webull: investment management and fund operators); filed under asset managers and
+  brokers. Webull reports in CNY. Implied exchange rate about 6.705 CNY per USD (Q3 2026 revenue CNY 509.0m on Webull vs $75.926m in Webull news), used only to convert. TTM EPS $1.01 per ADS (5.0x, Webull
+  snapshot); TTM net income CNY 467m (~$70m). Sept 30, 2026 equity CNY 9.60bn (~$1.43bn, ~$20.86 per ADS on 68.65m ADS-equivalent shares; Webull does not split out minority interest, which took CNY 51m
+  of Q3 profit), so ~0.24x book; cash and short-term investments CNY 4.57bn (~$682m), long-term investments CNY 2.28bn, no debt, against a market value of ~$344m. Webull''s snapshot shows bps $21.08 (end-2024
+  book) and P/B 0.50, which does not reconcile with these figures. Yield 13.1% on the snapshot; cash dividends paid were CNY 1.01bn in 2024 and CNY 547m in 2025 (cash flow statement). ROE 4.7% (2024) and
+  5.6% (2025), down from 15-21% in 2016-18; loss in 2020. Operating cash flow less capex CNY 305m (2024), CNY 842m (2025). Diluted ordinary shares about 352m in 2025, 344m in Q3 2026 (buybacks). Price is
+  down 54% from a 52-week high of $10.86. Risk screen: Webull news shows the weak Q3 2026 results; filings are many 6-Ks plus the 2025 20-F, not read; no going-concern, delisting or reverse-split item seen;
+  China capital controls, VIE structure and the 2019-20 Camsing credit-fund default ([Reference], behind the 2020 charge) not checked.'
+market:
+  price: 5.01
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 68.65
+history:
+- year: 2022
+  revenue: null
+  net_income: 14.28
+  dividends: 0
+  buybacks_net: null
+  equity_end: 150.24
+- year: 2023
+  revenue: null
+  net_income: 14.53
+  dividends: 0
+  buybacks_net: null
+  equity_end: 157.99
+- year: 2024
+  revenue: null
+  net_income: 6.75
+  dividends: 0
+  buybacks_net: null
+  equity_end: 150.52
+financial:
+  bvps: 20.86
+  sustainable_roe: 0.05
+  retention: 0.3
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

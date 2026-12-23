@@ -1,0 +1,52 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: AVBH
+name: Avidbank Holdings, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'San Jose, California business bank that listed in 2025. TTM EPS $3.15 (10.1x), book $27.24/share (1.16x; Webull shows redeemable preferred $0 and no goodwill line), no dividend. Only three years
+  of Webull history: EPS $1.60 (2023), $2.00 (2024), -$2.25 (2025); the 2025 loss came from a $62.4m loss on selling $274.7m of debt securities in Q3 2025, around the IPO that sold 3.0m new shares for $61.3m
+  net (10-Q), so 2025 book per share jumped to $25.66. Quarterly EPS since then: $0.66, $0.84, $0.71, $0.94; TTM ROE ~11%. ROE 12.0% in 2024. Sept 30, 2026: assets $2.97bn, loans $2.28bn (commercial and
+  industrial 49.6%, commercial real estate 41.6%, construction 7.1%), deposits $2.61bn, cash $354m, subordinated debt $29.1m (refinanced in 2026). Risk screen: Webull news empty; the Sept 2026 10-Q excerpt
+  shows a small buyback (25,000 shares) and no going-concern, regulatory order or merger item, but its non-performing loans, legal proceedings and later sections were not read; short public record is the
+  main flag.'
+market:
+  price: 31.68
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 11.0
+history:
+- year: 2023
+  revenue: null
+  net_income: 1.6
+  dividends: 0
+  buybacks_net: null
+  equity_end: 15.71
+- year: 2024
+  revenue: null
+  net_income: 2.0
+  dividends: 0
+  buybacks_net: null
+  equity_end: 17.71
+- year: 2025
+  revenue: null
+  net_income: -2.25
+  dividends: 0
+  buybacks_net: null
+  equity_end: 25.66
+financial:
+  bvps: 27.24
+  sustainable_roe: 0.11
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

@@ -3891,3 +3891,69 @@ Heavily indebted hotel REIT; the NYSE began delisting proceedings in 2026 over i
 - Revisit: after a year of operating profit and positive equity.
 ## 2026-12-23 — Reconciled: HNNA, AUBN, FUSB, CPBI, UBCP (Duet)
 Two Duet runs wrote up these five micro-cap financials the same day with different numbers. The more cautious result is kept, and the folders, watchlist and gap queue now match it: Hennessy Advisors (HNNA) Watch, buy $5.32 (not $7.92); Auburn National (AUBN) Watch, buy $11.53 (not $13.65); First US Bancshares (FUSB) Watch, buy $6.54 (not $7.47); Central Plains Bancshares (CPBI) Watch, buy $3.81 (not $4.30); United Bancorp (UBCP) Too hard for thin capital (not Watch $8.62). The earlier entries above for these five are superseded.
+
+## 2026-12-23 — AVBC (Avidia Bancorp, Inc.) — Watch, buy $8.57 (Duet)
+- Price $19.75 (Webull, Dec 23). Newly converted Massachusetts savings bank with rising quarterly profits but only ~7-9% ROE, a 2025 loss from a large loan-loss provision and three years of figures, priced at 1.04x book. ~5%/yr at today's price. Write-up: industries/banks/AVBC/.
+
+## 2026-12-23 — AVBH (Avidbank Holdings, Inc.) — Watch, buy $20.29 (Duet)
+- Price $31.68 (Webull, Dec 23). San Jose business bank listed in 2025; ~11% TTM ROE after a 2025 securities-sale loss, but only three years of public figures, so a 30% margin of safety. ~10%/yr at today's price. Write-up: industries/banks/AVBH/.
+
+## 2026-12-23 — BMRC (Bank of Marin Bancorp) — Watch, buy $14.36 (Duet)
+- Price $23.33 (Webull, Dec 23). Northern California bank back to ~$0.6 a quarter after bond-sale losses in 2024-25, at 1.0x book and 1.24x tangible book with a ~10% ROE run-rate and a 4.3% dividend. ~8%/yr at today's price. Write-up: industries/banks/BMRC/.
+
+## 2026-12-23 — BRBI (BRBI BR Partners S.A.) — Too hard (Duet)
+- Price $6.72 (Webull, Dec 23). Brazilian investment bank (filed under asset managers and brokers) whose profit leans on a leveraged BRL securities book and whose Webull per-share and per-unit figures don't reconcile; no expected return set. Write-up: industries/asset_managers_brokers/BRBI/.
+
+## 2026-12-23 — CBNA (Chain Bridge Bancorp, Inc.) — Watch, buy $25.98 (Duet)
+- Price $51.20 (Webull, Dec 23). Branchless Virginia bank for political organizations; 2026 election-year profits are a cyclical high, and 1.75x book leaves little room. ~5%/yr at today's price. Write-up: industries/banks/CBNA/.
+
+## 2026-12-23 — CCAP (Crescent Capital BDC, Inc.) — Watch, buy $7.40 (Duet)
+- Price $9.98 (Webull, Dec 23). Sun Life-backed middle-market BDC at 0.56x NAV with ~$1.48 a share of net investment income, but NAV per share has fallen from $21.12 (2021) to $17.72, 2026 brought $47m of investment losses and the dividend was cut to $0.34 a quarter; the high return depends on the discount to NAV narrowing. ~20%/yr at today's price. Write-up: industries/asset_managers_brokers/CCAP/.
+
+## 2026-12-23 — CZFS (Citizens Financial Services Corporation) — Watch, buy $56.06 (Duet)
+- Price $71.00 (Webull, Dec 23). Pennsylvania farm-country bank at 0.97x book and 7.9x TTM EPS with 7.4-14.4% ROE; borrowings rose sharply in 2026. ~14%/yr at today's price. Write-up: industries/banks/CZFS/.
+
+## 2026-12-23 — FCBM (First Carolina Financial Services, Inc.) — Watch, buy $5.17 (Duet)
+- Price $12.18 (Webull, Dec 23). Newly listed North Carolina bank with the BankMobile student digital-banking platform, at 0.87x book but earning only ~5-7% on equity with three years of figures, no dividend and a CFO change. ~6%/yr at today's price. Write-up: industries/banks/FCBM/.
+
+## 2026-12-23 — FDBC (Fidelity D & D Bancorp, Inc.) — Watch, buy $32.73 (Duet)
+- Price $58.40 (Webull, Dec 23). Steady Scranton-area bank with ~12-13% ROE, but at 1.37x book the price is well above the buy price. ~6%/yr at today's price. Write-up: industries/banks/FDBC/.
+
+## 2026-12-23 — FNLC (The First Bancorp, Inc.) — Watch, buy $21.98 (Duet)
+- Price $31.02 (Webull, Dec 23). Steady Maine community bank with 10.6-16.4% ROE every year, a 4.9% dividend and almost no dilution, at 1.21x book; thin margin keeps the buy price well below today. ~11%/yr at today's price. Write-up: industries/banks/FNLC/.
+
+## 2026-12-23 — FRPH (FRP Holdings, Inc.) — Too hard (Duet)
+- Price $17.43 (Webull, Dec 23). Land, mining royalty and apartment developer whose value sits in assets that pay little today (owner earnings ~$18m vs EV ~$530m); needs an asset appraisal; no expected return set. Write-up: industries/real_estate/FRPH/.
+
+## 2026-12-23 — GLAD (Gladstone Capital Corporation) — Watch, buy $12.46 (Duet)
+- Price $17.86 (Webull, Dec 23). Lower middle-market BDC at 0.86x common NAV with ~$1.88 a share of net investment income and NAV per share up since 2018, but a 10% payout leaves little room for credit losses. ~11%/yr at today's price. Write-up: industries/asset_managers_brokers/GLAD/.
+
+## 2026-12-23 — ISTR (Investar Holding Corporation) — Watch, buy $15.97 (Duet)
+- Price $24.58 (Webull, Dec 23). Louisiana bank at 0.88x common book (after $30.4m convertible preferred) with mostly 7-9% ROE; bought WFB on Jan 1, 2026 and started a new buyback. ~10%/yr at today's price. Write-up: industries/banks/ISTR/.
+
+## 2026-12-23 — NECB (NorthEast Community Bancorp, Inc.) — Watch, buy $20.28 (Duet)
+- Price $25.50 (Webull, Dec 23). Heavily capitalized New York construction and multifamily lender at 0.95x book and 8.4x TTM EPS, earning ~11% on equity with buybacks and a 3.9% dividend, though profits are drifting down from the 2024 peak and loans exceed deposits. ~14%/yr at today's price. Write-up: industries/banks/NECB/.
+
+## 2026-12-23 — NOAH (Noah Holdings Limited) — Too hard (Duet)
+- Price $5.01 (Webull, Dec 23). Chinese wealth manager (not a bank; filed under asset managers and brokers) trading near half its cash, but revenue and profit are shrinking, fund-stake marks swing results and per-share history breaks at the 2022 share change; no expected return set. Write-up: industries/asset_managers_brokers/NOAH/.
+
+## 2026-12-23 — PCB (PCB Bancorp) — Watch, buy $17.83 (Duet)
+- Price $24.79 (Webull, Dec 23). Korean-American bank in LA at ~1.05x common book (after $69.1m Treasury preferred) with steady buybacks; flagged for a 2025 restatement and material weakness. ~12%/yr at today's price. Write-up: industries/banks/PCB/.
+
+## 2026-12-23 — PKBK (Parke Bancorp, Inc.) — Watch, buy $26.68 (Duet)
+- Price $27.96 (Webull, Dec 23). Very lean South Jersey real estate lender with 12-19% ROE in most years at 0.93x book and 7.0x TTM EPS; price is about 5% above the buy price, but construction/CRE concentration and rising foreclosed real estate. ~19%/yr at today's price. Write-up: industries/banks/PKBK/.
+
+## 2026-12-23 — PLBC (Plumas Bancorp) — Watch, buy $44.15 (Duet)
+- Price $51.31 (Webull, Dec 23). Rural Northern California and Nevada bank with a 13.5-23% ROE every year since 2016 and cheap deposits, at 8.6x TTM EPS and 1.36x book (1.56x tangible), down 21% from its high. ~16%/yr at today's price. Write-up: industries/banks/PLBC/.
+
+## 2026-12-23 — RBB (RBB Bancorp) — Watch, buy $17.88 (Duet)
+- Price $21.77 (Webull, Dec 23). Los Angeles Asian-American community bank at 0.69x book and 0.82x tangible book, earning ~8% on equity with steady buybacks, but returns have been mediocre since 2023 and it is heavy in commercial real estate. ~15%/yr at today's price. Write-up: industries/banks/RBB/.
+
+## 2026-12-23 — VALU (Value Line, Inc.) — Watch, buy $24.75 (Duet)
+- Price $39.75 (Webull, Dec 23). Investment-research publisher with a stake in the EAM fund manager (not a bank; filed under asset managers and brokers): debt-free with $87m of cash, but publishing revenue is shrinking, profit leans on EAM, it trades ~15x owner earnings and only ~$25K of stock trades a day. ~3%/yr at today's price. Write-up: industries/asset_managers_brokers/VALU/.
+
+## 2026-12-23 — WDH (Waterdrop Inc.) — Watch, buy $1.24 (Duet)
+- Price $1.00 (Webull, Dec 23). Beijing online insurance broker and medical crowdfunding platform (not an insurer; filed under insurance): profitable since 2022, revenue growing fast, ~$228m of cash and short-term investments against a ~$360m market value, ~4.6x owner earnings, but China, VIE and regulatory risks are high and the ADS trades near $1. ~30%/yr at today's price (below the buy price). Write-up: industries/insurance/WDH/.
+
+## 2026-12-23 — WYFI (WhiteFiber, Inc.) — Too hard (Duet)
+- Price $9.26 (Webull, Dec 23). Not a financial or real estate company: an AI data-center and GPU cloud provider (filed under real estate as closest), losing money (TTM EPS -$3.18) with only three years of figures and $403m of debt; no expected return set. Write-up: industries/real_estate/WYFI/.

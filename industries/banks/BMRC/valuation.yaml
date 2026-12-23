@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BMRC
+name: Bank of Marin Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Northern California community bank. TTM EPS -$0.77 because Q4 2025 had -$66.6m of non-interest income (2025 full year -$76.7m, 2024 -$21.4m), which looks like losses on selling low-yield bonds to
+  reposition the balance sheet [Inference]; without it, 2026 quarterly EPS was $0.53, $0.58 and $0.62 (about $2.31 a year at that pace, 10.1x) [Inference from Webull quarterly statements]. Book $23.37/share
+  (1.00x; no preferred stock). Goodwill $72.8m and intangibles $1.3m: tangible book ~$18.81/share (1.24x). Dividend $1.00 a year since 2023 (4.3%). ROE 6-11% 2016-23 (about 10-11% in good years), then -1.9%
+  (2024) and -8.6% (2025); 2026 so far about 9.7% annualized [Inference]. Book per share fell from $28.27 (2021) to $24.51 (2025) after bond losses. Sept 30, 2026: assets $3.87bn, loans $2.12bn, deposits
+  $3.40bn, debt $44.6m. Diluted shares rose from 12.2m (2016) to ~16.0m after 2021 (share-funded deal [Reference]). Risk screen: news showed quarterly results and analyst target changes ($28-34) and a move
+  to the Nasdaq Global Select Market in Jan 2026; filings list shows regular 10-K and 10-Qs; no going-concern, delisting, reverse-split or merger item seen; filing text and the exact nature of the 2024-25
+  losses not checked.'
+market:
+  price: 23.33
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 16.23
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.89
+  dividends: 0.51
+  buybacks_net: null
+  equity_end: 18.81
+- year: 2017
+  revenue: null
+  net_income: 1.27
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 21.46
+- year: 2018
+  revenue: null
+  net_income: 2.33
+  dividends: 0.635
+  buybacks_net: null
+  equity_end: 22.85
+- year: 2019
+  revenue: null
+  net_income: 2.48
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 24.81
+- year: 2020
+  revenue: null
+  net_income: 2.22
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 26.54
+- year: 2021
+  revenue: null
+  net_income: 2.3
+  dividends: 0.94
+  buybacks_net: null
+  equity_end: 28.27
+- year: 2022
+  revenue: null
+  net_income: 2.92
+  dividends: 0.98
+  buybacks_net: null
+  equity_end: 25.71
+- year: 2023
+  revenue: null
+  net_income: 1.24
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 27.17
+- year: 2024
+  revenue: null
+  net_income: -0.52
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 27.06
+- year: 2025
+  revenue: null
+  net_income: -2.24
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 24.51
+financial:
+  bvps: 23.37
+  sustainable_roe: 0.09
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.95
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

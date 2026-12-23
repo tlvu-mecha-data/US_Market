@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ISTR
+name: Investar Holding Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Baton Rouge, Louisiana holding company for Investar Bank. TTM diluted EPS $2.49 (9.9x; quarters $0.47, $0.74, $0.58, $0.71), book $27.89/share after taking out $30.4m of 6.5% non-cumulative perpetual
+  convertible preferred (32,500 shares of $1,000, issued 2025) from $414.0m of equity, so 0.88x (Webull''s $30.10 bps and 2025 book include the preferred). Dividend ~$0.48 (2.0%); $0.43 paid in 2025 (21%
+  of EPS). ROE 3.3-15.6% in 2016-25, mostly 7-9% (8.5% in 2025); 2022''s $3.50 EPS stands out. Sept 30, 2026: assets $3.87bn, loans $3.03bn, deposits $3.18bn, borrowings $50.2m, goodwill and intangibles
+  $73.5m (tangible common book ~$22.55/share, 1.09x), unrealized bond losses $53.2m. Common shares rose from about 9.8m to 13.75m when it bought WFB on Jan 1, 2026 (goodwill $20.5m); diluted share count
+  in 2026 quarters is ~15.5-15.7m because the preferred converts. Risk screen: Webull news shows a new buyback of up to 685,000 shares (Dec 17, 2026; 196,677 shares bought in 2026) and a Dec 2026 management
+  reshuffle with a new CFO; the Sept 2026 10-Q excerpt shows no going-concern, regulatory action or pending merger; the preferred''s conversion price and non-performing loans were not read.'
+market:
+  price: 24.58
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 13.75
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.1
+  dividends: 0.04
+  buybacks_net: null
+  equity_end: 15.88
+- year: 2017
+  revenue: null
+  net_income: 0.97
+  dividends: 0.084
+  buybacks_net: null
+  equity_end: 18.15
+- year: 2018
+  revenue: null
+  net_income: 1.41
+  dividends: 0.152
+  buybacks_net: null
+  equity_end: 19.22
+- year: 2019
+  revenue: null
+  net_income: 1.66
+  dividends: 0.218
+  buybacks_net: null
+  equity_end: 21.55
+- year: 2020
+  revenue: null
+  net_income: 1.27
+  dividends: 0.245
+  buybacks_net: null
+  equity_end: 22.93
+- year: 2021
+  revenue: null
+  net_income: 0.76
+  dividends: 0.295
+  buybacks_net: null
+  equity_end: 23.45
+- year: 2022
+  revenue: null
+  net_income: 3.5
+  dividends: 0.35
+  buybacks_net: null
+  equity_end: 21.79
+- year: 2023
+  revenue: null
+  net_income: 1.69
+  dividends: 0.295
+  buybacks_net: null
+  equity_end: 23.26
+- year: 2024
+  revenue: null
+  net_income: 2.04
+  dividends: 0.405
+  buybacks_net: null
+  equity_end: 24.55
+- year: 2025
+  revenue: null
+  net_income: 2.03
+  dividends: 0.43
+  buybacks_net: null
+  equity_end: 30.73
+financial:
+  bvps: 27.89
+  sustainable_roe: 0.09
+  retention: 0.8
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PCB
+name: PCB Bancorp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Los Angeles Korean-American community bank (PCB Bank). TTM EPS $2.96 (8.4x); book $23.69/share after taking out $69.1m of non-redeemable preferred stock (Series C, held by the US Treasury, 69,141
+  shares of $1,000) from $402.1m of equity, so 1.05x common book (Webull''s $28.61 bps includes the preferred). Dividend ~$0.88 (3.5%), $0.80 paid in 2025 (31% of EPS). ROE 7.0-16.4% in 2017-25 (9.9% in
+  2025, ~12.5% TTM on common book); Webull''s book per share for 2022-25 includes the preferred issued in 2022. No goodwill shown. Sept 30, 2026: assets $3.54bn, loans $2.81bn, deposits $3.08bn, no borrowings
+  shown. Diluted shares fell from 16.2m (2019) to 14.3m (2025) through buybacks; 219,526 more shares bought back in the first nine months of 2026. Risk screen: in July 2025 it restated its Q1 2025 10-Q,
+  removing a $35.8m preferred-stock purchase option (an option agreement with Treasury to buy back the Series C preferred) from assets and equity, and reported a material weakness in controls over unusual
+  derivative contracts; Webull news was empty; the Sept 2026 10-Q excerpt showed no going-concern, regulatory action or merger, but its controls section and legal proceedings were not read, so whether the
+  weakness is fixed was not checked.'
+market:
+  price: 24.79
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 14.06
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.89
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.03
+- year: 2017
+  revenue: null
+  net_income: 1.04
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.99
+- year: 2018
+  revenue: null
+  net_income: 1.65
+  dividends: 0.03
+  buybacks_net: null
+  equity_end: 13.16
+- year: 2019
+  revenue: null
+  net_income: 1.49
+  dividends: 0.25
+  buybacks_net: null
+  equity_end: 14.44
+- year: 2020
+  revenue: null
+  net_income: 1.04
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 15.2
+- year: 2021
+  revenue: null
+  net_income: 2.62
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 17.24
+- year: 2022
+  revenue: null
+  net_income: 2.31
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 22.94
+- year: 2023
+  revenue: null
+  net_income: 2.12
+  dividends: 0.69
+  buybacks_net: null
+  equity_end: 24.46
+- year: 2024
+  revenue: null
+  net_income: 1.74
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 25.3
+- year: 2025
+  revenue: null
+  net_income: 2.58
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 27.41
+financial:
+  bvps: 23.69
+  sustainable_roe: 0.11
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

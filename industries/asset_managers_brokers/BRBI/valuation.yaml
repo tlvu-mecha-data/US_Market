@@ -1,0 +1,78 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BRBI
+name: BRBI BR Partners S.A.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: Brazilian investment bank reporting in BRL whose balance sheet is a BRL 16.7bn securities book funded by BRL 16.4bn of debt, so profit depends on treasury and market positions; operating
+  cash flow was negative in 2021 and 2025; Webull's per-share data don't reconcile (dividends per share above EPS every year, 50.1m US-listed units vs 315.0m shares, snapshot P/B 13x), and the US listing
+  is recent. Earnings power in USD per US unit can't be pinned down from the figures available.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Not a bank, insurer or asset manager in the usual sense: an independent Brazilian investment bank (M&A and capital-markets advice, debt origination and distribution, treasury and markets); filed
+  under asset managers and brokers as the closest allowed industry. Figures in BRL. Net income BRL 175m (2025), BRL 194m (2024), BRL 155m (2023); ROE 18.7-23.8% in 2022-25 on BRL 2.49-2.61 book per share.
+  Sept 30, 2026: assets BRL 17.96bn, of which short-term investments BRL 16.65bn; debt BRL 16.38bn; equity BRL 831m on 315.0m shares (~BRL 2.64/share); treasury stock BRL 30m. Webull snapshot: price $6.72
+  per US-listed unit, 50.14m units, market value $337m, TTM EPS $0.09, bps $0.51, yield 5.4%, 52-week range $6.22-16.02 (down 58% from the high); the snapshot P/E 78x and P/B 13x come from mixing per-share
+  and per-unit figures and are not usable. Risk screen: Webull news empty; recent 6-Ks are a Dec 17, 2026 notice on a new visual identity and the Q3 2026 financial statements (exhibit not readable here);
+  the 2025 20-F was not read; no going-concern, delisting or reverse-split item seen; Brazil interest-rate and currency risk not checked.'
+market:
+  price: 6.72
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 50.14
+history:
+- year: 2019
+  revenue: null
+  net_income: 0.75
+  dividends: 0
+  buybacks_net: null
+  equity_end: 3.0
+- year: 2020
+  revenue: null
+  net_income: 0.87
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.87
+- year: 2021
+  revenue: null
+  net_income: 0.44
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.44
+- year: 2022
+  revenue: null
+  net_income: 0.47
+  dividends: 1.38
+  buybacks_net: null
+  equity_end: 2.55
+- year: 2023
+  revenue: null
+  net_income: 0.49
+  dividends: 1.32
+  buybacks_net: null
+  equity_end: 2.61
+- year: 2024
+  revenue: null
+  net_income: 0.61
+  dividends: 1.95
+  buybacks_net: null
+  equity_end: 2.55
+- year: 2025
+  revenue: null
+  net_income: 0.56
+  dividends: 1.86
+  buybacks_net: null
+  equity_end: 2.49
+financial:
+  bvps: 0.51
+  sustainable_roe: 0.05
+  retention: 0.3
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

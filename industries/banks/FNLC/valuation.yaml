@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FNLC
+name: The First Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Maine community bank holding company (First National Bank, Damariscotta). TTM EPS $3.50 (8.9x), book $25.53/share (1.21x; no preferred stock), dividend ~$1.52 (4.9% yield; $1.47 paid in 2025, about
+  48% of EPS). ROE 10.6-16.4% every year 2016-25 (12.8% in 2025). Sept 30, 2026: assets $3.25bn, loans $2.42bn, deposits $2.79bn, no borrowings shown, goodwill and intangibles $32.2m (tangible book ~$22.68/share),
+  unrealized bond losses $44.1m. Net interest margin 2.99% in Q3 2026 vs 2.70% a year earlier (10-Q). Non-performing assets 0.44% of assets (0.30% a year earlier); allowance 0.98% of loans. Diluted shares
+  rose only from 10.83m (2016) to 11.20m (2025). Price is down 19% from a 52-week high of $38.49. Risk screen: Webull news and a 2026 news search returned nothing; the Sept 2026 10-Q (first 100k characters)
+  shows no going-concern, regulatory action or merger item and only small share issuance (25,505 shares) and buybacks (11,655 shares); legal proceedings text was not read.'
+market:
+  price: 31.02
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 11.29
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.66
+  dividends: 0.9
+  buybacks_net: null
+  equity_end: 15.98
+- year: 2017
+  revenue: null
+  net_income: 1.81
+  dividends: 0.94
+  buybacks_net: null
+  equity_end: 16.74
+- year: 2018
+  revenue: null
+  net_income: 2.17
+  dividends: 1.06
+  buybacks_net: null
+  equity_end: 17.63
+- year: 2019
+  revenue: null
+  net_income: 2.34
+  dividends: 1.18
+  buybacks_net: null
+  equity_end: 19.5
+- year: 2020
+  revenue: null
+  net_income: 2.48
+  dividends: 1.22
+  buybacks_net: null
+  equity_end: 20.43
+- year: 2021
+  revenue: null
+  net_income: 3.3
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 22.34
+- year: 2022
+  revenue: null
+  net_income: 3.53
+  dividends: 1.66
+  buybacks_net: null
+  equity_end: 20.73
+- year: 2023
+  revenue: null
+  net_income: 2.66
+  dividends: 1.39
+  buybacks_net: null
+  equity_end: 21.9
+- year: 2024
+  revenue: null
+  net_income: 2.43
+  dividends: 1.43
+  buybacks_net: null
+  equity_end: 22.63
+- year: 2025
+  revenue: null
+  net_income: 3.07
+  dividends: 1.47
+  buybacks_net: null
+  equity_end: 25.23
+financial:
+  bvps: 25.53
+  sustainable_roe: 0.125
+  retention: 0.55
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
