@@ -1890,7 +1890,7 @@ G-1888,FNUC,Frontier Nuclear & Minerals Inc.,materials,Metals mining,Nasdaq,14,u
 G-1889,CTXR,"Citius Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,14,under $300M,7,no,86163,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1890,PMEC,Primech Holdings Ltd,business_services,Equipment rental and business services,Nasdaq,14,under $300M,79,no,589064,,,losing money,True,Duet tech large,done: Too hard
 G-1891,CTSO,Cytosorbents Corp,medical_devices,Medical devices and supplies,Nasdaq,14,under $300M,51,no,77795,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-1892,CLIR,ClearSign Technologies Corp,industrial_machinery,Measurement and test instruments,Nasdaq,14,under $300M,5,no,57716,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1892,CLIR,ClearSign Technologies Corp,industrial_machinery,Measurement and test instruments,Nasdaq,14,under $300M,5,no,57716,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1893,CMMB,Chemomab Therapeutics Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,14,under $300M,0,no,54395,yes,,,True,Duet tech large,done: Too hard
 G-1894,BEEM,Beam Global,tech_hardware,Electronic components,Nasdaq,14,under $300M,28,no,102650,,,losing money,False,Duet,"done: Too hard (loss-making, under $1)"
 G-1895,DSY,Big Tree Cloud Holdings Ltd,materials,Paper and packaging,Nasdaq,14,under $300M,1,no,21778,yes,,thin trading ~$22K/day,True,Duet tech large,done: Too hard
