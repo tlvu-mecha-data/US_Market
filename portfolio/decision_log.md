@@ -3864,3 +3864,6 @@ Bitcoin miner losing money (last 12 months about -$1.23 a share); price $4.57, d
 ## 2026-12-23 — XPON — Too hard (Duet tech large, gap queue)
 - XPON: Too hard (unpredictable cash flow). Expion Energy (formerly Expion360.
 - Revisit: after a year of audited results for the new business.
+## 2026-12-23 — ELOG — Too hard (Duet, gap queue micro-cap)
+- ELOG: Too hard. Losing money, new share sales.
+- Revisit: after a year of profit without new shares.
