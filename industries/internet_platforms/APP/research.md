@@ -1,6 +1,7 @@
 # AppLovin Corporation (APP) — research
 
 Updated: 2026-12-22 · Industry: internet_platforms (tailwind) · Outcome: **Watch, buy price $400.35** (price $496.16, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/TasbDz4jwBQBv73BgqrjKs
 
 ## 1. The answer
 AppLovin's AI ad engine (AXON) places ads inside mobile games and now e-commerce, with an extraordinary 78% operating margin and revenue up ~45% a year. It is truly profitable (net income $5.0B TTM) and buys back stock, but at about 33.4x owner earnings the expected return is about 17.0% a year, and the business depends on a few ad channels and on data practices that critics question. Buy price $400.35.

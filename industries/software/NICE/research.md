@@ -1,6 +1,7 @@
 # NICE (NICE) — research
 
 Updated: 2026-12-22 · Industry: software (neutral) · Outcome: **Watch, buy price $78.20** (ADR price $89.54, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/AkTau2orUyUpoSVtBuZqwz
 
 ## 1. The answer
 NICE sells contact-center cloud software (CXone) and financial-crime and public-safety analytics. Unlike most software peers it has been solidly profitable: net income rose from $200M (2021) to $612M (2025), it has no debt, and it buys back stock. But 2026 operating profit is running about 25% below 2025 after its Cognigy AI acquisition and as investors fear AI agents will need fewer human-agent seats; the ADR fell from $136 to $90. On owner earnings of about $480M (2026 level) it costs about 10.7x, and the expected return is about 16.2% a year. Buy price $78.20.

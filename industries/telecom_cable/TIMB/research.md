@@ -1,6 +1,7 @@
 # TIM S.A. / TIM Brasil (TIMB) — research
 
 Updated: 2026-12-22 · Industry: telecom and cable (neutral) · Outcome: **Watch, buy price $15.95** (ADR price $19.22, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/BByjR16JqgoQ1w6tcYW9ew
 
 ## 1. The answer
 TIM is Brazil's third mobile carrier, controlled by Telecom Italia, and grew by buying part of Oi's mobile business in 2022. Revenue rose from BRL 18.1B (2021) to 26.6B (2025) and net income to BRL 4.3B, and it now pays out roughly all its profit. Bank debt is small; most liabilities are tower and site leases. On owner earnings of about $1.0B after lease payments it costs about 9.1x, and the expected return in dollars is about 14.7% a year. Buy price $15.95.

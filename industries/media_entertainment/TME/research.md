@@ -1,6 +1,7 @@
 # Tencent Music (TME) — research
 
 Updated: 2026-12-22 · Industry: media and entertainment (neutral) · Outcome: **Watch, buy price $9.34** (ADR price $10.18, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/MNv6LYyhkC8LKKiMdbHa2Z
 
 ## 1. The answer
 Tencent Music runs China's main music apps (QQ Music, Kugou, Kuwo). It shrank its low-margin live-streaming business and grew paying music subscribers, so net income rose from CNY 3.0B in 2021 to about CNY 9B (underlying) in 2025, with net cash and rising dividends. The ADR fell from $18 to $10 this year. On owner earnings of about $1.3B it costs about 10.2x, and the expected return is about 19.9% a year. Buy price $9.34.

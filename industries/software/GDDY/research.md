@@ -1,6 +1,7 @@
 # GoDaddy Inc. (GDDY) — research
 
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $82.97** (price $101.27, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/9dma9bGx2kq2xBj3KZoaGL
 
 ## 1. The answer
 GoDaddy is the largest domain-name registrar and sells websites, email and payments to ~20 million small businesses. Customers renew year after year, free cash flow is ~$1.6B, and the company buys back about a tenth of its shares a year. The share price has fallen on fears that AI website builders hurt it. At about 12.5x owner earnings the expected return is about 15.7% a year. Buy price $82.97.

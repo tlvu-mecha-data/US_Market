@@ -1,6 +1,7 @@
 # NetEase (NTES) — research
 
 Updated: 2026-12-22 · Industry: media & entertainment (neutral) · Outcome: **Watch, buy price $94.90** (ADR price $107.09, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/XaDZjELUg5f1YGG4HuhhSL
 
 ## 1. The answer
 NetEase is China's second-largest online game company (after Tencent), with long-running PC and mobile hits, plus Youdao (education) and NetEase Cloud Music. It earns ~30% net margins (2025 net income ~CNY 34.8B, ~$5.0B) and holds ~$26B of cash and investments, about 38% of its market value. Excluding that cash it trades at roughly 9-10x owner earnings. The discount reflects China risk: game approvals and play-time rules, the VIE ownership structure and US-China tensions. On owner earnings of about $4.9B it costs about 9.3x, and the expected return is about 19.6% a year. Buy price $94.90.
