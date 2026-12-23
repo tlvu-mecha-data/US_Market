@@ -1043,7 +1043,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1027 | ETS | Elite Express Holding Inc. | transportation | 154 | 3 | no | 85K |  |  | losing money | Duet | open |
 | G-1028 | FNWD | Finward Bancorp | banks | 154 | 70 | yes | 1,356K |  | pass | insiders 24% | Duet | open |
 | G-1029 | GMTL | Guardian Metal Resources PLC | materials | 154 |  | no | 937K | yes |  |  | Duet | open |
-| G-1030 | RDNW | RideNow Group, Inc. | it_services | 153 | 1,059 | no | 876K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1030 | RDNW | RideNow Group, Inc. | it_services | 153 | 1,059 | no | 876K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1031 | OPRX | OptimizeRx Corp | business_services | 153 | 94 | yes | 2,286K |  | pass | insiders 28% | Duet | open |
 | G-1032 | TSSI | TSS, Inc. | business_services | 153 | 201 | yes | 4,001K |  | fail | dilution 11%/yr; insiders 32% | Duet | open |
 | G-1033 | NPWR | Net Power Inc. | electrical_equipment | 153 | 0 | no | 478K | yes |  |  | Duet | open |

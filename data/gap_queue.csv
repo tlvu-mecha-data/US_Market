@@ -1028,7 +1028,7 @@ G-1026,EPSN,Epsilon Energy Ltd.,energy,Oil and gas producers,Nasdaq,154,under $3
 G-1027,ETS,Elite Express Holding Inc.,transportation,Trucking and ground transport,Nasdaq,154,under $300M,3,no,85029,,,losing money,False,Duet,open
 G-1028,FNWD,Finward Bancorp,banks,Banks,Nasdaq,154,under $300M,70,yes,1355724,,pass,insiders 24%,False,Duet,open
 G-1029,GMTL,Guardian Metal Resources PLC,materials,Metals mining,NYSE,154,under $300M,,no,937287,yes,,,True,Duet,open
-G-1030,RDNW,"RideNow Group, Inc.",it_services,IT services,Nasdaq,153,under $300M,"1,059",no,875820,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1030,RDNW,"RideNow Group, Inc.",it_services,IT services,Nasdaq,153,under $300M,"1,059",no,875820,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1031,OPRX,OptimizeRx Corp,business_services,"Business services (payments, security, other)",Nasdaq,153,under $300M,94,yes,2286032,,pass,insiders 28%,False,Duet,open
 G-1032,TSSI,"TSS, Inc.",business_services,Management consulting and services,Nasdaq,153,under $300M,201,yes,4001430,,fail,dilution 11%/yr; insiders 32%,False,Duet,open
 G-1033,NPWR,Net Power Inc.,electrical_equipment,Electrical equipment and grid,NYSE,153,under $300M,0,no,477728,yes,,,False,Duet,open
