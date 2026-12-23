@@ -3801,3 +3801,7 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 ## 2026-12-23 — FLX — Too hard (Duet, gap queue micro-cap)
 - FLX: Too hard. Back to a loss, thin margins.
 - Revisit: after a year of operating profit above ~3% of sales.
+
+## 2026-12-23 — PAL — Too hard (Duet, gap queue micro-cap)
+- PAL: Too hard. Losing money, acquisition financed with convertible bonds.
+- Revisit: after a year of operating profit.
