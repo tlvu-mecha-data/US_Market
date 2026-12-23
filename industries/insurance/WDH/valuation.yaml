@@ -21,11 +21,17 @@ notes: 'Not an insurer: Waterdrop is a Beijing online insurance broker (health a
   CNY 412.5m taxed at 25% (actual rate much lower) = CNY 309m, about $44m; interest and investment income left out because cash is counted separately [Inference]. Sept 30, 2026: cash and short-term investments
   CNY 1,593m (~$228m), short-term debt CNY 381m (~$54m), plus long-term investments CNY 1,359m not counted; receivables CNY 2,579m against payables and accruals CNY 1,827m. EV about $200m, ~4.6x owner earnings.
   Risk screen: Webull news shows only results, dividends and buybacks; filings are 20-F and 6-Ks; no going-concern, delisting, reverse-split or auditor item seen; the 20-F was not read, so the VIE structure,
-  PCAOB status, China insurance and crowdfunding rules and controlling-holder voting power were not checked.'
+  PCAOB status, China insurance and crowdfunding rules and controlling-holder voting power were not checked. Third look (Dec 23, 2026): inputs changed. Balance sheet converted at the Q3 release rate of
+  6.7045 yuan per dollar (Sep 30, 2026): cash and short-term investments CNY 1,592.7m = $237.6m, short-term loans CNY 381.0m = $56.8m, minority interest CNY 110.3m = $16.5m. Owner earnings cut to $37.8m,
+  the midpoint of TTM operating income taxed at 25% (CNY 309m = $46.1m) and FY2025 free cash flow (operating cash flow CNY 243.9m less capex CNY 46.6m = CNY 197.3m = $29.4m), because cash lags reported
+  profit: FY2025 operating cash flow was 43% of net income, and in the nine months to Sep 30, 2026 the company cash position fell CNY 475m while short-term loans rose CNY 334m [Fact: Webull cash flow, Q3
+  2026 release; my calculations]. Growth cut to 4% because new online financial-marketing rules (effective Sep 30, 2026) and a draft ten-prohibitions list for internet insurance target paid-traffic selling
+  and fees paid as technical services, which made up RMB502m of Q3 insurance income [Reference: Eastmoney Sep 26 and Nov 26, Xinhua Sep 16, 2026]. Founder Peng Shen held 21.7% of shares and 71.3% of votes
+  (13G/A, 2024). Buybacks slowed to about $6.1m from Feb 28 to Nov 30, 2026. 30-day average close $1.007 (Webull bars, Nov 10 to Dec 23); no NYSE notice found.'
 market:
-  price: 1.00  # USD per share
-  price_date: "2026-12-23"
-  price_source: "Webull close"
+  price: 1.0
+  price_date: '2026-12-23'
+  price_source: Webull close
   diluted_shares_m: 360.88
 history:
 - year: 2018
@@ -78,18 +84,18 @@ history:
   equity_end: 14.2759
 balance_sheet:
   short_term_debt: 0
-  long_term_debt: 54
+  long_term_debt: 56.8
   lease_liabilities: 0
-  cash: 228
+  cash: 237.6
   short_term_investments: 0
-  minority_interest: 16
+  minority_interest: 16.5
 assumptions:
-  normalized_owner_earnings: 44
+  normalized_owner_earnings: 37.8
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.21
-  growth_1_5: 0.08
+  growth_1_5: 0.04
   growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1

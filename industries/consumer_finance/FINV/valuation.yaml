@@ -18,11 +18,12 @@ notes: 'Figures are per ADS; Webull''s annual and quarterly statements are in Ch
   and new rate caps in the Philippines (Benzinga). Overseas (Indonesia, Australia, Philippines) was 27% of revenue in Q2 2026. Diluted shares fell from 1,599.6m (2018) to 1,244.2m (Q3 2026) through buybacks.
   Goodwill CNY 75m, intangibles CNY 197m; debt CNY 1.54bn; cash CNY 4.36bn. Price is down 51% from a 52-week high of $6.01. Risk screen: Webull news shows Q3 2026 adjusted EPS down 56% and sales down 22%
   with full-year guidance affirmed; filings list shows regular 20-F and 6-Ks; I could not read the Q3 results exhibit, so delinquency, funding and dividend details, the auditor and VIE terms are not checked;
-  no going-concern, delisting or reverse split found.'
+  no going-concern, delisting or reverse split found. Third look: the 2025 DPS of 0.306 in hist is USD per ADS (company Q1 2026 release), not CNY like the other years; cash dividends paid in 2025 were CNY
+  510.2m (Webull cash flow). The hist row now shows CNY 2.14 per ADS: US$0.306 converted at about 7.0 yuan per dollar, from Webull''s 2025 EPS of CNY 9.53 vs $1.36 per ADS [my calculation].'
 market:
-  price: 2.96  # USD per share
-  price_date: "2026-12-23"
-  price_source: "Webull close"
+  price: 2.96
+  price_date: '2026-12-23'
+  price_source: Webull close
   diluted_shares_m: 243.29
 history:
 - year: 2016
@@ -82,12 +83,12 @@ history:
 - year: 2025
   revenue: null
   net_income: 9.53
-  dividends: 0.306
+  dividends: 2.14
   buybacks_net: null
   equity_end: 65.31
 financial:
   bvps: 10.31
-  sustainable_roe: 0.07
+  sustainable_roe: 0.06
   retention: 0.7
   terminal_growth: 0.03
   discount_rate: 0.1
