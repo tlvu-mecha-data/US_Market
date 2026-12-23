@@ -1982,3 +1982,6 @@ Office and hotel REIT losing money; 52-week high $592 vs $6.12 now points to hug
 
 ## 2026-12-23 — ZSTK (ZeroStack): Too hard (Duet, gap queue financial micro-caps)
 Share count growing about 200% a year; 52-week high $15.04 vs $0.90 now; insiders hold 59%. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — FGC (FG Communities Holdings): Too hard (Duet, gap queue financial micro-caps)
+Losing money on about $2M of revenue; price $4.10, down from $16.95 in a year. Source: Webull snapshot and statements, Dec 23.
