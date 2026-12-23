@@ -2005,9 +2005,9 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-234 | GAIN | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-235 | TREE | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-236 | ACIC | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-237 | OPFI | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-238 | PRAA | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-239 | TCPC | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-237 | OPFI | consumer_finance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-238 | PRAA | consumer_finance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-239 | TCPC | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
 ## Duet lane: mid and small cap health care and staples with no deep dive yet (added 2026-12-22)
 
 S&P 400 and good small caps in health care and consumer staples, plus a few bigger names no other lane listed (foreign filers, new
