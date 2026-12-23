@@ -868,7 +868,7 @@ G-0866,AZ,A2Z CUST2MATE SOLUTIONS CORP.,industrial_machinery,Industrial machiner
 G-0867,YSG,Yatsen Holding Ltd,food_household,Household and personal products,NYSE,231,under $300M,661,no,246521,,,losing money,True,Duet,open
 G-0868,SJT,SAN JUAN BASIN ROYALTY TRUST,energy,Oil and gas royalty trusts,NYSE,231,under $300M,0,no,796620,yes,,,False,Duet,open
 G-0869,BIOA,"BioAge Labs, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,230,under $300M,9,no,7619993,,,losing money,False,Duet,open
-G-0870,TE,T1 Energy Inc.,semiconductors,Semiconductors,NYSE,230,under $300M,"1,357",no,33106753,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0870,TE,T1 Energy Inc.,semiconductors,Semiconductors,NYSE,230,under $300M,"1,357",no,33106753,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-0871,GLSI,"Greenwich LifeSciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,230,under $300M,,no,4647253,yes,,,False,Duet,open
 G-0872,TRX,TRX GOLD Corp,materials,Metals mining,NYSE,229,under $300M,127,no,852133,,,losing money,True,Duet,open
 G-0873,EFTY,"ETOILES CAPITAL GROUP CO., LTD",business_services,Management consulting and services,Nasdaq,227,under $300M,1,no,,yes,,,True,Duet,open

@@ -883,7 +883,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0867 | YSG | Yatsen Holding Ltd | food_household | 231 | 661 | no | 247K |  |  | losing money | Duet | open |
 | G-0868 | SJT | SAN JUAN BASIN ROYALTY TRUST | energy | 231 | 0 | no | 797K | yes |  |  | Duet | open |
 | G-0869 | BIOA | BioAge Labs, Inc. | pharma_biotech | 230 | 9 | no | 7,620K |  |  | losing money | Duet | open |
-| G-0870 | TE | T1 Energy Inc. | semiconductors | 230 | 1,357 | no | 33,107K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-0870 | TE | T1 Energy Inc. | semiconductors | 230 | 1,357 | no | 33,107K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-0871 | GLSI | Greenwich LifeSciences, Inc. | pharma_biotech | 230 |  | no | 4,647K | yes |  |  | Duet | open |
 | G-0872 | TRX | TRX GOLD Corp | materials | 229 | 127 | no | 852K |  |  | losing money | Duet | open |
 | G-0873 | EFTY | ETOILES CAPITAL GROUP CO., LTD | business_services | 227 | 1 | no |  | yes |  |  | Duet | open |
