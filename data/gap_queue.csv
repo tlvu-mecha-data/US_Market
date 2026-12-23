@@ -1769,7 +1769,7 @@ G-1767,EXOZ,EXOZYMES INC.,pharma_biotech,Pharma and biotech,Nasdaq,22,under $300
 G-1768,YSXT,"YSX Tech Co., Ltd",business_services,Auto services and rental,Nasdaq,22,under $300M,95,yes,19346570,,pass,insiders 57%; data gaps: no balance sheet (empty after retry),True,Duet,claimed (HC small lane)
 G-1769,PSHG,Performance Shipping Inc.,transportation,Water transport,Nasdaq,22,under $300M,122,yes,119500,,fail,dilution 82%/yr; insiders 0%,True,Duet tech large,claimed
 G-1770,GENK,"GEN Restaurant Group, Inc.",restaurants_leisure,Restaurants,Nasdaq,22,under $300M,215,no,595488,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-1771,RCON,"Recon Technology, Ltd",energy,Oilfield services,Nasdaq,22,under $300M,18,no,32797,,,losing money; thin trading ~$33K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1771,RCON,"Recon Technology, Ltd",energy,Oilfield services,Nasdaq,22,under $300M,18,no,32797,,,losing money; thin trading ~$33K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1772,EZGO,EZGO Technologies Ltd.,aerospace_defense,"Defense, ships and missiles",Nasdaq,21,under $300M,"1,866",no,34670955,,,losing money,True,Duet tech large,done: Too hard
 G-1773,CLRO,CLEARONE INC,tech_hardware,Communications equipment,Nasdaq,21,under $300M,3,no,357581,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1774,MGX,"Metagenomi Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,21,under $300M,7,no,218336,,,losing money,False,Duet,"done (HC small lane, Too hard)"
