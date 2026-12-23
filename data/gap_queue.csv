@@ -2503,7 +2503,7 @@ G-2501,LAWR,"Robot Consulting Co., Ltd.",internet_platforms,Internet platforms a
 G-2502,TGHL,GrowHub Ltd,it_services,IT services and systems,Nasdaq,,no quote,0,,,yes,,,True,Duet tech large,done: Too hard
 G-2503,CSTE,Caesarstone Ltd.,materials,"Glass, cement and stone",Nasdaq,,no quote,397,,,,,,True,Duet,open
 G-2504,INV,"Innventure, Inc.",business_services,"Fund, SPAC, shell or no SEC industry code",Nasdaq,,no quote,2,,,,,,False,Duet,open
-G-2505,AYTU,"AYTU BIOPHARMA, INC",pharma_biotech,Pharma and biotech,Nasdaq,,no quote,66,,,,,,False,Duet,open
+G-2505,AYTU,"AYTU BIOPHARMA, INC",pharma_biotech,Pharma and biotech,Nasdaq,,no quote,66,,,,,,False,Duet,skipped (HC small lane: not on Webull)
 G-2506,BOLD,"Boundless Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,,no quote,,,,yes,,,False,Duet tech large,done: Too hard
 G-2507,DRMA,"Dermata Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,,no quote,,,,yes,,,False,Duet tech large,done: Too hard
 G-2508,TRIB,TRINITY BIOTECH PLC,pharma_biotech,Pharma and biotech,Nasdaq,,no quote,,,,yes,,,True,Duet tech large,claimed

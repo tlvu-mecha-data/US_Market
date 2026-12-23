@@ -2543,7 +2543,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2502 | TGHL | GrowHub Ltd | it_services |  | 0 |  |  | yes |  |  | Duet tech large | done: Too hard |
 | G-2503 | CSTE | Caesarstone Ltd. | materials |  | 397 |  |  |  |  |  | Duet | open |
 | G-2504 | INV | Innventure, Inc. | business_services |  | 2 |  |  |  |  |  | Duet | open |
-| G-2505 | AYTU | AYTU BIOPHARMA, INC | pharma_biotech |  | 66 |  |  |  |  |  | Duet | open |
+| G-2505 | AYTU | AYTU BIOPHARMA, INC | pharma_biotech |  | 66 |  |  |  |  |  | Duet | skipped (HC small lane: not on Webull) |
 | G-2506 | BOLD | Boundless Bio, Inc. | pharma_biotech |  |  |  |  | yes |  |  | Duet tech large | done: Too hard |
 | G-2507 | DRMA | Dermata Therapeutics, Inc. | pharma_biotech |  |  |  |  | yes |  |  | Duet tech large | done: Too hard |
 | G-2508 | TRIB | TRINITY BIOTECH PLC | pharma_biotech |  |  |  |  | yes |  |  | Duet tech large | claimed |
