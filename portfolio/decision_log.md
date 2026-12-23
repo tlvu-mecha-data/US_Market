@@ -64,3 +64,6 @@ One drug sold to governments in irregular orders; US contract fully delivered, n
 ## 2026-12-23 — FATN — Too hard (Duet, gap queue micro-cap)
 - FATN: Too hard. Reported profit runs well ahead of cash (multi-year deals booked up front, ~$19M contract receivables), and one reseller gives ~43% of revenue.
 - Revisit: when cash from operations tracks reported profit for a full year.
+
+## 2026-12-23 — CYH (Community Health Systems): Too hard, leverage (Duet, gap queue micro-caps)
+Hospital operator with $12.5B of revenue but $9.6B of debt against a ~$0.2B market value (Dec 23, $1.45) and shareholders' equity of -$1.5B (Q3 2026). Interest (~$0.86B a year) takes most operating profit; 2025's $509M profit came largely from $0.5B of gains on hospital sales; losses in 2023-24. Equity is a small option on debt refinancing.
