@@ -1025,7 +1025,7 @@ G-1023,ORMP,ORAMED PHARMACEUTICALS INC.,pharma_biotech,Pharma and biotech,Nasdaq
 G-1024,REED,"REED'S, INC.",beverages,Beverages,NYSE,155,under $300M,71,no,533876,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1025,TONT,Graf Global Corp.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,154,under $300M,,yes,122084,yes,fail,insiders 1%,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1026,EPSN,Epsilon Energy Ltd.,energy,Oil and gas producers,Nasdaq,154,under $300M,78,no,478586,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
-G-1027,ETS,Elite Express Holding Inc.,transportation,Trucking and ground transport,Nasdaq,154,under $300M,3,no,85029,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1027,ETS,Elite Express Holding Inc.,transportation,Trucking and ground transport,Nasdaq,154,under $300M,3,no,85029,,,losing money,False,Duet,"done: Too hard (losing money, tiny revenue, Nasdaq notice)"
 G-1028,FNWD,Finward Bancorp,banks,Banks,Nasdaq,154,under $300M,70,yes,1355724,,pass,insiders 24%,False,Duet,done
 G-1029,GMTL,Guardian Metal Resources PLC,materials,Metals mining,NYSE,154,under $300M,,no,937287,yes,,,True,Duet tech large,done: Too hard
 G-1030,RDNW,"RideNow Group, Inc.",it_services,IT services,Nasdaq,153,under $300M,"1,059",no,875820,,,losing money,False,Duet,done: Too hard (loss-making)
