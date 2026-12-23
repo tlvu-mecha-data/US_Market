@@ -2958,3 +2958,4 @@ by the screening code; move one here when a person has looked at it.
 | JYNT | real_estate | 2026-12-23 | unpredictable cash flow | The Joint Corp: Chiropractic clinic franchisor selling its company-owned clinics; losses in 2023-24 and small profit since (EPS about $0.20); P/E about 31. (Webull, Duet) | n/a |
 | MGLD | banks | 2026-12-23 | unpredictable cash flow | Marygold Companies: Small holding company (fund manager, fintech app) losing money; only ~10M of 43M shares trade. (Webull, Duet) | n/a |
 | GHI | banks | 2026-12-23 | leverage | Greystone Housing Impact Investors: Mortgage-revenue-bond partnership losing money in the last 12 months; heavy debt; 15% yield points to a payout cut. (Webull, Duet) | n/a |
+| BEEP | real_estate | 2026-12-23 | leverage | Mobile Infrastructure: Parking-garage owner losing money with heavy debt. (Webull, Duet) | n/a |

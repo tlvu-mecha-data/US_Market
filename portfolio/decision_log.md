@@ -2811,3 +2811,6 @@ Small holding company (fund manager, fintech app) losing money; only ~10M of 43M
 
 ## 2026-12-23 — GHI (Greystone Housing Impact Investors): Too hard (Duet, gap queue financial micro-caps)
 Mortgage-revenue-bond partnership losing money in the last 12 months; heavy debt; 15% yield points to a payout cut. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BEEP (Mobile Infrastructure): Too hard (Duet, gap queue financial micro-caps)
+Parking-garage owner losing money with heavy debt. Source: Webull snapshot and statements, Dec 23.
