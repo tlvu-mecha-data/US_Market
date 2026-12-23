@@ -20,17 +20,15 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ✅ | [MOMO](../industries/software/MOMO/research.md) | software | headwind | $4.11 | 2026-12-22 | $9.13 | **$5.48** | 25.0% below | — | — | -15.2% | EV/OE -1.4x | 2026-12-22 |
-| ✅ | [TAL](../industries/business_services/TAL/research.md) | business_services | neutral | $10.12 | 2026-12-22 | $19.25 | **$11.55** | 12.4% below | 31.3% | — | — | EV/OE 8.9x | 2026-12-22 |
-| ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $88.14 | 2026-12-22 | $162.41 | **$95.33** | 7.5% below | 22.1% | 98.4% | 25.9% | P/B 2.73x | 2026-12-22 |
+| ✅ | [MOMO](../industries/software/MOMO/research.md) | software | headwind | $4.11 | 2026-12-22 | $8.39 | **$5.04** | 18.4% below | — | — | -15.2% | EV/OE -1.7x | 2026-12-23 |
+| ✅ | [TAL](../industries/business_services/TAL/research.md) | business_services | neutral | $10.12 | 2026-12-22 | $18.44 | **$11.06** | 8.5% below | 27.0% | — | — | EV/OE 10.3x | 2026-12-23 |
 | ✅ | [ETD](../industries/building_construction/ETD/research.md) | building_construction | neutral | $13.39 | 2026-12-22 | $23.02 | **$14.44** | 7.3% below | 22.7% | 17.6% | -13.5% | EV/OE 6.8x | 2026-12-22 |
+| ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $88.56 | 2026-12-22 | $162.41 | **$95.33** | 7.1% below | 22.0% | 98.4% | 25.9% | P/B 2.74x | 2026-12-22 |
 | ✅ | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.23 | 2026-12-22 | $36.08 | **$22.79** | 2.4% below | 20.9% | 14.2% | -1.6% | EV/OE 7.6x | 2026-12-22 |
-|  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $6.00 | 2026-12-22 | $9.96 | **$5.98** | 0.4% above | 28.3% | — | 21.0% | EV/OE 3.5x | 2026-12-22 |
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.25 | 2026-12-22 | $97.34 | **$60.18** | 3.4% above | 19.2% | 17.4% | 12.2% | P/B 0.91x | 2026-12-22 |
 |  | [DECK](../industries/apparel_luxury/DECK/research.md) | apparel_luxury | neutral | $75.24 | 2026-12-22 | $111.76 | **$72.64** | 3.6% above | 19.5% | 38.9% | 47.4% | EV/OE 11.4x | 2026-12-21 |
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $19.69 | 2026-12-22 | $31.11 | **$18.98** | 3.7% above | 18.8% | 17.8% | 10.3% | EV/OE 8.7x | 2026-12-21 |
 |  | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.47 | 2026-12-22 | $4.71 | **$2.37** | 4.2% above | 18.9% | 12.7% | 8.8% | P/B 0.80x | 2026-12-22 |
-|  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.52 | 2026-12-22 | $16.72 | **$10.03** | 4.9% above | 23.3% | 11.8% | 107.7% | EV/OE 9.0x | 2026-12-22 |
 |  | [MNTN](../industries/media_entertainment/MNTN/research.md) | media_entertainment | tailwind | $6.27 | 2026-12-22 | $10.07 | **$5.96** | 5.3% above | 17.6% | — | — | EV/OE 8.0x | 2026-12-22 |
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $60.05 | 2026-12-22 | $91.34 | **$56.79** | 5.7% above | 18.5% | 17.7% | 42.8% | EV/OE 10.4x | 2026-12-18 |
 |  | [SYF](../industries/consumer_finance/SYF/research.md) | consumer_finance | headwind | $62.69 | 2026-12-22 | $129.28 | **$59.15** | 6.0% above | 18.3% | 24.9% | 75.7% | P/B 1.46x | 2026-12-21 |
@@ -51,9 +49,11 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.26 | 2026-12-22 | $57.74 | **$26.73** | 9.5% above | 17.5% | 15.8% | 23.3% | P/B 0.78x | 2026-12-21 |
 |  | [HVT](../industries/retail/HVT/research.md) | retail | neutral | $21.44 | 2026-12-22 | $30.55 | **$19.49** | 10.0% above | 16.3% | 20.6% | — | EV/OE 8.1x | 2026-12-22 |
 |  | [TCOM](../industries/internet_platforms/TCOM/research.md) | internet_platforms | tailwind | $42.98 | 2026-12-22 | $67.84 | **$38.89** | 10.5% above | 16.5% | — | — | EV/OE 11.2x | 2026-12-22 |
+|  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $6.00 | 2026-12-22 | $9.04 | **$5.42** | 10.6% above | 23.0% | — | 21.0% | EV/OE 4.2x | 2026-12-23 |
 |  | [BKE](../industries/retail/BKE/research.md) | retail | neutral | $38.61 | 2026-12-22 | $56.15 | **$34.88** | 10.7% above | 16.6% | 60.2% | — | EV/OE 8.7x | 2026-12-18 |
 |  | [TROW](../industries/asset_managers_brokers/TROW/research.md) | asset_managers_brokers | neutral | $93.99 | 2026-12-22 | $125.64 | **$84.74** | 10.9% above | 16.2% | 24.0% | -23.6% | EV/OE 9.1x | 2026-12-19 |
 |  | [EDU](../industries/business_services/EDU/research.md) | business_services | neutral | $45.62 | 2026-12-22 | $68.31 | **$40.99** | 11.3% above | 20.8% | — | — | EV/OE 10.0x | 2026-12-22 |
+|  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.52 | 2026-12-22 | $15.63 | **$9.38** | 12.2% above | 21.0% | 11.8% | 107.7% | EV/OE 9.0x | 2026-12-23 |
 |  | [SFBS](../industries/banks/SFBS/research.md) | banks | neutral | $35.14 | 2026-12-22 | $44.75 | **$31.32** | 12.2% above | 18.4% | 18.3% | 12.5% | P/B 1.89x | 2026-12-19 |
 |  | [GHC](../industries/conglomerates/GHC/research.md) | conglomerates | neutral | $1,112.49 | 2026-12-22 | $1,444.67 | **$985.07** | 12.9% above | 15.0% | 8.4% | -0.7% | EV/OE 9.9x | 2026-12-21 |
 |  | [GAIN](../industries/asset_managers_brokers/GAIN/research.md) | asset_managers_brokers | neutral | $13.51 | 2026-12-22 | $18.48 | **$11.93** | 13.3% above | 16.4% | 18.8% | 20.1% | P/B 0.82x | 2026-12-23 |
