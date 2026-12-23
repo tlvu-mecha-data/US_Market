@@ -1361,6 +1361,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CACI](../industries/it_services/CACI/research.md) | it_services | neutral | $724.48 | 2026-12-22 | $492.05 | **$212.31** | 241.2% above | 1.2% | 13.5% | 7.8% | EV/OE 24.7x | 2026-12-18 |
 |  | [BP](../industries/energy/BP/research.md) | energy | neutral | $43.36 | 2026-12-22 | $34.89 | **$12.70** | 241.3% above | 2.1% | — | — | EV/OE 15.2x | 2026-12-22 |
 |  | [SGI](../industries/building_construction/SGI/research.md) | building_construction | neutral | $58.20 | 2026-12-22 | $41.40 | **$17.02** | 241.9% above | 1.9% | 113.6% | — | EV/OE 19.5x | 2026-12-22 |
+|  | [ARDT](../industries/healthcare_services/ARDT/research.md) | healthcare_services | neutral | $17.77 | 2026-12-22 | $13.23 | **$5.18** | 243.4% above | -1.7% | — | -11.7% | EV/OE 18.2x | 2026-12-23 |
 |  | [ICE](../industries/financial_data_exchanges/ICE/research.md) | financial_data_exchanges | tailwind | $178.85 | 2026-12-22 | $87.38 | **$52.01** | 243.9% above | -0.1% | 10.8% | 1.5% | EV/OE 29.6x | 2026-12-18 |
 |  | [ECVT](../industries/materials/ECVT/research.md) | materials | neutral | $9.78 | 2026-12-22 | $6.91 | **$2.84** | 244.9% above | 2.6% | — | — | EV/OE 16.8x | 2026-12-22 |
 |  | [A](../industries/life_science_tools/A/research.md) | life_science_tools | neutral | $184.28 | 2026-12-22 | $76.74 | **$53.23** | 246.2% above | -6.4% | 22.5% | 27.1% | EV/OE 39.7x | 2026-12-21 |

@@ -135,7 +135,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0123 | MSGR | MSG Rangers Corp. | restaurants_leisure | 3,737 | 337 | no |  |  |  |  | Duet | done 2026-12-23: Too hard |
 | G-0124 | HTFL | Heartflow, Inc. | medical_devices | 3,737 | 239 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0125 | ELVN | Enliven Therapeutics, Inc. | pharma_biotech | 3,671 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0126 | AKO-A | ANDINA BOTTLING CO INC | beverages | 3,643 | 516 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0126 | AKO-A | ANDINA BOTTLING CO INC | beverages | 3,643 | 516 | yes |  |  |  |  | Duet | skipped (HC small lane: no Webull statements) |
 | G-0127 | DLO | dLocal Ltd | business_services | 3,641 | 1,467 | yes |  |  |  |  | Duet | open |
 | G-0128 | SGRY | Surgery Partners, Inc. | healthcare_services | 3,608 | 3,361 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0129 | ELC | ENTERGY LOUISIANA, LLC | utilities | 3,605 |  | no |  | yes |  |  | Duet | open |
@@ -155,7 +155,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0143 | VGNT | Versigent PLC | autos | 3,333 | 9,408 | yes |  |  |  |  | Duet | left out (safety check) |
 | G-0144 | BHC | Bausch Health Companies Inc. | pharma_biotech | 3,320 | 11,113 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0145 | LEGN | Legend Biotech Corp | pharma_biotech | 3,311 | 1,053 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0146 | VCEL | Vericel Corp | pharma_biotech | 3,178 | 324 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0146 | VCEL | Vericel Corp | pharma_biotech | 3,178 | 324 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0147 | COTY | COTY INC. | food_household | 3,026 | 5,789 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0148 | VVVV | vVARDIS Holding AG | medical_devices | 3,026 |  |  |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0149 | BRVE | Braveheart Bio, Inc. | pharma_biotech | 3,024 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
@@ -166,7 +166,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0154 | ~~NIC~~ | NICOLET BANKSHARES INC | banks | 2,971 | 589 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0155 | ~~SPNT~~ | SiriusPoint Ltd | insurance | 2,954 | 3,162 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0156 | CELC | Celcuity Inc. | healthcare_services | 2,919 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0157 | TLX | Telix Pharmaceuticals Ltd | pharma_biotech | 2,914 | 891 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0157 | TLX | Telix Pharmaceuticals Ltd | pharma_biotech | 2,914 | 891 | yes |  |  |  |  | Duet | skipped (HC small lane: no Webull statements) |
 | G-0158 | KYIV | Kyivstar Group Ltd. | telecom_cable | 2,854 | 1,332 | yes |  |  |  |  | Duet tech large | claimed |
 | G-0159 | ~~AB~~ | ALLIANCEBERNSTEIN HOLDING L.P. | asset_managers_brokers | 2,841 | 342 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0160 | ~~LCLN~~ | Lincoln International, Inc. | asset_managers_brokers | 2,824 | 1,933 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
@@ -186,6 +186,8 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0174 | SEPN | Septerna, Inc. | pharma_biotech | 2,556 | 97 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0175 | ARDT | Ardent Health, Inc. | healthcare_services | 2,554 | 6,454 | yes |  |  |  |  | Duet | claimed (HC small lane) |
 | G-0176 | ~~GCMG~~ | GCM Grosvenor Inc. | asset_managers_brokers | 2,504 | 582 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
+| G-0175 | ARDT | Ardent Health, Inc. | healthcare_services | 2,554 | 6,454 | yes |  |  |  |  | Duet | done (HC small lane, Watch $5.18) |
+| G-0176 | GCMG | GCM Grosvenor Inc. | asset_managers_brokers | 2,504 | 582 | yes |  |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0177 | BKD | Brookdale Senior Living Inc. | healthcare_services | 2,502 | 2,956 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0178 | ~~XXI~~ | Twenty One Capital, Inc. | banks | 2,500 |  | no |  | yes |  |  | Duet (mid/small financials lane) | done |
 | G-0179 | ~~IOND~~ | Ionic Digital Inc. | banks | 2,487 | 175 | no |  |  |  |  | Duet (mid/small financials lane) | done |

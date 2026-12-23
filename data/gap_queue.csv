@@ -124,7 +124,7 @@ G-0122,PTRN,Pattern Group Inc.,retail,E-commerce,Nasdaq,"3,744",over $1B,"3,257"
 G-0123,MSGR,MSG Rangers Corp.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"3,737",over $1B,337,no,,,,,False,Duet,done 2026-12-23: Too hard
 G-0124,HTFL,"Heartflow, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"3,737",over $1B,239,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0125,ELVN,"Enliven Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,671",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0126,AKO-A,ANDINA BOTTLING CO INC,beverages,Beverages,NYSE,"3,643",over $1B,516,yes,,,,,True,Duet,claimed (HC small lane)
+G-0126,AKO-A,ANDINA BOTTLING CO INC,beverages,Beverages,NYSE,"3,643",over $1B,516,yes,,,,,True,Duet,skipped (HC small lane: no Webull statements)
 G-0127,DLO,dLocal Ltd,business_services,"Business services (payments, security, other)",Nasdaq,"3,641",over $1B,"1,467",yes,,,,,True,Duet,open
 G-0128,SGRY,"Surgery Partners, Inc.",healthcare_services,Hospitals and care facilities,Nasdaq,"3,608",over $1B,"3,361",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0129,ELC,"ENTERGY LOUISIANA, LLC",utilities,Electric and gas utilities,NYSE,"3,605",over $1B,,no,,yes,,,False,Duet,open
@@ -144,7 +144,7 @@ G-0142,PLSE,"PULSE BIOSCIENCES, INC.",medical_devices,Medical devices and suppli
 G-0143,VGNT,Versigent PLC,autos,Trucks and auto parts,NYSE,"3,333",over $1B,"9,408",yes,,,,,False,Duet,left out (safety check)
 G-0144,BHC,Bausch Health Companies Inc.,pharma_biotech,Pharma and biotech,NYSE,"3,320",over $1B,"11,113",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0145,LEGN,Legend Biotech Corp,pharma_biotech,Pharma and biotech,Nasdaq,"3,311",over $1B,"1,053",no,,,,,True,Duet,"done (HC small lane, Too hard)"
-G-0146,VCEL,Vericel Corp,pharma_biotech,Pharma and biotech,Nasdaq,"3,178",over $1B,324,yes,,,,,False,Duet,claimed (HC small lane)
+G-0146,VCEL,Vericel Corp,pharma_biotech,Pharma and biotech,Nasdaq,"3,178",over $1B,324,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0147,COTY,COTY INC.,food_household,Household and personal products,NYSE,"3,026",over $1B,"5,789",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0148,VVVV,vVARDIS Holding AG,medical_devices,Medical devices and supplies,NYSE,"3,026",over $1B,,,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0149,BRVE,"Braveheart Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,024",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
@@ -155,7 +155,7 @@ G-0153,ZLAB,Zai Lab Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,973",over $1
 G-0154,NIC,NICOLET BANKSHARES INC,banks,Banks,NYSE,"2,971",over $1B,589,yes,,,,,False,Duet (mid/small financials lane),done
 G-0155,SPNT,SiriusPoint Ltd,insurance,Property and casualty insurance,NYSE,"2,954",over $1B,"3,162",yes,,,,,False,Duet (mid/small financials lane),done
 G-0156,CELC,Celcuity Inc.,healthcare_services,Medical labs,Nasdaq,"2,919",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0157,TLX,Telix Pharmaceuticals Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,914",over $1B,891,yes,,,,,True,Duet,claimed (HC small lane)
+G-0157,TLX,Telix Pharmaceuticals Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,914",over $1B,891,yes,,,,,True,Duet,skipped (HC small lane: no Webull statements)
 G-0158,KYIV,Kyivstar Group Ltd.,telecom_cable,Telecom carriers,Nasdaq,"2,854",over $1B,"1,332",yes,,,,,True,Duet tech large,claimed
 G-0159,AB,ALLIANCEBERNSTEIN HOLDING L.P.,asset_managers_brokers,Asset managers,NYSE,"2,841",over $1B,342,yes,,,,,False,Duet (mid/small financials lane),done
 G-0160,LCLN,"Lincoln International, Inc.",asset_managers_brokers,Asset managers,NYSE,"2,824",over $1B,"1,933",yes,,,,,False,Duet (mid/small financials lane),done
@@ -175,6 +175,8 @@ G-0173,LYCA,"Lycia Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,
 G-0174,SEPN,"Septerna, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,556",over $1B,97,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0175,ARDT,"Ardent Health, Inc.",healthcare_services,Hospitals and care facilities,NYSE,"2,554",over $1B,"6,454",yes,,,,,False,Duet,claimed (HC small lane)
 G-0176,GCMG,GCM Grosvenor Inc.,asset_managers_brokers,Asset managers,Nasdaq,"2,504",over $1B,582,yes,,,,,False,Duet (mid/small financials lane),done
+G-0175,ARDT,"Ardent Health, Inc.",healthcare_services,Hospitals and care facilities,NYSE,"2,554",over $1B,"6,454",yes,,,,,False,Duet,"done (HC small lane, Watch $5.18)"
+G-0176,GCMG,GCM Grosvenor Inc.,asset_managers_brokers,Asset managers,Nasdaq,"2,504",over $1B,582,yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0177,BKD,Brookdale Senior Living Inc.,healthcare_services,Hospitals and care facilities,NYSE,"2,502",over $1B,"2,956",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0178,XXI,"Twenty One Capital, Inc.",banks,Specialty and consumer finance,NYSE,"2,500",over $1B,,no,,yes,,,False,Duet (mid/small financials lane),done
 G-0179,IOND,Ionic Digital Inc.,banks,Specialty and consumer finance,Nasdaq,"2,487",over $1B,175,no,,,,,False,Duet (mid/small financials lane),done
