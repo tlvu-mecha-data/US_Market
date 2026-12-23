@@ -717,7 +717,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0703 | BALY | Bally's Corp | restaurants_leisure | 328 | 3,196 | no | 698K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-0704 | CHMG | CHEMUNG FINANCIAL CORP | banks | 328 | 124 | yes | 2,926K |  |  |  | Duet | open |
 | G-0705 | NWFL | NORWOOD FINANCIAL CORP | banks | 328 | 111 | yes | 2,349K |  |  |  | Duet | open |
-| G-0706 | SHOE | SHOE STATION GROUP INC | retail | 327 | 1,089 | no | 14,166K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0706 | SHOE | SHOE STATION GROUP INC | retail | 327 | 1,089 | no | 14,166K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0707 | DRUG | BRIGHT MINDS BIOSCIENCES INC. | pharma_biotech | 326 |  | no | 6,792K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0708 | ZH | Zhihu Inc. | business_services | 324 | 548 | no | 1,067K |  |  |  | Duet | open |
 | G-0709 | TJGC | TJGC GROUP Ltd | media_entertainment | 322 | 7 | no | 3,111K |  |  |  | Duet tech large | done: Too hard |

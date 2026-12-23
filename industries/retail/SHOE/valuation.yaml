@@ -1,0 +1,58 @@
+# Input for tools/valuation.py
+# Units: USD millions. Price: USD per share. Shares: millions, diluted. Fiscal years end late Jan/early Feb (FY2026 = year to Jan 31, 2026).
+
+ticker: "SHOE"
+name: "Shoe Station Group, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual income statements FY2022-FY2026, quarterly Q4 FY2026-Q3 FY2027, balance sheet 31 Oct 2026, Dec 23 snapshot. Filings not read (SEC site blocked); TODO read the Q3 FY2027 10-Q for the rebranding charges."
+notes: "Deep dive 2026-12-23 (Duet, consumer large lane, gap queue $300-600M). Family footwear chain; the company that was Shoe Carnival, now Shoe Station Group, converting stores to the Shoe Station banner [Inference from the name and record]. No debt; cash and short-term investments $116.0M; operating leases (~$306M in other liabilities) treated as rent. Operating income $207.7M (FY2022, pandemic boom), $146.4M, $93.5M, $91.2M, $66.8M (FY2026); last four quarters $10.9M, -$6.0M, $7.6M, -$15.6M (Q3 FY2027 includes an $18.0M one-off charge). Dividend $0.17 a quarter. Shares 26.4M out (buybacks over time: treasury stock $226.8M)."
+
+market:
+  price: 12.37             # Webull close 2026-12-22
+  price_date: "2026-12-22"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 26.8
+
+balance_sheet:
+  period: "Q3 FY2027 (31 Oct 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 116.0                     # cash $102.4M + short-term investments $13.6M
+  short_term_investments: 0
+  operating_cash_needed: 60       # [Inference] seasonal inventory build
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 1330.4, net_income: 154.9, dividends: 8.0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1262.2, net_income: 110.1, dividends: 10.0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1175.9, net_income: 73.3, dividends: 12.1, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1202.9, net_income: 73.8, dividends: 14.9, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1135.3, net_income: 52.3, dividends: 16.5, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 35   # UNLEVERED [Inference]. Operating income normalized ~$55M: below FY2024-26 ($67-93M) because profit is falling fast
+                                  # (TTM ~$15M before the $18M one-off), above the TTM because the store base is profitable in a normal year. x 0.75 tax = ~$41M,
+                                  # minus ~$6M for capex above D&A while stores are rebranded. SBC inside operating income.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0
+  growth_6_10: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 8                   # [Inference] shrinking specialty retailer
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
