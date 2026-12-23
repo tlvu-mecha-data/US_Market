@@ -1195,7 +1195,7 @@ G-1193,BBCI,Bradbury Capital Inc.,business_services,"Business services (payments
 G-1194,CRDL,Cardiol Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,101,under $300M,0,no,395614,yes,,,True,Duet tech large,done: Too hard
 G-1195,GUER,"Guerrilla RF, Inc.",semiconductors,Semiconductors,Nasdaq,101,under $300M,32,no,938085,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1196,MNTK,"Montauk Renewables, Inc.",utilities,Electric and gas utilities,Nasdaq,101,under $300M,193,yes,518028,,pass,insiders 56%,False,Duet,claimed (IMS lane)
-G-1197,ZKIN,"ZK International Group Co., Ltd.",industrial_machinery,Fabricated metal products,Nasdaq,101,under $300M,32,no,24137,,,losing money; thin trading ~$24K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1197,ZKIN,"ZK International Group Co., Ltd.",industrial_machinery,Fabricated metal products,Nasdaq,101,under $300M,32,no,24137,,,losing money; thin trading ~$24K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1198,KEQU,KEWAUNEE SCIENTIFIC CORP /DE/,industrial_machinery,Measurement and test instruments,Nasdaq,101,under $300M,272,yes,208354,,pass,insiders 20%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1199,NBP,NovaBridge Biosciences,pharma_biotech,Pharma and biotech,Nasdaq,100,under $300M,,no,298730,yes,,,True,Duet tech large,done: Too hard
 G-1200,UPB,"Upstream Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,99,under $300M,3,no,1610467,,,losing money,False,Duet,"done (HC small lane, Too hard)"
