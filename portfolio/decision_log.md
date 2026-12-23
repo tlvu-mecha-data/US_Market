@@ -2956,3 +2956,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — CRGO — Too hard (Duet tech large, gap queue micro-cap)
 - CRGO: Too hard (unpredictable cash flow). revenue about $30M on the gap list; gap list screen: losing money; losses (EPS TTM -0.2741); Webull market value about $27M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — SVRN — Too hard (Duet tech large, gap queue micro-cap)
+- SVRN: Too hard (unpredictable cash flow). revenue about $340M on the gap list; gap list screen: losing money; losses (EPS TTM -181.79); Webull market value about $29M.
+- Revisit: after two years of operating profit with a stable share count.
