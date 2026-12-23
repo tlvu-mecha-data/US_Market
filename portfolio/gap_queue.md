@@ -1734,7 +1734,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1722 | BHM | Bluerock Homes Trust, Inc. | real_estate | 25 | 77 | no | 28K |  |  | losing money; thin trading ~$28K/day | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1723 | WBX | Wallbox N.V. | tech_hardware | 25 | 140 | no | 22K |  |  | losing money; thin trading ~$22K/day | Duet | done: Too hard (loss-making) |
 | G-1724 | BCG | Binah Capital Group, Inc. | banks | 25 | 196 | yes | 70K |  | pass | insiders 5% | Duet | done: Too hard, short profit record (Duet HC large lane) |
-| G-1725 | YRD | Yiren Digital Ltd. | banks | 25 | 638 | no | 57K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1725 | YRD | Yiren Digital Ltd. | banks | 25 | 638 | no | 57K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1726 | SCWO | 374Water Inc. | electrical_equipment | 24 | 3 | no | 114K |  |  | losing money | Duet | open |
 | G-1727 | ACCL | Acco Group Holdings Ltd | business_services | 24 | 5 | yes | 7K |  | pass | insiders 5%; data gaps: no balance sheet (empty twice); thin trading ~$7K/day | Duet | open |
 | G-1728 | MNDO | MIND CTI LTD | it_services | 24 | 18 | no | 87K |  |  | losing money | Duet | done: Too hard (loss-making) |

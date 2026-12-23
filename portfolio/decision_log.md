@@ -2168,3 +2168,6 @@ Single-family rental REIT losing money; price $6.28 vs book $68 a share (book in
 
 ## 2026-12-23 — BCG (Binah Capital Group): Too hard (Duet, gap queue financial micro-caps)
 Wealth-management platform with thin margins (gross margin about 19%); profits small and uneven (2024 loss, 2025 $2.3M); only 3.4M of 17M shares trade. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — YRD (Yiren Digital): Too hard (Duet, gap queue financial micro-caps)
+Chinese online lender losing money in the last 12 months; price $0.30 vs book $11.54 a share (ADS data may not match); trading ~$57K a day. Source: Webull snapshot and statements, Dec 23.
