@@ -740,7 +740,7 @@ G-0738,INFU,"InfuSystem Holdings, Inc",medical_devices,Medical devices and suppl
 G-0739,SNDL,SNDL Inc.,pharma_biotech,Pharma and biotech,Nasdaq,299,under $300M,639,no,1774216,,,losing money,True,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-0740,TWI,TITAN INTERNATIONAL INC,materials,Steel and primary metals,NYSE,299,under $300M,"1,737",no,3078513,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0741,III,Information Services Group Inc.,business_services,Management consulting and services,Nasdaq,299,under $300M,252,yes,1778304,,pass,insiders 20%,False,Duet,done: Watch buy 2.07
-G-0742,ALIT,"Alight, Inc. / Delaware",business_services,"Business services (payments, security, other)",NYSE,299,under $300M,"2,201",no,7019190,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0742,ALIT,"Alight, Inc. / Delaware",business_services,"Business services (payments, security, other)",NYSE,299,under $300M,"2,201",no,7019190,,,losing money,False,Duet,done: Too hard (heavy debt after a $3.2B write-down)
 G-0743,GBLI,"Global Indemnity Group, LLC",insurance,Property and casualty insurance,Nasdaq,297,under $300M,455,yes,190090,,pass,insiders 36%,False,Duet,done
 G-0744,OPTX,"SYNTEC OPTICS HOLDINGS, INC.",industrial_machinery,Measurement and test instruments,Nasdaq,296,under $300M,31,no,3646905,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0745,AOMC,ODYSSEY MARINE EXPLORATION INC,transportation,Water transport,Nasdaq,296,under $300M,3,no,430039,,,losing money,False,Duet,open
