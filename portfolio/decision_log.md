@@ -12019,3 +12019,11 @@ The last operating companies in data/company_industries.csv with no verdict anyw
 
 ## 2026-12-23 — PEB (Pebblebrook Hotel Trust) — Rejected (Duet)
 - Price $20.20. Losses every year 2020-25; cash flow per share down since 2016. Write-up: industries/real_estate/PEB/.
+
+## 2026-12-23 — MQ — Too hard (Duet)
+- MQ: Too hard. Operating profit about $4M TTM on ~$690M revenue; the P/E of 13 comes from a one-off $104M tax benefit. Cash $698M and no debt.
+- Revisit: after a year of operating profit well above stock pay.
+
+## 2026-12-23 — LSAK — Too hard (Duet)
+- LSAK: Too hard. Operating profit ~$11.5M TTM on ~$735M revenue with $252M of debt; latest quarter a loss.
+- Revisit: after steady operating profit above ~$40M a year.
