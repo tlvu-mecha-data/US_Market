@@ -1233,7 +1233,7 @@ G-1231,CATX,"Perspective Therapeutics, Inc.",pharma_biotech,Pharma and biotech,N
 G-1232,OTLK,"Outlook Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,90,under $300M,1,no,1708550,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1233,PFX,PhenixFIN Corp,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,90,under $300M,24,yes,91444,,pass,buybacks -2%/yr; insiders 28%,False,Duet,claimed
 G-1234,ATRA,"Atara Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,90,under $300M,124,yes,331939,,fail,dilution 46%/yr; insiders 5%,False,Duet,"done (HC small lane, Too hard)"
-G-1235,KMRK,K-TECH SOLUTIONS CO LTD,industrial_machinery,Other manufacturing,Nasdaq,90,under $300M,35,no,27886,,,losing money; thin trading ~$28K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1235,KMRK,K-TECH SOLUTIONS CO LTD,industrial_machinery,Other manufacturing,Nasdaq,90,under $300M,35,no,27886,,,losing money; thin trading ~$28K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1236,HOVR,New Horizon Aircraft Ltd.,aerospace_defense,Aerospace,Nasdaq,90,under $300M,,no,706600,yes,,,False,Duet tech large,done: Too hard
 G-1237,INSE,"Inspired Entertainment, Inc.",software,Software,Nasdaq,89,under $300M,257,no,2065238,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1238,GOW,GOWell Energy Technology,industrial_machinery,Construction and mining machinery,Nasdaq,89,under $300M,,no,50205,yes,,,False,Duet tech large,done: Too hard
