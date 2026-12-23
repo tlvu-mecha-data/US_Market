@@ -1999,7 +1999,7 @@ G-1997,FGI,FGI Industries Ltd.,industrial_machinery,Fabricated metal products,Na
 G-1998,VEEA,VEEA INC.,it_services,IT services and systems,Nasdaq,9,under $300M,0,no,4236554,yes,,,False,Duet tech large,done: Too hard
 G-1999,HTCO,High-Trend International Group,transportation,Water transport,Nasdaq,9,under $300M,339,no,42565,,,losing money; thin trading ~$43K/day,True,Duet tech large,done: Too hard
 G-2000,EVRL,Everli Global Holdings Inc.,business_services,"Business services (payments, security, other)",Nasdaq,9,under $300M,,yes,16108600,yes,fail (dilution not checked),data gaps: no insider holdings (null after retry); only 3 annual years,False,Duet tech large,done: Too hard
-G-2001,BIOX,Bioceres Crop Solutions Corp.,materials,Specialty chemicals and coatings,Nasdaq,9,under $300M,223,no,14788,,,losing money; thin trading ~$15K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2001,BIOX,Bioceres Crop Solutions Corp.,materials,Specialty chemicals and coatings,Nasdaq,9,under $300M,223,no,14788,,,losing money; thin trading ~$15K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2002,HPAI,Helport AI Ltd,software,Software,Nasdaq,9,under $300M,23,no,217610,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-2003,FLL,FULL HOUSE RESORTS INC,restaurants_leisure,Hotels and casinos,Nasdaq,9,under $300M,310,no,153439,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-2004,GYRO,"Gyrodyne, LLC",real_estate,Real estate services and developers,Nasdaq,9,under $300M,,no,16188,yes,,thin trading ~$16K/day,False,Duet tech large,done: Too hard
