@@ -1857,7 +1857,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1843 | STG | Sunlands Technology Group | business_services | 17 | 269 | yes | 14K |  | pass | insiders 12%; data gaps: currency CNY; no common_shares_out in balance sheet; thin trading ~$14K/day | Duet | open |
 | G-1844 | BGDE | Big Digital Energy, Inc. | banks | 17 | 23 | no | 351K |  |  | losing money | Duet | open |
 | G-1845 | EDTK | Skillful Craftsman Education Technology  | business_services | 17 | 0 | no | 6K | yes |  | thin trading ~$6K/day | Duet | open |
-| G-1846 | MSGM | Motorsport Games Inc. | software | 16 | 13 | yes | 153K |  | fail | dilution 60%/yr; insiders 16% | Duet | claimed (mid/small tech lane) |
+| G-1846 | MSGM | Motorsport Games Inc. | software | 16 | 13 | yes | 153K |  | fail | dilution 60%/yr; insiders 16% | Duet | done: Too hard (fails the micro-cap screen: dilution 60%/yr) |
 | G-1847 | TLIH | Ten-League International Holdings Ltd | business_services | 16 | 26 | yes | 29K |  | pass | buybacks -44%/yr; data gaps: no balance sheet and no insider holdings (empty/null after r; thin trading ~$29K/day | Duet | open |
 | G-1848 | GIFT | GIFTIFY, INC. | retail | 16 | 87 | no | 81K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1849 | ATOS | ATOSSA THERAPEUTICS, INC. | pharma_biotech | 16 |  | no | 173K | yes |  |  | Duet | open |
