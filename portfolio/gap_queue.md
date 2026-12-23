@@ -656,62 +656,62 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0644 | ZOAR | Zoar Ltd | pharma_biotech | 412 |  |  | 71K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0645 | EVEX | Eve Holding, Inc. | aerospace_defense | 409 |  | no | 1,685K | yes |  |  | Duet tech large | done: Too hard |
 | G-0646 | CBK | Commercial Bancgroup, Inc. | banks | 408 | 96 | yes | 1,219K |  |  |  | Duet | done (HC small lane, Watch $19.25) |
-| G-0647 | GLAD | GLADSTONE CAPITAL CORP | asset_managers_brokers | 403 | 100 | yes | 2,547K |  |  |  | Duet | open |
+| G-0647 | GLAD | GLADSTONE CAPITAL CORP | asset_managers_brokers | 403 | 100 | yes | 2,547K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0648 | BWAY | Brainsway Ltd. | medical_devices | 401 | 33 | yes | 1,110K |  |  |  | Duet | done (HC small lane, Watch $4.47) |
 | G-0649 | PSNY | Polestar Automotive Holding UK PLC | autos | 399 | 1,360 | no | 1,626K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0650 | BLSM | BlossomHill Therapeutics, Inc. | pharma_biotech | 397 |  | no | 4,567K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0651 | PBYI | PUMA BIOTECHNOLOGY, INC. | pharma_biotech | 394 | 232 | yes | 3,113K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0652 | CRNC | Cerence Inc. | software | 394 | 325 | no | 6,588K |  |  |  | Duet tech large | done: Too hard |
-| G-0653 | WYFI | WhiteFiber, Inc. | banks | 391 | 98 | no | 15,589K |  |  |  | Duet | open |
+| G-0653 | WYFI | WhiteFiber, Inc. | banks | 391 | 98 | no | 15,589K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0654 | SLTE | Fulcrum Therapeutics, Inc. | pharma_biotech | 389 | 76 | no | 1,266K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0655 | CCCC | C4 Therapeutics, Inc. | pharma_biotech | 389 | 32 | no | 11,034K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0656 | NNE | Nano Nuclear Energy Inc. | utilities | 387 | 1 | no | 20,555K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0657 | PRTA | PROTHENA CORP PUBLIC LTD CO | pharma_biotech | 385 | 53 | no | 3,213K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0658 | MPLT | MapLight Therapeutics, Inc. | pharma_biotech | 385 |  | no | 2,712K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0659 | BLDP | Ballard Power Systems Inc. | electrical_equipment | 382 | 96 | no | 3,375K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
-| G-0660 | VALU | VALUE LINE INC | asset_managers_brokers | 381 | 32 | yes | 154K |  |  |  | Duet | open |
-| G-0661 | AVBC | Avidia Bancorp, Inc. | banks | 381 | 117 | yes | 3,066K |  |  |  | Duet | open |
+| G-0660 | VALU | VALUE LINE INC | asset_managers_brokers | 381 | 32 | yes | 154K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0661 | AVBC | Avidia Bancorp, Inc. | banks | 381 | 117 | yes | 3,066K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0662 | NGNE | Neurogene Inc. | pharma_biotech | 381 | 1 | no | 8,466K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0663 | BMRC | Bank of Marin Bancorp | banks | 378 | 63 | no | 3,188K |  |  |  | Duet | open |
-| G-0664 | FCBM | First Carolina Financial Services, Inc. | banks | 377 | 191 | yes | 1,817K |  |  |  | Duet | open |
+| G-0663 | BMRC | Bank of Marin Bancorp | banks | 378 | 63 | no | 3,188K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0664 | FCBM | First Carolina Financial Services, Inc. | banks | 377 | 191 | yes | 1,817K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0665 | CTNM | Contineum Therapeutics, Inc. | pharma_biotech | 376 | 46 | no | 3,056K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0666 | MTLS | MATERIALISE NV | software | 373 | 321 | yes | 405K |  |  |  | Duet tech large | done: Too hard |
 | G-0667 | LAW | CS Disco, Inc. | software | 370 | 172 | no | 2,407K |  |  |  | Duet tech large | done: Too hard |
 | G-0668 | STLN | Starling Oncology, Inc. | healthcare_services | 370 | 620 | no | 10,832K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0669 | CCAP | Crescent Capital BDC, Inc. | asset_managers_brokers | 367 | 152 | no | 2,439K |  |  |  | Duet | open |
+| G-0669 | CCAP | Crescent Capital BDC, Inc. | asset_managers_brokers | 367 | 152 | no | 2,439K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0670 | ZKH | ZKH Group Ltd | retail | 365 | 1,477 | yes | 463K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
-| G-0671 | RBB | RBB Bancorp | banks | 362 | 136 | yes | 2,162K |  |  |  | Duet | open |
+| G-0671 | RBB | RBB Bancorp | banks | 362 | 136 | yes | 2,162K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0672 | JXG | JX Luxventure Group Inc. | business_services | 360 | 161 | no | 99K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0673 | WDH | Waterdrop Inc. | insurance | 359 | 813 | yes | 247K |  |  |  | Duet | open |
-| G-0674 | PLBC | PLUMAS BANCORP | banks | 356 | 115 | yes | 7,233K |  |  |  | Duet | open |
+| G-0673 | WDH | Waterdrop Inc. | insurance | 359 | 813 | yes | 247K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0674 | PLBC | PLUMAS BANCORP | banks | 356 | 115 | yes | 7,233K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0675 | CV | CapsoVision, Inc | medical_devices | 355 | 14 | no | 961K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0676 | TMCI | TREACE MEDICAL CONCEPTS, INC. | medical_devices | 355 | 203 | no | 3,041K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0677 | NECB | NorthEast Community Bancorp, Inc./MD/ | banks | 355 | 103 | yes | 1,934K |  |  |  | Duet | open |
+| G-0677 | NECB | NorthEast Community Bancorp, Inc./MD/ | banks | 355 | 103 | yes | 1,934K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0678 | RLMD | RELMADA THERAPEUTICS, INC. | pharma_biotech | 353 |  | no | 5,829K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0679 | FNLC | First Bancorp, Inc /ME/ | banks | 352 | 104 | yes | 1,061K |  |  |  | Duet | open |
+| G-0679 | FNLC | First Bancorp, Inc /ME/ | banks | 352 | 104 | yes | 1,061K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0680 | VMD | VIEMED HEALTHCARE, INC. | healthcare_services | 352 | 309 | yes | 1,857K |  |  |  | Duet | done (HC small lane, Watch $3.72) |
 | G-0681 | CVEO | Civeo Corp | restaurants_leisure | 352 | 707 | no | 2,652K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0682 | PPHC | Public Policy Holding Company, Inc. | business_services | 349 | 158 | no | 1,618K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0683 | NACB | National Capital Bancorp, Inc. | banks | 349 |  |  | 388K | yes |  |  | Duet tech large | done: Too hard |
-| G-0684 | PCB | PCB BANCORP | banks | 348 | 122 | yes | 1,491K |  |  |  | Duet | open |
-| G-0685 | AVBH | Avidbank Holdings, Inc. | banks | 347 | 115 | yes | 2,230K |  |  |  | Duet | open |
+| G-0684 | PCB | PCB BANCORP | banks | 348 | 122 | yes | 1,491K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0685 | AVBH | Avidbank Holdings, Inc. | banks | 347 | 115 | yes | 2,230K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0686 | BRUN | Boost Run Inc. | it_services | 347 |  | no | 15,603K | yes |  |  | Duet tech large | done: Too hard |
-| G-0687 | NOAH | NOAH HOLDINGS LTD | asset_managers_brokers | 347 | 184 | yes | 2,234K |  |  |  | Duet | open |
+| G-0687 | NOAH | NOAH HOLDINGS LTD | asset_managers_brokers | 347 | 184 | yes | 2,234K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0688 | EVMN | Evommune, Inc. | pharma_biotech | 344 | 7 | no | 3,117K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0689 | EGG | ENIGMATIG LTD | business_services | 344 | 1 | no | 6,020K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0690 | ASUR | ASURE SOFTWARE INC | it_services | 342 | 166 | no | 2,836K |  |  |  | Duet tech large | done: Too hard |
-| G-0691 | CZFS | CITIZENS FINANCIAL SERVICES INC | banks | 342 | 121 | yes | 1,875K |  |  |  | Duet | open |
-| G-0692 | BRBI | BRBI BR Partners S.A. | banks | 337 | 311 | yes | 29K |  |  | thin trading ~$29K/day | Duet | open |
-| G-0693 | FDBC | FIDELITY D & D BANCORP INC | banks | 337 | 103 | yes | 838K |  |  |  | Duet | open |
-| G-0694 | ISTR | Investar Holding Corp | banks | 336 | 132 | yes | 3,067K |  |  |  | Duet | open |
+| G-0691 | CZFS | CITIZENS FINANCIAL SERVICES INC | banks | 342 | 121 | yes | 1,875K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0692 | BRBI | BRBI BR Partners S.A. | banks | 337 | 311 | yes | 29K |  |  | thin trading ~$29K/day | Duet (mid/small financials lane) | claimed |
+| G-0693 | FDBC | FIDELITY D & D BANCORP INC | banks | 337 | 103 | yes | 838K |  |  |  | Duet (mid/small financials lane) | claimed |
+| G-0694 | ISTR | Investar Holding Corp | banks | 336 | 132 | yes | 3,067K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0695 | CASK | SEMPREON, INC | business_services | 335 | 487 | no | 3,163K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0696 | CBNA | CHAIN BRIDGE BANCORP INC | banks | 334 | 75 | yes | 2,684K |  |  |  | Duet | open |
+| G-0696 | CBNA | CHAIN BRIDGE BANCORP INC | banks | 334 | 75 | yes | 2,684K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0697 | IPSC | Century Therapeutics, Inc. | pharma_biotech | 333 | 178 | no | 1,531K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0698 | ZJYL | Jin Medical International Ltd. | medical_devices | 333 | 207 | yes | 246K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0699 | QNC | Quantum eMotion Corp | software | 330 | 0 | no | 5,810K | yes |  |  | Duet tech large | done: Too hard |
-| G-0700 | FRPH | FRP HOLDINGS, INC. | real_estate | 328 | 44 | no | 2,345K |  |  |  | Duet | open |
+| G-0700 | FRPH | FRP HOLDINGS, INC. | real_estate | 328 | 44 | no | 2,345K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0701 | PRLD | Prelude Therapeutics Inc | pharma_biotech | 328 | 22 | no | 2,445K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0702 | PKBK | PARKE BANCORP, INC. | banks | 328 | 94 | yes | 1,454K |  |  |  | Duet | open |
+| G-0702 | PKBK | PARKE BANCORP, INC. | banks | 328 | 94 | yes | 1,454K |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0703 | BALY | Bally's Corp | restaurants_leisure | 328 | 3,196 | no | 698K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0704 | CHMG | CHEMUNG FINANCIAL CORP | banks | 328 | 124 | yes | 2,926K |  |  |  | Duet | claimed (HC large lane) |
 | G-0705 | NWFL | NORWOOD FINANCIAL CORP | banks | 328 | 111 | yes | 2,349K |  |  |  | Duet | claimed (HC large lane) |
