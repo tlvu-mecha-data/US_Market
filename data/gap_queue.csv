@@ -1063,7 +1063,7 @@ G-1061,AMPY,Amplify Energy Corp.,energy,Oil and gas producers,NYSE,144,under $30
 G-1062,ARQ,"Arq, Inc.",materials,Specialty chemicals and coatings,Nasdaq,144,under $300M,127,no,714189,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1063,SHIM,Shimmick Corp,building_construction,Heavy and infrastructure construction,Nasdaq,143,under $300M,431,no,357688,,,losing money,False,Duet,open
 G-1064,CURV,Torrid Holdings Inc.,retail,Apparel retail,NYSE,142,under $300M,933,no,338571,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-1065,FF,FutureFuel Corp.,materials,Specialty chemicals and coatings,NYSE,142,under $300M,235,no,2223186,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1065,FF,FutureFuel Corp.,materials,Specialty chemicals and coatings,NYSE,142,under $300M,235,no,2223186,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1066,OPAL,OPAL Fuels Inc.,utilities,Electric and gas utilities,Nasdaq,142,under $300M,387,no,463671,,,losing money,False,Duet,open
 G-1067,HYNE,"Hoyne Bancorp, Inc.",banks,Banks,Nasdaq,141,under $300M,19,yes,1448691,,pass,buybacks -4%/yr; insiders 3%; data gaps: only 3 annual years,False,Duet,claimed
 G-1068,PSFE,Paysafe Ltd,business_services,"Business services (payments, security, other)",NYSE,141,under $300M,"1,768",no,1863352,,,losing money,True,Duet,claimed (HC small lane)

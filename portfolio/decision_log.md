@@ -2881,3 +2881,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - 2026-12-23 (Duet, consumer large lane, gap queue) EPSN: Too hard (unpredictable cash flow; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) AP: Too hard (leverage; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) ARQ: Too hard (dilution; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) FF: Too hard (unpredictable cash flow; micro-cap caution check)
