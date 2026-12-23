@@ -3461,3 +3461,6 @@ Specialty insurer with reserve charges; loss in the last 12 months (about -$3.93
 
 ## 2026-12-23 — OZ (Belpointe PREP): Too hard (Duet, gap queue financial micro-caps)
 Opportunity-zone property developer losing money (about -$10 a share); price $29.20 vs book $61.67. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — RVSB (Riverview Bancorp): Too hard (Duet, gap queue financial micro-caps)
+Vancouver, Washington bank with small losses in the last 12 months; price $6.09 vs book $7.00. Source: Webull snapshot and statements, Dec 23.
