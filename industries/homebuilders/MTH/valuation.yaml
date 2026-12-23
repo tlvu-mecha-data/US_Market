@@ -40,7 +40,7 @@ history:
   - {year: 2025, revenue: 5858, net_income: 453, dividends: 123, buybacks_net: , equity_end: 5434, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 500   # [Inference] ~8.5% net margin on ~$5.9B revenue. 2018-2019 (normal years) 6.4-6.8%, boom 2021-22 14-16%,
+  normalized_owner_earnings: 480   # [Inference] (Dec 23: less ~$20M after-tax interest earned on the $677M cash counted in EV) ~8.5% net margin on ~$5.9B revenue. 2018-2019 (normal years) 6.4-6.8%, boom 2021-22 14-16%,
                                    # 2025 7.7%, TTM ~6% (EPS $4.43). Entry-level margins now ~18% gross; 8.5% assumes a modest recovery.
   normalize_years: 1
   maintenance_capex_factor: 1.0

@@ -11915,3 +11915,6 @@ New Docs: ETD, LZB, ZUMZ, NATR, HVT, JILL (links in each research.md). Existing 
 - Review on: next annual results (early 2027).
 ## 2026-12-23 — NRC (National Research) — Watch at $1.72 (Duet lane)
 - Price $26.62; about 45x owner earnings of about $15m; operating income down five years in a row; debt $103m. About -16%/yr.
+
+## 2026-12-23 — MTH — filing check, buy price $38 to $35.96 (Duet)
+Meritage Homes. Interest earned on $677M cash was in the net-margin owner earnings while cash is also counted in EV; owner earnings $500M to $480M. Intrinsic $85.00, 20% price $35.96, price $54.76.
