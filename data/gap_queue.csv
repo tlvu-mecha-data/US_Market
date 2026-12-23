@@ -1759,7 +1759,7 @@ G-1757,JFU,9F Inc.,banks,Specialty and consumer finance,Nasdaq,22,under $300M,32
 G-1758,NA,Nano Labs Ltd,semiconductors,Semiconductors,Nasdaq,22,under $300M,3,no,23838,,,losing money; thin trading ~$24K/day,True,Duet,"done: Too hard (loss-making, under $1)"
 G-1759,PLRZ,Polyrizon Ltd.,medical_devices,Medical devices and supplies,Nasdaq,22,under $300M,,no,117626,yes,,,True,Duet tech large,done: Too hard
 G-1760,ESLA,"Estrella Immunopharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,22,under $300M,,no,162936,yes,,,False,Duet tech large,done: Too hard
-G-1761,STAK,STAK Inc.,industrial_machinery,Construction and mining machinery,Nasdaq,22,under $300M,56,yes,5585809,,fail,dilution 24%/yr; data gaps: total_revenue is 2x revenue field (28206020 / 21146460); no ,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1761,STAK,STAK Inc.,industrial_machinery,Construction and mining machinery,Nasdaq,22,under $300M,56,yes,5585809,,fail,dilution 24%/yr; data gaps: total_revenue is 2x revenue field (28206020 / 21146460); no ,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-1762,FIEE,"FiEE, Inc.",software,Software,Nasdaq,22,under $300M,14,yes,56176,,fail,dilution 56%/yr; insiders 62%,False,Duet,done: Too hard (fails the micro-cap screen: dilution 56%/yr)
 G-1763,ELTX,"Elicio Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,22,under $300M,1,no,330266,yes,,,False,Duet tech large,done: Too hard
 G-1764,TANH,TANTECH HOLDINGS LTD,materials,Specialty chemicals and coatings,Nasdaq,22,under $300M,31,no,2755084,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
