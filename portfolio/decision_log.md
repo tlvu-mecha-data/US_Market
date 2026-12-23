@@ -2280,3 +2280,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — GNLN — Too hard (Duet tech large, gap queue micro-cap)
 - GNLN: Too hard (dilution). revenue about $4M on the gap list; gap list screen: losing money; losses (EPS TTM -42.47); price $1.27 vs a 52-week high of $19.28, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.1M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — CETX — Too hard (Duet tech large, gap queue micro-cap)
+- CETX: Too hard (dilution). revenue about $221M on the gap list; gap list screen: losing money; losses (EPS TTM -2291.49); price $1.5969 vs a 52-week high of $245.4, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.1M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
