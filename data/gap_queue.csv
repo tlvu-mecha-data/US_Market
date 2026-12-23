@@ -1647,7 +1647,7 @@ G-1645,NAMM,Namib Minerals,materials,Metals mining,Nasdaq,30,under $300M,52,no,1
 G-1646,GEOS,GEOSPACE TECHNOLOGIES CORP,industrial_machinery,Measurement and test instruments,Nasdaq,30,under $300M,81,no,257755,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1647,HYPD,"HYPERION DEFI, INC.",banks,Specialty and consumer finance,Nasdaq,30,under $300M,2,no,328296,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-1648,OFAL,OFA Group,business_services,Engineering and construction services,Nasdaq,30,under $300M,0,no,1539802,yes,,,False,Duet tech large,done: Too hard
-G-1649,SYPR,SYPRIS SOLUTIONS INC,industrial_machinery,Measurement and test instruments,Nasdaq,29,under $300M,122,no,32174,,,losing money; thin trading ~$32K/day,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1649,SYPR,SYPRIS SOLUTIONS INC,industrial_machinery,Measurement and test instruments,Nasdaq,29,under $300M,122,no,32174,,,losing money; thin trading ~$32K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1650,GPUS,"Hyperscale Data, Inc.",industrial_machinery,Construction and mining machinery,NYSE,29,under $300M,176,no,1862742,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1651,PFAI,Pinnacle Food Group Ltd,materials,Agriculture,Nasdaq,29,under $300M,1,no,18486,,,losing money; thin trading ~$18K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1652,QTI,"QT IMAGING HOLDINGS, INC.",medical_devices,Medical devices and supplies,Nasdaq,29,under $300M,30,no,67990,,,losing money,False,Duet,"done (HC small lane, Too hard)"
