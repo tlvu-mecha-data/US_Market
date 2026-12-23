@@ -28,7 +28,7 @@ G-0026,SOLS,Solstice Advanced Materials Inc.,materials,Chemicals,Nasdaq,"11,077"
 G-0027,ORKA,"Oruka Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"10,590",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0028,LLYVA,"Liberty Live Holdings, Inc.",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,"10,378",over $1B,451,no,,,,,False,Duet,done 2026-12-23: Too hard
 G-0029,PSO,PEARSON PLC,media_entertainment,Publishing and printing,NYSE,"10,161",over $1B,"4,823",yes,,,,,True,Duet tech large,done: Watch
-G-0030,PAYP,PayPay Corp,business_services,"Business services (payments, security, other)",Nasdaq,"9,896",over $1B,"2,753",yes,,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0030,PAYP,PayPay Corp,business_services,"Business services (payments, security, other)",Nasdaq,"9,896",over $1B,"2,753",yes,,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0031,SYRE,"Spyre Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"9,698",over $1B,177,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0032,PTGX,"Protagonist Therapeutics, Inc",pharma_biotech,Pharma and biotech,Nasdaq,"9,548",over $1B,552,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0033,PRAX,"Praxis Precision Medicines, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"9,160",over $1B,10,no,,,,,False,Duet,"done (HC small lane, Too hard)"

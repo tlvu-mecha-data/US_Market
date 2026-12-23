@@ -1,0 +1,36 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. FINANCIAL type: history per share (EPS, book per share) in USD at JPY155.
+ticker: PAYP
+name: PayPay Corporation (ADS)
+industry: business_services
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-23'
+source: Webull quarterly income statements Q3 FY2026-Q2 FY2027 (JPY; years end Mar 31) and balance sheet 30 Sep 2026, Dec 23 snapshot. FX JPY155/USD [Inference]. Filings not read.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Japan's largest QR-code payment app (SoftBank/LY group), with card, bank and securities units; listed
+  in the US in 2026. Last four quarters net income JPY18.4B, 13.5B, 18.4B, 17.3B (~JPY67.7B, ~$437M); equity JPY426B ($2.75B, ~$4.06 a share) -> ROE ~16%. Balance sheet JPY5.7T with deposits and card loans, so valued on book
+  value and ROE. P/E ~22, P/B ~3.6.
+market:
+  price: 14.76
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 677.0
+history:
+- year: 2026
+  revenue: null
+  net_income: 0.66
+  dividends: null
+  buybacks_net: null
+  equity_end: 4.06
+financial:
+  bvps: 4.06
+  sustainable_roe: 0.15
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 2.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35
