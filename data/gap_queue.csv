@@ -14,25 +14,25 @@ G-0012,SW,Smurfit Westrock plc,materials,Paper and packaging,NYSE,"19,995",over 
 G-0013,ASND,Ascendis Pharma A/S,pharma_biotech,Pharma and biotech,Nasdaq,"17,597",over $1B,"1,368",yes,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0014,QNT,Quantinuum Inc.,it_services,IT services and systems,Nasdaq,"16,470",over $1B,180,no,,,,,False,Duet tech large,done: Too hard
 G-0015,GKOS,GLAUKOS Corp,medical_devices,Medical devices and supplies,NYSE,"16,280",over $1B,691,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0016,MAIR,Madison Air Solutions Corp,industrial_machinery,Industrial machinery,NYSE,"16,116",over $1B,"3,042",yes,,,,,False,Duet (IM large lane),claimed
+G-0016,MAIR,Madison Air Solutions Corp,industrial_machinery,Industrial machinery,NYSE,"16,116",over $1B,"3,042",yes,,,,,False,Duet (IM large lane),left out (safety check stopped the save; no lane takes it)
 G-0017,IP,INTERNATIONAL PAPER CO /NEW/,materials,Paper and packaging,NYSE,"15,427",over $1B,"24,183",no,,,,,False,Duet (IM large lane),done
 G-0018,PS,PERSHING SQUARE INC.,asset_managers_brokers,Asset managers,NYSE,"15,072",over $1B,759,no,,,,,False,Duet (mid/small financials lane),done
-G-0019,WSE,Wise Group plc,business_services,"Business services (payments, security, other)",Nasdaq,"15,025",over $1B,"1,456",yes,,,,,True,Duet (IM large lane),claimed
+G-0019,WSE,Wise Group plc,business_services,"Business services (payments, security, other)",Nasdaq,"15,025",over $1B,"1,456",yes,,,,,True,Duet (IM large lane),left out (safety check stopped the save; no lane takes it)
 G-0020,KYMR,"Kymera Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"14,753",over $1B,118,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0021,MOD,"MODEXUS SOLUTIONS, INC.",industrial_machinery,HVAC and other machinery,NYSE,"13,469",over $1B,"3,628",yes,,,,,False,Duet (IM large lane),done
 G-0022,FRHC,Freedom Holding Corp.,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,"12,353",over $1B,"2,575",yes,,,,,False,Duet (mid/small financials lane),done
-G-0023,RTO,RENTOKIL INITIAL PLC /FI,business_services,Management consulting and services,NYSE,"12,290",over $1B,"7,090",yes,,,,,True,Duet (IM large lane),claimed
+G-0023,RTO,RENTOKIL INITIAL PLC /FI,business_services,Management consulting and services,NYSE,"12,290",over $1B,"7,090",yes,,,,,True,Duet (IM large lane),left out (safety check stopped the save; no lane takes it)
 G-0024,JAN,"Janus Living, Inc.",real_estate,REITs and investment vehicles,NYSE,"12,183",over $1B,"1,207",yes,,,,,False,Duet (mid/small financials lane),done
-G-0025,INIO,INNIO N.V.,electrical_equipment,Electrical equipment and grid,Nasdaq,"11,471",over $1B,"3,515",yes,,,,,False,Duet (IM large lane),claimed
-G-0026,SOLS,Solstice Advanced Materials Inc.,materials,Chemicals,Nasdaq,"11,077",over $1B,"4,095",yes,,,,,False,Duet (IM large lane),claimed
+G-0025,INIO,INNIO N.V.,electrical_equipment,Electrical equipment and grid,Nasdaq,"11,471",over $1B,"3,515",yes,,,,,False,Duet,open
+G-0026,SOLS,Solstice Advanced Materials Inc.,materials,Chemicals,Nasdaq,"11,077",over $1B,"4,095",yes,,,,,False,Duet (IM large lane),left out (safety check stopped the save; no lane takes it)
 G-0027,ORKA,"Oruka Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"10,590",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0028,LLYVA,"Liberty Live Holdings, Inc.",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,"10,378",over $1B,451,no,,,,,False,Duet,done 2026-12-23: Too hard
 G-0029,PSO,PEARSON PLC,media_entertainment,Publishing and printing,NYSE,"10,161",over $1B,"4,823",yes,,,,,True,Duet tech large,claimed
-G-0030,PAYP,PayPay Corp,business_services,"Business services (payments, security, other)",Nasdaq,"9,896",over $1B,"2,753",yes,,,,,True,Duet (IM large lane),claimed
+G-0030,PAYP,PayPay Corp,business_services,"Business services (payments, security, other)",Nasdaq,"9,896",over $1B,"2,753",yes,,,,,True,Duet,open
 G-0031,SYRE,"Spyre Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"9,698",over $1B,177,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0032,PTGX,"Protagonist Therapeutics, Inc",pharma_biotech,Pharma and biotech,Nasdaq,"9,548",over $1B,552,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0033,PRAX,"Praxis Precision Medicines, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"9,160",over $1B,10,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0034,TXG,"10x Genomics, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,"8,956",over $1B,619,no,,,,,False,Duet (IM large lane),claimed
+G-0034,TXG,"10x Genomics, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,"8,956",over $1B,619,no,,,,,False,Duet,open
 G-0035,RYTM,"RHYTHM PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"8,883",over $1B,281,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0036,MAAS,Maase Inc.,asset_managers_brokers,Asset managers,Nasdaq,"8,662",over $1B,"1,225",no,,,,,True,Duet (mid/small financials lane),done
 G-0037,KNSA,"Kiniksa Pharmaceuticals International, plc",pharma_biotech,Pharma and biotech,Nasdaq,"8,305",over $1B,947,yes,,,,,False,Duet,"done (HC small lane, Watch $33.45)"

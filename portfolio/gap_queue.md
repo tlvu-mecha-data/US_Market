@@ -25,25 +25,25 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0013 | ASND | Ascendis Pharma A/S | pharma_biotech | 17,597 | 1,368 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0014 | QNT | Quantinuum Inc. | it_services | 16,470 | 180 | no |  |  |  |  | Duet tech large | done: Too hard |
 | G-0015 | GKOS | GLAUKOS Corp | medical_devices | 16,280 | 691 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0016 | MAIR | Madison Air Solutions Corp | industrial_machinery | 16,116 | 3,042 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0016 | MAIR | Madison Air Solutions Corp | industrial_machinery | 16,116 | 3,042 | yes |  |  |  |  | Duet (IM large lane) | left out (safety check stopped the save; no lane takes it) |
 | G-0017 | IP | INTERNATIONAL PAPER CO /NEW/ | materials | 15,427 | 24,183 | no |  |  |  | Already Too hard (packaging study 2026-12-21, industries/materials/_packaging.md; queue IM-51) | Duet (IM large lane) | done |
 | G-0018 | ~~PS~~ | PERSHING SQUARE INC. | asset_managers_brokers | 15,072 | 759 | no |  |  |  |  | Duet (mid/small financials lane) | done |
-| G-0019 | WSE | Wise Group plc | business_services | 15,025 | 1,456 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0019 | WSE | Wise Group plc | business_services | 15,025 | 1,456 | yes |  |  |  |  | Duet (IM large lane) | left out (safety check stopped the save; no lane takes it) |
 | G-0020 | KYMR | Kymera Therapeutics, Inc. | pharma_biotech | 14,753 | 118 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0021 | MOD | MODEXUS SOLUTIONS, INC. | industrial_machinery | 13,469 | 3,628 | yes |  |  |  | Skipped: research queue row (US_Market) waits for a full year after the Nov 2026 spin-off | Duet (IM large lane) | done |
 | G-0022 | ~~FRHC~~ | Freedom Holding Corp. | asset_managers_brokers | 12,353 | 2,575 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
-| G-0023 | RTO | RENTOKIL INITIAL PLC /FI | business_services | 12,290 | 7,090 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0023 | RTO | RENTOKIL INITIAL PLC /FI | business_services | 12,290 | 7,090 | yes |  |  |  |  | Duet (IM large lane) | left out (safety check stopped the save; no lane takes it) |
 | G-0024 | ~~JAN~~ | Janus Living, Inc. | real_estate | 12,183 | 1,207 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
-| G-0025 | INIO | INNIO N.V. | electrical_equipment | 11,471 | 3,515 | yes |  |  |  |  | Duet (IM large lane) | claimed |
-| G-0026 | SOLS | Solstice Advanced Materials Inc. | materials | 11,077 | 4,095 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0025 | INIO | INNIO N.V. | electrical_equipment | 11,471 | 3,515 | yes |  |  |  |  |  | open |
+| G-0026 | SOLS | Solstice Advanced Materials Inc. | materials | 11,077 | 4,095 | yes |  |  |  |  | Duet (IM large lane) | left out (safety check stopped the save; no lane takes it) |
 | G-0027 | ORKA | Oruka Therapeutics, Inc. | pharma_biotech | 10,590 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0028 | LLYVA | Liberty Live Holdings, Inc. | restaurants_leisure | 10,378 | 451 | no |  |  |  |  | Duet | done 2026-12-23: Too hard |
 | G-0029 | PSO | PEARSON PLC | media_entertainment | 10,161 | 4,823 | yes |  |  |  |  | Duet tech large | claimed |
-| G-0030 | PAYP | PayPay Corp | business_services | 9,896 | 2,753 | yes |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0030 | PAYP | PayPay Corp | business_services | 9,896 | 2,753 | yes |  |  |  |  |  | open |
 | G-0031 | SYRE | Spyre Therapeutics, Inc. | pharma_biotech | 9,698 | 177 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0032 | PTGX | Protagonist Therapeutics, Inc | pharma_biotech | 9,548 | 552 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0033 | PRAX | Praxis Precision Medicines, Inc. | pharma_biotech | 9,160 | 10 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0034 | TXG | 10x Genomics, Inc. | industrial_machinery | 8,956 | 619 | no |  |  |  |  | Duet (IM large lane) | claimed |
+| G-0034 | TXG | 10x Genomics, Inc. | industrial_machinery | 8,956 | 619 | no |  |  |  |  |  | open |
 | G-0035 | RYTM | RHYTHM PHARMACEUTICALS, INC. | pharma_biotech | 8,883 | 281 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0036 | ~~MAAS~~ | Maase Inc. | asset_managers_brokers | 8,662 | 1,225 | no |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0037 | KNSA | Kiniksa Pharmaceuticals International, p | pharma_biotech | 8,305 | 947 | yes |  |  |  |  | Duet | done (HC small lane, Watch $33.45) |
