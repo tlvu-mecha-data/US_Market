@@ -1452,7 +1452,7 @@ G-1450,BWEN,"BROADWIND, INC.",materials,Steel and primary metals,Nasdaq,53,under
 G-1451,LNSR,"LENSAR, Inc.",medical_devices,Medical devices and supplies,Nasdaq,53,under $300M,60,yes,249222,,fail,cash ~4 months of losses; insiders 20%,False,Duet,"done (HC small lane, Too hard)"
 G-1452,AMBR,Amber International Holding Ltd,banks,Specialty and consumer finance,Nasdaq,52,under $300M,54,yes,2169639,,fail,dilution 20%/yr; insiders 0%; data gaps: no insider change given,True,Duet,claimed (HC large lane)
 G-1453,VIVO,VivoPower PLC,banks,Specialty and consumer finance,Nasdaq,52,under $300M,3,no,582604,,,losing money,True,Duet,claimed (HC large lane)
-G-1454,OPXS,Optex Systems Holdings Inc,industrial_machinery,Measurement and test instruments,Nasdaq,52,under $300M,45,yes,288248,,pass,insiders 20%,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1454,OPXS,Optex Systems Holdings Inc,industrial_machinery,Measurement and test instruments,Nasdaq,52,under $300M,45,yes,288248,,pass,insiders 20%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1455,JELD,"JELD-WEN Holding, Inc.",building_construction,Wood products and furniture,NYSE,52,under $300M,"3,141",no,833281,,,losing money,False,Duet,open
 G-1456,NVX,NOVONIX Ltd,tech_hardware,Electronic components,Nasdaq,52,under $300M,28,no,45832,,,losing money; thin trading ~$46K/day,True,Duet,done: Too hard (loss-making)
 G-1457,MCHX,MARCHEX INC,software,Software,Nasdaq,52,under $300M,48,no,59304,,,losing money,False,Duet,done: Too hard (loss-making)

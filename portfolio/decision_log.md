@@ -2826,3 +2826,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 
 ## 2026-12-23: machinery, materials and energy micro-caps under $300M from the gap queue, caution checks first (Duet, consumer large lane)
 - 2026-12-23 (Duet, consumer large lane, gap queue) DSWL: Watch, buy $3.01 vs $2.83 (below buy; $77M cash and securities, no debt; thin trading, founder control)
+- 2026-12-23 (Duet, consumer large lane, gap queue) OPXS: Watch, buy $5.21 vs $7.36 (ROE ~21%, net cash, ~10%/yr)

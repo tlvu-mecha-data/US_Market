@@ -1,0 +1,102 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: FY2026 net income ~$5.7M, trimmed for lumpy defense orders; capex ~ D&A [Inference].
+ticker: OPXS
+name: Optex Systems Holdings, Inc.
+industry: aerospace_defense
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2022-FY2026 (years end late Sep), balance sheet 27 Sep 2026, Dec 23 snapshot. Filings not read.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Richardson, Texas maker of periscopes, sighting systems and optical assemblies, mostly for the US
+  Army and defense primes (customer concentration) [Inference]. Diluted EPS $0.16 (FY2022), $0.34, $0.55, $0.74, $0.82 (FY2026); net margin 6% to 13%; ROE 9%, 17%, 22%, 24%, 21%. Book per share $1.85 to $4.42 while EPS rose
+  $0.66, so ~26 cents a year per $1 retained (passes). Cash $8.5M, debt $0.25M. Trades ~$170K a day [Fact: Webull Dec 23 volume]. Micro-cap caution checks: no dilution (shares ~7M for years), profitable 5 of 5 years.'
+market:
+  price: 7.36
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 7.0
+balance_sheet:
+  period: Q4 FY2026 (27 Sep 2026)
+  short_term_debt: 0.25
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 8.5
+  short_term_investments: 0
+  operating_cash_needed: 3
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2022
+  revenue: null
+  net_income: 1.1
+  dividends: null
+  buybacks_net: null
+  equity_end: 12.7
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2023
+  revenue: null
+  net_income: 2.4
+  dividends: null
+  buybacks_net: null
+  equity_end: 15.2
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: null
+  net_income: 3.8
+  dividends: null
+  buybacks_net: null
+  equity_end: 18.9
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: null
+  net_income: 5.1
+  dividends: null
+  buybacks_net: null
+  equity_end: 24.2
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2026
+  revenue: null
+  net_income: 5.7
+  dividends: null
+  buybacks_net: null
+  equity_end: 30.8
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 5.3
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
