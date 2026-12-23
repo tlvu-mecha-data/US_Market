@@ -2875,3 +2875,4 @@ by the screening code; move one here when a person has looked at it.
 | CLPR | real_estate | 2026-12-23 | leverage | Clipper Realty: New York apartment owner with negative book value and heavy mortgage debt; losing money. (Webull, Duet) | n/a |
 | MBBC | banks | 2026-12-23 | unpredictable cash flow | Marathon Bancorp: Wisconsin savings bank after a 2025 second-step stock sale; ROE 0-5% FY2021-26 with a loss in FY2024; trading ~$33K a day. Price $14.71 vs book $16.10. (Webull, Duet) | n/a |
 | SKYA | banks | 2026-12-23 | unpredictable cash flow | SkyAI: Losing money; price $0.89, below the $1 listing minimum. (Webull, Duet) | n/a |
+| ANTA | payments | 2026-12-23 | unpredictable cash flow | Antalpha Platform: Bitcoin-backed lender (2025 IPO); last-12-month profit near zero; only ~3.8M of 24M shares trade; trading ~$21K a day. (Webull, Duet) | n/a |
