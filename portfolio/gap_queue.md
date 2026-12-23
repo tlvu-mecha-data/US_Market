@@ -229,7 +229,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0217 | MRVI | MARAVAI LIFESCIENCES HOLDINGS, INC. | pharma_biotech | 2,100 | 213 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0218 | CNXN | PC CONNECTION INC | business_services | 2,081 | 3,153 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0219 | TRAX | First Tracks Biotherapeutics, Inc. | pharma_biotech | 2,068 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0220 | AZTA | Azenta, Inc. | industrial_machinery | 2,063 | 625 | no |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0220 | AZTA | Azenta, Inc. | industrial_machinery | 2,063 | 625 | no |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0221 | ~~FRME~~ | FIRST MERCHANTS CORP | banks | 2,055 | 730 | yes |  |  |  |  | Duet (left out: save stopped by a safety check on Dec 22-23) | skipped |
 | G-0222 | RLX | RLX Technology Inc. | food_household | 2,029 | 844 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0223 | ~~DHC~~ | DIVERSIFIED HEALTHCARE TRUST | real_estate | 2,018 | 1,479 | no |  |  |  |  | Duet (mid/small financials lane) | done |
