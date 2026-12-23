@@ -1542,7 +1542,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1530 | WIMI | WiMi Hologram Cloud Inc. | software | 42 | 109 | yes | 31,312K |  | pass | buybacks -52%/yr; insiders 0%; data gaps: no balance sheet; CNY | Duet | done: Too hard (loss-making operations; profit from investment gains) |
 | G-1531 | GRCE | Grace Therapeutics, Inc. | pharma_biotech | 42 | 0 | no | 249K | yes |  |  | Duet tech large | done: Too hard |
 | G-1532 | ESYN | EnerSyn Global Inc. | healthcare_services | 42 | 0 | no | 4,981K | yes |  |  | Duet tech large | done: Too hard |
-| G-1533 | TPCS | TECHPRECISION CORP | industrial_machinery | 42 | 32 | no | 275K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1533 | TPCS | TECHPRECISION CORP | industrial_machinery | 42 | 32 | no | 275K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1534 | OFS | OFS Capital Corp | asset_managers_brokers | 42 | 31 | no | 161K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1535 | KTN | STRUCTURED PRODUCTS CORP CRED ENHANCE CO | banks | 42 |  | no | 60K | yes |  |  | Duet tech large | excluded: not common stock |
 | G-1536 | CRDF | Cardiff Oncology, Inc. | pharma_biotech | 41 | 1 | no | 404K | yes |  |  | Duet tech large | done: Too hard |
