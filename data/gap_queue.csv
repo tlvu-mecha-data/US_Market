@@ -1476,7 +1476,7 @@ G-1474,NRDY,Nerdy Inc.,business_services,Education,NYSE,49,under $300M,175,no,86
 G-1475,JZXN,"Jiuzi Holdings, Inc.",retail,Auto dealers and parts retail,Nasdaq,49,under $300M,909,no,46646,,,losing money; thin trading ~$47K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1476,OESX,"ORION ENERGY SYSTEMS, INC.",tech_hardware,Appliances and consumer electronics,Nasdaq,49,under $300M,94,no,248239,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1477,ELUT,ELUTIA INC.,pharma_biotech,Pharma and biotech,Nasdaq,48,under $300M,10,yes,186513,,fail,dilution 44%/yr; insiders 4%,False,Duet,"done (HC small lane, Too hard)"
-G-1478,VTSI,"VirTra, Inc",industrial_machinery,Other manufacturing,Nasdaq,48,under $300M,20,no,330902,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1478,VTSI,"VirTra, Inc",industrial_machinery,Other manufacturing,Nasdaq,48,under $300M,20,no,330902,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1479,VOC,VOC Energy Trust,energy,Oil and gas producers,NYSE,48,under $300M,10,yes,145753,,pass,insiders 1%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1480,DWSN,DAWSON GEOPHYSICAL CO,energy,Oilfield services,Nasdaq,48,under $300M,93,no,129517,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1481,LXEH,Lixiang Education Holding Co. Ltd.,business_services,Education,Nasdaq,48,under $300M,63,no,33880,,,losing money; thin trading ~$34K/day,True,Duet,claimed (HC small lane)
