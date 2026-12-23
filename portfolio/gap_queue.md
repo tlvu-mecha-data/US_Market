@@ -853,7 +853,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0837 | PROF | Profound Medical Corp. | medical_devices | 244 | 24 | no | 1,100K |  |  | losing money | Duet | open |
 | G-0838 | TMQ | Trilogy Metals Inc. | materials | 244 |  | no | 2,243K | yes |  |  | Duet | open |
 | G-0839 | BAK | BRASKEM SA | materials | 243 | 9,361 | no | 554K |  |  | losing money | Duet | open |
-| G-0840 | QUIK | QUICKLOGIC Corp | semiconductors | 243 | 19 | no | 2,769K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-0840 | QUIK | QUICKLOGIC Corp | semiconductors | 243 | 19 | no | 2,769K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0841 | ATLO | AMES NATIONAL CORP | banks | 243 | 76 | yes | 708K |  | pass | insiders 3% | Duet | claimed |
 | G-0842 | SVCO | Silvaco Group, Inc. | software | 242 | 70 | no | 1,646K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0843 | OSUR | ORASURE TECHNOLOGIES INC | medical_devices | 242 | 116 | no | 1,433K |  |  | losing money | Duet | open |
