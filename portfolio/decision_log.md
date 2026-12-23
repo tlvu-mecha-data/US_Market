@@ -3440,3 +3440,6 @@ Crypto exchange (2025 IPO) losing money; price $1.25, down from $12.04. Source: 
 
 ## 2026-12-23 — CYPH (Cypherpunk Technologies): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company; profit is crypto price gains; share count up about 84% a year. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — SAR (Saratoga Investment): Too hard (Duet, gap queue financial micro-caps)
+Business-development lender with a loss in the last 12 months; price $9.52 vs book $22.15; 32% yield points to a cut. Source: Webull snapshot and statements, Dec 23.

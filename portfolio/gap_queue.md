@@ -1057,7 +1057,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1045 | OBMT | Opportunity Bancorp, Inc. | banks | 148 | 97 | yes | 558K |  | pass | insiders 6% | Duet | done |
 | G-1046 | CIA | CITIZENS, INC. | insurance | 148 | 257 | yes | 436K |  | pass | insiders 4% | Duet | done |
 | G-1047 | CSBR | CHAMPIONS ONCOLOGY, INC. | pharma_biotech | 147 | 62 | no | 51K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1048 | SAR | SARATOGA INVESTMENT CORP. | asset_managers_brokers | 147 | 122 | no | 2,128K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1048 | SAR | SARATOGA INVESTMENT CORP. | asset_managers_brokers | 147 | 122 | no | 2,128K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1049 | ONEW | OneWater Marine Inc. | retail | 147 | 1,807 | no | 1,551K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1050 | FGBI | First Guaranty Bancshares, Inc. | banks | 147 | 113 | yes | 378K |  | pass | insiders 64% | Duet | done |
 | G-1051 | GRRR | Gorilla Technology Group Inc. | software | 146 | 182 | no | 8,469K |  |  | losing money | Duet | done: Too hard (loss-making) |
