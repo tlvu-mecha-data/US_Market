@@ -2239,7 +2239,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2227 | PDC | Perpetuals.com Ltd | it_services | 4 | 2 | no | 6,394K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-2228 | NIKI | Niki BioSolutions, Inc. | industrial_machinery | 4 | 1 | no | 28K |  |  | losing money; thin trading ~$28K/day | Duet | open |
 | G-2229 | IBG | Innovation Beverage Group Ltd | beverages | 4 | 2 | no | 58K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-2230 | BKYI | BIO KEY INTERNATIONAL INC | software | 4 | 7 | no | 265K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-2230 | BKYI | BIO KEY INTERNATIONAL INC | software | 4 | 7 | no | 265K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-2231 | ICCM | IceCure Medical Ltd. | medical_devices | 4 | 4 | no | 4,175K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2232 | SILO | Silo Pharma, Inc. | pharma_biotech | 4 | 0 | no | 135K | yes |  |  | Duet tech large | done: Too hard |
 | G-2233 | AZI | Autozi Internet Technology (Global) Ltd. | business_services | 4 | 593 | no | 784K |  |  | losing money | Duet | open |
@@ -2324,7 +2324,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2312 | RAYA | Erayak Power Solution Group Inc. | electrical_equipment | 2 | 53 | no | 6,117K |  |  | losing money | Duet | open |
 | G-2313 | GFAI | Guardforce AI Co., Ltd. | business_services | 2 | 36 | no | 45K |  |  | losing money; thin trading ~$45K/day | Duet | open |
 | G-2314 | SCNX | Scienture Holdings, Inc. | pharma_biotech | 2 | 2 | no | 871K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-2315 | SONM | DNA X, Inc. | tech_hardware | 2 | 13 | no | 22K |  |  | losing money; thin trading ~$22K/day | Duet | claimed (mid/small tech lane) |
+| G-2315 | SONM | DNA X, Inc. | tech_hardware | 2 | 13 | no | 22K |  |  | losing money; thin trading ~$22K/day | Duet | done: Too hard (loss-making) |
 | G-2316 | REVB | REVELATION BIOSCIENCES, INC. | pharma_biotech | 2 |  | no | 33K | yes |  | thin trading ~$33K/day | Duet tech large | done: Too hard |
 | G-2317 | AKAN | AKANDA CORP. | telecom_cable | 2 | 2 | no | 27,531K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-2318 | POAS | PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd | industrial_machinery | 2 | 0 | no | 4,947K | yes |  |  | Duet tech large | done: Too hard |
