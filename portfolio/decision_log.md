@@ -3473,3 +3473,14 @@ Losing money on about $3M of revenue; price $2.24, down from $18.80; 5x book. So
 
 ## 2026-12-23 — AIBZ (Bitzero Holdings): Too hard (Duet, gap queue financial micro-caps)
 Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, Dec 23.
+- 2026-12-23 (Duet, consumer large lane, gap queue) CSTE: Too hard (unpredictable cash flow; micro-cap caution check)
+
+## 2026-12-23 — IMPP — Too hard (Duet, gap queue micro-cap)
+- IMPP: Too hard. Controlling shareholder, heavy dilution and a reverse split, despite a low price.
+- Revisit: after a year with no new common shares and a dividend or buyback for common holders.
+## 2026-12-23 — OBT — Watch at $21.87 (Duet gap queue)
+- P/B on 13% sustainable ROE; about 9.9% a year at $33.44.
+## 2026-12-23 — PBAM — Watch at $48.43 (Duet gap queue)
+- P/B on 14% sustainable ROE; about 10.4% a year at $76.81.
+## 2026-12-23 — HBCP — Watch at $39.64 (Duet gap queue)
+- P/B on 11% sustainable ROE; about 11.7% a year at $55.91.

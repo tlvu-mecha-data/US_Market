@@ -611,14 +611,14 @@ G-0609,NRIM,NORTHRIM BANCORP INC,banks,Banks,Nasdaq,459,$300M-$1B,215,yes,407448
 G-0610,MAGN,Magnera Corp,materials,Paper and packaging,NYSE,457,$300M-$1B,"3,296",no,4920359,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0611,BSRR,SIERRA BANCORP,banks,Banks,Nasdaq,454,$300M-$1B,157,yes,2532450,,,,False,Duet (mid/small financials lane),claimed
 G-0612,RZLT,"Rezolute, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,448,$300M-$1B,,no,8251802,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0613,OBT,"Orange County Bancorp, Inc. /DE/",banks,Banks,Nasdaq,448,$300M-$1B,128,yes,1798941,,,,False,Duet,claimed (HC small lane)
+G-0613,OBT,"Orange County Bancorp, Inc. /DE/",banks,Banks,Nasdaq,448,$300M-$1B,128,yes,1798941,,,,False,Duet,"done (HC small lane, Watch $21.87)"
 G-0614,ALMS,ALUMIS INC.,pharma_biotech,Pharma and biotech,Nasdaq,445,$300M-$1B,7,no,8715390,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0615,PBAM,"Private Bancorp of America, Inc.",banks,Banks,Nasdaq,444,$300M-$1B,105,yes,7807503,,,,False,Duet,claimed (HC small lane)
+G-0615,PBAM,"Private Bancorp of America, Inc.",banks,Banks,Nasdaq,444,$300M-$1B,105,yes,7807503,,,,False,Duet,"done (HC small lane, Watch $48.43)"
 G-0616,CTMX,"CytomX Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,444,$300M-$1B,14,no,6739103,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0617,PEPG,PepGen Inc.,pharma_biotech,Pharma and biotech,Nasdaq,439,$300M-$1B,,no,9710348,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0618,ASPI,ASP Isotopes Inc.,materials,Specialty chemicals and coatings,Nasdaq,439,$300M-$1B,31,no,15773582,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0619,RGNX,REGENXBIO Inc.,pharma_biotech,Pharma and biotech,Nasdaq,438,$300M-$1B,154,no,8246896,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0620,HBCP,"HOME BANCORP, INC.",banks,Banks,Nasdaq,437,$300M-$1B,154,yes,4392644,,,,False,Duet,claimed (HC small lane)
+G-0620,HBCP,"HOME BANCORP, INC.",banks,Banks,Nasdaq,437,$300M-$1B,154,yes,4392644,,,,False,Duet,"done (HC small lane, Watch $39.64)"
 G-0621,MASS,908 Devices Inc.,industrial_machinery,Measurement and test instruments,Nasdaq,437,$300M-$1B,66,no,3463415,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0622,MFI,mF International Ltd,it_services,IT services,Nasdaq,436,$300M-$1B,4,no,13912,,,thin trading ~$14K/day,True,Duet tech large,done: Too hard
 G-0623,ASPE,"Aspen Neuroscience, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,435,$300M-$1B,,no,4617613,yes,,,False,Duet,"done (HC small lane, Too hard)"
@@ -955,7 +955,7 @@ G-0953,ACOG,Alpha Cognition Inc.,pharma_biotech,Pharma and biotech,Nasdaq,185,un
 G-0954,BZUN,Baozun Inc.,retail,E-commerce,Nasdaq,185,under $300M,"1,588",no,985330,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-0955,AREC,American Resources Corp,energy,Coal,Nasdaq,185,under $300M,0,yes,4206348,yes,fail,insiders 2%,False,Duet tech large,done: Too hard
 G-0956,CPSS,"CONSUMER PORTFOLIO SERVICES, INC.",banks,Specialty and consumer finance,Nasdaq,185,under $300M,474,yes,395219,,pass,buybacks -3%/yr; insiders 56%,False,Duet,done
-G-0957,IMPP,Imperial Petroleum Inc./Marshall Islands,transportation,Water transport,Nasdaq,184,under $300M,270,yes,999358,,fail,dilution 62%/yr; insiders 9%,True,Duet,claimed (mid/small tech lane)
+G-0957,IMPP,Imperial Petroleum Inc./Marshall Islands,transportation,Water transport,Nasdaq,184,under $300M,270,yes,999358,,fail,dilution 62%/yr; insiders 9%,True,Duet,"done: Too hard (controlling shareholder, heavy dilution and a reverse split, despite a low price)"
 G-0958,PALI,"PALISADE BIO, INC.",pharma_biotech,Pharma and biotech,Nasdaq,183,under $300M,1,no,2531275,yes,,,False,Duet tech large,done: Too hard
 G-0959,DIBS,"1stdibs.com, Inc.",retail,E-commerce,Nasdaq,183,under $300M,92,no,783091,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-0960,CGEN,COMPUGEN LTD,pharma_biotech,Pharma and biotech,Nasdaq,183,under $300M,76,yes,595580,,pass,insiders 0%,True,Duet,claimed (HC large lane)
@@ -2501,7 +2501,7 @@ G-2499,LRE,"LEAD REAL ESTATE CO., LTD",homebuilders,Homebuilders,Nasdaq,,no quot
 G-2500,RPID,"RAPID MICRO BIOSYSTEMS, INC.",industrial_machinery,Measurement and test instruments,Nasdaq,,no quote,34,,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2501,LAWR,"Robot Consulting Co., Ltd.",internet_platforms,Internet platforms and data processing,Nasdaq,,no quote,,,,yes,,,True,Duet tech large,done: Too hard
 G-2502,TGHL,GrowHub Ltd,it_services,IT services and systems,Nasdaq,,no quote,0,,,yes,,,True,Duet tech large,done: Too hard
-G-2503,CSTE,Caesarstone Ltd.,materials,"Glass, cement and stone",Nasdaq,,no quote,397,,,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2503,CSTE,Caesarstone Ltd.,materials,"Glass, cement and stone",Nasdaq,,no quote,397,,,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2504,INV,"Innventure, Inc.",business_services,"Fund, SPAC, shell or no SEC industry code",Nasdaq,,no quote,2,,,,,,False,Duet,claimed (HC small lane)
 G-2505,AYTU,"AYTU BIOPHARMA, INC",pharma_biotech,Pharma and biotech,Nasdaq,,no quote,66,,,,,,False,Duet,skipped (HC small lane: not on Webull)
 G-2506,BOLD,"Boundless Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,,no quote,,,,yes,,,False,Duet tech large,done: Too hard

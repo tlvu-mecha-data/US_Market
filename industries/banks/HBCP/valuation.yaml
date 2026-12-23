@@ -1,0 +1,28 @@
+ticker: "HBCP"
+name: "Home Bancorp, Inc."
+industry: "banks"
+type: financial
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2021-2025 income and balance sheets, snapshot (Webull close 2026-12-22, book value per share 57.55). TODO: need 10-K for loan mix and credit quality. Risk screen of filings not done (SEC site blocked)."
+notes: "Community bank in Louisiana and Mississippi (Home Bank). ROE on start-of-year equity 12% (2023), 10% (2024), 12% (2025); we use 11% [Inference]."
+market:
+  price: 55.91
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 7.85
+history: []
+financial:
+  bvps: 57.55
+  sustainable_roe: 0.11
+  retention: 0.8
+  eps_normalized: 5.6
+  growth_1_5: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
