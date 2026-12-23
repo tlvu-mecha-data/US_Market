@@ -1,0 +1,80 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. EQUITY VIEW (lender): OE = TTM net income ~$185M trimmed for credit-loss risk [Inference].
+ticker: SEZL
+name: Sezzle Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements FY2022-FY2025, balance sheet 30 Sep 2026, Dec 23 snapshot. Filings not read.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Buy-now-pay-later lender (pay in four) in the US and Canada. Revenue $126M (2022) -> $450M (2025);
+  net income -$38M -> $133M; TTM EPS $5.18. Receivables $339M funded partly by a $102M credit line, so valued on equity (levered owner earnings). Equity $278M; ROE very high now (~60%), which credit losses or rules could cut.
+  Price $55.00-$195.71 in the last year.
+market:
+  price: 148.84
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 35.7
+balance_sheet:
+  period: 'Q3 2026 - equity view: debt and cash set to 0'
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2023
+  revenue: 159
+  net_income: 7
+  dividends: 0
+  buybacks_net: 0
+  equity_end: null
+  d_and_a: 1
+  capex: 0
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: 271
+  net_income: 79
+  dividends: 0
+  buybacks_net: 0
+  equity_end: null
+  d_and_a: 1
+  capex: 0
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 450
+  net_income: 133
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 278
+  d_and_a: 1
+  capex: 0
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 170
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.18
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
