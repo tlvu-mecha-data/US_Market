@@ -958,6 +958,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ADEA](../industries/telecom_cable/ADEA/research.md) | telecom_cable | neutral | $17.79 | 2026-12-23 | $13.99 | **$8.07** | 120.4% above | 3.1% | — | 49.1% | EV/OE 15.4x | 2026-12-22 |
 |  | [CXT](../industries/industrial_machinery/CXT/research.md) | industrial_machinery | neutral | $53.70 | 2026-12-23 | $54.47 | **$24.35** | 120.5% above | 7.0% | 17.5% | -4.7% | EV/OE 15.4x | 2026-12-22 |
 |  | [TREX](../industries/building_construction/TREX/research.md) | building_construction | neutral | $51.07 | 2026-12-23 | $33.08 | **$23.16** | 120.5% above | 2.2% | 30.7% | 3.8% | EV/OE 26.6x | 2026-12-22 |
+|  | [AKO-A](../industries/beverages/AKO-A/research.md) | beverages | neutral | $23.49 | 2026-12-23 | $22.67 | **$10.65** | 120.6% above | 4.8% | 20.9% | — | EV/OE 15.5x | 2026-12-23 |
 |  | [PM](../industries/food_household/PM/research.md) | food_household | headwind | $183.87 | 2026-12-23 | $128.67 | **$83.36** | 120.6% above | 4.1% | — | — | EV/OE 24.2x | 2026-12-18 |
 |  | [PAY](../industries/business_services/PAY/research.md) | business_services | tailwind | $36.06 | 2026-12-23 | $27.21 | **$16.32** | 121.0% above | 0.3% | — | 68.2% | EV/OE 53.9x | 2026-12-23 |
 |  | [NKSH](../industries/banks/NKSH/research.md) | banks | neutral | $32.71 | 2026-12-23 | $26.48 | **$14.79** | 121.2% above | 0.3% | 10.5% | 0.1% | P/B 1.18x | 2026-12-23 |

@@ -1,0 +1,61 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. CLP converted at 1,013.6 CLP per USD (Yahoo Finance, 2026-12-23) for every year, so history shows
+# CLP trends, not USD ones. Price: USD per Series A ADS (1 ADS = 6 shares).
+
+ticker: "AKO-A"
+name: "Embotelladora Andina S.A. (Coca-Cola Andina)"
+industry: "beverages"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium               # strong franchise and balance sheet, but ~24% of sales in Argentina, four currencies, KO contracts to renew
+tailwind: neutral
+updated: "2026-12-23"
+source: "SEC XBRL (20-F FY2015-FY2025, IFRS, CLP); 6-K 2026-10-27 (3Q26 earnings release); 6-K 2026-11-04 (30 Sep 2026 interim statements)"
+notes: "Coca-Cola bottler in Chile, Brazil, Argentina and Paraguay. ROE on start-of-year equity 28% in 2025. Class B (AKO-B) gets 10% more dividend but costs ~18% more, so Class A is the cheaper claim; both trade thinly."
+
+market:
+  price: 23.49
+  price_date: "2026-12-23"
+  price_source: "Yahoo Finance daily close (not on Webull)"
+  diluted_shares_m: 165.65 # Class A ADS equivalents: 78.88m A + 78.88m B x 1.10 (B dividends are 10% higher)
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026), CLP / 1,013.6"
+  short_term_debt: 48          # bank 10.7 + bonds 8.7 + other 29.1 = CLP 48.5bn
+  long_term_debt: 1295         # bank 108.3 + bonds 1,129.0 + other 75.6 = CLP 1,312.9bn
+  lease_liabilities: 0         # already inside other financial liabilities
+  cash: 304                    # CLP 307.7bn
+  short_term_investments: 126  # CLP 435.8bn total cash and securities less cash
+  operating_cash_needed: 70    # ~2% of sales [Inference]
+  minority_interest: 41        # book value CLP 41.3bn
+  non_operating_assets: 171    # equity-method investments CLP 96.6bn (95) + net debt hedges (~76; $79m at the Sep 2026 rate)
+
+history:
+  - {year: 2019, revenue: 1755, net_income: 171.4, dividends: 85.1, buybacks_net: 0, equity_end: 935.9, d_and_a: 109.6, capex: 109.2, sbc: 0, interest_expense: 45.6, other_adjustments: 0}
+  - {year: 2020, revenue: 1675, net_income: 120.4, dividends: 98.6, buybacks_net: 0, equity_end: 800.3, d_and_a: 109.4, capex: 84.7, sbc: 0, interest_expense: 54.0, other_adjustments: 0}
+  - {year: 2021, revenue: 2187, net_income: 152.6, dividends: 104.9, buybacks_net: 0, equity_end: 1061.7, d_and_a: 103.4, capex: 137.0, sbc: 0, interest_expense: 52.3, other_adjustments: 0}
+  - {year: 2022, revenue: 2621, net_income: 123.8, dividends: 270.6, buybacks_net: 0, equity_end: 843.8, d_and_a: 117.8, capex: 184.2, sbc: 0, interest_expense: 58.7, other_adjustments: 0}
+  - {year: 2023, revenue: 2583, net_income: 169.1, dividends: 163.7, buybacks_net: 0, equity_end: 874.4, d_and_a: 111.3, capex: 190.1, sbc: 0, interest_expense: 64.4, other_adjustments: 0}
+  - {year: 2024, revenue: 3181, net_income: 229.5, dividends: 156.3, buybacks_net: 0, equity_end: 963.3, d_and_a: 149.1, capex: 287.6, sbc: 0, interest_expense: 69.5, other_adjustments: 0}
+  - {year: 2025, revenue: 3300, net_income: 265.1, dividends: 193.3, buybacks_net: 0, equity_end: 1141.9, d_and_a: 157.1, capex: 274.1, sbc: 0, interest_expense: 67.3, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 307   # UNLEVERED [Inference]: 12-month operating income CLP 501.8bn - ~25bn a year of other expenses
+                                   # = 476.8bn x (1 - 31% tax) = 329bn, less 18bn because upkeep spending runs ~10% above D&A
+                                   # (~184bn) = CLP 311bn
+  normalize_years: 1
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.31
+  growth_1_5: 0.04                 # volume ~2% + price, less currency losses against the dollar [Inference]
+  growth_6_10: 0.035
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic: 0.20          # [Inference]
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 12                   # below the ~15x of today; between CCU (11) and KOF (13)
+  target_return: 0.20
+  margin_of_safety: 0.35           # above the 30% default for Argentina and currency risk
+  buy_price_override:

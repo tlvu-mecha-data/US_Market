@@ -124,7 +124,7 @@ G-0122,PTRN,Pattern Group Inc.,retail,E-commerce,Nasdaq,"3,744",over $1B,"3,257"
 G-0123,MSGR,MSG Rangers Corp.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"3,737",over $1B,337,no,,,,,False,Duet,done 2026-12-23: Too hard
 G-0124,HTFL,"Heartflow, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"3,737",over $1B,239,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0125,ELVN,"Enliven Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,671",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0126,AKO-A,ANDINA BOTTLING CO INC,beverages,Beverages,NYSE,"3,643",over $1B,516,yes,,,,,True,Duet,skipped (HC small lane: no Webull statements)
+G-0126,AKO-A,ANDINA BOTTLING CO INC,beverages,Beverages,NYSE,"3,643",over $1B,516,yes,,,,,True,US_Market,done: Watch, buy $10.65
 G-0127,DLO,dLocal Ltd,business_services,"Business services (payments, security, other)",Nasdaq,"3,641",over $1B,"1,467",yes,,,,,True,Duet,"done: Watch, buy $8.25"
 G-0128,SGRY,"Surgery Partners, Inc.",healthcare_services,Hospitals and care facilities,Nasdaq,"3,608",over $1B,"3,361",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0129,ELC,"ENTERGY LOUISIANA, LLC",utilities,Electric and gas utilities,NYSE,"3,605",over $1B,,no,,yes,,,False,Duet tech large,excluded: not common stock
@@ -155,7 +155,7 @@ G-0153,ZLAB,Zai Lab Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,973",over $1
 G-0154,NIC,NICOLET BANKSHARES INC,banks,Banks,NYSE,"2,971",over $1B,589,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $86.98"
 G-0155,SPNT,SiriusPoint Ltd,insurance,Property and casualty insurance,NYSE,"2,954",over $1B,"3,162",yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $14.43"
 G-0156,CELC,Celcuity Inc.,healthcare_services,Medical labs,Nasdaq,"2,919",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0157,TLX,Telix Pharmaceuticals Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,914",over $1B,891,yes,,,,,True,Duet,skipped (HC small lane: no Webull statements)
+G-0157,TLX,Telix Pharmaceuticals Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,914",over $1B,891,yes,,,,,True,US_Market,done: Too hard
 G-0158,KYIV,Kyivstar Group Ltd.,telecom_cable,Telecom carriers,Nasdaq,"2,854",over $1B,"1,332",yes,,,,,True,Duet tech large,done: Watch
 G-0159,AB,ALLIANCEBERNSTEIN HOLDING L.P.,asset_managers_brokers,Asset managers,NYSE,"2,841",over $1B,342,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $28.31"
 G-0160,LCLN,"Lincoln International, Inc.",asset_managers_brokers,Asset managers,NYSE,"2,824",over $1B,"1,933",yes,,,,,False,Duet (mid/small financials lane),done: Too hard
