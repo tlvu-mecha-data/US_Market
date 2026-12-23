@@ -2344,7 +2344,7 @@ G-2342,SBFM,Sunshine Biopharma Inc.,pharma_biotech,Pharma and biotech,Nasdaq,2,u
 G-2343,AIDX,"20/20 Biolabs, Inc.",life_science_tools,Research and testing services,Nasdaq,2,under $300M,2,no,166534,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2344,SDOT,Sadot Group Inc.,restaurants_leisure,Restaurants,Nasdaq,2,under $300M,5,no,2174676,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-2345,GNPX,"Genprex, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,2,under $300M,0,no,78502,yes,,,False,Duet tech large,done: Too hard
-G-2346,KITT,"Nauticus Robotics, Inc.",industrial_machinery,Industrial machinery,Nasdaq,2,under $300M,4,no,162081,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2346,KITT,"Nauticus Robotics, Inc.",industrial_machinery,Industrial machinery,Nasdaq,2,under $300M,4,no,162081,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2347,NCNA,NuCana plc,pharma_biotech,Pharma and biotech,Nasdaq,2,under $300M,,no,55538,yes,,,True,Duet tech large,done: Too hard
 G-2348,SVRE,SaverOne 2014 Ltd.,it_services,IT services,Nasdaq,2,under $300M,3,no,3515693,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-2349,CYAB,"CYABRA, INC.",software,Software,Nasdaq,2,under $300M,9,no,462932,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse)"

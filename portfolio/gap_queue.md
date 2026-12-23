@@ -2355,7 +2355,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2343 | AIDX | 20/20 Biolabs, Inc. | life_science_tools | 2 | 2 | no | 167K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2344 | SDOT | Sadot Group Inc. | restaurants_leisure | 2 | 5 | no | 2,175K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2345 | GNPX | Genprex, Inc. | pharma_biotech | 2 | 0 | no | 79K | yes |  |  | Duet tech large | done: Too hard |
-| G-2346 | KITT | Nauticus Robotics, Inc. | industrial_machinery | 2 | 4 | no | 162K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2346 | KITT | Nauticus Robotics, Inc. | industrial_machinery | 2 | 4 | no | 162K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-2347 | NCNA | NuCana plc | pharma_biotech | 2 |  | no | 56K | yes |  |  | Duet tech large | done: Too hard |
 | G-2348 | SVRE | SaverOne 2014 Ltd. | it_services | 2 | 3 | no | 3,516K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-2349 | CYAB | CYABRA, INC. | software | 2 | 9 | no | 463K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
