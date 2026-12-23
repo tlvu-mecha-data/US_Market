@@ -1967,3 +1967,6 @@ Online insurance broker (China); losses in 2021, 2022 and 2024, small profits in
 
 ## 2026-12-23 — LITS (Lite Strategy): Too hard (Duet, gap queue financial micro-caps)
 Losing money; price $0.75, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BVC (BitVentures): Too hard (Duet, gap queue financial micro-caps)
+About $1M of revenue; balance sheet data stale (2021); only ~0.7M of 8.5M shares trade; price down from $18.20 to $2.65 in a year. Source: Webull snapshot and statements, Dec 23.
