@@ -2127,7 +2127,7 @@ G-2125,XHG,XChange TEC.INC,insurance,Insurance brokers,Nasdaq,6,under $300M,56,n
 G-2126,GURE,"GULF RESOURCES, INC.",materials,Chemicals,Nasdaq,6,under $300M,35,no,38084,,,losing money; thin trading ~$38K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2127,BMRA,BIOMERICA INC,pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,4,no,11759,,,losing money; thin trading ~$12K/day,False,Duet,"done (HC small lane, Too hard)"
 G-2128,TCRX,"TScan Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,5,no,83695,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-2129,WFF,WF Holding Ltd,industrial_machinery,Other manufacturing,Nasdaq,6,under $300M,188,no,6383905,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2129,WFF,WF Holding Ltd,industrial_machinery,Other manufacturing,Nasdaq,6,under $300M,188,no,6383905,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2130,SNOA,"Sonoma Pharmaceuticals, Inc.",medical_devices,Medical devices and supplies,Nasdaq,6,under $300M,24,no,467654,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2131,MEDS,"DataMeds AI, Inc.",healthcare_services,Medical and drug distribution,Nasdaq,6,under $300M,15,no,10106869,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2132,PCSA,"Processa Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,6,under $300M,,no,144551,yes,,,False,Duet tech large,done: Too hard
