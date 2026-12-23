@@ -1400,7 +1400,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1388 | MMLP | MARTIN MIDSTREAM PARTNERS L.P. | utilities | 61 | 807 | no | 156K |  |  | losing money | Duet | open |
 | G-1389 | CTW | CTW | it_services | 61 | 83 | no | 13K |  |  | losing money; thin trading ~$13K/day | Duet | done: Too hard (loss-making) |
 | G-1390 | AUC | ATIF Holdings Ltd | business_services | 61 | 4 | no | 1,449K |  |  | losing money | Duet | open |
-| G-1391 | SRG | Seritage Growth Properties | real_estate | 61 | 10 | no | 245K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1391 | SRG | Seritage Growth Properties | real_estate | 61 | 10 | no | 245K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1392 | NCEW | New Century Logistics (BVI) Ltd | transportation | 61 | 49 | no | 59K |  |  | losing money | Duet | open |
 | G-1393 | ICG | Intchains Group Ltd | semiconductors | 61 | 8 | no | 40K |  |  | losing money; thin trading ~$40K/day | Duet | done: Too hard (loss-making) |
 | G-1394 | SLQT | SelectQuote, Inc. | insurance | 60 | 1,576 | no | 484K |  |  | losing money | Duet | claimed (HC large lane) |

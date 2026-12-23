@@ -2395,3 +2395,6 @@ Chinese online lender; was profitable but lost money in the last 12 months; pric
 
 ## 2026-12-23 — BCIC (BCP Investment): Too hard (Duet, gap queue financial micro-caps)
 Business-development lender with loan losses (last 12 months about -$3.29 a share); price $5.06 vs book $13.13; 21% dividend yield points to a cut. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — SRG (Seritage Growth Properties): Too hard (Duet, gap queue financial micro-caps)
+Former Sears property company selling its assets; losing money; price $1.07 vs book $5.24. Value depends on asset sales. Source: Webull snapshot and statements, Dec 23.
