@@ -2129,3 +2129,6 @@ Small investment bank and SPAC sponsor; profit swings with deal and trading gain
 
 ## 2026-12-23 — CNF (CNFinance Holdings): Too hard (Duet, gap queue financial micro-caps)
 Chinese home-equity lender losing money; price $1.52 vs book $68 a share (ADS data may not match); trading ~$21K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — GROW (U.S. Global Investors): Too hard (Duet, gap queue financial micro-caps)
+Fund manager whose fee revenue fell from $39M (FY2021) to $10M (FY2026); core business loses money and profit comes from its investments. Price $2.23 vs book $3.65, mostly cash and investments. Reference only. Source: Webull snapshot and statements, Dec 23.
