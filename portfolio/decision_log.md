@@ -2180,3 +2180,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — ADV — Too hard (Duet, gap queue micro-cap)
 - ADV: Too hard. Heavy debt, losses from write-downs.
 - Revisit: after two years of profit with debt falling.
+
+## 2026-12-23 — EHGO — Too hard (Duet tech large, gap queue micro-cap)
+- EHGO: Too hard (dilution). revenue about $28M on the gap list; gap list screen: losing money; losses (EPS TTM -26.97); price $1.44 vs a 52-week high of $33.75, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $3.8M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
