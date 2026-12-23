@@ -3221,3 +3221,4 @@ by the screening code; move one here when a person has looked at it.
 | KWY | insurance | 2026-12-23 | unpredictable cash flow | Kingsway Financial: Holding company buying small service businesses; losing money; book value about $0.91 a share vs price $7.56. (Webull, Duet) | n/a |
 | OSG | insurance | 2026-12-23 | unpredictable cash flow | Octave Specialty Group: Specialty insurer losing money (last 12 months about -$1.56 a share); price $4.75 vs book $15.19. (Webull, Duet) | n/a |
 | EFSI | banks | 2026-12-23 | pending deal | Eagle Financial Services: Berryville, Virginia bank (Bank of Clarke) with a proposed merger with John Marshall Bancorp; value depends on the deal terms. Price $40.00 vs book $36.08. (Webull, Duet) | n/a |
+| DGXX | banks | 2026-12-23 | unpredictable cash flow | Digi Power X: Crypto-mining and power company losing money. (Webull, Duet) | n/a |

@@ -3395,3 +3395,6 @@ Specialty insurer losing money (last 12 months about -$1.56 a share); price $4.7
 
 ## 2026-12-23 — EFSI (Eagle Financial Services): Too hard (Duet, gap queue financial micro-caps)
 Berryville, Virginia bank (Bank of Clarke) with a proposed merger with John Marshall Bancorp; value depends on the deal terms. Price $40.00 vs book $36.08. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — DGXX (Digi Power X): Too hard (Duet, gap queue financial micro-caps)
+Crypto-mining and power company losing money. Source: Webull snapshot and statements, Dec 23.
