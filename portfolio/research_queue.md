@@ -2597,8 +2597,8 @@ Murphy said "Continue all studies" (2026-12-23, 00:23 UTC). Largest names left i
 
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
-| 87-1 | NHI | real_estate | neutral | Duet | in progress | No write-up yet: National Health Investors (senior housing and nursing REIT), $3.2B | 2026-12-23 |
-| 87-2 | HTGC | asset_managers_brokers | neutral | Duet | open | No write-up yet: Hercules Capital (venture-lending BDC), $3.0B | 2026-12-23 |
+| 87-1 | ~~NHI~~ | real_estate | neutral | Duet | done | Deep dive done Duet 2026-12-23: Watch, buy $32.26 vs $64.15 (~7%/yr). Risk: SHOP operating risk, redeploying $560M | 2026-12-23 |
+| 87-2 | HTGC | asset_managers_brokers | neutral | Duet | in progress | No write-up yet: Hercules Capital (venture-lending BDC), $3.0B | 2026-12-23 |
 | 87-3 | GBDC | asset_managers_brokers | neutral | Duet | open | No write-up yet: Golub Capital BDC, $3.0B | 2026-12-23 |
 | 87-4 | FSK | asset_managers_brokers | neutral | Duet | open | No write-up yet: FS KKR Capital (BDC), $3.0B | 2026-12-23 |
 | 87-5 | LTC | real_estate | neutral | Duet | open | No write-up yet: LTC Properties (senior housing REIT), $2.5B | 2026-12-23 |

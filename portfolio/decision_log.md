@@ -11906,3 +11906,10 @@ New Docs: ETD, LZB, ZUMZ, NATR, HVT, JILL (links in each research.md). Existing 
 ## 2026-12-23 — BSRT (BSR REIT) — quarterly-report check, Watch to Too hard (Duet)
 
 - Q3 2026 release: loans $730.9M, 39.1M units, 2026 FFO guidance ~$0.75 a unit. Owner earnings corrected from $90M to ~$58M (interest had been added back twice). Value ~$0.49 a unit vs $8.75 price; debt about equal to the business. Too hard; old buy price $5.93 withdrawn.
+
+## 2026-12-22 — NHI (National Health Investors, Inc.) — Watch at $32.26 (Duet)
+
+- Decision: Watch. Buy price $32.26. Price $64.15; ~~7%/yr expected.
+- Why: Low-debt healthcare REIT redeploying sale cash
+- Method: EV / owner earnings, REIT version
+- Review on: next annual results (early 2027).
