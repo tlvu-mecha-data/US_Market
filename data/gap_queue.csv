@@ -2214,7 +2214,7 @@ G-2212,OPAD,Offerpad Solutions Inc.,real_estate,Real estate services and develop
 G-2213,ALLR,"Allarity Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,0,no,207855,yes,,,False,Duet tech large,done: Too hard
 G-2214,VIVS,"VivoSim Labs, INC.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,0,no,1672911,yes,,,False,Duet tech large,done: Too hard
 G-2215,HKPD,"Cellyan Biotechnology Co., Ltd",healthcare_services,Medical and drug distribution,Nasdaq,4,under $300M,41,no,78844,,,losing money,True,Duet,"done (HC small lane, Too hard)"
-G-2216,HUHU,HUHUTECH International Group Inc.,materials,Steel and primary metals,Nasdaq,4,under $300M,24,no,962384,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2216,HUHU,HUHUTECH International Group Inc.,materials,Steel and primary metals,Nasdaq,4,under $300M,24,no,962384,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2217,CENN,Cenntro Inc.,autos,Auto makers,Nasdaq,4,under $300M,58,no,234677,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-2218,UFG,Uni-Fuels Holdings Ltd,business_services,Industrial and other distribution,Nasdaq,4,under $300M,31,yes,5059550,,pass,insiders 50%; data gaps: no balance sheet (empty after retry),True,Duet,"done (HC small lane, Too hard)"
 G-2219,JUNS,"JUPITER NEUROSCIENCES, INC.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,0,no,20937364,yes,,,False,Duet tech large,done: Too hard
