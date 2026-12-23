@@ -1762,7 +1762,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1750 | GRSD | GRANDSTAND Ltd | restaurants_leisure | 23 | 165 | no | 209K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1751 | CVM | CEL SCI CORP | pharma_biotech | 23 | 0 | no | 439K | yes |  |  | Duet tech large | done: Too hard |
 | G-1752 | AETR | AETHERION TECHNOLOGIES INC. | industrial_machinery | 23 | 9 | no | 70K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
-| G-1753 | EYPT | EyePoint, Inc. | industrial_machinery | 23 | 3 | no | 1,162K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1753 | EYPT | EyePoint, Inc. | industrial_machinery | 23 | 3 | no | 1,162K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1754 | QRHC | Quest Resource Holding Corp | business_services | 23 | 248 | no | 24K |  |  | losing money; thin trading ~$24K/day | Duet tech large | done: Too hard |
 | G-1755 | XTNT | Xtant Medical Holdings, Inc. | medical_devices | 22 | 101 | no | 41K |  |  | losing money; thin trading ~$41K/day | Duet | done (HC small lane, Too hard) |
 | G-1756 | BVC | BitVentures Ltd | asset_managers_brokers | 22 | 1 | yes | 95K |  | pass | buybacks -47%/yr; insiders 1%; data gaps: FY2023 and balance sheet in CNY; balance sheet stale (2021); | Duet | done: Too hard, data can't be checked (Duet HC large lane) |
