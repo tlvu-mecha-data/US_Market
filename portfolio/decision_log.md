@@ -2444,3 +2444,7 @@ Kentucky savings bank majority-owned by its mutual holding company; ROE under 4%
 ## 2026-12-23 — ASLE — Too hard (Duet, gap queue micro-cap)
 - ASLE: Too hard. Back to a loss, thin returns on its assets.
 - Revisit: after a year of steady profit above ~8% on equity.
+
+## 2026-12-23 — ALTG — Too hard (Duet, gap queue micro-cap)
+- ALTG: Too hard. Negative equity, losses, heavy interest.
+- Revisit: after two years of profit and positive equity.
