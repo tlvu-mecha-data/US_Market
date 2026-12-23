@@ -2030,3 +2030,6 @@ Mortgage startup losing money; price $0.27, below the $1 listing minimum. Source
 
 ## 2026-12-23 — IHT (InnSuites Hospitality Trust): Too hard (Duet, gap queue financial micro-caps)
 Two-hotel trust losing money; price $0.83, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — AIFC (AI Financial): Too hard (Duet, gap queue financial micro-caps)
+Losing money; 52-week high $109.60 vs $2.36 now. Source: Webull snapshot and statements, Dec 23.
