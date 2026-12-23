@@ -1135,7 +1135,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1123 | OZ | Belpointe PREP, LLC | real_estate | 122 | 19 | no | 642K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-1124 | SAMG | Silvercrest Asset Management Group Inc. | asset_managers_brokers | 122 | 127 | yes | 1,309K |  | pass | buybacks -4%/yr; insiders 21% | Duet | claimed |
 | G-1125 | USAU | U.S. GOLD CORP. | materials | 121 |  | no | 2,407K | yes |  |  | Duet tech large | done: Too hard |
-| G-1126 | CDXS | CODEXIS, INC. | materials | 121 | 88 | no | 2,445K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1126 | CDXS | CODEXIS, INC. | materials | 121 | 88 | no | 2,445K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1127 | BBOT | BridgeBio Oncology Therapeutics, Inc. | pharma_biotech | 121 |  | no | 2,464K | yes |  |  | Duet tech large | done: Too hard |
 | G-1128 | LGCY | Legacy Education Inc. | business_services | 121 | 81 | yes | 488K |  | pass | insiders 16% | Duet | done (HC small lane, Watch $6.08) |
 | G-1129 | GCTS | GCT Semiconductor Holding, Inc. | semiconductors | 120 | 5 | no | 1,477K |  |  | losing money | Duet | done: Too hard (loss-making) |
