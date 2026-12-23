@@ -1035,3 +1035,4 @@ Water filters for hospitals and commercial buildings. Losses every year 2020-202
 - Why: Almost no business left, a RMB603M derivatives loss, and the company agreed to pay about RMB790M of the CEO personal tax bill.
 - Review when: Not expected.
 - PAYP: Watch, buy $4.52 vs $14.76 (P/B ~3.6, ROE ~16%)
+- TXG: Too hard (losing money)

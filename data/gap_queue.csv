@@ -32,7 +32,7 @@ G-0030,PAYP,PayPay Corp,business_services,"Business services (payments, security
 G-0031,SYRE,"Spyre Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"9,698",over $1B,177,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0032,PTGX,"Protagonist Therapeutics, Inc",pharma_biotech,Pharma and biotech,Nasdaq,"9,548",over $1B,552,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0033,PRAX,"Praxis Precision Medicines, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"9,160",over $1B,10,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0034,TXG,"10x Genomics, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,"8,956",over $1B,619,no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0034,TXG,"10x Genomics, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,"8,956",over $1B,619,no,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0035,RYTM,"RHYTHM PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"8,883",over $1B,281,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0036,MAAS,Maase Inc.,asset_managers_brokers,Asset managers,Nasdaq,"8,662",over $1B,"1,225",no,,,,,True,Duet (mid/small financials lane),done
 G-0037,KNSA,"Kiniksa Pharmaceuticals International, plc",pharma_biotech,Pharma and biotech,Nasdaq,"8,305",over $1B,947,yes,,,,,False,Duet,"done (HC small lane, Watch $33.45)"

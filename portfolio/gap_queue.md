@@ -43,7 +43,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0031 | SYRE | Spyre Therapeutics, Inc. | pharma_biotech | 9,698 | 177 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0032 | PTGX | Protagonist Therapeutics, Inc | pharma_biotech | 9,548 | 552 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0033 | PRAX | Praxis Precision Medicines, Inc. | pharma_biotech | 9,160 | 10 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0034 | TXG | 10x Genomics, Inc. | industrial_machinery | 8,956 | 619 | no |  |  |  |  |  | claimed (consumer large lane, 2026-12-23) |
+| G-0034 | TXG | 10x Genomics, Inc. | industrial_machinery | 8,956 | 619 | no |  |  |  |  |  | done (consumer large lane, 2026-12-23) |
 | G-0035 | RYTM | RHYTHM PHARMACEUTICALS, INC. | pharma_biotech | 8,883 | 281 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0036 | ~~MAAS~~ | Maase Inc. | asset_managers_brokers | 8,662 | 1,225 | no |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0037 | KNSA | Kiniksa Pharmaceuticals International, p | pharma_biotech | 8,305 | 947 | yes |  |  |  |  | Duet | done (HC small lane, Watch $33.45) |

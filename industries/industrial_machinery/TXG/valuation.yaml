@@ -1,0 +1,18 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: TXG
+name: 10x Genomics, Inc.
+industry: industrial_machinery
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: losing money (Webull EPS TTM -$0.52; P/S ~14.5, P/B ~10.7); single-cell and spatial biology instruments with lumpy research budgets; no owner earnings to value. Price $15.90-$102.81 in the last
+  year.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026; gap-queue screen.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit after a full year of operating profit.
+market:
+  price: 69.07
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 131.5
