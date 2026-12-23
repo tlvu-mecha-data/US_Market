@@ -2359,3 +2359,6 @@ Data-center and crypto-mining company losing money; price $0.31, below the $1 li
 
 ## 2026-12-23 — AFCG (Advanced Flower Capital): Too hard (Duet, gap queue financial micro-caps)
 Lender to cannabis companies; 2025 loss (about -$0.95 a share) from bad loans, profit again in the last 12 months; price $3.54 vs book $8.55. Credit results too uneven to value. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — PNBK (Patriot National Bancorp): Too hard (Duet, gap queue financial micro-caps)
+Connecticut bank losing money after a 2025 recapitalisation that multiplied the share count (124M shares); price $0.62, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
