@@ -2754,3 +2754,6 @@ Steady community bank in Auburn, Alabama (AuburnBank, about $1.0B of assets) wit
 
 ## 2026-12-23 — UBCP (United Bancorp, Inc. (Ohio)): Watch, buy $8.62 (Duet, gap queue financial micro-caps)
 Steady Martins Ferry, Ohio bank holding company (Unified Bank, about $0.9B of assets): profit every year, ROE 11-15%, and a dividend yield over 5%. At about 1.8x book (book is cut by bond-price losses) and 12x earnings it is fully priced. Price $15.63 (Dec 23); intrinsic about $14.71; about 5.1% a year at today's price. 
+
+## 2026-12-23 — FUSB (First US Bancshares, Inc.): Watch, buy $7.47 (Duet, gap queue financial micro-caps)
+Alabama bank holding company (First US Bank, about $1.16B of assets) with profit every year since 2020 and few bad loans (0.14% of assets), buying back about 10% of its shares in 2026. Returns are modest (ROE about 7-8%); price is about 0.88x book. Price $16.53 (Dec 23); intrinsic about $12.45; about 8.3% a year at today's price. 
