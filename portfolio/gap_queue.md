@@ -1557,7 +1557,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1545 | AVAT | Avalanche Treasury Corp | banks | 41 |  | yes | 247K |  | fail | dilution 1660%/yr; insiders 10%; data gaps: only 3 annual years | Duet | done: Too hard, dilution (Duet HC large lane) |
 | G-1546 | HOUR | Hour Loop, Inc | retail | 40 | 152 | yes | 10K |  | pass | insiders 95%; thin trading ~$10K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-1547 | XTIA | XTI Aerospace, Inc. | it_services | 40 | 114 | no | 962K |  |  | losing money | Duet | done: Too hard (loss-making) |
-| G-1548 | VATE | INNOVATE Corp. | industrial_machinery | 40 | 1,664 | yes | 455K |  | fail | dilution 19%/yr; cash ~1 months of losses; insiders 60% | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1548 | VATE | INNOVATE Corp. | industrial_machinery | 40 | 1,664 | yes | 455K |  | fail | dilution 19%/yr; cash ~1 months of losses; insiders 60% | Duet | done (consumer large lane, 2026-12-23) |
 | G-1549 | SUIG | SUI Group Holdings Ltd. | banks | 40 | 2 | no | 277K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1550 | MBOT | Microbot Medical Inc. | medical_devices | 40 | 0 | no | 789K | yes |  |  | Duet tech large | done: Too hard |
 | G-1552 | NMRA | Neumora Therapeutics, Inc. | pharma_biotech | 40 |  | no | 1,016K | yes |  |  | Duet tech large | done: Too hard |

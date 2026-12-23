@@ -1546,7 +1546,7 @@ G-1544,XBP,"XBP Global Holdings, Inc.",business_services,"Business services (pay
 G-1545,AVAT,Avalanche Treasury Corp,banks,Specialty and consumer finance,Nasdaq,41,under $300M,,yes,246721,,fail,dilution 1660%/yr; insiders 10%; data gaps: only 3 annual years,False,Duet,"done: Too hard, dilution (Duet HC large lane)"
 G-1546,HOUR,"Hour Loop, Inc",retail,E-commerce,Nasdaq,40,under $300M,152,yes,9895,,pass,insiders 95%; thin trading ~$10K/day,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1547,XTIA,"XTI Aerospace, Inc.",it_services,IT services,Nasdaq,40,under $300M,114,no,961654,,,losing money,False,Duet,done: Too hard (loss-making)
-G-1548,VATE,INNOVATE Corp.,industrial_machinery,Fabricated metal products,NYSE,40,under $300M,"1,664",yes,455294,,fail,dilution 19%/yr; cash ~1 months of losses; insiders 60%,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1548,VATE,INNOVATE Corp.,industrial_machinery,Fabricated metal products,NYSE,40,under $300M,"1,664",yes,455294,,fail,dilution 19%/yr; cash ~1 months of losses; insiders 60%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1549,SUIG,SUI Group Holdings Ltd.,banks,Specialty and consumer finance,Nasdaq,40,under $300M,2,no,276928,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-1550,MBOT,Microbot Medical Inc.,medical_devices,Medical devices and supplies,Nasdaq,40,under $300M,0,no,789431,yes,,,False,Duet tech large,done: Too hard
 G-1551,DXR,DAXOR CORP,medical_devices,Medical devices and supplies,Nasdaq,40,under $300M,0,yes,86072,yes,fail,insiders 50%,False,Duet,claimed (HC small lane)
