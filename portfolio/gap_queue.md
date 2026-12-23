@@ -1690,7 +1690,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1678 | GROW | U S GLOBAL INVESTORS INC | asset_managers_brokers | 28 | 11 | yes | 144K |  | pass | buybacks -5%/yr; insiders 7% | Duet | open |
 | G-1679 | ZONE | Zone Frontier Inc. | food_household | 28 | 4 | no | 351K |  |  | losing money | Duet | open |
 | G-1680 | STI | Solidion Technology Inc. | tech_hardware | 28 | 0 | no | 1,027K | yes |  |  | Duet | open |
-| G-1681 | BOSC | BOS BETTER ONLINE SOLUTIONS LTD | tech_hardware | 28 | 52 | yes | 262K |  | pass | insiders 9% | Duet | claimed (mid/small tech lane) |
+| G-1681 | BOSC | BOS BETTER ONLINE SOLUTIONS LTD | tech_hardware | 28 | 52 | yes | 262K |  | pass | insiders 9% | Duet | done: Watch, buy $3.53 vs $3.91 |
 | G-1682 | KG | Kestrel Group Ltd | insurance | 28 | 35 | no | 116K |  |  | losing money | Duet | open |
 | G-1683 | NEXM | NexMetals Mining Corp. | materials | 27 |  | no | 91K | yes |  |  | Duet | open |
 | G-1684 | JVA | COFFEE HOLDING CO INC | food_household | 27 | 97 | yes | 225K |  | pass | insiders 13% | Duet | claimed (HC large lane) |

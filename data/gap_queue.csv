@@ -1679,7 +1679,7 @@ G-1677,SDA,SunCar Technology Group Inc.,business_services,Auto services and rent
 G-1678,GROW,U S GLOBAL INVESTORS INC,asset_managers_brokers,Asset managers,Nasdaq,28,under $300M,11,yes,144082,,pass,buybacks -5%/yr; insiders 7%,False,Duet,open
 G-1679,ZONE,Zone Frontier Inc.,food_household,Household and personal products,NYSE,28,under $300M,4,no,351260,,,losing money,False,Duet,open
 G-1680,STI,Solidion Technology Inc.,tech_hardware,Electronic components,Nasdaq,28,under $300M,0,no,1026956,yes,,,False,Duet,open
-G-1681,BOSC,BOS BETTER ONLINE SOLUTIONS LTD,tech_hardware,Networking and peripherals,Nasdaq,28,under $300M,52,yes,262309,,pass,insiders 9%,True,Duet,claimed (mid/small tech lane)
+G-1681,BOSC,BOS BETTER ONLINE SOLUTIONS LTD,tech_hardware,Networking and peripherals,Nasdaq,28,under $300M,52,yes,262309,,pass,insiders 9%,True,Duet,"done: Watch, buy $3.53 vs $3.91"
 G-1682,KG,Kestrel Group Ltd,insurance,Property and casualty insurance,Nasdaq,28,under $300M,35,no,115503,,,losing money,False,Duet,open
 G-1683,NEXM,NexMetals Mining Corp.,materials,Metals mining,Nasdaq,27,under $300M,,no,90929,yes,,,False,Duet,open
 G-1684,JVA,COFFEE HOLDING CO INC,food_household,Packaged food,Nasdaq,27,under $300M,97,yes,225001,,pass,insiders 13%,False,Duet,claimed (HC large lane)
