@@ -5,8 +5,8 @@ ticker: "BSRT"
 name: "BSR Real Estate Investment Trust"
 industry: "real_estate"
 type: operating
-status: watch
-too_hard_reason: ""
+status: too_hard
+too_hard_reason: "debt about equal to the value of the business"
 risk: medium               # Canadian-listed trust (Toronto; US quote BSRT) owning ~25 garden apartment communities in Texas
                            # (Austin, Dallas, Houston); reports under IFRS at fair value, in US dollars
 tailwind: neutral
@@ -18,11 +18,11 @@ market:
   price: 8.75
   price_date: "2026-12-22"
   price_source: "Webull (US quote)"
-  diluted_shares_m: 38.7
+  diluted_shares_m: 39.1
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 51
+  short_term_debt: 0
   long_term_debt: 731
   lease_liabilities: 0
   cash: 4
@@ -37,8 +37,7 @@ history:
   - {year: 2025, revenue: 0, net_income: -63, dividends: 25, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 37, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 90  # UNLEVERED. Cash from operations + interest ≈ $122M (2023-24), $101M (2025) after sales;
-                                  # less ~$10M upkeep [Inference]
+  normalized_owner_earnings: 58  # UNLEVERED. Corrected 2026-12-23 from the Q3 2026 release: 2026 FFO guidance ~$0.75 a unit x 39.1M units = ~$29M, plus interest ~$30M (4.1% on $731M), less ~$2M upkeep (FFO minus AFFO) = ~$58M. The earlier $90M added interest back to cash flow that had not deducted it [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
@@ -53,4 +52,4 @@ assumptions:
   exit_ev_oe: 13                 # [Guess] apartment owner
   target_return: 0.20
   margin_of_safety: 0.35
-  buy_price_override: 5.93       # MOS price (intrinsic $9.88 × 0.6); the 20%-a-year price is negative because of debt
+  buy_price_override:       # MOS price (intrinsic $9.88 × 0.6); the 20%-a-year price is negative because of debt

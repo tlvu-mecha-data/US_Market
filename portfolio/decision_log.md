@@ -11902,3 +11902,7 @@ New Docs: ETD, LZB, ZUMZ, NATR, HVT, JILL (links in each research.md). Existing 
 
 ## 2026-12-23 — IHG (InterContinental Hotels Group): Watch, buy price $70.05
 - Fee-based hotel brand owner (Holiday Inn, InterContinental); net rooms +5%, H1 2026 segment profit +10%; net debt $3.66B (2.6x EBITDA) after debt-funded buybacks. Unlevered owner earnings ~$850M; price $172.53 is ~34x EV/OE, ~3.4%/yr. Research: industries/restaurants_leisure/IHG/research.md. Claude Doc owed (daily limit).
+
+## 2026-12-23 — BSRT (BSR REIT) — quarterly-report check, Watch to Too hard (Duet)
+
+- Q3 2026 release: loans $730.9M, 39.1M units, 2026 FFO guidance ~$0.75 a unit. Owner earnings corrected from $90M to ~$58M (interest had been added back twice). Value ~$0.49 a unit vs $8.75 price; debt about equal to the business. Too hard; old buy price $5.93 withdrawn.
