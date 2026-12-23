@@ -49,8 +49,8 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0037 | KNSA | Kiniksa Pharmaceuticals International, p | pharma_biotech | 8,305 | 947 | yes |  |  |  |  | Duet | done (HC small lane, Watch $33.45) |
 | G-0038 | HQY | HEALTHEQUITY, INC. | business_services | 8,266 | 1,387 | yes |  |  |  |  | Duet | open |
 | G-0039 | TWST | Twist Bioscience Corp | pharma_biotech | 8,237 | 462 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0040 | OSCR | Oscar Health, Inc. | healthcare_services | 8,159 | 17,475 | yes |  |  |  |  | Duet | claimed (HC small lane) |
-| G-0041 | PACS | PACS Group, Inc. | healthcare_services | 8,120 | 5,705 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0040 | OSCR | Oscar Health, Inc. | healthcare_services | 8,159 | 17,475 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
+| G-0041 | PACS | PACS Group, Inc. | healthcare_services | 8,120 | 5,705 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0042 | CBC | Central Bancompany, Inc. | banks | 8,077 | 1,118 | yes |  |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0043 | MSGK | MSG Knickerbockers Corp. | restaurants_leisure | 7,972 | 1,160 | no |  |  |  |  | Duet | done 2026-12-23: Too hard |
 | G-0044 | COMP | Compass, Inc. | real_estate | 7,891 | 12,630 | yes |  |  |  |  | Duet (mid/small financials lane) | claimed |

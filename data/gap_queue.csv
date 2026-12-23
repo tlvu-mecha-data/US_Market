@@ -38,8 +38,8 @@ G-0036,MAAS,Maase Inc.,asset_managers_brokers,Asset managers,Nasdaq,"8,662",over
 G-0037,KNSA,"Kiniksa Pharmaceuticals International, plc",pharma_biotech,Pharma and biotech,Nasdaq,"8,305",over $1B,947,yes,,,,,False,Duet,"done (HC small lane, Watch $33.45)"
 G-0038,HQY,"HEALTHEQUITY, INC.",business_services,"Business services (payments, security, other)",Nasdaq,"8,266",over $1B,"1,387",yes,,,,,False,Duet,open
 G-0039,TWST,Twist Bioscience Corp,pharma_biotech,Pharma and biotech,Nasdaq,"8,237",over $1B,462,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0040,OSCR,"Oscar Health, Inc.",healthcare_services,Health insurers and managed care,NYSE,"8,159",over $1B,"17,475",yes,,,,,False,Duet,claimed (HC small lane)
-G-0041,PACS,"PACS Group, Inc.",healthcare_services,Hospitals and care facilities,NYSE,"8,120",over $1B,"5,705",yes,,,,,False,Duet,claimed (HC small lane)
+G-0040,OSCR,"Oscar Health, Inc.",healthcare_services,Health insurers and managed care,NYSE,"8,159",over $1B,"17,475",yes,,,,,False,Duet,"done (HC small lane, Too hard)"
+G-0041,PACS,"PACS Group, Inc.",healthcare_services,Hospitals and care facilities,NYSE,"8,120",over $1B,"5,705",yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0042,CBC,"Central Bancompany, Inc.",banks,Banks,Nasdaq,"8,077",over $1B,"1,118",yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0043,MSGK,MSG Knickerbockers Corp.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"7,972",over $1B,"1,160",no,,,,,False,Duet,done 2026-12-23: Too hard
 G-0044,COMP,"Compass, Inc.",real_estate,Real estate services and developers,NYSE,"7,891",over $1B,"12,630",yes,,,,,False,Duet (mid/small financials lane),claimed

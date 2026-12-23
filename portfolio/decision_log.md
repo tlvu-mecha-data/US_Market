@@ -130,3 +130,5 @@ Caution checks first (Murphy: small companies, high caution). 15 profitable cons
 
 ## 2026-12-23 — CUVL (Clinuvel): Watch, high risk, price below buy (Duet, gap queue micro-caps)
 Buy price A$6.79 vs ~A$5.80 (US$3.83 / 0.66, Dec 23); intrinsic ~A$11.31. A$252M cash (~A$5 a share) against a ~A$295M market value; SCENESSE earns ~A$28M a year before interest. Flags: fails the 20c test (cash piles up), repeated shareholder votes against executive pay, vitiligo Phase III failed Dec 16 2026. The gap to the buy price depends on management not wasting the cash.
+## 2026-12-23 — OSCR, PACS — Too hard (Duet gap queue)
+- OSCR: profit swings with ACA rules, losses most years. PACS: FY2024 annual report about nine months late after a short-seller report on billing.
