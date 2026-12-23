@@ -870,7 +870,7 @@ G-0868,SJT,SAN JUAN BASIN ROYALTY TRUST,energy,Oil and gas royalty trusts,NYSE,2
 G-0869,BIOA,"BioAge Labs, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,230,under $300M,9,no,7619993,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-0870,TE,T1 Energy Inc.,semiconductors,Semiconductors,NYSE,230,under $300M,"1,357",no,33106753,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-0871,GLSI,"Greenwich LifeSciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,230,under $300M,,no,4647253,yes,,,False,Duet tech large,done: Too hard
-G-0872,TRX,TRX GOLD Corp,materials,Metals mining,NYSE,229,under $300M,127,no,852133,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0872,TRX,TRX GOLD Corp,materials,Metals mining,NYSE,229,under $300M,127,no,852133,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0873,EFTY,"ETOILES CAPITAL GROUP CO., LTD",business_services,Management consulting and services,Nasdaq,227,under $300M,1,no,,yes,,,True,Duet tech large,done: Too hard
 G-0874,MTRX,MATRIX SERVICE CO,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,227,under $300M,882,yes,2647633,,pass,insiders 6%,False,Duet,done: Too hard
 G-0875,DTIL,PRECISION BIOSCIENCES INC,pharma_biotech,Pharma and biotech,Nasdaq,226,under $300M,45,no,3218198,,,losing money,False,Duet,"done (HC small lane, Too hard)"
