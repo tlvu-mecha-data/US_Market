@@ -3120,3 +3120,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — GLXG — Too hard (Duet tech large, gap queue micro-cap)
 - GLXG: Too hard (unpredictable cash flow). revenue about $4M on the gap list; gap list screen: losing money; losses (EPS TTM -0.482); Webull market value only about $8.0M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — EPSM — Too hard (Duet tech large, gap queue micro-cap)
+- EPSM: Too hard (unpredictable cash flow). revenue about $1M on the gap list; gap list screen: losing money; losses (EPS TTM -0.0497); Webull market value only about $8.3M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
