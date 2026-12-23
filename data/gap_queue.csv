@@ -1165,7 +1165,7 @@ G-1163,SLSN,"SOLESENCE, INC.",food_household,Household and personal products,Nas
 G-1164,ACNT,ASCENT INDUSTRIES CO.,materials,Chemicals,Nasdaq,111,under $300M,91,no,392492,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1165,PBHC,"Pathfinder Bancorp, Inc.",banks,Banks,Nasdaq,110,under $300M,47,yes,40670,,pass,insiders 26%,False,Duet,claimed
 G-1166,RSSS,"Research Solutions, Inc.",business_services,"Business services (payments, security, other)",Nasdaq,110,under $300M,50,yes,3323459,,pass,insiders 20%,False,Duet,claimed (HC small lane)
-G-1167,OCC,OPTICAL CABLE CORP,materials,Steel and primary metals,Nasdaq,109,under $300M,97,yes,6802749,,pass,insiders 29%,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1167,OCC,OPTICAL CABLE CORP,materials,Steel and primary metals,Nasdaq,109,under $300M,97,yes,6802749,,pass,insiders 29%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1168,PRQR,ProQR Therapeutics N.V.,pharma_biotech,Pharma and biotech,Nasdaq,109,under $300M,23,no,1410292,,,losing money,True,Duet,"done (HC small lane, Too hard)"
 G-1169,NIU,Niu Technologies,autos,Auto makers,Nasdaq,109,under $300M,707,no,124469,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1170,BDSX,BIODESIX INC,healthcare_services,Medical labs,Nasdaq,109,under $300M,106,no,1435372,,,losing money,False,Duet,"done (HC small lane, Too hard)"
