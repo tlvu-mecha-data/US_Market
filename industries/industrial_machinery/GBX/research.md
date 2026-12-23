@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~4-5% FY2022-23, ~12-15% FY2024-25, ~5% FY2026 (equity approximate) |
 | $ earned per $1 retained | ~14 cents to FY2026 EPS, ~22 cents on a middle-of-cycle EPS. Borderline, fails on FY2026 |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/X2toCAucirZszRQQVq9C6z
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

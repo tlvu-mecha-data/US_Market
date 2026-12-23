@@ -12,6 +12,8 @@
 | ROE on start-of-year equity (5y avg) | 20.1% (falling: ~9% in 2025) |
 | $ earned per $1 retained | 3c (2020-25, tool): fails, measured from the 2021-22 lumber boom down to a weak 2025 |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/8yWmNJXjZPguzeisdndxxy
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2019-2025, quarters to Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet) [Fact].
 

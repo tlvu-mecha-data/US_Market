@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~18% FY2022, ~17% FY2023, ~14% FY2024, ~15% FY2025, ~10% FY2026 (equity approximate) |
 | $ earned per $1 retained | ~7 cents: EPS ~$3.4 (FY2020) to $5.33 (FY2026) on ~$26/share kept; ~13 cents to FY2025's $6.78. Fails |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/8faRT3rMUeqj8MPHgop1fm
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

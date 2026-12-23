@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~52% 2021, ~62% 2022 (lumber boom), ~24% 2023, ~17% 2024, ~6% 2025, ~5-6% TTM; equity years approximate |
 | $ earned per $1 retained | Not meaningful through a boom and bust: EPS $4.44 (2020), $21.56 (2022), $3.53 (2025) |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/2KFXJhR1V9yQGw3DZy9DNc
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2020-2025, quarters to Q3 2026 and Q3 2026 balance sheet [Fact].
 

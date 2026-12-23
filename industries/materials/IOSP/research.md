@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~12% 2022, ~12% 2023, ~3% 2024 (one-off charge), ~9% 2025 (equity approximate; held down by idle cash) |
 | $ earned per $1 retained | ~21 cents on adjusted EPS ($3.47 in 2019 to ~$6.13 in 2025 on ~$12.8/share kept); ~9 cents on GAAP EPS. Borderline |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/WjHjcxzU4jwidcHpzxdGDA
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary
