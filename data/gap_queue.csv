@@ -1675,7 +1675,7 @@ G-1673,ONCY,ONCOLYTICS BIOTECH INC,pharma_biotech,Pharma and biotech,Nasdaq,28,u
 G-1674,CNF,CNFinance Holdings Ltd.,banks,Specialty and consumer finance,NYSE,28,under $300M,113,no,20954,,,losing money; thin trading ~$21K/day,True,Duet,"done: Too hard, losing money (Duet HC large lane)"
 G-1675,CZZL,Cizzle Brands Corp,food_household,Packaged food,Nasdaq,28,under $300M,48,no,75723,,,losing money,True,Duet,"done (HC small lane, Too hard)"
 G-1676,NCT,Intercont (Cayman) Ltd,transportation,Water transport,Nasdaq,28,under $300M,372,no,1583716,,,losing money,True,Duet tech large,done: Too hard
-G-1677,SDA,SunCar Technology Group Inc.,business_services,Auto services and rental,Nasdaq,28,under $300M,566,yes,1385717,,pass,insiders 4%,True,Duet tech large,claimed
+G-1677,SDA,SunCar Technology Group Inc.,business_services,Auto services and rental,Nasdaq,28,under $300M,566,yes,1385717,,pass,insiders 4%,True,Duet tech large,done: Too hard
 G-1678,GROW,U S GLOBAL INVESTORS INC,asset_managers_brokers,Asset managers,Nasdaq,28,under $300M,11,yes,144082,,pass,buybacks -5%/yr; insiders 7%,False,Duet,claimed
 G-1679,ZONE,Zone Frontier Inc.,food_household,Household and personal products,NYSE,28,under $300M,4,no,351260,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1680,STI,Solidion Technology Inc.,tech_hardware,Electronic components,Nasdaq,28,under $300M,0,no,1026956,yes,,,False,Duet tech large,done: Too hard
