@@ -1548,7 +1548,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1536 | CRDF | Cardiff Oncology, Inc. | pharma_biotech | 41 | 1 | no | 404K | yes |  |  | Duet tech large | done: Too hard |
 | G-1537 | IBIO | iBio, Inc. | pharma_biotech | 41 | 1 | no | 1,049K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1538 | UG | UNITED GUARDIAN INC | food_household | 41 | 12 | yes | 115K |  | pass | insiders 36% | Duet | done: Watch, buy $5.75 (Duet HC large lane) |
-| G-1539 | PRPO | Precipio, Inc. | industrial_machinery | 41 | 28 | no | 294K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1539 | PRPO | Precipio, Inc. | industrial_machinery | 41 | 28 | no | 294K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1540 | ENRD | Einride AB | it_services | 41 |  | yes | 336K | yes | fail | insiders 10% | Duet | done: Too hard (fails the micro-cap screen: no revenue in Webull data; profit likely from blank-check trust income [Inference]) |
 | G-1541 | BOF | BranchOut Food Inc. | food_household | 41 | 15 | no | 105K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1542 | CAN | Canaan Inc. | banks | 41 | 306 | no | 1,649K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |

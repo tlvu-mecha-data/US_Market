@@ -1537,7 +1537,7 @@ G-1535,KTN,STRUCTURED PRODUCTS CORP CRED ENHANCE CORTS TR FOR AON CAP A,banks,Sp
 G-1536,CRDF,"Cardiff Oncology, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,41,under $300M,1,no,404066,yes,,,False,Duet tech large,done: Too hard
 G-1537,IBIO,"iBio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,41,under $300M,1,no,1048574,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1538,UG,UNITED GUARDIAN INC,food_household,Household and personal products,Nasdaq,41,under $300M,12,yes,114669,,pass,insiders 36%,False,Duet,claimed (HC large lane)
-G-1539,PRPO,"Precipio, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,41,under $300M,28,no,293738,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1539,PRPO,"Precipio, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,41,under $300M,28,no,293738,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1540,ENRD,Einride AB,it_services,IT services and systems,Nasdaq,41,under $300M,,yes,335840,yes,fail,insiders 10%,False,Duet,done: Too hard (fails the micro-cap screen: no revenue in Webull data; profit likely from blank-check trust income [Inference])
 G-1541,BOF,BranchOut Food Inc.,food_household,Packaged food,Nasdaq,41,under $300M,15,no,105080,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1542,CAN,Canaan Inc.,banks,Specialty and consumer finance,Nasdaq,41,under $300M,306,no,1649256,,,losing money,True,Duet,"done: Too hard, losing money (Duet HC large lane)"
