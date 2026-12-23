@@ -101,3 +101,10 @@ Oaktree Specialty Lending: NAV per share $21.84 (FY2021) to $15.63 (FY2026); ear
 
 ## 2026-12-23 — TRUP (Trupanion) — Too hard (Duet)
 - Price $39.28 (Webull close 2026-12-22). Pet insurer at 64x trailing earnings and 4.3x book; losses 2016-24, first profit 2025. Write-up: industries/insurance/TRUP/.
+
+## 2026-12-23 — OCFC, SAFT, CSWC, STBA: Watch; HRTG: Too hard (consumer large lane, overflow)
+- OCFC (OceanFirst): Watch $9.76 vs $15.66 (~13%/yr); low ROE 4-9%; fails 20c.
+- SAFT (Safety Insurance): Watch $40.80 vs $104.22 (~4%/yr); MA auto insurer at 1.79x book.
+- CSWC (Capital Southwest): Watch $13.10 vs $23.09 (~7%/yr); internally managed BDC at 1.39x NAV.
+- STBA (S&T Bancorp): Watch $30.60 vs $43.75 (~11%/yr); steady ROE 9-12%; fails 20c.
+- HRTG (Heritage Insurance): Too hard; Florida hurricane risk, losses 2021-22; reference buy $16.53 vs $30.90.

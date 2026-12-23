@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: SAFT
+name: Safety Insurance Group, Inc.
+industry: insurance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Massachusetts private-passenger auto and homeowners insurer (sells through independent agents).
+  ROE 14.4% (2021), 5.4%, 2.3% (2023, auto repair-cost inflation), 8.7%, 11.5% (2025); TTM EPS $4.79. Book per share $62.47 (2021) to $60.98 (2025), $58.29 now. Price $104.22 = 1.79x book (at its 52-week
+  high), dividend yield ~3.5%.
+market:
+  price: 104.22
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 14.7
+history:
+- year: 2021
+  revenue: null
+  net_income: 8.796
+  dividends: null
+  buybacks_net: null
+  equity_end: 62.47
+- year: 2022
+  revenue: null
+  net_income: 3.151
+  dividends: null
+  buybacks_net: null
+  equity_end: 54.88
+- year: 2023
+  revenue: null
+  net_income: 1.277
+  dividends: null
+  buybacks_net: null
+  equity_end: 54.37
+- year: 2024
+  revenue: null
+  net_income: 4.785
+  dividends: null
+  buybacks_net: null
+  equity_end: 55.83
+- year: 2025
+  revenue: null
+  net_income: 6.716
+  dividends: null
+  buybacks_net: null
+  equity_end: 60.98
+financial:
+  bvps: 58.29
+  sustainable_roe: 0.1
+  retention: 0.4
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: HRTG
+name: Heritage Insurance Holdings, Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: 'hurricane risk we cannot forecast: a Florida-focused homeowners insurer that lost money in 2021 and 2022 (EPS -$2.69, -$5.86) and saw book value per share fall from $12.82 to $5.13; recent
+  ROE of 24-49% comes from storm-light years on a rebuilt equity base, and one major hurricane can erase years of profit.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Personal and commercial residential property insurer in Florida, the Northeast, Hawaii and California.
+  EPS -$2.69 (2021), -$5.86 (2022), $1.73, $2.01, $6.32 (2025); TTM $7.11. Book per share $20.22 now. Price $30.90 = 1.53x book, ~4.3x TTM EPS.
+market:
+  price: 30.9
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 29.6
+history:
+- year: 2021
+  revenue: null
+  net_income: -2.688
+  dividends: null
+  buybacks_net: null
+  equity_end: 12.82
+- year: 2022
+  revenue: null
+  net_income: -5.86
+  dividends: null
+  buybacks_net: null
+  equity_end: 5.13
+- year: 2023
+  revenue: null
+  net_income: 1.726
+  dividends: null
+  buybacks_net: null
+  equity_end: 7.29
+- year: 2024
+  revenue: null
+  net_income: 2.008
+  dividends: null
+  buybacks_net: null
+  equity_end: 9.5
+- year: 2025
+  revenue: null
+  net_income: 6.32
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.39
+financial:
+  bvps: 20.22
+  sustainable_roe: 0.15
+  retention: 0.8
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

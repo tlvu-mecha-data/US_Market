@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: CSWC
+name: Capital Southwest Corporation
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2022-FY2026 (years end Mar 31) and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Internally managed BDC (no outside manager fees) lending first-lien loans to lower-middle-market
+  companies, plus small equity stakes. NAV per share steady $16.37-16.86 since FY2022; ROE 6.5-12.4%; grows by issuing new shares above NAV. Price $23.09 = 1.39x NAV, dividend yield ~11.2%.
+market:
+  price: 23.09
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 66.5
+history:
+- year: 2022
+  revenue: null
+  net_income: 1.875
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.86
+- year: 2023
+  revenue: null
+  net_income: 1.103
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.37
+- year: 2024
+  revenue: null
+  net_income: 2.048
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.77
+- year: 2025
+  revenue: null
+  net_income: 1.378
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.7
+- year: 2026
+  revenue: null
+  net_income: 1.717
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.69
+financial:
+  bvps: 16.64
+  sustainable_roe: 0.11
+  retention: 0.1
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: OCFC
+name: OceanFirst Financial Corp.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). New Jersey regional bank (OceanFirst Bank). ROE 7.3% (2021), 9.5% (2022), then 6.4%, 6.0%, 4.2%
+  (2025); TTM EPS $0.71. Book per share $25.63 (2021) to $28.97 (2025), $24.78 now (lower; likely tied to the announced Flushing Financial merger and share issuance [Inference, TODO]). Price $15.66 = 0.63x
+  book, dividend yield ~5.1%.
+market:
+  price: 15.66
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 96.7
+history:
+- year: 2021
+  revenue: null
+  net_income: 1.778
+  dividends: null
+  buybacks_net: null
+  equity_end: 25.63
+- year: 2022
+  revenue: null
+  net_income: 2.422
+  dividends: null
+  buybacks_net: null
+  equity_end: 26.79
+- year: 2023
+  revenue: null
+  net_income: 1.696
+  dividends: null
+  buybacks_net: null
+  equity_end: 27.94
+- year: 2024
+  revenue: null
+  net_income: 1.648
+  dividends: null
+  buybacks_net: null
+  equity_end: 29.06
+- year: 2025
+  revenue: null
+  net_income: 1.169
+  dividends: null
+  buybacks_net: null
+  equity_end: 28.97
+financial:
+  bvps: 24.78
+  sustainable_roe: 0.065
+  retention: 0.5
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

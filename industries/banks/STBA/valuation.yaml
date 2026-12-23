@@ -1,0 +1,59 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: STBA
+name: S&T Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Western Pennsylvania and Ohio community bank (S&T Bank). Steady: ROE 9.4-11.7% every year 2021-25,
+  EPS $2.81-3.74; book per share $30.66 (2021) to $39.14 (2025), $39.91 now; TTM EPS $3.94. Price $43.75 = 1.10x book, dividend yield ~3.5%.'
+market:
+  price: 43.75
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 35.3
+history:
+- year: 2021
+  revenue: null
+  net_income: 2.813
+  dividends: null
+  buybacks_net: null
+  equity_end: 30.66
+- year: 2022
+  revenue: null
+  net_income: 3.462
+  dividends: null
+  buybacks_net: null
+  equity_end: 30.38
+- year: 2023
+  revenue: null
+  net_income: 3.741
+  dividends: null
+  buybacks_net: null
+  equity_end: 33.57
+- year: 2024
+  revenue: null
+  net_income: 3.407
+  dividends: null
+  buybacks_net: null
+  equity_end: 36.08
+- year: 2025
+  revenue: null
+  net_income: 3.487
+  dividends: null
+  buybacks_net: null
+  equity_end: 39.14
+financial:
+  bvps: 39.91
+  sustainable_roe: 0.105
+  retention: 0.6
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.15
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25
