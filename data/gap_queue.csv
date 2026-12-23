@@ -920,7 +920,7 @@ G-0918,OPBK,OP Bancorp,banks,Banks,Nasdaq,201,under $300M,102,yes,695534,,pass,i
 G-0919,SIF,SIFCO INDUSTRIES INC,aerospace_defense,Aerospace,NYSE,199,under $300M,107,yes,1918496,,pass,insiders 53%,False,Duet,open
 G-0920,HKD,AMTD Digital Inc.,banks,Specialty and consumer finance,NYSE,199,under $300M,51,yes,220136,,fail,dilution 23%/yr; data gaps: balance sheet stale (2021) and in HKD; no insider data,True,Duet,open
 G-0921,XYF,X Financial,banks,Specialty and consumer finance,NYSE,199,under $300M,825,yes,310182,,pass,buybacks -8%/yr; insiders 18%; data gaps: figures in CNY,True,Duet,open
-G-0922,AIOS,AIOS Tech Inc.,it_services,IT services and systems,Nasdaq,198,under $300M,14,no,74357,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-0922,AIOS,AIOS Tech Inc.,it_services,IT services and systems,Nasdaq,198,under $300M,14,no,74357,,,losing money,True,Duet,done: Too hard (loss-making)
 G-0923,MSC,STUDIO CITY INTERNATIONAL HOLDINGS Ltd,restaurants_leisure,Hotels and casinos,NYSE,198,under $300M,665,no,14463,,,losing money; thin trading ~$14K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-0924,PNNT,PENNANTPARK INVESTMENT CORP,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,198,under $300M,100,yes,3355929,,pass,insiders 4%,False,Duet,open
 G-0925,MFIN,MEDALLION FINANCIAL CORP,banks,Specialty and consumer finance,Nasdaq,198,under $300M,249,yes,785535,,pass,insiders 33%,False,Duet,open

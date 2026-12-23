@@ -935,7 +935,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0919 | SIF | SIFCO INDUSTRIES INC | aerospace_defense | 199 | 107 | yes | 1,918K |  | pass | insiders 53% | Duet | open |
 | G-0920 | HKD | AMTD Digital Inc. | banks | 199 | 51 | yes | 220K |  | fail | dilution 23%/yr; data gaps: balance sheet stale (2021) and in HKD; no insider data | Duet | open |
 | G-0921 | XYF | X Financial | banks | 199 | 825 | yes | 310K |  | pass | buybacks -8%/yr; insiders 18%; data gaps: figures in CNY | Duet | open |
-| G-0922 | AIOS | AIOS Tech Inc. | it_services | 198 | 14 | no | 74K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-0922 | AIOS | AIOS Tech Inc. | it_services | 198 | 14 | no | 74K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0923 | MSC | STUDIO CITY INTERNATIONAL HOLDINGS Ltd | restaurants_leisure | 198 | 665 | no | 14K |  |  | losing money; thin trading ~$14K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-0924 | PNNT | PENNANTPARK INVESTMENT CORP | asset_managers_brokers | 198 | 100 | yes | 3,356K |  | pass | insiders 4% | Duet | open |
 | G-0925 | MFIN | MEDALLION FINANCIAL CORP | banks | 198 | 249 | yes | 786K |  | pass | insiders 33% | Duet | open |
