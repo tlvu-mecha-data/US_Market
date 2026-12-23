@@ -3785,3 +3785,7 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 - Decision: Too hard (unpredictable cash flow). $16.8 on 2026-12-23 (Webull).
 - Why: Core ROE 1-3%; 2025 profit lifted by a one-time insurance gain; very rate-sensitive.
 - Review when: ROE above 8% for a year.
+
+## 2026-12-23 — FLX — Too hard (Duet, gap queue micro-cap)
+- FLX: Too hard. Back to a loss, thin margins.
+- Revisit: after a year of operating profit above ~3% of sales.
