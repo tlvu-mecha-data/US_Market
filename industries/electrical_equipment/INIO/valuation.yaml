@@ -1,0 +1,58 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: operating income normalized ~$560M (Q3 2026 run-rate, IPO and deal costs removed) after 25% tax; capex ~ D&A [Inference].
+ticker: INIO
+name: INNIO N.V.
+industry: electrical_equipment
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-23'
+source: Webull quarterly income statements Q4 2025-Q3 2026, balance sheet 30 Sep 2026, Dec 23 snapshot, Barclays initiation (Dec 11, Benzinga). Filings/prospectus not read.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Jenbacher and Waukesha gas engines for on-site power (data centers, factories, gas compression),
+  listed in 2026; private-equity owner (Advent) still holds most shares [Reference]. Quarterly revenue $741M, $669M, $938M, $1,168M; operating income $78M, $63M, $45M (listing costs), $194M; TTM ~$380M. Debt $2.63B, cash $1.20B.
+  P/B ~34 (book $338M). Price $42.95 high, $11.17 low this year.
+market:
+  price: 15.19
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 750
+balance_sheet:
+  period: Q3 2026 (30 Sep 2026)
+  short_term_debt: 19
+  long_term_debt: 2614
+  lease_liabilities: 0
+  cash: 1196
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 8
+  non_operating_assets: 0
+history:
+- year: 2026
+  revenue: 3515
+  net_income: 95
+  dividends: 0
+  buybacks_net: 0
+  equity_end: null
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 420
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.14
+  growth_6_10: 0.08
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

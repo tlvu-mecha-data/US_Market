@@ -850,3 +850,6 @@ Hearing protection earbuds (~94% of sales, mostly direct-to-consumer via Shopify
 ## 2026-12-23 — OCTV — Watch, buy $8.88 (Duet tech large, gap queue)
 - OCTV: Watch at $8.88 vs $20.57 (Dec 22 close); expected return 1.7% a year at today's price. 2026 software spin-off with a $2.1B goodwill write-down.
 - Risk check of filings not done (SEC site blocked); see research.md TODO.
+
+## 2026-12-23: over-$300M industrials and business services from the gap queue (Duet, consumer large lane)
+- INIO: Watch, buy $5.33 vs $15.19 (~31x owner earnings, PE-owned, gas engines for data centers)
