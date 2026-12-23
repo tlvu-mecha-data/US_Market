@@ -1,0 +1,92 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BUSE
+name: First Busey Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $2.44 (10.0x), common book about $25.02/share (0.97x) after taking out preferred stock (Webull''s $27.76 includes it), dividend $1.04 (4.3%). Webull shows 222,750 preferred shares and $4.59m
+  of preferred dividends every quarter, which fits about $223m of preferred at $1,000 a share (my estimate; the amount is not shown separately). ROE 7.0-10.4% 2016-25. Bought CrossFirst Bankshares (Kansas)
+  in 2025 with new shares; diluted shares since cut from 89.7m (Q4 2025) to 83.7m (Q3 2026) by buybacks. Sept 30, 2026: assets $18.6bn, goodwill and intangibles $467m (tangible common book ~$19.3/share),
+  unrealized bond losses $213m.'
+market:
+  price: 24.36
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 81.28
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.4
+  dividends: 0.86
+  buybacks_net: null
+  equity_end: 15.54
+- year: 2017
+  revenue: null
+  net_income: 1.45
+  dividends: 0.74
+  buybacks_net: null
+  equity_end: 19.21
+- year: 2018
+  revenue: null
+  net_income: 2.01
+  dividends: 0.81
+  buybacks_net: null
+  equity_end: 20.36
+- year: 2019
+  revenue: null
+  net_income: 1.87
+  dividends: 0.85
+  buybacks_net: null
+  equity_end: 22.28
+- year: 2020
+  revenue: null
+  net_income: 1.83
+  dividends: 0.89
+  buybacks_net: null
+  equity_end: 23.35
+- year: 2021
+  revenue: null
+  net_income: 2.2
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 23.8
+- year: 2022
+  revenue: null
+  net_income: 2.29
+  dividends: 0.93
+  buybacks_net: null
+  equity_end: 20.73
+- year: 2023
+  revenue: null
+  net_income: 2.18
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 23.02
+- year: 2024
+  revenue: null
+  net_income: 1.98
+  dividends: 0.97
+  buybacks_net: null
+  equity_end: 24.31
+- year: 2025
+  revenue: null
+  net_income: 1.47
+  dividends: 1.01
+  buybacks_net: null
+  equity_end: 28.18
+financial:
+  bvps: 25.02
+  sustainable_roe: 0.095
+  retention: 0.55
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

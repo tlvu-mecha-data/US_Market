@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SYBT
+name: Stock Yards Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $5.19 (12.6x), book $40.79/share (1.60x; no preferred stock), dividend ~$1.32 (2.0%). ROE 11.8-17.1% every year 2016-25 (13.9% in 2025). Sept 30, 2026: assets $10.3bn, goodwill and intangibles
+  $281m (tangible book ~$31.7/share), unrealized bond losses $79m. Diluted shares rose from 22.8m (2020) to 29.5m (2025) through share-funded deals. Price is down 26% from a 52-week high of $88.'
+market:
+  price: 65.24
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 31.07
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.8
+  dividends: 0.69
+  buybacks_net: null
+  equity_end: 13.88
+- year: 2017
+  revenue: null
+  net_income: 1.66
+  dividends: 0.78
+  buybacks_net: null
+  equity_end: 14.71
+- year: 2018
+  revenue: null
+  net_income: 2.42
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 16.11
+- year: 2019
+  revenue: null
+  net_income: 2.89
+  dividends: 1.02
+  buybacks_net: null
+  equity_end: 17.97
+- year: 2020
+  revenue: null
+  net_income: 2.59
+  dividends: 1.35
+  buybacks_net: null
+  equity_end: 19.42
+- year: 2021
+  revenue: null
+  net_income: 2.97
+  dividends: 1.1
+  buybacks_net: null
+  equity_end: 25.41
+- year: 2022
+  revenue: null
+  net_income: 3.21
+  dividends: 1.14
+  buybacks_net: null
+  equity_end: 25.99
+- year: 2023
+  revenue: null
+  net_income: 3.67
+  dividends: 1.18
+  buybacks_net: null
+  equity_end: 29.26
+- year: 2024
+  revenue: null
+  net_income: 3.89
+  dividends: 1.22
+  buybacks_net: null
+  equity_end: 31.96
+- year: 2025
+  revenue: null
+  net_income: 4.75
+  dividends: 1.26
+  buybacks_net: null
+  equity_end: 36.49
+financial:
+  bvps: 40.79
+  sustainable_roe: 0.13
+  retention: 0.72
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

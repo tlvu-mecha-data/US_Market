@@ -1,0 +1,92 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: EFSC
+name: Enterprise Financial Services Corp
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $4.99 (10.3x), common book $51.58/share (1.00x) after taking out $72m of preferred stock (Webull''s $53.59 includes it), dividend ~$1.38 (2.7%). ROE 7.6-15.5% 2016-25 (~11.5%). Diluted shares
+  grew from 20.3m (2016) to 37.2m (2025) through share-funded bank purchases. Sept 30, 2026: assets $17.8bn, goodwill and intangibles $434m (tangible common book ~$39.5/share), unrealized bond losses $184m.
+  Trailing EPS is below 2025''s $5.31 because loan-loss provisions rose to $14m and $18m in Q2 and Q3 2026 (from $7-9m a quarter) and fee income fell to ~$13m a quarter (from $19-25m); net interest income
+  kept rising, to $175m in Q3 2026 (Webull quarterly income statements).'
+market:
+  price: 51.49
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 35.77
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.41
+  dividends: 0.41
+  buybacks_net: null
+  equity_end: 19.31
+- year: 2017
+  revenue: null
+  net_income: 2.07
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 23.76
+- year: 2018
+  revenue: null
+  net_income: 3.83
+  dividends: 0.47
+  buybacks_net: null
+  equity_end: 26.47
+- year: 2019
+  revenue: null
+  net_income: 3.55
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 32.67
+- year: 2020
+  revenue: null
+  net_income: 2.76
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 34.57
+- year: 2021
+  revenue: null
+  net_income: 3.86
+  dividends: 0.75
+  buybacks_net: null
+  equity_end: 40.43
+- year: 2022
+  revenue: null
+  net_income: 5.31
+  dividends: 0.9
+  buybacks_net: null
+  equity_end: 40.86
+- year: 2023
+  revenue: null
+  net_income: 5.07
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 45.86
+- year: 2024
+  revenue: null
+  net_income: 4.83
+  dividends: 1.06
+  buybacks_net: null
+  equity_end: 49.31
+- year: 2025
+  revenue: null
+  net_income: 5.31
+  dividends: 1.22
+  buybacks_net: null
+  equity_end: 55.17
+financial:
+  bvps: 51.58
+  sustainable_roe: 0.11
+  retention: 0.72
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

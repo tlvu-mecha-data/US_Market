@@ -10,3 +10,18 @@ Murphy asked to continue all studies. These had only a one-line Too hard reason;
 - KGC: reference $10.23 vs $18.42 (intrinsic $17.06); ~14x mid-cycle owner earnings, ~6%/yr.
 - TLN: reference $114.61 vs $421.49 (intrinsic $322.08); ~16x, ~4%/yr; debt $9.6B vs equity $1.6B.
 - Not written up in this pass: BIP (structure too complex: $65B consolidated debt, $26.7B minorities, units split across BIP/BIPC), FTAI (negative operating cash flow most years), GFI (no recent balance sheet in Webull), BE and RKLB (no profit record to value).
+
+## 2026-12-23 — SYBT (Stock Yards Bancorp) — Watch, buy $41.08 (Duet)
+- Price $65.24 (Webull close 2026-12-22). Louisville bank, ROE 12-17% every year 2016-25, no preferred, 1.6x book; close to passing the 20c test (~16c). ~9%/yr at today's price. Write-up: industries/banks/SYBT/.
+
+## 2026-12-23 — BUSE (First Busey) — Watch, buy $16.46 (Duet)
+- Price $24.36 (Webull close 2026-12-22). Illinois bank, bought CrossFirst in 2025; common book ~$25 after an estimated ~$223m of preferred; ROE ~9-10%; fails the 20c test. ~10%/yr at today's price. Write-up: industries/banks/BUSE/.
+
+## 2026-12-23 — NWBI (Northwest Bancshares) — Watch, buy $6.92 (Duet)
+- Price $12.66 (Webull close 2026-12-22). Pennsylvania/Ohio bank at about book value; ROE ~7.5% for a decade, earnings and book per share flat; pays most profit as a 6.3% dividend. ~7%/yr at today's price. Write-up: industries/banks/NWBI/.
+
+## 2026-12-23 — EFSC (Enterprise Financial) — Watch, buy $38.79 (Duet)
+- Price $51.49 (Webull close 2026-12-22). St. Louis business bank at 1.0x common book (after $72m preferred); ROE ~11.5%; fails the 20c test (~10c). 2026 profit dip came from higher loan-loss provisions and lower fee income. ~13%/yr at today's price. Write-up: industries/banks/EFSC/.
+
+## 2026-12-23 — SRCE (1st Source) — Watch, buy $50.78 (Duet)
+- Price $75.15 (Webull close 2026-12-22). Indiana bank with national equipment and aircraft lending; ROE 12-13% since 2021, no preferred, shares shrinking; close to passing the 20c test (~15c). ~10.5%/yr at today's price. Write-up: industries/banks/SRCE/.
