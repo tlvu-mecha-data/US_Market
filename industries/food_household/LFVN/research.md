@@ -27,3 +27,7 @@ Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Wa
 
 ## 4. Verdict
 **Watch** at $2.48. Debt-free and returns its cash, but profit is a thin 2-3% of sales and sales are falling fast this year.
+
+## Filing check (2026-12-23)
+- [Fact] Q1 FY2027 results release (Nov 2026, via Finviz): revenue $37.1M (-22.0% from $47.6M), GAAP operating loss $0.1M after a $1.0M inventory write-down for the MindBody GLP-1 product, net loss $0.2M, diluted shares 12.46M, adjusted EBITDA $1.9M, stock pay $0.3M; cash $13.7M, no debt; no buybacks; no guidance; Terrence Moorehead named as President and CEO.
+- Starting figure: GAAP operating profit (~$5M normal), stock pay inside; shares and cash match. Q1 before the write-down ran at ~$4-5M a year of operating profit, at the low end of the $5M used. **Buy price holds at $2.48**, but sales are falling fast; recheck after Q2 FY2027.
