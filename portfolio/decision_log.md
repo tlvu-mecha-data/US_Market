@@ -2200,3 +2200,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — CTNT — Too hard (Duet tech large, gap queue micro-cap)
 - CTNT: Too hard (dilution). revenue about $5M on the gap list; gap list screen: losing money; thin trading ~$39K/day; losses (EPS TTM -10397.6); price $1.5 vs a 52-week high of $63600, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $2.2M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — CDTG — Too hard (Duet tech large, gap queue micro-cap)
+- CDTG: Too hard (dilution). revenue about $102M on the gap list; gap list screen: losing money; thin trading ~$44K/day; losses (EPS TTM -21); price $0.8002 vs a 52-week high of $15.12, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $2.1M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
