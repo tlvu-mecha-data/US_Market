@@ -1396,7 +1396,7 @@ G-1394,SLQT,"SelectQuote, Inc.",insurance,Insurance brokers,NYSE,60,under $300M,
 G-1395,NCTY,The9 LTD,banks,Specialty and consumer finance,Nasdaq,60,under $300M,4,yes,185821,,fail,dilution 47%/yr; cash ~0 months of losses; insiders 15%; data gaps: currency CNY,True,Duet,claimed (HC large lane)
 G-1396,KULR,"KULR Technology Group, Inc.",tech_hardware,Electronic components,NYSE,60,under $300M,17,no,960017,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1397,IH,iHuman Inc.,business_services,Education,NYSE,60,under $300M,113,no,17134,,,losing money; thin trading ~$17K/day,True,Duet,claimed (HC small lane)
-G-1398,PVL,Permianville Royalty Trust,energy,Oil and gas producers,NYSE,60,under $300M,9,yes,122468,,pass,insiders 5%,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1398,PVL,Permianville Royalty Trust,energy,Oil and gas producers,NYSE,60,under $300M,9,yes,122468,,pass,insiders 5%,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1399,SEV,Aptera Motors Corp,autos,Auto makers,Nasdaq,60,under $300M,,no,360771,yes,,,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1400,TREO,Tactical Resources Corp.,materials,Metals mining,Nasdaq,59,under $300M,,,340684,yes,,,True,Duet tech large,done: Too hard
 G-1401,YIBO,Planet Image International Ltd,tech_hardware,Networking and peripherals,Nasdaq,59,under $300M,69,no,5284,,,losing money; thin trading ~$5K/day,True,Duet,done: Too hard (loss-making)
