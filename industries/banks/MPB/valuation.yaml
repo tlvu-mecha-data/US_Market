@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: MPB
+name: Mid Penn Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $2.88 (10.1x), 2025 EPS $2.55; book $35.62/share (0.82x; equity $902.6m over 25.34m shares, no preferred stock). Dividend $0.92 a year at the current $0.23 a quarter (3.1%). ROE 7.1-11.1%
+  every year 2016-25 (7.7% in 2025); Q2 and Q3 2026 earned $21.7m and $21.6m (about 9.6% a year on book), Q1 2026 only $8.7m with higher costs around the 1st Colonial deal. Sept 30, 2026: assets $7.14bn,
+  goodwill $157.1m and intangibles $29.5m (tangible book ~$28.26/share, 1.03x), unrealized securities losses $25.9m. Share count grew fast through share-funded deals: diluted 4.2m (2016), 8.4m (2020), 22.0m
+  (2025), 25.6m (Q3 2026); capital surplus per share rose from $9.61 to $25.57, so most book growth came from issuing shares, not earnings. Price is down 24% from a 52-week high of $38.65. Risk screen:
+  Webull stock news was empty; Benzinga via search shows the 1st Colonial cash-and-stock deal (~$101m) approved by regulators in Feb 2026 and a buyback reauthorized for up to $50m more in April 2026; filings
+  list shows regular 10-K and 10-Qs; no going-concern, delisting, auditor change or regulator action found, but I did not read the filings.'
+market:
+  price: 29.24
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 25.34
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.85
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 16.65
+- year: 2017
+  revenue: null
+  net_income: 1.67
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 17.85
+- year: 2018
+  revenue: null
+  net_income: 1.48
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 26.38
+- year: 2019
+  revenue: null
+  net_income: 2.08
+  dividends: 0.69
+  buybacks_net: null
+  equity_end: 28.05
+- year: 2020
+  revenue: null
+  net_income: 3.1
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 30.37
+- year: 2021
+  revenue: null
+  net_income: 2.71
+  dividends: 0.79
+  buybacks_net: null
+  equity_end: 30.71
+- year: 2022
+  revenue: null
+  net_income: 3.44
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 32.24
+- year: 2023
+  revenue: null
+  net_income: 2.29
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 32.72
+- year: 2024
+  revenue: null
+  net_income: 2.9
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 33.84
+- year: 2025
+  revenue: null
+  net_income: 2.55
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 35.32
+financial:
+  bvps: 35.62
+  sustainable_roe: 0.09
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

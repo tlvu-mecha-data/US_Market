@@ -1,0 +1,97 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FINV
+name: FinVolution Group
+industry: consumer_finance
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Figures are per ADS; Webull''s annual and quarterly statements are in Chinese yuan (CNY), the price and the snapshot are in USD. One ADS = 5 shares [Inference: Webull EPS per ADS CNY 9.53 vs CNY
+  1.91 per share for 2025]. bvps is Webull''s snapshot book of $10.31 per ADS (0.28x); the Sept 30, 2026 balance sheet gives CNY 16.81bn of shareholders'' equity (CNY 108m minority interest and no preferred
+  left out) over 1,216.4m shares, CNY 69.08 per ADS. Shares in the spec are ADS equivalents (1,216.4m / 5 = 243.3m); Webull''s snapshot shows 236.1m. TTM EPS $0.86 per ADS (3.4x), 2025 $1.36 (snapshot).
+  Webull''s yield is 10.4%; DPS in hist is CNY per ADS from Webull''s income statements (2025 shows only CNY 0.306, likely one payment [Inference]). ROE 15.7-26.2% 2020-25 (15.7% in 2025) but the four quarters
+  to Sept 2026 earned CNY 1.49bn, about 8.9% on book, and Q3 2026 profit was CNY 206m vs CNY 425-442m in the three quarters before; the Q2 call cited a credit incident hurting risk and funding in China
+  and new rate caps in the Philippines (Benzinga). Overseas (Indonesia, Australia, Philippines) was 27% of revenue in Q2 2026. Diluted shares fell from 1,599.6m (2018) to 1,244.2m (Q3 2026) through buybacks.
+  Goodwill CNY 75m, intangibles CNY 197m; debt CNY 1.54bn; cash CNY 4.36bn. Price is down 51% from a 52-week high of $6.01. Risk screen: Webull news shows Q3 2026 adjusted EPS down 56% and sales down 22%
+  with full-year guidance affirmed; filings list shows regular 20-F and 6-Ks; I could not read the Q3 results exhibit, so delinquency, funding and dividend details, the auditor and VIE terms are not checked;
+  no going-concern, delisting or reverse split found.'
+market:
+  price: 2.94
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 243.29
+history:
+- year: 2016
+  revenue: null
+  net_income: -0.2
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.58
+- year: 2017
+  revenue: null
+  net_income: -12.76
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.05
+- year: 2018
+  revenue: null
+  net_income: 7.72
+  dividends: 0
+  buybacks_net: null
+  equity_end: 19.92
+- year: 2019
+  revenue: null
+  net_income: 7.64
+  dividends: 0
+  buybacks_net: null
+  equity_end: 25.98
+- year: 2020
+  revenue: null
+  net_income: 6.61
+  dividends: 1.11
+  buybacks_net: null
+  equity_end: 29.76
+- year: 2021
+  revenue: null
+  net_income: 8.46
+  dividends: 1.31
+  buybacks_net: null
+  equity_end: 37.16
+- year: 2022
+  revenue: null
+  net_income: 7.79
+  dividends: 1.48
+  buybacks_net: null
+  equity_end: 43.38
+- year: 2023
+  revenue: null
+  net_income: 8.34
+  dividends: 1.71
+  buybacks_net: null
+  equity_end: 51.83
+- year: 2024
+  revenue: null
+  net_income: 9.03
+  dividends: 2.02
+  buybacks_net: null
+  equity_end: 60.04
+- year: 2025
+  revenue: null
+  net_income: 9.53
+  dividends: 0.306
+  buybacks_net: null
+  equity_end: 65.31
+financial:
+  bvps: 10.31
+  sustainable_roe: 0.07
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

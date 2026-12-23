@@ -1,0 +1,96 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BUR
+name: Burford Capital Limited
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'Litigation finance results are ruled by fair-value marks on court cases: a divided 2nd Circuit panel overturned the $16.1bn YPF judgment against Argentina in March 2026, and Burford''s
+  equity fell from $2.45bn (Dec 2025) to $0.85bn (Sept 2026) after a $1.61bn nine-month loss; debt of $2.30bn is now 2.7x Burford''s equity, and what the remaining case book is worth cannot be pinned down.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Not a bank or insurer: Guernsey-based litigation finance and legal-asset manager (Webull lists it under investment management); filed here under asset managers as the closest allowed industry. Webull''s
+  statements stop at Dec 2025 (2025 EPS $0.28, book $11.18/share before the YPF loss), so the latest figures come from the Sept 30, 2026 10-Q read on the SEC site: Burford equity $848.0m (no preferred;
+  $660.2m minority interest left out) on 219.6m shares = $3.86/share, price 0.81x book; nine-month 2026 loss to Burford holders $1,606.5m, diluted EPS -$7.33; capital provision income for the nine months
+  -$2,249.7m; total assets $4.20bn, debt $2.30bn, cash $463.8m. Dividend $0.125 a year 2018-25 (Webull); $13.7m paid in the first nine months of 2026, no new dividend seen. ROE 21-36% in 2016-19 and 2023
+  (big case wins), -1.4% to 8% in 2020-22 and 2024-25. Diluted shares rose from 204.7m (2016) to 224.6m (2025). Price down from a 52-week high of $9.97; it fell over 47% on the March 27, 2026 ruling (Benzinga
+  on Webull). Risk screen: YPF judgment struck by the 2nd Circuit (March 2026); Q1 and Q2 2026 earnings misses; Wedbush cut to Neutral with a $3.65 target (Oct 2026); no going-concern, delisting, reverse-split
+  or auditor notices seen in Webull news or the filing list; did not read the 10-Q''s notes on YPF appeal options (en banc or Supreme Court), debt covenants or the remaining YPF carrying value.'
+market:
+  price: 3.135
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 219.6
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.5289
+  dividends: 0.0915
+  buybacks_net: null
+  equity_end: 2.8629
+- year: 2017
+  revenue: null
+  net_income: 1.1972
+  dividends: 0.11
+  buybacks_net: null
+  equity_end: 3.8349
+- year: 2018
+  revenue: null
+  net_income: 1.5067
+  dividends: 0.125
+  buybacks_net: null
+  equity_end: 6.2344
+- year: 2019
+  revenue: null
+  net_income: 1.3717
+  dividends: 0.0417
+  buybacks_net: null
+  equity_end: 7.0112
+- year: 2020
+  revenue: null
+  net_income: 0.6523
+  dividends: 0.125
+  buybacks_net: null
+  equity_end: 8.0473
+- year: 2021
+  revenue: null
+  net_income: -0.1313
+  dividends: 0.125
+  buybacks_net: null
+  equity_end: 7.7419
+- year: 2022
+  revenue: null
+  net_income: 0.1375
+  dividends: 0.125
+  buybacks_net: null
+  equity_end: 7.9722
+- year: 2023
+  revenue: null
+  net_income: 2.7376
+  dividends: 0.125
+  buybacks_net: null
+  equity_end: 10.4623
+- year: 2024
+  revenue: null
+  net_income: 0.6562
+  dividends: 0.125
+  buybacks_net: null
+  equity_end: 11.0264
+- year: 2025
+  revenue: null
+  net_income: 0.2786
+  dividends: 0.125
+  buybacks_net: null
+  equity_end: 11.1834
+financial:
+  bvps: 3.86
+  sustainable_roe: 0.05
+  retention: 0.9
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

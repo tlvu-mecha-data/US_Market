@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: UVSP
+name: Univest Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.35 (10.4x), 2025 EPS $3.13; book $34.76/share (1.00x; no preferred stock; Sept 30, 2026 equity $949.2m on 27.31m shares), dividend $0.88 in 2025 and ~$0.92 a year now per Webull yield
+  (2.7%). ROE 4.5% (2016, deal year), 6.9% (2020), otherwise 8.0-12.5%, 8.8-9.9% in 2023-25. Goodwill and intangibles $183.4m (tangible book ~$28.04/share), unrealized losses in equity $32.8m. Diluted shares
+  rose from 22.9m (2016) to 26.7m (2017) through a share-funded deal, held near 29.3-29.6m in 2018-24, 29.0m in 2025, and common shares out are 27.31m now after buybacks (treasury stock $119.9m). Q2 2026
+  included a $5.2m write-down on a foreclosed Princeton office building and a $28.6m commercial loan put on nonaccrual with a $9.8m reserve (call summary on Webull news). Assets $8.6bn, loans $6.93bn, deposits
+  $7.35bn. Price down from a 52-week high of $44.97. Risk screen: Webull news (call summary, analyst moves, Piper Sandler cut its target to $45 in Nov 2026) and filings (10-K, 10-Qs through Sept 2026) show
+  regular results only; no going-concern, delisting, auditor change, reverse split, big share issuance or merger seen; the office-loan problem above is the one credit flag; lawsuits and related-party loans
+  not checked.'
+market:
+  price: 34.69
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 27.31
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.8433
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 19.0004
+- year: 2017
+  revenue: null
+  net_income: 1.6357
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 20.5685
+- year: 2018
+  revenue: null
+  net_income: 1.7161
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 21.3227
+- year: 2019
+  revenue: null
+  net_income: 2.5288
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 23.0145
+- year: 2020
+  revenue: null
+  net_income: 1.6006
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 23.6379
+- year: 2021
+  revenue: null
+  net_income: 3.1053
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 26.2298
+- year: 2022
+  revenue: null
+  net_income: 2.6436
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 26.5271
+- year: 2023
+  revenue: null
+  net_income: 2.4076
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 28.4364
+- year: 2024
+  revenue: null
+  net_income: 2.5826
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 30.5483
+- year: 2025
+  revenue: null
+  net_income: 3.132
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 33.5022
+financial:
+  bvps: 34.76
+  sustainable_roe: 0.1
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

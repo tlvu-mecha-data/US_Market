@@ -1,0 +1,61 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SWRD
+name: Stewards, Inc.
+industry: consumer_finance
+type: financial
+status: too_hard
+too_hard_reason: 'New Nasdaq listing (trading since Sept 10, 2026) with losses: nine-month 2026 net loss $32.3m on revenue of $10.7m, accumulated deficit $91.3m, negative working capital of $25.8m and missed
+  payments after Sept 30, 2026 (10-Q); Webull has no financial statements after 2021; business is a mix of revenue-based financing, real estate and digital-asset plans, so normal earnings can''t be pinned
+  down.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Filed under consumer_finance as the closest allowed industry: it lends to small businesses through revenue-based financing and also owns income property and plans digital-asset services (Webull
+  profile). Webull returned statements only for 2018-21 (2021: revenue $1.8m, loss $2.0m, equity -$1.5m), so the current figures come from the Sept 30, 2026 10-Q: total assets $265.3m, liabilities $216.0m,
+  equity $40.8m (plus $8.5m redeemable minority interest in mezzanine, left out), 218.6m shares at Sept 30 and 219.8m on Nov 13, 2026 (spec uses 219.8m; Webull snapshot shows 292.0m total shares). Book
+  about $0.19/share (13x). EPS not meaningful: nine-month loss $32.3m (about -$0.15/share [Inference]). No dividend. Shares rose from 22.0m (2021) to 219.8m, including 7.26m for the Envy deal and 2.0m for
+  Simplified Companies in 2026, with 7.0m more held in escrow. Price range $1.00-$7.00 over 52 weeks. Risk screen: 10-Q says management''s plans alleviated substantial doubt about going concern, but reports
+  a $20.1m required redemption liability, missed payments, about $443k of unpaid interest to related party Stewards International Funds PCC (which committed $24.0m, $1.4m received), warrants tied to a debt
+  facility, a $6.05m convertible note (Oct 2026) and $5.0m of secured convertibles due Jan 23, 2027; it dropped a planned apartment purchase in Dec 2026 (Benzinga); auditor not checked.'
+market:
+  price: 2.49
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 219.82
+history:
+- year: 2018
+  revenue: null
+  net_income: -0.19
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.0
+- year: 2019
+  revenue: null
+  net_income: -0.26
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.01
+- year: 2020
+  revenue: null
+  net_income: -0.01
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.02
+- year: 2021
+  revenue: null
+  net_income: -0.1
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.07
+financial:
+  bvps: 0.19
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

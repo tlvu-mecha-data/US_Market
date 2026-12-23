@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ALRS
+name: Alerus Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.17 (24.8x) is held down by a Q4 2025 loss of $1.28/share, when non-interest income was -$36.9m during a balance sheet repositioning (securities sale, per Benzinga call summary); the three
+  2026 quarters earned $0.89, $0.81 and $0.76 ($2.46 together, about 14% a year on book, helped by a $4.9m reserve release in Q1). Book $23.31/share (1.25x; equity $576.9m over 24.74m shares; Webull shows
+  redeemable preferred $0), dividend $0.88 a year at $0.22 a quarter (3.0%). ROE 10.4-16.7% 2017-22, then 3.2-4.1% 2023-25. Sept 30, 2026: assets $5.40bn, goodwill $85.6m and intangibles $34.9m (tangible
+  book ~$18.44/share, 1.58x), unrealized losses $17.5m. Diluted shares 17.1m (2016-19) to 25.7m (2025) after share-funded deals (HMN Financial in 2024 [Reference]). About 42% of revenue is fees from wealth,
+  retirement and benefits services (Q3 2026 call). Dividends exceeded EPS in 2023-25. Risk screen: Webull stock news empty; search news shows a $200m mixed shelf (Sept 2026), a 1.25m-share buyback (Aug
+  2026), analyst moves, nonperforming loans 0.17% (Q3 call); no going-concern, delisting, auditor change or regulator action found; filings not read.'
+market:
+  price: 29.09
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 24.74
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.82
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.16
+- year: 2017
+  revenue: null
+  net_income: 0.88
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.68
+- year: 2018
+  revenue: null
+  net_income: 1.52
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.52
+- year: 2019
+  revenue: null
+  net_income: 1.69
+  dividends: 0.29
+  buybacks_net: null
+  equity_end: 16.76
+- year: 2020
+  revenue: null
+  net_income: 2.52
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 19.28
+- year: 2021
+  revenue: null
+  net_income: 2.97
+  dividends: 0.63
+  buybacks_net: null
+  equity_end: 20.88
+- year: 2022
+  revenue: null
+  net_income: 2.1
+  dividends: 0.7
+  buybacks_net: null
+  equity_end: 17.85
+- year: 2023
+  revenue: null
+  net_income: 0.58
+  dividends: 0.75
+  buybacks_net: null
+  equity_end: 18.71
+- year: 2024
+  revenue: null
+  net_income: 0.83
+  dividends: 0.79
+  buybacks_net: null
+  equity_end: 19.55
+- year: 2025
+  revenue: null
+  net_income: 0.68
+  dividends: 0.83
+  buybacks_net: null
+  equity_end: 22.24
+financial:
+  bvps: 23.31
+  sustainable_roe: 0.11
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

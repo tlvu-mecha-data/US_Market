@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: MCBS
+name: MetroCity Bankshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.05 (9.7x; Q4 2025 $0.68 per Webull news, Q1-Q3 2026 $0.77, $0.76, $0.84; Webull''s quarterly list repeats Q1 2026 and leaves out Q4 2025), 2025 EPS $2.64; book $20.29/share (1.46x; preferred
+  stock 0 per Webull; Sept 30, 2026 equity $583.9m on 28.78m shares), dividend $0.29 a quarter now ($1.16 a year, 3.9%; Webull yield 4.2%). Q3 2026 tax was only $3.7m on $28.0m pre-tax (13%) against 26-28%
+  in Q1-Q2, so Q3 EPS is flattered. ROE 20.5-27.2% (2016-19), 15.8-23.1% (2020-22), 14.1-16.1% (2023-25), 14.2% in 2025; TTM ~15%. Goodwill $56.0m and intangibles $23.8m appeared with a 2025 acquisition
+  (tangible book ~$17.52/share); diluted shares 25.3-25.8m in 2016-24, 26.0m in 2025 and 29.0m in 2026 (deal paid partly in stock [Inference]; Reference: First IC Corporation, not checked). Revenue rose
+  31-41% a year in 2026 quarters. No debt shown; assets $4.60bn, loans $3.93bn, deposits $3.56bn, cash $302m. Price down from a 52-week high of $37.30. Risk screen: Webull news (earnings reports, KBW target
+  raises) and filings (10-K, 10-Qs through Sept 2026) show regular results only; no going-concern, delisting, auditor change, reverse split or pending merger seen; it is controlled by founders and lends
+  heavily on homes and commercial property to Asian-American communities (Reference, not checked); related-party loans and lawsuits not checked.'
+market:
+  price: 29.635
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 28.78
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.7989
+  dividends: 0.16
+  buybacks_net: null
+  equity_end: 4.2387
+- year: 2017
+  revenue: null
+  net_income: 1.2605
+  dividends: 0.075
+  buybacks_net: null
+  equity_end: 5.3394
+- year: 2018
+  revenue: null
+  net_income: 1.6334
+  dividends: 0.38
+  buybacks_net: null
+  equity_end: 6.6629
+- year: 2019
+  revenue: null
+  net_income: 1.7516
+  dividends: 0.42
+  buybacks_net: null
+  equity_end: 8.489
+- year: 2020
+  revenue: null
+  net_income: 1.4107
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 9.5359
+- year: 2021
+  revenue: null
+  net_income: 2.3926
+  dividends: 0.46
+  buybacks_net: null
+  equity_end: 11.3968
+- year: 2022
+  revenue: null
+  net_income: 2.4369
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 13.8826
+- year: 2023
+  revenue: null
+  net_income: 2.0226
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 15.1363
+- year: 2024
+  revenue: null
+  net_income: 2.5214
+  dividends: 0.83
+  buybacks_net: null
+  equity_end: 16.5869
+- year: 2025
+  revenue: null
+  net_income: 2.6353
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 18.8835
+financial:
+  bvps: 20.29
+  sustainable_roe: 0.14
+  retention: 0.62
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.3
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

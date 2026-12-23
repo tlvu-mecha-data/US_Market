@@ -1,0 +1,93 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SMBK
+name: SmartFinancial, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.68 (10.7x), helped by a low Q3 2026 tax charge ($1.9m on $20.5m pre-tax, against $4.2m on the same pre-tax in Q2); book $33.99/share (1.16x; no preferred stock, $0.1m minority interest
+  left out), dividend $0.36 a year at the current $0.09 a quarter (0.9%). ROE 3.2-10.0% 2016-25 (9.7% in 2025); Q2 2026 net income is about 11.2% a year on book, Q3 12.8% with the low tax. Sept 30, 2026:
+  assets $6.32bn, loans $4.81bn, deposits $5.58bn, goodwill and intangibles $94.0m (tangible book ~$28.50/share), unrealized bond losses $24.2m. Diluted shares rose from 6.1m (2016) to 16.9m (2025) through
+  stock-funded bank deals; flat since 2022. Management aimed for a $4 EPS run rate by Q4 2026 (Q1 call). Price down 27% from a 52-week high of $54.04. Risk screen: Webull news shows a $100m mixed shelf
+  registration (May 2026) and a Raymond James downgrade after Q3 (Oct 2026), analyst targets $52-60; no going-concern, delisting, auditor, lawsuit or regulator items found; did not read the 10-Q.'
+market:
+  price: 39.36
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 17.1
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.7807
+  dividends: 0
+  buybacks_net: null
+  equity_end: 17.8493
+- year: 2017
+  revenue: null
+  net_income: 0.5481
+  dividends: 0
+  buybacks_net: null
+  equity_end: 18.4578
+- year: 2018
+  revenue: null
+  net_income: 1.4462
+  dividends: 0
+  buybacks_net: null
+  equity_end: 20.3116
+- year: 2019
+  revenue: null
+  net_income: 1.89
+  dividends: 0.1
+  buybacks_net: null
+  equity_end: 22.3259
+- year: 2020
+  revenue: null
+  net_income: 1.6201
+  dividends: 0.21
+  buybacks_net: null
+  equity_end: 23.6422
+- year: 2021
+  revenue: null
+  net_income: 2.216
+  dividends: 0.25
+  buybacks_net: null
+  equity_end: 25.5568
+- year: 2022
+  revenue: null
+  net_income: 2.55
+  dividends: 0.29
+  buybacks_net: null
+  equity_end: 25.5876
+- year: 2023
+  revenue: null
+  net_income: 1.6908
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 27.0698
+- year: 2024
+  revenue: null
+  net_income: 2.1416
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 29.0298
+- year: 2025
+  revenue: null
+  net_income: 2.9797
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 32.4369
+financial:
+  bvps: 33.99
+  sustainable_roe: 0.1
+  retention: 0.88
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

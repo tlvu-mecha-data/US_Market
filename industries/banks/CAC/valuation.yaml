@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: CAC
+name: Camden National Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $5.31 (10.0x; Q4 2025 to Q3 2026: $1.33, $1.29, $1.35, $1.34), 2025 EPS $3.84 (Webull normalized $4.14, so 2025 carried one-off costs); book $42.65/share (1.24x; no preferred stock; Sept
+  30, 2026 equity $720.6m on 16.90m shares), dividend $0.42 a quarter ($1.68 a year, 3.2%; Webull yield 3.5%). ROE 7.2% (2017, tax-law charge), 9.2% (2023), otherwise 10.3-12.9%; TTM ~12.7%. Goodwill $151.5m
+  and intangibles $38.5m (tangible book ~$31.40/share), unrealized losses in equity $93.7m. Diluted shares 15.5m (2016), 14.6m (2023-24) after buybacks, then 17.0m in 2025 as revenue jumped from $177m to
+  $256m, which points to a share-funded acquisition in 2025 [Inference; Reference: Northway Financial, not checked]. Assets $7.05bn, loans $4.96bn, deposits $5.85bn. 2023 DPS of $2.10 looks high next to
+  $1.60 and $1.68 around it; taken as Webull shows. Price down from a 52-week high of $61.00. Risk screen: Webull news (Q3 call summary, analyst target raises) and filings (10-K, 10-Qs through Sept 2026)
+  show regular results only; no going-concern, delisting, auditor change, reverse split or pending merger seen; lawsuits and related-party loans not checked.'
+market:
+  price: 52.97
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 16.9
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.5721
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 25.2997
+- year: 2017
+  revenue: null
+  net_income: 1.8192
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 25.9852
+- year: 2018
+  revenue: null
+  net_income: 3.3868
+  dividends: 1.1
+  buybacks_net: null
+  equity_end: 27.952
+- year: 2019
+  revenue: null
+  net_income: 3.694
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 31.2594
+- year: 2020
+  revenue: null
+  net_income: 3.9495
+  dividends: 1.32
+  buybacks_net: null
+  equity_end: 35.5027
+- year: 2021
+  revenue: null
+  net_income: 4.597
+  dividends: 1.41
+  buybacks_net: null
+  equity_end: 36.7229
+- year: 2022
+  revenue: null
+  net_income: 4.1682
+  dividends: 1.6
+  buybacks_net: null
+  equity_end: 30.9788
+- year: 2023
+  revenue: null
+  net_income: 2.9659
+  dividends: 2.1
+  buybacks_net: null
+  equity_end: 33.9878
+- year: 2024
+  revenue: null
+  net_income: 3.6212
+  dividends: 1.68
+  buybacks_net: null
+  equity_end: 36.4372
+- year: 2025
+  revenue: null
+  net_income: 3.8381
+  dividends: 1.68
+  buybacks_net: null
+  equity_end: 41.1572
+financial:
+  bvps: 42.65
+  sustainable_roe: 0.115
+  retention: 0.68
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

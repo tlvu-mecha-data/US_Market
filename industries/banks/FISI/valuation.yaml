@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FISI
+name: Financial Institutions, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $4.03 (8.7x); book $30.82/share on common (1.14x) after taking out $17.3m of preferred stock from equity of $619.0m; dividend $1.28 a year at the current $0.32 a quarter (3.7%). ROE 8.5-16.0%
+  2016-25 except a loss in 2024 (-8.1%), when non-interest income was -$46.7m (Webull) [Inference: a loss on selling bonds to reposition the balance sheet] and diluted shares jumped from 15.7m to 20.3m
+  [Inference: a stock sale]. 2025 ROE 12.5%; Q3 2026 net income to common $19.6m is about 13% a year on common book; management targets at least 12.5% ROE (Q3 call summary). Sept 30, 2026: assets $6.51bn,
+  deposits $5.47bn, goodwill and intangibles $60.1m (tangible book ~$27.75/share), unrealized bond losses $67.5m. Bought back ~500k shares since Dec 2025 (Q1 call). Price down 17% from a 52-week high of
+  $42.25. Risk screen: Webull news shows the banking-as-a-service deposit wind-down completed, $65m of old subordinated debt refinanced, net charge-off guidance of about 0.30%, analyst targets $38-45; no
+  going-concern, delisting, auditor, lawsuit or regulator items found; did not read the 10-Q.'
+market:
+  price: 35.03
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 19.52
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.1026
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 22.0156
+- year: 2017
+  revenue: null
+  net_income: 2.1256
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 23.9359
+- year: 2018
+  revenue: null
+  net_income: 2.3856
+  dividends: 0.94
+  buybacks_net: null
+  equity_end: 24.8793
+- year: 2019
+  revenue: null
+  net_income: 2.9568
+  dividends: 0.99
+  buybacks_net: null
+  equity_end: 27.4292
+- year: 2020
+  revenue: null
+  net_income: 2.2954
+  dividends: 1.03
+  buybacks_net: null
+  equity_end: 29.1962
+- year: 2021
+  revenue: null
+  net_income: 4.7836
+  dividends: 1.07
+  buybacks_net: null
+  equity_end: 32.0818
+- year: 2022
+  revenue: null
+  net_income: 3.5624
+  dividends: 1.14
+  buybacks_net: null
+  equity_end: 26.441
+- year: 2023
+  revenue: null
+  net_income: 3.1538
+  dividends: 1.49
+  buybacks_net: null
+  equity_end: 29.518
+- year: 2024
+  revenue: null
+  net_income: -2.7485
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 28.3407
+- year: 2025
+  revenue: null
+  net_income: 3.613
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 31.7645
+financial:
+  bvps: 30.82
+  sustainable_roe: 0.115
+  retention: 0.68
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

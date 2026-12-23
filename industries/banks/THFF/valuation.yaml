@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: THFF
+name: First Financial Corporation (Indiana)
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $7.69 (8.4x), book $55.54/share (1.17x; equity $660.4m on 11.89m shares, no preferred), dividend $0.56 a quarter or $2.24 a year (3.5%; Webull trailing yield 3.9%). Sept 30, 2026: assets
+  $6.06bn, loans $4.36bn, deposits $4.87bn, goodwill $98.2m and intangibles $17.6m (tangible book ~$45.79/share), unrealized securities losses in equity $124.3m (about $10.45/share). ROE 7.0-13.4% 2016-25
+  (8.8% in 2024, 13.2% in 2025); 2026 quarterly EPS rose from $1.67 to $2.31 as net interest income climbed from $56.9m to $63.5m, and Q3 had a $0.75m provision release, so TTM ROE near 14% on book depressed
+  by bond losses is above the normal record [Inference]. Diluted shares cut from 13.72m (2020) to 11.85m (2025) by buybacks, flat in 2026. Risk screen: the Sept 2026 10-Q (stored SEC copy, first 100k characters)
+  shows nonaccrual loans $19.8m, allowance 1.13% of loans, nine-month net charge-offs $5.2m, the CedarStone Financial purchase closed March 1, 2026, and a pending purchase of First Illinois Corporation
+  (agreed Aug 26, 2026, 70% stock at 0.5727 shares or $44.35 cash a share, closing expected Q1 2027), which will issue new shares; Webull news and a name search since Jan 2026 returned nothing; no going-concern
+  or regulatory orders seen; I did not read the legal proceedings or capital ratios.'
+market:
+  price: 64.9
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 11.89
+history:
+- year: 2016
+  revenue: null
+  net_income: 3.12
+  dividends: 0.99
+  buybacks_net: null
+  equity_end: 33.92
+- year: 2017
+  revenue: null
+  net_income: 2.38
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 33.77
+- year: 2018
+  revenue: null
+  net_income: 3.8
+  dividends: 1.02
+  buybacks_net: null
+  equity_end: 36.06
+- year: 2019
+  revenue: null
+  net_income: 3.8
+  dividends: 1.03
+  buybacks_net: null
+  equity_end: 40.58
+- year: 2020
+  revenue: null
+  net_income: 3.93
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 44.03
+- year: 2021
+  revenue: null
+  net_income: 4.02
+  dividends: 1.06
+  buybacks_net: null
+  equity_end: 46.13
+- year: 2022
+  revenue: null
+  net_income: 5.82
+  dividends: 1.07
+  buybacks_net: null
+  equity_end: 39.44
+- year: 2023
+  revenue: null
+  net_income: 5.08
+  dividends: 1.53
+  buybacks_net: null
+  equity_end: 44.76
+- year: 2024
+  revenue: null
+  net_income: 4.0
+  dividends: 1.86
+  buybacks_net: null
+  equity_end: 46.36
+- year: 2025
+  revenue: null
+  net_income: 6.68
+  dividends: 2.09
+  buybacks_net: null
+  equity_end: 54.78
+financial:
+  bvps: 55.54
+  sustainable_roe: 0.11
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.1
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

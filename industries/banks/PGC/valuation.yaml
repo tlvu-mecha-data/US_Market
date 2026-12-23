@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PGC
+name: Peapack-Gladstone Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.30 (11.1x), Q3 2026 EPS $0.97 (company $0.99); book $38.67/share on common (0.95x) after taking out $50.0m of preferred stock from equity of $735.6m (the preferred is new in 2026; Q3
+  diluted shares of 19.07m vs 17.73m common out suggest it converts into common [Inference], so book per diluted share is lower). Dividend $0.20 a year (0.5%), unchanged since 2016. ROE 5.1-13.8% 2016-25,
+  only 5.6-5.9% in 2024-25; Q3 2026 income to common $18.5m is about 10.8% a year on common book. Sept 30, 2026: assets $8.50bn, loans $7.01bn, deposits $7.36bn, short-term borrowings $281m, goodwill and
+  intangibles $43.1m (tangible book ~$36.24/share), unrealized bond losses $72.4m; wealth assets under administration $13.6bn (Q3 call). Price down 25% from a 52-week high of $49.03. Risk screen: Webull
+  news shows a Raymond James downgrade to Market Perform (Oct 2026) and New York rent-regulated multifamily loans at 11% of loans, down 12% in a year; no going-concern, delisting, auditor, lawsuit or regulator
+  items found; the terms of the 2026 preferred stock were not checked (10-Q not read).'
+market:
+  price: 36.73
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 17.73
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.6032
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 18.7861
+- year: 2017
+  revenue: null
+  net_income: 2.034
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 21.6802
+- year: 2018
+  revenue: null
+  net_income: 2.3067
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 24.2539
+- year: 2019
+  revenue: null
+  net_income: 2.4436
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 26.6105
+- year: 2020
+  revenue: null
+  net_income: 1.3727
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 27.7803
+- year: 2021
+  revenue: null
+  net_income: 2.9349
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 29.7049
+- year: 2022
+  revenue: null
+  net_income: 3.9986
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 29.9201
+- year: 2023
+  revenue: null
+  net_income: 2.7067
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 32.9026
+- year: 2024
+  revenue: null
+  net_income: 1.8491
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 34.4494
+- year: 2025
+  revenue: null
+  net_income: 2.1029
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 37.4875
+financial:
+  bvps: 38.67
+  sustainable_roe: 0.09
+  retention: 0.93
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

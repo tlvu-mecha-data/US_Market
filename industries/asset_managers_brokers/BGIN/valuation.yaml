@@ -1,0 +1,72 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BGIN
+name: Bgin Blockchain Ltd.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'Not a financial company: it designs and sells crypto mining machines (ICERIVER brand, for KAS, ALPH and RXD coins) and mines crypto in Hong Kong. Revenue swung from $15m (2022) to $257m
+  (2023), $302m (2024) and $67m (2025) with a $177m loss in 2025; results follow coin prices and machine demand, and operating cash flow was negative every year 2020-25, so normal earnings can''t be pinned
+  down.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Filed under asset_managers_brokers only as the closest allowed industry; it is a crypto mining hardware maker and miner (Webull tags: fintech infrastructure, blockchain and cryptocurrency), not
+  a financial firm. Webull snapshot book is $0.09/share (73x book); Webull''s 2025 annual book per share was $0.48; Webull returned no quarterly balance sheet, so equity, debt and preferred are not checked.
+  TTM EPS -$0.23, 2025 EPS -$1.62 (net loss $176.9m on revenue $67.4m, gross loss $75.6m, $42.6m of unusual charges); 2023 EPS $1.23 and 2024 $0.58. ROE 177% (2023), 37% (2024), -134% (2025). No dividend
+  shown. Shares: diluted 113.1m in 2020-24, 109.1m in 2025; snapshot total 113.1m, of which 43.4m outstanding as float [Inference]. Market value about $764m. Price is near its 52-week high ($1.55-$6.96).
+  Risk screen: news shows only big daily moves (down 20.8% Dec 15, down 6.5% Dec 23, 2026); filings are a 20-F (Apr 2026) and many 6-Ks, which I did not read, so going-concern language, auditor, related-party
+  dealings, share issuance and listing status are not checked.'
+market:
+  price: 6.75
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 113.14
+history:
+- year: 2020
+  revenue: null
+  net_income: 0.02
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.02
+- year: 2021
+  revenue: null
+  net_income: 0.07
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.09
+- year: 2022
+  revenue: null
+  net_income: 0.0
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.08
+- year: 2023
+  revenue: null
+  net_income: 1.23
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.32
+- year: 2024
+  revenue: null
+  net_income: 0.58
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.85
+- year: 2025
+  revenue: null
+  net_income: -1.62
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.48
+financial:
+  bvps: 0.09
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

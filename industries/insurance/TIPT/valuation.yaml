@@ -1,0 +1,96 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: TIPT
+name: Tiptree Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: 'No longer an operating business: Tiptree sold its insurer Fortegra to DB Insurance for $1.65bn (closed May 29, 2026) and its mortgage unit (May 1, 2026), and is now a holding company with
+  ~$21.36 a share in cash and short-term securities that it plans to redeploy (it agreed in July 2026 to buy Universal Shield Insurance Group for $100m); future earnings depend on deals not yet made, and
+  the ten-year record belongs to businesses it no longer owns.'
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Insurance holding company before 2026; now mostly cash. Sept 30, 2026 (Webull balance sheet): equity $902.5m (no preferred, no minority interest) on 36.88m shares = $24.47/share, price 0.72x book;
+  cash $198.3m plus current marketable securities $589.6m = $21.36/share, plus $122.1m of longer-term corporate securities; total liabilities $42.3m, no debt. TTM EPS $11.05 is almost all the after-tax
+  gain of $372.8m on the Fortegra sale (10-Q); continuing operations earned $0.12 a share in Q3 2026 and lost $0.17-0.25 a share in each of the three quarters before (Webull). Dividend $0.24 a year at $0.06
+  a quarter (1.4%). ROE -7.4% to 9.9% in 2016-25 (Webull, old Fortegra-era group). Bought back 1.0m shares for $17.3m in the first nine months of 2026 (10-Q). Diluted shares 31.8m (2016) to 37.6m (2025).
+  Risk screen: no going-concern, delisting, reverse-split or auditor items in Webull news or the filing list; Universal Shield deal status, any plan for a special payout, and management pay or related-party
+  terms (management fees, controlling holders) were not checked.'
+market:
+  price: 17.665
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 36.88
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.7971
+  dividends: 0.1
+  buybacks_net: null
+  equity_end: 10.3366
+- year: 2017
+  revenue: null
+  net_income: 0.1237
+  dividends: 0.12
+  buybacks_net: null
+  equity_end: 10.0679
+- year: 2018
+  revenue: null
+  net_income: 0.6894
+  dividends: 0.135
+  buybacks_net: null
+  equity_end: 10.7917
+- year: 2019
+  revenue: null
+  net_income: 0.5173
+  dividends: 0.155
+  buybacks_net: null
+  equity_end: 11.5171
+- year: 2020
+  revenue: null
+  net_income: -0.8611
+  dividends: 0.16
+  buybacks_net: null
+  equity_end: 10.8971
+- year: 2021
+  revenue: null
+  net_income: 1.111
+  dividends: 0.16
+  buybacks_net: null
+  equity_end: 11.2224
+- year: 2022
+  revenue: null
+  net_income: -0.2329
+  dividends: 0.21
+  buybacks_net: null
+  equity_end: 10.921
+- year: 2023
+  revenue: null
+  net_income: 0.3802
+  dividends: 0.21
+  buybacks_net: null
+  equity_end: 11.3414
+- year: 2024
+  revenue: null
+  net_income: 1.4473
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 12.2853
+- year: 2025
+  revenue: null
+  net_income: 0.9299
+  dividends: 0.24
+  buybacks_net: null
+  equity_end: 13.445
+financial:
+  bvps: 24.47
+  sustainable_roe: 0.05
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

@@ -1,0 +1,57 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: AGBK
+name: AGI Inc (Agibank)
+industry: banks
+type: financial
+status: too_hard
+too_hard_reason: Brazilian payroll and benefit-secured lender listed only in February 2026, with four years of figures; its core INSS (social security) loans were suspended twice in 2025 and a federal audit
+  court ruling in April 2026 proposed a market-wide pause on new INSS-linked loans, pre-tax profit fell from BRL 1.34bn in 2025 to BRL 115-216m a quarter in 2026, and one founder controls ~94.5% of votes;
+  normal earnings can't be pinned down.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Statements in Brazilian reais (BRL), price in USD. Webull snapshot: TTM EPS $1.16 (4.3x), book $6.13/share (0.81x), no dividend. Sept 30, 2026: shareholders'' equity BRL 5.06bn on 159.58m shares
+  = BRL 31.70/share (no preferred, no minority interest), intangibles BRL 224m, no goodwill; Webull''s USD and BRL 2025 EPS ($1.18 vs BRL 6.49) imply about BRL 5.5 per dollar [Inference]. Assets BRL 54.6bn,
+  mostly loans and receivables (BRL 37.0bn), debt BRL 10.4bn. EPS BRL 1.06 (2022), 2.64 (2023), 4.95 (2024), 6.49 (2025); ROE 42% (2024) and 36% (2025). In 2026 pre-tax profit was BRL 216m, 115m and 187m
+  in Q1-Q3 (vs BRL 1.34bn for 2025), with net income of BRL 187m, 200m and 276m held up by tax credits; other charges (likely loan-loss provisions [Inference]) were BRL 652m, 737m and 813m a quarter. Webull
+  shows a flat 159.9m diluted shares for 2022-25 and 134-152m in 2026 quarters, so per-share history before the IPO is not exact. 2022 left out (no book per share). Price far below the $15-18 IPO range
+  (Benzinga) and down from a 52-week high of $12.21 (low $4.43). Risk screen: the Nov 2026 20-F/A corrects cash-flow line items and ticks the boxes for an error correction and a restatement needing a pay-clawback
+  review; it describes INSS suspensions of the bank''s payroll-loan and benefit services in Aug and Dec 2025 (lifted after settlements), a federal audit (CGU), a Congressional inquiry and the April 2026
+  TCU ruling; founder Marciano Testa holds all Class B shares (~94.5% of votes, controlled company); Susquehanna cut its target to $10 (Nov 2026); I did not read the Q3 release (stored 6-K had only the
+  cover) or the controls section.'
+market:
+  price: 4.98
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 159.58
+history:
+- year: 2023
+  revenue: null
+  net_income: 2.64
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.18
+- year: 2024
+  revenue: null
+  net_income: 4.95
+  dividends: 0
+  buybacks_net: null
+  equity_end: 14.77
+- year: 2025
+  revenue: null
+  net_income: 6.49
+  dividends: 0
+  buybacks_net: null
+  equity_end: 20.49
+financial:
+  bvps: 6.13
+  sustainable_roe: 0.15
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: KEEL
+name: Keel Infrastructure Corp.
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'Not a financial firm: former bitcoin miner Bitfarms turning its power sites into AI/HPC data centers. Lost money in 6 of 9 years (EPS -$1.15 in 2022, -$0.52 in 2025, nine-month 2026 net
+  loss $273m), stopped US mining in 2026, no signed HPC lease seen in the Sept 2026 10-Q, and funded by $1.02bn of convertible debt; normal earnings can''t be pinned down.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Listed among financials in the queue, but Webull''s profile shows Keel Infrastructure (formerly Bitfarms), a New York digital infrastructure and energy company that owns power plants and data centers
+  for bitcoin mining and planned AI/HPC use, so it is filed under asset managers and brokers only because no listed industry fits; it is not a financial or property company. TTM EPS -$0.76, 2025 EPS -$0.52
+  (net loss $284.5m on revenue $229.3m, gross profit -$18.9m). Book $0.44/share (3.25x; equity $273.6m on 617.7m shares, no preferred, accumulated deficit $885.5m), no dividend. ROE -75% to +12% in 2018-25,
+  negative in five of those eight years. Diluted shares rose from 57.1m (2017) to 551.7m (2025) and 617.7m now. Sept 30, 2026: cash $815.8m, total debt $1.02bn (convertible senior notes per the 10-Q; long-term
+  debt was $572.4m at end-2025), property $318.4m. Price down from a 52-week high of $7.37 (low $1.13). Risk screen: the Sept 2026 10-Q (stored SEC copy, first 100k characters) shows it became a Delaware
+  parent of Bitfarms on April 1, 2026, ended US bitcoin mining in April-June 2026 while keeping Canadian mining, a Q3 net loss of $62.7m, and no going-concern, reverse split or delisting language in the
+  part read; news shows Keefe Bruyette cut its target to $2 (Dec 22) and new coverage from KeyBanc and D. Boral; I did not read the legal proceedings section or the note terms.'
+market:
+  price: 1.44
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 617.72
+history:
+- year: 2017
+  revenue: null
+  net_income: 0.09
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.49
+- year: 2018
+  revenue: null
+  net_income: -0.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.27
+- year: 2019
+  revenue: null
+  net_income: 0.04
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.34
+- year: 2020
+  revenue: null
+  net_income: -0.19
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.17
+- year: 2021
+  revenue: null
+  net_income: 0.13
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.17
+- year: 2022
+  revenue: null
+  net_income: -1.15
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.14
+- year: 2023
+  revenue: null
+  net_income: -0.21
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.88
+- year: 2024
+  revenue: null
+  net_income: -0.07
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.28
+- year: 2025
+  revenue: null
+  net_income: -0.52
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.93
+financial:
+  bvps: 0.44
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

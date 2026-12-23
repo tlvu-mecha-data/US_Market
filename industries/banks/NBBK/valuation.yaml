@@ -1,0 +1,66 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: NBBK
+name: NB Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $1.67 (12.0x; Q4 2025 to Q3 2026: $0.20, $0.36, $0.53, $0.58), 2025 EPS $1.34 (Webull normalized $1.66; 2025 had $17.3m of unusual costs tied to buying Provident Bancorp); book $19.57/share
+  (1.03x; preferred stock 0 per Webull; Sept 30, 2026 equity $857.4m, already net of $40.7m of ESOP debt, on 43.82m shares), dividend $0.07 a quarter ($0.28 a year, 1.4%). Webull shows no dividend for 2021-24.
+  History only 2021-25: Needham Bank converted from a mutual and went public in late 2023, so book per share for 2021-22 is not comparable (Webull divides pre-IPO equity by post-IPO shares) and 2023 EPS
+  of $0.23 was hit by IPO-year costs. ROE 9.0% (2022), 1.8% (2023), 5.5% (2024), 6.2% (2025); Q3 2026 net income $23.1m is ~10.8% annualized on book, so returns are rising but unproven. [Fact] It completed
+  the Provident Bancorp (BankProv) acquisition on Nov 15, 2025 for $111.8m cash plus 5,943,682 shares ($114.7m) and bought back 2,207,236 shares for $46.3m in the first nine months of 2026 (Q3 2026 10-Q).
+  Goodwill $16.5m and intangibles $16.6m (tangible book ~$18.81/share). Diluted average shares 39.8m in Q3 2026 against 43.82m out (the gap is likely unallocated ESOP and unvested shares [Inference]). Assets
+  $7.68bn. Risk screen: Webull news (analyst moves only; KBW cut its target to $24 in Oct 2026) and filings (10-K, 10-Qs through Sept 2026) plus the Q3 10-Q show the Provident deal and buybacks; no going-concern,
+  delisting, auditor change, reverse split or pending merger seen (the last part of the 10-Q was not read); Provident''s past crypto-related lending problems and lawsuits were not checked.'
+market:
+  price: 20.07
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 43.82
+history:
+- year: 2021
+  revenue: null
+  net_income: 0.5263
+  dividends: 0
+  buybacks_net: null
+  equity_end: 7.9549
+- year: 2022
+  revenue: null
+  net_income: 0.7333
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.3923
+- year: 2023
+  revenue: null
+  net_income: 0.2338
+  dividends: 0
+  buybacks_net: null
+  equity_end: 17.7484
+- year: 2024
+  revenue: null
+  net_income: 1.07
+  dividends: 0
+  buybacks_net: null
+  equity_end: 17.9172
+- year: 2025
+  revenue: null
+  net_income: 1.3369
+  dividends: 0.21
+  buybacks_net: null
+  equity_end: 18.7662
+financial:
+  bvps: 19.57
+  sustainable_roe: 0.08
+  retention: 0.85
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

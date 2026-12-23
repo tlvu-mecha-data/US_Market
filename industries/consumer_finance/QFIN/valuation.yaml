@@ -1,0 +1,75 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: QFIN
+name: Qfin Holdings, Inc. (ADR; formerly Qifu Technology)
+industry: consumer_finance
+type: financial
+status: too_hard
+too_hard_reason: Chinese online consumer-lending platform whose profit fell about 70% in 2026 after new rules on personal-loan costs and marketing, a crackdown on debt collection and a funding squeeze after
+  a peer's crisis in late June; management called its own guidance subject to material change and a new normal level of earnings can't be pinned down yet.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Per ADS (1 ADS = 2 Class A shares, per the Q2 2026 call summary); statements in Chinese yuan (CNY), price in USD. Webull snapshot: TTM EPS $3.19 (2.2x), book $24.00/ADS (0.29x at that figure; Webull''s
+  own P/B field says 0.61 and does not fit), trailing yield 17.8%. Webull''s USD and CNY 2025 EPS ($6.29 vs CNY 44.01 per ADS) imply about CNY 7.0 per dollar; at that rate Sept 30, 2026 shareholders'' equity
+  of CNY 24.74bn on 121.7m ADS is about CNY 203 or ~$29 per ADS [Inference], so the stock trades at roughly a quarter of book either way; no preferred, minority interest CNY 30m left out. Quarterly EPS
+  per share fell from CNY 3.91 (Q4 2025) and 3.58 (Q1 2026) to 1.64 (Q2, hit by a ~CNY 500m one-off tax charge) and 1.56 (Q3); Q3 revenue CNY 3.09bn vs CNY 4.09bn in Q4 2025. Yearly EPS per ADS CNY 24.99
+  (2022), 26.09 (2023), 41.29 (2024), 44.01 (2025); Webull shows no book per share for 2022-25, so those years are left out of the table. ROE 21-49% every year 2018-25 (24.8% in 2025). Diluted shares cut
+  from 328.5m (2023) to 272.2m (2025) and 246.8m (Q3 2026) by buybacks (treasury stock CNY 4.07bn at end-2025); buybacks suspended in late June 2026. Sept 30, 2026: assets CNY 51.8bn, mostly loans and receivables
+  (CNY 26.8bn current plus CNY 7.1bn long-term), debt CNY 3.18bn, goodwill and intangibles CNY 0.6bn. Price down from a 52-week high of $18.16 (low $3.63). Risk screen: Webull news shows new Chinese rules
+  on loan costs, disclosures and online marketing from Q3 2026, a national campaign against collection firms, an industry funding squeeze since late June, record new-provision ratio 5.36% in Q2, a JP Morgan
+  downgrade to underweight ($9 target, Aug 2026) and a name change to Qfin Holdings; filings are routine 6-Ks and the 2025 20-F; no going-concern, delisting or reverse-split items seen; I did not read the
+  20-F or the Q3 press release (the stored 6-K copy had only the cover page).'
+market:
+  price: 6.98
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 121.68
+history:
+- year: 2016
+  revenue: null
+  net_income: -0.15
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.15
+- year: 2017
+  revenue: null
+  net_income: 1.15
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.79
+- year: 2018
+  revenue: null
+  net_income: -13.24
+  dividends: 0
+  buybacks_net: null
+  equity_end: 30.87
+- year: 2019
+  revenue: null
+  net_income: 16.63
+  dividends: 0
+  buybacks_net: null
+  equity_end: 49.17
+- year: 2020
+  revenue: null
+  net_income: 22.8
+  dividends: 0
+  buybacks_net: null
+  equity_end: 62.28
+- year: 2021
+  revenue: null
+  net_income: 35.98
+  dividends: 0.08
+  buybacks_net: null
+  equity_end: 97.94
+financial:
+  bvps: 24.0
+  sustainable_roe: 0.1
+  retention: 0.7
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

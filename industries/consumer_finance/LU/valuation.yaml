@@ -1,0 +1,50 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: LU
+name: Lufax Holding Ltd
+industry: consumer_finance
+type: financial
+status: too_hard
+too_hard_reason: 'Losing money: net loss to common CNY 3.87bn (2024), CNY 2.10bn (2025) and CNY 2.43bn in the first nine months of 2026, after profits fell from CNY 16.8bn (2021); it only regained NYSE
+  compliance in 2026 after re-audits of 2022-23 and audits of 2024-25, its Hong Kong shares remain suspended, and the ADS ratio changed to 1 ADS = 20 shares in Oct 2026, so Webull''s per-share history is
+  unreadable and normal earnings can''t be pinned down.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Figures in Chinese yuan (CNY) except price; bvps is CNY per ADS and is not converted to USD because no exchange rate came from the tools, so the buy price is meaningless. Book CNY 894.53 per ADS
+  = CNY 77.53bn shareholders'' equity (Sept 30, 2026; CNY 2.45bn minority interest left out, no preferred) over 86.67m ADS (Webull snapshot total shares; Q3 2026 diluted shares were 1,725m, which at 20
+  per ADS is about 86.3m ADS [Inference]). Webull''s balance sheet shows 173.3m shares and its snapshot shows book 1,334.64 per ADS (P/B 0.006), which do not fit, so neither is used. Market value about
+  $685m against CNY 77.5bn of equity, so the market prices it at a small fraction of book [Inference]. Goodwill CNY 9.16bn; debt CNY 93.2bn; cash CNY 21.2bn. Revenue CNY 61.9bn (2021), 34.3bn (2023), 27.1bn
+  (2025), about CNY 6.2bn a quarter in 2026. 2026 quarters: losses of CNY 695m, 201m and 1,535m; Q3 had CNY 773m of tax on a pre-tax loss. No dividend shown on Webull for 2026. Price fell from a 52-week
+  high of $27.50 (pre ratio change basis unclear) to $7.90. Risk screen: Benzinga shows the CFO resigned (July 2026) and a new CFO was named (Oct 2026), the ADS ratio change (effective about Oct 23, 2026)
+  and the regained NYSE compliance after re-audits; Ping An is the controlling holder [Reference]; dozens of 6-Ks and two 20-Fs (Feb and Apr 2026) were not read, so auditor, going-concern language and related-party
+  terms are not checked.'
+market:
+  price: 7.9
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 86.67
+history:
+- year: 2024
+  revenue: null
+  net_income: -55.49
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9435.08
+- year: 2025
+  revenue: null
+  net_income: -242.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9210.94
+financial:
+  bvps: 894.53
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

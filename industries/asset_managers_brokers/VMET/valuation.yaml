@@ -1,0 +1,55 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: VMET
+name: Versamet Royalties Corporation
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: Young precious-metals royalty and streaming company (Nasdaq debut March 2026) with only three years of figures and one profitable full year; much of recent profit came from other operating
+  gains rather than metal sales, debt jumped to $358m, and its main asset (the Eskay Creek gold stream) is not producing until 2027 at the earliest.
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Listed among financials in the queue; Webull''s profile shows a Vancouver precious-metals royalty and streaming company (it pays miners up front for a share of future metal or revenue), filed under
+  asset managers and brokers as the closest industry; it is not a bank, insurer or fund manager. TTM EPS $0.37 (20.2x), 2025 EPS $0.21 (net income $20.3m on revenue $34.8m). Book $3.67/share (2.03x; equity
+  $399.1m on 108.8m shares, no preferred), no dividend. Webull shows other operating income of $32.9m in 2025, $18.5m in Q4 2025 and $11.3m in Q1 2026 (not explained in the data; possibly gains on assets
+  [Inference]); Q2 and Q3 2026 net income was only $4.9m and $4.1m as interest costs rose (non-operating charges $6.8m and $7.2m). Revenue $3.1m (2023), $12.0m (2024), $34.8m (2025), $21.1m in Q3 2026 alone.
+  Operating cash flow per share $0.01 (2023), $0.08 (2024), $0.18 (2025). Sept 30, 2026: property $670.2m (the royalty and stream interests [Inference]), investments $77.2m, cash and short-term investments
+  $15.3m, debt $358.0m ($65m current), deferred tax $17.8m. Diluted shares 93.4m (2023-24) to 111.3m (Q3 2026). Price down from a 52-week high of $15.58 (low $6.44). Risk screen: a Benzinga piece (Dec 21)
+  notes credit facilities rose to $355m from $171m at end-2025 and that the Eskay Creek stream (3.52% of gold) awaits first ore targeted for Q2 2027; a Dec 15, 2026 6-K files a new amended credit agreement
+  with Bank of Montreal as agent (size not shown); filings are 6-Ks and the 2025 20-F; no going-concern, delisting or reverse-split items seen; I did not read the 20-F.'
+market:
+  price: 7.44
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 108.83
+history:
+- year: 2023
+  revenue: null
+  net_income: -0.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.22
+- year: 2024
+  revenue: null
+  net_income: -0.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.26
+- year: 2025
+  revenue: null
+  net_income: 0.21
+  dividends: 0
+  buybacks_net: null
+  equity_end: 2.5
+financial:
+  bvps: 3.67
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

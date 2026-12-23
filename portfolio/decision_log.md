@@ -2649,3 +2649,102 @@ Kentucky savings bank majority-owned by its mutual holding company; ROE under 4%
 ## 2026-12-23 — Micro-caps batch 4 (gap queue, Duet)
 - Watch: FC $7.79 ($11.72, ~9%/yr, closest), INTT $5.07 ($11.37), ESOA $1.86 ($9.02, high risk). None at a buy price.
 - Too hard: HQI (related-party franchisees), KGEI (single oil field), ENO (a bond, not a stock), TUSK (cash burn), OPRX (losses, falling sales), IMXI (buyout fight in court), AMPY (oil, hedge swings).
+
+## 2026-12-23 — AGBK (AGI Inc / Agibank) — Too hard (Duet)
+- Price $4.98 (Webull, Dec 23). Brazilian payroll-secured lender at 4.3x TTM EPS and ~0.8x book, but its core social-security loans face government suspensions and audits, 2026 pre-tax profit fell sharply and the founder controls ~94.5% of votes; no expected return set. Write-up: industries/banks/AGBK/.
+
+## 2026-12-23 — ALRS (Alerus Financial) — Watch, buy $17.54 (Duet)
+- Price $29.09 (Webull, Dec 23). North Dakota bank with big retirement and wealth fee businesses; ROE fell to 3-4% in 2023-25, then about 14% in 2026 after a balance sheet repositioning; at 1.25x book it prices in that recovery. ~8%/yr at today's price. Write-up: industries/banks/ALRS/.
+
+## 2026-12-23 — BCSF (Bain Capital Specialty Finance) — Watch, buy $9.19 (Duet)
+- Price $10.02 (Webull, Dec 23). BDC at 0.61x NAV of $16.49 with net investment income (~$1.72 a year) just covering a $1.68 dividend; NAV per share down 15% since 2019 and credit quality not checked, so a 35% margin of safety. ~21%/yr at today's price. Write-up: industries/asset_managers_brokers/BCSF/.
+
+## 2026-12-23 — BFST (Business First Bancshares) — Watch, buy $19.03 (Duet)
+- Price $27.90 (Webull, Dec 23). Louisiana and Texas serial acquirer with ~10% ROE on common book, trading just under book; shares grew about 4x since 2016. ~11%/yr at today's price. Write-up: industries/banks/BFST/.
+
+## 2026-12-23 — BGIN (Bgin Blockchain) — Too hard (Duet)
+- Price $6.75 (Webull, Dec 23). Not a financial company: it makes crypto mining machines and mines small coins; revenue fell from $302m (2024) to $67m (2025) with a $177m loss, so earnings can't be pinned down. Write-up: industries/asset_managers_brokers/BGIN/.
+
+## 2026-12-23 — BTDR (Bitdeer Technologies) — Too hard (Duet)
+- Price $3.02 (Webull, Dec 23). Not a financial but a bitcoin miner, hosting firm and mining-chip maker with negative operating cash flow every year, profit only from fair-value gains and $1.96bn of debt; no expected return set. Write-up: industries/asset_managers_brokers/BTDR/.
+
+## 2026-12-23 — BUR (Burford Capital) — Too hard (Duet)
+- Price $3.14 (Webull, Dec 23). Litigation finance firm (not a bank; filed under asset managers) whose $16.1bn YPF award against Argentina was struck on appeal in March 2026; a $1.61bn nine-month loss cut book to $3.86/share and debt is 2.7x equity, so value hangs on case marks. No expected return set. Write-up: industries/asset_managers_brokers/BUR/.
+
+## 2026-12-23 — CAC (Camden National) — Watch, buy $32.81 (Duet)
+- Price $52.97 (Webull, Dec 23). Steady Maine bank with 10-13% ROE most years; TTM EPS of $5.31 already reflects its 2025 share-funded acquisition, at 1.24x book. ~8%/yr at today's price. Write-up: industries/banks/CAC/.
+
+## 2026-12-23 — FCBC (First Community Bankshares) — Watch, buy $19.39 (Duet)
+- Price $36.62 (Webull, Dec 23). Conservative Virginia/West Virginia bank with ~10% ROE and flat EPS since 2021, at 1.27x book and 1.8x tangible book; pending all-stock Main Street deal adds ~26% more shares. ~4%/yr at today's price. Write-up: industries/banks/FCBC/.
+
+## 2026-12-23 — FINV (FinVolution Group) — Watch, buy $3.53; price $2.94 is below it (Duet)
+- Price $2.94 (Webull, Dec 23). China online consumer lender at 0.28x book and 3.4x trailing earnings, but Q3 2026 profit fell by about half (the Q2 call cited a credit incident and new rate caps) and runs at only ~5% a year on book; China policy, VIE and currency risk. Valued on a cut 7% ROE, 0.8x exit book and a 40% margin of safety. Needs a filing check before any buy. Write-up: industries/consumer_finance/FINV/.
+
+## 2026-12-23 — FISI (Financial Institutions) — Watch, buy $23.71 (Duet)
+- Price $35.03 (Webull, Dec 23). Upstate New York bank (Five Star Bank) earning ~13% on common book again after a 2024 loss and share issue; 8.7x earnings, 1.14x book, 3.7% yield. ~10%/yr at today's price. Write-up: industries/banks/FISI/.
+
+## 2026-12-23 — FSBC (Five Star Bancorp) — Watch, buy $23.72 (Duet)
+- Price $37.12 (Webull, Dec 23). Lean Northern California business lender earning 13-15% ROE, but it keeps selling new shares and trades at 1.48x book. ~9%/yr at today's price. Write-up: industries/banks/FSBC/.
+
+## 2026-12-23 — IBCP (Independent Bank Corporation) — Watch, buy $23.81 (Duet)
+- Price $31.74 (Webull, Dec 23). Michigan bank with 13-17% ROE every year 2018-25 and buybacks, at 1.21x book and 9x earnings; bought HCB Financial in July 2026. ~13%/yr at today's price. Write-up: industries/banks/IBCP/.
+
+## 2026-12-23 — KBDC (Kayne Anderson BDC) — Watch, buy $9.43 (Duet)
+- Price $12.02 (Webull, Dec 23). First-lien middle-market lender at 0.77x NAV with a 13.3% dividend covered by NII, but non-accruals rose to 5.4% of debt at cost and NAV per share is slipping. ~14%/yr at today's price. Write-up: industries/asset_managers_brokers/KBDC/.
+
+## 2026-12-23 — KEEL (Keel Infrastructure) — Too hard (Duet)
+- Price $1.44 (Webull, Dec 23). Not a financial but the former Bitfarms, a bitcoin miner moving to AI/HPC data centers with losses in most years, $1.02bn of convertible debt and no signed tenant seen; no expected return set. Write-up: industries/asset_managers_brokers/KEEL/.
+
+## 2026-12-23 — LU (Lufax Holding) — Too hard (Duet)
+- Price $7.90 (Webull, Dec 23). Ping An-backed China small-business and consumer lender losing money since 2024 (CNY 2.4bn loss in nine months of 2026), just back in NYSE compliance after re-audits, with a 1-for-20 ADS change in Oct 2026; earnings can't be pinned down. Write-up: industries/consumer_finance/LU/.
+
+## 2026-12-23 — MBWM (Mercantile Bank) — Watch, buy $40.63 (Duet)
+- Price $51.61 (Webull, Dec 23). Clean-credit West Michigan commercial bank with 13-17% ROE since 2021 at 1.20x book and 9.2x earnings. ~14%/yr at today's price. Write-up: industries/banks/MBWM/.
+
+## 2026-12-23 — MCBS (MetroCity Bankshares) — Watch, buy $19.80 (Duet)
+- Price $29.64 (Webull, Dec 23). Low-cost Georgia community lender with ROE above 14% every year, at 1.46x book; ROE trending down and a 2025 deal to absorb. ~10%/yr at today's price. Write-up: industries/banks/MCBS/.
+
+## 2026-12-23 — MPB (Mid Penn Bancorp) — Watch, buy $20.68 (Duet)
+- Price $29.24 (Webull, Dec 23). Acquisitive Pennsylvania bank at 0.82x book earning 7-11% ROE; book per share grew mostly from share-funded deals, not earnings. ~11%/yr at today's price. Write-up: industries/banks/MPB/.
+
+## 2026-12-23 — NBBK (NB Bancorp) — Watch, buy $10.48 (Duet)
+- Price $20.07 (Webull, Dec 23). Converted Boston-area thrift whose ROE has been only 5.5-6.2% (rising after the Provident deal and buybacks); priced at book for returns it has not shown yet. ~5%/yr at today's price. Write-up: industries/banks/NBBK/.
+
+## 2026-12-23 — OPY (Oppenheimer Holdings) — Watch, buy $52.25 (Duet)
+- Price $81.06 (Webull, Dec 23). Broker-dealer below book (0.88x) but ROE swings from under 4% to 19% and a $70m cash-sweep settlement hit Q1 2026; valued on book with ROE 9%. ~10%/yr at today's price. Write-up: industries/asset_managers_brokers/OPY/.
+
+## 2026-12-23 — ORRF (Orrstown Financial Services) — Watch, buy $26.57 (Duet)
+- Price $36.35 (Webull, Dec 23). Pennsylvania bank earning ~14.5% ROE since its 2024 Codorus Valley merger, at 1.18x book and 8x earnings; new CEO since June 2026. ~12%/yr at today's price. Write-up: industries/banks/ORRF/.
+
+## 2026-12-23 — PGC (Peapack-Gladstone Financial) — Watch, buy $21.74 (Duet)
+- Price $36.73 (Webull, Dec 23). New Jersey private bank and wealth manager at 0.95x common book; ROE only 5-6% in 2024-25, recovering to ~11% in Q3 2026, with new preferred stock and NY rent-regulated loans to watch. ~8%/yr at today's price. Write-up: industries/banks/PGC/.
+
+## 2026-12-23 — PICS (PicS N.V. / PicPay) — Too hard (Duet)
+- Price $5.03 (Webull, Dec 23). Brazilian digital bank (Webull lists business services; filed under banks) at ~0.5x book, but profitable only since 2023, 2025 profit mostly a R$824m tax credit, earnings in reais, and shares down ~75% from the 52-week high for reasons not found. No expected return set. Write-up: industries/banks/PICS/.
+
+## 2026-12-23 — QFIN (Qfin Holdings, ex-Qifu Technology) — Too hard (Duet)
+- Price $6.98 (Webull, Dec 23). Chinese consumer-lending platform at roughly a quarter of book after 2026 profit fell ~70% on new loan-cost and collection rules and a funding squeeze; new normal earnings unknown, no expected return set. Write-up: industries/consumer_finance/QFIN/.
+
+## 2026-12-23 — SMBK (SmartFinancial) — Watch, buy $22.24 (Duet)
+- Price $39.36 (Webull, Dec 23). Knoxville, Tennessee bank growing fast, but ROE has stayed at 3-10% for a decade and TTM EPS is lifted by a low Q3 tax charge; 1.16x book. ~7%/yr at today's price. Write-up: industries/banks/SMBK/.
+
+## 2026-12-23 — SPFI (South Plains Financial) — Watch, buy $28.58 (Duet)
+- Price $36.68 (Webull, Dec 23). Lubbock, Texas bank with 11-16% ROE every year since 2018, 9.7x earnings and 1.11x book after buying Bank of Houston in 2026. ~14%/yr at today's price. Write-up: industries/banks/SPFI/.
+
+## 2026-12-23 — SWRD (Stewards) — Too hard (Duet)
+- Price $2.49 (Webull, Dec 23). Small-business revenue-based lender and property owner, listed Sept 2026, losing money ($32m nine-month loss), with missed payments, related-party funding and heavy dilution; no Webull statements after 2021. Write-up: industries/consumer_finance/SWRD/.
+
+## 2026-12-23 — THFF (First Financial Corp, Indiana) — Watch, buy $41.80 (Duet)
+- Price $64.90 (Webull, Dec 23). Steady Terre Haute community bank at 8.4x TTM EPS and 1.17x book with a 3.5% dividend, ROE 9-13%, buying First Illinois mostly for stock. ~9%/yr at today's price. Write-up: industries/banks/THFF/.
+
+## 2026-12-23 — TIPT (Tiptree) — Too hard (Duet)
+- Price $17.67 (Webull, Dec 23). Sold Fortegra for $1.65bn in May 2026 and now holds $21.36 a share in cash and short-term securities (book $24.47) awaiting new deals; earnings can't be valued until it redeploys. No expected return set. Write-up: industries/insurance/TIPT/.
+
+## 2026-12-23 — TRON (Tron Inc.) — Too hard (Duet)
+- Price $1.65 (Webull, Dec 23). Not a lender but a TRX token treasury with a small toy business; profit follows the token price, the stock is near 3x its tokens and many dealings are with Justin Sun-linked firms; no expected return set. Write-up: industries/asset_managers_brokers/TRON/.
+
+## 2026-12-23 — UVSP (Univest Financial) — Watch, buy $23.09 (Duet)
+- Price $34.69 (Webull, Dec 23). Suburban Philadelphia bank with ROE near 9-10% and buybacks, at about book value; one problem office loan in 2026. ~10%/yr at today's price. Write-up: industries/banks/UVSP/.
+
+## 2026-12-23 — VMET (Versamet Royalties) — Too hard (Duet)
+- Price $7.44 (Webull, Dec 23). Not a financial but a precious-metals royalty and streaming firm listed in March 2026, with only three years of figures, profit helped by other gains, debt up to $358m and its main gold stream not producing until 2027; no expected return set. Write-up: industries/asset_managers_brokers/VMET/.

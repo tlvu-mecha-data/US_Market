@@ -1,0 +1,95 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: FCBC
+name: First Community Bankshares, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.31 (11.1x) includes a $10.4m gain on sale of an equity investment in Q2 2026 (10-Q); without it, the four quarters to Sept 2026 earned about $2.89/share [Inference: $10.4m less tax at
+  the ~23% rate]. 2025 EPS $2.65. Book $28.83/share (1.27x; equity $545.3m over 18.92m shares, no preferred stock). Dividend $1.32 a year at $0.33 a quarter (3.6%); payout ~47% in 2025. ROE 6.2-12.0% 2016-25
+  (9.5% in 2025); 2026 nine months about 10.3% a year on book without the gain. Sept 30, 2026: assets $3.63bn, goodwill $145.7m and intangibles $17.2m (tangible book ~$20.22/share, 1.81x), almost no borrowings.
+  Diluted shares 17.4m (2016) to 18.4m (2025), 19.0m in 2026 after issuing 1,029,314 shares for Hometown Bancshares (closed Jan 23, 2026) and buying back 504,652 shares at $40.29 in Q1 2026 (10-Q). Price
+  is down 26% from a 52-week high of $49.81. Risk screen: pending all-stock deal to buy Main Street Financial Services ($1.6bn assets) at 0.6174 FCBC shares per share, about $243m, closing early Q2 2027
+  (Benzinga, Oct 28, 2026), which would add roughly 5m shares (~26%) [Inference]; no going-concern, delisting, auditor change or regulator action seen in the Q2 10-Q part read; legal proceedings section
+  not read.'
+market:
+  price: 36.62
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 18.92
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.45
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 19.95
+- year: 2017
+  revenue: null
+  net_income: 1.26
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 20.63
+- year: 2018
+  revenue: null
+  net_income: 2.18
+  dividends: 0.78
+  buybacks_net: null
+  equity_end: 20.79
+- year: 2019
+  revenue: null
+  net_income: 2.46
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 23.33
+- year: 2020
+  revenue: null
+  net_income: 2.02
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 24.08
+- year: 2021
+  revenue: null
+  net_income: 2.94
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 25.34
+- year: 2022
+  revenue: null
+  net_income: 2.82
+  dividends: 1.12
+  buybacks_net: null
+  equity_end: 26.01
+- year: 2023
+  revenue: null
+  net_income: 2.72
+  dividends: 1.16
+  buybacks_net: null
+  equity_end: 27.2
+- year: 2024
+  revenue: null
+  net_income: 2.8
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 28.73
+- year: 2025
+  revenue: null
+  net_income: 2.65
+  dividends: 1.24
+  buybacks_net: null
+  equity_end: 27.3
+financial:
+  bvps: 28.83
+  sustainable_roe: 0.1
+  retention: 0.55
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

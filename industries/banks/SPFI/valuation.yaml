@@ -1,0 +1,87 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: SPFI
+name: South Plains Financial, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.77 (9.7x), Q3 2026 EPS $1.06; book $33.04/share (1.11x; no preferred stock), dividend $0.72 a year at the current $0.18 a quarter (2.0%), raised twice in 2026. ROE 11.3-16.4% every year
+  2018-25 (12.5% in 2025); Q3 2026 net income $20.8m is about 13.3% a year on book. Sept 30, 2026: assets $5.41bn, loans $3.78bn, deposits $4.66bn, goodwill and intangibles $99.5m (tangible book ~$27.76/share),
+  unrealized losses and other equity items -$70.5m. Shares out 18.85m vs 16.98m diluted in 2025: it issued stock to buy BOH Holdings (Bank of Houston, ~$632m of loans) in spring 2026; a $10m buyback runs
+  to Feb 2027. 2016 left out (Webull shows no EPS or book). Price down 21% from a 52-week high of $46.55. Risk screen: Webull news shows the Bank of Houston deal closing after approvals, CEO Curtis Griffith
+  retiring Dec 31, 2026 with President Cory Newsom succeeding him, and analyst targets of $44-50; no going-concern, delisting, auditor, lawsuit or regulator items found; did not read the 10-Q.'
+market:
+  price: 36.68
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 18.85
+history:
+- year: 2017
+  revenue: null
+  net_income: 1.3528
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.3245
+- year: 2018
+  revenue: null
+  net_income: 1.6764
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.1784
+- year: 2019
+  revenue: null
+  net_income: 1.7147
+  dividends: 0
+  buybacks_net: null
+  equity_end: 16.976
+- year: 2020
+  revenue: null
+  net_income: 2.473
+  dividends: 0.14
+  buybacks_net: null
+  equity_end: 20.4714
+- year: 2021
+  revenue: null
+  net_income: 3.1697
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: 22.9404
+- year: 2022
+  revenue: null
+  net_income: 3.232
+  dividends: 0.46
+  buybacks_net: null
+  equity_end: 20.9673
+- year: 2023
+  revenue: null
+  net_income: 3.6199
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 24.7982
+- year: 2024
+  revenue: null
+  net_income: 2.9191
+  dividends: 0.56
+  buybacks_net: null
+  equity_end: 26.6744
+- year: 2025
+  revenue: null
+  net_income: 3.4429
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 30.3087
+financial:
+  bvps: 33.04
+  sustainable_roe: 0.125
+  retention: 0.8
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

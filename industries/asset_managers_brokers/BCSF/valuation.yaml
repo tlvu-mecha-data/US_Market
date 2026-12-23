@@ -1,0 +1,82 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: BCSF
+name: Bain Capital Specialty Finance, Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Business development company. TTM EPS $0.95 (10.5x) after investment losses: nine-month 2026 net realized and unrealized loss $49.5m (realized $42.3m), Q1 2026 EPS only $0.05. Net investment income
+  $0.43 a share in Q3 2026 and $1.29 for the nine months (10-Q), about $1.72 a year, just above the $0.42 quarterly dividend ($1.68 a year, 16.8% yield); a $0.40 special dividend is payable Jan 26, 2027
+  to manage tax distribution rules (Webull news). No incentive fee in Q3 2026 vs $4.6m a year earlier (10-Q). NAV $16.49/share at Sept 30, 2026 (equity $1.07bn on 64.87m shares, no preferred), down from
+  $17.23 at end-2025; price 0.61x NAV. NAV per share $19.08 (2018) and $19.34 (2019), then $16.54 (2020) and $16.5-17.7 since. ROE 3.5-11.1% 2018-25 except 0.8% in 2020 (~10% in 2021-24, 8.8% in 2025).
+  Debt $1.30bn, about 54% of assets. Shares flat at 64.6-64.9m since 2021. 2016-17 left out (private ramp-up years before its Nov 2018 listing [Reference]). Risk screen: no going-concern, delisting, reverse-split
+  or auditor items in Webull news or the filing list; the 10-Q excerpt read did not show non-accrual levels or first-lien share, so credit quality was not checked.'
+market:
+  price: 10.015
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 64.87
+history:
+- year: 2018
+  revenue: null
+  net_income: 0.5076
+  dividends: 0.40214
+  buybacks_net: null
+  equity_end: 19.0831
+- year: 2019
+  revenue: null
+  net_income: 1.8643
+  dividends: 1.60858
+  buybacks_net: null
+  equity_end: 19.3396
+- year: 2020
+  revenue: null
+  net_income: 0.1411
+  dividends: 1.42214
+  buybacks_net: null
+  equity_end: 16.5422
+- year: 2021
+  revenue: null
+  net_income: 1.8557
+  dividends: 1.36
+  buybacks_net: null
+  equity_end: 17.0379
+- year: 2022
+  revenue: null
+  net_income: 1.6338
+  dividends: 1.38
+  buybacks_net: null
+  equity_end: 17.2917
+- year: 2023
+  revenue: null
+  net_income: 1.9109
+  dividends: 1.6
+  buybacks_net: null
+  equity_end: 17.6026
+- year: 2024
+  revenue: null
+  net_income: 1.8497
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 17.6523
+- year: 2025
+  revenue: null
+  net_income: 1.5235
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 17.2258
+financial:
+  bvps: 16.49
+  sustainable_roe: 0.09
+  retention: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

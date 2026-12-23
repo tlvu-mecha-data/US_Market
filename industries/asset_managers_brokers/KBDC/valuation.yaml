@@ -1,0 +1,65 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: KBDC
+name: Kayne Anderson BDC, Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Business development company (externally managed by KA Credit Advisors). TTM EPS $0.84 (14.3x), NAV $15.71/share (0.77x; net assets $1,036.3m on 65.95m shares, no preferred), dividend $1.60 a year
+  at $0.40 a quarter (13.3%). Net investment income held at $0.42-0.46 a share a quarter in 2026 ($0.46 in Q3, 115% dividend cover per the Q3 call), but realized and unrealized losses were $11.3m, $16.8m
+  and $23.4m in Q1-Q3 2026 ($51.5m for nine months), so GAAP EPS fell to $0.26, $0.16 and $0.10 a quarter. NAV per share $16.70 (2024), $16.32 (2025), $15.71 (Sept 2026). ROE 8-14% 2021-25 (8.2% in 2025).
+  Webull uses a flat 71.1m shares for 2020-23 while the fund was still private and ramping, so book per share of $4.39 (2021) to $9.60 (2023) understates the true NAV and early EPS; 2020 (no operations)
+  left out. Shares cut from 68.0m (Dec 2025) to 65.95m by $28.8m of buybacks in 2026. Debt $1.21bn, 1.17x equity (target 1.0-1.25x). Risk screen: Q3 2026 call summary shows non-accruals up to 3.6% of debt
+  investments at fair value and 5.4% at cost (Centerline Communications added; American Soccer, Segal Lake, Egg and 4over also cited), new-loan spreads down to 538 bps; analysts cut targets to $12.50-14.50
+  in Nov 2026; filings are routine 10-Q and 10-K; no going-concern, merger or reverse-split items seen; I did not read the legal proceedings or fee terms.'
+market:
+  price: 12.02
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 65.95
+history:
+- year: 2021
+  revenue: null
+  net_income: 0.31
+  dividends: 0
+  buybacks_net: null
+  equity_end: 4.39
+- year: 2022
+  revenue: null
+  net_income: 0.64
+  dividends: 0
+  buybacks_net: null
+  equity_end: 8.33
+- year: 2023
+  revenue: null
+  net_income: 1.08
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.6
+- year: 2024
+  revenue: null
+  net_income: 2.07
+  dividends: 1.3
+  buybacks_net: null
+  equity_end: 16.7
+- year: 2025
+  revenue: null
+  net_income: 1.33
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 16.32
+financial:
+  bvps: 15.71
+  sustainable_roe: 0.09
+  retention: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

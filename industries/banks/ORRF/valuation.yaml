@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: ORRF
+name: Orrstown Financial Services, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $4.49 (8.1x), 2025 EPS $4.18; book $30.77/share (1.18x; equity $605.2m over 19.67m shares; Webull shows preferred $0). Dividend $1.20 a year at $0.30 a quarter (3.3%). ROE 5.0-14.6% 2016-25:
+  5.6% in 2024 (merger costs and a $16.5m provision after the Codorus Valley deal [Reference]), 14.6% in 2025; 2026 quarters earned $21.8m, $21.2m and $22.8m (about 14.5% a year on book). Sept 30, 2026:
+  assets $5.71bn, goodwill $69.8m and intangibles $31.5m (tangible book ~$25.62/share, 1.42x). Diluted shares 8.1m (2016) to 19.4m (2025), mostly from the 2024 share-funded merger. Price is down 22% from
+  a 52-week high of $46.81. Risk screen: Webull stock news empty; search news shows a new CEO (Adam Metz succeeded Thomas Quinn, June 2026), a Q2 2026 subordinated debt redemption charge of $1.6m, and a
+  Nov 2026 sale of $185.6m of securities yielding 3.13% to reinvest at about 5.20% (expect a one-time loss in Q4 2026 [Inference]); no going-concern, delisting, auditor change or regulator action found;
+  filings not read.'
+market:
+  price: 36.35
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 19.67
+history:
+- year: 2016
+  revenue: null
+  net_income: 0.81
+  dividends: 0.35
+  buybacks_net: null
+  equity_end: 16.28
+- year: 2017
+  revenue: null
+  net_income: 0.98
+  dividends: 0.42
+  buybacks_net: null
+  equity_end: 17.34
+- year: 2018
+  revenue: null
+  net_income: 1.5
+  dividends: 0.51
+  buybacks_net: null
+  equity_end: 18.39
+- year: 2019
+  revenue: null
+  net_income: 1.61
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 19.93
+- year: 2020
+  revenue: null
+  net_income: 2.4
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 21.98
+- year: 2021
+  revenue: null
+  net_income: 2.96
+  dividends: 0.74
+  buybacks_net: null
+  equity_end: 24.29
+- year: 2022
+  revenue: null
+  net_income: 2.06
+  dividends: 0.76
+  buybacks_net: null
+  equity_end: 21.45
+- year: 2023
+  revenue: null
+  net_income: 3.42
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 24.98
+- year: 2024
+  revenue: null
+  net_income: 1.48
+  dividends: 0.86
+  buybacks_net: null
+  equity_end: 26.65
+- year: 2025
+  revenue: null
+  net_income: 4.18
+  dividends: 1.06
+  buybacks_net: null
+  equity_end: 30.32
+financial:
+  bvps: 30.77
+  sustainable_roe: 0.125
+  retention: 0.72
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

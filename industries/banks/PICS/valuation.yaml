@@ -1,0 +1,74 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: PICS
+name: PicS N.V. (PicPay)
+industry: banks
+type: financial
+status: too_hard
+too_hard_reason: 'Brazilian digital bank that only turned profitable in 2023 and appears to have listed in early 2026 (its first annual statements on Webull were published Jan 2026): 2025 net income of
+  R$1,091m was mostly a R$824m tax credit (pre-tax profit R$317m), so there are under 3 years of real earnings; profits are in reais, a high-inflation, high-rate currency, and the shares fell from $19.95
+  to $5.03 within a year for reasons not found in Webull news.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Webull files it under business support services, but it is a Brazilian digital bank and payments app (consumer accounts, credit, cards, insurance, investments, merchant acquiring), so it is filed
+  under banks as the closest allowed industry. Figures in reais (BRL) except price and the snapshot''s USD book of $9.75/share. Sept 30, 2026: equity R$6,527m (no preferred; R$4.1m minority interest left
+  out) on 129.59m shares = R$50.37/share; price 0.52x book at the reais-dollar rate implied by Webull''s figures (~5.17, my calculation). Nine-month 2026 EPS R$4.96 (R$1.17, R$2.14, R$1.64 a quarter), about
+  R$6.6 a year, roughly $1.28 a share or ~4x earnings at that rate [Inference]; TTM EPS R$11.29 includes the Q4 2025 tax credit (R$861m). No dividend. ROE 2.9% (2023), 14.7% (2024), 38.6% (2025, tax credit);
+  losses in 2019-22. Total assets R$60.0bn, mostly loans and receivables (R$33.3bn long-term notes receivable), funded by R$39.6bn of short-term deposits and debt. Only 21.3m of the 129.6m shares are in
+  the public float (Webull). Q2 2026: credit book R$31.9bn, 70.4m accounts, 45.4m quarterly active clients, efficiency ratio 44.8% (call summary). Risk screen: no going-concern, delisting, reverse-split
+  or auditor items in Webull news or the filing list; the cause of the ~75% fall from the 52-week high could not be found; credit quality (non-performing loans), capital ratios and the controlling holder
+  were not checked (earnings exhibits and 20-F not read).'
+market:
+  price: 5.03
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 129.59
+history:
+- year: 2019
+  revenue: null
+  net_income: -5.8889
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1.1267
+- year: 2020
+  revenue: null
+  net_income: -1.8263
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.7058
+- year: 2022
+  revenue: null
+  net_income: -0.3526
+  dividends: 0
+  buybacks_net: null
+  equity_end: 9.7968
+- year: 2023
+  revenue: null
+  net_income: 0.2664
+  dividends: 0
+  buybacks_net: null
+  equity_end: 10.0932
+- year: 2024
+  revenue: null
+  net_income: 1.679
+  dividends: 0
+  buybacks_net: null
+  equity_end: 12.4131
+- year: 2025
+  revenue: null
+  net_income: 8.4228
+  dividends: 0
+  buybacks_net: null
+  equity_end: 29.8855
+financial:
+  bvps: 9.75
+  sustainable_roe: 0.1
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.8
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

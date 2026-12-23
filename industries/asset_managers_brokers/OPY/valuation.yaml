@@ -1,0 +1,96 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: OPY
+name: Oppenheimer Holdings Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Broker-dealer and middle-market investment bank; valued on book with the financial (P/B) model, like other balance-sheet brokers, because its $1.36bn of short-term debt funds client and inventory
+  positions rather than the business. TTM EPS $7.40 (11.0x; Q4 2025 to Q3 2026: $6.48, -$1.93, $2.38, $0.47), 2025 EPS $13.04; book $92.53/share (0.88x; no preferred stock; Sept 30, 2026 shareholders''
+  equity $991.1m on 10.71m Class A and B shares, $13.2m minority interest left out), dividend $0.20 a quarter now ($0.80 a year, 1.0%). [Fact] The Q1 2026 loss came from a $70.0m accrual to settle the cash
+  sweep program litigation (Q1 2026 10-Q). ROE swings hard with markets: -0.2% (2016), 4.4-5.4% (2017-18), 9.3% (2019), 19.2-19.4% (2020-21), 3.7-3.8% (2022-23), 8.7% (2024), 16.1% (2025); 10-year average
+  about 9%. Q3 2026 EPS was only $0.47. Goodwill $143.6m and intangibles $34.5m (tangible book ~$75.89/share). Shares cut from 14.1m (2018) to 11.2-11.4m (2024-25) by buybacks; 10.71m out now. Operating
+  cash flow per share swings from -$10.47 to +$18.16. Price down from a 52-week high of $125.60. Risk screen: Webull news is thin (no company news found in 2026 by keyword search) and the filings list (10-K,
+  10-Qs through Sept 2026) plus the Q1 10-Q show the $70m cash-sweep settlement; no going-concern, delisting, auditor change or reverse split seen; other regulatory matters, the rest of that legal note
+  and the founder family''s control through voting Class B shares were not checked.'
+market:
+  price: 81.055
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 10.71
+history:
+- year: 2016
+  revenue: null
+  net_income: -0.0868
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 38.2241
+- year: 2017
+  revenue: null
+  net_income: 1.6686
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 39.5464
+- year: 2018
+  revenue: null
+  net_income: 2.0547
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 41.8145
+- year: 2019
+  revenue: null
+  net_income: 3.8228
+  dividends: 0.46
+  buybacks_net: null
+  equity_end: 46.3123
+- year: 2020
+  revenue: null
+  net_income: 9.3049
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 54.935
+- year: 2021
+  revenue: null
+  net_income: 11.7033
+  dividends: 0.54
+  buybacks_net: null
+  equity_end: 65.6106
+- year: 2022
+  revenue: null
+  net_income: 2.566
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 72.4122
+- year: 2023
+  revenue: null
+  net_income: 2.5914
+  dividends: 0.75
+  buybacks_net: null
+  equity_end: 76.719
+- year: 2024
+  revenue: null
+  net_income: 6.3719
+  dividends: 0.69
+  buybacks_net: null
+  equity_end: 82.3117
+- year: 2025
+  revenue: null
+  net_income: 13.037
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 93.8114
+financial:
+  bvps: 92.53
+  sustainable_roe: 0.09
+  retention: 0.9
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

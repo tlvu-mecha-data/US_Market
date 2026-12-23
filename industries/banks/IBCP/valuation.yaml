@@ -1,0 +1,94 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: IBCP
+name: Independent Bank Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'TTM EPS $3.41 (9.3x), 2025 EPS $3.27; book $26.14/share (1.21x; equity $577.3m over 22.08m shares; Webull shows preferred $0). Dividend $1.12 a year at $0.28 a quarter (3.5%). ROE 13.2-17.0% every
+  year 2018-25 (14.3% in 2025); 2026 nine months earned $53.5m (about 12.4% a year on book; Q3 had $4.8m of provisions and deal costs). Sept 30, 2026: assets $6.26bn, goodwill $50.2m and other intangibles
+  $17.0m per 10-Q (tangible book ~$23.10/share, 1.37x; Webull lists intangibles of $54.9m, likely including mortgage servicing rights [Inference]); unrealized securities losses $69.4m. Shares fell from
+  23.8m (2018) to 20.8m (Q1 2026) through buybacks, then rose to 22.3m after issuing 1.59m shares ($57.3m) for HCB Financial Corp. on July 1, 2026 (10-Q). Risk screen: 10-Q (Q3 2026) shows the HCB deal,
+  $1.85m of litigation expense in 2026 and general mention of pending litigation, buybacks of 119,425 shares; a new 1.1m-share buyback was authorized Dec 15, 2026 (Benzinga); no going-concern, delisting,
+  auditor change or regulator action seen in the part read.'
+market:
+  price: 31.74
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 22.08
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.05
+  dividends: 0.34
+  buybacks_net: null
+  equity_end: 11.71
+- year: 2017
+  revenue: null
+  net_income: 0.95
+  dividends: 0.42
+  buybacks_net: null
+  equity_end: 12.42
+- year: 2018
+  revenue: null
+  net_income: 1.68
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 14.38
+- year: 2019
+  revenue: null
+  net_income: 2.0
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 15.58
+- year: 2020
+  revenue: null
+  net_income: 2.53
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 17.82
+- year: 2021
+  revenue: null
+  net_income: 2.88
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 18.82
+- year: 2022
+  revenue: null
+  net_income: 2.97
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 16.5
+- year: 2023
+  revenue: null
+  net_income: 2.79
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 19.41
+- year: 2024
+  revenue: null
+  net_income: 3.16
+  dividends: 0.96
+  buybacks_net: null
+  equity_end: 21.76
+- year: 2025
+  revenue: null
+  net_income: 3.27
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 24.48
+financial:
+  bvps: 26.14
+  sustainable_roe: 0.13
+  retention: 0.67
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.25
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

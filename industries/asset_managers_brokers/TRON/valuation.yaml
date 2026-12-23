@@ -1,0 +1,72 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: TRON
+name: Tron Inc. (formerly SRM Entertainment)
+industry: asset_managers_brokers
+type: financial
+status: too_hard
+too_hard_reason: 'Crypto-treasury company: about 94% of assets are TRX tokens marked at fair value, so profit is ruled by the TRX price (nine-month 2026 net income $39.4m came from $37.4m of unrealized
+  token gains and $9.5m of staking income, while the small toy business lost money); the stock trades near 3x its token holdings, and it is closely tied to TRON founder Justin Sun.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
+notes: 'Listed among financials in the queue; Webull''s profile shows a TRX token treasury company that also makes theme-park toys and souvenirs, filed under asset managers and brokers as the closest industry
+  (it is not a lender or fund manager). TTM EPS -$0.03 (Webull snapshot), 2025 EPS -$0.16 (net loss $16.8m, including $11.8m of non-operating losses, on revenue $4.7m). Book $0.56/share (2.92x; equity $267.8m
+  on 474.4m shares, no preferred left at Sept 30, 2026), no dividend. Sept 30, 2026: TRX and staked TRX at fair value $257.8m (cost $220.6m), cash $8.6m, no debt, deferred tax $6.2m; market value about
+  $783m, near 3x the tokens [Inference]. Shares went from 9.45m (2020-22) to 474.4m: 220m from warrants paid in $110m of TRX in 2025, 200m from converting Series B preferred in April 2026, 13.1m sold to
+  a Justin Sun-controlled firm for $18m in January 2026 (Sept 2026 10-Q). Only six years of history (2020-25), all but 2022 losses. Price down from a 52-week high of $2.95 (low $1.05). Risk screen: the
+  Sept 2026 10-Q (stored SEC copy, first 100k characters) shows many related parties (chairman Weike Sun is Justin Sun''s father; token buys, custody and staking through Sun-linked firms) and fair-value
+  token accounting; Webull news and a name search since Jan 2026 returned nothing; I could not see the legal proceedings section or any going-concern or Nasdaq notice text.'
+market:
+  price: 1.65
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 474.43
+history:
+- year: 2020
+  revenue: null
+  net_income: -0.06
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.03
+- year: 2021
+  revenue: null
+  net_income: -0.003
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.04
+- year: 2022
+  revenue: null
+  net_income: 0.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: -0.0002
+- year: 2023
+  revenue: null
+  net_income: -0.27
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.42
+- year: 2024
+  revenue: null
+  net_income: -0.37
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.33
+- year: 2025
+  revenue: null
+  net_income: -0.16
+  dividends: 0
+  buybacks_net: null
+  equity_end: 0.8
+financial:
+  bvps: 0.56
+  sustainable_roe: 0.05
+  retention: 1.0
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4
