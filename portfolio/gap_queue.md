@@ -1352,7 +1352,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1336 | ANIX | Anixa Biosciences Inc | pharma_biotech | 71 | 0 | no | 439K | yes |  |  | Duet | open |
 | G-1337 | ISPR | Ispire Technology Inc. | food_household | 70 | 93 | no | 24K |  |  | losing money; thin trading ~$24K/day | Duet | open |
 | G-1338 | ELOG | Eastern International Ltd. | transportation | 70 | 90 | no | 7,849K |  |  | losing money | Duet | open |
-| G-1339 | CBAT | CBAK Energy Technology Ltd | tech_hardware | 70 | 289 | no | 95K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1339 | CBAT | CBAK Energy Technology Ltd | tech_hardware | 70 | 289 | no | 95K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
 | G-1340 | ZENA | ZenaTech, Inc. | software | 69 | 41 | no | 1,592K |  |  | losing money | Duet | claimed (mid/small tech lane) |
 | G-1341 | OXSQ | Oxford Square Capital Corp. | asset_managers_brokers | 69 | 39 | no | 623K |  |  | losing money | Duet | open |
 | G-1342 | GECC | Great Elm Capital Corp. | asset_managers_brokers | 69 | 41 | no | 306K |  |  | losing money | Duet | open |

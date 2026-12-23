@@ -1337,7 +1337,7 @@ G-1335,SLNG,"Stabilis Solutions, Inc.",utilities,Electric and gas utilities,Nasd
 G-1336,ANIX,Anixa Biosciences Inc,pharma_biotech,Pharma and biotech,Nasdaq,71,under $300M,0,no,438914,yes,,,False,Duet,open
 G-1337,ISPR,Ispire Technology Inc.,food_household,Tobacco,Nasdaq,70,under $300M,93,no,24101,,,losing money; thin trading ~$24K/day,False,Duet,open
 G-1338,ELOG,Eastern International Ltd.,transportation,Logistics and travel services,Nasdaq,70,under $300M,90,no,7848706,,,losing money,True,Duet,open
-G-1339,CBAT,CBAK Energy Technology Ltd,tech_hardware,Electronic components,Nasdaq,70,under $300M,289,no,95078,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1339,CBAT,CBAK Energy Technology Ltd,tech_hardware,Electronic components,Nasdaq,70,under $300M,289,no,95078,,,losing money,False,Duet,"done: Too hard (loss-making, under $1)"
 G-1340,ZENA,"ZenaTech, Inc.",software,Software,Nasdaq,69,under $300M,41,no,1592154,,,losing money,True,Duet,claimed (mid/small tech lane)
 G-1341,OXSQ,Oxford Square Capital Corp.,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,69,under $300M,39,no,622551,,,losing money,False,Duet,open
 G-1342,GECC,Great Elm Capital Corp.,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,69,under $300M,41,no,306475,,,losing money,False,Duet,open
