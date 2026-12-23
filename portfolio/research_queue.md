@@ -2003,11 +2003,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-229 | NMFC | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-230 | GDOT | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
 | FM-231 | NAVI | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-232 | ROOT | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-233 | CCB | banks | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-234 | GAIN | asset_managers_brokers | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-235 | TREE | consumer_finance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-236 | ACIC | insurance | neutral | Duet | open | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-232 | ROOT | insurance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-233 | CCB | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-234 | GAIN | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-235 | TREE | consumer_finance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
+| FM-236 | ACIC | insurance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) (claimed 2026-12-23 by the consumer large lane as overflow) | 2026-12-23 |
 | FM-237 | ~~OPFI~~ | consumer_finance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (rate-cap regulation, charge-offs); reference buy $3.10 vs $5.39 | 2026-12-23 |
 | FM-238 | ~~PRAA~~ | consumer_finance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (ROE swings, debt, CFPB orders); reference buy $9.58 vs $11.29 | 2026-12-23 |
 | FM-239 | ~~TCPC~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Rejected (NAV per share $14.36 to $5.61 since 2021) | 2026-12-23 |
