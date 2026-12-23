@@ -3800,3 +3800,6 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 
 ## 2026-12-23 — RAVE — Watch, buy $2.42 (Duet tech large, gap queue micro-cap)
 - Pizza Inn/Pie Five franchisor, $14.8M cash, no debt, ~7x EV to owner earnings; price $2.29 is below the buy price $2.42 (expected ~22.6% a year). Fails the 20-cent retained earnings test (cash piles up).
+
+## 2026-12-23 — EHLD — Watch, buy $3.49 (Duet tech large, gap queue micro-cap)
+- Small shipping company, cyclical; valued on cycle-average profit; thin trading (~$27K a day). Price $11.00.
