@@ -1127,7 +1127,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1115 | ATGL | Alpha Technology Group Ltd | it_services | 125 | 1 | no | 60K | yes |  |  | Duet | done: Too hard (loss-making with no revenue) |
 | G-1117 | ENGN | enGene Therapeutics Inc. | pharma_biotech | 123 |  | no | 1,178K | yes |  |  | Duet tech large | done: Too hard |
 | G-1116 | FHTX | Foghorn Therapeutics Inc. | pharma_biotech | 124 | 112 | yes | 1,662K |  | fail | dilution 15%/yr; insiders 9% | Duet | done (HC small lane, Too hard) |
-| G-1118 | QTRX | Quanterix Corp | industrial_machinery | 123 | 148 | no | 2,864K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1118 | QTRX | Quanterix Corp | industrial_machinery | 123 | 148 | no | 2,864K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1119 | NXH | NEIGHBORHOOD INTELLIGENCE, INC. | retail | 123 | 1,552 | no | 3,865K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1120 | TISI | TEAM INC | business_services | 122 | 894 | no | 816K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1121 | SES | SES AI Corp | tech_hardware | 122 | 23 | no | 6,810K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
