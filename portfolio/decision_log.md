@@ -3800,3 +3800,6 @@ Hoquiam, Washington savings bank (Timberland Bank) with ROE 10-14% every year FY
 
 ## 2026-12-23 — NWFL (Norwood Financial Corp): Watch, buy $19.54 (Duet, gap queue financials over $300M)
 Honesdale, Pennsylvania bank (Wayne Bank). Profitable every year except 2024, when it sold low-yield bonds at a loss and raised capital; record profit in Q3 2026. At about 1.15x book and 9.7x earnings it is fairly priced. Price $29.74 (Dec 23); intrinsic about $30.92; about 9.8% a year at today's price. 
+
+## 2026-12-23 — CHMG (Chemung Financial Corporation): Watch, buy $42.53 (Duet, gap queue financials over $300M)
+Elmira, New York bank (Chemung Canal Trust, becoming Canal Bank & Trust) with ROE 10-15% 2020-24; 2025 was cut by a $17.5M bond-sale loss and 2026 is strong (ROE 15% in nine months, helped by a loan recovery). At about 1.2x book it is fairly priced. Price $68.515 (Dec 23); intrinsic about $67.04; about 8.5% a year at today's price. 
