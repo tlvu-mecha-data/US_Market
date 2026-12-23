@@ -12072,3 +12072,9 @@ BBB Foods. Overpricing alone is not a Too hard reason; the 20% price is positive
 
 ## 2026-12-23 — MCY, NNI, PFSI, WSBC, FHB — dividend history corrected (Duet)
 - Replaced estimated dividends per share with the figures from Webull's annual income statements; verdicts and buy prices rechecked.
+
+## 2026-12-23 — GAIN (Gladstone Investment): Watch, buy price $11.93
+- BDC buying lower-middle-market companies; profitable every year FY2022-26, NAV per share $13.43 to $16.43, passes 20c (20.1c). Price $13.51 (0.82x NAV), ~16%/yr expected. Research: industries/asset_managers_brokers/GAIN/research.md. (Consumer large lane, overflow.)
+
+## 2026-12-23 — ACIC, TREE, CCB, ROOT: Too hard
+- ACIC (Florida condo-association insurer): hurricane risk, losses 2021-22. TREE (LendingTree): losses 2022-24, book per share $34 to $8 before 2025 rebound. CCB (Coastal Financial): banking-as-a-service partner loss ($42.1M Q2 2026 loss), fails 20c (7.7c). ROOT (Root Inc.): profitable only since 2024. Reference buys $6.15, $13.52, $18.77, $17.21. Research in each company folder.

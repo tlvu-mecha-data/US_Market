@@ -1,0 +1,61 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: GAIN
+name: Gladstone Investment Corporation
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2022-FY2026 (years end Mar 31) and Dec 22 snapshot; Q2 FY2027 results release (Finviz copy, Nov 2026).
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Externally managed BDC that buys lower-middle-market companies with a mix of debt and equity,
+  so returns come partly from sale gains. Profitable every year FY2022-26; NAV per share $13.43 (FY2022) to $16.78 (FY2026), $16.43 at Sep 30, 2026; ROE 8-32% (Webull). Q2 FY2027: adjusted NII $0.18 vs
+  $0.24 regular distributions (monthly $0.08), net increase in net assets $0.43/share; borrowings ~$721M vs net assets $654M (~1.1x, our calculation); SFEG exit Oct 2026 repaid $54.6M at par. 39.8M shares.
+  Price $13.51 = 0.82x NAV.'
+market:
+  price: 13.51
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 39.82
+history:
+- year: 2022
+  revenue: null
+  net_income: 3.081
+  dividends: null
+  buybacks_net: null
+  equity_end: 13.43
+- year: 2023
+  revenue: null
+  net_income: 1.067
+  dividends: null
+  buybacks_net: null
+  equity_end: 13.09
+- year: 2024
+  revenue: null
+  net_income: 2.475
+  dividends: null
+  buybacks_net: null
+  equity_end: 13.43
+- year: 2025
+  revenue: null
+  net_income: 1.778
+  dividends: null
+  buybacks_net: null
+  equity_end: 13.55
+- year: 2026
+  revenue: null
+  net_income: 4.772
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.78
+financial:
+  bvps: 16.43
+  sustainable_roe: 0.11
+  retention: 0.1
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.35

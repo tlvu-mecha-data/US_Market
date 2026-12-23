@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: ACIC
+name: American Coastal Insurance Corporation
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: 'hurricane risk we cannot forecast: a Florida-focused commercial residential (condo association) property insurer; lost money in 2021 and 2022 (EPS -$10.91, book value negative at end-2022)
+  before recovering; recent ROE above 30% comes from storm-light years on a small, rebuilt equity base, and one major Florida hurricane can wipe it out.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). EPS -$1.35 (2021), -$10.91 (2022), $6.98 (2023, incl. gains on exiting personal lines [Inference]),
+  $1.53, $2.15 (2025); book per share $7.24, -$4.21, $3.61, $4.89, $6.51; $7.52 now. Price $9.86 = 1.31x book, ~5.6x 2025 EPS.
+market:
+  price: 9.86
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 47.3
+history:
+- year: 2021
+  revenue: null
+  net_income: -1.349
+  dividends: null
+  buybacks_net: null
+  equity_end: 7.24
+- year: 2022
+  revenue: null
+  net_income: -10.914
+  dividends: null
+  buybacks_net: null
+  equity_end: -4.21
+- year: 2023
+  revenue: null
+  net_income: 6.982
+  dividends: null
+  buybacks_net: null
+  equity_end: 3.61
+- year: 2024
+  revenue: null
+  net_income: 1.534
+  dividends: null
+  buybacks_net: null
+  equity_end: 4.89
+- year: 2025
+  revenue: null
+  net_income: 2.146
+  dividends: null
+  buybacks_net: null
+  equity_end: 6.51
+financial:
+  bvps: 7.52
+  sustainable_roe: 0.15
+  retention: 0.8
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: TREE
+name: LendingTree, Inc.
+industry: consumer_finance
+type: financial
+status: too_hard
+too_hard_reason: 'unpredictable earnings and debt: an online marketplace that sells loan and insurance shopper leads; lost money in 2022, 2023 and 2024 (EPS -$14.69, -$9.46, -$3.14) as mortgage and lending
+  demand collapsed, then earned $10.76 in 2025 on the insurance-lead boom; book value per share fell from $34.21 (2021) to $8.13 (2024); debt is about two-thirds of assets.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Not a lender: earns fees for leads it sends to lenders and insurers. EPS $5.05 (2021), -$14.69,
+  -$9.46, -$3.14, $10.76 (2025); TTM $6.58. Book per share $18.03 now; debt/assets 0.66 (2025). Price $38.29.'
+market:
+  price: 38.29
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 14.04
+history:
+- year: 2021
+  revenue: null
+  net_income: 5.047
+  dividends: null
+  buybacks_net: null
+  equity_end: 34.21
+- year: 2022
+  revenue: null
+  net_income: -14.692
+  dividends: null
+  buybacks_net: null
+  equity_end: 16.23
+- year: 2023
+  revenue: null
+  net_income: -9.459
+  dividends: null
+  buybacks_net: null
+  equity_end: 9.52
+- year: 2024
+  revenue: null
+  net_income: -3.143
+  dividends: null
+  buybacks_net: null
+  equity_end: 8.13
+- year: 2025
+  revenue: null
+  net_income: 10.76
+  dividends: null
+  buybacks_net: null
+  equity_end: 20.83
+financial:
+  bvps: 18.03
+  sustainable_roe: 0.12
+  retention: 1.0
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

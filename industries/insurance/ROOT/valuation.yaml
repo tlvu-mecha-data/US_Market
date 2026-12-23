@@ -1,0 +1,60 @@
+# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+ticker: ROOT
+name: Root, Inc.
+industry: insurance
+type: financial
+status: too_hard
+too_hard_reason: 'too short a profit record: an app-based car insurer that lost money every year from its 2020 listing through 2023 (EPS -$37.64 in 2021), turned a small profit only in 2024-25 (ROE 10-12%),
+  and depends on pricing models and on partners such as Carvana for new customers; we cannot say what it earns in 5-10 years.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). EPS -$37.64 (2021), -$21.11, -$10.24, $1.73, $2.24 (2025); TTM $4.59. Book per share $46.17 (2021)
+  to $19.15 (2023), $28.69 now. Net margin ~3% in 2024-25. Price $37.87 (52-week high $80.11).
+market:
+  price: 37.87
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 15.19
+history:
+- year: 2021
+  revenue: null
+  net_income: -37.637
+  dividends: null
+  buybacks_net: null
+  equity_end: 46.17
+- year: 2022
+  revenue: null
+  net_income: -21.114
+  dividends: null
+  buybacks_net: null
+  equity_end: 27.4
+- year: 2023
+  revenue: null
+  net_income: -10.236
+  dividends: null
+  buybacks_net: null
+  equity_end: 19.15
+- year: 2024
+  revenue: null
+  net_income: 1.728
+  dividends: null
+  buybacks_net: null
+  equity_end: 20.91
+- year: 2025
+  revenue: null
+  net_income: 2.24
+  dividends: null
+  buybacks_net: null
+  equity_end: 25.57
+financial:
+  bvps: 28.69
+  sustainable_roe: 0.1
+  retention: 1.0
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4
