@@ -1,0 +1,17 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: LIND
+name: Lindblad Expeditions Holdings, Inc.
+industry: transportation
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: expedition cruise operator with negative book value (-$2.62 a share) and roughly breakeven GAAP results (EPS TTM -$0.01); stock up from $13.91 to $40.35 in a year; leverage from ship debt.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026; gap-queue screen.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit after a year of net profit and lower debt.
+market:
+  price: 40.38
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 65.7

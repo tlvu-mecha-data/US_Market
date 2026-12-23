@@ -166,7 +166,7 @@ G-0164,MCHB,Mechanics Bancorp,banks,Banks,Nasdaq,"2,757",over $1B,822,yes,,,,,Fa
 G-0165,PLBL,Polibeli Group Ltd,business_services,Industrial and other distribution,Nasdaq,"2,737",over $1B,11,yes,,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0166,WT,"WisdomTree, Inc.",asset_managers_brokers,"Brokers, exchanges and trading",NYSE,"2,681",over $1B,662,yes,,,,,False,Duet (mid/small financials lane),done
 G-0167,XNCR,Xencor Inc,pharma_biotech,Pharma and biotech,Nasdaq,"2,677",over $1B,201,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0168,LIND,"LINDBLAD EXPEDITIONS HOLDINGS, INC.",transportation,Logistics and travel services,Nasdaq,"2,646",over $1B,860,no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0168,LIND,"LINDBLAD EXPEDITIONS HOLDINGS, INC.",transportation,Logistics and travel services,Nasdaq,"2,646",over $1B,860,no,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0169,BEAM,Beam Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"2,642",over $1B,147,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0170,DX,DYNEX CAPITAL INC,real_estate,REITs and investment vehicles,NYSE,"2,617",over $1B,"1,083",yes,,,,,False,Duet (mid/small financials lane),done
 G-0171,CLBK,"Columbia Financial, Inc./MD/",banks,Banks,Nasdaq,"2,616",over $1B,310,yes,,,,,False,Duet (mid/small financials lane),done

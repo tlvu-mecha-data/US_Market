@@ -177,7 +177,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0165 | PLBL | Polibeli Group Ltd | business_services | 2,737 | 11 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0166 | ~~WT~~ | WisdomTree, Inc. | asset_managers_brokers | 2,681 | 662 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0167 | XNCR | Xencor Inc | pharma_biotech | 2,677 | 201 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0168 | LIND | LINDBLAD EXPEDITIONS HOLDINGS, INC. | transportation | 2,646 | 860 | no |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0168 | LIND | LINDBLAD EXPEDITIONS HOLDINGS, INC. | transportation | 2,646 | 860 | no |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0169 | BEAM | Beam Therapeutics Inc. | pharma_biotech | 2,642 | 147 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0170 | ~~DX~~ | DYNEX CAPITAL INC | real_estate | 2,617 | 1,083 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0171 | ~~CLBK~~ | Columbia Financial, Inc./MD/ | banks | 2,616 | 310 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
