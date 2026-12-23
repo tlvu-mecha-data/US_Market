@@ -12065,3 +12065,7 @@ Murphy asked to continue all studies (2026-12-23). Each had only an industry-stu
 
 ## 2026-12-23 — TBBB — second look, Too hard to Watch at $7.24 (Duet)
 BBB Foods. Overpricing alone is not a Too hard reason; the 20% price is positive ($7.51). Buy price $7.24 (margin of safety binds) vs price $64.52 (~280x). Same numbers as Dec 22.
+## 2026-12-23 — VNO — second look, kept Too hard (Duet)
+
+- Owner earnings ~$650M, EV ~$13.4B (~21x); reference value ~$12 vs $37.28; debt plus preferred ~13x owner earnings.
+

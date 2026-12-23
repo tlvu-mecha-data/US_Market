@@ -1,0 +1,67 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Duet S&P 500 financials/real estate lane, 2026-12-22.
+# OE basis: [Inference] Pre-interest owner earnings FY2025: net income $905M - sale gains $845M + one-offs $3M + 85% of D&A $393M + interest $163M + minority $32M = ~$650M; joint-venture stakes counted as side assets at book.
+ticker: VNO
+name: Vornado Realty Trust
+industry: real_estate
+type: operating
+status: too_hard
+too_hard_reason: 'Manhattan office in transition, debt plus preferred ~13x owner earnings; reference value $12 vs $37.28'
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2022-25 income statement, Q3 2026 balance sheet, Dec 22 snapshot
+notes: 'Second look 2026-12-23 (Duet; first put in Too hard: Manhattan office and retail in transition). Revenue $1,800M (FY2022), $1,811M, $1,788M, $1,810M (FY2025); net income -$346M, $105M, $70M, $905M
+  (FY2025, $845M of sale gains) [Fact, Webull]. Debt $7.45B, preferred $1.18B, partner interests $0.81B, joint-venture investments $2.41B, cash $0.58B at Sep 30, 2026.'
+market:
+  price: 37.28
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 201
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 8631
+  lease_liabilities: 0
+  cash: 580
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 807
+  non_operating_assets: 2411
+history:
+- year: 2022
+  revenue: 1800.0
+  net_income: -346.5
+  d_and_a: 504.5
+  dividends: 470.0
+- year: 2023
+  revenue: 1811.2
+  net_income: 105.5
+  d_and_a: 434.3
+  dividends: 190.0
+- year: 2024
+  revenue: 1787.7
+  net_income: 70.4
+  d_and_a: 447.5
+  dividends: 205.0
+- year: 2025
+  revenue: 1810.4
+  net_income: 905.0
+  d_and_a: 462.2
+  dividends: 205.0
+assumptions:
+  normalized_owner_earnings: 650
+  normalize_years: 2
+  maintenance_capex_factor: 1.1
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

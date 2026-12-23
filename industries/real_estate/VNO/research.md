@@ -23,3 +23,9 @@
 
 ## 4. Decision
 **Too hard.** Revisit if Penn District leasing and 350 Park are done and recurring cash flow per share is clearly growing for several years.
+
+## Second look (2026-12-23, Duet)
+
+- [Fact, Webull] Revenue flat at ~$1.8B (FY2022-25); FY2025 net income $905M is mostly $845M of sale gains. At Sep 30, 2026: debt $7.45B, preferred $1.18B, partner interests $0.81B, joint-venture investments $2.41B, cash $0.58B.
+- [Inference] Pre-interest owner earnings ~$650M; EV ~$13.4B after counting joint-venture stakes at book, about 21x. With 2% growth, a 13x exit and a 40% margin of safety, value is ~$12 a share vs $37.28, and debt plus preferred (~13x owner earnings) leaves no price that returns 20% a year.
+- Decision: stays **Too hard**. The market prices in a strong Manhattan office recovery (and the Penn District redevelopment) that we cannot forecast.
