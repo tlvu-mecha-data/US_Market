@@ -3794,3 +3794,6 @@ West Point, Virginia bank with consumer auto finance and mortgage arms; ROE 9-14
 
 ## 2026-12-23 — USCB (USCB Financial Holdings, Inc.): Watch, buy $12.48 (Duet, gap queue financials over $300M)
 Miami bank (U.S. Century Bank) rebuilt after a 2021 recapitalisation (that year shows a loss on Webull); ROE 9-12% since 2022 and 16% in Q3 2026. At about 1.35x book and 10.6x earnings it is fairly priced. Price $16.77 (Dec 23); intrinsic about $19.24; about 12.7% a year at today's price. 
+
+## 2026-12-23 — TSBK (Timberland Bancorp, Inc.): Watch, buy $29.40 (Duet, gap queue financials over $300M)
+Hoquiam, Washington savings bank (Timberland Bank) with ROE 10-14% every year FY2021-26 and record FY2026 profit ($31.2M, EPS $3.96). At about 1.14x book and 10x earnings it is fairly priced. Price $40.445 (Dec 23); intrinsic about $44.96; about 12.2% a year at today's price. 
