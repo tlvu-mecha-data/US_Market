@@ -3458,3 +3458,6 @@ Japanese crypto exchange losing money; only ~9M of 192M shares trade; trading ~$
 
 ## 2026-12-23 — JRVR (James River Group): Too hard (Duet, gap queue financial micro-caps)
 Specialty insurer with reserve charges; loss in the last 12 months (about -$3.93 a share); price $2.73 vs book $9.19. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — OZ (Belpointe PREP): Too hard (Duet, gap queue financial micro-caps)
+Opportunity-zone property developer losing money (about -$10 a share); price $29.20 vs book $61.67. Source: Webull snapshot and statements, Dec 23.

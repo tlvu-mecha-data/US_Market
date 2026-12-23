@@ -3242,3 +3242,4 @@ by the screening code; move one here when a person has looked at it.
 | GSIW | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Garden Stage: Hong Kong broker losing money; only ~1.5M of 10.7M shares trade; 5.6x book. (Webull, Duet) | n/a |
 | CNCK | banks | 2026-12-23 | unpredictable cash flow | Coincheck Group: Japanese crypto exchange losing money; only ~9M of 192M shares trade; trading ~$29K a day. (Webull, Duet) | n/a |
 | JRVR | insurance | 2026-12-23 | unpredictable cash flow | James River Group: Specialty insurer with reserve charges; loss in the last 12 months (about -$3.93 a share); price $2.73 vs book $9.19. (Webull, Duet) | n/a |
+| OZ | real_estate | 2026-12-23 | unpredictable cash flow | Belpointe PREP: Opportunity-zone property developer losing money (about -$10 a share); price $29.20 vs book $61.67. (Webull, Duet) | n/a |
