@@ -1,0 +1,52 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "LFTO"
+name: "Liftoff Mobile, Inc."
+industry: "it_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements, latest quarters and Sep 2026 balance sheet (company filings via Webull; SEC site blocked from this workspace); Webull close 2026-12-22"
+notes: "Revenue 2023-25: 474, 519, 686; quarters to Sep 2026 194, 206, 220, 238 (TTM ~857). Operating profit 23, 93, 162; quarters 74, 86, 70, 104 (TTM ~334). Net income -85, -48, -23 (heavy interest on ~$1.4-1.8B debt), TTM ~134. D&A 151, 107, 98 (mostly acquired intangibles); capex 39-50. Pre-IPO payouts of $340M in 2024 and 2025 funded with debt; IPO in 2026 repaid ~$414M. Sep 2026: cash 386, debt 1,407, equity 100; 182.5M diluted shares. Normalized OE [Inference]: operating profit ~$330M x 0.79 = 261 + D&A 98 - capex 55 - ~14 = ~$290M (unlevered)."
+
+market:
+  price: 34.2
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 182.5
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 19
+  long_term_debt: 1388
+  lease_liabilities: 0
+  cash: 386
+  short_term_investments: 0
+  operating_cash_needed: 60
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 474, net_income: -85, dividends: 0, buybacks_net: -1, equity_end: 190, d_and_a: 151, capex: 39, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 519, net_income: -48, dividends: 340, buybacks_net: 0, equity_end: -185, d_and_a: 107, capex: 45, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 686, net_income: -23, dividends: 340, buybacks_net: -7, equity_end: -537, d_and_a: 98, capex: 50, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 290
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.1
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

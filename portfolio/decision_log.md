@@ -803,3 +803,50 @@ Buy price $5.75 vs $9.02 (Dec 23), ~8%/yr (mostly dividends); intrinsic ~$8.21. 
 - Revisit: after a year of operating profit.
 ## 2026-12-23 — AXIL (Axil Brands): Too hard (Duet, gap queue micro-caps)
 Hearing protection earbuds (~94% of sales, mostly direct-to-consumer via Shopify and Amazon) plus Reviv3 hair care. Small, uneven profit: FY2026 (to May) operating income $3.0M, Q1 FY2027 $0.4M, FY2025 $1.2M. Caution flags: share counts in the data do not agree (diluted 17.9M in FY2023, 8.2M now; 6.8M total in Webull's quote), Series A convertible preferred issued for acquisitions can dilute holders, and the 10-K says it would expect to seek bankruptcy protection if it failed to raise needed funds (a risk statement, not a finding). Price $4.92 (Dec 23), ~$34-41M market value, cash $7.9M, no debt.
+
+## 2026-12-23 — BSP — Too hard (Duet tech large, gap queue)
+- BSP: Too hard (leverage). Bending Spoons (Italy.
+- Revisit: after three years of results without large acquisitions, or a much lower price.
+
+## 2026-12-23 — AXTI — Too hard (Duet tech large, gap queue)
+- AXTI: Too hard (dilution). AXT (indium phosphide and gallium arsenide wafers, made in China): operating losses 2023-2025, profit only in the last two quarters ($10M and $28M) on an AI optical-chip boom.
+- Revisit: after a year of steady profit and no new share issues.
+
+## 2026-12-23 — NYAX — Too hard (Duet tech large, gap queue)
+- NYAX: Too hard (unpredictable cash flow). Nayax (Israel.
+- Revisit: after two years of steady operating profit.
+
+## 2026-12-23 — FORTY — Too hard (Duet tech large, gap queue)
+- FORTY: Too hard (hard to understand). Formula Systems (Israel.
+- Revisit: value as a sum of its listed stakes, a separate study.
+
+## 2026-12-23 — LIME — Too hard (Duet tech large, gap queue)
+- LIME: Too hard (accounting red flag). Lime (Neutron Holdings.
+- Revisit: after a full year of audited results as a public company.
+
+## 2026-12-23 — MTLS — Too hard (Duet tech large, gap queue)
+- MTLS: Too hard (unpredictable cash flow). Materialise (Belgium.
+- Revisit: after two years of operating margin above ~8%.
+## 2026-12-23 — SKHY — Watch, buy $44.80 (Duet tech large, gap queue)
+- SKHY: Watch at $44.80 vs $125.34 (Dec 22 close); expected return -7.6% a year at today's price. Cyclical memory maker valued on profit across the cycle; price assumes the AI boom lasts.
+- Risk check of filings not done (SEC site blocked); see research.md TODO.
+
+## 2026-12-23 — PSO — Watch, buy $7.65 (Duet tech large, gap queue)
+- PSO: Watch at $7.65 vs $16.87 (Dec 22 close); expected return 4.1% a year at today's price. Steady testing and education business, about 19x owner earnings.
+- Risk check of filings not done (SEC site blocked); see research.md TODO.
+
+## 2026-12-23 — LFTO — Watch, buy $14.02 (Duet tech large, gap queue)
+- LFTO: Watch at $14.02 vs $34.2 (Dec 22 close); expected return 2.7% a year at today's price. Growing mobile ad platform with $1.4B of debt after its 2026 IPO.
+- Risk check of filings not done (SEC site blocked); see research.md TODO.
+
+## 2026-12-23 — KYIV — Watch, buy $9.61 (Duet tech large, gap queue)
+- KYIV: Watch at $9.61 vs $12.43 (Dec 22 close); expected return 13.0% a year at today's price. Ukraine telecom about 10x owner earnings, war risk so 45% margin of safety.
+- Risk check of filings not done (SEC site blocked); see research.md TODO.
+
+## 2026-12-23 — PAYO — Watch, buy $2.44 (Duet tech large, gap queue)
+- PAYO: Watch at $2.44 vs $7.22 (Dec 22 close); expected return -7.5% a year at today's price. Cross-border payments; profit leans on interest earned on customer funds.
+- Risk check of filings not done (SEC site blocked); see research.md TODO.
+
+## 2026-12-23 — OCTV — Watch, buy $8.88 (Duet tech large, gap queue)
+- OCTV: Watch at $8.88 vs $20.57 (Dec 22 close); expected return 1.7% a year at today's price. 2026 software spin-off with a $2.1B goodwill write-down.
+- Risk check of filings not done (SEC site blocked); see research.md TODO.

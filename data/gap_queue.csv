@@ -1,13 +1,13 @@
 id,ticker,name,industry,sub_industry,exchange,market_cap_musd,size,revenue_musd,profitable_ttm,avg_daily_dollar_volume,no_revenue,quick_screen,risk_flags,foreign_filer,owner,status
 G-0001,SPCX,SPACE EXPLORATION TECHNOLOGIES CORP,internet_platforms,Internet platforms and data processing,Nasdaq,"2,139,493",over $1B,"32,047",no,,,,,False,Duet tech large,done: Too hard
 G-0002,ANT,"Anthropic, PBC",software,Software,Nasdaq,"2,007,570",over $1B,"35,341",no,,,,,False,Duet tech large,done: Too hard
-G-0003,SKHY,SK hynix Inc.,semiconductors,Semiconductors,Nasdaq,"888,611",over $1B,"188,536",yes,,,,,False,Duet tech large,claimed
+G-0003,SKHY,SK hynix Inc.,semiconductors,Semiconductors,Nasdaq,"888,611",over $1B,"188,536",yes,,,,,False,Duet tech large,done: Watch
 G-0004,RELX,RELX PLC,business_services,"Business services (payments, security, other)",NYSE,"74,294",over $1B,"12,819",yes,,,,,True,Duet (IM large lane),done
 G-0005,ARGX,ARGENX SE,pharma_biotech,Pharma and biotech,Nasdaq,"71,730",over $1B,"5,820",yes,,,,,True,Duet,"done (HC small lane, Watch $564.67)"
 G-0006,HONA,Honeywell Aerospace Inc.,aerospace_defense,Aerospace,Nasdaq,"54,289",over $1B,"18,028",yes,,,,,False,Duet (IM large lane),done
 G-0007,GMAB,GENMAB A/S,pharma_biotech,Pharma and biotech,Nasdaq,"32,988",over $1B,"4,360",yes,,,,,True,Duet,"done (HC small lane, Watch $10.40)"
 G-0008,CBRS,Cerebras Systems Inc.,semiconductors,Semiconductors,Nasdaq,"31,214",over $1B,755,no,,,,,False,Duet tech large,done: Too hard
-G-0009,BSP,Bending Spoons S.p.A.,internet_platforms,Internet platforms and data processing,Nasdaq,"27,090",over $1B,"2,559",yes,,,,,False,Duet tech large,claimed
+G-0009,BSP,Bending Spoons S.p.A.,internet_platforms,Internet platforms and data processing,Nasdaq,"27,090",over $1B,"2,559",yes,,,,,False,Duet tech large,done: Too hard
 G-0010,TECK,TECK RESOURCES LTD,materials,Construction materials (aggregates),NYSE,"23,735",over $1B,"10,623",yes,,,,,True,Duet (IM large lane),done
 G-0011,BNTX,BioNTech SE,pharma_biotech,Pharma and biotech,Nasdaq,"20,566",over $1B,"2,744",no,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0012,SW,Smurfit Westrock plc,materials,Paper and packaging,NYSE,"19,995",over $1B,"31,484",yes,,,,,False,Duet (IM large lane),done
@@ -27,7 +27,7 @@ G-0025,INIO,INNIO N.V.,electrical_equipment,Electrical equipment and grid,Nasdaq
 G-0026,SOLS,Solstice Advanced Materials Inc.,materials,Chemicals,Nasdaq,"11,077",over $1B,"4,095",yes,,,,,False,Duet (IM large lane),left out (safety check stopped the save; no lane takes it)
 G-0027,ORKA,"Oruka Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"10,590",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0028,LLYVA,"Liberty Live Holdings, Inc.",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,"10,378",over $1B,451,no,,,,,False,Duet,done 2026-12-23: Too hard
-G-0029,PSO,PEARSON PLC,media_entertainment,Publishing and printing,NYSE,"10,161",over $1B,"4,823",yes,,,,,True,Duet tech large,claimed
+G-0029,PSO,PEARSON PLC,media_entertainment,Publishing and printing,NYSE,"10,161",over $1B,"4,823",yes,,,,,True,Duet tech large,done: Watch
 G-0030,PAYP,PayPay Corp,business_services,"Business services (payments, security, other)",Nasdaq,"9,896",over $1B,"2,753",yes,,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0031,SYRE,"Spyre Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"9,698",over $1B,177,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0032,PTGX,"Protagonist Therapeutics, Inc",pharma_biotech,Pharma and biotech,Nasdaq,"9,548",over $1B,552,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -64,7 +64,7 @@ G-0062,INGM,Ingram Micro Holding Corp,business_services,Industrial and other dis
 G-0063,ARWR,"ARROWHEAD PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"6,116",over $1B,451,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0064,LQDA,Liquidia Corp,pharma_biotech,Pharma and biotech,Nasdaq,"5,857",over $1B,624,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0065,WEX,WEX Inc.,business_services,"Business services (payments, security, other)",NYSE,"5,845",over $1B,"2,843",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
-G-0066,LFTO,"Liftoff Mobile, Inc.",it_services,IT services and systems,Nasdaq,"5,749",over $1B,857,yes,,,,,False,Duet tech large,claimed
+G-0066,LFTO,"Liftoff Mobile, Inc.",it_services,IT services and systems,Nasdaq,"5,749",over $1B,857,yes,,,,,False,Duet tech large,done: Watch
 G-0067,MMED,"MiniMed Group, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"5,725",over $1B,"3,293",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0068,RELY,"Remitly Global, Inc.",business_services,"Business services (payments, security, other)",Nasdaq,"5,703",over $1B,"1,900",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-0069,DNTH,"Dianthus Therapeutics, Inc. /DE/",pharma_biotech,Pharma and biotech,Nasdaq,"5,680",over $1B,3,no,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -72,7 +72,7 @@ G-0070,JMKE,Jersey Mike's Subs Inc.,restaurants_leisure,Restaurants,NYSE,"5,654"
 G-0071,RLAY,"Relay Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"5,595",over $1B,10,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0072,TVTX,"Travere Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"5,556",over $1B,653,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0073,ANDG,Andersen Group Inc.,business_services,"Business services (payments, security, other)",NYSE,"5,548",over $1B,975,no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
-G-0074,OCTV,Octave Intelligence plc,software,Software,Nasdaq,"5,498",over $1B,"1,649",no,,,,,False,Duet tech large,claimed
+G-0074,OCTV,Octave Intelligence plc,software,Software,Nasdaq,"5,498",over $1B,"1,649",no,,,,,False,Duet tech large,done: Watch
 G-0075,SRRK,Scholar Rock Holding Corp,pharma_biotech,Pharma and biotech,Nasdaq,"5,422",over $1B,1,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0076,HGTY,"Hagerty, Inc.",insurance,Insurance brokers,NYSE,"5,351",over $1B,"1,409",yes,,,,,False,Duet (mid/small financials lane),done
 G-0077,PAGP,PLAINS GP HOLDINGS LP,energy,Oil and products pipelines,Nasdaq,"5,190",over $1B,"15,642",yes,,,,,False,Duet,open
@@ -156,7 +156,7 @@ G-0154,NIC,NICOLET BANKSHARES INC,banks,Banks,NYSE,"2,971",over $1B,589,yes,,,,,
 G-0155,SPNT,SiriusPoint Ltd,insurance,Property and casualty insurance,NYSE,"2,954",over $1B,"3,162",yes,,,,,False,Duet (mid/small financials lane),done
 G-0156,CELC,Celcuity Inc.,healthcare_services,Medical labs,Nasdaq,"2,919",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0157,TLX,Telix Pharmaceuticals Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,914",over $1B,891,yes,,,,,True,Duet,skipped (HC small lane: no Webull statements)
-G-0158,KYIV,Kyivstar Group Ltd.,telecom_cable,Telecom carriers,Nasdaq,"2,854",over $1B,"1,332",yes,,,,,True,Duet tech large,claimed
+G-0158,KYIV,Kyivstar Group Ltd.,telecom_cable,Telecom carriers,Nasdaq,"2,854",over $1B,"1,332",yes,,,,,True,Duet tech large,done: Watch
 G-0159,AB,ALLIANCEBERNSTEIN HOLDING L.P.,asset_managers_brokers,Asset managers,NYSE,"2,841",over $1B,342,yes,,,,,False,Duet (mid/small financials lane),done
 G-0160,LCLN,"Lincoln International, Inc.",asset_managers_brokers,Asset managers,NYSE,"2,824",over $1B,"1,933",yes,,,,,False,Duet (mid/small financials lane),done
 G-0161,IQMX,IQM Quantum Computers Oyj,software,Software,Nasdaq,"2,822",over $1B,42,no,,,,,False,Duet tech large,done: Too hard
@@ -180,7 +180,7 @@ G-0178,XXI,"Twenty One Capital, Inc.",banks,Specialty and consumer finance,NYSE,
 G-0179,IOND,Ionic Digital Inc.,banks,Specialty and consumer finance,Nasdaq,"2,487",over $1B,175,no,,,,,False,Duet (mid/small financials lane),done
 G-0180,SII,SPROTT INC.,banks,Specialty and consumer finance,NYSE,"2,484",over $1B,410,yes,,,,,True,Duet (mid/small financials lane),done
 G-0181,CLDX,"Celldex Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,474",over $1B,0,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0182,PAYO,Payoneer Global Inc.,payments,Payment processors and fintech,Nasdaq,"2,463",over $1B,"1,088",yes,,,,,False,Duet tech large,claimed
+G-0182,PAYO,Payoneer Global Inc.,payments,Payment processors and fintech,Nasdaq,"2,463",over $1B,"1,088",yes,,,,,False,Duet tech large,done: Watch
 G-0183,BOBS,"Bob's Discount Furniture, Inc.",retail,Home and electronics retail,NYSE,"2,436",over $1B,"2,528",yes,,,,,False,Duet,left out (safety check)
 G-0184,HCM,HUTCHMED (China) Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,416",over $1B,549,yes,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0185,ALMR,"Alamar Biosciences, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,"2,375",over $1B,89,no,,,,,False,Duet,open
@@ -192,7 +192,7 @@ G-0190,PRGO,PERRIGO Co plc,pharma_biotech,Pharma and biotech,NYSE,"2,286",over $
 G-0191,MGRT,Mega Fortune Co Ltd,it_services,IT services,Nasdaq,"2,268",over $1B,1,no,,yes,,,True,Duet tech large,done: Too hard
 G-0192,LKFT,Lakefront Biotherapeutics NV,pharma_biotech,Pharma and biotech,Nasdaq,"2,247",over $1B,"1,078",yes,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0193,BBT,Beacon Financial Corp,banks,Banks,NYSE,"2,237",over $1B,868,yes,,,,,False,Duet (mid/small financials lane),done
-G-0194,AXTI,AXT INC,semiconductors,Semiconductors,Nasdaq,"2,233",over $1B,171,yes,,,,,False,Duet tech large,claimed
+G-0194,AXTI,AXT INC,semiconductors,Semiconductors,Nasdaq,"2,233",over $1B,171,yes,,,,,False,Duet tech large,done: Too hard
 G-0195,FBNC,FIRST BANCORP /NC/,banks,Banks,Nasdaq,"2,232",over $1B,463,yes,,,,,False,Duet (left out: save stopped by a safety check on Dec 22-23),skipped
 G-0196,PURR,Hyperliquid Strategies Inc,banks,Specialty and consumer finance,Nasdaq,"2,224",over $1B,16,no,,,,,False,Duet (mid/small financials lane),done
 G-0197,RCUS,"Arcus Biosciences, Inc.",pharma_biotech,Pharma and biotech,NYSE,"2,212",over $1B,113,no,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -222,13 +222,13 @@ G-0220,AZTA,"Azenta, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,0
 G-0221,FRME,FIRST MERCHANTS CORP,banks,Banks,Nasdaq,"2,055",over $1B,730,yes,,,,,False,Duet (left out: save stopped by a safety check on Dec 22-23),skipped
 G-0222,RLX,RLX Technology Inc.,food_household,Tobacco,NYSE,"2,029",over $1B,844,yes,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0223,DHC,DIVERSIFIED HEALTHCARE TRUST,real_estate,REITs and investment vehicles,Nasdaq,"2,018",over $1B,"1,479",no,,,,,False,Duet (mid/small financials lane),claimed
-G-0224,NYAX,Nayax Ltd.,software,Software,Nasdaq,"2,016",over $1B,487,yes,,,,,True,Duet tech large,claimed
+G-0224,NYAX,Nayax Ltd.,software,Software,Nasdaq,"2,016",over $1B,487,yes,,,,,True,Duet tech large,done: Too hard
 G-0225,NTB,Bank of N.T. Butterfield & Son Ltd,banks,Banks,NYSE,"2,011",over $1B,637,yes,,,,,True,Duet (mid/small financials lane),claimed
 G-0226,RDWR,RADWARE LTD,business_services,"Business services (payments, security, other)",Nasdaq,"2,001",over $1B,327,yes,,,,,True,Duet,open
 G-0227,SNDA,"SONIDA SENIOR LIVING, INC.",healthcare_services,Hospitals and care facilities,NYSE,"1,990",over $1B,648,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0228,MBIN,Merchants Bancorp,banks,Banks,Nasdaq,"1,989",over $1B,768,yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0229,ETON,"Eton Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,987",over $1B,141,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0230,FORTY,FORMULA SYSTEMS (1985) LTD,it_services,IT services,Nasdaq,"1,984",over $1B,"2,926",yes,,,,,True,Duet tech large,claimed
+G-0230,FORTY,FORMULA SYSTEMS (1985) LTD,it_services,IT services,Nasdaq,"1,984",over $1B,"2,926",yes,,,,,True,Duet tech large,done: Too hard
 G-0231,ESTA,ESTABLISHMENT LABS HOLDINGS INC.,medical_devices,Medical devices and supplies,Nasdaq,"1,971",over $1B,264,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0232,AUPH,Aurinia Pharmaceuticals Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,964",over $1B,322,yes,,,,,False,Duet,"done (HC small lane, Watch $9.10)"
 G-0233,CDLR,Cadeler plc,transportation,Water transport,NYSE,"1,944",over $1B,,,,yes,,,False,Duet,open
@@ -368,7 +368,7 @@ G-0366,CRON,Cronos Group Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,065",o
 G-0367,NBTX,Nanobiotix S.A.,pharma_biotech,Pharma and biotech,Nasdaq,"1,062",over $1B,9,no,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0368,PFBC,Preferred Bank,banks,"Fund, SPAC, shell or no SEC industry code",Nasdaq,"1,054",over $1B,301,yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0369,KODK,EASTMAN KODAK CO,industrial_machinery,Other manufacturing,NYSE,"1,053",over $1B,"1,142",no,,,,,False,Duet,open
-G-0370,LIME,"Neutron Holdings, Inc.",software,Software,Nasdaq,"1,045",over $1B,665,yes,,,,,False,Duet tech large,claimed
+G-0370,LIME,"Neutron Holdings, Inc.",software,Software,Nasdaq,"1,045",over $1B,665,yes,,,,,False,Duet tech large,done: Too hard
 G-0371,OSBC,OLD SECOND BANCORP INC,banks,Banks,Nasdaq,"1,041",over $1B,383,yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0372,AORT,"ARTIVION, INC.",medical_devices,Medical devices and supplies,NYSE,"1,039",over $1B,482,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0373,VSTM,"Verastem, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,033",over $1B,134,no,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -664,7 +664,7 @@ G-0662,NGNE,Neurogene Inc.,pharma_biotech,Pharma and biotech,Nasdaq,381,$300M-$1
 G-0663,BMRC,Bank of Marin Bancorp,banks,Banks,Nasdaq,378,$300M-$1B,63,no,3188245,,,,False,Duet,open
 G-0664,FCBM,"First Carolina Financial Services, Inc.",banks,Banks,NYSE,377,$300M-$1B,191,yes,1816804,,,,False,Duet,open
 G-0665,CTNM,"Contineum Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,376,$300M-$1B,46,no,3055682,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0666,MTLS,MATERIALISE NV,software,Software,Nasdaq,373,$300M-$1B,321,yes,404737,,,,True,Duet tech large,claimed
+G-0666,MTLS,MATERIALISE NV,software,Software,Nasdaq,373,$300M-$1B,321,yes,404737,,,,True,Duet tech large,done: Too hard
 G-0667,LAW,"CS Disco, Inc.",software,Software,NYSE,370,$300M-$1B,172,no,2407022,,,,False,Duet tech large,done: Too hard
 G-0668,STLN,"Starling Oncology, Inc.",healthcare_services,Physician and outpatient services,Nasdaq,370,$300M-$1B,620,no,10831850,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0669,CCAP,"Crescent Capital BDC, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,367,$300M-$1B,152,no,2438505,,,,False,Duet,open

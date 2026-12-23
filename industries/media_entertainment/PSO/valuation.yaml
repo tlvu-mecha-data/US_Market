@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PSO"
+name: "Pearson plc (ADR)"
+industry: "media_entertainment"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements, latest quarters and Sep 2026 balance sheet (company filings via Webull; SEC site blocked from this workspace); Webull close 2026-12-22; GBP converted at ~1.35 USD [Inference]; Pearson reports half-yearly, so the latest full figures are FY2025"
+notes: "GBP m: revenue 2020-25 3,397, 3,428, 3,841, 3,674, 3,552, 3,577; operating profit 411, 183, 271, 498, 541, 507 (FY2025 after 110 of one-off charges); operating cash 389, 326, 361, 525, 627, 656; capex 134-176; buybacks 176, 10, 383, 212, 351, 415; dividends ~150-160. Dec 2025: cash 333, debt 1,065 + leases 416, equity 3,648. Normalized OE [Inference]: operating profit ~GBP 580m x 0.75 = 435 + amortization/depreciation 207 - capex 134 - ~58 other = ~GBP 450m = ~$608M. Shares ~602M (Webull Dec 2026)."
+
+market:
+  price: 16.87
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 602
+
+balance_sheet:
+  period: "FY2025 (31 Dec 2025)"
+  short_term_debt: 84
+  long_term_debt: 1354
+  lease_liabilities: 562
+  cash: 441
+  short_term_investments: 8
+  operating_cash_needed: 100
+  minority_interest: 20
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 4586, net_income: 446, dividends: 197, buybacks_net: 238, equity_end: 5569, d_and_a: 428, capex: 181, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 4628, net_income: 239, dividends: 201, buybacks_net: 14, equity_end: 5765, d_and_a: 551, capex: 238, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 5186, net_income: 327, dividends: 211, buybacks_net: 517, equity_end: 5943, d_and_a: 425, capex: 198, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4960, net_income: 510, dividends: 208, buybacks_net: 286, equity_end: 5365, d_and_a: 350, capex: 170, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 4795, net_income: 586, dividends: 211, buybacks_net: 474, equity_end: 5452, d_and_a: 317, capex: 167, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 4829, net_income: 452, dividends: 216, buybacks_net: 560, equity_end: 4925, d_and_a: 279, capex: 181, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 608
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
