@@ -3212,3 +3212,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — NAMI — Too hard (Duet tech large, gap queue micro-cap)
 - NAMI: Too hard (dilution). revenue about $30M on the gap list; gap list screen: losing money; thin trading ~$47K/day; losses (EPS TTM -0.4597); price $0.98 vs a 52-week high of $25.9825, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $4.3M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — PRZO — Too hard (Duet tech large, gap queue micro-cap)
+- PRZO: Too hard (dilution). revenue about $1M on the gap list; gap list screen: losing money; losses (EPS TTM -3.4804); price $2.42 vs a 52-week high of $30.3, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $3.9M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
