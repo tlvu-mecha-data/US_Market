@@ -1939,3 +1939,6 @@ Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable.
 - CKX: Too hard (hard to understand). CKX Lands (Louisiana land, timber and oil and gas royalties): revenue only $0.8-1.5M a year, mostly royalties and interest on ~$18M of cash.
 - Revisit: after the deal closes and the new business has a record.
 
+## 2026-12-23 — TRIB — Too hard (Duet tech large, gap queue)
+- TRIB: Too hard (leverage). Trinity Biotech (Ireland.
+- Revisit: only after a debt restructuring and two years of operating profit.
