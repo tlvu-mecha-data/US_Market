@@ -993,7 +993,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0981 | NTH | NTH CYCLE HOLDINGS, INC. | materials | 175 |  | no | 849K | yes |  |  | Duet tech large | done: Too hard |
 | G-0982 | WHF | WhiteHorse Finance, Inc. | asset_managers_brokers | 174 | 62 | yes | 606K |  | pass | insiders 4% | Duet | done |
 | G-0983 | GLOO | Gloo Holdings, Inc. | it_services | 174 | 183 | no | 1,469K |  |  | losing money | Duet | done: Too hard (loss-making) |
-| G-0984 | SPCE | Virgin Galactic Holdings, Inc | transportation | 174 | 1 | no | 9,301K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-0984 | SPCE | Virgin Galactic Holdings, Inc | transportation | 174 | 1 | no | 9,301K |  |  | losing money | Duet | done: Too hard (going-concern warning, share count nearly doubled) |
 | G-0985 | WHWK | Whitehawk Therapeutics, Inc. | pharma_biotech | 174 | 7 | no | 1,180K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-0986 | MSB | MESABI TRUST | real_estate | 174 | 11 | yes | 1,548K |  | pass | insiders 0% | Duet | done |
 | G-0987 | AEYE | AUDIOEYE INC | software | 173 | 43 | no | 3,422K |  |  | losing money | Duet | done: Too hard (loss-making) |

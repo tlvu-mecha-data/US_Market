@@ -982,7 +982,7 @@ G-0980,LTRX,LANTRONIX INC,tech_hardware,Networking and peripherals,Nasdaq,175,un
 G-0981,NTH,"NTH CYCLE HOLDINGS, INC.",materials,Chemicals,NYSE,175,under $300M,,no,848901,yes,,,False,Duet tech large,done: Too hard
 G-0982,WHF,"WhiteHorse Finance, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,174,under $300M,62,yes,606029,,pass,insiders 4%,False,Duet,done
 G-0983,GLOO,"Gloo Holdings, Inc.",it_services,IT services and systems,Nasdaq,174,under $300M,183,no,1469263,,,losing money,False,Duet,done: Too hard (loss-making)
-G-0984,SPCE,"Virgin Galactic Holdings, Inc",transportation,Logistics and travel services,NYSE,174,under $300M,1,no,9300564,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0984,SPCE,"Virgin Galactic Holdings, Inc",transportation,Logistics and travel services,NYSE,174,under $300M,1,no,9300564,,,losing money,False,Duet,"done: Too hard (going-concern warning, share count nearly doubled)"
 G-0985,WHWK,"Whitehawk Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,174,under $300M,7,no,1179657,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-0986,MSB,MESABI TRUST,real_estate,REITs and investment vehicles,NYSE,174,under $300M,11,yes,1548071,,pass,insiders 0%,False,Duet,done
 G-0987,AEYE,AUDIOEYE INC,software,Software,Nasdaq,173,under $300M,43,no,3421573,,,losing money,False,Duet,done: Too hard (loss-making)
