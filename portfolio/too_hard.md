@@ -3240,3 +3240,4 @@ by the screening code; move one here when a person has looked at it.
 | FUFU | banks | 2026-12-23 | unpredictable cash flow | BitFuFu: Bitcoin cloud-mining firm losing money; only 17M of 167M shares trade; trading ~$69K a day. (Webull, Duet) | n/a |
 | BNC | banks | 2026-12-23 | unpredictable cash flow | BNB Standard: Crypto-treasury company losing money in the last 12 months. (Webull, Duet) | n/a |
 | GSIW | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Garden Stage: Hong Kong broker losing money; only ~1.5M of 10.7M shares trade; 5.6x book. (Webull, Duet) | n/a |
+| CNCK | banks | 2026-12-23 | unpredictable cash flow | Coincheck Group: Japanese crypto exchange losing money; only ~9M of 192M shares trade; trading ~$29K a day. (Webull, Duet) | n/a |
