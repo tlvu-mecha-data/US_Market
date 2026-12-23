@@ -1167,7 +1167,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1151 | MNSB | MainStreet Bancshares, Inc. | banks | 113 | 75 | yes | 867K |  | pass | insiders 11% | Duet | open |
 | G-1152 | GLAS | Glass House Brands Inc. | pharma_biotech | 113 | 165 | no | 6,697K |  |  | losing money | Duet | open |
 | G-1153 | NRXP | NRX Pharmaceuticals, Inc. | pharma_biotech | 113 | 4 | no | 1,475K |  |  | losing money | Duet | open |
-| G-1154 | GSIT | GSI TECHNOLOGY INC | semiconductors | 113 | 25 | no | 2,001K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1154 | GSIT | GSI TECHNOLOGY INC | semiconductors | 113 | 25 | no | 2,001K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1155 | NTHI | NEONC TECHNOLOGIES HOLDINGS, INC. | pharma_biotech | 113 | 0 | no | 3,485K | yes |  |  | Duet | open |
 | G-1156 | FATE | FATE THERAPEUTICS INC | pharma_biotech | 113 | 5 | no | 2,847K |  |  | losing money | Duet | open |
 | G-1157 | AVRX | Avere Therapeutics, Inc. | pharma_biotech | 112 | 138 | no | 1,926K |  |  | losing money | Duet | open |

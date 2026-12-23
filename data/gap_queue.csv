@@ -1152,7 +1152,7 @@ G-1150,ZSQR,Z Squared Inc.,banks,Specialty and consumer finance,Nasdaq,114,under
 G-1151,MNSB,"MainStreet Bancshares, Inc.",banks,Banks,Nasdaq,113,under $300M,75,yes,867207,,pass,insiders 11%,False,Duet,open
 G-1152,GLAS,Glass House Brands Inc.,pharma_biotech,Pharma and biotech,NYSE,113,under $300M,165,no,6697070,,,losing money,True,Duet,open
 G-1153,NRXP,"NRX Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,113,under $300M,4,no,1475424,,,losing money,False,Duet,open
-G-1154,GSIT,GSI TECHNOLOGY INC,semiconductors,Semiconductors,Nasdaq,113,under $300M,25,no,2001153,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1154,GSIT,GSI TECHNOLOGY INC,semiconductors,Semiconductors,Nasdaq,113,under $300M,25,no,2001153,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1155,NTHI,"NEONC TECHNOLOGIES HOLDINGS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,113,under $300M,0,no,3484595,yes,,,False,Duet,open
 G-1156,FATE,FATE THERAPEUTICS INC,pharma_biotech,Pharma and biotech,Nasdaq,113,under $300M,5,no,2846878,,,losing money,False,Duet,open
 G-1157,AVRX,"Avere Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,112,under $300M,138,no,1926069,,,losing money,False,Duet,open
