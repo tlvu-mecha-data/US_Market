@@ -63,7 +63,7 @@ G-0061,MANE,"Veradermics, Inc",pharma_biotech,Pharma and biotech,NYSE,"6,516",ov
 G-0062,INGM,Ingram Micro Holding Corp,business_services,Industrial and other distribution,NYSE,"6,141",over $1B,"58,380",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0063,ARWR,"ARROWHEAD PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"6,116",over $1B,451,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0064,LQDA,Liquidia Corp,pharma_biotech,Pharma and biotech,Nasdaq,"5,857",over $1B,624,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0065,WEX,WEX Inc.,business_services,"Business services (payments, security, other)",NYSE,"5,845",over $1B,"2,843",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0065,WEX,WEX Inc.,business_services,"Business services (payments, security, other)",NYSE,"5,845",over $1B,"2,843",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0066,LFTO,"Liftoff Mobile, Inc.",it_services,IT services and systems,Nasdaq,"5,749",over $1B,857,yes,,,,,False,Duet tech large,done: Watch
 G-0067,MMED,"MiniMed Group, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"5,725",over $1B,"3,293",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0068,RELY,"Remitly Global, Inc.",business_services,"Business services (payments, security, other)",Nasdaq,"5,703",over $1B,"1,900",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"

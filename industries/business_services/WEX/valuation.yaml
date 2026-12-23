@@ -1,0 +1,80 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. EQUITY VIEW (bank-funded receivables): OE = levered owner earnings to shareholders: TTM net income ~$395M + after-tax amortization of acquired intangibles ~$100M, trimmed for fuel-price and rate swings [Inference]. EV here = market cap.
+ticker: WEX
+name: WEX Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual statements FY2021-FY2025, cash flow FY2023-25, balance sheet 30 Sep 2026, Dec 23 snapshot. Filings not read.
+notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Fuel cards for truck and car fleets, corporate payments and health-benefit accounts; owns WEX Bank,
+  which funds card receivables with deposits, so we value the equity, not the EV. Revenue $1.85B (2021) -> $2.66B (2025). Net income $304M (2025); TTM EPS $11.61. Buybacks: diluted shares 45.3M (2021) -> 33.3M now. Corporate
+  debt ~$3.5B plus deposits; goodwill and intangibles $4.0B. Earnings move with fuel prices and interest rates.'
+market:
+  price: 177.04
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 34.0
+balance_sheet:
+  period: 'Q3 2026 (30 Sep 2026) - equity view: debt and cash set to 0'
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2023
+  revenue: 2548
+  net_income: 267
+  dividends: 0
+  buybacks_net: 287
+  equity_end: null
+  d_and_a: 276
+  capex: 148
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: 2628
+  net_income: 310
+  dividends: 0
+  buybacks_net: 635
+  equity_end: null
+  d_and_a: 321
+  capex: 152
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 2661
+  net_income: 304
+  dividends: 0
+  buybacks_net: 800
+  equity_end: 1152
+  d_and_a: 331
+  capex: 214
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 440
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

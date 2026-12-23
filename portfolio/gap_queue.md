@@ -74,7 +74,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0062 | INGM | Ingram Micro Holding Corp | business_services | 6,141 | 58,380 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0063 | ARWR | ARROWHEAD PHARMACEUTICALS, INC. | pharma_biotech | 6,116 | 451 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0064 | LQDA | Liquidia Corp | pharma_biotech | 5,857 | 624 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0065 | WEX | WEX Inc. | business_services | 5,845 | 2,843 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0065 | WEX | WEX Inc. | business_services | 5,845 | 2,843 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0066 | LFTO | Liftoff Mobile, Inc. | it_services | 5,749 | 857 | yes |  |  |  |  | Duet tech large | done: Watch |
 | G-0067 | MMED | MiniMed Group, Inc. | medical_devices | 5,725 | 3,293 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0068 | RELY | Remitly Global, Inc. | business_services | 5,703 | 1,900 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |

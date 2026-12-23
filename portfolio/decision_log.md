@@ -1040,3 +1040,4 @@ Water filters for hospitals and commercial buildings. Losses every year 2020-202
 - ADT: Too hard ($10 cash deal by Thrive Holdings pending)
 - TXNM: Too hard (Blackstone Infrastructure cash deal pending)
 - INGM: Too hard (1.7% margin, ~$2.9B net debt, Platinum control; 20%-a-year price ~$3.66)
+- WEX: Watch, buy $121.59 vs $177.04 (~10%/yr; equity view)
