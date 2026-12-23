@@ -1,0 +1,42 @@
+ticker: "HCKT"
+name: "The Hackett Group, Inc."
+industry: "business_services"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2021-2025, 25 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K for stock pay and client concentration. Risk screen of filings not done (SEC site blocked)."
+notes: "Consulting and benchmarking for finance, IT and procurement teams, now selling AI-led work. Operating income fell from 55m (2022) to 24m (2025); owner earnings normalised at about 22m (operating income about 30m after 27% tax) [Inference]."
+market:
+  price: 12.75
+  price_date: "2026-12-22"
+  price_source: "Webull annual 2021-2025, 25 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K for stock pay and client concentration. Risk screen of filings not done (SEC site blocked)."
+  diluted_shares_m: 27.9
+balance_sheet:
+  period: "30 Sep 2026 (Webull)"
+  short_term_debt: 0
+  long_term_debt: 86
+  lease_liabilities: 0
+  cash: 13
+  short_term_investments: 0
+  operating_cash_needed: 6
+  minority_interest: 0
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 22
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.2
+  growth_1_5: 0.02
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 11
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
