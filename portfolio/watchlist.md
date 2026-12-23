@@ -1524,6 +1524,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AMN](../industries/business_services/AMN/research.md) | business_services | neutral | $31.98 | 2026-12-22 | $28.27 | **$6.38** | 401.5% above | -0.0% | 13.4% | — | EV/OE 14.9x | 2026-12-22 |
 |  | [VZ](../industries/telecom_cable/VZ/research.md) | telecom_cable | headwind | $50.41 | 2026-12-22 | $32.56 | **$10.02** | 403.1% above | 4.6% | 21.5% | -1.7% | EV/OE 16.3x | 2026-12-21 |
 |  | [OXY](../industries/energy/OXY/research.md) | energy | neutral | $52.37 | 2026-12-22 | $32.30 | **$10.40** | 403.8% above | -2.6% | — | — | EV/OE 17.8x | 2026-12-22 |
+|  | [GMAB](../industries/pharma_biotech/GMAB/research.md) | pharma_biotech | tailwind | $52.56 | 2026-12-22 | $19.24 | **$10.40** | 405.3% above | -8.4% | — | 17.8% | EV/OE 35.9x | 2026-12-23 |
 |  | [GOOS](../industries/apparel_luxury/GOOS/research.md) | apparel_luxury | neutral | $6.70 | 2026-12-22 | $6.55 | **$1.32** | 405.9% above | 4.0% | 13.9% | — | EV/OE 13.9x | 2026-12-22 |
 |  | [IFF](../industries/materials/IFF/research.md) | materials | neutral | $78.35 | 2026-12-22 | $35.70 | **$15.42** | 408.0% above | -2.6% | — | — | EV/OE 27.1x | 2026-12-22 |
 |  | [LYTS](../industries/tech_hardware/LYTS/research.md) | tech_hardware | neutral | $13.51 | 2026-12-22 | $11.82 | **$2.65** | 409.2% above | 0.8% | — | -5.6% | EV/OE 16.3x | 2026-12-22 |

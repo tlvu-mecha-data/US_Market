@@ -1,0 +1,52 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per ADS. Shares: millions of ADS (10 ADS = 1 share).
+
+ticker: "GMAB"
+name: "Genmab A/S (ADS)"
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: high
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual 2023-2025 income (USD), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull snapshot (pre_close = close 2026-12-22). Foreign filer. TODO: need annual report check of Darzalex royalty end dates, the Merus purchase terms and stock pay. Risk screen: going concern, auditor change and related-party checks not done (SEC site blocked); nothing in the numbers points to a problem."
+notes: "Deep dive 2026-12-23 (Duet gap queue). Antibody company paid mostly by royalties from J&J's Darzalex, plus its own cancer drugs (Epkinly, Tivdak) and the Merus pipeline bought with debt. Owner earnings about $1,010m = operating income about $1,300m over the last four quarters before about $270m of one-off charges ($1,044m reported, stock pay already a cost in it), after 22% tax [Inference]. 61.5m ordinary shares = about 620m ADS."
+
+market:
+  price: 52.56
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 620
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 348
+  long_term_debt: 4850
+  lease_liabilities: 0
+  cash: 1860
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2023, revenue: 2444, net_income: 646, dividends: 0, buybacks_net: , equity_end: , d_and_a: 15, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3121, net_income: 1133, dividends: 0, buybacks_net: , equity_end: , d_and_a: 45, capex: , sbc: , interest_expense: 0, other_adjustments: 54}
+  - {year: 2025, revenue: 3720, net_income: 963, dividends: 0, buybacks_net: , equity_end: , d_and_a: 54, capex: , sbc: , interest_expense: , other_adjustments: 203}
+
+assumptions:
+  normalized_owner_earnings: 1010
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.22
+  growth_1_5: 0.08
+  growth_6_10: 0.00
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
