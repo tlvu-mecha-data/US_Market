@@ -25,7 +25,6 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 | ✅ | [FINV](../industries/consumer_finance/FINV/research.md) | consumer_finance | neutral | $2.94 | 2026-12-23 | $5.89 | **$3.53** | 16.8% below | 34.1% | 20.4% | 9.0% | P/B 0.29x | 2026-12-23 |
 | ✅ | [TAL](../industries/business_services/TAL/research.md) | business_services | neutral | $10.12 | 2026-12-22 | $18.44 | **$11.06** | 8.5% below | 27.0% | — | — | EV/OE 10.3x | 2026-12-23 |
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $88.56 | 2026-12-22 | $162.41 | **$95.33** | 7.1% below | 22.0% | 98.4% | 25.9% | P/B 2.74x | 2026-12-22 |
-| ✅ | [DSWL](../industries/materials/DSWL/research.md) | materials | neutral | $2.83 | 2026-12-22 | $5.02 | **$3.01** | 6.1% below | — | 8.3% | 8.7% | EV/OE -11.4x | 2026-12-23 |
 | ✅ | [RAVE](../industries/restaurants_leisure/RAVE/research.md) | restaurants_leisure | neutral | $2.29 | 2026-12-22 | $3.87 | **$2.42** | 5.4% below | 22.6% | 43.5% | 10.2% | EV/OE 7.2x | 2026-12-23 |
 |  | [DECK](../industries/apparel_luxury/DECK/research.md) | apparel_luxury | neutral | $75.24 | 2026-12-22 | $112.84 | **$73.35** | 2.6% above | 19.8% | 38.9% | 47.4% | EV/OE 11.3x | 2026-12-21 |
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.25 | 2026-12-22 | $97.34 | **$60.18** | 3.4% above | 19.2% | 17.4% | 12.2% | P/B 0.91x | 2026-12-22 |
@@ -55,6 +54,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [YMM](../industries/software/YMM/research.md) | software | tailwind | $9.19 | 2026-12-22 | $14.06 | **$8.41** | 9.3% above | 15.6% | — | — | EV/OE 9.2x | 2026-12-22 |
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.26 | 2026-12-22 | $57.74 | **$26.73** | 9.5% above | 17.5% | 15.8% | 23.3% | P/B 0.78x | 2026-12-21 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.05 | 2026-12-23 | $48.07 | **$28.31** | 9.7% above | 17.4% | 17.9% | — | EV/OE 9.5x | 2026-12-23 |
+|  | [DSWL](../industries/materials/DSWL/research.md) | materials | neutral | $2.83 | 2026-12-22 | $4.68 | **$2.57** | 9.9% above | — | 8.3% | 8.7% | EV/OE -7.8x | 2026-12-23 |
 |  | [HVT](../industries/retail/HVT/research.md) | retail | neutral | $21.44 | 2026-12-22 | $30.55 | **$19.49** | 10.0% above | 16.3% | 20.6% | — | EV/OE 8.1x | 2026-12-22 |
 |  | [TCOM](../industries/internet_platforms/TCOM/research.md) | internet_platforms | tailwind | $42.98 | 2026-12-22 | $67.84 | **$38.89** | 10.5% above | 16.5% | — | — | EV/OE 11.2x | 2026-12-22 |
 |  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $6.00 | 2026-12-22 | $9.04 | **$5.42** | 10.6% above | 23.0% | — | 21.0% | EV/OE 4.2x | 2026-12-23 |
@@ -248,6 +248,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [KEY](../industries/banks/KEY/research.md) | banks | neutral | $17.90 | 2026-12-22 | $20.48 | **$12.53** | 42.9% above | 10.7% | 7.6% | 3.9% | P/B 1.45x | 2026-12-22 |
 |  | [STBA](../industries/banks/STBA/research.md) | banks | neutral | $43.75 | 2026-12-22 | $42.40 | **$30.60** | 43.0% above | 11.1% | 10.9% | 5.0% | P/B 1.10x | 2026-12-23 |
 |  | [TSLX](../industries/asset_managers_brokers/TSLX/research.md) | asset_managers_brokers | neutral | $16.46 | 2026-12-22 | $17.35 | **$11.51** | 43.0% above | 10.1% | 12.5% | -50.6% | P/B 1.02x | 2026-12-22 |
+|  | [VIRC](../industries/building_construction/VIRC/research.md) | building_construction | neutral | $4.74 | 2026-12-19 | $5.88 | **$3.31** | 43.2% above | 9.7% | — | -25.3% | EV/OE 10.2x | 2026-12-22 |
 |  | [NMIH](../industries/insurance/NMIH/research.md) | insurance | neutral | $37.80 | 2026-12-22 | $46.45 | **$26.40** | 43.2% above | 10.9% | 18.2% | 16.7% | P/B 1.05x | 2026-12-22 |
 |  | [CIB](../industries/banks/CIB/research.md) | banks | neutral | $81.22 | 2026-12-22 | $89.69 | **$56.70** | 43.2% above | 10.7% | 8.1% | 35.0% | P/B 1.05x | 2026-12-22 |
 |  | [SHOE](../industries/retail/SHOE/research.md) | retail | neutral | $12.37 | 2026-12-22 | $15.15 | **$8.63** | 43.3% above | 7.9% | — | -27.9% | EV/OE 7.9x | 2026-12-23 |
