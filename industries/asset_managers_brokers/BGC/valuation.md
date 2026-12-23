@@ -23,7 +23,7 @@ Average ROE, last 5 years: **11.6%** (warning below 15%).
 
 Average payout (dividends + net buybacks) / net income: 31%.
 
-Retained earnings test 2020–2025: retained 1, net income grew 0 → **33.3% per $1 retained** (passes the 20% hurdle).
+Retained earnings test 2020–2025: retained 1, net income grew 0 → **35.8% per $1 retained** (passes the 20% hurdle).
 
 ## Owner earnings by year
 

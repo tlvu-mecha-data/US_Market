@@ -9,7 +9,7 @@
 | Buy price (USD/share) | **$3.20** (price $10.62 on 2026-12-22; 20%-a-year price $3.20) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 11.6% |
-| $ earned per $1 retained (per share, last 5y) | 33.3% — not meaningful: book per share is thin and per-share history was reshaped by the 2018 Newmark spin-off and the 2023 change from a partnership to a corporation. DPS before 2020 approximate. |
+| $ earned per $1 retained (per share, last 5y) | 35.8% — not meaningful: book per share is thin and per-share history was reshaped by the 2018 Newmark spin-off and the 2023 change from a partnership to a corporation. DPS from Webull's annual income statements. |
 | Expected return at today's price | -0.0% a year |
 
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·

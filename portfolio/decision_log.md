@@ -12082,3 +12082,6 @@ BBB Foods. Overpricing alone is not a Too hard reason; the 20% price is positive
 - Owner earnings came from a normal net margin, and net income includes interest (and for Toll and Pulte, joint-venture income) on cash and joint ventures that the value also adds. Taken out after tax.
 - Toll Brothers buy $94.28 → $86.33 (OE $1,150M → $1,060M); PulteGroup $83.71 → $81.98 ($2.0B → $1.96B); D.R. Horton $85.77 → $83.99 ($3.2B → $3.14B).
 - NVR held at $3,454.81: its net interest line is a cost (senior notes), so nothing is counted twice.
+
+## 2026-12-23 — BGC, WSBC, TOWN, FHB, AAMI, DRH, NBTB, NTST, IVT, PEB, MCY, NNI, PFSI — dividend history corrected (Duet)
+- Replaced estimated dividends per share with the figures from Webull's annual income statements; verdicts and buy prices rechecked and unchanged.

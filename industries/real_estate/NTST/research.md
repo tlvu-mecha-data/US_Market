@@ -9,7 +9,7 @@
 | Buy price (USD/share) | **$5.74** (price $19.11 on 2026-12-22; 20%-a-year price $5.74) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 0.3% |
-| $ earned per $1 retained (per share, last 5y) | n/a — not meaningful for a REIT that pays out most cash flow; book per share has drifted down with depreciation and share issues. DPS approximate. |
+| $ earned per $1 retained (per share, last 5y) | n/a — not meaningful for a REIT that pays out most cash flow; book per share has drifted down with depreciation and share issues. DPS from Webull's annual income statements. |
 | Expected return at today's price | 4.2% a year |
 
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·

@@ -9,7 +9,7 @@
 | Buy price (USD/share) | **$29.69** (price $44.22 on 2026-12-22; 20%-a-year price $29.69) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.0% |
-| $ earned per $1 retained (per share, last 5y) | 10.5% — per share 2020-25: EPS $2.37 to $3.33 on ~$8.4 kept (~11c); fails, but ROE never fell below 8.7%. DPS approximate. |
+| $ earned per $1 retained (per share, last 5y) | 10.5% — per share 2020-25: EPS $2.37 to $3.33 on ~$9.8 kept 2021-25 (~10c); fails, but ROE never fell below 8.7%. DPS from Webull's annual income statements. |
 | Expected return at today's price | 10.2% a year |
 
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·

@@ -23,7 +23,7 @@ history:
 - year: 2020
   revenue: null
   net_income: 0.02
-  dividends: 0.6
+  dividends: 0.3
   buybacks_net: null
   equity_end: 17.52
 - year: 2021
@@ -35,25 +35,25 @@ history:
 - year: 2022
   revenue: null
   net_income: 0.16
-  dividends: 0.8
+  dividends: 0.76
   buybacks_net: null
   equity_end: 18.07
 - year: 2023
   revenue: null
   net_income: 0.11
-  dividends: 0.82
+  dividends: 0.81
   buybacks_net: null
   equity_end: 17.28
 - year: 2024
   revenue: null
   net_income: -0.16
-  dividends: 0.84
+  dividends: 0.83
   buybacks_net: null
   equity_end: 16.31
 - year: 2025
   revenue: null
   net_income: 0.08
-  dividends: 0.86
+  dividends: 0.85
   buybacks_net: null
   equity_end: 15.54
 balance_sheet:
