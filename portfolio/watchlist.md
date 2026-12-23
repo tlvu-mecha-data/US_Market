@@ -531,6 +531,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EVR](../industries/asset_managers_brokers/EVR/research.md) | asset_managers_brokers | neutral | $275.55 | 2026-12-22 | $215.62 | **$150.93** | 82.6% above | 6.6% | 31.8% | 15.2% | P/B 5.39x | 2026-12-22 |
 |  | [SNY](../industries/pharma_biotech/SNY/research.md) | pharma_biotech | tailwind | $53.18 | 2026-12-22 | $54.42 | **$29.08** | 82.9% above | 6.2% | — | -15.9% | EV/OE 15.1x | 2026-12-22 |
 |  | [AMX](../industries/telecom_cable/AMX/research.md) | telecom_cable | headwind | $25.27 | 2026-12-22 | $34.40 | **$13.81** | 83.0% above | 9.2% | 29.0% | 19.9% | EV/OE 13.1x | 2026-12-21 |
+|  | [KMDA](../industries/pharma_biotech/KMDA/research.md) | pharma_biotech | neutral | $8.96 | 2026-12-22 | $9.10 | **$4.90** | 83.0% above | 3.9% | — | — | EV/OE 17.6x | 2026-12-23 |
 |  | [NWBI](../industries/banks/NWBI/research.md) | banks | neutral | $12.66 | 2026-12-22 | $9.22 | **$6.92** | 83.1% above | 6.5% | 8.3% | 52.5% | P/B 0.98x | 2026-12-22 |
 |  | [GLPI](../industries/real_estate/GLPI/research.md) | real_estate | neutral | $37.31 | 2026-12-22 | $48.94 | **$20.38** | 83.1% above | 11.6% | 19.5% | — | EV/OE 12.4x | 2026-12-22 |
 |  | [HNI](../industries/building_construction/HNI/research.md) | building_construction | neutral | $49.73 | 2026-12-22 | $53.27 | **$27.17** | 83.1% above | 10.0% | 13.1% | -4.2% | EV/OE 13.6x | 2026-12-22 |

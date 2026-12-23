@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "KMDA"
+name: "Kamada Ltd."
+industry: "pharma_biotech"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2021-2025 income, quarters Q3 2025-Q2 2026 (Q3 2026 not yet on Webull), Q2 2026 balance sheet, cash flow 2025; Webull snapshot (pre_close = close 2026-12-22). Foreign filer (Israel, 20-F and 6-K). TODO: need 6-K for Q3 2026 and the 20-F for stock pay and the main holder's stake. Risk screen: going concern, auditor and related-party checks not done (SEC site blocked)."
+notes: "Deep dive 2026-12-23 (Duet gap queue). Israeli maker of plasma-derived drugs (Cytogam, Kedrab, Glassia royalties, Winrho, Varizig) plus a US plasma collection business. Owner earnings about $27m = operating income about $28m over the four quarters to Jun 2026 after about 15% tax (Israeli incentives; taxes paid were small), plus about $5m of amortisation of bought drug rights above capex [Inference]."
+
+market:
+  price: 8.96
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 57.9
+
+balance_sheet:
+  period: "Q2 2026 (30 Jun 2026)"
+  short_term_debt: 2
+  long_term_debt: 10
+  lease_liabilities: 0
+  cash: 70
+  short_term_investments: 0
+  operating_cash_needed: 15
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 104, net_income: -2, dividends: 0, buybacks_net: , equity_end: , d_and_a: 1, capex: , sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 129, net_income: -2, dividends: 0, buybacks_net: , equity_end: , d_and_a: 2, capex: , sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2023, revenue: 143, net_income: 8, dividends: 0, buybacks_net: , equity_end: , d_and_a: 2, capex: , sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2024, revenue: 161, net_income: 14, dividends: , buybacks_net: , equity_end: , d_and_a: 2, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 180, net_income: 20, dividends: 12, buybacks_net: , equity_end: , d_and_a: 15, capex: 10, sbc: , interest_expense: 1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 27
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.15
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:

@@ -678,3 +678,6 @@ Buy price $1.12 vs $6.80 (Dec 23), ~1%/yr; intrinsic ~$4.79. Debt-funded roll-up
 
 ## 2026-12-23 — UG (United-Guardian): Watch (Duet, gap queue micro-caps)
 Buy price $5.75 vs $9.02 (Dec 23), ~8%/yr (mostly dividends); intrinsic ~$8.21. No debt, profitable for decades, pays out nearly all profit; sales down from $13.6M (2019) to $10.5M (2025), better in 2026. Owner earnings ~$2.8M before interest.
+## 2026-12-23 — KMDA (Kamada) — Watch at $4.90 (Duet gap queue)
+- Price $8.96; about 18x owner earnings of about $27m; steady growth, almost no debt, 4% dividend. About 4%/yr.
+## 2026-12-23 — SBC, FENC, ABUS, ZVRA — Too hard (Duet gap queue)
