@@ -2060,15 +2060,15 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2046 | FGL | Founder Group Ltd | building_construction | 8 | 13,324 | yes | 22,714K |  | fail | dilution 23%/yr; insiders 0%; data gaps: no balance sheet (empty after retry); currency MYR | Duet | open |
 | G-2047 | SFHG | SAMFINE CREATION HOLDINGS GROUP Ltd | media_entertainment | 8 | 10 | no | 8K |  |  | losing money; thin trading ~$8K/day | Duet | done: Too hard (loss-making) |
 | G-2048 | STEM | STEM, INC. | it_services | 8 | 146 | no | 1,272K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
-| G-2049 | EPOW | E-Power Inc. | tech_hardware | 8 | 15 | no | 18K |  |  | losing money; thin trading ~$18K/day | Duet | claimed (mid/small tech lane) |
+| G-2049 | EPOW | E-Power Inc. | tech_hardware | 8 | 15 | no | 18K |  |  | losing money; thin trading ~$18K/day | Duet | done: Too hard (loss-making, price collapse) |
 | G-2050 | MWG | Multi Ways Holdings Ltd | industrial_machinery | 8 | 56 | no | 39K |  |  | losing money; thin trading ~$39K/day | Duet | open |
 | G-2051 | AIFC | AI Financial Corp | asset_managers_brokers | 8 | 12 | no | 290K |  |  | losing money | Duet | open |
 | G-2052 | ADXN | Addex Therapeutics Ltd. | pharma_biotech | 8 | 0 | no | 118K | yes |  |  | Duet tech large | done: Too hard |
 | G-2053 | BQ | Boqii Holding Ltd | retail | 8 | 27,881 | no | 24K |  |  | losing money; thin trading ~$24K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2054 | CVKD | Cadrenal Therapeutics, Inc. | pharma_biotech | 8 |  | no | 112K | yes |  |  | Duet tech large | done: Too hard |
 | G-2055 | HSCS | HeartSciences Inc. | banks | 8 | 0 | no | 105K | yes |  |  | Duet tech large | done: Too hard |
-| G-2056 | YXT | YXT.COM GROUP HOLDING Ltd | software | 8 | 27 | no | 490K |  |  | losing money | Duet | claimed (mid/small tech lane) |
-| G-2057 | FMND | Ruanyun Edai Technology Inc. | software | 8 | 8 | no | 30K |  |  | losing money; thin trading ~$30K/day | Duet | claimed (mid/small tech lane) |
+| G-2056 | YXT | YXT.COM GROUP HOLDING Ltd | software | 8 | 27 | no | 490K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
+| G-2057 | FMND | Ruanyun Edai Technology Inc. | software | 8 | 8 | no | 30K |  |  | losing money; thin trading ~$30K/day | Duet | done: Too hard (loss-making, price collapse) |
 | G-2058 | MGRX | MANGOCEUTICALS, INC. | healthcare_services | 8 | 0 | no | 158K | yes |  |  | Duet tech large | done: Too hard |
 | G-2059 | BTLN | Brightline Interactive, Inc./NV | it_services | 8 | 2 | no | 65K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-2060 | AMTD | AMTD IDEA GROUP | banks | 8 | 26 | yes | 52K |  | fail | dilution 22%/yr; data gaps: balance sheet stale (2020) and in HKD; no insider data | Duet | open |
@@ -2200,7 +2200,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2186 | EVGN | Evogene Ltd. | materials | 5 | 1 | no | 29K |  |  | losing money; thin trading ~$29K/day | Duet | open |
 | G-2187 | HIHO | HIGHWAY HOLDINGS LTD | industrial_machinery | 5 | 7 | no | 638K |  |  | losing money | Duet | open |
 | G-2188 | LUCY | Innovative Eyewear Inc | medical_devices | 4 | 4 | no | 83K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-2189 | MOBX | MOBIX LABS, INC | semiconductors | 4 | 8 | no | 18,042K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-2189 | MOBX | MOBIX LABS, INC | semiconductors | 4 | 8 | no | 18,042K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-2190 | GXAI | GAXOS.AI INC. | software | 4 | 8 | no | 277K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-2191 | INTZ | INTRUSION INC | tech_hardware | 4 | 7 | no | 315K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-2192 | CLIK | Click Holdings Ltd. | business_services | 4 | 17 | yes | 545K |  | fail | dilution 150%/yr; insiders 68%; data gaps: HKD; no FY2024; FY2023 also listed in USD (rev 5657130 sh 14 | Duet | open |
@@ -2208,7 +2208,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2194 | ORKT | ORANGEKLOUD TECHNOLOGY INC. | software | 4 | 2 | no | 101K |  |  | losing money | Duet | claimed (mid/small tech lane) |
 | G-2195 | NVNO | enVVeno Medical Corp | medical_devices | 4 | 0 | no | 33K | yes |  | thin trading ~$33K/day | Duet tech large | done: Too hard |
 | G-2196 | BGMS | Bio Green Med Solution, Inc. | business_services | 4 | 2 | no | 13K |  |  | losing money; thin trading ~$13K/day | Duet | open |
-| G-2197 | LHSW | Lianhe Sowell International Group Ltd | software | 4 | 294 | no | 64K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-2197 | LHSW | Lianhe Sowell International Group Ltd | software | 4 | 294 | no | 64K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-2198 | HCWB | HCW Biologics Inc. | pharma_biotech | 4 | 9 | no | 63K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2199 | CPOP | Pop Culture Group Co., Ltd | restaurants_leisure | 4 | 250 | no | 38K |  |  | losing money; thin trading ~$38K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2200 | BTOC | Armlogi Holding Corp. | transportation | 4 | 173 | no | 24K |  |  | losing money; thin trading ~$24K/day | Duet | open |
@@ -2220,7 +2220,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2206 | AZTR | Azitra, Inc. | pharma_biotech | 4 | 0 | no | 28K | yes |  | thin trading ~$28K/day | Duet tech large | done: Too hard |
 | G-2207 | ALZN | Alzamend Neuro, Inc. | pharma_biotech | 4 |  | no | 34K | yes |  | thin trading ~$34K/day | Duet tech large | done: Too hard |
 | G-2208 | LGVN | Longeveron Inc. | pharma_biotech | 4 | 1 | no | 46K |  |  | losing money; thin trading ~$46K/day | Duet | done (HC small lane, Too hard) |
-| G-2209 | CYCU | Cycurion, Inc. | it_services | 4 | 17 | no | 172K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-2209 | CYCU | Cycurion, Inc. | it_services | 4 | 17 | no | 172K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-2210 | PRZO | ParaZero Technologies Ltd. | aerospace_defense | 4 | 1 | no | 124K |  |  | losing money | Duet | open |
 | G-2211 | NHTC | NATURAL HEALTH TRENDS CORP | business_services | 4 | 34 | no | 47K |  |  | losing money; thin trading ~$47K/day | Duet | open |
 | G-2212 | OPAD | Offerpad Solutions Inc. | real_estate | 4 | 350 | no | 49K |  |  | losing money; thin trading ~$49K/day | Duet | open |

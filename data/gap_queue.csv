@@ -2057,15 +2057,15 @@ G-2045,MYND,"Mynd.ai, Inc.",tech_hardware,Networking and peripherals,NYSE,8,unde
 G-2046,FGL,Founder Group Ltd,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,8,under $300M,"13,324",yes,22713799,,fail,dilution 23%/yr; insiders 0%; data gaps: no balance sheet (empty after retry); currency MYR,True,Duet,open
 G-2047,SFHG,SAMFINE CREATION HOLDINGS GROUP Ltd,media_entertainment,Publishing and printing,Nasdaq,8,under $300M,10,no,7762,,,losing money; thin trading ~$8K/day,True,Duet,done: Too hard (loss-making)
 G-2048,STEM,"STEM, INC.",it_services,IT services and systems,NYSE,8,under $300M,146,no,1272402,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
-G-2049,EPOW,E-Power Inc.,tech_hardware,Electronic components,Nasdaq,8,under $300M,15,no,17963,,,losing money; thin trading ~$18K/day,True,Duet,claimed (mid/small tech lane)
+G-2049,EPOW,E-Power Inc.,tech_hardware,Electronic components,Nasdaq,8,under $300M,15,no,17963,,,losing money; thin trading ~$18K/day,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-2050,MWG,Multi Ways Holdings Ltd,industrial_machinery,Other manufacturing,NYSE,8,under $300M,56,no,38677,,,losing money; thin trading ~$39K/day,True,Duet,open
 G-2051,AIFC,AI Financial Corp,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,8,under $300M,12,no,290370,,,losing money,False,Duet,open
 G-2052,ADXN,Addex Therapeutics Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,8,under $300M,0,no,117764,yes,,,True,Duet tech large,done: Too hard
 G-2053,BQ,Boqii Holding Ltd,retail,Specialty retail,NYSE,8,under $300M,"27,881",no,23863,,,losing money; thin trading ~$24K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-2054,CVKD,"Cadrenal Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,8,under $300M,,no,112054,yes,,,False,Duet tech large,done: Too hard
 G-2055,HSCS,HeartSciences Inc.,banks,Specialty and consumer finance,Nasdaq,8,under $300M,0,no,105290,yes,,,False,Duet tech large,done: Too hard
-G-2056,YXT,YXT.COM GROUP HOLDING Ltd,software,Software,Nasdaq,8,under $300M,27,no,489844,,,losing money,True,Duet,claimed (mid/small tech lane)
-G-2057,FMND,Ruanyun Edai Technology Inc.,software,Software,Nasdaq,8,under $300M,8,no,30043,,,losing money; thin trading ~$30K/day,True,Duet,claimed (mid/small tech lane)
+G-2056,YXT,YXT.COM GROUP HOLDING Ltd,software,Software,Nasdaq,8,under $300M,27,no,489844,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
+G-2057,FMND,Ruanyun Edai Technology Inc.,software,Software,Nasdaq,8,under $300M,8,no,30043,,,losing money; thin trading ~$30K/day,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-2058,MGRX,"MANGOCEUTICALS, INC.",healthcare_services,Home health and other health services,Nasdaq,8,under $300M,0,no,158294,yes,,,False,Duet tech large,done: Too hard
 G-2059,BTLN,"Brightline Interactive, Inc./NV",it_services,IT services,Nasdaq,8,under $300M,2,no,65370,,,losing money,False,Duet,done: Too hard (loss-making)
 G-2060,AMTD,AMTD IDEA GROUP,banks,Specialty and consumer finance,NYSE,8,under $300M,26,yes,51665,,fail,dilution 22%/yr; data gaps: balance sheet stale (2020) and in HKD; no insider data,True,Duet,open
@@ -2197,7 +2197,7 @@ G-2185,POWB,POWERBANK Corp,building_construction,"Specialty contractors (electri
 G-2186,EVGN,Evogene Ltd.,materials,Specialty chemicals and coatings,Nasdaq,5,under $300M,1,no,29028,,,losing money; thin trading ~$29K/day,True,Duet,open
 G-2187,HIHO,HIGHWAY HOLDINGS LTD,industrial_machinery,Fabricated metal products,Nasdaq,5,under $300M,7,no,638150,,,losing money,True,Duet,open
 G-2188,LUCY,Innovative Eyewear Inc,medical_devices,Medical devices and supplies,Nasdaq,4,under $300M,4,no,82901,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-2189,MOBX,"MOBIX LABS, INC",semiconductors,Semiconductors,Nasdaq,4,under $300M,8,no,18041825,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-2189,MOBX,"MOBIX LABS, INC",semiconductors,Semiconductors,Nasdaq,4,under $300M,8,no,18041825,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse)"
 G-2190,GXAI,GAXOS.AI INC.,software,Software,Nasdaq,4,under $300M,8,no,276765,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-2191,INTZ,INTRUSION INC,tech_hardware,Networking and peripherals,Nasdaq,4,under $300M,7,no,315001,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-2192,CLIK,Click Holdings Ltd.,business_services,Staffing,Nasdaq,4,under $300M,17,yes,544639,,fail,dilution 150%/yr; insiders 68%; data gaps: HKD; no FY2024; FY2023 also listed in USD (rev 5657130 sh 14,True,Duet,open
@@ -2205,7 +2205,7 @@ G-2193,CANF,Can-Fite BioPharma Ltd.,pharma_biotech,Pharma and biotech,NYSE,4,und
 G-2194,ORKT,ORANGEKLOUD TECHNOLOGY INC.,software,Software,Nasdaq,4,under $300M,2,no,100555,,,losing money,True,Duet,claimed (mid/small tech lane)
 G-2195,NVNO,enVVeno Medical Corp,medical_devices,Medical devices and supplies,Nasdaq,4,under $300M,0,no,32947,yes,,thin trading ~$33K/day,False,Duet tech large,done: Too hard
 G-2196,BGMS,"Bio Green Med Solution, Inc.",business_services,Industrial and other distribution,Nasdaq,4,under $300M,2,no,13412,,,losing money; thin trading ~$13K/day,False,Duet,open
-G-2197,LHSW,Lianhe Sowell International Group Ltd,software,Software,Nasdaq,4,under $300M,294,no,64200,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-2197,LHSW,Lianhe Sowell International Group Ltd,software,Software,Nasdaq,4,under $300M,294,no,64200,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-2198,HCWB,HCW Biologics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,9,no,63353,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2199,CPOP,"Pop Culture Group Co., Ltd",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,4,under $300M,250,no,38313,,,losing money; thin trading ~$38K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-2200,BTOC,Armlogi Holding Corp.,transportation,Trucking and ground transport,Nasdaq,4,under $300M,173,no,24432,,,losing money; thin trading ~$24K/day,False,Duet,open
@@ -2217,7 +2217,7 @@ G-2205,PRFX,PRF Technologies Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,4,und
 G-2206,AZTR,"Azitra, Inc.",pharma_biotech,Pharma and biotech,NYSE,4,under $300M,0,no,28481,yes,,thin trading ~$28K/day,False,Duet tech large,done: Too hard
 G-2207,ALZN,"Alzamend Neuro, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,,no,33978,yes,,thin trading ~$34K/day,False,Duet tech large,done: Too hard
 G-2208,LGVN,Longeveron Inc.,pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,1,no,45781,,,losing money; thin trading ~$46K/day,False,Duet,"done (HC small lane, Too hard)"
-G-2209,CYCU,"Cycurion, Inc.",it_services,IT services,Nasdaq,4,under $300M,17,no,172136,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-2209,CYCU,"Cycurion, Inc.",it_services,IT services,Nasdaq,4,under $300M,17,no,172136,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse)"
 G-2210,PRZO,ParaZero Technologies Ltd.,aerospace_defense,Aerospace,Nasdaq,4,under $300M,1,no,124049,,,losing money,True,Duet,open
 G-2211,NHTC,NATURAL HEALTH TRENDS CORP,business_services,Industrial and other distribution,Nasdaq,4,under $300M,34,no,47335,,,losing money; thin trading ~$47K/day,False,Duet,open
 G-2212,OPAD,Offerpad Solutions Inc.,real_estate,Real estate services and developers,Nasdaq,4,under $300M,350,no,49390,,,losing money; thin trading ~$49K/day,False,Duet,open
@@ -4570,15 +4570,15 @@ G-2045,MYND,"Mynd.ai, Inc.",tech_hardware,Networking and peripherals,NYSE,8,unde
 G-2046,FGL,Founder Group Ltd,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,8,under $300M,"13,324",yes,22713799,,fail,dilution 23%/yr; insiders 0%; data gaps: no balance sheet (empty after retry); currency MYR,True,Duet,open
 G-2047,SFHG,SAMFINE CREATION HOLDINGS GROUP Ltd,media_entertainment,Publishing and printing,Nasdaq,8,under $300M,10,no,7762,,,losing money; thin trading ~$8K/day,True,Duet,done: Too hard (loss-making)
 G-2048,STEM,"STEM, INC.",it_services,IT services and systems,NYSE,8,under $300M,146,no,1272402,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
-G-2049,EPOW,E-Power Inc.,tech_hardware,Electronic components,Nasdaq,8,under $300M,15,no,17963,,,losing money; thin trading ~$18K/day,True,Duet,claimed (mid/small tech lane)
+G-2049,EPOW,E-Power Inc.,tech_hardware,Electronic components,Nasdaq,8,under $300M,15,no,17963,,,losing money; thin trading ~$18K/day,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-2050,MWG,Multi Ways Holdings Ltd,industrial_machinery,Other manufacturing,NYSE,8,under $300M,56,no,38677,,,losing money; thin trading ~$39K/day,True,Duet,open
 G-2051,AIFC,AI Financial Corp,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,8,under $300M,12,no,290370,,,losing money,False,Duet,open
 G-2052,ADXN,Addex Therapeutics Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,8,under $300M,0,no,117764,yes,,,True,Duet tech large,done: Too hard
 G-2053,BQ,Boqii Holding Ltd,retail,Specialty retail,NYSE,8,under $300M,"27,881",no,23863,,,losing money; thin trading ~$24K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-2054,CVKD,"Cadrenal Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,8,under $300M,,no,112054,yes,,,False,Duet tech large,done: Too hard
 G-2055,HSCS,HeartSciences Inc.,banks,Specialty and consumer finance,Nasdaq,8,under $300M,0,no,105290,yes,,,False,Duet tech large,done: Too hard
-G-2056,YXT,YXT.COM GROUP HOLDING Ltd,software,Software,Nasdaq,8,under $300M,27,no,489844,,,losing money,True,Duet,claimed (mid/small tech lane)
-G-2057,FMND,Ruanyun Edai Technology Inc.,software,Software,Nasdaq,8,under $300M,8,no,30043,,,losing money; thin trading ~$30K/day,True,Duet,claimed (mid/small tech lane)
+G-2056,YXT,YXT.COM GROUP HOLDING Ltd,software,Software,Nasdaq,8,under $300M,27,no,489844,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
+G-2057,FMND,Ruanyun Edai Technology Inc.,software,Software,Nasdaq,8,under $300M,8,no,30043,,,losing money; thin trading ~$30K/day,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-2058,MGRX,"MANGOCEUTICALS, INC.",healthcare_services,Home health and other health services,Nasdaq,8,under $300M,0,no,158294,yes,,,False,Duet tech large,done: Too hard
 G-2059,BTLN,"Brightline Interactive, Inc./NV",it_services,IT services,Nasdaq,8,under $300M,2,no,65370,,,losing money,False,Duet,done: Too hard (loss-making)
 G-2060,AMTD,AMTD IDEA GROUP,banks,Specialty and consumer finance,NYSE,8,under $300M,26,yes,51665,,fail,dilution 22%/yr; data gaps: balance sheet stale (2020) and in HKD; no insider data,True,Duet,open
@@ -4710,7 +4710,7 @@ G-2185,POWB,POWERBANK Corp,building_construction,"Specialty contractors (electri
 G-2186,EVGN,Evogene Ltd.,materials,Specialty chemicals and coatings,Nasdaq,5,under $300M,1,no,29028,,,losing money; thin trading ~$29K/day,True,Duet,open
 G-2187,HIHO,HIGHWAY HOLDINGS LTD,industrial_machinery,Fabricated metal products,Nasdaq,5,under $300M,7,no,638150,,,losing money,True,Duet,open
 G-2188,LUCY,Innovative Eyewear Inc,medical_devices,Medical devices and supplies,Nasdaq,4,under $300M,4,no,82901,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-2189,MOBX,"MOBIX LABS, INC",semiconductors,Semiconductors,Nasdaq,4,under $300M,8,no,18041825,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-2189,MOBX,"MOBIX LABS, INC",semiconductors,Semiconductors,Nasdaq,4,under $300M,8,no,18041825,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse)"
 G-2190,GXAI,GAXOS.AI INC.,software,Software,Nasdaq,4,under $300M,8,no,276765,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-2191,INTZ,INTRUSION INC,tech_hardware,Networking and peripherals,Nasdaq,4,under $300M,7,no,315001,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-2192,CLIK,Click Holdings Ltd.,business_services,Staffing,Nasdaq,4,under $300M,17,yes,544639,,fail,dilution 150%/yr; insiders 68%; data gaps: HKD; no FY2024; FY2023 also listed in USD (rev 5657130 sh 14,True,Duet,open
@@ -4718,7 +4718,7 @@ G-2193,CANF,Can-Fite BioPharma Ltd.,pharma_biotech,Pharma and biotech,NYSE,4,und
 G-2194,ORKT,ORANGEKLOUD TECHNOLOGY INC.,software,Software,Nasdaq,4,under $300M,2,no,100555,,,losing money,True,Duet,claimed (mid/small tech lane)
 G-2195,NVNO,enVVeno Medical Corp,medical_devices,Medical devices and supplies,Nasdaq,4,under $300M,0,no,32947,yes,,thin trading ~$33K/day,False,Duet tech large,done: Too hard
 G-2196,BGMS,"Bio Green Med Solution, Inc.",business_services,Industrial and other distribution,Nasdaq,4,under $300M,2,no,13412,,,losing money; thin trading ~$13K/day,False,Duet,open
-G-2197,LHSW,Lianhe Sowell International Group Ltd,software,Software,Nasdaq,4,under $300M,294,no,64200,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-2197,LHSW,Lianhe Sowell International Group Ltd,software,Software,Nasdaq,4,under $300M,294,no,64200,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse)"
 G-2198,HCWB,HCW Biologics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,9,no,63353,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2199,CPOP,"Pop Culture Group Co., Ltd",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,4,under $300M,250,no,38313,,,losing money; thin trading ~$38K/day,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-2200,BTOC,Armlogi Holding Corp.,transportation,Trucking and ground transport,Nasdaq,4,under $300M,173,no,24432,,,losing money; thin trading ~$24K/day,False,Duet,open
@@ -4730,7 +4730,7 @@ G-2205,PRFX,PRF Technologies Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,4,und
 G-2206,AZTR,"Azitra, Inc.",pharma_biotech,Pharma and biotech,NYSE,4,under $300M,0,no,28481,yes,,thin trading ~$28K/day,False,Duet tech large,done: Too hard
 G-2207,ALZN,"Alzamend Neuro, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,,no,33978,yes,,thin trading ~$34K/day,False,Duet tech large,done: Too hard
 G-2208,LGVN,Longeveron Inc.,pharma_biotech,Pharma and biotech,Nasdaq,4,under $300M,1,no,45781,,,losing money; thin trading ~$46K/day,False,Duet,"done (HC small lane, Too hard)"
-G-2209,CYCU,"Cycurion, Inc.",it_services,IT services,Nasdaq,4,under $300M,17,no,172136,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-2209,CYCU,"Cycurion, Inc.",it_services,IT services,Nasdaq,4,under $300M,17,no,172136,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse)"
 G-2210,PRZO,ParaZero Technologies Ltd.,aerospace_defense,Aerospace,Nasdaq,4,under $300M,1,no,124049,,,losing money,True,Duet,open
 G-2211,NHTC,NATURAL HEALTH TRENDS CORP,business_services,Industrial and other distribution,Nasdaq,4,under $300M,34,no,47335,,,losing money; thin trading ~$47K/day,False,Duet,open
 G-2212,OPAD,Offerpad Solutions Inc.,real_estate,Real estate services and developers,Nasdaq,4,under $300M,350,no,49390,,,losing money; thin trading ~$49K/day,False,Duet,open
