@@ -755,6 +755,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AUBN](../industries/banks/AUBN/research.md) | banks | neutral | $27.49 | 2026-12-23 | $22.76 | **$13.65** | 101.3% above | 7.5% | 7.4% | -0.2% | P/B 1.07x | 2026-12-23 |
 |  | [CIX](../industries/industrial_machinery/CIX/research.md) | industrial_machinery | neutral | $36.03 | 2026-12-22 | $24.67 | **$17.90** | 101.3% above | -0.3% | — | 100.0% | EV/OE 20.9x | 2026-12-22 |
 |  | [ARTNA](../industries/utilities/ARTNA/research.md) | utilities | tailwind | $31.66 | 2026-12-22 | $20.94 | **$15.71** | 101.6% above | 8.4% | 8.9% | 9.2% | P/B 1.26x | 2026-12-22 |
+|  | [CZNC](../industries/banks/CZNC/research.md) | banks | neutral | $23.97 | 2026-12-22 | $18.63 | **$11.88** | 101.8% above | 2.3% | — | — | P/B 1.25x | 2026-12-23 |
 |  | [CMTV](../industries/banks/CMTV/research.md) | banks | neutral | $46.37 | 2026-12-23 | $40.10 | **$22.97** | 101.8% above | 3.5% | 16.4% | 8.4% | P/B 2.15x | 2026-12-23 |
 |  | [REXR](../industries/real_estate/REXR/research.md) | real_estate | neutral | $36.19 | 2026-12-22 | $29.57 | **$17.93** | 101.8% above | 7.7% | 3.0% | — | EV/OE 17.1x | 2026-12-22 |
 |  | [WY](../industries/real_estate/WY/research.md) | real_estate | neutral | $18.87 | 2026-12-22 | $18.22 | **$9.35** | 101.9% above | 8.3% | — | -7.3% | EV/OE 15.1x | 2026-12-22 |

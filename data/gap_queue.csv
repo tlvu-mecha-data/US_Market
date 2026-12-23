@@ -624,7 +624,7 @@ G-0622,MFI,mF International Ltd,it_services,IT services,Nasdaq,436,$300M-$1B,4,n
 G-0623,ASPE,"Aspen Neuroscience, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,435,$300M-$1B,,no,4617613,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0624,BTGO,"BITGO HOLDINGS, INC.",banks,Specialty and consumer finance,NYSE,433,$300M-$1B,"17,180",no,6753653,,,,False,Duet,claimed (HC small lane)
 G-0625,DNA,"Ginkgo Bioworks Holdings, Inc.",pharma_biotech,Pharma and biotech,NYSE,433,$300M-$1B,101,no,11361671,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0626,CZNC,CITIZENS & NORTHERN CORP,banks,Banks,Nasdaq,431,$300M-$1B,152,yes,1805833,,,,False,Duet,claimed (HC small lane)
+G-0626,CZNC,CITIZENS & NORTHERN CORP,banks,Banks,Nasdaq,431,$300M-$1B,152,yes,1805833,,,,False,Duet,"done (HC small lane, Watch $11.88)"
 G-0627,GOTU,Gaotu Techedu Inc.,business_services,Education,NYSE,430,$300M-$1B,"1,031",no,907263,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0628,CTEV,Claritev Corp,business_services,"Business services (payments, security, other)",NYSE,430,$300M-$1B,"1,018",no,3253788,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0629,FMAO,FARMERS & MERCHANTS BANCORP INC,banks,Banks,Nasdaq,428,$300M-$1B,134,yes,1865117,,,,False,Duet,claimed (HC small lane)

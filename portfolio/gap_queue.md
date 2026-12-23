@@ -635,7 +635,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0623 | ASPE | Aspen Neuroscience, Inc. | pharma_biotech | 435 |  | no | 4,618K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0624 | BTGO | BITGO HOLDINGS, INC. | banks | 433 | 17,180 | no | 6,754K |  |  |  | Duet | claimed (HC small lane) |
 | G-0625 | DNA | Ginkgo Bioworks Holdings, Inc. | pharma_biotech | 433 | 101 | no | 11,362K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0626 | CZNC | CITIZENS & NORTHERN CORP | banks | 431 | 152 | yes | 1,806K |  |  |  | Duet | claimed (HC small lane) |
+| G-0626 | CZNC | CITIZENS & NORTHERN CORP | banks | 431 | 152 | yes | 1,806K |  |  |  | Duet | done (HC small lane, Watch $11.88) |
 | G-0627 | GOTU | Gaotu Techedu Inc. | business_services | 430 | 1,031 | no | 907K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0628 | CTEV | Claritev Corp | business_services | 430 | 1,018 | no | 3,254K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0629 | FMAO | FARMERS & MERCHANTS BANCORP INC | banks | 428 | 134 | yes | 1,865K |  |  |  | Duet | claimed (HC small lane) |

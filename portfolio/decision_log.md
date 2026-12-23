@@ -3492,3 +3492,5 @@ Bitcoin miner losing money; 17x book. Source: Webull snapshot and statements, De
 ## 2026-12-23 — PAMT — Too hard (Duet, gap queue micro-cap)
 - PAMT: Too hard. Losing money for two years.
 - Revisit: after a year of operating profit.
+## 2026-12-23 — CZNC — Watch at $11.88 (Duet gap queue)
+- P/B on 10% sustainable ROE; about 2.3% a year at $23.97.
