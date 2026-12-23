@@ -24,3 +24,7 @@ Updated: 2026-12-22 · Analyst: Duet (foreign staples $2-15B pass) · Outcome: *
 
 ## 4. Verdict
 **Too hard** to value: almost all of the price rests on future margins we can't estimate, and heavy stock-based pay keeps diluting owners. A business worth following; revisit when operating profit after stock pay is clearly positive and dilution slows.
+
+## Second look (2026-12-23)
+- The method calls a company Too hard when its future profit can't be estimated, it has a red flag, or the 20% price is at or below zero. BBB Foods' 20% price is positive ($7.51), and heavy stock pay is a cost already inside the owner earnings, not a sign of dishonesty. Being far too expensive is a Watch with a low buy price, as for FIGS and MSG Entertainment.
+- Verdict changed: **Watch, buy price $7.24** (intrinsic $12.07 after a 40% margin of safety; price $64.52, ~280x current owner earnings). Same numbers as the Dec 22 write-up.

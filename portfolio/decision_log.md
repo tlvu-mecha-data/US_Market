@@ -12062,3 +12062,6 @@ Murphy asked to continue all studies (2026-12-23). Each had only an industry-stu
 - PCG: stays Too hard (wildfire liability; Camp Fire plea). Reference $10.56; ~12%/yr if no big fire.
 - EIX: stays Too hard (Eaton fire bill unknown; liability-cap bill failed). Reference $40.53.
 - FE: stays Too hard (HB6 cases open; rule 7). Reference $18.90.
+
+## 2026-12-23 — TBBB — second look, Too hard to Watch at $7.24 (Duet)
+BBB Foods. Overpricing alone is not a Too hard reason; the 20% price is positive ($7.51). Buy price $7.24 (margin of safety binds) vs price $64.52 (~280x). Same numbers as Dec 22.

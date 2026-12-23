@@ -5,8 +5,8 @@ ticker: "TBBB"
 name: "BBB Foods Inc."
 industry: "retail"
 type: operating
-status: too_hard
-too_hard_reason: "Priced for many years of fast growth and much wider margins: ~280x current owner earnings; heavy stock-based pay and dilution; reference intrinsic $12.07 vs $64.52"
+status: watch
+too_hard_reason: ""
 risk: high                 # very fast store growth, thin margin, heavy stock-based pay and share dilution, peso risk
 tailwind: tailwind
 updated: "2026-12-22"
