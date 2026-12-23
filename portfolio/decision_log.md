@@ -3434,3 +3434,6 @@ Florida bank with large losses (last 12 months about -$10 a share) from small-bu
 
 ## 2026-12-23 — NEN (New England Realty Associates): Too hard (Duet, gap queue financial micro-caps)
 Boston apartment partnership with negative book value from borrowing to pay distributions; small loss in the last 12 months; thin float. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — GEMI (Gemini Space Station): Too hard (Duet, gap queue financial micro-caps)
+Crypto exchange (2025 IPO) losing money; price $1.25, down from $12.04. Source: Webull snapshot and statements, Dec 23.
