@@ -12,3 +12,8 @@ Murphy asked to continue studying; these four had been left out because Webull r
 
 - Buy $31.36 → $28.74 (owner earnings $300M → $275M after AUM fell to $164.2B by Nov 30 and the U.S. Value team wind-down). Price $31.18. Still Watch. No insider open-market buying.
 
+
+## 2026-12-23 — WAL — second look (Duet)
+
+- Buy $60.18 held vs $62.25. New $400M buyback (Dec 10), insider open-market buy (Gibbons, 4,000 at $61.78, Dec 14). December fall is sector-wide. Biggest risk: two fraud-linked loan losses (Oct 2025, Mar 2026 $126.4M).
+
