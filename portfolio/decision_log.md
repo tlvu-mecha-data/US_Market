@@ -267,3 +267,6 @@ Buy price $16.60 vs $23.55 (Dec 23), ~11%/yr; intrinsic ~$27.66. Owner earnings 
 
 ## 2026-12-23 — CGEN (Compugen): Too hard (Duet, gap queue micro-caps)
 Israeli antibody discovery company. Profitable only in 2025 ($35M) on partner milestone payments; losses every year 2021-24 ($14-34M). Revenue depends on partners (AstraZeneca, Gilead) hitting trial milestones. Cash and deposits $117.5M (~$1.24 a share) vs $1.92 price (Dec 23), no debt.
+
+## 2026-12-23 — ORMP (Oramed): Too hard (Duet, gap queue micro-caps)
+Almost no operating business (revenue $2M in 2025; operating loss $15M). 2025's $64M profit came from gains on investments, mainly its holdings tied to Scilex (long-term investments $335M at Q3 2026 vs a ~$156M market value at $3.59). The value rests on hard-to-value holdings in another small company, not on a business.
