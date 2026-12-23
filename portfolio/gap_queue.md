@@ -1665,7 +1665,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1653 | CCG | Cheche Group Inc. | insurance | 29 | 46 | no | 77K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1654 | DLHC | DLH Holdings Corp. | business_services | 29 | 210 | no | 118K |  |  | losing money | Duet | open |
 | G-1655 | LGO | Largo Inc. | materials | 29 | 129 | no | 100K |  |  | losing money | Duet | open |
-| G-1656 | AVX | AVAX ONE TECHNOLOGY LTD. | banks | 29 | 9 | no | 241K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1656 | AVX | AVAX ONE TECHNOLOGY LTD. | banks | 29 | 9 | no | 241K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1657 | GAME | GameSquare Holdings, Inc. | restaurants_leisure | 29 | 99 | no | 179K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1658 | SQNS | SEQUANS COMMUNICATIONS | semiconductors | 29 | 28 | no | 277K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1659 | PTHS | Pelthos Therapeutics Inc. | pharma_biotech | 29 | 52 | no | 363K |  |  | losing money | Duet | done (HC small lane, Too hard) |
