@@ -628,7 +628,7 @@ G-0626,CZNC,CITIZENS & NORTHERN CORP,banks,Banks,Nasdaq,431,$300M-$1B,152,yes,18
 G-0627,GOTU,Gaotu Techedu Inc.,business_services,Education,NYSE,430,$300M-$1B,"1,031",no,907263,,,,True,Duet,open
 G-0628,CTEV,Claritev Corp,business_services,"Business services (payments, security, other)",NYSE,430,$300M-$1B,"1,018",no,3253788,,,,False,Duet,open
 G-0629,FMAO,FARMERS & MERCHANTS BANCORP INC,banks,Banks,Nasdaq,428,$300M-$1B,134,yes,1865117,,,,False,Duet,open
-G-0630,QVCG,"QVC Group, Inc.",retail,E-commerce,Nasdaq,428,$300M-$1B,"8,083",yes,5004802,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0630,QVCG,"QVC Group, Inc.",retail,E-commerce,Nasdaq,428,$300M-$1B,"8,083",yes,5004802,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0631,PBFS,"Pioneer Bancorp, Inc./MD",banks,Banks,Nasdaq,427,$300M-$1B,107,yes,382183,,,,False,Duet,open
 G-0632,SPRY,"ARS Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,426,$300M-$1B,122,no,6188955,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0633,TLWR,Talawar Tx Inc.,pharma_biotech,Pharma and biotech,Nasdaq,424,$300M-$1B,,no,470933,yes,,,False,Duet,"done (HC small lane, Too hard)"

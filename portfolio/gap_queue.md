@@ -641,7 +641,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0627 | GOTU | Gaotu Techedu Inc. | business_services | 430 | 1,031 | no | 907K |  |  |  | Duet | open |
 | G-0628 | CTEV | Claritev Corp | business_services | 430 | 1,018 | no | 3,254K |  |  |  | Duet | open |
 | G-0629 | FMAO | FARMERS & MERCHANTS BANCORP INC | banks | 428 | 134 | yes | 1,865K |  |  |  | Duet | open |
-| G-0630 | QVCG | QVC Group, Inc. | retail | 428 | 8,083 | yes | 5,005K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0630 | QVCG | QVC Group, Inc. | retail | 428 | 8,083 | yes | 5,005K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0631 | PBFS | Pioneer Bancorp, Inc./MD | banks | 427 | 107 | yes | 382K |  |  |  | Duet | open |
 | G-0632 | SPRY | ARS Pharmaceuticals, Inc. | pharma_biotech | 426 | 122 | no | 6,189K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0633 | TLWR | Talawar Tx Inc. | pharma_biotech | 424 |  | no | 471K | yes |  |  | Duet | done (HC small lane, Too hard) |
