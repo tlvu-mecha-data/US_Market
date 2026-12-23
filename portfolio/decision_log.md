@@ -2192,3 +2192,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — RAYA — Too hard (Duet tech large, gap queue micro-cap)
 - RAYA: Too hard (dilution). revenue about $53M on the gap list; gap list screen: losing money; losses (EPS TTM -10.98); price $1.08 vs a 52-week high of $44.4, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $2.3M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — GFAI — Too hard (Duet tech large, gap queue micro-cap)
+- GFAI: Too hard (dilution). revenue about $36M on the gap list; gap list screen: losing money; thin trading ~$45K/day; losses (EPS TTM -11.61); price $2.68 vs a 52-week high of $32, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $2.2M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
