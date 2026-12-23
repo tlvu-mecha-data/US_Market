@@ -50,7 +50,7 @@ See valuation.md. EV ~$0.05B (market value ~$0.93B − ~$0.88B excess cash).
 
 **Watch (close to buy; price below its cash).** Priced below its cash with a small, growing, now-profitable business; the question is whether the cash reaches shareholders. Main risk: cash held in China that can't be returned, and tariffs hitting its device-maker customers.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Tuya (TUYA) research"): https://claude.ai/artifact/LjzFV4oPamqWq55JExt7pk
 
 ## Annual-report check (2026-12-22)
 
