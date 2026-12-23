@@ -2276,7 +2276,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2264 | ALP | Alpha Compute Corp | banks | 3 | 0 | no | 30K | yes |  | thin trading ~$30K/day | Duet tech large | done: Too hard |
 | G-2265 | TRAW | Traws Pharma, Inc. | pharma_biotech | 3 | 2 | no | 112K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2266 | PASW | Ping An Biomedical Co., Ltd. | apparel_luxury | 3 | 1 | yes | 1,744K |  | pass | buybacks -3%/yr; data gaps: income in CNY; no balance sheet; no insider data | Duet | done (consumer large lane, 2026-12-23) |
-| G-2267 | YDKG | Yueda Digital Holding | banks | 3 | 37 | no | 301K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-2267 | YDKG | Yueda Digital Holding | banks | 3 | 37 | no | 301K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-2268 | IVF | INVO Fertility, Inc. | medical_devices | 3 | 32 | no | 53K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2269 | NWGL | CL Workshop Group Ltd | building_construction | 3 | 80 | no | 8,161K |  |  | losing money | Duet | open |
 | G-2270 | XAIR | Beyond Air, Inc. | medical_devices | 3 | 8 | no | 70K |  |  | losing money | Duet | done (HC small lane, Too hard) |
