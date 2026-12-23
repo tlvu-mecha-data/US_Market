@@ -1611,7 +1611,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1599 | BGSF | BGSF, INC. | business_services | 35 | 90 | no | 44K |  |  | losing money; thin trading ~$44K/day | Duet | open |
 | G-1600 | BATL | BATTALION OIL CORP | energy | 34 | 165 | no | 688K |  |  | losing money | Duet | open |
 | G-1601 | GANX | Gain Therapeutics, Inc. | pharma_biotech | 34 | 0 | no | 728K | yes |  |  | Duet tech large | done: Too hard |
-| G-1602 | GRAN | Grande Group Ltd/HK | banks | 34 | 3 | no | 61K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1602 | GRAN | Grande Group Ltd/HK | banks | 34 | 3 | no | 61K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1603 | AAME | ATLANTIC AMERICAN CORP | insurance | 34 | 215 | yes | 66K |  | pass | insiders 80% | Duet | claimed (HC large lane) |
 | G-1604 | MIND | MIND TECHNOLOGY, INC | aerospace_defense | 34 | 28 | no | 303K |  |  | losing money | Duet | open |
 | G-1605 | CNXU | Conexeu Sciences Inc. | medical_devices | 34 |  | no | 672K | yes |  |  | Duet tech large | done: Too hard |

@@ -2738,3 +2738,4 @@ by the screening code; move one here when a person has looked at it.
 | TROO | banks | 2026-12-23 | unpredictable cash flow | Troops, Inc.: Hong Kong lender and property firm losing money; price $0.34, down from $5.28; only 49M of 122M shares trade. (Webull, Duet) | n/a |
 | FSP | real_estate | 2026-12-23 | unpredictable cash flow | Franklin Street Properties: Office REIT selling buildings and losing money; price $0.36 vs book $5.49, below the $1 listing minimum. (Webull, Duet) | n/a |
 | MLCI | asset_managers_brokers | 2026-12-23 | hard to verify | Mount Logan Capital: Credit asset manager and insurer after a 2025 merger; Webull has no balance sheet and only FY2024 income; price $3.01 vs book $4.80. (Webull, Duet) | n/a |
+| GRAN | banks | 2026-12-23 | unpredictable cash flow | Grande Group: Hong Kong advisory firm losing money; only ~5M of 25M shares trade; trading ~$61K a day. (Webull, Duet) | n/a |

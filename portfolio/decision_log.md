@@ -2108,3 +2108,6 @@ Office REIT selling buildings and losing money; price $0.36 vs book $5.49, below
 
 ## 2026-12-23 — MLCI (Mount Logan Capital): Too hard (Duet, gap queue financial micro-caps)
 Credit asset manager and insurer after a 2025 merger; Webull has no balance sheet and only FY2024 income; price $3.01 vs book $4.80. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — GRAN (Grande Group): Too hard (Duet, gap queue financial micro-caps)
+Hong Kong advisory firm losing money; only ~5M of 25M shares trade; trading ~$61K a day. Source: Webull snapshot and statements, Dec 23.
