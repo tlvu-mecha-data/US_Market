@@ -1037,3 +1037,4 @@ Water filters for hospitals and commercial buildings. Losses every year 2020-202
 - PAYP: Watch, buy $4.52 vs $14.76 (P/B ~3.6, ROE ~16%)
 - TXG: Too hard (losing money)
 - HQY: Watch, buy $49.16 vs $100.86 (~25x owner earnings, rate-sensitive)
+- ADT: Too hard ($10 cash deal by Thrive Holdings pending)

@@ -48,7 +48,7 @@ G-0046,KOD,Kodiak Sciences Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"7,557"
 G-0047,AXSM,"Axsome Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"7,479",over $1B,866,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0048,FIG,"Figma, Inc.",software,Software,NYSE,"7,456",over $1B,"1,400",no,,,,,False,Duet tech large,done: Too hard
 G-0049,SFD,SMITHFIELD FOODS INC,food_household,Packaged food,Nasdaq,"7,355",over $1B,"15,164",yes,,,,,False,Duet,"done (HC small lane, Watch $7.68)"
-G-0050,ADT,ADT Inc.,business_services,"Business services (payments, security, other)",NYSE,"7,293",over $1B,"5,223",yes,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0050,ADT,ADT Inc.,business_services,"Business services (payments, security, other)",NYSE,"7,293",over $1B,"5,223",yes,,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0051,IMVT,"Immunovant, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"7,183",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0052,MIRM,"Mirum Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"7,060",over $1B,672,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0053,PCVX,"Vaxcyte, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"7,036",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"

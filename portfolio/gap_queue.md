@@ -59,7 +59,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0047 | AXSM | Axsome Therapeutics, Inc. | pharma_biotech | 7,479 | 866 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0048 | FIG | Figma, Inc. | software | 7,456 | 1,400 | no |  |  |  |  | Duet tech large | done: Too hard |
 | G-0049 | SFD | SMITHFIELD FOODS INC | food_household | 7,355 | 15,164 | yes |  |  |  |  | Duet | done (HC small lane, Watch $7.68) |
-| G-0050 | ADT | ADT Inc. | business_services | 7,293 | 5,223 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0050 | ADT | ADT Inc. | business_services | 7,293 | 5,223 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0051 | IMVT | Immunovant, Inc. | pharma_biotech | 7,183 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0052 | MIRM | Mirum Pharmaceuticals, Inc. | pharma_biotech | 7,060 | 672 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0053 | PCVX | Vaxcyte, Inc. | pharma_biotech | 7,036 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |

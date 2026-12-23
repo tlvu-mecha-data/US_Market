@@ -1,0 +1,18 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: ADT
+name: ADT Inc.
+industry: business_services
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: being bought for $10.00 a share in cash by Thrive Holdings (equity ~$7.6B, EV ~$15.3B) [Reference: deal announcement Oct 2026]; the stock trades at $9.97, so the only return left is the deal spread,
+  not the business.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026 (price pinned just under $10, 52-week high $9.995); deal news via web search (Bloomberg Government, Benzinga).
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit only if the deal breaks.
+market:
+  price: 9.97
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 731.5
