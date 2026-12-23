@@ -1093,7 +1093,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1081 | GSIW | Garden Stage Ltd | asset_managers_brokers | 136 | 7 | no | 267K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-1082 | FOCL | EDAP TMS SA | medical_devices | 136 | 63 | no | 283K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1083 | WSBK | Winchester Bancorp, Inc./MD/ | banks | 135 | 28 | yes | 242K |  | pass | insiders 5% | Duet | claimed |
-| G-1084 | OEC | Orion S.A. | materials | 135 | 1,845 | no | 2,685K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1084 | OEC | Orion S.A. | materials | 135 | 1,845 | no | 2,685K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1085 | MGYR | Magyar Bancorp, Inc. | banks | 135 | 41 | yes | 1,136K |  | pass | insiders 14% | Duet | claimed |
 | G-1086 | FC | FRANKLIN COVEY CO | business_services | 135 | 262 | yes | 1,436K |  | pass | buybacks -6%/yr; insiders 19% | Duet | done: Watch buy 7.79 |
 | G-1087 | TRDA | Entrada Therapeutics, Inc. | pharma_biotech | 134 | 4 | no | 2,281K |  |  | losing money | Duet | done (HC small lane, Too hard) |

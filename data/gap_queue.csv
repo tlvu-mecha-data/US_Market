@@ -1082,7 +1082,7 @@ G-1080,LOT,Lotus Technology Inc.,autos,Auto makers,Nasdaq,136,under $300M,569,no
 G-1081,GSIW,Garden Stage Ltd,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,136,under $300M,7,no,266615,,,losing money,True,Duet,open
 G-1082,FOCL,EDAP TMS SA,medical_devices,Medical devices and supplies,Nasdaq,136,under $300M,63,no,283395,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1083,WSBK,"Winchester Bancorp, Inc./MD/",banks,Banks,Nasdaq,135,under $300M,28,yes,242325,,pass,insiders 5%,False,Duet,claimed
-G-1084,OEC,Orion S.A.,materials,Specialty chemicals and coatings,NYSE,135,under $300M,"1,845",no,2684671,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1084,OEC,Orion S.A.,materials,Specialty chemicals and coatings,NYSE,135,under $300M,"1,845",no,2684671,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1085,MGYR,"Magyar Bancorp, Inc.",banks,Banks,Nasdaq,135,under $300M,41,yes,1135531,,pass,insiders 14%,False,Duet,claimed
 G-1086,FC,FRANKLIN COVEY CO,business_services,Management consulting and services,NYSE,135,under $300M,262,yes,1436333,,pass,buybacks -6%/yr; insiders 19%,False,Duet,done: Watch buy 7.79
 G-1087,TRDA,"Entrada Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,134,under $300M,4,no,2280902,,,losing money,False,Duet,"done (HC small lane, Too hard)"
