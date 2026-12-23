@@ -1007,7 +1007,7 @@ G-1005,PAMT,PAMT CORP,transportation,Trucking and ground transport,Nasdaq,164,un
 G-1006,GPJA,GEORGIA POWER CO,utilities,Electric and gas utilities,NYSE,163,under $300M,,no,929855,yes,,,False,Duet tech large,excluded: not common stock
 G-1007,RNAC,"Cartesian Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,163,under $300M,1,no,2138379,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1008,SBFG,"SB FINANCIAL GROUP, INC.",banks,Banks,Nasdaq,163,under $300M,70,yes,1766274,,pass,buybacks -3%/yr; insiders 7%,False,Duet,done
-G-1009,KGEI,Kolibri Global Energy Inc.,energy,Oil and gas producers,Nasdaq,162,under $300M,75,yes,585966,,pass,insiders 2%,True,Duet,done: Too hard
+G-1009,KGEI,Kolibri Global Energy Inc.,energy,Oil and gas producers,Nasdaq,162,under $300M,75,yes,585966,,pass,insiders 2%,True,Duet,"done (consumer large lane, 2026-12-23: already studied Dec 22 (KGEI, TUSK, AMPY Too hard; INTT Watch), no new write-up)"
 G-1010,ESOA,Energy Services of America CORP,building_construction,Heavy and infrastructure construction,Nasdaq,161,under $300M,471,yes,1654577,,pass,insiders 50%,False,Duet,done: Watch buy 1.86
 G-1011,ENO,"ENTERGY NEW ORLEANS, LLC",utilities,Electric and gas utilities,NYSE,161,under $300M,767,yes,160957,,pass,data gaps: no insider holdings,False,Duet,done: Too hard
 G-1012,HDSN,HUDSON TECHNOLOGIES INC /NY,business_services,Industrial and other distribution,Nasdaq,160,under $300M,242,no,1835844,,,losing money,False,Duet,claimed (HC small lane)
@@ -1017,7 +1017,7 @@ G-1015,TMCR,Metals Royalty Co Inc.,materials,Metals mining,Nasdaq,160,under $300
 G-1016,RR,RICHTECH ROBOTICS INC.,industrial_machinery,Industrial machinery,Nasdaq,160,under $300M,5,no,3922643,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1017,URG,UR-ENERGY INC,materials,Metals mining,NYSE,159,under $300M,41,no,7824446,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1018,IFRX,InflaRx N.V.,pharma_biotech,Pharma and biotech,Nasdaq,158,under $300M,0,no,1194685,yes,,,True,Duet tech large,done: Too hard
-G-1019,TUSK,"MAMMOTH ENERGY SERVICES, INC.",energy,Oilfield services,Nasdaq,157,under $300M,72,yes,1312526,,pass,insiders 18%,False,Duet,done: Too hard
+G-1019,TUSK,"MAMMOTH ENERGY SERVICES, INC.",energy,Oilfield services,Nasdaq,157,under $300M,72,yes,1312526,,pass,insiders 18%,False,Duet,"done (consumer large lane, 2026-12-23: already studied Dec 22 (KGEI, TUSK, AMPY Too hard; INTT Watch), no new write-up)"
 G-1020,GEMI,"Gemini Space Station, Inc.",banks,Specialty and consumer finance,Nasdaq,157,under $300M,199,no,3653627,,,losing money,False,Duet,open
 G-1021,IVVD,"Invivyd, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,157,under $300M,61,no,6790176,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1022,XLAB,Exascale Labs Holdings Inc.,software,Software,Nasdaq,156,under $300M,7,yes,3230289,,pass (dilution not checked),insiders 3%,False,Duet,done: Too hard (loss-making; screen profit was blank-check trust interest)
@@ -1057,9 +1057,9 @@ G-1055,LSBK,"Lake Shore Bancorp, Inc. /MD/",banks,Banks,Nasdaq,145,under $300M,3
 G-1056,IMXI,"International Money Express, Inc.",business_services,"Business services (payments, security, other)",Nasdaq,145,under $300M,527,yes,5219732,,pass,buybacks -8%/yr; insiders 10%,False,Duet,done: Too hard
 G-1057,FUFU,Bitfufu Inc.,banks,Specialty and consumer finance,Nasdaq,145,under $300M,257,no,69315,,,losing money,True,Duet,open
 G-1058,BNC,BNB Standard Corp,banks,Specialty and consumer finance,Nasdaq,145,under $300M,29,no,2651623,,,losing money,False,Duet,open
-G-1059,INTT,INTEST CORP,industrial_machinery,Measurement and test instruments,NYSE,145,under $300M,137,yes,1323726,,pass,insiders 10%,False,Duet,done: Watch buy 5.07
+G-1059,INTT,INTEST CORP,industrial_machinery,Measurement and test instruments,NYSE,145,under $300M,137,yes,1323726,,pass,insiders 10%,False,Duet,"done (consumer large lane, 2026-12-23: already studied Dec 22 (KGEI, TUSK, AMPY Too hard; INTT Watch), no new write-up)"
 G-1060,RNA,"Atrium Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,144,under $300M,51,no,2259439,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-1061,AMPY,Amplify Energy Corp.,energy,Oil and gas producers,NYSE,144,under $300M,194,yes,2112461,,pass,insiders 4%,False,Duet,done: Too hard
+G-1061,AMPY,Amplify Energy Corp.,energy,Oil and gas producers,NYSE,144,under $300M,194,yes,2112461,,pass,insiders 4%,False,Duet,"done (consumer large lane, 2026-12-23: already studied Dec 22 (KGEI, TUSK, AMPY Too hard; INTT Watch), no new write-up)"
 G-1062,ARQ,"Arq, Inc.",materials,Specialty chemicals and coatings,Nasdaq,144,under $300M,127,no,714189,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1063,SHIM,Shimmick Corp,building_construction,Heavy and infrastructure construction,Nasdaq,143,under $300M,431,no,357688,,,losing money,False,Duet,open
 G-1064,CURV,Torrid Holdings Inc.,retail,Apparel retail,NYSE,142,under $300M,933,no,338571,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
