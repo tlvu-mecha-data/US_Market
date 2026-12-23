@@ -1723,3 +1723,6 @@ Brand licensor losing money; price $0.29, below the $1 listing minimum; trading 
 
 ## 2026-12-23 — MKZR (MacKenzie Realty Capital): Too hard (Duet, gap queue financial micro-caps)
 REIT losing money; price $0.68 vs book $14.48 a share; ~$2M market value; trading ~$20K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — AIRE (reAlpha Tech): Too hard (Duet, gap queue financial micro-caps)
+Losing money; price $0.21, down from $15.02 in a year; below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
