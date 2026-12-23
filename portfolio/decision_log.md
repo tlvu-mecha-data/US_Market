@@ -3268,3 +3268,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — OLB — Too hard (Duet tech large, gap queue micro-cap)
 - OLB: Too hard (dilution). revenue about $6M on the gap list; gap list screen: losing money; losses (EPS TTM -11.5826); price $2.48 vs a 52-week high of $45, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $3.1M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — ICON — Too hard (Duet tech large, gap queue micro-cap)
+- ICON: Too hard (unpredictable cash flow). revenue about $17M on the gap list; gap list screen: losing money; losses (EPS TTM -3.8836); Webull market value only about $3.0M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
