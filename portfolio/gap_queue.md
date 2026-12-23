@@ -2233,7 +2233,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2221 | FLUX | Flux Power Holdings, Inc. | tech_hardware | 4 | 36 | no | 50K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-2222 | CJMB | CALLAN JMB INC. | business_services | 4 | 9 | no | 47K |  |  | losing money; thin trading ~$47K/day | Duet tech large | done: Too hard |
 | G-2223 | BGLC | BioNexus Gene Lab Corp | healthcare_services | 4 | 1 | no | 9,773K | yes |  |  | Duet tech large | done: Too hard |
-| G-2224 | CHNR | CHINA NATURAL RESOURCES INC | materials | 4 | 2 | no | 22K |  |  | losing money; thin trading ~$22K/day | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2224 | CHNR | CHINA NATURAL RESOURCES INC | materials | 4 | 2 | no | 22K |  |  | losing money; thin trading ~$22K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-2225 | CYN | Cyngn Inc. | it_services | 4 | 0 | no | 168K | yes |  |  | Duet tech large | done: Too hard |
 | G-2226 | SUNE | SUNation Energy, Inc. | semiconductors | 4 | 54 | no | 127K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-2227 | PDC | Perpetuals.com Ltd | it_services | 4 | 2 | no | 6,394K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |

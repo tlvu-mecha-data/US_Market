@@ -2222,7 +2222,7 @@ G-2220,GTBP,"GT Biopharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,4,unde
 G-2221,FLUX,"Flux Power Holdings, Inc.",tech_hardware,Electronic components,Nasdaq,4,under $300M,36,no,50171,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-2222,CJMB,CALLAN JMB INC.,business_services,"Business services (payments, security, other)",Nasdaq,4,under $300M,9,no,46791,,,losing money; thin trading ~$47K/day,False,Duet tech large,done: Too hard
 G-2223,BGLC,BioNexus Gene Lab Corp,healthcare_services,Medical labs,Nasdaq,4,under $300M,1,no,9773295,yes,,,False,Duet tech large,done: Too hard
-G-2224,CHNR,CHINA NATURAL RESOURCES INC,materials,Metals mining,Nasdaq,4,under $300M,2,no,21893,,,losing money; thin trading ~$22K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2224,CHNR,CHINA NATURAL RESOURCES INC,materials,Metals mining,Nasdaq,4,under $300M,2,no,21893,,,losing money; thin trading ~$22K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2225,CYN,Cyngn Inc.,it_services,IT services,Nasdaq,4,under $300M,0,no,167521,yes,,,False,Duet tech large,done: Too hard
 G-2226,SUNE,"SUNation Energy, Inc.",semiconductors,Semiconductors,Nasdaq,4,under $300M,54,no,126927,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-2227,PDC,Perpetuals.com Ltd,it_services,IT services,Nasdaq,4,under $300M,2,no,6393768,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse, under $1)"
