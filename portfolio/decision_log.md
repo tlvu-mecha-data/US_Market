@@ -3386,3 +3386,6 @@ Bayonne, New Jersey bank with a large loss in the last 12 months (about -$8.25 a
 
 ## 2026-12-23 — FBLA (FB Bancorp): Too hard (Duet, gap queue financial micro-caps)
 New Orleans savings bank that sold stock in 2024; about breakeven; price $15.18 vs book $17.26. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — KWY (Kingsway Financial): Too hard (Duet, gap queue financial micro-caps)
+Holding company buying small service businesses; losing money; book value about $0.91 a share vs price $7.56. Source: Webull snapshot and statements, Dec 23.

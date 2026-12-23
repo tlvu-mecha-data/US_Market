@@ -890,7 +890,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0878 | AMRN | AMARIN CORP PLC\UK | pharma_biotech | 226 | 3,529 | no | 617K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-0879 | RMBI | Richmond Mutual Bancorporation, Inc. | banks | 226 | 67 | yes | 1,182K |  | pass | buybacks -4%/yr; insiders 17% | Duet | done |
 | G-0880 | RCMT | RCM TECHNOLOGIES, INC. | business_services | 225 | 337 | yes | 1,442K |  | pass | buybacks -10%/yr; insiders 39% | Duet | done: Watch buy 16.46 |
-| G-0881 | KWY | KINGSWAY Corp | insurance | 225 | 159 | no | 988K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-0881 | KWY | KINGSWAY Corp | insurance | 225 | 159 | no | 988K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0882 | ARTV | Artiva Biotherapeutics, Inc. | pharma_biotech | 224 | 1 | no | 6,427K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-0883 | HTT | High Templar Tech Ltd | banks | 221 | 3 | yes | 84K |  | pass | buybacks -12%/yr; insiders 3%; data gaps: currency CNY | Duet | done |
 | G-0884 | OSG | OCTAVE SPECIALTY GROUP INC | insurance | 219 | 325 | no | 1,754K |  |  | losing money | Duet | claimed (HC large lane) |

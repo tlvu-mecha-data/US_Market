@@ -3218,3 +3218,4 @@ by the screening code; move one here when a person has looked at it.
 | ALTI | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | AlTi Global: Wealth manager losing money every year since its 2023 listing; only 54M of 156M shares trade. (Webull, Duet) | n/a |
 | BCBP | banks | 2026-12-23 | unpredictable cash flow | BCB Bancorp: Bayonne, New Jersey bank with a large loss in the last 12 months (about -$8.25 a share) from bad loans; price $8.23 vs book $8.00. (Webull, Duet) | n/a |
 | FBLA | banks | 2026-12-23 | unpredictable cash flow | FB Bancorp: New Orleans savings bank that sold stock in 2024; about breakeven; price $15.18 vs book $17.26. (Webull, Duet) | n/a |
+| KWY | insurance | 2026-12-23 | unpredictable cash flow | Kingsway Financial: Holding company buying small service businesses; losing money; book value about $0.91 a share vs price $7.56. (Webull, Duet) | n/a |
