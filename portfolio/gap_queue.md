@@ -619,7 +619,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0607 | CBAN | COLONY BANKCORP INC | banks | 461 | 208 | yes | 6,243K |  |  |  | Duet | open |
 | G-0608 | COFS | CHOICEONE FINANCIAL SERVICES INC | banks | 460 | 172 | yes | 2,544K |  |  |  | Duet | open |
 | G-0609 | NRIM | NORTHRIM BANCORP INC | banks | 459 | 215 | yes | 4,074K |  |  |  | Duet | open |
-| G-0610 | MAGN | Magnera Corp | materials | 457 | 3,296 | no | 4,920K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0610 | MAGN | Magnera Corp | materials | 457 | 3,296 | no | 4,920K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0611 | BSRR | SIERRA BANCORP | banks | 454 | 157 | yes | 2,532K |  |  |  | Duet | open |
 | G-0612 | RZLT | Rezolute, Inc. | pharma_biotech | 448 |  | no | 8,252K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0613 | OBT | Orange County Bancorp, Inc. /DE/ | banks | 448 | 128 | yes | 1,799K |  |  |  | Duet | open |

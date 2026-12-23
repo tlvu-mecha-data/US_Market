@@ -1953,3 +1953,4 @@ Broker losing money; 52-week high $644.40 vs $0.74 now; per-share data unusable.
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) XIFR: Too hard ($6.1B debt, $7.4B minority ahead of common)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) PHOE: Too hard ($7M revenue, 79x book)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) FCEL: Too hard (losses, dilution)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) MAGN: Too hard (losing money, merger debt)
