@@ -1626,13 +1626,13 @@ G-1624,PLRX,"PLIANT THERAPEUTICS, INC.",pharma_biotech,Pharma and biotech,Nasdaq
 G-1625,IPWR,Ideal Power Inc.,semiconductors,Semiconductors,Nasdaq,32,under $300M,0,no,205381,yes,,,False,Duet tech large,done: Too hard
 G-1626,LFS,"LEIFRAS Co., Ltd.",business_services,Education,Nasdaq,32,under $300M,76,yes,29071,,pass,insiders 29%; data gaps: currency JPY; thin trading ~$29K/day,True,Duet,open
 G-1627,USEA,United Maritime Corp,transportation,Water transport,Nasdaq,32,under $300M,36,no,580209,,,losing money,True,Duet,open
-G-1628,ARBE,Arbe Robotics Ltd.,it_services,IT services and systems,Nasdaq,32,under $300M,2,no,261229,,,losing money,True,Duet,claimed (mid/small tech lane)
+G-1628,ARBE,Arbe Robotics Ltd.,it_services,IT services and systems,Nasdaq,32,under $300M,2,no,261229,,,losing money,True,Duet,"done: Too hard (loss-making, under $1)"
 G-1629,BZAI,"Blaize Holdings, Inc.",semiconductors,Semiconductors,Nasdaq,32,under $300M,51,no,17186904,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-1630,XPL,SOLITARIO RESOURCES CORP.,materials,Metals mining,NYSE,31,under $300M,0,no,45926,yes,,thin trading ~$46K/day,False,Duet tech large,done: Too hard
 G-1631,CRBU,"Caribou Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,31,under $300M,9,no,770624,,,losing money,False,Duet,open
 G-1632,IXHL,Incannex Healthcare Inc.,pharma_biotech,Pharma and biotech,Nasdaq,31,under $300M,0,no,345135,yes,,,False,Duet tech large,done: Too hard
 G-1633,EHLD,Euroholdings Ltd.,transportation,Water transport,Nasdaq,31,under $300M,24,yes,26923,,pass,insiders 4%; thin trading ~$27K/day,True,Duet,open
-G-1634,CMTL,COMTECH TELECOMMUNICATIONS CORP /DE/,tech_hardware,Communications equipment,Nasdaq,31,under $300M,278,no,239956,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1634,CMTL,COMTECH TELECOMMUNICATIONS CORP /DE/,tech_hardware,Communications equipment,Nasdaq,31,under $300M,278,no,239956,,,losing money,False,Duet,"done: Too hard (loss-making, under $1)"
 G-1635,EDSA,"Edesa Biotech, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,31,under $300M,0,no,340306,yes,,,False,Duet tech large,done: Too hard
 G-1636,TYGO,"TIGO ENERGY, INC.",semiconductors,Semiconductors,Nasdaq,31,under $300M,105,yes,515856,,pass,insiders 17%,False,Duet,done: Too hard (operating losses; profit from a one-off asset sale; price under $1)
 G-1637,PC,Premium Catering (Holdings) Ltd,restaurants_leisure,Restaurants,Nasdaq,30,under $300M,3,no,5796645,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
@@ -1756,7 +1756,7 @@ G-1754,QRHC,Quest Resource Holding Corp,business_services,Waste management,Nasda
 G-1755,XTNT,"Xtant Medical Holdings, Inc.",medical_devices,Medical devices and supplies,NYSE,22,under $300M,101,no,40886,,,losing money; thin trading ~$41K/day,False,Duet,open
 G-1756,BVC,BitVentures Ltd,asset_managers_brokers,Asset managers,Nasdaq,22,under $300M,1,yes,95228,,pass,buybacks -47%/yr; insiders 1%; data gaps: FY2023 and balance sheet in CNY; balance sheet stale (2021);,True,Duet,open
 G-1757,JFU,9F Inc.,banks,Specialty and consumer finance,Nasdaq,22,under $300M,32,yes,9015,,pass,insiders 2%; data gaps: figures in CNY; balance sheet stale (2020); thin trading ~$9K/day,True,Duet,open
-G-1758,NA,Nano Labs Ltd,semiconductors,Semiconductors,Nasdaq,22,under $300M,3,no,23838,,,losing money; thin trading ~$24K/day,True,Duet,claimed (mid/small tech lane)
+G-1758,NA,Nano Labs Ltd,semiconductors,Semiconductors,Nasdaq,22,under $300M,3,no,23838,,,losing money; thin trading ~$24K/day,True,Duet,"done: Too hard (loss-making, under $1)"
 G-1759,PLRZ,Polyrizon Ltd.,medical_devices,Medical devices and supplies,Nasdaq,22,under $300M,,no,117626,yes,,,True,Duet tech large,done: Too hard
 G-1760,ESLA,"Estrella Immunopharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,22,under $300M,,no,162936,yes,,,False,Duet tech large,done: Too hard
 G-1761,STAK,STAK Inc.,industrial_machinery,Construction and mining machinery,Nasdaq,22,under $300M,56,yes,5585809,,fail,dilution 24%/yr; data gaps: total_revenue is 2x revenue field (28206020 / 21146460); no ,True,Duet,open
@@ -1786,7 +1786,7 @@ G-1784,JF,J & Friends Holdings Ltd,internet_platforms,Internet platforms and dat
 G-1785,CMCT,Creative Media & Community Trust Corp,real_estate,REITs and investment vehicles,Nasdaq,20,under $300M,115,no,150055,,,losing money,False,Duet,open
 G-1786,TRSG,Tungray Technologies Inc,industrial_machinery,Construction and mining machinery,Nasdaq,20,under $300M,16,no,2357,,,losing money; thin trading ~$2K/day,True,Duet,open
 G-1787,TOMZ,"TOMI Environmental Solutions, Inc.",materials,Specialty chemicals and coatings,Nasdaq,20,under $300M,7,no,28514,,,losing money; thin trading ~$29K/day,False,Duet,open
-G-1788,AWRE,AWARE INC /MA/,software,Software,Nasdaq,20,under $300M,16,no,74133,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1788,AWRE,AWARE INC /MA/,software,Software,Nasdaq,20,under $300M,16,no,74133,,,losing money,False,Duet,"done: Too hard (loss-making, under $1)"
 G-1789,ATTT,"Atlas Trinity Tech Co., Ltd.",tech_hardware,Appliances and consumer electronics,Nasdaq,20,under $300M,39,yes,40964,,fail,dilution 28%/yr; insiders 2%; data gaps: no balance sheet; HKD; thin trading ~$41K/day,True,Duet,done: Too hard (fails the micro-cap screen: dilution 28%/yr; data gaps: no balance sheet; HKD; thin trading ~$41K/day)
 G-1790,AARD,"Aardvark Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,20,under $300M,0,no,155167,yes,,,False,Duet tech large,done: Too hard
 G-1791,BESS,Bimergen Energy Corp,utilities,Electric and gas utilities,NYSE,20,under $300M,11,no,251062,,,losing money,False,Duet,open
