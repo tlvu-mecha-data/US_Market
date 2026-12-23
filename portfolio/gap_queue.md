@@ -980,7 +980,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0968 | INBK | First Internet Bancorp | banks | 179 | 170 | yes | 1,597K |  | pass | buybacks -3%/yr; insiders 13% | Duet | done |
 | G-0969 | ACIU | AC Immune SA | pharma_biotech | 179 | 24 | no | 1,061K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-0970 | UXIN | Uxin Ltd | business_services | 179 | 634 | no | 101K |  |  | losing money | Duet | done: Too hard (losing money, very heavy dilution, negative equity) |
-| G-0971 | DHX | DHI GROUP, INC. | business_services | 178 | 124 | yes | 1,921K |  | fail | cash ~3 months of losses; insiders 25% | Duet | claimed (mid/small tech lane) |
+| G-0971 | DHX | DHI GROUP, INC. | business_services | 178 | 124 | yes | 1,921K |  | fail | cash ~3 months of losses; insiders 25% | Duet | done: Watch buy 0.90 |
 | G-0972 | CMT | CORE MOLDING TECHNOLOGIES INC | materials | 177 | 296 | yes | 633K |  | pass | insiders 13% | Duet | done: Watch buy 7.66 |
 | G-0973 | LX | LexinFintech Holdings Ltd. | banks | 176 | 1,763 | no | 1,553K |  |  | losing money | Duet | open |
 | G-0974 | ELVA | Electrovaya Inc. | tech_hardware | 176 | 70 | yes | 2,210K |  | fail | dilution 15%/yr; insiders 31% | Duet | done: Too hard (fails the micro-cap screen: dilution 15%/yr) |
