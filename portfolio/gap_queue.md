@@ -174,7 +174,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0162 | IOVA | IOVANCE BIOTHERAPEUTICS, INC. | pharma_biotech | 2,806 | 379 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0163 | NAMS | NewAmsterdam Pharma Co N.V. | pharma_biotech | 2,785 | 26 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0164 | ~~MCHB~~ | Mechanics Bancorp | banks | 2,757 | 822 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
-| G-0165 | PLBL | Polibeli Group Ltd | business_services | 2,737 | 11 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0165 | PLBL | Polibeli Group Ltd | business_services | 2,737 | 11 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0166 | ~~WT~~ | WisdomTree, Inc. | asset_managers_brokers | 2,681 | 662 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0167 | XNCR | Xencor Inc | pharma_biotech | 2,677 | 201 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0168 | LIND | LINDBLAD EXPEDITIONS HOLDINGS, INC. | transportation | 2,646 | 860 | no |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |

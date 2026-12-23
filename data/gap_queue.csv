@@ -163,7 +163,7 @@ G-0161,IQMX,IQM Quantum Computers Oyj,software,Software,Nasdaq,"2,822",over $1B,
 G-0162,IOVA,"IOVANCE BIOTHERAPEUTICS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"2,806",over $1B,379,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0163,NAMS,NewAmsterdam Pharma Co N.V.,pharma_biotech,Pharma and biotech,Nasdaq,"2,785",over $1B,26,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0164,MCHB,Mechanics Bancorp,banks,Banks,Nasdaq,"2,757",over $1B,822,yes,,,,,False,Duet (mid/small financials lane),done
-G-0165,PLBL,Polibeli Group Ltd,business_services,Industrial and other distribution,Nasdaq,"2,737",over $1B,11,yes,,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0165,PLBL,Polibeli Group Ltd,business_services,Industrial and other distribution,Nasdaq,"2,737",over $1B,11,yes,,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0166,WT,"WisdomTree, Inc.",asset_managers_brokers,"Brokers, exchanges and trading",NYSE,"2,681",over $1B,662,yes,,,,,False,Duet (mid/small financials lane),done
 G-0167,XNCR,Xencor Inc,pharma_biotech,Pharma and biotech,Nasdaq,"2,677",over $1B,201,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0168,LIND,"LINDBLAD EXPEDITIONS HOLDINGS, INC.",transportation,Logistics and travel services,Nasdaq,"2,646",over $1B,860,no,,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
