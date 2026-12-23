@@ -2086,7 +2086,7 @@ G-2084,AUID,authID Inc.,software,Software,Nasdaq,7,under $300M,2,no,29011109,,,l
 G-2085,EXYN,"Exyn Technologies, Inc.",software,Software,Nasdaq,7,under $300M,3,no,136863,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-2086,SEED,Origin Agritech LTD,materials,Agriculture,Nasdaq,7,under $300M,12,no,16379,,,losing money; thin trading ~$16K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2087,IOTR,iOThree Ltd,telecom_cable,"Other communication services (towers, satellite)",Nasdaq,7,under $300M,8,no,13529,,,losing money; thin trading ~$14K/day,True,Duet,done: Too hard (loss-making)
-G-2088,HUDI,"Huadi International Group Co., Ltd.",materials,Steel and primary metals,Nasdaq,7,under $300M,58,no,40137,,,losing money; thin trading ~$40K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2088,HUDI,"Huadi International Group Co., Ltd.",materials,Steel and primary metals,Nasdaq,7,under $300M,58,no,40137,,,losing money; thin trading ~$40K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2089,BRFH,BARFRESH FOOD GROUP INC.,food_household,Packaged food,Nasdaq,7,under $300M,22,no,14362,,,losing money; thin trading ~$14K/day,False,Duet,"done (HC small lane, Too hard)"
 G-2090,HTOO,Fusion Fuel Green PLC,industrial_machinery,HVAC and other machinery,Nasdaq,7,under $300M,37,no,13358,,,losing money; thin trading ~$13K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-2091,ALAR,Alarum Technologies Ltd.,software,Software,Nasdaq,7,under $300M,50,no,108081,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse, under $1)"
