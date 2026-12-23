@@ -2271,7 +2271,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2259 | VS | Versus Systems Inc. | it_services | 3 | 2 | no | 5K |  |  | losing money; thin trading ~$5K/day | Duet | done: Too hard (loss-making, under $1) |
 | G-2260 | CGTL | Creative Global Technology Holdings Ltd | business_services | 3 | 18 | no | 2,686K |  |  | losing money | Duet tech large | done: Too hard |
 | G-2261 | WXM | WF International Ltd. | building_construction | 3 | 7 | no | 76K |  |  | losing money | Duet tech large | done: Too hard |
-| G-2262 | AGRZ | Agroz Inc. | materials | 3 | 47 | yes | 156K |  | pass | insiders 56%; data gaps: no balance sheet data | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2262 | AGRZ | Agroz Inc. | materials | 3 | 47 | yes | 156K |  | pass | insiders 56%; data gaps: no balance sheet data | Duet | done (consumer large lane, 2026-12-23) |
 | G-2263 | JAGX | Jaguar Health, Inc. | pharma_biotech | 3 | 169 | no | 12,961K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2264 | ALP | Alpha Compute Corp | banks | 3 | 0 | no | 30K | yes |  | thin trading ~$30K/day | Duet tech large | done: Too hard |
 | G-2265 | TRAW | Traws Pharma, Inc. | pharma_biotech | 3 | 2 | no | 112K |  |  | losing money | Duet | done (HC small lane, Too hard) |

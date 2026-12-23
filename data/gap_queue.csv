@@ -2260,7 +2260,7 @@ G-2258,WBUY,WEBUY GLOBAL LTD,retail,Drug and specialty stores,Nasdaq,3,under $30
 G-2259,VS,Versus Systems Inc.,it_services,IT services and systems,Nasdaq,3,under $300M,2,no,5031,,,losing money; thin trading ~$5K/day,False,Duet,"done: Too hard (loss-making, under $1)"
 G-2260,CGTL,Creative Global Technology Holdings Ltd,business_services,Industrial and other distribution,Nasdaq,3,under $300M,18,no,2686134,,,losing money,True,Duet tech large,done: Too hard
 G-2261,WXM,WF International Ltd.,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,3,under $300M,7,no,75895,,,losing money,True,Duet tech large,done: Too hard
-G-2262,AGRZ,Agroz Inc.,materials,Agriculture,Nasdaq,3,under $300M,47,yes,156146,,pass,insiders 56%; data gaps: no balance sheet data,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2262,AGRZ,Agroz Inc.,materials,Agriculture,Nasdaq,3,under $300M,47,yes,156146,,pass,insiders 56%; data gaps: no balance sheet data,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2263,JAGX,"Jaguar Health, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,3,under $300M,169,no,12960636,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2264,ALP,Alpha Compute Corp,banks,Specialty and consumer finance,Nasdaq,3,under $300M,0,no,30246,yes,,thin trading ~$30K/day,True,Duet tech large,done: Too hard
 G-2265,TRAW,"Traws Pharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,3,under $300M,2,no,112479,,,losing money,False,Duet,"done (HC small lane, Too hard)"
