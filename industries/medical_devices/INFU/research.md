@@ -1,0 +1,26 @@
+# INFU — InfuSystem Holdings, Inc.
+
+| | |
+|---|---|
+| Industry | medical_devices (infusion pump rental and service) |
+| Updated | 2026-12-23 |
+| Status | **Watch** |
+| Buy price | **$3.80** (intrinsic $7.84) vs $14.99 (Webull close 2026-12-22) |
+| Expected return at today's price | about -8%/yr |
+| Risk | Medium |
+
+> Labels: **[Fact]** with a source · **[Inference]** our reasoning · **[Reference]** third party, not verified.
+> Deep dive in Duet (2026-12-23), lean pass, from the gap queue.
+
+## Risk screen
+Debt $20m [Fact: Webull 30 Sep 2026]. Buybacks of $11m in 2025 [Fact: Webull cash flow]. Not checked (SEC site blocked):
+going concern, auditor changes, related-party deals.
+
+## Business and numbers
+Rents infusion pumps used for cancer drugs and pain relief, and services pumps for hospitals [Fact: company description].
+Revenue $102m (2021) to $143m (2025); operating income $2.8m (2021) to $11.9m (2025) [Fact: Webull]. Capex of $9-18m a
+year against D&A of $12-13m [Fact: Webull cash flow].
+
+## Valuation
+Owner earnings about $11m; EV about $330m is about 30x. With 6% growth, then 5%, and a 13x exit: value $7.84, 20%-a-year
+price $3.80.

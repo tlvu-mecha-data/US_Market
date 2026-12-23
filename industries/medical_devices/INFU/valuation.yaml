@@ -1,0 +1,42 @@
+ticker: "INFU"
+name: "InfuSystem Holdings, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2021-2025, quarters Q1-Q3 2026, 30 Sep 2026 balance sheet, cash flow 2024-2025; snapshot (close 2026-12-22). TODO: need 10-K for stock pay. Risk screen not done (SEC site blocked)."
+notes: "Rents and services infusion pumps for cancer and pain care. Owner earnings about 11m = operating income about 14.5m over four quarters after 25% tax; pump capex taken as about D&A [Inference]."
+market:
+  price: 14.99
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 21.1
+balance_sheet:
+  period: "30 Sep 2026 (Webull)"
+  short_term_debt: 0
+  long_term_debt: 20
+  lease_liabilities: 0
+  cash: 9
+  short_term_investments: 0
+  operating_cash_needed: 5
+  minority_interest: 0
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 11
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

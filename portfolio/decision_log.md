@@ -1043,3 +1043,6 @@ Water filters for hospitals and commercial buildings. Losses every year 2020-202
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) WEX: Watch, buy $121.59 vs $177.04 (~10%/yr; equity view)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) RELY: Watch, buy $15.21 vs $26.47 (~34x owner earnings)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) ANDG: Too hard (GAAP losses, negative book after listing)
+## 2026-12-23 — VMD Watch $3.72, BWAY Watch $4.47, INFU Watch $3.80 (Duet gap queue)
+- All priced far above buy: about 25x, 45x and 30x owner earnings.
+## 2026-12-23 — EMBC, CRMD, ALEC, PBYI, ZJYL, QTTB, PLX — Too hard (Duet gap queue)

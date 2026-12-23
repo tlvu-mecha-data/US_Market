@@ -1,0 +1,42 @@
+ticker: "EMBC"
+name: "Embecta Corp."
+industry: "medical_devices"
+type: operating
+status: too_hard
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull FY2023-FY2026 (Sep year end) income, FY2024-26 cash flow, 30 Sep 2026 balance sheet; snapshot. TODO: need 10-K FY2026 for debt terms, separation costs and stock pay. Risk screen not done (SEC site blocked)."
+notes: "Insulin syringes and pen needles, spun off from BD in 2022. Owner earnings about $190m = operating income $238m plus part of $26m separation costs, after 21% tax, with capex normalised to about D&A plus $6m (FY2026 capex $146m looks one-off) [Inference]. Revenue falling 2-3% a year."
+market:
+  price: 7.58
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 58.0
+balance_sheet:
+  period: "latest quarter on Webull"
+  short_term_debt: 42
+  long_term_debt: 1408
+  lease_liabilities: 0
+  cash: 184
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 190
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: -0.03
+  growth_6_10: -0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 7
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:
