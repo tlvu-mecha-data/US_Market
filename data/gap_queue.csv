@@ -11,7 +11,7 @@ G-0009,BSP,Bending Spoons S.p.A.,internet_platforms,Internet platforms and data 
 G-0010,TECK,TECK RESOURCES LTD,materials,Construction materials (aggregates),NYSE,"23,735",over $1B,"10,623",yes,,,,,True,Duet (IM large lane),claimed
 G-0011,BNTX,BioNTech SE,pharma_biotech,Pharma and biotech,Nasdaq,"20,566",over $1B,"2,744",no,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0012,SW,Smurfit Westrock plc,materials,Paper and packaging,NYSE,"19,995",over $1B,"31,484",yes,,,,,False,Duet (IM large lane),claimed
-G-0013,ASND,Ascendis Pharma A/S,pharma_biotech,Pharma and biotech,Nasdaq,"17,597",over $1B,"1,368",yes,,,,,True,Duet,claimed (HC small lane)
+G-0013,ASND,Ascendis Pharma A/S,pharma_biotech,Pharma and biotech,Nasdaq,"17,597",over $1B,"1,368",yes,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0014,QNT,Quantinuum Inc.,it_services,IT services and systems,Nasdaq,"16,470",over $1B,180,no,,,,,False,Duet tech large,claimed
 G-0015,GKOS,GLAUKOS Corp,medical_devices,Medical devices and supplies,NYSE,"16,280",over $1B,691,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0016,MAIR,Madison Air Solutions Corp,industrial_machinery,Industrial machinery,NYSE,"16,116",over $1B,"3,042",yes,,,,,False,Duet (IM large lane),claimed

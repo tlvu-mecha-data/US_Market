@@ -69,3 +69,5 @@ One drug sold to governments in irregular orders; US contract fully delivered, n
 Hospital operator with $12.5B of revenue but $9.6B of debt against a ~$0.2B market value (Dec 23, $1.45) and shareholders' equity of -$1.5B (Q3 2026). Interest (~$0.86B a year) takes most operating profit; 2025's $509M profit came largely from $0.5B of gains on hospital sales; losses in 2023-24. Equity is a small option on debt refinancing.
 ## 2026-12-23 — GMAB (Genmab) — Watch at $10.40 (Duet gap queue)
 - Price $52.56; about 36x owner earnings of about $1.01bn; Darzalex royalty ends late in the decade; $5.2bn debt. About -8%/yr.
+## 2026-12-23 — ASND (Ascendis) — Too hard (Duet gap queue)
+- Only one clean profitable quarter (Q3 2026) after years of losses; 2026 net income inflated by a tax credit and one-off income.
