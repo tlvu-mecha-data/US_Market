@@ -21,6 +21,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ✅ | [MOMO](../industries/software/MOMO/research.md) | software | headwind | $4.11 | 2026-12-22 | $8.39 | **$5.04** | 18.4% below | — | — | -15.2% | EV/OE -1.7x | 2026-12-23 |
+| ✅ | [CUVL](../industries/pharma_biotech/CUVL/research.md) | pharma_biotech | neutral | $5.80 | 2026-12-23 | $11.31 | **$6.79** | 14.5% below | 56.7% | — | 6.7% | EV/OE 1.9x | 2026-12-23 |
 | ✅ | [TAL](../industries/business_services/TAL/research.md) | business_services | neutral | $10.12 | 2026-12-22 | $18.44 | **$11.06** | 8.5% below | 27.0% | — | — | EV/OE 10.3x | 2026-12-23 |
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $88.56 | 2026-12-22 | $162.41 | **$95.33** | 7.1% below | 22.0% | 98.4% | 25.9% | P/B 2.74x | 2026-12-22 |
 |  | [DECK](../industries/apparel_luxury/DECK/research.md) | apparel_luxury | neutral | $75.24 | 2026-12-22 | $112.84 | **$73.35** | 2.6% above | 19.8% | 38.9% | 47.4% | EV/OE 11.3x | 2026-12-21 |

@@ -1,0 +1,56 @@
+# Input for tools/valuation.py. Units: AUD millions unless noted (company reports in AUD). Price: AUD per share. Shares: millions.
+ticker: "CUVL"
+name: "Clinuvel Pharmaceuticals Ltd"
+industry: "pharma_biotech"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # one drug (SCENESSE for EPP); vitiligo Phase III missed Dec 2026; small foreign filer, SEC filings not read; MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2021-FY2026 (years end 30 June, AUD) and FY2026 balance sheet; vitiligo trial coverage (Kalkine, Dec 16 2026); Webull US price 2026-12-23 converted at AUD/USD 0.66 [Inference]."
+notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-0939). Australian; listed on ASX (CUV) and Nasdaq (CUVL, one share each). FY2026 revenue A$94.0M, operating income A$40.5M, net income A$33.9M; cash and term deposits A$252M, almost no debt. Dec 16 2026: Phase III vitiligo study showed no significant benefit; shares fell 33%."
+
+market:
+  price: 5.80              # AUD: US$3.83 (Webull, Dec 23) / 0.66 [Inference]; ASX traded A$5.59 on Dec 16
+  price_date: "2026-12-23"
+  price_source: "Webull US price converted to AUD"
+  diluted_shares_m: 50.8
+
+balance_sheet:
+  period: "FY2026 year end (30 Jun 2026)"
+  short_term_debt: 0.39
+  long_term_debt: 1.55
+  lease_liabilities: 0
+  cash: 19.3
+  short_term_investments: 232.8
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 48.0, net_income: 24.7, dividends: 1.2, buybacks_net: , equity_end: , d_and_a: 0.9, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 65.7, net_income: 20.9, dividends: 1.2, buybacks_net: , equity_end: , d_and_a: 0.8, capex: 0.4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 78.3, net_income: 30.6, dividends: 2.0, buybacks_net: , equity_end: , d_and_a: 0.8, capex: 1.0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 88.2, net_income: 35.6, dividends: 2.5, buybacks_net: 0.8, equity_end: , d_and_a: 1.1, capex: 5.6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 95.0, net_income: 36.2, dividends: 2.5, buybacks_net: 0.1, equity_end: , d_and_a: 1.2, capex: 0.3, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 94.0, net_income: 33.9, dividends: 2.5, buybacks_net: -0.6, equity_end: 272.9, d_and_a: , capex: 1.6, sbc: , interest_expense: 0, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 28     # UNLEVERED [Inference]. FY2026 operating income A$40.5M x (1 - 30% tax) = A$28.4M;
+                                    # interest on the A$252M of cash left out (cash is taken off EV). R&D (A$18M) may fall after the vitiligo miss.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.30
+  growth_1_5: 0.03                  # [Inference] EPP sales flat in FY2026 after years of growth
+  growth_6_10: 0.02
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.5                 # pays a small dividend; cash keeps piling up
+  holding_years: 5
+  exit_ev_oe: 9                     # [Inference] one-drug company
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

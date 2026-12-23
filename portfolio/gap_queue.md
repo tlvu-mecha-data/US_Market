@@ -948,7 +948,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0936 | ANIK | Anika Therapeutics, Inc. | medical_devices | 194 | 123 | no | 1,494K |  |  | losing money | Duet | open |
 | G-0937 | ANNA | AleAnna, Inc. | energy | 193 | 81 | yes | 295K |  | pass | buybacks -15%/yr; insiders 16% | Duet | open |
 | G-0938 | AGXI | ACE GREEN HOLDINGS, INC. | business_services | 193 |  | no | 1,665K | yes |  |  | Duet | open |
-| G-0939 | CUVL | Clinuvel Pharmaceuticals Ltd | pharma_biotech | 193 | 65 | yes | 81K |  | pass | data gaps: no insider holdings data | Duet | claimed (HC large lane) |
+| G-0939 | CUVL | Clinuvel Pharmaceuticals Ltd | pharma_biotech | 193 | 65 | yes | 81K |  | pass | data gaps: no insider holdings data | Duet | done: Watch, buy A$6.79, price below (Duet HC large lane) |
 | G-0940 | LIEN | Chicago Atlantic BDC, Inc. | asset_managers_brokers | 193 | 60 | yes | 376K |  | fail | dilution 54%/yr; insiders 1% | Duet | open |
 | G-0941 | CZWI | Citizens Community Bancorp Inc. | banks | 192 | 65 | yes | 888K |  | pass | insiders 18% | Duet | open |
 | G-0942 | GBFH | GBank Financial Holdings Inc. | banks | 190 | 83 | yes | 1,918K |  | pass | insiders 64% | Duet | open |
