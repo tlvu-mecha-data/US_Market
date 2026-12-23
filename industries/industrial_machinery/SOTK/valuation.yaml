@@ -1,0 +1,17 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. 
+ticker: SOTK
+name: Sono-Tek Corporation
+industry: industrial_machinery
+type: operating
+status: rejected
+too_hard_reason: 'Rejected: ultrasonic coating systems; ROE 4-10% in FY2023-FY2026 (21% only in FY2022); ~32x earnings.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2022-FY2026 and Dec 23 snapshot.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Revisit if ROE holds above 15%.
+market:
+  price: 4.12
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 15.75
