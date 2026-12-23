@@ -1528,7 +1528,7 @@ G-1526,EMPD,Empery Digital Inc.,banks,Specialty and consumer finance,Nasdaq,42,u
 G-1527,AIRG,AIRGAIN INC,tech_hardware,Communications equipment,Nasdaq,42,under $300M,53,no,144503,,,losing money,False,Duet,open
 G-1528,NPT,Texxon Holding Ltd,business_services,Industrial and other distribution,Nasdaq,42,under $300M,484,no,5464,,,losing money; thin trading ~$5K/day,True,Duet,open
 G-1529,YDDL,One & one Green Technologies. INC,business_services,Industrial and other distribution,Nasdaq,42,under $300M,33,yes,19791,,pass,data gaps: no balance sheet and no insider holdings (empty/null after r; thin trading ~$20K/day,True,Duet,open
-G-1530,WIMI,WiMi Hologram Cloud Inc.,software,Software,Nasdaq,42,under $300M,109,yes,31311985,,pass,buybacks -52%/yr; insiders 0%; data gaps: no balance sheet; CNY,True,Duet,claimed (mid/small tech lane)
+G-1530,WIMI,WiMi Hologram Cloud Inc.,software,Software,Nasdaq,42,under $300M,109,yes,31311985,,pass,buybacks -52%/yr; insiders 0%; data gaps: no balance sheet; CNY,True,Duet,done: Too hard (loss-making operations; profit from investment gains)
 G-1531,GRCE,"Grace Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,42,under $300M,0,no,248640,yes,,,False,Duet,open
 G-1532,ESYN,EnerSyn Global Inc.,healthcare_services,Medical and drug distribution,Nasdaq,42,under $300M,0,no,4980740,yes,,,False,Duet,open
 G-1533,TPCS,TECHPRECISION CORP,industrial_machinery,Fabricated metal products,Nasdaq,42,under $300M,32,no,274560,,,losing money,False,Duet,open
