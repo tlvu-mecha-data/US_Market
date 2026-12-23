@@ -2332,3 +2332,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — VIVK — Too hard (Duet tech large, gap queue micro-cap)
 - VIVK: Too hard (dilution). revenue about $6,510M on the gap list; gap list screen: losing money; losses (EPS TTM -281419); price $0.7688 vs a 52-week high of $84330, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.5M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — KIDZ — Too hard (Duet tech large, gap queue micro-cap)
+- KIDZ: Too hard (dilution). revenue about $2M on the gap list; gap list screen: losing money; losses (EPS TTM -1562.46); price $0.433 vs a 52-week high of $2354.25, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.5M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
