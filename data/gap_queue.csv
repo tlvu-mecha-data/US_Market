@@ -2482,7 +2482,7 @@ G-2480,RIME,"Algorhythm Holdings, Inc.",it_services,IT services and systems,Nasd
 G-2481,SXTP,"60 DEGREES PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,0,under $300M,4,no,1406023,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2482,SPRC,SciSparc Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,0,under $300M,26,no,1290513,,,losing money,True,Duet,"done (HC small lane, Too hard)"
 G-2483,TRUG,"TruGolf Holdings, Inc.",industrial_machinery,Other manufacturing,Nasdaq,0,under $300M,323,no,6740416,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
-G-2484,GMEX,GMEX Robotics Corp,industrial_machinery,Other manufacturing,Nasdaq,0,under $300M,197,no,1547266,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2484,GMEX,GMEX Robotics Corp,industrial_machinery,Other manufacturing,Nasdaq,0,under $300M,197,no,1547266,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2485,AUUD,AUDDIA INC.,it_services,IT services and systems,Nasdaq,0,under $300M,0,no,3236466,yes,,,False,Duet tech large,done: Too hard
 G-2486,CODX,"Co-Diagnostics, Inc.",medical_devices,Medical devices and supplies,Nasdaq,0,under $300M,2,no,3497009,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-2487,RETO,"ReTo Eco-Solutions, Inc.",materials,"Glass, cement and stone",Nasdaq,0,under $300M,0,no,10233514,yes,,,True,Duet tech large,done: Too hard
