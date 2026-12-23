@@ -1076,7 +1076,7 @@ G-1074,PRE,Prenetics Global Ltd,pharma_biotech,Pharma and biotech,Nasdaq,138,und
 G-1075,SRBK,"SR Bancorp, Inc.",banks,Banks,Nasdaq,138,under $300M,51,yes,515818,,pass,insiders 10%,False,Duet,open
 G-1076,PED,PEDEVCO CORP,energy,Oil and gas producers,NYSE,138,under $300M,145,no,277137,,,losing money,False,Duet,open
 G-1077,USBC,"USBC, Inc.",banks,Specialty and consumer finance,NYSE,138,under $300M,0,no,89747,yes,,,False,Duet,open
-G-1078,MOVE,"Corvex, Inc.",it_services,IT services and systems,Nasdaq,137,under $300M,9,no,1236503,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1078,MOVE,"Corvex, Inc.",it_services,IT services and systems,Nasdaq,137,under $300M,9,no,1236503,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1079,XGN,EXAGEN INC.,healthcare_services,Medical labs,Nasdaq,137,under $300M,73,no,2190739,,,losing money,False,Duet,open
 G-1080,LOT,Lotus Technology Inc.,autos,Auto makers,Nasdaq,136,under $300M,569,no,1379838,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-1081,GSIW,Garden Stage Ltd,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,136,under $300M,7,no,266615,,,losing money,True,Duet,open
