@@ -2010,7 +2010,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1998 | VEEA | VEEA INC. | it_services | 9 | 0 | no | 4,237K | yes |  |  | Duet tech large | done: Too hard |
 | G-1999 | HTCO | High-Trend International Group | transportation | 9 | 339 | no | 43K |  |  | losing money; thin trading ~$43K/day | Duet tech large | done: Too hard |
 | G-2000 | EVRL | Everli Global Holdings Inc. | business_services | 9 |  | yes | 16,109K | yes | fail (dilution not checked) | data gaps: no insider holdings (null after retry); only 3 annual years | Duet tech large | done: Too hard |
-| G-2001 | BIOX | Bioceres Crop Solutions Corp. | materials | 9 | 223 | no | 15K |  |  | losing money; thin trading ~$15K/day | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2001 | BIOX | Bioceres Crop Solutions Corp. | materials | 9 | 223 | no | 15K |  |  | losing money; thin trading ~$15K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-2002 | HPAI | Helport AI Ltd | software | 9 | 23 | no | 218K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
 | G-2003 | FLL | FULL HOUSE RESORTS INC | restaurants_leisure | 9 | 310 | no | 153K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2004 | GYRO | Gyrodyne, LLC | real_estate | 9 |  | no | 16K | yes |  | thin trading ~$16K/day | Duet tech large | done: Too hard |
