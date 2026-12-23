@@ -11944,3 +11944,5 @@ Meritage Homes. Interest earned on $677M cash was in the net-margin owner earnin
 ## 2026-12-23 — EXLS — Watch at $23.62 vs $44.92 (~5%/yr)
 - Biggest risk: AI cutting operations work; price assumes growth
 - Write-up: see the company folder (Duet tech lane).
+## 2026-12-23 — Overflow screen: companies with no verdict anywhere (Duet)
+Checked every operating company in data/company_industries.csv with profit in SEC data against all write-ups, queue rows, Too hard rows and the decision log. Only two had no verdict: BMNR (ether treasury) and CLSK (bitcoin miner), both Too hard (profit follows crypto prices; both lost money over the last 12 months). The mid/small tech and communication rows (M1 onward) are all done; what is left there is loss-making micro caps, blank-check companies and Iridium (being bought by Rocket Lab).
