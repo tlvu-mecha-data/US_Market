@@ -2076,3 +2076,4 @@ Bitcoin miner losing money; price $0.56. Source: Webull snapshot and statements,
 ## 2026-12-23 — CUVL — Watch, buy cut to A$5.42 (Duet tech large, second look)
 - Vitiligo Phase III miss (Dec 16) does not hit current EPP sales but removes the growth case; second pay strike at the Nov 2026 AGM; plan to move under BVI law and leave the ASX in April 2027 with a conditional A$0.50 special dividend.
 - Now count only half of the A$252M cash as reachable: buy price A$6.79 → A$5.42 vs about A$5.80, so no longer below the buy price.
+## 2026-12-23 — PXED Watch $18.34 (closest, ~16%/yr), ITRN Watch $30.70, SCSC Watch $11.89, CLMB Watch $16.13; PAYS, KPLT, MAX, CYD, ELMT, PHR Too hard (Duet gap queue)

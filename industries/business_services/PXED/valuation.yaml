@@ -1,0 +1,42 @@
+ticker: "PXED"
+name: "Phoenix Education Partners, Inc."
+industry: "business_services"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual FY2023-FY2026 (Aug year end), 31 Aug 2026 balance sheet, cash flow FY2025-FY2026; snapshot. TODO: need 10-K for federal student aid share of revenue, regulatory cases and the sponsors stake. Risk screen of filings not done (SEC site blocked)."
+notes: "University of Phoenix, online degrees for working adults; listed in 2025. Owner earnings about 85m: FY2026 operating income 123m (about 92m after 25% tax) cut about 8% for the FY2027 guide (adjusted EBITDA 225-240m vs 249m) (after about 46m of yearly charges we treat as recurring) after 25% tax; capex about D&A. About 100m of cash held back for student deposits [Inference]."
+market:
+  price: 20.69
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 38.9
+balance_sheet:
+  period: "31 Aug 2026 (Webull)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 296
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 2
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 85
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.0
+  growth_6_10: 0.02
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

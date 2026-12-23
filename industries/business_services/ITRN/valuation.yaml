@@ -1,0 +1,42 @@
+ticker: "ITRN"
+name: "Ituran Location and Control Ltd."
+industry: "business_services"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2021-2025 income, 2024-2025 cash flow, 30 Sep 2026 balance sheet; snapshot. Foreign filer (Israel). TODO: need 20-F for subscriber counts and Brazil exposure. Risk screen of filings not done (SEC site blocked)."
+notes: "Vehicle tracking, stolen-car recovery and fleet telematics subscriptions in Israel, Brazil and other markets. Owner earnings about 57m = 2025 operating income 77m after 20% tax, less capex above D&A (about 3m) and minority share (about 2m) [Inference]."
+market:
+  price: 51.55
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 19.9
+balance_sheet:
+  period: "30 Sep 2026 (Webull)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 108
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 6
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 57
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.2
+  growth_1_5: 0.06
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
