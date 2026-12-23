@@ -2147,3 +2147,6 @@ Losing money (last 12 months about -$0.45 a share); price $1.10. Source: Webull 
 
 ## 2026-12-23 — RMCO (Royalty Management Holding): Too hard (Duet, gap queue financial micro-caps)
 Royalty company with about $7M of revenue, losing money; trading ~$36K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BTCS (BTCS Inc.): Too hard (Duet, gap queue financial micro-caps)
+Crypto staking and treasury company losing money; price $0.54, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
