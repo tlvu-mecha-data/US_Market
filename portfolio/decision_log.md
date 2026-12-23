@@ -12030,3 +12030,5 @@ The last operating companies in data/company_industries.csv with no verdict anyw
 
 ## 2026-12-23 — PATK — second look, Too hard to Watch at $24.52 (Duet)
 Patrick Industries valued as the combined Patrick LCI (approved all-stock merger, 1.244 PATK per LCII). Combined mid-cycle operating profit ~$580M, owner earnings ~$440M, debt $2.23B, ~62.4M shares. Intrinsic $63.42, 20% price $24.52, price $77.82 (~16x). An LCII share is worth 1.244 of these. Details: industries/autos/PATK/.
+## 2026-12-23 — AVAH (Aveanna) — Watch at $2.26 (Duet lane)
+- Price $13.30; about 19x owner earnings of about $228m; debt $1.5bn; first profit after Medicaid rate rises. About 0%/yr.

@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "AVAH"
+name: "Aveanna Healthcare Holdings Inc."
+industry: "healthcare_services"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual FY2021-FY2025 income, quarters Q4 FY2025-Q3 FY2026, Q3 FY2026 balance sheet, cash flow FY2024-25; Webull snapshot (close 2026-12-22). TODO: need 10-K check of Medicaid share of revenue, stock pay, and the private-equity owners' stake."
+notes: "Deep dive 2026-12-23 (Duet lane). Home nursing for medically fragile children and adults, home health and hospice, mostly paid by state Medicaid programs. Owner earnings about $228m = operating income about $304m over the last four quarters (stock pay already a cost in it) after 25% tax; capex is small and close to depreciation [Inference]. FY2025 net income of $225m included a $139m tax credit in Q4 FY2025 [Fact: Webull]. Webull's 86.4m outstanding shares are the free float; we use 229.2m diluted."
+
+market:
+  price: 13.30
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 229.2
+
+balance_sheet:
+  period: "Q3 FY2026 (3 Oct 2026)"
+  short_term_debt: 219
+  long_term_debt: 1282
+  lease_liabilities: 0
+  cash: 198
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 1679, net_income: -117, dividends: 0, buybacks_net: , equity_end: , d_and_a: 21, capex: , sbc: , interest_expense: 65, other_adjustments: 144}
+  - {year: 2022, revenue: 1788, net_income: -662, dividends: 0, buybacks_net: , equity_end: , d_and_a: 21, capex: , sbc: , interest_expense: 22, other_adjustments: 675}
+  - {year: 2023, revenue: 1895, net_income: -135, dividends: 0, buybacks_net: , equity_end: , d_and_a: 14, capex: , sbc: , interest_expense: 147, other_adjustments: 106}
+  - {year: 2024, revenue: 2025, net_income: -11, dividends: 0, buybacks_net: , equity_end: , d_and_a: 11, capex: 6, sbc: , interest_expense: 135, other_adjustments: 0}
+  - {year: 2025, revenue: 2433, net_income: 225, dividends: 0, buybacks_net: , equity_end: , d_and_a: 11, capex: 7, sbc: , interest_expense: 144, other_adjustments: -118}
+
+assumptions:
+  normalized_owner_earnings: 228
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: 0.04
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:

@@ -1504,6 +1504,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DBX](../industries/software/DBX/research.md) | software | headwind | $35.45 | 2026-12-22 | $13.16 | **$6.04** | 486.5% above | -4.5% | — | — | EV/OE 19.0x | 2026-12-22 |
 |  | [ICL](../industries/materials/ICL/research.md) | materials | neutral | $4.52 | 2026-12-21 | $3.92 | **$0.77** | 486.7% above | 1.3% | 18.1% | 12.5% | EV/OE 14.6x | 2026-12-21 |
 |  | [PFGC](../industries/business_services/PFGC/research.md) | business_services | neutral | $111.01 | 2026-12-21 | $69.16 | **$18.88** | 488.1% above | -0.2% | 9.1% | 23.9% | EV/OE 28.6x | 2026-12-22 |
+|  | [AVAH](../industries/healthcare_services/AVAH/research.md) | healthcare_services | neutral | $13.30 | 2026-12-22 | $10.02 | **$2.26** | 489.2% above | -0.3% | — | — | EV/OE 19.3x | 2026-12-23 |
 |  | [FNKO](../industries/restaurants_leisure/FNKO/research.md) | restaurants_leisure | neutral | $6.89 | 2026-12-21 | $5.24 | **$1.16** | 491.8% above | -1.4% | — | — | EV/OE 16.4x | 2026-12-22 |
 |  | [OKTA](../industries/software/OKTA/research.md) | software | neutral | $224.23 | 2026-12-21 | $54.09 | **$37.86** | 492.2% above | -20.6% | -0.8% | — | EV/OE 96.3x | 2026-12-22 |
 |  | [AVT](../industries/business_services/AVT/research.md) | business_services | neutral | $76.01 | 2026-12-21 | $70.03 | **$12.72** | 497.4% above | 1.5% | 11.5% | 14.0% | EV/OE 15.5x | 2026-12-22 |
