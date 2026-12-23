@@ -2802,3 +2802,6 @@ Mortgage REIT (former Great Ajax) rebuilding under Rithm; losses in 2024-25, sha
 
 ## 2026-12-23 — EXOD (Exodus Movement): Too hard (Duet, gap queue financial micro-caps)
 Crypto wallet company losing money (last 12 months about -$3.78 a share); results tied to crypto prices. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — JYNT (The Joint Corp): Too hard (Duet, gap queue financial micro-caps)
+Chiropractic clinic franchisor selling its company-owned clinics; losses in 2023-24 and small profit since (EPS about $0.20); P/E about 31. Source: Webull snapshot and statements, Dec 23.
