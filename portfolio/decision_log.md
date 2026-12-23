@@ -3401,3 +3401,6 @@ Crypto-mining and power company losing money. Source: Webull snapshot and statem
 
 ## 2026-12-23 — OPHC (OptimumBank Holdings): Too hard (Duet, gap queue financial micro-caps)
 Fast-growing Florida bank funded by repeated share sales (share count up about 58% a year); loss in 2020, strong profits only since 2024; only ~13M of 27M shares trade. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BETR (Better Home & Finance): Too hard (Duet, gap queue financial micro-caps)
+Online mortgage lender losing money (last 12 months about -$10 a share). Source: Webull snapshot and statements, Dec 23.

@@ -913,7 +913,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0901 | BTQ | BTQ Technologies Corp. | internet_platforms | 207 | 0 | no | 17,226K | yes |  |  | Duet | done: Too hard (loss-making with no revenue) |
 | G-0902 | OPHC | OptimumBank Holdings, Inc. | banks | 207 | 71 | yes | 1,291K |  | fail | dilution 58%/yr; insiders 19% | Duet | done: Too hard, dilution, short record (Duet HC large lane) |
 | G-0903 | ADCT | ADC Therapeutics SA | pharma_biotech | 206 | 93 | no | 1,190K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-0904 | BETR | Better Home & Finance Holding Co | banks | 206 | 224 | no | 4,910K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-0904 | BETR | Better Home & Finance Holding Co | banks | 206 | 224 | no | 4,910K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0905 | HRZN | Horizon Technology Finance Corp | asset_managers_brokers | 205 | 5 | no | 1,715K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-0906 | ORBS | Eightco Holdings Inc. | banks | 205 | 19 | no | 3,773K |  |  | losing money | Duet | claimed (HC large lane) |
 | G-0907 | PEBK | PEOPLES BANCORP OF NORTH CAROLINA INC | banks | 205 | 93 | yes | 1,580K |  | pass | insiders 29% | Duet | done |
