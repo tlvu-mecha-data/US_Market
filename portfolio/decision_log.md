@@ -3248,3 +3248,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — CGTL — Too hard (Duet tech large, gap queue micro-cap)
 - CGTL: Too hard (dilution). revenue about $18M on the gap list; gap list screen: losing money; losses (EPS TTM -2.1854); price $1.93 vs a 52-week high of $96, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $3.1M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — WXM — Too hard (Duet tech large, gap queue micro-cap)
+- WXM: Too hard (dilution). revenue about $7M on the gap list; gap list screen: losing money; losses (EPS TTM -2.8985); price $0.9484 vs a 52-week high of $12.8, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $2.9M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
