@@ -2712,3 +2712,4 @@ by the screening code; move one here when a person has looked at it.
 | BLNE | banks | 2026-12-23 | unpredictable cash flow | Beeline Holdings: Mortgage startup losing money; price $0.27, below the $1 listing minimum. (Webull, Duet) | n/a |
 | IHT | real_estate | 2026-12-23 | unpredictable cash flow | InnSuites Hospitality Trust: Two-hotel trust losing money; price $0.83, below the $1 listing minimum. (Webull, Duet) | n/a |
 | AIFC | asset_managers_brokers | 2026-12-23 | reverse splits | AI Financial: Losing money; 52-week high $109.60 vs $2.36 now. (Webull, Duet) | n/a |
+| AMTD | banks | 2026-12-23 | hard to verify | AMTD IDEA Group: Hong Kong group; per-share data broken, balance sheet stale (2020); share count up about 22% a year. (Webull, Duet) | n/a |
