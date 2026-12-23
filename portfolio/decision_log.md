@@ -2909,3 +2909,6 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - AOMC: Too hard. Losing money, negative equity, merger just closed.
 - Revisit: after the merged company shows real revenue.
 - 2026-12-23 (Duet, consumer large lane, gap queue) CNEY: Too hard (dilution; micro-cap caution check)
+## 2026-12-23 — HGBL — Too hard (Duet tech large, gap queue micro-cap)
+- HGBL: Too hard (unpredictable cash flow). revenue about $51M on the gap list; gap list screen: losing money; losses (EPS TTM -0.3996); Webull market value about $35M.
+- Revisit: after two years of operating profit with a stable share count.
