@@ -71,3 +71,34 @@ Hospital operator with $12.5B of revenue but $9.6B of debt against a ~$0.2B mark
 - Price $52.56; about 36x owner earnings of about $1.01bn; Darzalex royalty ends late in the decade; $5.2bn debt. About -8%/yr.
 ## 2026-12-23 — ASND (Ascendis) — Too hard (Duet gap queue)
 - Only one clean profitable quarter (Q3 2026) after years of losses; 2026 net income inflated by a tax credit and one-off income.
+
+
+## 2026-12-23 — NSIT — Watch at $50.74 (Duet, gap queue)
+EV / owner earnings. Price $170.32, expected ~-0.2% a year at today's price. Risk screen: Webull news only; 10-K checks TODO. Details: industries/retail/NSIT/.
+
+## 2026-12-23 — DOO — Watch at $17.33 (Duet, gap queue)
+EV / owner earnings. Price $58.94, expected ~1.5% a year at today's price. Risk screen: Webull news only; 10-K checks TODO. Details: industries/autos/DOO/.
+
+## 2026-12-23 — GRDN — Watch at $15.83 (Duet, gap queue)
+EV / owner earnings. Price $53.05, expected ~-8.6% a year at today's price. Risk screen: Webull news only; 10-K checks TODO. Details: industries/retail/GRDN/.
+
+## 2026-12-23 — PTRN — Watch at $8.51 (Duet, gap queue)
+EV / owner earnings. Price $21.2, expected ~-2.8% a year at today's price. Risk screen: Webull news only; 10-K checks TODO. Details: industries/retail/PTRN/.
+
+## 2026-12-23 — JMKE — Watch at $2.11 (Duet, gap queue)
+EV / owner earnings. Price $17.675, expected ~0.5% a year at today's price. Risk screen: Webull news only; 10-K checks TODO. Details: industries/restaurants_leisure/JMKE/.
+
+## 2026-12-23 — LLYVA — Too hard (Duet, gap queue)
+See industries/restaurants_leisure/LLYVA/research.md.
+
+## 2026-12-23 — MSGK — Too hard (Duet, gap queue)
+See industries/restaurants_leisure/MSGK/research.md.
+
+## 2026-12-23 — MSGR — Too hard (Duet, gap queue)
+See industries/restaurants_leisure/MSGR/research.md.
+
+## 2026-12-23 — BATRA — Too hard (Duet, gap queue)
+See industries/restaurants_leisure/BATRA/research.md.
+
+## 2026-12-23 — MANU — Too hard (Duet, gap queue)
+See industries/restaurants_leisure/MANU/research.md.

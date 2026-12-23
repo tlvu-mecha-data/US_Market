@@ -1,0 +1,51 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "JMKE"
+name: "Jersey Mike's Subs Inc."
+industry: "restaurants_leisure"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual and quarterly statements, latest quarter balance sheet, Webull snapshot 2026-12-23. 10-K not read (lean pass from the gap queue, Duet consumer mid/small lane)"
+notes: "Franchisor of ~3,000+ sub shops; Blackstone bought control in 2025 and listed it in 2026 (Up-C structure: 233M Class A shares plus LLC units, 317.6M in total per Webull). Last four quarters (Q3 2025 to Q3 2026): revenue ~$792M, operating profit $171M after $102M of one-off lines, D&A ~$102M (mostly amortisation of $7.4B of bought intangibles) [Fact, Webull]. Sep 27 2026: debt $1,798M, cash $295M, other long-term liabilities $1,669M (likely tax-receivable and deferred-tax items; counted here as debt-like, a conservative choice) [Inference]. History row is the last four quarters, not a fiscal year."
+
+market:
+  price: 17.675
+  price_date: "2026-12-23"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 317.6
+
+balance_sheet:
+  period: "Q3 2026 (Sep 27 2026); other long-term liabilities counted as debt-like"
+  short_term_debt: 0
+  long_term_debt: 3467
+  lease_liabilities: 0
+  cash: 295
+  short_term_investments: 0
+  operating_cash_needed: 50
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2026, revenue: 800, net_income: 23, dividends: 0, buybacks_net: , equity_end: , d_and_a: 102, capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 275   # UNLEVERED [Inference]. Operating profit before one-offs ~$273M plus ~$95M of amortisation of bought intangibles (non-cash), less small capex = ~$365M before tax; x 0.75 = ~$275M. TODO: need the S-1 and 10-Q for the tax receivable agreement and how much of the one-off lines recur.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.09
+  growth_6_10: 0.07
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 18
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "DOO"
+name: "BRP Inc."
+industry: "autos"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual and quarterly statements, latest quarter balance sheet, Webull snapshot 2026-12-23. 10-K not read (lean pass from the gap queue, Duet consumer mid/small lane)"
+notes: "BRP (Ski-Doo, Sea-Doo, Can-Am) reports in Canadian dollars; converted at the Bank of Canada rate already used in this repo (2026-12-17, 1.4449 CAD per USD). Fiscal years end Jan 31 and are named by the calendar year they end in. Revenue C$5.95B (FY2021), C$7.65B, C$10.03B, C$9.96B (FY2024 peak), C$7.90B, C$8.44B (FY2026). Operating profit before one-off lines C$664M, C$1,179M, C$1,367M, C$1,411M, C$699M, C$681M [Fact, Webull]. FY2025 net loss came from the sold marine business (C$278M discontinued loss). Oct 31 2026: debt C$2,987M incl. C$451M leases, cash and investments C$868M; equity only C$374M after buybacks. History rows in USD millions (converted)."
+
+market:
+  price: 58.94
+  price_date: "2026-12-23"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 73.9
+
+balance_sheet:
+  period: "Q3 FY2027 (Oct 31 2026), CAD converted at 1.4449 CAD per USD"
+  short_term_debt: 73.6
+  long_term_debt: 1993.2
+  lease_liabilities: 0
+  cash: 600.5
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 2.0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 5293, net_income: 549.4, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 6944, net_income: 597.9, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 6895, net_income: 514.5, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 5469, net_income: -147.5, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 5843, net_income: 201.8, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 400   # UNLEVERED [Inference]. Mid-cycle operating profit ~C$900M (between the FY2025-26 trough of ~C$690M and the FY2023-24 peak of ~C$1.4B), x 0.75 after tax = ~C$675M = ~$467M; taken down to $400M because upkeep capex is heavy for a manufacturer and Webull shows no capex split (TODO need the cash flow statement). Valued on the cycle, not the peak.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 10
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

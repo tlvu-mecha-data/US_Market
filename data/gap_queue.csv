@@ -26,7 +26,7 @@ G-0024,JAN,"Janus Living, Inc.",real_estate,REITs and investment vehicles,NYSE,"
 G-0025,INIO,INNIO N.V.,electrical_equipment,Electrical equipment and grid,Nasdaq,"11,471",over $1B,"3,515",yes,,,,,False,Duet (IM large lane),claimed
 G-0026,SOLS,Solstice Advanced Materials Inc.,materials,Chemicals,Nasdaq,"11,077",over $1B,"4,095",yes,,,,,False,Duet (IM large lane),claimed
 G-0027,ORKA,"Oruka Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"10,590",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0028,LLYVA,"Liberty Live Holdings, Inc.",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,"10,378",over $1B,451,no,,,,,False,Duet,claimed (consumer mid/small lane)
+G-0028,LLYVA,"Liberty Live Holdings, Inc.",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,"10,378",over $1B,451,no,,,,,False,Duet,done 2026-12-23: Too hard
 G-0029,PSO,PEARSON PLC,media_entertainment,Publishing and printing,NYSE,"10,161",over $1B,"4,823",yes,,,,,True,Duet tech large,claimed
 G-0030,PAYP,PayPay Corp,business_services,"Business services (payments, security, other)",Nasdaq,"9,896",over $1B,"2,753",yes,,,,,True,Duet (IM large lane),claimed
 G-0031,SYRE,"Spyre Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"9,698",over $1B,177,no,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -41,7 +41,7 @@ G-0039,TWST,Twist Bioscience Corp,pharma_biotech,Pharma and biotech,Nasdaq,"8,23
 G-0040,OSCR,"Oscar Health, Inc.",healthcare_services,Health insurers and managed care,NYSE,"8,159",over $1B,"17,475",yes,,,,,False,Duet,claimed (HC small lane)
 G-0041,PACS,"PACS Group, Inc.",healthcare_services,Hospitals and care facilities,NYSE,"8,120",over $1B,"5,705",yes,,,,,False,Duet,claimed (HC small lane)
 G-0042,CBC,"Central Bancompany, Inc.",banks,Banks,Nasdaq,"8,077",over $1B,"1,118",yes,,,,,False,Duet (mid/small financials lane),claimed
-G-0043,MSGK,MSG Knickerbockers Corp.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"7,972",over $1B,"1,160",no,,,,,False,Duet,claimed (consumer mid/small lane)
+G-0043,MSGK,MSG Knickerbockers Corp.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"7,972",over $1B,"1,160",no,,,,,False,Duet,done 2026-12-23: Too hard
 G-0044,COMP,"Compass, Inc.",real_estate,Real estate services and developers,NYSE,"7,891",over $1B,"12,630",yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0045,PRMB,Primo Brands Corp,beverages,Beverages,NYSE,"7,853",over $1B,"6,795",yes,,,,,False,Duet,claimed (HC small lane)
 G-0046,KOD,Kodiak Sciences Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"7,557",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
@@ -68,7 +68,7 @@ G-0066,LFTO,"Liftoff Mobile, Inc.",it_services,IT services and systems,Nasdaq,"5
 G-0067,MMED,"MiniMed Group, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"5,725",over $1B,"3,293",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0068,RELY,"Remitly Global, Inc.",business_services,"Business services (payments, security, other)",Nasdaq,"5,703",over $1B,"1,900",yes,,,,,False,Duet,open
 G-0069,DNTH,"Dianthus Therapeutics, Inc. /DE/",pharma_biotech,Pharma and biotech,Nasdaq,"5,680",over $1B,3,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0070,JMKE,Jersey Mike's Subs Inc.,restaurants_leisure,Restaurants,NYSE,"5,654",over $1B,821,no,,,,,False,Duet,claimed (consumer mid/small lane)
+G-0070,JMKE,Jersey Mike's Subs Inc.,restaurants_leisure,Restaurants,NYSE,"5,654",over $1B,821,no,,,,,False,Duet,done 2026-12-23: Watch $2.11
 G-0071,RLAY,"Relay Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"5,595",over $1B,10,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0072,TVTX,"Travere Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"5,556",over $1B,653,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0073,ANDG,Andersen Group Inc.,business_services,"Business services (payments, security, other)",NYSE,"5,548",over $1B,975,no,,,,,False,Duet,open
@@ -81,7 +81,7 @@ G-0079,BLTE,"BELITE BIO, INC",pharma_biotech,Pharma and biotech,Nasdaq,"5,184",o
 G-0080,XENE,Xenon Pharmaceuticals Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"5,043",over $1B,8,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0081,PTCT,"PTC THERAPEUTICS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"5,019",over $1B,"1,156",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0082,ADPT,Adaptive Biotechnologies Corp,pharma_biotech,Pharma and biotech,Nasdaq,"5,005",over $1B,299,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0083,NSIT,INSIGHT ENTERPRISES INC,retail,E-commerce,Nasdaq,"4,885",over $1B,"8,958",yes,,,,,False,Duet,claimed (consumer mid/small lane)
+G-0083,NSIT,INSIGHT ENTERPRISES INC,retail,E-commerce,Nasdaq,"4,885",over $1B,"8,958",yes,,,,,False,Duet,done 2026-12-23: Watch $50.74
 G-0084,RDNT,"RadNet, Inc.",healthcare_services,Medical labs,Nasdaq,"4,864",over $1B,"2,385",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0085,SEZL,Sezzle Inc.,business_services,"Business services (payments, security, other)",Nasdaq,"4,831",over $1B,582,yes,,,,,False,Duet,open
 G-0086,NIQ,NIQ Global Intelligence plc,business_services,Research and data,NYSE,"4,818",over $1B,"4,455",no,,,,,False,Duet,open
@@ -98,13 +98,13 @@ G-0096,MRX,Marex Group Ltd,asset_managers_brokers,"Brokers, exchanges and tradin
 G-0097,ARX,Accelerant Holdings,insurance,Insurance brokers,NYSE,"4,357",over $1B,"1,129",yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0098,IONS,IONIS PHARMACEUTICALS INC,pharma_biotech,Pharma and biotech,Nasdaq,"4,324",over $1B,961,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0099,BLLN,"BillionToOne, Inc.",healthcare_services,Medical labs,Nasdaq,"4,283",over $1B,438,yes,,,,,False,Duet,open
-G-0100,DOO,BRP Inc.,autos,Other transport equipment,Nasdaq,"4,189",over $1B,"6,838",yes,,,,,True,Duet,claimed (consumer mid/small lane)
+G-0100,DOO,BRP Inc.,autos,Other transport equipment,Nasdaq,"4,189",over $1B,"6,838",yes,,,,,True,Duet,done 2026-12-23: Watch $17.33
 G-0101,AMLX,"Amylyx Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,140",over $1B,2,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0102,CDNA,"CareDx, Inc.",healthcare_services,Medical labs,Nasdaq,"4,124",over $1B,498,yes,,,,,False,Duet,open
 G-0103,ARQT,"Arcutis Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,105",over $1B,510,yes,,,,,False,Duet,open
 G-0104,NP,Neptune Insurance Holdings Inc.,insurance,Insurance brokers,NYSE,"4,081",over $1B,197,yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0105,STVN,Stevanato Group S.p.A.,medical_devices,Medical devices and supplies,NYSE,"4,070",over $1B,"1,414",yes,,,,,True,Duet,open
-G-0106,BATRA,"Atlanta Braves Holdings, Inc.",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,"4,070",over $1B,763,no,,,,,False,Duet,claimed (consumer mid/small lane)
+G-0106,BATRA,"Atlanta Braves Holdings, Inc.",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,"4,070",over $1B,763,no,,,,,False,Duet,done 2026-12-23: Too hard
 G-0107,IBRX,"ImmunityBio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"4,064",over $1B,183,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0108,IRTC,"iRhythm Holdings, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"4,059",over $1B,865,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0109,AXGN,"Axogen, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"3,942",over $1B,267,no,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -112,7 +112,7 @@ G-0110,TARS,"Tarsus Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nas
 G-0111,OTF,Blue Owl Technology Finance Corp.,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,"3,911",over $1B,"1,326",yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0112,MRP,"Millrose Properties, Inc.",real_estate,Real estate services and developers,NYSE,"3,902",over $1B,792,yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0113,TFSL,TFS Financial CORP,banks,Banks,Nasdaq,"3,890",over $1B,352,yes,,,,,False,Duet (mid/small financials lane),claimed
-G-0114,MANU,Manchester United plc,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"3,890",over $1B,907,no,,,,,True,Duet,claimed (consumer mid/small lane)
+G-0114,MANU,Manchester United plc,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"3,890",over $1B,907,no,,,,,True,Duet,done 2026-12-23: Too hard
 G-0115,BMA,Macro Bank Inc.,banks,Banks,NYSE,"3,858",over $1B,"4,115",yes,,,,,True,Duet (mid/small financials lane),claimed
 G-0116,CVSA,Covista Inc.,business_services,Education,NYSE,"3,841",over $1B,"1,985",yes,,,,,False,Duet,open
 G-0117,XERS,"Xeris Biopharma Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,814",over $1B,369,no,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -120,8 +120,8 @@ G-0118,GRAL,"GRAIL, Inc.",life_science_tools,Diagnostics labs,Nasdaq,"3,813",ove
 G-0119,IRON,"Disc Medicine, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,774",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0120,CRSP,CRISPR Therapeutics AG,pharma_biotech,Pharma and biotech,Nasdaq,"3,760",over $1B,25,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0121,BLSH,Bullish,banks,Specialty and consumer finance,NYSE,"3,749",over $1B,"182,456",no,,,,,True,Duet (mid/small financials lane),claimed
-G-0122,PTRN,Pattern Group Inc.,retail,E-commerce,Nasdaq,"3,744",over $1B,"3,257",yes,,,,,False,Duet,claimed (consumer mid/small lane)
-G-0123,MSGR,MSG Rangers Corp.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"3,737",over $1B,337,no,,,,,False,Duet,claimed (consumer mid/small lane)
+G-0122,PTRN,Pattern Group Inc.,retail,E-commerce,Nasdaq,"3,744",over $1B,"3,257",yes,,,,,False,Duet,done 2026-12-23: Watch $8.51
+G-0123,MSGR,MSG Rangers Corp.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"3,737",over $1B,337,no,,,,,False,Duet,done 2026-12-23: Too hard
 G-0124,HTFL,"Heartflow, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"3,737",over $1B,239,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0125,ELVN,"Enliven Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,671",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0126,AKO-A,ANDINA BOTTLING CO INC,beverages,Beverages,NYSE,"3,643",over $1B,516,yes,,,,,True,Duet,open
@@ -137,7 +137,7 @@ G-0135,SIM,"GRUPO SIMEC, S.A.B. de C.V.",materials,Steel and primary metals,NYSE
 G-0136,BNL,"Broadstone Net Lease, Inc.",real_estate,REITs and investment vehicles,NYSE,"3,506",over $1B,484,yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0137,MBX,"MBX Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,481",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0138,VIA,"Via Transportation, Inc.",software,Software,NYSE,"3,432",over $1B,526,no,,,,,False,Duet tech large,claimed
-G-0139,GRDN,"Guardian Pharmacy Services, Inc.",retail,Drug and specialty stores,NYSE,"3,367",over $1B,"1,457",yes,,,,,False,Duet,claimed (consumer mid/small lane)
+G-0139,GRDN,"Guardian Pharmacy Services, Inc.",retail,Drug and specialty stores,NYSE,"3,367",over $1B,"1,457",yes,,,,,False,Duet,done 2026-12-23: Watch $15.83
 G-0140,DYN,"Dyne Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,362",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0141,ACHC,"Acadia Healthcare Company, Inc.",healthcare_services,Home health and other health services,Nasdaq,"3,353",over $1B,"3,489",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0142,PLSE,"PULSE BIOSCIENCES, INC.",medical_devices,Medical devices and supplies,Nasdaq,"3,338",over $1B,2,no,,,,,False,Duet,"done (HC small lane, Too hard)"

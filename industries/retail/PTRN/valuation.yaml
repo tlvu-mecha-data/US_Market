@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "PTRN"
+name: "Pattern Group Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual and quarterly statements, latest quarter balance sheet, Webull snapshot 2026-12-23. 10-K not read (lean pass from the gap queue, Duet consumer mid/small lane)"
+notes: "Revenue $991M (2022), $1,366M, $1,796M, $2,501M (2025); last four quarters $3.26B. Operating profit $4M, $53M, $87M, -$7M (2025, IPO stock awards) and $139M over the last four quarters [Fact, Webull]. No debt; cash $352M. Diluted shares 176M (2024) to 182M (Q3 2026). Listed Sep 2025."
+
+market:
+  price: 21.2
+  price_date: "2026-12-23"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 182.4
+
+balance_sheet:
+  period: "Q3 2026 (Sep 30 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 351.7
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 990.5, net_income: -3.0, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1366.4, net_income: 41.3, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1796.2, net_income: 67.9, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2501.3, net_income: 16.2, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 104   # UNLEVERED [Inference]. Last four quarters operating profit ~$139M x 0.75 = ~$104M. Growth 12% then 7%.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.12
+  growth_6_10: 0.07
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.20
+  margin_of_safety: 0.4
+  buy_price_override:

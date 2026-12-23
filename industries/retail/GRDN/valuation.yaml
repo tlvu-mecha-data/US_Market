@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "GRDN"
+name: "Guardian Pharmacy Services, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual and quarterly statements, latest quarter balance sheet, Webull snapshot 2026-12-23. 10-K not read (lean pass from the gap queue, Duet consumer mid/small lane)"
+notes: "Revenue $909M (2022), $1,046M, $1,228M, $1,449M (2025); nine months 2026 $1,059M (+~19%). Operating profit $52M, $41M, -$63M (2024, IPO stock awards), $73M (2025); nine months 2026 $63M [Fact, Webull]. No debt; cash $120M (Sep 30 2026). Listed Sep 2024."
+
+market:
+  price: 53.05
+  price_date: "2026-12-23"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 63.9
+
+balance_sheet:
+  period: "Q3 2026 (Sep 30 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 119.7
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 12.5
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 908.9, net_income: 35.4, dividends: 0, buybacks_net: , equity_end: , d_and_a: 7.5, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1046.2, net_income: 23.9, dividends: 0, buybacks_net: , equity_end: , d_and_a: 8.7, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1228.4, net_income: -87.3, dividends: 0, buybacks_net: , equity_end: , d_and_a: 9.4, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 1448.7, net_income: 49.2, dividends: 0, buybacks_net: , equity_end: , d_and_a: 10.7, capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 64   # UNLEVERED [Inference]. Run-rate operating profit ~$85M (nine months 2026 $63M) x 0.75 = ~$64M. Stock pay is inside operating profit. Growth 12% then 7%; at 51x owner earnings the price assumes many years of fast growth.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.12
+  growth_6_10: 0.07
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

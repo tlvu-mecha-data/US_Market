@@ -1,0 +1,55 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "NSIT"
+name: "Insight Enterprises, Inc."
+industry: "retail"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual and quarterly statements, latest quarter balance sheet, Webull snapshot 2026-12-23. 10-K not read (lean pass from the gap queue, Duet consumer mid/small lane)"
+notes: "Operating profit plus one-off lines: $286M (2020), $330M, $420M, $433M, $423M, $401M (2025); nine months 2026 $329M. D&A rose to $106M after buying SADA and others (mostly amortisation of bought intangibles); capex only $25-47M a year [Fact, Webull]. Sep 30 2026: debt $1,499M, cash $398M, receivables $7.45B against payables $6.13B. Diluted shares 38.1M (2024) to 29.8M (Q3 2026) after a convertible note was settled and buybacks ($373M in 2025)."
+
+market:
+  price: 170.32
+  price_date: "2026-12-23"
+  price_source: "Webull snapshot"
+  diluted_shares_m: 29.8
+
+balance_sheet:
+  period: "Q3 2026 (Sep 30 2026)"
+  short_term_debt: 0
+  long_term_debt: 1498.9
+  lease_liabilities: 0
+  cash: 397.7
+  short_term_investments: 0
+  operating_cash_needed: 200
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 9436.1, net_income: 219.3, dividends: 0, buybacks_net: , equity_end: , d_and_a: 56.1, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 10431.2, net_income: 280.6, dividends: 0, buybacks_net: , equity_end: , d_and_a: 56.6, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 9175.8, net_income: 281.3, dividends: 0, buybacks_net: , equity_end: , d_and_a: 62.5, capex: 39.3, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 8701.7, net_income: 249.7, dividends: 0, buybacks_net: , equity_end: , d_and_a: 98.1, capex: 46.8, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 8247.2, net_income: 157.3, dividends: 0, buybacks_net: , equity_end: , d_and_a: 106.3, capex: 24.5, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 330   # UNLEVERED [Inference]. Operating profit before one-offs ~$400M plus ~$60M of amortisation of bought intangibles (not a cash cost), less capex ~$30M = ~$430M before tax; x 0.76 = ~$330M. Stock pay is inside operating profit. $200M kept back as working cash because receivables and payables are both huge.
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:
