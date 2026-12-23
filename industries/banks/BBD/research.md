@@ -44,3 +44,14 @@ Watch, and the price ($2.44) is now about 6% below the buy price of $2.59. Cheap
   conservative against the full-cycle average of ~12.7% (2020-25). **Buy price held at $2.59.** 20-F not read (SEC site blocked).
 - What could go wrong: bad loans keep rising (NPL 4.6% and climbing), Brazil's high Selic rate slows the economy, higher
   taxes on banks or on interest-on-capital payments, the real falls, and the turnaround stalls.
+
+## Second look (2026-12-23, Duet)
+
+- **Latest report** (Q3 2026, see the filing check above) [Reference: Benzinga call summary, Oct 23, 2026]: the capital increase was completed at about R$10B; loans +11.1% y/y (large companies +14.8%, small businesses +24.8%); 90-day NPL 4.6% vs 4.1%, about half of the rise in government-guaranteed loans (FGI, FGO), which management says carry low expected loss; management expects the interest margin to rise in Q4. 20-F/6-K not read (SEC site blocked).
+- **News, last 90 days**:
+  - [Reference: Benzinga, Oct 26, 2026] After President Lula's re-election, Brazilian stocks sold off hard; the ADR fell about 28% before the open, to $2.92. It is now $2.47.
+  - [Reference: Benzinga headlines] JP Morgan cut to Neutral (Oct 29), Itaú BBA cut to Market Perform (Nov 16), HSBC raised to Buy (Dec 18).
+  - [Reference: Infobae/Dow Jones, Dec 21, 2026] The dollar closed at R$5.67. The model's book of $3.38 used about R$5.08, so the weaker real cuts the dollar value of book and earnings by about 10%.
+- **Insiders and buybacks**: Bradesco is a foreign issuer, so no US insider trade reports exist; TODO: need the CVM insider-holding filings for directors. Shares are rising, not falling: the capital increase adds about 4-6% more shares at about book value, which offsets the small buyback approved with Q3.
+- **Biggest risk** [Inference]: Brazil itself. Bad loans are still rising, the Selic rate is high, and after the election markets fear looser spending and a weaker real, which also lowers what each ADR is worth in dollars.
+- **Change**: book $3.38 → $3.09 (about R$17.5 a share at R$5.67) and normal EPS $0.43 → $0.40 (13% ROE on that book). **Buy price $2.59 → $2.37**; intrinsic $4.71; price $2.47 on Dec 23, about 4% above the buy price (~18.9% a year). Still Watch.

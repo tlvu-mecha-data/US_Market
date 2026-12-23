@@ -17,3 +17,8 @@ Murphy asked to continue studying; these four had been left out because Webull r
 
 - Buy $60.18 held vs $62.25. New $400M buyback (Dec 10), insider open-market buy (Gibbons, 4,000 at $61.78, Dec 14). December fall is sector-wide. Biggest risk: two fraud-linked loan losses (Oct 2025, Mar 2026 $126.4M).
 
+
+## 2026-12-23 — BBD — second look (Duet)
+
+- Buy $2.59 → $2.37 (real weaker at R$5.67 vs ~R$5.08 in the model; book $3.09, EPS $0.40). Price $2.47, ~4% above. Still Watch. Post-election Brazil sell-off; NPL rising.
+
