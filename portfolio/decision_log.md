@@ -2024,3 +2024,6 @@ Losing money; only ~0.7M of 7.8M shares trade; controlled by its chairman, with 
 
 ## 2026-12-23 — PLUT (Plutus Financial Group): Too hard (Duet, gap queue financial micro-caps)
 Recent listing with about $1M of revenue, losing money; trading ~$10K a day. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — BLNE (Beeline Holdings): Too hard (Duet, gap queue financial micro-caps)
+Mortgage startup losing money; price $0.27, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
