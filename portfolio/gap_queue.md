@@ -1739,7 +1739,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1727 | ACCL | Acco Group Holdings Ltd | business_services | 24 | 5 | yes | 7K |  | pass | insiders 5%; data gaps: no balance sheet (empty twice); thin trading ~$7K/day | Duet | open |
 | G-1728 | MNDO | MIND CTI LTD | it_services | 24 | 18 | no | 87K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1729 | YQ | 17 Education & Technology Group Inc. | business_services | 24 | 51 | no | 20K |  |  | losing money; thin trading ~$20K/day | Duet | open |
-| G-1730 | RAND | RAND CAPITAL CORP | asset_managers_brokers | 24 | 5 | yes | 28K |  | fail | cash ~0 months of losses; insiders 5%; thin trading ~$28K/day | Duet | claimed (HC large lane) |
+| G-1730 | RAND | RAND CAPITAL CORP | asset_managers_brokers | 24 | 5 | yes | 28K |  | fail | cash ~0 months of losses; insiders 5%; thin trading ~$28K/day | Duet | done: Too hard, results swing with loan values (Duet HC large lane) |
 | G-1731 | STKE | SOL Strategies Inc. | banks | 24 |  | no | 164K | yes |  |  | Duet tech large | done: Too hard |
 | G-1732 | RYOJ | rYojbaba Co., Ltd. | business_services | 24 | 9 | yes | 22K |  | pass | buybacks -2%/yr; insiders 50%; data gaps: no balance sheet (empty twice); thin trading ~$22K/day | Duet | open |
 | G-1733 | LASE | LASE Corp. | tech_hardware | 24 | 6 | no | 396K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |
