@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit ~$25M (2023-24: $29-35M) x (1-0.25) = ~$19-21M; capex below depreciation. Taken as ~$20M.
+ticker: RNGR
+name: Ranger Energy Services
+industry: energy
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0791). Onshore oilfield services: well-service rigs, wireline and fluids, mostly in US shale basins [Reference]. Caution checks: Grant Thornton is the auditor; insiders ~3%; net buybacks except ~2M shares for the American Well Services purchase (~$90M, $60M cash); no going-concern, delisting or reverse-split items found [Reference: Yahoo Finance, Simply Wall St]. Only debt is $24M of leases."
+market:
+  price: 11.11
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 23.7
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 24
+  lease_liabilities: 0
+  cash: 6
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 293, net_income: 9, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 40, capex: 10, sbc: 0}
+- {year: 2022, revenue: 609, net_income: 15, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 45, capex: 20, sbc: 0}
+- {year: 2023, revenue: 637, net_income: 24, dividends: 2, buybacks_net: 10, equity_end: , d_and_a: 45, capex: 25, sbc: 0}
+- {year: 2024, revenue: 571, net_income: 18, dividends: 5, buybacks_net: 15, equity_end: , d_and_a: 46, capex: 25, sbc: 0}
+- {year: 2025, revenue: 547, net_income: 12, dividends: 6, buybacks_net: 14, equity_end: 303, d_and_a: 46, capex: 26, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 20
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

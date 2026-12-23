@@ -274,3 +274,6 @@ Almost no operating business (revenue $2M in 2025; operating loss $15M). 2025's 
 - Price $18.40; about 13x mid-cycle owner earnings of about $680m; pork cycle; controlled by WH Group. About 2.5%/yr.
 ## 2026-12-23 — CAI (Caris) — Too hard (Duet gap queue)
 - Large losses until 2025, profit thin and uneven since.
+## 2026-12-23 — Micro-caps batch 1 (gap queue, Duet)
+- Watch: III $2.07 ($6.33), RNGR $4.11 ($11.11), ACU $15.91 ($63.68), EVI $4.00 ($17.44). None near a buy price.
+- Too hard: ORN (losses, cash burn), CDNL (short record, write-downs, investigations, auditor change), GASS (shipping, related-party ship purchase), ELLO (losses, debt), FVRR (no operating profit), PPIH (material weaknesses in internal controls).

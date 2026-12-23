@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit ~$18M x (1-0.25) = ~$14M plus ~$1M of amortisation above capex.
+ticker: EVI
+name: EVI Industries
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0813). Distributes and installs commercial laundry equipment in the US, growing by buying local distributors [Reference]. Caution checks: a controlled company (CEO Henry Nahmad ~38-41%; directors and officers ~56% of the vote); leases from insiders and former owners ~$0.9M a year; stock-heavy pay and a 2025 plan adding 3M shares; no going-concern, delisting or reverse-split items found; auditor not found [Reference: 2025 proxy via search, Simply Wall St]."
+market:
+  price: 17.44
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 14.68
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 85
+  lease_liabilities: 0
+  cash: 8
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2022, revenue: 267, net_income: 4, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 6, capex: 3, sbc: 0}
+- {year: 2023, revenue: 354, net_income: 9, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 7, capex: 5, sbc: 0}
+- {year: 2024, revenue: 354, net_income: 5, dividends: 4, buybacks_net: 0, equity_end: , d_and_a: 8, capex: 6, sbc: 0}
+- {year: 2025, revenue: 390, net_income: 6, dividends: 5, buybacks_net: 0, equity_end: , d_and_a: 8, capex: 7, sbc: 0}
+- {year: 2026, revenue: 447, net_income: 7, dividends: 5, buybacks_net: 1, equity_end: 155, d_and_a: 8, capex: 7, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 14.5
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

@@ -1,0 +1,50 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit ~$22M x (1-0.25) = ~$17M; capex about equals depreciation.
+ticker: III
+name: Information Services Group
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements, latest quarterly balance sheet, Webull price
+notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0741). Technology sourcing advice and research for large companies (ISG) [Reference]. Caution checks: PwC is the auditor; the 2026 proxy reports no related-party deals; insiders ~16% (CEO ~10%, Groupe Chevrillon 11%); net buybacks every year; no going-concern, delisting or reverse-split items found [Reference: StockTitan, Simply Wall St]. Average trading ~$2M a day."
+market:
+  price: 6.33
+  price_date: '2026-12-19'
+  price_source: Webull close
+  diluted_shares_m: 47.6
+balance_sheet:
+  short_term_debt: 0
+  long_term_debt: 59
+  lease_liabilities: 0
+  cash: 28.5
+  short_term_investments: 0
+  operating_cash_needed: 10
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- {year: 2021, revenue: 278, net_income: 16, dividends: 6, buybacks_net: 5, equity_end: , d_and_a: 5, capex: 4, sbc: 0}
+- {year: 2022, revenue: 286, net_income: 20, dividends: 8, buybacks_net: 10, equity_end: , d_and_a: 5, capex: 4, sbc: 0}
+- {year: 2023, revenue: 291, net_income: 6, dividends: 9, buybacks_net: 8, equity_end: , d_and_a: 5, capex: 4, sbc: 0}
+- {year: 2024, revenue: 248, net_income: 3, dividends: 9, buybacks_net: 6, equity_end: , d_and_a: 5, capex: 4, sbc: 0}
+- {year: 2025, revenue: 245, net_income: 9, dividends: 9, buybacks_net: 9, equity_end: 94, d_and_a: 4.5, capex: 4, sbc: 0}
+assumptions:
+  normalized_owner_earnings: 17
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: null
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.8
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null
