@@ -5,11 +5,11 @@ industry: "restaurants_leisure"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium
+risk: high
 tailwind: neutral
 updated: "2026-12-23"
 source: "Webull annual statements, latest quarters and balance sheet (company filings via Webull; SEC site blocked from this workspace); Webull previous close 2026-12-22"
-notes: "Fiscal years end late June. Revenue FY2021-26: 8.6, 10.7, 11.9, 12.2, 12.0, 12.9; operating income 1.5, 1.7, 2.2, 3.1, 3.6, 3.9 (includes ~0.4 of interest on cash in FY2025-26). Net income 1.5, 8.0 (FY2022 includes a 5.7 tax asset release), 1.6, 2.5, 2.7, 2.9. Capex under 0.3 a year. Sep 2026: cash and investments 14.8, no debt, equity 18.0; 14.4M diluted shares, down from 18.1M in FY2021 (buybacks). Normalized OE [Inference]: operating income ~3.5 without interest x 0.79 = 2.8 + D&A 0.2 - capex 0.1 = ~2.8."
+notes: "Fiscal years end late June. Revenue FY2021-26: 8.6, 10.7, 11.9, 12.2, 12.0, 12.9; operating income 1.5, 1.7, 2.2, 3.1, 3.6, 3.9 (includes ~0.4 of interest on cash in FY2025-26). Net income 1.5, 8.0 (FY2022 includes a 5.7 tax asset release), 1.6, 2.5, 2.7, 2.9. Capex under 0.3 a year. Sep 2026: cash and investments 14.8, no debt, equity 18.0; 14.4M diluted shares, down from 18.1M in FY2021 (buybacks). Normalized OE [Inference]: operating income ~3.5 without interest x 0.79 = 2.8 + D&A 0.2 - capex 0.1 = ~2.8. Second look 2026-12-23: owner earnings cut to 2.6 and growth to 0-2% because Pizza Inn domestic same-store sales fell 4.2% and Pie Five 18.2% in Q1 FY2027, and units fell; risk raised to high after the CEO was fired in December 2026 following his discrimination complaint [Reference: FSR Magazine]."
 
 market:
   price: 2.29
@@ -37,13 +37,13 @@ history:
   - {year: 2026, revenue: 12.91, net_income: 2.88, dividends: 0.0, buybacks_net: 0.0, equity_end: 17.33, d_and_a: 0.17, capex: 0.05, sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 2.8
+  normalized_owner_earnings: 2.6
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.21
-  growth_1_5: 0.04
-  growth_6_10: 0.03
+  growth_1_5: 0.0
+  growth_6_10: 0.02
   terminal_growth: 0.03
   discount_rate: 0.10
   reinvestment_roic:
@@ -51,5 +51,5 @@ assumptions:
   holding_years: 5
   exit_ev_oe: 10
   target_return: 0.20
-  margin_of_safety: 0.3
+  margin_of_safety: 0.4
   buy_price_override:

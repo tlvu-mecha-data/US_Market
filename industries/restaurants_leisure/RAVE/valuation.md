@@ -32,7 +32,7 @@ Retained earnings test 2021–2026: retained 13, net income grew 1 → **10.2% p
 | 2025 | 12 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | **3** | 3 |
 | 2026 | 13 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | **3** | 3 |
 
-Normalized owner earnings: **2.8** (manual override).
+Normalized owner earnings: **2.6** (manual override).
 
 ## Enterprise value now
 
@@ -46,32 +46,32 @@ Normalized owner earnings: **2.8** (manual override).
 | + Minority interest | 0 |
 | − Non-operating assets | 0 |
 | **EV** | **20** |
-| **EV/OE** | **7.2x** (OE yield 13.9%) |
+| **EV/OE** | **7.8x** (OE yield 12.9%) |
 
 ## Assumptions
 
-- Owner earnings growth: years 1–5 4.0%, years 6–10 3.0%, terminal 3.0%
+- Owner earnings growth: years 1–5 0.0%, years 6–10 2.0%, terminal 3.0%
 - Discount rate for intrinsic value: 10.0%
 - Hold 5 years, exit EV/OE 10.0x, share of OE paid out or kept as cash 90%
-- Target return 20% a year, margin of safety 30% (risk: medium)
+- Target return 20% a year, margin of safety 40% (risk: high)
 
 ## Result
 
 | Item | Value |
 |---|---|
-| Intrinsic value per share | $3.87 |
-| After 30% margin of safety | $2.71 |
-| Highest price for 20% a year | $2.42 |
-| **Buy price** | **$2.42** |
-| Price now | $2.29: price is 5.4% below the buy price |
-| Expected return at today's price | 22.6% |
+| Intrinsic value per share | $3.15 |
+| After 40% margin of safety | $1.89 |
+| Highest price for 20% a year | $2.10 |
+| **Buy price** | **$1.89** |
+| Price now | $2.29: price is 21.1% above the buy price |
+| Expected return at today's price | 15.8% |
 
 ## Sensitivity: highest price for 20% a year
 
 | g1 \ exit EV/OE | 4x | 7x | 10x | 13x | 16x |
 |---|---|---|---|---|---|
-| 0% | $1.72 | $1.96 | $2.19 | $2.43 | $2.66 |
-| 2% | $1.79 | $2.04 | $2.30 | $2.56 | $2.82 |
-| 4% | $1.85 | $2.13 | $2.42 | $2.70 | $2.99 |
-| 6% | $1.92 | $2.23 | $2.55 | $2.86 | $3.17 |
-| 8% | $1.99 | $2.34 | $2.68 | $3.02 | $3.37 |
+| -4% | $1.56 | $1.74 | $1.92 | $2.09 | $2.27 |
+| -2% | $1.61 | $1.81 | $2.00 | $2.20 | $2.40 |
+| 0% | $1.66 | $1.88 | $2.10 | $2.32 | $2.53 |
+| 2% | $1.72 | $1.96 | $2.20 | $2.44 | $2.68 |
+| 4% | $1.78 | $2.05 | $2.31 | $2.57 | $2.84 |

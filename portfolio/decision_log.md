@@ -3871,3 +3871,4 @@ Bitcoin miner losing money (last 12 months about -$1.23 a share); price $4.57, d
 ## 2026-12-23 — YTRA — Too hard (Duet, gap queue micro-cap)
 - YTRA: Too hard. Losing money, Nasdaq bid-price notice.
 - Revisit: after a year of profit and the price back above $1.
+## 2026-12-23 — RAVE second look (HC small lane): buy $1.89 (was $2.42). Same-store sales fell in Q1 FY2027 (Pizza Inn -4.2%, Pie Five -18.2%), CEO fired in Dec after a discrimination complaint; risk raised to high.
