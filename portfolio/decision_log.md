@@ -3791,3 +3791,6 @@ Mountlake Terrace, Washington savings bank (1st Security Bank) with ROE 11-18% e
 
 ## 2026-12-23 — CFFI (C&F Financial Corporation): Watch, buy $62.21 (Duet, gap queue financials over $300M)
 West Point, Virginia bank with consumer auto finance and mortgage arms; ROE 9-14% every year 2020-25 and a record margin (4.53%) in 2026. At about 1.13x book and 10x earnings it is fairly priced. Price $93.5 (Dec 23); intrinsic about $98.39; about 10.0% a year at today's price. 
+
+## 2026-12-23 — USCB (USCB Financial Holdings, Inc.): Watch, buy $12.48 (Duet, gap queue financials over $300M)
+Miami bank (U.S. Century Bank) rebuilt after a 2021 recapitalisation (that year shows a loss on Webull); ROE 9-12% since 2022 and 16% in Q3 2026. At about 1.35x book and 10.6x earnings it is fairly priced. Price $16.77 (Dec 23); intrinsic about $19.24; about 12.7% a year at today's price. 

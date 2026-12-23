@@ -733,7 +733,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0721 | ALOY | REALLOYS INC. | materials | 312 | 3 | no | 6,645K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0722 | HCKT | HACKETT GROUP, INC. | business_services | 312 | 284 | yes | 2,973K |  |  |  | Duet | done (HC small lane, Watch $3.09) |
 | G-0723 | SUJA | SUJA LIFE, INC. | beverages | 311 | 357 | no | 1,218K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0724 | USCB | USCB FINANCIAL HOLDINGS, INC. | banks | 310 | 99 | yes | 2,170K |  |  |  | Duet | claimed (HC large lane) |
+| G-0724 | USCB | USCB FINANCIAL HOLDINGS, INC. | banks | 310 | 99 | yes | 2,170K |  |  |  | Duet | done: Watch, buy $12.48 (Duet HC large lane) |
 | G-0725 | ANNX | Annexon, Inc. | pharma_biotech | 310 |  | no | 22,078K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0726 | NPCE | NeuroPace Inc | medical_devices | 309 | 95 | no | 3,299K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0727 | NAUT | Nautilus Biotechnology, Inc. | industrial_machinery | 309 | 0 | no | 6,395K | yes |  |  | Duet tech large | done: Too hard |
