@@ -912,7 +912,7 @@ G-0910,FEAM,"5E Advanced Materials, Inc.",materials,Construction materials (aggr
 G-0911,TMS,Teamshares Inc,retail,Drug and specialty stores,Nasdaq,204,under $300M,,no,747243,yes,,,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
 G-0912,CFBK,CF BANKSHARES INC.,banks,Banks,Nasdaq,203,under $300M,63,yes,1108999,,pass,insiders 17%,False,Duet,done
 G-0913,SIGA,SIGA TECHNOLOGIES INC,pharma_biotech,Pharma and biotech,Nasdaq,203,under $300M,52,yes,2444752,,pass,insiders 12%,False,Duet,claimed (HC large lane)
-G-0914,TTEC,"TTEC Holdings, Inc.",business_services,Staffing,Nasdaq,202,under $300M,"2,017",no,2661212,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0914,TTEC,"TTEC Holdings, Inc.",business_services,Staffing,Nasdaq,202,under $300M,"2,017",no,2661212,,,losing money,False,Duet,"done: Too hard (losses from write-downs, debt)"
 G-0915,YARW,"Yarrow Bioscience, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,202,under $300M,0,no,4043466,yes,,,False,Duet tech large,done: Too hard
 G-0916,CYH,COMMUNITY HEALTH SYSTEMS INC,healthcare_services,Hospitals and care facilities,NYSE,202,under $300M,"11,655",yes,3199459,,pass,insiders 16%,False,Duet,claimed (HC large lane)
 G-0917,TCX,TUCOWS INC /PA/,it_services,IT services and systems,Nasdaq,201,under $300M,397,no,2072025,,,losing money,False,Duet,done: Too hard (loss-making)
