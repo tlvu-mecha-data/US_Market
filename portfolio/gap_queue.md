@@ -985,7 +985,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0973 | LX | LexinFintech Holdings Ltd. | banks | 176 | 1,763 | no | 1,553K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-0974 | ELVA | Electrovaya Inc. | tech_hardware | 176 | 70 | yes | 2,210K |  | fail | dilution 15%/yr; insiders 31% | Duet | done: Too hard (fails the micro-cap screen: dilution 15%/yr) |
 | G-0975 | MRBK | Meridian Corp | banks | 176 | 127 | yes | 1,302K |  | pass | insiders 17% | Duet | done |
-| G-0976 | SCM | Stellus Capital Investment Corp | asset_managers_brokers | 176 | 93 | yes | 1,590K |  | fail | dilution 13%/yr; insiders 5% | Duet | claimed (HC large lane) |
+| G-0976 | SCM | Stellus Capital Investment Corp | asset_managers_brokers | 176 | 93 | yes | 1,590K |  | fail | dilution 13%/yr; insiders 5% | Duet | done: Too hard, results swing with loan values (Duet HC large lane) |
 | G-0977 | AMRO | Amaero Inc. | materials | 175 | 0 | no | 1,089K | yes |  |  | Duet tech large | done: Too hard |
 | G-0978 | FISN | DEEP FISSION, INC. | utilities | 175 |  | no | 4,200K | yes |  |  | Duet tech large | done: Too hard |
 | G-0979 | SBMT | SILVER BOW MINING CORP. | materials | 175 |  | no | 1,745K | yes |  |  | Duet tech large | done: Too hard |

@@ -3422,3 +3422,6 @@ Lender to cannabis companies; shares more than doubled in a 2025 merger; results
 
 ## 2026-12-23 — LX (LexinFintech): Too hard (Duet, gap queue financial micro-caps)
 Chinese consumer lender; losing money in the last 12 months; price $1.07 vs book $10.35 a share. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — SCM (Stellus Capital): Too hard (Duet, gap queue financial micro-caps)
+Business-development lender; profit fell (last 12 months about $0.57 a share) with loan write-downs; price $6.15 vs book $12.40; 16% yield. Source: Webull snapshot and statements, Dec 23.

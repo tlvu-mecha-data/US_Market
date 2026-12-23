@@ -3230,3 +3230,4 @@ by the screening code; move one here when a person has looked at it.
 | FWDI | banks | 2026-12-23 | unpredictable cash flow | Forward Industries: Crypto-treasury company losing money; price $2.50, down from $8.82. (Webull, Duet) | n/a |
 | LIEN | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Chicago Atlantic BDC: Lender to cannabis companies; shares more than doubled in a 2025 merger; results swing with loan values. Price $8.50 vs book $13.27; 16% yield. (Webull, Duet) | n/a |
 | LX | banks | 2026-12-23 | unpredictable cash flow | LexinFintech: Chinese consumer lender; losing money in the last 12 months; price $1.07 vs book $10.35 a share. (Webull, Duet) | n/a |
+| SCM | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Stellus Capital: Business-development lender; profit fell (last 12 months about $0.57 a share) with loan write-downs; price $6.15 vs book $12.40; 16% yield. (Webull, Duet) | n/a |
