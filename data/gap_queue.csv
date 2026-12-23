@@ -2226,7 +2226,7 @@ G-2224,CHNR,CHINA NATURAL RESOURCES INC,materials,Metals mining,Nasdaq,4,under $
 G-2225,CYN,Cyngn Inc.,it_services,IT services,Nasdaq,4,under $300M,0,no,167521,yes,,,False,Duet tech large,done: Too hard
 G-2226,SUNE,"SUNation Energy, Inc.",semiconductors,Semiconductors,Nasdaq,4,under $300M,54,no,126927,,,losing money,False,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-2227,PDC,Perpetuals.com Ltd,it_services,IT services,Nasdaq,4,under $300M,2,no,6393768,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse, under $1)"
-G-2228,NIKI,"Niki BioSolutions, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,4,under $300M,1,no,27857,,,losing money; thin trading ~$28K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2228,NIKI,"Niki BioSolutions, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,4,under $300M,1,no,27857,,,losing money; thin trading ~$28K/day,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-2229,IBG,Innovation Beverage Group Ltd,beverages,Beverages,Nasdaq,4,under $300M,2,no,57789,,,losing money,True,Duet,"done (HC small lane, Too hard)"
 G-2230,BKYI,BIO KEY INTERNATIONAL INC,software,Software,Nasdaq,4,under $300M,7,no,264673,,,losing money,False,Duet,done: Too hard (loss-making)
 G-2231,ICCM,IceCure Medical Ltd.,medical_devices,Medical devices and supplies,Nasdaq,4,under $300M,4,no,4174653,,,losing money,True,Duet,"done (HC small lane, Too hard)"
