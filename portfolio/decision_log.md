@@ -2957,3 +2957,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - 2026-12-23 (Duet, consumer large lane, gap queue) EONR: Too hard (dilution; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) LOCL: Too hard (leverage; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) BRN: Too hard (unpredictable cash flow; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) TULP: Too hard (leverage; micro-cap caution check)
