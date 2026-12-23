@@ -2700,3 +2700,4 @@ by the screening code; move one here when a person has looked at it.
 | DOMH | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Dominari Holdings: Broker-dealer losing money (last 12 months about -$11.70 a share); price $0.77, below the $1 listing minimum. (Webull, Duet) | n/a |
 | NYC | real_estate | 2026-12-23 | leverage | American Strategic Investment: Manhattan office REIT losing money; price $4.87 vs book $14.21; trading ~$48K a day; heavy mortgage debt. (Webull, Duet) | n/a |
 | BGDE | banks | 2026-12-23 | unpredictable cash flow | Big Digital Energy: Losing money; price $2.55, down from $11.69 in a year. (Webull, Duet) | n/a |
+| ARBK | banks | 2026-12-23 | reverse splits | Argo Blockchain: Bitcoin miner after a debt restructuring; share count up about 900% a year; balance sheet data stale; trading ~$31K a day. (Webull, Duet) | n/a |
