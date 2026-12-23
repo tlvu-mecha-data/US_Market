@@ -1302,7 +1302,7 @@ G-1300,PNBK,PATRIOT NATIONAL BANCORP INC,banks,Banks,Nasdaq,79,under $300M,49,no
 G-1301,KZIA,KAZIA THERAPEUTICS LTD,pharma_biotech,Pharma and biotech,Nasdaq,78,under $300M,1,no,915982,,,losing money,True,Duet,open
 G-1302,GRO,Brazil Potash Corp.,materials,Construction materials (aggregates),NYSE,78,under $300M,,no,321015,yes,,,True,Duet,open
 G-1303,TRBG,Turbogen Ltd.,utilities,Electric and gas utilities,Nasdaq,78,under $300M,,no,48494,yes,,thin trading ~$48K/day,False,Duet,open
-G-1304,MYPS,"PLAYSTUDIOS, Inc.",software,Software,Nasdaq,78,under $300M,214,no,452339,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-1304,MYPS,"PLAYSTUDIOS, Inc.",software,Software,Nasdaq,78,under $300M,214,no,452339,,,losing money,False,Duet,done: Too hard (loss-making)
 G-1305,BUDA,"BUDA JUICE, INC.",beverages,Beverages,NYSE,78,under $300M,16,yes,91719,,pass,insiders 69%; data gaps: only 3 annual years,False,Duet,claimed (HC large lane)
 G-1306,VIRC,VIRCO MFG CORPORATION,building_construction,Wood products and furniture,Nasdaq,78,under $300M,191,no,198459,,,losing money,False,Duet,open
 G-1307,HURA,"TuHURA Biosciences, Inc./NV",pharma_biotech,Pharma and biotech,Nasdaq,78,under $300M,0,no,739859,yes,,,False,Duet,open
