@@ -31,3 +31,7 @@ Updated: 2026-12-22 · Analyst: Duet (loss-making staples pass) · Outcome: **Wa
 
 ## 5. Verdict
 **Watch** at $13.19. The cash and no debt give a floor, but profit has fallen by about 85% since FY2021 and is near zero in 2026.
+
+## Filing check (2026-12-23)
+- [Fact] Q3 2026 results (8-K exhibit 99.1, Nov 2026, sec.gov): net sales $205.9M (-3.6%), GAAP operating loss $1.4M, net loss to USANA $5.6M, diluted shares 18.5M; stock pay $3.4M in the quarter; Hiya goodwill write-down $29.1M in Q2; cash $178.9M, no debt; redeemable minority interest $43.3M (USANA owns 78.8% of Hiya). FY2026 outlook cut: net sales near $900M, adjusted EBITDA $77M, adjusted EPS $0.55, GAAP EPS -$0.90.
+- Cross-check [Inference]: adjusted EBITDA $77M less ~$14M stock pay, ~$14M upkeep capex and ~$12M tax = ~$37M, close to the $36M of owner earnings used (GAAP operating profit before charges, stock pay inside). Shares, cash and minority interest match. **Buy price holds at $13.19.** The FY2026 outlook was cut twice, so profit is still falling.
