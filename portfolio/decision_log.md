@@ -3803,3 +3803,6 @@ Honesdale, Pennsylvania bank (Wayne Bank). Profitable every year except 2024, wh
 
 ## 2026-12-23 — CHMG (Chemung Financial Corporation): Watch, buy $42.53 (Duet, gap queue financials over $300M)
 Elmira, New York bank (Chemung Canal Trust, becoming Canal Bank & Trust) with ROE 10-15% 2020-24; 2025 was cut by a $17.5M bond-sale loss and 2026 is strong (ROE 15% in nine months, helped by a loan recovery). At about 1.2x book it is fairly priced. Price $68.515 (Dec 23); intrinsic about $67.04; about 8.5% a year at today's price. 
+
+## 2026-12-23 — BRBS (Blue Ridge Bankshares): Too hard (Duet, gap queue financial micro-caps)
+Virginia bank with losses in 2023-24 after fintech-partner problems and a regulatory agreement, recapitalised in 2024 (share count about 90M); about breakeven in the last 12 months. Price $3.40 vs book $2.98. Source: Webull snapshot and statements, Dec 23.
