@@ -543,3 +543,5 @@ Texas cold-pressed juice maker; IPO January 2026 at $7.50 ($20M raised). Only th
 - ZKH: Too hard (operating loss TTM)
 - CVEO: Too hard (losing money, commodity-cycle customers)
 - BALY: Too hard (losses, heavy debt)
+## 2026-12-23 — ZYME, NRIX, PGEN, TRLN, ANAB, INNV — Too hard (Duet gap queue)
+- Profits from one-off partner payments or tax credits, or margins too thin.
