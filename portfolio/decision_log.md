@@ -3377,3 +3377,6 @@ Business-development lender losing money in the last 12 months (loan-value losse
 
 ## 2026-12-23 — CION (CION Investment): Too hard (Duet, gap queue financial micro-caps)
 Business-development lender losing money in the last 12 months; price $5.34 vs book $13.20; 18% dividend yield points to a cut. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — ALTI (AlTi Global): Too hard (Duet, gap queue financial micro-caps)
+Wealth manager losing money every year since its 2023 listing; only 54M of 156M shares trade. Source: Webull snapshot and statements, Dec 23.
