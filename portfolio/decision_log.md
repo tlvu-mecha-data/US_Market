@@ -2220,3 +2220,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — DXST — Too hard (Duet tech large, gap queue micro-cap)
 - DXST: Too hard (dilution). revenue about $36M on the gap list; gap list screen: losing money; losses (EPS TTM -0.37); price $0.55 vs a 52-week high of $62, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.1M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — DETX — Too hard (Duet tech large, gap queue micro-cap)
+- DETX: Too hard (dilution). revenue about $2M on the gap list; gap list screen: losing money; losses (EPS TTM -4.42); price $0.2912 vs a 52-week high of $7.47, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $1.6M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
