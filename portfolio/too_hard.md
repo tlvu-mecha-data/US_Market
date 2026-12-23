@@ -2754,3 +2754,4 @@ by the screening code; move one here when a person has looked at it.
 | BTCS | banks | 2026-12-23 | unpredictable cash flow | BTCS Inc.: Crypto staking and treasury company losing money; price $0.54, below the $1 listing minimum. (Webull, Duet) | n/a |
 | WTF | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Waton Financial: Recent listing, losing money; only ~6M of 48M shares trade; price $0.54. (Webull, Duet) | n/a |
 | AURE | banks | 2026-12-23 | unpredictable cash flow | Aurelion Inc.: Crypto-treasury company losing money on about $1M of revenue; price $0.70. (Webull, Duet) | n/a |
+| UPXI | banks | 2026-12-23 | unpredictable cash flow | Upexi: Crypto-treasury and consumer products company losing money; price $0.29, below the $1 listing minimum. (Webull, Duet) | n/a |

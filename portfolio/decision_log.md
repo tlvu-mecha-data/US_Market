@@ -2156,3 +2156,6 @@ Recent listing, losing money; only ~6M of 48M shares trade; price $0.54. Source:
 
 ## 2026-12-23 — AURE (Aurelion Inc.): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company losing money on about $1M of revenue; price $0.70. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — UPXI (Upexi): Too hard (Duet, gap queue financial micro-caps)
+Crypto-treasury and consumer products company losing money; price $0.29, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
