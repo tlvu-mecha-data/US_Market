@@ -3371,3 +3371,5 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — IMPP — Too hard (Duet, gap queue micro-cap)
 - IMPP: Too hard. Controlling shareholder, heavy dilution and a reverse split, despite a low price.
 - Revisit: after a year with no new common shares and a dividend or buyback for common holders.
+## 2026-12-23 — OBT — Watch at $21.87 (Duet gap queue)
+- P/B on 13% sustainable ROE; about 9.9% a year at $33.44.
