@@ -2374,3 +2374,6 @@ Losing money (last 12 months about -$9.37 a share) on about $11M of revenue. Sou
 
 ## 2026-12-23 — FNWB (First Northwest Bancorp): Too hard (Duet, gap queue financial micro-caps)
 Washington state bank with losses in 2025 and about breakeven in the last 12 months; price $7.70 vs book $15.65. Revisit after a year of steady profit. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — OXSQ (Oxford Square Capital): Too hard (Duet, gap queue financial micro-caps)
+Business-development lender with steady book-value losses; price $0.57 vs book $1.21; 31% dividend yield points to a cut. Source: Webull snapshot and statements, Dec 23.
