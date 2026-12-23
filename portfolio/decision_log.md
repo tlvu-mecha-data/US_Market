@@ -2300,3 +2300,7 @@ Chinese online lender losing money in the last 12 months; price $0.30 vs book $1
 ## 2026-12-23 — OPTT — Too hard (Duet tech large, gap queue micro-cap)
 - OPTT: Too hard (dilution). revenue about $11M on the gap list; gap list screen: losing money; losses (EPS TTM -48.62); price $0.2599 vs a 52-week high of $142.56, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.8M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — LICN — Too hard (Duet tech large, gap queue micro-cap)
+- LICN: Too hard (dilution). revenue about $54M on the gap list; gap list screen: losing money; losses (EPS TTM -192.86); price $1.19 vs a 52-week high of $949.36, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $0.9M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
