@@ -1097,7 +1097,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1085 | MGYR | Magyar Bancorp, Inc. | banks | 135 | 41 | yes | 1,136K |  | pass | insiders 14% | Duet | claimed |
 | G-1086 | FC | FRANKLIN COVEY CO | business_services | 135 | 262 | yes | 1,436K |  | pass | buybacks -6%/yr; insiders 19% | Duet | done: Watch buy 7.79 |
 | G-1087 | TRDA | Entrada Therapeutics, Inc. | pharma_biotech | 134 | 4 | no | 2,281K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1088 | EPM | EVOLUTION PETROLEUM CORP | energy | 134 | 88 | no | 1,691K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1088 | EPM | EVOLUTION PETROLEUM CORP | energy | 134 | 88 | no | 1,691K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-1089 | CNCK | Coincheck Group N.V. | banks | 134 | 3,410 | no | 29K |  |  | losing money; thin trading ~$29K/day | Duet | claimed (HC large lane) |
 | G-1090 | MRT | Marti Technologies, Inc. | business_services | 133 | 59 | no | 69K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1091 | STRO | SUTRO BIOPHARMA, INC. | pharma_biotech | 133 | 45 | no | 2,611K |  |  | losing money | Duet | done (HC small lane, Too hard) |

@@ -1086,7 +1086,7 @@ G-1084,OEC,Orion S.A.,materials,Specialty chemicals and coatings,NYSE,135,under 
 G-1085,MGYR,"Magyar Bancorp, Inc.",banks,Banks,Nasdaq,135,under $300M,41,yes,1135531,,pass,insiders 14%,False,Duet,claimed
 G-1086,FC,FRANKLIN COVEY CO,business_services,Management consulting and services,NYSE,135,under $300M,262,yes,1436333,,pass,buybacks -6%/yr; insiders 19%,False,Duet,done: Watch buy 7.79
 G-1087,TRDA,"Entrada Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,134,under $300M,4,no,2280902,,,losing money,False,Duet,"done (HC small lane, Too hard)"
-G-1088,EPM,EVOLUTION PETROLEUM CORP,energy,Oil and gas producers,NYSE,134,under $300M,88,no,1691148,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1088,EPM,EVOLUTION PETROLEUM CORP,energy,Oil and gas producers,NYSE,134,under $300M,88,no,1691148,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1089,CNCK,Coincheck Group N.V.,banks,Specialty and consumer finance,Nasdaq,134,under $300M,"3,410",no,28675,,,losing money; thin trading ~$29K/day,True,Duet,open
 G-1090,MRT,"Marti Technologies, Inc.",business_services,Auto services and rental,NYSE,133,under $300M,59,no,69403,,,losing money,True,Duet,claimed (HC small lane)
 G-1091,STRO,"SUTRO BIOPHARMA, INC.",pharma_biotech,Pharma and biotech,Nasdaq,133,under $300M,45,no,2611213,,,losing money,False,Duet,"done (HC small lane, Too hard)"
