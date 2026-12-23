@@ -1,0 +1,54 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "TCMD"
+name: "Tactile Systems Technology, Inc."
+industry: "medical_devices"
+type: operating
+status: watch
+risk: medium
+tailwind: tailwind
+updated: "2026-12-23"
+source: "Webull annual 2021-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, cash flow 2024-2025; Webull snapshot (close 2026-12-22). TODO: need 10-K check of Medicare payment rules for its devices and stock pay."
+notes: "Deep dive 2026-12-23 (Duet lane). Home pumps for lymphedema (Flexitouch) and airway-clearance vests (AffloVest), paid mostly by Medicare and insurers. Owner earnings ~$27m = operating income ~$34m over the last four quarters (stock pay already a cost in it) after 25% tax, plus ~$2m of depreciation and amortisation above capex [Inference]."
+
+market:
+  price: 28.93
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 23.05
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 90
+  short_term_investments: 0
+  operating_cash_needed: 20
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2021, revenue: 208, net_income: -12, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 247, net_income: -18, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 274, net_income: 29, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: -13}
+  - {year: 2024, revenue: 293, net_income: 17, dividends: 0, buybacks_net: 2, equity_end: , d_and_a: 7, capex: 3, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2025, revenue: 330, net_income: 19, dividends: 0, buybacks_net: 25, equity_end: , d_and_a: 7, capex: 3, sbc: , interest_expense: 1, other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 27
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic: 0.15
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.30
+  buy_price_override:
