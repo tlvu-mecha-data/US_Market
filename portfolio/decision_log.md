@@ -3064,3 +3064,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — ZEO — Too hard (Duet tech large, gap queue micro-cap)
 - ZEO: Too hard (unpredictable cash flow). revenue about $74M on the gap list; gap list screen: losing money; losses (EPS TTM -0.2453); Webull market value about $13M.
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — CTRM — Too hard (Duet tech large, gap queue micro-cap)
+- CTRM: Too hard (unpredictable cash flow). revenue about $99M on the gap list; gap list screen: dilution 78%/yr; data gaps: no insider holdings; thin trading ~$45K/day; a reported profit (EPS TTM 1.7903); Castor Maritime: share count up about 78% a year (gap list screen), price far below book value; a long record of selling new shares [Inference]; Webull market value about $13M.
+- Revisit: after two years of operating profit with a stable share count.
