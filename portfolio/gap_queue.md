@@ -1877,12 +1877,12 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1865 | FENG | Phoenix New Media Ltd | media_entertainment | 15 | 126 | yes | 12K |  | pass | data gaps: no insider holdings data; thin trading ~$12K/day | Duet | done: Too hard (thin trading, profits too thin) |
 | G-1866 | NCEL | NewcelX Ltd. | pharma_biotech | 15 |  | no | 29K | yes |  | thin trading ~$29K/day | Duet tech large | done: Too hard |
 | G-1867 | MRKR | Marker Therapeutics, Inc. | pharma_biotech | 15 | 1 | no | 267K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1868 | BRAG | Bragg Gaming Group Inc. | it_services | 15 | 110 | no | 53K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1868 | BRAG | Bragg Gaming Group Inc. | it_services | 15 | 110 | no | 53K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
 | G-1869 | ACCS | ACCESS Newswire Inc. | business_services | 15 | 22 | no | 57K |  |  | losing money | Duet | open |
 | G-1870 | AIRI | AIR INDUSTRIES GROUP | aerospace_defense | 15 | 51 | no | 124K |  |  | losing money | Duet | open |
 | G-1871 | JSPR | Jasper Therapeutics, Inc. | pharma_biotech | 15 | 8 | no | 476K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1872 | PLUR | Pluri Inc. | pharma_biotech | 15 | 2 | no | 31K |  |  | losing money; thin trading ~$31K/day | Duet | done (HC small lane, Too hard) |
-| G-1873 | AIFF | FIREFLY NEUROSCIENCE, INC. | software | 15 | 2 | no | 63K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1873 | AIFF | FIREFLY NEUROSCIENCE, INC. | software | 15 | 2 | no | 63K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
 | G-1874 | MEGL | Magic Empire Global Ltd | banks | 15 | 1 | no | 125K | yes |  |  | Duet tech large | done: Too hard |
 | G-1875 | WAVE | Eco Wave Power Global AB (publ) | utilities | 15 | 0 | no | 85K | yes |  |  | Duet tech large | done: Too hard |
 | G-1876 | TC | Token Cat Ltd | business_services | 15 | 3 | yes | 19K |  | fail | dilution 711%/yr; insiders 0%; data gaps: CNY; balance sheet dated 2021; thin trading ~$19K/day | Duet | open |
@@ -1903,9 +1903,9 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1891 | CTSO | Cytosorbents Corp | medical_devices | 14 | 51 | no | 78K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1892 | CLIR | ClearSign Technologies Corp | industrial_machinery | 14 | 5 | no | 58K |  |  | losing money | Duet | open |
 | G-1893 | CMMB | Chemomab Therapeutics Ltd. | pharma_biotech | 14 | 0 | no | 54K | yes |  |  | Duet tech large | done: Too hard |
-| G-1894 | BEEM | Beam Global | tech_hardware | 14 | 28 | no | 103K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1894 | BEEM | Beam Global | tech_hardware | 14 | 28 | no | 103K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
 | G-1895 | DSY | Big Tree Cloud Holdings Ltd | materials | 14 | 1 | no | 22K | yes |  | thin trading ~$22K/day | Duet tech large | done: Too hard |
-| G-1896 | DTSS | Datasea Intelligent Technology Ltd. | software | 14 | 42 | no | 4,625K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1896 | DTSS | Datasea Intelligent Technology Ltd. | software | 14 | 42 | no | 4,625K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
 | G-1897 | KTCC | KEY TRONIC CORP | tech_hardware | 14 | 394 | no | 43K |  |  | losing money; thin trading ~$43K/day | Duet | done: Too hard (loss-making) |
 | G-1898 | ICMB | Investcorp Credit Management BDC, Inc. | asset_managers_brokers | 14 | 14 | no | 61K |  |  | losing money | Duet | open |
 | G-1899 | ACET | Adicet Bio, Inc. | pharma_biotech | 14 | 10 | no | 602K |  |  | losing money | Duet | done (HC small lane, Too hard) |
@@ -1956,7 +1956,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1944 | LVLU | Lulu's Fashion Lounge Holdings, Inc. | retail | 12 | 247 | no | 46K |  |  | losing money; thin trading ~$46K/day | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-1945 | AEON | AEON Biopharma, Inc. | pharma_biotech | 12 |  | no | 189K | yes |  |  | Duet tech large | done: Too hard |
 | G-1946 | CUPR | Cuprina Holdings (Cayman) LTD | medical_devices | 12 | 0 | no | 120K | yes |  |  | Duet tech large | done: Too hard |
-| G-1947 | UCL | uCloudlink Group Inc. | telecom_cable | 12 | 79 | no | 144K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1947 | UCL | uCloudlink Group Inc. | telecom_cable | 12 | 79 | no | 144K |  |  | losing money | Duet | done: Too hard (loss-making, under $1) |
 | G-1948 | JAGU | Jaguar Uranium Corp. | materials | 12 |  | no | 109K | yes |  |  | Duet tech large | done: Too hard |
 | G-1949 | CETY | Clean Energy Technologies, Inc. | utilities | 12 | 2 | no | 37K |  |  | losing money; thin trading ~$37K/day | Duet | open |
 | G-1950 | IFBD | Infobird Co., Ltd | software | 12 | 7 | no | 13K |  |  | losing money; thin trading ~$13K/day | Duet | done: Too hard (loss-making) |
