@@ -2799,3 +2799,6 @@ New Orleans savings bank that sold stock in 2024; ROE about 1.5-3%; price $16.80
 
 ## 2026-12-23 — RPT (Rithm Property Trust): Too hard (Duet, gap queue financial micro-caps)
 Mortgage REIT (former Great Ajax) rebuilding under Rithm; losses in 2024-25, share count up about 26% a year; price $10.51 vs book $36.24. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — EXOD (Exodus Movement): Too hard (Duet, gap queue financial micro-caps)
+Crypto wallet company losing money (last 12 months about -$3.78 a share); results tied to crypto prices. Source: Webull snapshot and statements, Dec 23.
