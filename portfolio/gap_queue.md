@@ -1371,7 +1371,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1359 | AVXL | ANAVEX LIFE SCIENCES CORP. | pharma_biotech | 66 |  | no | 1,554K | yes |  |  | Duet tech large | done: Too hard |
 | G-1360 | NTIC | NORTHERN TECHNOLOGIES INTERNATIONAL CORP | industrial_machinery | 66 | 97 | no | 79K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1361 | NTRB | NutriBand Inc. | medical_devices | 66 | 2 | no | 109K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1362 | RC | Ready Capital Corp | real_estate | 66 | 403 | no | 1,720K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1362 | RC | Ready Capital Corp | real_estate | 66 | 403 | no | 1,720K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1363 | AIRT | AIR T INC | transportation | 66 | 454 | yes | 262K |  | pass | insiders 51% | Duet | open |
 | G-1364 | FURY | FURY GOLD MINES LTD | materials | 66 |  | no | 98K | yes |  |  | Duet tech large | done: Too hard |
 | G-1365 | POM | POMDOCTOR Ltd | retail | 65 | 128 | no | 8,770K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |

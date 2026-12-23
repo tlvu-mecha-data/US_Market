@@ -2383,3 +2383,6 @@ Business-development lender with loan losses (last 12 months about -$1.46 a shar
 
 ## 2026-12-23 — CLST (Catalyst Bancorp): Too hard (Duet, gap queue financial micro-caps)
 Louisiana savings bank with ROE under 3% in every year 2020-25 and losses in 2020 and 2024; price $16.86 vs book about $20.26. Buying back stock, but returns are too thin to value. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — RC (Ready Capital): Too hard (Duet, gap queue financial micro-caps)
+Commercial mortgage REIT with large loan losses (last 12 months about -$17 a share after a reverse split); price $4.32 vs book $71.62; heavy debt. Source: Webull snapshot and statements, Dec 23.
