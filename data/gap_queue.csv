@@ -536,7 +536,7 @@ G-0534,OFRM,"Once Upon a Farm, PBC",food_household,Packaged food,NYSE,578,$300M-
 G-0535,EVO,Evotec SE,pharma_biotech,Pharma and biotech,Nasdaq,578,$300M-$1B,814,no,328506,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0536,AVR,Anteris Technologies Global Corp.,medical_devices,Medical devices and supplies,Nasdaq,577,$300M-$1B,2,no,5768869,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0537,ACNB,ACNB CORP,banks,Banks,Nasdaq,576,$300M-$1B,165,yes,8807807,,,,False,Duet,open
-G-0538,BNED,"Barnes & Noble Education, Inc.",retail,Specialty retail,NYSE,576,$300M-$1B,"1,737",yes,5311424,,,,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0538,BNED,"Barnes & Noble Education, Inc.",retail,Specialty retail,NYSE,576,$300M-$1B,"1,737",yes,5311424,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0539,AGCC,Agencia Comercial Spirits Ltd.,business_services,Industrial and other distribution,Nasdaq,574,$300M-$1B,19,yes,1406242,,,,True,Duet,open
 G-0540,ZVRA,"ZEVRA THERAPEUTICS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,573,$300M-$1B,148,yes,6784695,,,,False,Duet,open
 G-0541,CBNK,Capital Bancorp Inc,banks,Banks,Nasdaq,571,$300M-$1B,259,yes,2578595,,,,False,Duet,open

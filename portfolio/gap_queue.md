@@ -549,7 +549,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0535 | EVO | Evotec SE | pharma_biotech | 578 | 814 | no | 329K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0536 | AVR | Anteris Technologies Global Corp. | medical_devices | 577 | 2 | no | 5,769K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0537 | ACNB | ACNB CORP | banks | 576 | 165 | yes | 8,808K |  |  |  | Duet | open |
-| G-0538 | BNED | Barnes & Noble Education, Inc. | retail | 576 | 1,737 | yes | 5,311K |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0538 | BNED | Barnes & Noble Education, Inc. | retail | 576 | 1,737 | yes | 5,311K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0539 | AGCC | Agencia Comercial Spirits Ltd. | business_services | 574 | 19 | yes | 1,406K |  |  |  | Duet | open |
 | G-0540 | ZVRA | ZEVRA THERAPEUTICS, INC. | pharma_biotech | 573 | 148 | yes | 6,785K |  |  |  | Duet | open |
 | G-0541 | CBNK | Capital Bancorp Inc | banks | 571 | 259 | yes | 2,579K |  |  |  | Duet | open |
