@@ -52,3 +52,9 @@ See valuation.md. Most of the gap between intrinsic ($46) and the 20%-a-year pri
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~30) is removed: owner earnings 285 → 315.
 
 Result: buy price $15.84 → $20.54 (intrinsic $45.67 → $53.51; return at today's price 4.7% → 7.1%).
+
+## Filing check (2026-12-23, Duet)
+
+Filing check 2026-12-23: FY2026 release (Oct 31, 2026): $106M of operating leases ($27.5M current + $78.5M long-term) outside debt, now added with ~$5M after-tax lease interest; debt $1,775M and cash $117M match. FY2027 outlook: adjusted EPS $4.15-4.45, revenue growth 4-5%; a large UK client left [Reference: ABM FY2026 release via Finviz].
+
+Result: buy price $20.54 → $19.51 (intrinsic $53.51 → $52.95; return at today's price 7.1% → 6.9%).

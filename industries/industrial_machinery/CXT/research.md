@@ -54,3 +54,7 @@ price $21.14.
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~20) is removed: owner earnings 260 → 280.
 
 Result: buy price $21.14 → $24.35 (intrinsic $49.10 → $54.47; return at today's price 5.5% → 7.3%).
+
+## Filing check (2026-12-23, Duet)
+
+Filing check 2026-12-23: Q3 2026 release: debt $1,383M, cash $251M, redeemable minority $20.6M and diluted shares 58.1M match. Operating leases are not shown in the release and the 10-Q could not be read here, so they are not counted. 2026 adjusted EPS guide $4.32-4.42. No change.

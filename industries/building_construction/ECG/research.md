@@ -40,3 +40,9 @@ See `valuation.md` (operating type; assumptions in `valuation.yaml`).
 ## 3. Verdict
 
 **Watch.** A strong grower near fair value. It would need about a 43% fall to reach the buy price.
+
+## Filing check (2026-12-23, Duet)
+
+Filing check 2026-12-23: Q3 2026 release: $137M of operating leases ($36M current + $101M noncurrent) outside debt, now added; debt $566M and cash $264M match. Bought Epsilon Industries on Sep 1, 2026 (nine-month acquisition cash $380.5M). 2026 guidance raised to revenue $5.0-5.1B and EBITDA $485-495M (was $410-425M), so owner earnings move from ~$290M to ~$315M (about $455M operating profit at the guide x 0.75 = ~$340M, less a cushion for a peak year) plus ~$7M after-tax lease interest [Reference: Everus Q3 2026 release via Finviz].
+
+Result: buy price $53.22 → $55.66 (intrinsic $88.27 → $93.62; return at today's price 7.4% → 8.7%).

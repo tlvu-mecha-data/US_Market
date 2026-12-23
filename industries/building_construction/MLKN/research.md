@@ -41,3 +41,7 @@ See `valuation.md` (operating type; assumptions in `valuation.yaml`).
 ## 3. Verdict
 
 **Watch.** Moved from Too hard. Trades below our value, but debt leaves the buy price very low.
+
+## Filing check (2026-12-23, Duet)
+
+Filing check 2026-12-23: Q2 FY2027 (Nov 28, 2026): debt $1.29B, cash $168M, minority $52.5M match Webull; diluted shares 70.2M vs 68.8M outstanding. Operating leases (stores and showrooms) could not be found in what was readable, so they are still not counted: the buy price may be too high. FY2027 guidance cut; Jeff Stutz named CEO. No change made.

@@ -1086,7 +1086,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-130 | ~~HUBG~~ | transportation | neutral | Duet | done | Done 2026-12-22: Skipped: already Too hard in the transportation study (restated 2023-24 reports, Nasdaq notice); no deep dive | 2026-12-22 |
 | IMS-131 | ~~MYRG~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $112.52 (price $315.02, ~-4%/yr) | 2026-12-22 |
 | IMS-132 | ~~MUR~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil producer, losses 2020-21, profit falling; no deep dive | 2026-12-22 |
-| IMS-133 | ~~ABM~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $20.54 (price $52.30, ~4.7%/yr) | 2026-12-22 |
+| IMS-133 | ~~ABM~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $19.51 (price $52.30, ~4.7%/yr) | 2026-12-22 |
 | IMS-134 | ~~BSM~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $5.43 (price $13.02, ~2%/yr) | 2026-12-22 |
 | IMS-135 | ~~ALG~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $97.98 (price $144.15, ~10%/yr) Filing check 12-22: buy $97.98 → $92.55. Stock pay fix 12-22: buy $92.55 → $98.75. | 2026-12-22 |
 | IMS-136 | ~~CXW~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: detention demand set by federal policy (as GEO); no deep dive | 2026-12-22 |
@@ -1168,7 +1168,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-212 | ~~FSM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold and silver miner, losses 2022-23; no deep dive | 2026-12-22 |
 | IMS-213 | ~~ERO~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: copper miner, loss 2024; no deep dive | 2026-12-22 |
 | IMS-214 | ~~CEPU~~ | utilities | neutral | Duet | done | Done 2026-12-22: Too hard: Argentine power, loss 2021; no deep dive | 2026-12-22 |
-| IMS-215 | ~~ATS~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Watch, buy price $8.08 (price $18.28, ~5.5%/yr) | 2026-12-22 |
+| IMS-215 | ~~ATS~~ | industrial_machinery | neutral | Duet | done | Done 2026-12-22: Watch, buy price $7.86 (price $18.28, ~5.5%/yr) | 2026-12-22 |
 | IMS-216 | ~~CMRE~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: container and dry bulk ships, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-217 | ~~NAT~~ | transportation | neutral | Duet | done | Done 2026-12-22: Too hard: crude tankers, profit follows charter rates (as INSW); no deep dive | 2026-12-22 |
 | IMS-218 | ~~SVM~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: silver miner in China, loss FY2026; no deep dive | 2026-12-22 |
@@ -2592,7 +2592,7 @@ Added 2026-12-22 night (IMS-405 onward): gap check of Webull's industrial, mater
 | IMS-417 | ~~CAR~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2020, 2024, 2025; car rental; no deep dive | 2026-12-22 |
 | IMS-418 | ~~CE~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: losses 2024-25 ($1.5B, $1.2B), heavy debt; no deep dive | 2026-12-22 |
 | IMS-419 | ~~MEOH~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: methanol, a commodity chemical; loss 2020; no deep dive | 2026-12-22 |
-| IMS-420 | ~~ECG~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Watch, buy $53.22 vs $92.64, ~7.4%/yr | 2026-12-22 |
+| IMS-420 | ~~ECG~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Watch, buy $55.66 vs $92.64, ~7.4%/yr | 2026-12-22 |
 | IMS-421 | ~~EQPT~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: thin profit, short record as a public company; no deep dive | 2026-12-22 |
 | IMS-422 | ~~LGN~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Too hard: losses every year 2022-25; no deep dive | 2026-12-22 |
 | IMS-423 | ~~TXR~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: gold miner; no deep dive | 2026-12-22 |

@@ -11961,3 +11961,5 @@ Checked every operating company in data/company_industries.csv with profit in SE
 
 ## 2026-12-23 — LMND (Lemonade) — Too hard (Duet)
 - Price $44.24. Losses every year since listing; paper buy $1.04. Write-up: industries/insurance/LMND/.
+## 2026-12-23 — Filing checks: ATS $8.08→$7.86, ECG $53.22→$55.66 (guidance raised), ABM $20.54→$19.51; CXT, ACLS, MLKN unchanged (Duet)
+- See each research.md "Filing check" section. MLKN operating leases still not found.

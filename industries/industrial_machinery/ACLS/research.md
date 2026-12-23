@@ -54,3 +54,7 @@ Buy price $59.33.
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~15) is removed: owner earnings 140 → 155.
 
 Result: buy price $59.33 → $64.51 (intrinsic $91.28 → $99.25; return at today's price 4.9% → 7.3%).
+
+## Filing check (2026-12-23, Duet)
+
+Filing check 2026-12-23: Q3 2026 release: no borrowings; finance (building) lease $41M already counted as debt; cash and investments $472M plus $143M long-term investments match; diluted shares 31.1M. The Veeco merger had not closed. No change.

@@ -1,5 +1,6 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions.
 # OE basis: [Inference] owner earnings to the whole firm. Last four quarters operating profit $381M x (1-0.25) = ~$286M; capex ($67M) above depreciation ($29M) is growth, so upkeep is set to depreciation. Taken as ~$290M.
+# Filing check 2026-12-23: Q3 2026 release: $137M of operating leases ($36M current + $101M noncurrent) outside debt, now added; debt $566M and cash $264M match. Bought Epsilon Industries on Sep 1, 2026 (nine-month acquisition cash $380.5M). 2026 guidance raised to revenue $5.0-5.1B and EBITDA $485-495M (was $410-425M), so owner earnings move from ~$290M to ~$315M (about $455M operating profit at the guide x 0.75 = ~$340M, less a cushion for a peak year) plus ~$7M after-tax lease interest [Reference: Everus Q3 2026 release via Finviz].
 ticker: ECG
 name: Everus Construction Group
 industry: building_construction
@@ -15,11 +16,11 @@ market:
   price: 92.64
   price_date: '2026-12-19'
   price_source: Webull close
-  diluted_shares_m: 51.1
+  diluted_shares_m: 51.24
 balance_sheet:
   short_term_debt: 0
   long_term_debt: 566
-  lease_liabilities: 0
+  lease_liabilities: 137
   cash: 264
   short_term_investments: 0
   operating_cash_needed: 100
@@ -32,7 +33,7 @@ history:
 - {year: 2024, revenue: 2850, net_income: 143, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 25, capex: 48, sbc: 0}
 - {year: 2025, revenue: 3746, net_income: 202, dividends: 0, buybacks_net: 0, equity_end: 864, d_and_a: 29, capex: 67, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 290
+  normalized_owner_earnings: 315
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

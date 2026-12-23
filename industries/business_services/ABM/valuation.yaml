@@ -2,6 +2,7 @@
 # 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction (~30) is added back: owner earnings 285 -> 315.
 # OE basis: [Inference] FY2026 (to Oct) operating profit 367 + one-offs ~21 = ~388 (4.2% of 9,279 sales) x (1-0.26) = ~287
 # + deal amortisation ~55 (est.) - stock pay ~30 (est.) - capex above depreciation ~28 = ~284. ~285 used.
+# Filing check 2026-12-23: FY2026 release (Oct 31, 2026): $106M of operating leases ($27.5M current + $78.5M long-term) outside debt, now added with ~$5M after-tax lease interest; debt $1,775M and cash $117M match. FY2027 outlook: adjusted EPS $4.15-4.45, revenue growth 4-5%; a large UK client left [Reference: ABM FY2026 release via Finviz].
 ticker: ABM
 name: ABM Industries Incorporated
 industry: business_services
@@ -19,11 +20,11 @@ market:
   price: 52.30
   price_date: '2026-12-19'
   price_source: Webull close
-  diluted_shares_m: 59.7
+  diluted_shares_m: 59.8
 balance_sheet:
   short_term_debt: 44
   long_term_debt: 1741
-  lease_liabilities: 0
+  lease_liabilities: 106
   cash: 117
   short_term_investments: 0
   operating_cash_needed: 50
@@ -36,7 +37,7 @@ history:
 - {year: 2025, revenue: 8746, net_income: 162, dividends: 66, buybacks_net: 130, equity_end: 1790, d_and_a: 106, capex: 79, sbc: 0}
 - {year: 2026, revenue: 9279, net_income: 198, dividends: 68, buybacks_net: 102, equity_end: 1848, d_and_a: 118, capex: 90, sbc: 0}
 assumptions:
-  normalized_owner_earnings: 315
+  normalized_owner_earnings: 320
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false

@@ -49,3 +49,9 @@ See valuation.md.
 Owner earnings started from GAAP operating profit, which already counts stock pay as a cost, and stock pay was then subtracted a second time. That second subtraction (~15) is removed: owner earnings 154 → 169.
 
 Result: buy price $6.58 → $8.08 (intrinsic $15.09 → $17.41; return at today's price 5.5% → 7.7%).
+
+## Filing check (2026-12-23, Duet)
+
+Filing check 2026-12-23: Q2 FY2027 release (Sep 27, 2026): debt C$1,277M, IFRS leases C$147M, cash C$231M; converted at ~1.38 C$ per US$ to debt ~$925M, leases ~$106M, cash ~$167M. Shares 94.8M outstanding after buying back 2.2M (diluted average 97.5M); 95.5M used. It dropped its FY2027 growth and margin goals and expects leverage above target (3.1x) all year [Reference: ATS Q2 FY2027 release via Morningstar/Business Wire].
+
+Result: buy price $8.08 → $7.86 (intrinsic $17.41 → $17.39; return at today's price 7.7% → 7.7%).

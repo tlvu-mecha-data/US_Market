@@ -3,6 +3,7 @@
 # OE basis: [Inference] mid-cycle operating profit before one-offs ~CAD 260 (FY2023-24: ~253, ~336; FY2025 ~75; last four
 # quarters ~175, all before one-off charges) x (1-0.26 tax) = ~192 + deal amortisation after tax ~45 - stock pay ~15 = ~CAD 222
 # = ~$154m. Capex close to depreciation.
+# Filing check 2026-12-23: Q2 FY2027 release (Sep 27, 2026): debt C$1,277M, IFRS leases C$147M, cash C$231M; converted at ~1.38 C$ per US$ to debt ~$925M, leases ~$106M, cash ~$167M. Shares 94.8M outstanding after buying back 2.2M (diluted average 97.5M); 95.5M used. It dropped its FY2027 growth and margin goals and expects leverage above target (3.1x) all year [Reference: ATS Q2 FY2027 release via Morningstar/Business Wire].
 ticker: ATS
 name: ATS Corporation
 industry: industrial_machinery
@@ -20,12 +21,12 @@ market:
   price: 18.28
   price_date: '2026-12-19'
   price_source: Webull close
-  diluted_shares_m: 97.5
+  diluted_shares_m: 95.5
 balance_sheet:
-  short_term_debt: 27
-  long_term_debt: 884
-  lease_liabilities: 76
-  cash: 160
+  short_term_debt: 2
+  long_term_debt: 923
+  lease_liabilities: 106
+  cash: 167
   short_term_investments: 0
   operating_cash_needed: 30
   minority_interest: 1
