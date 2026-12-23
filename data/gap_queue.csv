@@ -2059,7 +2059,7 @@ G-2057,FMND,Ruanyun Edai Technology Inc.,software,Software,Nasdaq,8,under $300M,
 G-2058,MGRX,"MANGOCEUTICALS, INC.",healthcare_services,Home health and other health services,Nasdaq,8,under $300M,0,no,158294,yes,,,False,Duet tech large,done: Too hard
 G-2059,BTLN,"Brightline Interactive, Inc./NV",it_services,IT services,Nasdaq,8,under $300M,2,no,65370,,,losing money,False,Duet,done: Too hard (loss-making)
 G-2060,AMTD,AMTD IDEA GROUP,banks,Specialty and consumer finance,NYSE,8,under $300M,26,yes,51665,,fail,dilution 22%/yr; data gaps: balance sheet stale (2020) and in HKD; no insider data,True,Duet,"done: Too hard, data can't be checked (Duet HC large lane)"
-G-2061,YHGJ,YUNHONG GREEN CTI LTD.,materials,Rubber and plastics,Nasdaq,7,under $300M,20,no,534237,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-2061,YHGJ,YUNHONG GREEN CTI LTD.,materials,Rubber and plastics,Nasdaq,7,under $300M,20,no,534237,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-2062,SKYQ,Sky Quarry Inc.,business_services,Waste management,Nasdaq,7,under $300M,0,no,247404,yes,,,False,Duet tech large,done: Too hard
 G-2063,ASTI,"Ascent Solar Technologies, Inc.",semiconductors,Semiconductors,Nasdaq,7,under $300M,0,no,189243,yes,,,False,Duet tech large,done: Too hard
 G-2064,BNKK,"BONK, INC.",banks,Specialty and consumer finance,Nasdaq,7,under $300M,9,no,2813687,,,losing money,False,Duet,"done: Too hard, losing money (Duet HC large lane)"
