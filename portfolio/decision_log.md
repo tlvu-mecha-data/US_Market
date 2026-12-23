@@ -264,3 +264,6 @@ Buy price $16.60 vs $23.55 (Dec 23), ~11%/yr; intrinsic ~$27.66. Owner earnings 
 ## 2026-12-23 — SOGP — Too hard (Duet, gap queue micro-cap)
 - SOGP: Too hard. Recent results could not be verified (data stops in 2023, when it was losing money).
 - Revisit: once recent audited results can be read.
+
+## 2026-12-23 — CGEN (Compugen): Too hard (Duet, gap queue micro-caps)
+Israeli antibody discovery company. Profitable only in 2025 ($35M) on partner milestone payments; losses every year 2021-24 ($14-34M). Revenue depends on partners (AstraZeneca, Gilead) hitting trial milestones. Cash and deposits $117.5M (~$1.24 a share) vs $1.92 price (Dec 23), no debt.

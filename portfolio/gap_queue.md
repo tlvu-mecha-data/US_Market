@@ -969,7 +969,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0957 | IMPP | Imperial Petroleum Inc./Marshall Islands | transportation | 184 | 270 | yes | 999K |  | fail | dilution 62%/yr; insiders 9% | Duet | open |
 | G-0958 | PALI | PALISADE BIO, INC. | pharma_biotech | 183 | 1 | no | 2,531K | yes |  |  | Duet | open |
 | G-0959 | DIBS | 1stdibs.com, Inc. | retail | 183 | 92 | no | 783K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
-| G-0960 | CGEN | COMPUGEN LTD | pharma_biotech | 183 | 76 | yes | 596K |  | pass | insiders 0% | Duet | claimed (HC large lane) |
+| G-0960 | CGEN | COMPUGEN LTD | pharma_biotech | 183 | 76 | yes | 596K |  | pass | insiders 0% | Duet | done: Too hard, milestone revenue (Duet HC large lane) |
 | G-0961 | KLTR | KALTURA INC | software | 183 | 185 | no | 373K |  |  | losing money | Duet | open |
 | G-0962 | ECBK | ECB Bancorp, Inc. /MD/ | banks | 182 | 41 | yes | 281K |  | pass | insiders 11% | Duet | open |
 | G-0963 | LARK | LANDMARK BANCORP INC | banks | 181 | 76 | yes | 498K |  | pass | insiders 29% | Duet | open |
