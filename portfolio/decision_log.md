@@ -22,3 +22,8 @@ Murphy asked to continue studying; these four had been left out because Webull r
 
 - Buy $2.59 → $2.37 (real weaker at R$5.67 vs ~R$5.08 in the model; book $3.09, EPS $0.40). Price $2.47, ~4% above. Still Watch. Post-election Brazil sell-off; NPL rising.
 
+## 2026-12-23 — Second look at four names near the buy price (Duet, at Murphy's ask to continue)
+- MOMO (Hello Group): Buy holds; buy $5.48 → $5.04 vs $4.14. Q4 guide -13% to -17% (China ~-30%); owner earnings $95M → $78M; price still below haircut cash.
+- TAL: Watch; buy $11.55 → $11.06 vs $9.99. $1B moved into undisclosed long-term investments ($190M fair-value loss in Q2); now counted at 25%. Buybacks nearly stopped; CFO sold ~$2M of stock Nov 9. Wait for Q3 FY2027 (late Jan).
+- YALA (Yalla): Watch; buy $5.98 → $5.42 vs $6.02. Marketing +73% for new games, more spending in H1 2027; owner earnings $87M → $73M.
+- TME (Tencent Music): Watch; buy $10.03 → $9.38 vs $10.50. Music growth +10% partly from the Ximalaya purchase; ByteDance's Qishui Music +69% users; growth 6% → 4%.

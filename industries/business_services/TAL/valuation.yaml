@@ -9,7 +9,7 @@ status: watch
 too_hard_reason: ""
 risk: high                 # China education policy (2021 tutoring ban), VIE structure, noisy investment gains/losses; MOS 40%
 tailwind: neutral
-updated: "2026-12-22"
+updated: "2026-12-23"
 source: "Webull annual statements FY2021-FY2026 (years end 28/29 Feb, USD), quarterly to Q2 FY2027 (31 Aug 2026), balance sheet 31 Aug 2026, cash flow FY2024-26. Checked against the Q2 FY2027 results 6-K (SEC, Oct 2026): 551.9M diluted ADS, deferred revenue $930.4M, SBC $23.4M in six months, other income/expense = fair-value swings on investments, high tax = deferred withholding tax on profits sent out of China. No 20-F read. SEC EDGAR companyfacts not used."
 notes: "Deep dive 2026-12-22 (Duet). Revenue $4.50B (FY2021) -> $4.39B (FY2022) -> $1.02B (FY2023, after China's 2021 tutoring ban) -> $1.49B -> $2.25B -> $3.01B (FY2026). Op. income -$89M (FY2023), -$116M, -$16M, $233M (FY2026); TTM $497M. Net income FY2026 $531M and Q1 FY2027 $408M are inflated by investment gains; Q2 FY2027 -$47M after -$190M other losses. Cash + ST investments $2.75B, LT investments $1.80B, debt $30M (31 Aug 2026). Buybacks $644M in FY2026. ~184M diluted shares = ~552M ADS."
 
@@ -28,7 +28,7 @@ balance_sheet:
   short_term_investments: 0
   operating_cash_needed: 930     # deferred revenue (prepaid tuition) $930.4M at 31 Aug 2026 [Fact, 6-K]
   minority_interest: 0
-  non_operating_assets: 902      # LT investments $1.80B (fair-value swings) at 50% [Inference]
+  non_operating_assets: 451  # LT investments $1.80B at 25% (was 50%): second look 2026-12-23. ~$1B moved from cash into undisclosed long-term investments in 6 months, with a $190M fair-value loss in Q2 FY2027; the 20-F does not break them down [Inference]
 
 history:
   - {year: 2021, revenue: 4496, net_income: -116, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}

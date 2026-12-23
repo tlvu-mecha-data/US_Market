@@ -4,10 +4,10 @@
 |---|---|
 | Industry | software (Chinese social, dating and live-streaming apps (Momo, Tantan) and fast-growing overseas apps) |
 | Exchange | Nasdaq (ADS) [Reference] |
-| Updated | 2026-12-22 |
+| Updated | 2026-12-23 |
 | Status | **Buy (price below buy price)** |
-| Intrinsic value (USD/share) | $9.13 |
-| Buy price (USD/share) | **$5.48** (price $4.085 on 2026-12-22) |
+| Intrinsic value (USD/share) | $8.39 (was $9.13; second look 2026-12-23) |
+| Buy price (USD/share) | **$5.04** (price $4.14 on 2026-12-23; was $5.48) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~7% on RMB11.0B equity, most of it cash [Inference from Webull] |
 | $ earned per $1 retained | Passes on cash: net income fell from RMB1.96B (2023) to RMB0.80B (2025), but net cash alone (~$5 per ADS after a 30% cut) is above the price |
@@ -60,3 +60,14 @@ Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
 - **Payouts:** $47.9M dividends in 2025; 2026 to Sep: RMB280.6M dividends and RMB505.1M buybacks [Fact].
 - **Still profitable:** Q3 2026 GAAP operating income RMB232.7M [Fact].
 - **Result:** leaving out the restricted cash and the loan together and counting the rest at 70% gives ~$0.84B of usable cash, the same as before (~$0.83B). **Buy price $5.48 holds.**
+
+## Second look (2026-12-23)
+
+**Verdict: Buy (small position) holds. Buy price $5.48 → $5.04; price $4.14 (Webull, Dec 23).**
+
+- **Latest filings:** Q3 2026 results 6-K (Dec 7, 2026) and the FY2025 20-F (Apr 28, 2026). Q4 2026 revenue guidance RMB2.14-2.24B, down 13-17% y/y; China revenue guided down ~30% while overseas growth slows to the low 30s % [Reference: finviz summary of the release and call]. Management did not repeat its full-year margin target and said top spenders kept weakening after September, and it will pay agencies a higher revenue share [Reference].
+- **Buybacks and dividends:** 71.6M ADS bought back in total at ~$6.14 average; only $44.5M of the program is left. Dividends RMB280.6M and buybacks RMB505.1M in 2026 to September [Fact; release].
+- **Insiders and holders:** only small director share grants in 2026 (Webull insider data); no meaningful insider buying or selling. Founder Tang Yan keeps voting control [Reference].
+- **China and ADR risk:** about 74% of cash sits in the PRC companies and pays 10% withholding tax when sent out (20-F). VIE structure. No new US delisting step found: PCAOB inspections of China auditors have continued since the 2022 agreement [Reference: Mayer Brown, Sep 2026].
+- **Biggest business risk:** the China apps shrinking faster than overseas apps grow (Q4: China ~-30%).
+- **Change:** owner earnings cut from ~$95M to ~$78M for the weaker Q4 outlook. Value $9.13 → $8.39 a share. The price is still below the cash after a 30% haircut, so the buy price stays well above the price.

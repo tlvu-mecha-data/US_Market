@@ -1,6 +1,6 @@
 # TAL Education (TAL, ADS) — research
 
-Updated: 2026-12-22 · Outcome: **Watch**, buy price **$12.45** per ADS (price $9.97, Dec 21 close: ~20% below the buy price) · Risk: high (MOS 40%) · Industry: education services (China)
+Updated: 2026-12-23 · Outcome: **Watch**, buy price **$11.06** per ADS (price $9.99, Dec 23; was $12.45, then $11.55 after the Dec 22 correction) · Risk: high (MOS 40%) · Industry: education services (China)
 
 Lean deep dive (Duet, consumer discretionary lane, part 4). Numbers: Webull statements (USD; fiscal years end Feb), checked against the Q2 FY2027 results 6-K filed with the SEC (Oct 2026). [Fact, 6-K] 3 ADS = 1 Class A share; 551.9M diluted ADS.
 
@@ -47,3 +47,15 @@ Lean deep dive (Duet, consumer discretionary lane, part 4). Numbers: Webull stat
 
 ## Correction 2026-12-22 (interest on cash counted twice)
 - Owner earnings changed from 360 to 326 ($M): interest on cash (~$47M) taken out, since cash is added separately: op. income $497M x 70% less capex above D&A. Buy price $12.45 -> $11.55 (price $9.97).
+
+## Second look (2026-12-23)
+
+**Verdict: Watch (price below the buy price). Buy price $11.55 → $11.06; price $9.99 (Webull, Dec 23).**
+
+- **Latest filings:** Q2 FY2027 results 6-K (Oct 29, 2026) and the FY2026 20-F (Jun 12, 2026). Q2 revenue $994.6M (+15.5%), operating income $235.9M (+145%), but a $47.4M net loss from a $189.7M fair-value loss on investments [Fact; release]. No guidance given. Next results (Q3 FY2027) due late January 2027.
+- **Where the cash went:** cash and short-term investments fell from $3,239M (Feb 2026) to $2,749M (Aug 2026) while long-term investments rose from $828M to $1,803M. The 20-F does not break the long-term investments down. About 71% of cash is held in the PRC companies (20-F holding-company schedule) [Fact; my arithmetic].
+- **Buybacks and dividends:** buybacks slowed sharply: only ~$2.0M bought between Jul 29 and Oct 23, 2026, versus $644M in FY2026. First dividend of $0.10 per ADS (~$55M) paid Dec 18, 2026. Program allows up to ~$393.7M to Jul 2027 [Fact; release].
+- **Insiders:** CFO Alex Peng sold 193,567 shares at $10.16 on Nov 9, 2026, and smaller sales by other officers in April and October 2026 (Webull insider data). No insider buying [Fact].
+- **China and ADR risk:** the 20-F still lists the 2021 tutoring rules (including possible use against high-school tutoring), local permits for non-academic tutoring, generative-AI filings, CSRC rules for overseas offerings and HFCAA. VIE structure [Fact; 20-F].
+- **Biggest business risk:** a new turn in China's tutoring policy; second, capital going into investments nobody outside can value.
+- **Change:** long-term investments now counted at 25% instead of 50%, because $1B moved there in six months with a $190M loss and no breakdown. Value $19.25 → $18.44. The buy price stays above the price, but I'd keep it at Watch until the Q3 results (late January) show what the investments are and whether buybacks resume.
