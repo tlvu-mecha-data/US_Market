@@ -1313,7 +1313,7 @@ G-1311,QMLS,"QumulusAI, Inc.",it_services,IT services and systems,Nasdaq,77,unde
 G-1312,FATN,Fatpipe Inc/UT,software,Software,Nasdaq,77,under $300M,21,yes,216780,,pass,insiders 47%,False,Duet,done: Too hard (earnings ahead of cash)
 G-1313,AGPU,AXE COMPUTE INC.,banks,Specialty and consumer finance,Nasdaq,76,under $300M,11,no,1376892,,,losing money,False,Duet,claimed (HC large lane)
 G-1314,FLYX,FLYEXCLUSIVE INC.,transportation,Airlines,NYSE,75,under $300M,429,no,198412,,,losing money,False,Duet,claimed (mid/small tech lane)
-G-1315,LODE,Comstock Inc.,materials,Specialty chemicals and coatings,NYSE,75,under $300M,1,no,2135561,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-1315,LODE,Comstock Inc.,materials,Specialty chemicals and coatings,NYSE,75,under $300M,1,no,2135561,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-1316,RANI,"Rani Therapeutics Holdings, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,75,under $300M,7,no,962809,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1317,SRFM,SURF AIR MOBILITY INC.,transportation,Airlines,NYSE,75,under $300M,118,no,2181865,,,losing money,False,Duet,claimed (mid/small tech lane)
 G-1318,CPSH,CPS TECHNOLOGIES CORP/DE/,materials,"Glass, cement and stone",Nasdaq,75,under $300M,33,yes,354042,,pass,insiders 18%,False,Duet,"done (consumer large lane, 2026-12-23)"
