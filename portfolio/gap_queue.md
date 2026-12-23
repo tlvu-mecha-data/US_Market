@@ -1411,7 +1411,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1399 | SEV | Aptera Motors Corp | autos | 60 |  | no | 361K | yes |  |  | Duet | open |
 | G-1400 | TREO | Tactical Resources Corp. | materials | 59 |  |  | 341K | yes |  |  | Duet | open |
 | G-1401 | YIBO | Planet Image International Ltd | tech_hardware | 59 | 69 | no | 5K |  |  | losing money; thin trading ~$5K/day | Duet | open |
-| G-1402 | GNSS | Genasys Inc. | tech_hardware | 59 | 61 | yes | 259K |  | pass | insiders 11% | Duet | open |
+| G-1402 | GNSS | Genasys Inc. | tech_hardware | 59 | 61 | yes | 259K |  | pass | insiders 11% | Duet | claimed (mid/small tech lane) |
 | G-1403 | BSIN | BIG SKY INDUSTRIAL INC. | energy | 59 | 7 | no | 2,685K |  |  | losing money | Duet | open |
 | G-1404 | VAI | Valor Energy Inc | business_services | 59 | 2 | no | 135K |  |  | losing money | Duet | open |
 | G-1405 | NRT | NORTH EUROPEAN OIL ROYALTY TRUST | energy | 58 | 10 | yes | 188K |  | pass | insiders 3% | Duet | open |
@@ -1446,7 +1446,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1434 | GOSS | Gossamer Bio, Inc. | pharma_biotech | 55 | 78 | no | 2,971K |  |  | losing money | Duet | open |
 | G-1435 | ECOR | electroCore, Inc. | medical_devices | 55 | 38 | no | 724K |  |  | losing money | Duet | open |
 | G-1436 | CLLS | Cellectis S.A. | pharma_biotech | 55 | 13 | no | 36K |  |  | losing money; thin trading ~$36K/day | Duet | open |
-| G-1437 | SNT | Senstar Technologies Corp | tech_hardware | 54 | 40 | yes | 150K |  | pass | insiders 0% | Duet | open |
+| G-1437 | SNT | Senstar Technologies Corp | tech_hardware | 54 | 40 | yes | 150K |  | pass | insiders 0% | Duet | claimed (mid/small tech lane) |
 | G-1438 | NAKA | Nakamoto Inc. | banks | 54 | 43 | no | 767K |  |  | losing money | Duet | open |
 | G-1439 | LINK | INTERLINK ELECTRONICS INC | tech_hardware | 54 | 13 | no | 239K |  |  | losing money | Duet | open |
 | G-1440 | AASE | Agassi Sports Entertainment Corp. | retail | 54 |  | no | 352K | yes |  |  | Duet | open |
@@ -1482,7 +1482,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1470 | TNXP | Tonix Pharmaceuticals Holding Corp. | pharma_biotech | 50 | 44 | no | 2,277K |  |  | losing money | Duet | open |
 | G-1471 | SPWR | SunPower Inc. | building_construction | 50 | 599 | no | 5,441K |  |  | losing money | Duet | open |
 | G-1472 | TNYA | Tenaya Therapeutics, Inc. | pharma_biotech | 49 | 3 | no | 1,147K |  |  | losing money | Duet | open |
-| G-1473 | NTWK | NETSOL TECHNOLOGIES INC | software | 49 | 76 | yes | 374K |  | pass | insiders 25% | Duet | open |
+| G-1473 | NTWK | NETSOL TECHNOLOGIES INC | software | 49 | 76 | yes | 374K |  | pass | insiders 25% | Duet | claimed (mid/small tech lane) |
 | G-1474 | NRDY | Nerdy Inc. | business_services | 49 | 175 | no | 86K |  |  | losing money | Duet | open |
 | G-1475 | JZXN | Jiuzi Holdings, Inc. | retail | 49 | 909 | no | 47K |  |  | losing money; thin trading ~$47K/day | Duet | open |
 | G-1476 | OESX | ORION ENERGY SYSTEMS, INC. | tech_hardware | 49 | 94 | no | 248K |  |  | losing money | Duet | open |
@@ -1515,7 +1515,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1503 | COCH | Envoy Medical, Inc. | medical_devices | 45 | 0 | no | 174K | yes |  |  | Duet | open |
 | G-1504 | WWR | WESTWATER RESOURCES, INC. | materials | 44 |  | no | 259K | yes |  |  | Duet | open |
 | G-1505 | ANTA | Antalpha Platform Holding Co | payments | 44 | 73 | yes | 21K |  | pass | insiders 10%; thin trading ~$21K/day | Duet | open |
-| G-1506 | GMHS | Gamehaus Holdings Inc. | it_services | 44 | 147 | yes | 89K |  | pass | buybacks -6%/yr; insiders 16% | Duet | open |
+| G-1506 | GMHS | Gamehaus Holdings Inc. | it_services | 44 | 147 | yes | 89K |  | pass | buybacks -6%/yr; insiders 16% | Duet | claimed (mid/small tech lane) |
 | G-1507 | FRMM | FORUM MARKETS Inc | banks | 44 | 9 | no | 341K |  |  | losing money | Duet | open |
 | G-1508 | KFFB | Kentucky First Federal Bancorp | banks | 44 | 12 | yes | 15K |  | pass | insiders 6%; thin trading ~$15K/day | Duet | open |
 | G-1509 | SAIH | SAIHEAT Ltd | banks | 44 | 1 | no | 138K | yes |  |  | Duet | open |
@@ -1539,7 +1539,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1527 | AIRG | AIRGAIN INC | tech_hardware | 42 | 53 | no | 145K |  |  | losing money | Duet | open |
 | G-1528 | NPT | Texxon Holding Ltd | business_services | 42 | 484 | no | 5K |  |  | losing money; thin trading ~$5K/day | Duet | open |
 | G-1529 | YDDL | One & one Green Technologies. INC | business_services | 42 | 33 | yes | 20K |  | pass | data gaps: no balance sheet and no insider holdings (empty/null after r; thin trading ~$20K/day | Duet | open |
-| G-1530 | WIMI | WiMi Hologram Cloud Inc. | software | 42 | 109 | yes | 31,312K |  | pass | buybacks -52%/yr; insiders 0%; data gaps: no balance sheet; CNY | Duet | open |
+| G-1530 | WIMI | WiMi Hologram Cloud Inc. | software | 42 | 109 | yes | 31,312K |  | pass | buybacks -52%/yr; insiders 0%; data gaps: no balance sheet; CNY | Duet | claimed (mid/small tech lane) |
 | G-1531 | GRCE | Grace Therapeutics, Inc. | pharma_biotech | 42 | 0 | no | 249K | yes |  |  | Duet | open |
 | G-1532 | ESYN | EnerSyn Global Inc. | healthcare_services | 42 | 0 | no | 4,981K | yes |  |  | Duet | open |
 | G-1533 | TPCS | TECHPRECISION CORP | industrial_machinery | 42 | 32 | no | 275K |  |  | losing money | Duet | open |

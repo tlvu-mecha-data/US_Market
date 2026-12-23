@@ -1400,7 +1400,7 @@ G-1398,PVL,Permianville Royalty Trust,energy,Oil and gas producers,NYSE,60,under
 G-1399,SEV,Aptera Motors Corp,autos,Auto makers,Nasdaq,60,under $300M,,no,360771,yes,,,False,Duet,open
 G-1400,TREO,Tactical Resources Corp.,materials,Metals mining,Nasdaq,59,under $300M,,,340684,yes,,,True,Duet,open
 G-1401,YIBO,Planet Image International Ltd,tech_hardware,Networking and peripherals,Nasdaq,59,under $300M,69,no,5284,,,losing money; thin trading ~$5K/day,True,Duet,open
-G-1402,GNSS,Genasys Inc.,tech_hardware,Appliances and consumer electronics,Nasdaq,59,under $300M,61,yes,259019,,pass,insiders 11%,False,Duet,open
+G-1402,GNSS,Genasys Inc.,tech_hardware,Appliances and consumer electronics,Nasdaq,59,under $300M,61,yes,259019,,pass,insiders 11%,False,Duet,claimed (mid/small tech lane)
 G-1403,BSIN,BIG SKY INDUSTRIAL INC.,energy,Oil and gas producers,Nasdaq,59,under $300M,7,no,2684692,,,losing money,False,Duet,open
 G-1404,VAI,Valor Energy Inc,business_services,Auto services and rental,Nasdaq,59,under $300M,2,no,135091,,,losing money,False,Duet,open
 G-1405,NRT,NORTH EUROPEAN OIL ROYALTY TRUST,energy,Oil and gas royalty trusts,NYSE,58,under $300M,10,yes,187675,,pass,insiders 3%,False,Duet,open
@@ -1435,7 +1435,7 @@ G-1433,SERA,"SERA PROGNOSTICS, INC.",healthcare_services,Medical labs,Nasdaq,55,
 G-1434,GOSS,"Gossamer Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,55,under $300M,78,no,2970961,,,losing money,False,Duet,open
 G-1435,ECOR,"electroCore, Inc.",medical_devices,Medical devices and supplies,Nasdaq,55,under $300M,38,no,723866,,,losing money,False,Duet,open
 G-1436,CLLS,Cellectis S.A.,pharma_biotech,Pharma and biotech,Nasdaq,55,under $300M,13,no,35943,,,losing money; thin trading ~$36K/day,True,Duet,open
-G-1437,SNT,Senstar Technologies Corp,tech_hardware,Communications equipment,Nasdaq,54,under $300M,40,yes,150303,,pass,insiders 0%,True,Duet,open
+G-1437,SNT,Senstar Technologies Corp,tech_hardware,Communications equipment,Nasdaq,54,under $300M,40,yes,150303,,pass,insiders 0%,True,Duet,claimed (mid/small tech lane)
 G-1438,NAKA,Nakamoto Inc.,banks,Specialty and consumer finance,Nasdaq,54,under $300M,43,no,766656,,,losing money,False,Duet,open
 G-1439,LINK,INTERLINK ELECTRONICS INC,tech_hardware,Networking and peripherals,Nasdaq,54,under $300M,13,no,239110,,,losing money,False,Duet,open
 G-1440,AASE,Agassi Sports Entertainment Corp.,retail,Drug and specialty stores,Nasdaq,54,under $300M,,no,352216,yes,,,False,Duet,open
@@ -1471,7 +1471,7 @@ G-1469,CRBP,"Corbus Pharmaceuticals Holdings, Inc.",pharma_biotech,Pharma and bi
 G-1470,TNXP,Tonix Pharmaceuticals Holding Corp.,pharma_biotech,Pharma and biotech,Nasdaq,50,under $300M,44,no,2277468,,,losing money,False,Duet,open
 G-1471,SPWR,SunPower Inc.,building_construction,"Specialty contractors (electrical, mechanical)",Nasdaq,50,under $300M,599,no,5440531,,,losing money,False,Duet,open
 G-1472,TNYA,"Tenaya Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,49,under $300M,3,no,1147134,,,losing money,False,Duet,open
-G-1473,NTWK,NETSOL TECHNOLOGIES INC,software,Software,Nasdaq,49,under $300M,76,yes,373807,,pass,insiders 25%,False,Duet,open
+G-1473,NTWK,NETSOL TECHNOLOGIES INC,software,Software,Nasdaq,49,under $300M,76,yes,373807,,pass,insiders 25%,False,Duet,claimed (mid/small tech lane)
 G-1474,NRDY,Nerdy Inc.,business_services,Education,NYSE,49,under $300M,175,no,86492,,,losing money,False,Duet,open
 G-1475,JZXN,"Jiuzi Holdings, Inc.",retail,Auto dealers and parts retail,Nasdaq,49,under $300M,909,no,46646,,,losing money; thin trading ~$47K/day,True,Duet,open
 G-1476,OESX,"ORION ENERGY SYSTEMS, INC.",tech_hardware,Appliances and consumer electronics,Nasdaq,49,under $300M,94,no,248239,,,losing money,False,Duet,open
@@ -1504,7 +1504,7 @@ G-1502,TLPH,"TALPHERA, INC.",pharma_biotech,Pharma and biotech,Nasdaq,45,under $
 G-1503,COCH,"Envoy Medical, Inc.",medical_devices,Medical devices and supplies,Nasdaq,45,under $300M,0,no,173839,yes,,,False,Duet,open
 G-1504,WWR,"WESTWATER RESOURCES, INC.",materials,Metals mining,NYSE,44,under $300M,,no,259082,yes,,,False,Duet,open
 G-1505,ANTA,Antalpha Platform Holding Co,payments,"Fund, SPAC, shell or no SEC industry code",Nasdaq,44,under $300M,73,yes,21126,,pass,insiders 10%; thin trading ~$21K/day,True,Duet,open
-G-1506,GMHS,Gamehaus Holdings Inc.,it_services,IT services and systems,Nasdaq,44,under $300M,147,yes,88974,,pass,buybacks -6%/yr; insiders 16%,True,Duet,open
+G-1506,GMHS,Gamehaus Holdings Inc.,it_services,IT services and systems,Nasdaq,44,under $300M,147,yes,88974,,pass,buybacks -6%/yr; insiders 16%,True,Duet,claimed (mid/small tech lane)
 G-1507,FRMM,FORUM MARKETS Inc,banks,Specialty and consumer finance,Nasdaq,44,under $300M,9,no,340908,,,losing money,False,Duet,open
 G-1508,KFFB,Kentucky First Federal Bancorp,banks,Banks,Nasdaq,44,under $300M,12,yes,15186,,pass,insiders 6%; thin trading ~$15K/day,False,Duet,open
 G-1509,SAIH,SAIHEAT Ltd,banks,Specialty and consumer finance,Nasdaq,44,under $300M,1,no,138141,yes,,,True,Duet,open
@@ -1528,7 +1528,7 @@ G-1526,EMPD,Empery Digital Inc.,banks,Specialty and consumer finance,Nasdaq,42,u
 G-1527,AIRG,AIRGAIN INC,tech_hardware,Communications equipment,Nasdaq,42,under $300M,53,no,144503,,,losing money,False,Duet,open
 G-1528,NPT,Texxon Holding Ltd,business_services,Industrial and other distribution,Nasdaq,42,under $300M,484,no,5464,,,losing money; thin trading ~$5K/day,True,Duet,open
 G-1529,YDDL,One & one Green Technologies. INC,business_services,Industrial and other distribution,Nasdaq,42,under $300M,33,yes,19791,,pass,data gaps: no balance sheet and no insider holdings (empty/null after r; thin trading ~$20K/day,True,Duet,open
-G-1530,WIMI,WiMi Hologram Cloud Inc.,software,Software,Nasdaq,42,under $300M,109,yes,31311985,,pass,buybacks -52%/yr; insiders 0%; data gaps: no balance sheet; CNY,True,Duet,open
+G-1530,WIMI,WiMi Hologram Cloud Inc.,software,Software,Nasdaq,42,under $300M,109,yes,31311985,,pass,buybacks -52%/yr; insiders 0%; data gaps: no balance sheet; CNY,True,Duet,claimed (mid/small tech lane)
 G-1531,GRCE,"Grace Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,42,under $300M,0,no,248640,yes,,,False,Duet,open
 G-1532,ESYN,EnerSyn Global Inc.,healthcare_services,Medical and drug distribution,Nasdaq,42,under $300M,0,no,4980740,yes,,,False,Duet,open
 G-1533,TPCS,TECHPRECISION CORP,industrial_machinery,Fabricated metal products,Nasdaq,42,under $300M,32,no,274560,,,losing money,False,Duet,open
