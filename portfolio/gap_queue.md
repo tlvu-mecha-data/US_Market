@@ -2411,7 +2411,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2399 | LCFY | Locafy Ltd | internet_platforms | 1 | 3 | no | 9K |  |  | losing money; thin trading ~$9K/day | Duet | done: Too hard (loss-making, price collapse, under $1) |
 | G-2400 | RBNE | Robin Energy Ltd. | transportation | 1 | 891 | no | 1,305K |  |  | losing money | Duet tech large | done: Too hard |
 | G-2401 | NTCL | NetClass Technology Inc | software | 1 | 27 | no | 70K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse) |
-| G-2402 | ITP | IT TECH PACKAGING, INC. | materials | 1 | 98 | no | 93K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-2402 | ITP | IT TECH PACKAGING, INC. | materials | 1 | 98 | no | 93K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-2403 | ELAB | PMGC Holdings Inc. | pharma_biotech | 1 | 6 | no | 59K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-2404 | ZCMD | Zhongchao Inc. | business_services | 1 | 497 | no | 1,891K |  |  | losing money | Duet tech large | done: Too hard |
 | G-2405 | ADGM | Adagio Medical Holdings, Inc. | medical_devices | 1 | 0 | no | 70K | yes |  |  | Duet tech large | done: Too hard |

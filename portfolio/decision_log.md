@@ -3352,3 +3352,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - 2026-12-23 (Duet, consumer large lane, gap queue) DSS: Too hard (leverage; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) KITT: Too hard (dilution; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) MTEN: Too hard (dilution; micro-cap caution check)
+- 2026-12-23 (Duet, consumer large lane, gap queue) ITP: Too hard (dilution; micro-cap caution check)
