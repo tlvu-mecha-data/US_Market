@@ -1402,7 +1402,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1386 | FBIO | Fortress Biotech, Inc. | pharma_biotech | 62 | 71 | yes | 390K |  | fail | dilution 68%/yr; insiders 32% | Duet | open |
 | G-1387 | CITR | CitroTech Inc. | materials | 62 | 2 | no | 96K |  |  | losing money | Duet | open |
 | G-1388 | MMLP | MARTIN MIDSTREAM PARTNERS L.P. | utilities | 61 | 807 | no | 156K |  |  | losing money | Duet | open |
-| G-1389 | CTW | CTW | it_services | 61 | 83 | no | 13K |  |  | losing money; thin trading ~$13K/day | Duet | claimed (mid/small tech lane) |
+| G-1389 | CTW | CTW | it_services | 61 | 83 | no | 13K |  |  | losing money; thin trading ~$13K/day | Duet | done: Too hard (loss-making) |
 | G-1390 | AUC | ATIF Holdings Ltd | business_services | 61 | 4 | no | 1,449K |  |  | losing money | Duet | open |
 | G-1391 | SRG | Seritage Growth Properties | real_estate | 61 | 10 | no | 245K |  |  | losing money | Duet | open |
 | G-1392 | NCEW | New Century Logistics (BVI) Ltd | transportation | 61 | 49 | no | 59K |  |  | losing money | Duet | open |

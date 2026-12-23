@@ -1387,7 +1387,7 @@ G-1385,ASPS,ALTISOURCE PORTFOLIO SOLUTIONS S.A.,business_services,"Business serv
 G-1386,FBIO,"Fortress Biotech, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,62,under $300M,71,yes,390201,,fail,dilution 68%/yr; insiders 32%,False,Duet,open
 G-1387,CITR,CitroTech Inc.,materials,Chemicals,NYSE,62,under $300M,2,no,96014,,,losing money,False,Duet,open
 G-1388,MMLP,MARTIN MIDSTREAM PARTNERS L.P.,utilities,Electric and gas utilities,Nasdaq,61,under $300M,807,no,156353,,,losing money,False,Duet,open
-G-1389,CTW,CTW,it_services,IT services and systems,Nasdaq,61,under $300M,83,no,12551,,,losing money; thin trading ~$13K/day,True,Duet,claimed (mid/small tech lane)
+G-1389,CTW,CTW,it_services,IT services and systems,Nasdaq,61,under $300M,83,no,12551,,,losing money; thin trading ~$13K/day,True,Duet,done: Too hard (loss-making)
 G-1390,AUC,ATIF Holdings Ltd,business_services,Management consulting and services,Nasdaq,61,under $300M,4,no,1448619,,,losing money,True,Duet,open
 G-1391,SRG,Seritage Growth Properties,real_estate,Real estate services and developers,NYSE,61,under $300M,10,no,245302,,,losing money,False,Duet,open
 G-1392,NCEW,New Century Logistics (BVI) Ltd,transportation,Logistics and travel services,Nasdaq,61,under $300M,49,no,59376,,,losing money,True,Duet,open
