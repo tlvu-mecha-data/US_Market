@@ -43,3 +43,35 @@ EV / owner earnings: ~$172m, growth 5% a year, exit 8x (China discount), 40% ret
 **Watch, buy price $17.21** (price $12.04 is below; high risk, keep any position small) [cut from $29.96 on 2026-12-23].
 
 Sources (second look): https://finviz.com/news/434519/yuanbao-inc-announces-third-quarter-2026-unaudited-financial-results ; https://finviz.com/news/434753/yuanbaos-record-margins-and-new-ad-revenue-mask-a-stalling-core-insurance-franchise
+
+
+## Third look (2026-12-23, deepest; Duet tech large lane)
+
+**Call: Wait. Buy price $17.21 holds (price $12.01, Webull close Dec 23).** The price is well below the buy price, but more than half of revenue depends on fees that new rules from Sep 30, 2026 may cut, and the Q3 report does not yet show their effect. Look again at the Q4 2026 results (about March 2027): if system-services fees hold near RMB780M a quarter, this becomes a buy; if they fall sharply, recompute.
+
+**Latest numbers** [Fact: Q3 2026 release, via Finviz; call summary, thecerbatgem, Dec 17, 2026]
+- Q3 2026 revenue RMB1.44B (+24%): system services (fees from insurers for technology and services) RMB788M, flat (RMB784M a year earlier); insurance distribution RMB429M (+15%); a new advertising line RMB219M, started in Q2, which made most of the growth.
+- Net income RMB450M (+21%, 31% margin); operating cash flow RMB574M; cash, deposits, restricted cash and short-term investments RMB5.32B at Sep 30 after the July dividend.
+- Selling and marketing fell 9% to RMB516M; operations costs rose 412% to RMB231M because of the ads business; income tax jumped to RMB73M (from RMB8M) on a higher tax rate.
+- Management: growth is "substantially subject to regulatory policies"; it is watching the new insurance and online-marketing rules and will adjust; no Q4 or 2027 guidance; it does not see product loss ratios (insurers hold them) and expects them to rise for the industry.
+
+**Who controls it** [Fact: F-1/A prospectus, 2025]
+- Founder, chairman and CEO Rui Fang holds about 39% of shares but about 91% of the votes (Class B shares carry 20 votes each). He also personally owns 79% of the VIE, Yuanbao Shuke (Beijing) Technology; a partnership owns the other 21%.
+- [Inference] Owners outside the founder have almost no say. The founder owning the VIE himself means the contracts, not share ownership, tie it to the listed company.
+- Insider trading: Webull has no record of founder sales or purchases in 2026 [Fact: Webull]. About 31M of 46M ADS-equivalent shares trade freely [Fact: Webull], so more shares can be sold after lockups [Inference].
+
+**Related deals and capital return** [Fact: Q3 release]
+- First dividend $1.26 per ADS (about $57M, July 2026); $15M buyback program, $4.1M used by Nov 30.
+- In October it bought about 591,000 ADS-equivalent shares for about $6.5M ($11.00 each) privately from an entity linked to an existing shareholder, HIKE Capital. [Inference] The price was below the market at the time of our study and the amount is small, but it is a deal with an insider-linked holder; the 20-F related-party note should be read. TODO: need the FY2025 20-F related-party and cash-location notes (filed Apr 30, 2026).
+- The prospectus said it did not plan to pay dividends [Fact: F-1/A]; it started one a year after listing. [Inference] Positive.
+
+**Concentration** [Fact: F-1/A risk factors]
+- A significant portion of revenue comes from a limited range of insurance products and a small group of insurers; fees are set or negotiated by the insurers. No percentages disclosed in the part we could read.
+
+**Bear case: what would make $17.21 wrong**
+1. The Sep 30, 2026 rules on non-auto insurance expenses and online financial marketing [Reference: Earnings Whispers] cut what insurers can pay for "system services", which are 55% of revenue and most of the profit.
+2. Customer costs rise again after the cut in marketing spend; Q3 margins came from spending less, not from cheaper customers [Inference].
+3. The new ad business has thin margins and needs public traffic platforms that can raise prices [Inference].
+4. China ADR, VIE and founder-control risks; cash location not yet checked.
+
+Numbers for the bear case [Inference]: market value about $553M (46.1M ADS at $12.01); cash after subtracting all current liabilities about $440M; so the business is priced at about $113M. Our stress case already halves owner earnings to $80M with no growth (buy $17.21). If system-services fees went to zero and only distribution and ads remained (about RMB650M a quarter of revenue, at perhaps a 10-15% margin), owner earnings would be roughly $35-55M a year, and value would still be about $15-17 per ADS. So the cash protects most of the downside; the main question is whether the rules cut deeper and the cash gets used on the ads push.
