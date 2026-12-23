@@ -1310,7 +1310,7 @@ G-1308,ARMP,"Armata Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,NYS
 G-1309,HSDT,Solana Co,banks,Specialty and consumer finance,Nasdaq,77,under $300M,15,yes,624288,,fail (dilution not checked),cash ~11 months of losses; insiders 4%,False,Duet,open
 G-1310,DFDV,DeFi Development Corp.,banks,Specialty and consumer finance,Nasdaq,77,under $300M,13,no,2493427,,,losing money,False,Duet,open
 G-1311,QMLS,"QumulusAI, Inc.",it_services,IT services and systems,Nasdaq,77,under $300M,30,no,427240,,,losing money,False,Duet,open
-G-1312,FATN,Fatpipe Inc/UT,software,Software,Nasdaq,77,under $300M,21,yes,216780,,pass,insiders 47%,False,Duet,claimed (mid/small tech lane)
+G-1312,FATN,Fatpipe Inc/UT,software,Software,Nasdaq,77,under $300M,21,yes,216780,,pass,insiders 47%,False,Duet,done: Too hard (earnings ahead of cash)
 G-1313,AGPU,AXE COMPUTE INC.,banks,Specialty and consumer finance,Nasdaq,76,under $300M,11,no,1376892,,,losing money,False,Duet,open
 G-1314,FLYX,FLYEXCLUSIVE INC.,transportation,Airlines,NYSE,75,under $300M,429,no,198412,,,losing money,False,Duet,open
 G-1315,LODE,Comstock Inc.,materials,Specialty chemicals and coatings,NYSE,75,under $300M,1,no,2135561,,,losing money,False,Duet,open
