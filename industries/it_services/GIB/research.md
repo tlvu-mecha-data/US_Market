@@ -23,7 +23,7 @@ Source: Webull annual statements (SEC site blocked from here). [Fact] Diluted EP
 - [Inference] Start from operating profit before interest, so interest is not counted with the cash: FY2026 pre-tax profit CAD 2,480M plus ~112M interest is ~2,590M, taxed at 27% is ~1,890M. Add back FY2026 restructuring (~80M after tax, it recurs some years, so only partly) and depreciation above capex and lease costs (~90M; right-of-use depreciation estimated ~150M, TODO exact from the annual report). That gives ~CAD 2.0B (~$1.46B). Stock pay is small and already a cost in profit. Growth 4% (acquisitions plus a little organic), then 3%; exit 12x like other IT services firms.
 
 ## 5. Retained earnings test
-- [Inference] CGI keeps little: most cash goes to buybacks and acquisitions. My count: about CAD 1.5B (USD-converted) kept over FY2023-FY2026 (profit after dividends and buybacks) while yearly profit rose ~$0.25B, so ~17 cents per $1 kept, a little below the 20-cent hurdle (warning). ROE on start-of-year equity averages ~20%.
+- [Inference] CGI keeps little: most cash goes to buybacks and acquisitions. My count: about $1.5B (converted to USD) kept over FY2023-FY2026 (profit after dividends and buybacks) while yearly profit rose ~$0.25B, so ~17 cents per $1 kept, a little below the 20-cent hurdle (warning). ROE on start-of-year equity averages ~20%.
 
 ## 6. Balance sheet
 - [Fact] 30 Sep 2026: cash CAD 0.50B, debt CAD 3.96B including ~0.6B of leases (counted as debt here), goodwill CAD 11.9B, equity CAD 10.4B (Webull). Net debt is about 1.4x yearly owner earnings, which is comfortable.
