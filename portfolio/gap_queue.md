@@ -135,7 +135,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0123 | MSGR | MSG Rangers Corp. | restaurants_leisure | 3,737 | 337 | no |  |  |  |  | Duet | done 2026-12-23: Too hard |
 | G-0124 | HTFL | Heartflow, Inc. | medical_devices | 3,737 | 239 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0125 | ELVN | Enliven Therapeutics, Inc. | pharma_biotech | 3,671 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0126 | AKO-A | ANDINA BOTTLING CO INC | beverages | 3,643 | 516 | yes |  |  |  |  | Duet | skipped (HC small lane: no Webull statements) |
+| G-0126 | AKO-A | ANDINA BOTTLING CO INC | beverages | 3,643 | 516 | yes |  |  |  |  | US_Market | done: Watch, buy $10.65 |
 | G-0127 | DLO | dLocal Ltd | business_services | 3,641 | 1,467 | yes |  |  |  |  | Duet | done: Watch, buy $8.25 |
 | G-0128 | SGRY | Surgery Partners, Inc. | healthcare_services | 3,608 | 3,361 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0129 | ELC | ENTERGY LOUISIANA, LLC | utilities | 3,605 |  | no |  | yes |  |  | Duet tech large | excluded: not common stock |
@@ -166,7 +166,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0154 | ~~NIC~~ | NICOLET BANKSHARES INC | banks | 2,971 | 589 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $86.98 |
 | G-0155 | ~~SPNT~~ | SiriusPoint Ltd | insurance | 2,954 | 3,162 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $14.43 |
 | G-0156 | CELC | Celcuity Inc. | healthcare_services | 2,919 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0157 | TLX | Telix Pharmaceuticals Ltd | pharma_biotech | 2,914 | 891 | yes |  |  |  |  | Duet | skipped (HC small lane: no Webull statements) |
+| G-0157 | TLX | Telix Pharmaceuticals Ltd | pharma_biotech | 2,914 | 891 | yes |  |  |  |  | US_Market | done: Too hard |
 | G-0158 | KYIV | Kyivstar Group Ltd. | telecom_cable | 2,854 | 1,332 | yes |  |  |  |  | Duet tech large | done: Watch |
 | G-0159 | ~~AB~~ | ALLIANCEBERNSTEIN HOLDING L.P. | asset_managers_brokers | 2,841 | 342 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $28.31 |
 | G-0160 | ~~LCLN~~ | Lincoln International, Inc. | asset_managers_brokers | 2,824 | 1,933 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Too hard |

@@ -4284,3 +4284,9 @@ Two Duet runs wrote up these five micro-cap financials the same day with differe
 - QNBC: buy $26.93 → $24.97 (ROE 12%, margin of safety 45% for CRE ~429% of capital). Price $37.92. Wait.
 - FUNC: buy $26.35 unchanged; cleanest of the banks (CRE 248%, CET1 13.6%). Price $38.12. Wait.
 - BOTJ: buy $15.36 → $11.80 (ROE 12%, margin of safety 45%: CRE ~409% of capital, bond losses ~31% of equity, thin capital). Price $22.96. Pass for now.
+
+## 2026-12-23 — AKO-A (Andina, Coca-Cola bottler) — Watch, buy $10.65 (US_Market, gap queue)
+- Price $23.49. ROE on start-of-year equity 21% average, 28% in 2025; net debt 1.1x EBITDA. About 15.5x owner earnings, ~4.8%/yr at today's price. Class A is cheaper than Class B for the same profits. Coca-Cola licences come up for renewal from Jan 2027.
+
+## 2026-12-23 — TLX (Telix) — Too hard (US_Market, gap queue)
+- Growing imaging sales, but 2026 profit came from a one-off Regeneron payment; heavy trial spending and a pending merger with ITM.
