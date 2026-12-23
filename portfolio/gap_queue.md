@@ -640,19 +640,19 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0628 | CTEV | Claritev Corp | business_services | 430 | 1,018 | no | 3,254K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0629 | FMAO | FARMERS & MERCHANTS BANCORP INC | banks | 428 | 134 | yes | 1,865K |  |  |  | Duet | done (HC small lane, Watch $18.30) |
 | G-0630 | QVCG | QVC Group, Inc. | retail | 428 | 8,083 | yes | 5,005K |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
-| G-0631 | PBFS | Pioneer Bancorp, Inc./MD | banks | 427 | 107 | yes | 382K |  |  |  | Duet | claimed (HC small lane) |
+| G-0631 | PBFS | Pioneer Bancorp, Inc./MD | banks | 427 | 107 | yes | 382K |  |  |  | Duet | done (HC small lane, Rejected: ROE about 6%) |
 | G-0632 | SPRY | ARS Pharmaceuticals, Inc. | pharma_biotech | 426 | 122 | no | 6,189K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0633 | TLWR | Talawar Tx Inc. | pharma_biotech | 424 |  | no | 471K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0634 | ITIC | INVESTORS TITLE CO | insurance | 424 | 302 | yes | 7,167K |  |  |  | Duet | done (HC small lane, Watch $141.26) |
 | G-0635 | GYRE | GYRE THERAPEUTICS, INC. | pharma_biotech | 422 | 131 | no | 1,824K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0636 | CSHR | CoinShares PLC | asset_managers_brokers | 421 | 63 | yes | 3,807K |  |  |  | Duet | claimed (HC small lane) |
+| G-0636 | CSHR | CoinShares PLC | asset_managers_brokers | 421 | 63 | yes | 3,807K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0637 | STTK | Shattuck Labs, Inc. | pharma_biotech | 421 | 1 | no | 6,385K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0638 | ARVN | ARVINAS, INC. | pharma_biotech | 420 | 275 | no | 7,371K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0639 | AVTX | Avalo Therapeutics, Inc. | pharma_biotech | 420 | 0 | no | 12,867K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0640 | EMBC | Embecta Corp. | medical_devices | 419 | 1,070 | yes | 10,929K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0641 | TECX | Tectonic Therapeutic, Inc. | pharma_biotech | 419 |  | no | 4,186K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0642 | WTBA | WEST BANCORPORATION INC | banks | 418 | 107 | yes | 1,954K |  |  |  | Duet | done (HC small lane, Watch $12.33) |
-| G-0643 | GBC | GEORGIA BANKING CO INC | banks | 413 | 71 | yes | 6,002K |  |  |  | Duet | claimed (HC small lane) |
+| G-0643 | GBC | GEORGIA BANKING CO INC | banks | 413 | 71 | yes | 6,002K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0644 | ZOAR | Zoar Ltd | pharma_biotech | 412 |  |  | 71K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0645 | EVEX | Eve Holding, Inc. | aerospace_defense | 409 |  | no | 1,685K | yes |  |  | Duet tech large | done: Too hard |
 | G-0646 | CBK | Commercial Bancgroup, Inc. | banks | 408 | 96 | yes | 1,219K |  |  |  | Duet | done (HC small lane, Watch $19.25) |
