@@ -2042,3 +2042,6 @@ Crypto-treasury company losing money; price $0.82, below the $1 listing minimum.
 
 ## 2026-12-23 — EHTH (eHealth): Too hard (Duet, gap queue financial micro-caps)
 Online Medicare insurance broker losing money; price $0.23, down from $4.69 in a year, below the $1 listing minimum. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — PTIV (Pineapple Financial): Too hard (Duet, gap queue financial micro-caps)
+Mortgage brokerage losing money; price $0.29. Source: Webull snapshot and statements, Dec 23.
