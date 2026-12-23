@@ -1863,7 +1863,7 @@ G-1861,CCM,Concord Medical Services Holdings Ltd,healthcare_services,Physician a
 G-1862,FOXX,Foxx Development Holdings Inc.,tech_hardware,Networking and peripherals,Nasdaq,16,under $300M,50,no,94941,,,losing money,False,Duet,open
 G-1863,ACRV,"Acrivon Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,15,under $300M,,no,427639,yes,,,False,Duet,open
 G-1864,EFOI,"ENERGY FOCUS, INC/DE",tech_hardware,Appliances and consumer electronics,Nasdaq,15,under $300M,10,no,44635,,,losing money; thin trading ~$45K/day,False,Duet,open
-G-1865,FENG,Phoenix New Media Ltd,media_entertainment,TV and radio broadcasting,NYSE,15,under $300M,126,yes,11603,,pass,data gaps: no insider holdings data; thin trading ~$12K/day,True,Duet,claimed (mid/small tech lane)
+G-1865,FENG,Phoenix New Media Ltd,media_entertainment,TV and radio broadcasting,NYSE,15,under $300M,126,yes,11603,,pass,data gaps: no insider holdings data; thin trading ~$12K/day,True,Duet,"done: Too hard (thin trading, profits too thin)"
 G-1866,NCEL,NewcelX Ltd.,pharma_biotech,Pharma and biotech,Nasdaq,15,under $300M,,no,28945,yes,,thin trading ~$29K/day,True,Duet,open
 G-1867,MRKR,"Marker Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,15,under $300M,1,no,267036,,,losing money,False,Duet,open
 G-1868,BRAG,Bragg Gaming Group Inc.,it_services,IT services and systems,Nasdaq,15,under $300M,110,no,52713,,,losing money,True,Duet,open
