@@ -104,6 +104,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PXED](../industries/business_services/PXED/research.md) | business_services | neutral | $20.74 | 2026-12-23 | $29.03 | **$17.00** | 22.0% above | 12.8% | — | — | EV/OE 7.9x | 2026-12-23 |
 |  | [MRP](../industries/real_estate/MRP/research.md) | real_estate | neutral | $23.66 | 2026-12-23 | $27.69 | **$19.38** | 22.1% above | 17.2% | -0.6% | — | P/B 0.67x | 2026-12-23 |
 |  | [CAL](../industries/retail/CAL/research.md) | retail | negative | $9.14 | 2026-12-23 | $19.17 | **$7.47** | 22.3% above | 17.0% | 35.3% | — | EV/OE 7.1x | 2026-12-22 |
+|  | [KYIV](../industries/telecom_cable/KYIV/research.md) | telecom_cable | neutral | $12.52 | 2026-12-23 | $22.91 | **$10.24** | 22.3% above | 14.7% | 21.7% | — | EV/OE 9.7x | 2026-12-23 |
 |  | [FHI](../industries/asset_managers_brokers/FHI/research.md) | asset_managers_brokers | neutral | $58.78 | 2026-12-23 | $84.25 | **$47.94** | 22.6% above | 14.6% | 26.9% | — | EV/OE 10.4x | 2026-12-19 |
 |  | [PLAB](../industries/semiconductors/PLAB/research.md) | semiconductors | neutral | $19.05 | 2026-12-23 | $26.96 | **$15.53** | 22.7% above | 10.9% | — | 0.9% | EV/OE 8.2x | 2026-12-22 |
 |  | [BCC](../industries/business_services/BCC/research.md) | business_services | neutral | $55.40 | 2026-12-23 | $90.73 | **$45.06** | 22.9% above | 14.8% | 27.3% | -45.2% | EV/OE 8.2x | 2026-12-22 |
@@ -151,7 +152,6 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ERIC](../industries/tech_hardware/ERIC/research.md) | tech_hardware | neutral | $10.71 | 2026-12-23 | $12.73 | **$8.23** | 30.1% above | 11.4% | 6.9% | — | EV/OE 11.7x | 2026-12-22 |
 |  | [CARG](../industries/internet_platforms/CARG/research.md) | internet_platforms | tailwind | $32.46 | 2026-12-23 | $39.99 | **$24.91** | 30.3% above | 12.8% | 16.6% | — | EV/OE 14.9x | 2026-12-18 |
 |  | [PRI](../industries/insurance/PRI/research.md) | insurance | neutral | $259.05 | 2026-12-23 | $321.06 | **$198.80** | 30.3% above | 13.0% | 27.0% | 25.5% | P/B 2.80x | 2026-12-22 |
-|  | [KYIV](../industries/telecom_cable/KYIV/research.md) | telecom_cable | neutral | $12.52 | 2026-12-23 | $21.09 | **$9.61** | 30.3% above | 12.8% | 21.7% | — | EV/OE 10.3x | 2026-12-23 |
 |  | [XZO](../industries/software/XZO/research.md) | software | neutral | $14.13 | 2026-12-23 | $18.06 | **$10.84** | 30.4% above | 11.1% | — | — | EV/OE 11.7x | 2026-12-22 |
 |  | [JD](../industries/internet_platforms/JD/research.md) | internet_platforms | neutral | $26.96 | 2026-12-23 | $38.38 | **$20.66** | 30.5% above | 10.3% | — | -46.1% | EV/OE 8.9x | 2026-12-22 |
 |  | [ATAT](../industries/restaurants_leisure/ATAT/research.md) | restaurants_leisure | neutral | $37.78 | 2026-12-23 | $51.40 | **$28.95** | 30.5% above | 12.2% | — | 83.3% | EV/OE 17.3x | 2026-12-22 |

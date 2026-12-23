@@ -4262,3 +4262,7 @@ Two Duet runs wrote up these five micro-cap financials the same day with differe
 ## 2026-12-23 — YB — Third look: Wait, buy $17.21 holds (Duet tech large)
 - Founder Rui Fang has about 91% of votes and personally owns 79% of the VIE. System-services fees (55% of revenue) flat in Q3; new rules from Sep 30, 2026 may cut them. Bought shares privately from a HIKE Capital-linked entity at $11.00 in October.
 - Recheck at Q4 2026 results (about March 2027): buy if system-services fees hold near RMB780M a quarter.
+## 2026-12-23 — KYIV (Kyivstar) — deeper look: Watch, buy $10.24 (was $9.61); wait (Duet)
+- Murphy asked for a deeper look at the closest names. 3Q26: revenue $349M (+17.5% USD), EBITDA margin 54%, FCF $274M in nine months; guidance raised.
+- Caution: auditor's going-concern emphasis (war, sanctions, nationalization, cash limits); NBU bars dividends abroad under martial law; VEON owns 83.6%, LetterOne owners partly sanctioned; ~5% of network damaged, ~5% occupied.
+- Owner earnings ~$318M, ~9.7x EV. Buy $10.24; ~14.7%/yr at $12.52. Bear case about -3%/yr. Wait for $10.24 or easing of dividend limits.
