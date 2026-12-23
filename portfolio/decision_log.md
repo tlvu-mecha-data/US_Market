@@ -3224,3 +3224,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — CJMB — Too hard (Duet tech large, gap queue micro-cap)
 - CJMB: Too hard (dilution). revenue about $9M on the gap list; gap list screen: losing money; thin trading ~$47K/day; losses (EPS TTM -1.8); price $0.2333 vs a 52-week high of $5.61, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $3.4M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — AZI — Too hard (Duet tech large, gap queue micro-cap)
+- AZI: Too hard (dilution). revenue about $593M on the gap list; gap list screen: losing money; losses (EPS TTM -1537.53); price $2.59 vs a 52-week high of $2300, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; negative equity; Webull market value only about $4.3M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
