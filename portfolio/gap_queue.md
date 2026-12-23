@@ -1962,7 +1962,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1950 | IFBD | Infobird Co., Ltd | software | 12 | 7 | no | 13K |  |  | losing money; thin trading ~$13K/day | Duet | done: Too hard (loss-making) |
 | G-1951 | ALGS | Aligos Therapeutics, Inc. | pharma_biotech | 11 | 34 | no | 5,234K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1952 | EJH | E-Home Household Service Holdings Ltd | business_services | 11 | 1,339 | yes | 314K |  | pass (dilution not checked) | insiders 23%; data gaps: balance sheet stale (2020-06-30) | Duet | done (HC small lane, Too hard) |
-| G-1953 | PRT | PermRock Royalty Trust | energy | 11 | 3 | yes | 44K |  | pass | insiders 0%; thin trading ~$44K/day | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-1953 | PRT | PermRock Royalty Trust | energy | 11 | 3 | yes | 44K |  | pass | insiders 0%; thin trading ~$44K/day | Duet | done (consumer large lane, 2026-12-23) |
 | G-1954 | LOCL | Local Bounti Corporation/DE | materials | 11 | 53 | no | 11K |  |  | losing money; thin trading ~$11K/day | Duet | claimed (consumer large lane, 2026-12-23) |
 | G-1955 | BENF | Beneficient | banks | 11 | -39 | no | 21,064K | yes |  |  | Duet tech large | done: Too hard |
 | G-1956 | VHUB | VenHub Global, Inc. | industrial_machinery | 11 | 0 | no | 126K | yes |  |  | Duet tech large | done: Too hard |
