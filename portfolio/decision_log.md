@@ -1079,3 +1079,4 @@ Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net re
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) DLO: Watch, buy $8.25 vs $12.70 (~9.5%/yr; EM payments)
 ## 2026-12-23 — 13 screened HC/staples micro-caps (ELUT, DXR, ATNM, BYSI, SNWV, DDC, MBRX, BDMD, VESI, ADVB, TWG, IPST, ONCO) — Too hard (Duet gap queue)
 - The screen's 'profitable' came from one-offs or reverse-split per-share figures; all lose money from operations.
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) SIM: Too hard (ADS barely trades; controlled cyclical steel)

@@ -144,7 +144,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0132 | ABCL | AbCellera Biologics Inc. | pharma_biotech | 3,567 | 68 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0133 | VKTX | Viking Therapeutics, Inc. | pharma_biotech | 3,526 | 0 | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0134 | DNLI | Denali Therapeutics Inc. | pharma_biotech | 3,518 | 21 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0135 | SIM | GRUPO SIMEC, S.A.B. de C.V. | materials | 3,511 | 1,803 | yes |  |  |  |  | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0135 | SIM | GRUPO SIMEC, S.A.B. de C.V. | materials | 3,511 | 1,803 | yes |  |  |  |  | Duet | done (consumer large lane, 2026-12-23) |
 | G-0136 | ~~BNL~~ | Broadstone Net Lease, Inc. | real_estate | 3,506 | 484 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0137 | MBX | MBX Biosciences, Inc. | pharma_biotech | 3,481 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0138 | VIA | Via Transportation, Inc. | software | 3,432 | 526 | no |  |  |  |  | Duet tech large | done: Too hard |

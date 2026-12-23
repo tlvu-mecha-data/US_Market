@@ -133,7 +133,7 @@ G-0131,HG,"Hamilton Insurance Group, Ltd.",insurance,Property and casualty insur
 G-0132,ABCL,AbCellera Biologics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"3,567",over $1B,68,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0133,VKTX,"Viking Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,526",over $1B,0,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0134,DNLI,Denali Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"3,518",over $1B,21,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0135,SIM,"GRUPO SIMEC, S.A.B. de C.V.",materials,Steel and primary metals,NYSE,"3,511",over $1B,"1,803",yes,,,,,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0135,SIM,"GRUPO SIMEC, S.A.B. de C.V.",materials,Steel and primary metals,NYSE,"3,511",over $1B,"1,803",yes,,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0136,BNL,"Broadstone Net Lease, Inc.",real_estate,REITs and investment vehicles,NYSE,"3,506",over $1B,484,yes,,,,,False,Duet (mid/small financials lane),done
 G-0137,MBX,"MBX Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,481",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0138,VIA,"Via Transportation, Inc.",software,Software,NYSE,"3,432",over $1B,526,no,,,,,False,Duet tech large,done: Too hard
