@@ -2877,3 +2877,4 @@ by the screening code; move one here when a person has looked at it.
 | SKYA | banks | 2026-12-23 | unpredictable cash flow | SkyAI: Losing money; price $0.89, below the $1 listing minimum. (Webull, Duet) | n/a |
 | ANTA | payments | 2026-12-23 | unpredictable cash flow | Antalpha Platform: Bitcoin-backed lender (2025 IPO); last-12-month profit near zero; only ~3.8M of 24M shares trade; trading ~$21K a day. (Webull, Duet) | n/a |
 | FRMM | banks | 2026-12-23 | reverse splits | Forum Markets: Losing money; per-share data distorted by reverse splits. (Webull, Duet) | n/a |
+| KFFB | banks | 2026-12-23 | unpredictable cash flow | Kentucky First Federal Bancorp: Kentucky savings bank majority-owned by its mutual holding company; ROE under 4% FY2021-26 with a loss in FY2024; trading ~$15K a day. Price $5.47 vs book $6.30. (Webull, Duet) | n/a |

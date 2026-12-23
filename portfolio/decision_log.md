@@ -2437,3 +2437,6 @@ Bitcoin-backed lender (2025 IPO); last-12-month profit near zero; only ~3.8M of 
 
 ## 2026-12-23 — FRMM (Forum Markets): Too hard (Duet, gap queue financial micro-caps)
 Losing money; per-share data distorted by reverse splits. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — KFFB (Kentucky First Federal Bancorp): Too hard (Duet, gap queue financial micro-caps)
+Kentucky savings bank majority-owned by its mutual holding company; ROE under 4% FY2021-26 with a loss in FY2024; trading ~$15K a day. Price $5.47 vs book $6.30. Source: Webull snapshot and statements, Dec 23.
