@@ -3180,3 +3180,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — TSGB — Too hard (Duet tech large, gap queue micro-cap)
 - TSGB: Too hard (dilution). revenue about $43M on the gap list; gap list screen: losing money; losses (EPS TTM -148.386); price $5.18 vs a 52-week high of $226.8, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; Webull market value only about $4.7M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — ATXG — Too hard (Duet tech large, gap queue micro-cap)
+- ATXG: Too hard (unpredictable cash flow). revenue about $11M on the gap list; gap list screen: losing money; thin trading ~$27K/day; losses (EPS TTM -5.9384); Webull market value only about $4.8M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
