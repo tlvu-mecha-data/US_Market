@@ -2506,7 +2506,7 @@ G-2504,INV,"Innventure, Inc.",business_services,"Fund, SPAC, shell or no SEC ind
 G-2505,AYTU,"AYTU BIOPHARMA, INC",pharma_biotech,Pharma and biotech,Nasdaq,,no quote,66,,,,,,False,Duet,open
 G-2506,BOLD,"Boundless Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,,no quote,,,,yes,,,False,Duet tech large,done: Too hard
 G-2507,DRMA,"Dermata Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,,no quote,,,,yes,,,False,Duet tech large,done: Too hard
-G-2508,TRIB,TRINITY BIOTECH PLC,pharma_biotech,Pharma and biotech,Nasdaq,,no quote,,,,yes,,,True,Duet tech large,claimed
+G-2508,TRIB,TRINITY BIOTECH PLC,pharma_biotech,Pharma and biotech,Nasdaq,,no quote,,,,yes,,,True,Duet,open (has revenue; needs a full study)
 G-2509,AHT,ASHFORD HOSPITALITY TRUST INC,real_estate,REITs and investment vehicles,NYSE,,no quote,"1,104",,,,,,False,Duet,open
 G-2510,CHMI,Cherry Hill Mortgage Investment Corp,real_estate,REITs and investment vehicles,NYSE,,no quote,,,,yes,,,False,Duet tech large,done: Too hard
 G-2511,XPON,"Expion Energy, Inc.",tech_hardware,Electronic components,Nasdaq,,no quote,10,,,,,,False,Duet,open

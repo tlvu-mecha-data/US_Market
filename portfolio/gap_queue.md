@@ -2540,7 +2540,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2505 | AYTU | AYTU BIOPHARMA, INC | pharma_biotech |  | 66 |  |  |  |  |  | Duet | open |
 | G-2506 | BOLD | Boundless Bio, Inc. | pharma_biotech |  |  |  |  | yes |  |  | Duet tech large | done: Too hard |
 | G-2507 | DRMA | Dermata Therapeutics, Inc. | pharma_biotech |  |  |  |  | yes |  |  | Duet tech large | done: Too hard |
-| G-2508 | TRIB | TRINITY BIOTECH PLC | pharma_biotech |  |  |  |  | yes |  |  | Duet tech large | claimed |
+| G-2508 | TRIB | TRINITY BIOTECH PLC | pharma_biotech |  |  |  |  | yes |  |  | Duet | open (has revenue; needs a full study) |
 | G-2509 | AHT | ASHFORD HOSPITALITY TRUST INC | real_estate |  | 1,104 |  |  |  |  |  | Duet | open |
 | G-2510 | CHMI | Cherry Hill Mortgage Investment Corp | real_estate |  |  |  |  | yes |  |  | Duet tech large | done: Too hard |
 | G-2511 | XPON | Expion Energy, Inc. | tech_hardware |  | 10 |  |  |  |  |  | Duet | open |
