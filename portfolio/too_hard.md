@@ -2743,3 +2743,4 @@ by the screening code; move one here when a person has looked at it.
 | HYPD | banks | 2026-12-23 | unpredictable cash flow | Hyperion DeFi: Crypto-treasury company losing money on about $2M of revenue. (Webull, Duet) | n/a |
 | CCG | insurance | 2026-12-23 | reverse splits | Cheche Group: Chinese auto-insurance platform losing money; price swings ($4.11 to $33.25 in a year) after a reverse split; only ~1M shares trade. (Webull, Duet) | n/a |
 | AVX | banks | 2026-12-23 | unpredictable cash flow | AVAX One Technology: Crypto-treasury company losing money; price $3.07, down from $27.12 in a year. (Webull, Duet) | n/a |
+| COHN | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Cohen & Company: Small investment bank and SPAC sponsor; profit swings with deal and trading gains; share count up about 62% a year; price $8.51 vs book $21.24. (Webull, Duet) | n/a |

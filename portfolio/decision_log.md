@@ -2123,3 +2123,6 @@ Chinese auto-insurance platform losing money; price swings ($4.11 to $33.25 in a
 
 ## 2026-12-23 — AVX (AVAX One Technology): Too hard (Duet, gap queue financial micro-caps)
 Crypto-treasury company losing money; price $3.07, down from $27.12 in a year. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — COHN (Cohen & Company): Too hard (Duet, gap queue financial micro-caps)
+Small investment bank and SPAC sponsor; profit swings with deal and trading gains; share count up about 62% a year; price $8.51 vs book $21.24. Source: Webull snapshot and statements, Dec 23.
