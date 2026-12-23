@@ -2128,7 +2128,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2116 | AZIO | AZIO AI HOLDINGS, INC. | autos | 6 | 10 | no | 156K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2117 | CNSP | CNS Pharmaceuticals, Inc. | pharma_biotech | 6 |  | no | 40K | yes |  | thin trading ~$40K/day | Duet tech large | done: Too hard |
 | G-2118 | RAIN | Rain Enhancement Technologies Holdco, In | industrial_machinery | 6 | 0 | no | 49K | yes |  | thin trading ~$49K/day | Duet tech large | done: Too hard |
-| G-2119 | EBON | Ebang International Holdings Inc. | asset_managers_brokers | 6 | 7 | no | 15K |  |  | losing money; thin trading ~$15K/day | Duet | claimed (HC large lane) |
+| G-2119 | EBON | Ebang International Holdings Inc. | asset_managers_brokers | 6 | 7 | no | 15K |  |  | losing money; thin trading ~$15K/day | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-2120 | SCAG | Scage Future | autos | 6 | 14 | no | 1,250K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
 | G-2121 | XWEL | XWELL, Inc. | business_services | 6 | 33 | no | 26K |  |  | losing money; thin trading ~$26K/day | Duet | open |
 | G-2122 | NCI | Neo-Concept International Group Holdings | apparel_luxury | 6 | 50 | no | 223K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |

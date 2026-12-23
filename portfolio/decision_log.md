@@ -1690,3 +1690,6 @@ Prices Dec 23 (Webull). None has a steady profit record, so none gets a buy pric
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) CNXC: Too hard (large loss, debt, AI risk)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) PRG: Watch, buy $25.51 vs $45.54 (equity view, ~4.5%/yr)
 ## 2026-12-23 — LQDT Watch $14.34, QNST Watch $5.10; ARLO, AEHR Too hard (Duet gap queue, rows left by the stopped industrials lane)
+
+## 2026-12-23 — EBON (Ebang International): Too hard (Duet, gap queue financial micro-caps)
+Bitcoin-mining machine maker (China) losing money; price $0.93, ~$6M market value; trading only ~$15K a day. Source: Webull snapshot and statements, Dec 23.
