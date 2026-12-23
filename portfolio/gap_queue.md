@@ -812,7 +812,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0796 | AUNA | AUNA S.A. | healthcare_services | 262 | 1,421 | no | 662K |  |  | losing money | Duet | open |
 | G-0797 | CAMP | Camp4 Therapeutics Corp | pharma_biotech | 262 | 5 | no | 2,537K |  |  | losing money | Duet | open |
 | G-0798 | VABK | Virginia National Bankshares Corp | banks | 262 | 66 | yes | 711K |  | pass | insiders 16% | Duet | claimed |
-| G-0799 | FIRY | Firy Inc. | it_services | 261 | 123 | no | 3,800K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-0799 | FIRY | Firy Inc. | it_services | 261 | 123 | no | 3,800K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-0800 | INO | INOVIO PHARMACEUTICALS, INC. | pharma_biotech | 261 | 1 | no | 8,175K | yes |  |  | Duet | open |
 | G-0801 | CMTV | COMMUNITY BANCORP /VT | banks | 261 | 53 | yes | 940K |  | pass | insiders 15% | Duet | claimed |
 | G-0803 | RWAY | Runway Growth Finance Corp. | asset_managers_brokers | 259 | 136 | yes | 2,541K |  | pass | buybacks -4%/yr; insiders 6% | Duet | claimed |

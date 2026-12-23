@@ -799,7 +799,7 @@ G-0795,WRN,Western Copper & Gold Corp,materials,Metals mining,NYSE,262,under $30
 G-0796,AUNA,AUNA S.A.,healthcare_services,Physician and outpatient services,NYSE,262,under $300M,"1,421",no,662149,,,losing money,True,Duet,open
 G-0797,CAMP,Camp4 Therapeutics Corp,pharma_biotech,Pharma and biotech,Nasdaq,262,under $300M,5,no,2536932,,,losing money,False,Duet,open
 G-0798,VABK,Virginia National Bankshares Corp,banks,Banks,Nasdaq,262,under $300M,66,yes,710753,,pass,insiders 16%,False,Duet,claimed
-G-0799,FIRY,Firy Inc.,it_services,IT services and systems,NYSE,261,under $300M,123,no,3799508,,,losing money,False,Duet,claimed (mid/small tech lane)
+G-0799,FIRY,Firy Inc.,it_services,IT services and systems,NYSE,261,under $300M,123,no,3799508,,,losing money,False,Duet,done: Too hard (loss-making)
 G-0800,INO,"INOVIO PHARMACEUTICALS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,261,under $300M,1,no,8174766,yes,,,False,Duet,open
 G-0801,CMTV,COMMUNITY BANCORP /VT,banks,Banks,Nasdaq,261,under $300M,53,yes,939677,,pass,insiders 15%,False,Duet,claimed
 G-0802,PPIH,"Perma-Pipe International Holdings, Inc.",industrial_machinery,Industrial machinery,Nasdaq,260,under $300M,236,yes,2962034,,pass,insiders 14%,False,Duet,done: Too hard
