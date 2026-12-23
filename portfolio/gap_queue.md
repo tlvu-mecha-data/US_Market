@@ -875,7 +875,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0863 | SND | Smart Sand, Inc. | materials | 233 | 452 | yes | 925K |  | pass | buybacks -2%/yr; insiders 19% | Duet | done: Too hard |
 | G-0864 | ASYS | AMTECH SYSTEMS INC | industrial_machinery | 233 | 86 | yes | 4,203K |  | pass | insiders 6% | Duet | done: Too hard |
 | G-0865 | XPOF | Xponential Fitness, Inc. | restaurants_leisure | 232 | 272 | no | 2,399K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-0866 | AZ | A2Z CUST2MATE SOLUTIONS CORP. | industrial_machinery | 231 | 24 | no | 1,728K |  |  | losing money | Duet | claimed (consumer large lane, 2026-12-23) |
+| G-0866 | AZ | A2Z CUST2MATE SOLUTIONS CORP. | industrial_machinery | 231 | 24 | no | 1,728K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23) |
 | G-0867 | YSG | Yatsen Holding Ltd | food_household | 231 | 661 | no | 247K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-0868 | SJT | SAN JUAN BASIN ROYALTY TRUST | energy | 231 | 0 | no | 797K | yes |  |  | Duet tech large | done: Too hard |
 | G-0869 | BIOA | BioAge Labs, Inc. | pharma_biotech | 230 | 9 | no | 7,620K |  |  | losing money | Duet | done (HC small lane, Too hard) |

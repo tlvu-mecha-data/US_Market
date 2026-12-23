@@ -864,7 +864,7 @@ G-0862,AENT,ALLIANCE ENTERTAINMENT HOLDING CORP,business_services,Industrial and
 G-0863,SND,"Smart Sand, Inc.",materials,Construction materials (aggregates),Nasdaq,233,under $300M,452,yes,925411,,pass,buybacks -2%/yr; insiders 19%,False,Duet,done: Too hard
 G-0864,ASYS,AMTECH SYSTEMS INC,industrial_machinery,Industrial machinery,Nasdaq,233,under $300M,86,yes,4202780,,pass,insiders 6%,False,Duet,done: Too hard
 G-0865,XPOF,"Xponential Fitness, Inc.",restaurants_leisure,"Leisure, gaming and fitness",NYSE,232,under $300M,272,no,2399186,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23; Too hard row)"
-G-0866,AZ,A2Z CUST2MATE SOLUTIONS CORP.,industrial_machinery,Industrial machinery,Nasdaq,231,under $300M,24,no,1727819,,,losing money,True,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0866,AZ,A2Z CUST2MATE SOLUTIONS CORP.,industrial_machinery,Industrial machinery,Nasdaq,231,under $300M,24,no,1727819,,,losing money,True,Duet,"done (consumer large lane, 2026-12-23)"
 G-0867,YSG,Yatsen Holding Ltd,food_household,Household and personal products,NYSE,231,under $300M,661,no,246521,,,losing money,True,Duet,"done (HC small lane, Too hard)"
 G-0868,SJT,SAN JUAN BASIN ROYALTY TRUST,energy,Oil and gas royalty trusts,NYSE,231,under $300M,0,no,796620,yes,,,False,Duet tech large,done: Too hard
 G-0869,BIOA,"BioAge Labs, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,230,under $300M,9,no,7619993,,,losing money,False,Duet,"done (HC small lane, Too hard)"
