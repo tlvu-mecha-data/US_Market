@@ -43,7 +43,7 @@ G-0041,PACS,"PACS Group, Inc.",healthcare_services,Hospitals and care facilities
 G-0042,CBC,"Central Bancompany, Inc.",banks,Banks,Nasdaq,"8,077",over $1B,"1,118",yes,,,,,False,Duet (mid/small financials lane),claimed
 G-0043,MSGK,MSG Knickerbockers Corp.,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"7,972",over $1B,"1,160",no,,,,,False,Duet,done 2026-12-23: Too hard
 G-0044,COMP,"Compass, Inc.",real_estate,Real estate services and developers,NYSE,"7,891",over $1B,"12,630",yes,,,,,False,Duet (mid/small financials lane),claimed
-G-0045,PRMB,Primo Brands Corp,beverages,Beverages,NYSE,"7,853",over $1B,"6,795",yes,,,,,False,Duet,claimed (HC small lane)
+G-0045,PRMB,Primo Brands Corp,beverages,Beverages,NYSE,"7,853",over $1B,"6,795",yes,,,,,False,Duet,"done (HC small lane, Watch $2.27)"
 G-0046,KOD,Kodiak Sciences Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"7,557",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0047,AXSM,"Axsome Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"7,479",over $1B,866,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0048,FIG,"Figma, Inc.",software,Software,NYSE,"7,456",over $1B,"1,400",no,,,,,False,Duet tech large,done: Too hard

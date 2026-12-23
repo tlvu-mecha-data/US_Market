@@ -54,7 +54,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0042 | CBC | Central Bancompany, Inc. | banks | 8,077 | 1,118 | yes |  |  |  |  | Duet (mid/small financials lane) | claimed |
 | G-0043 | MSGK | MSG Knickerbockers Corp. | restaurants_leisure | 7,972 | 1,160 | no |  |  |  |  | Duet | done 2026-12-23: Too hard |
 | G-0044 | COMP | Compass, Inc. | real_estate | 7,891 | 12,630 | yes |  |  |  |  | Duet (mid/small financials lane) | claimed |
-| G-0045 | PRMB | Primo Brands Corp | beverages | 7,853 | 6,795 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0045 | PRMB | Primo Brands Corp | beverages | 7,853 | 6,795 | yes |  |  |  |  | Duet | done (HC small lane, Watch $2.27) |
 | G-0046 | KOD | Kodiak Sciences Inc. | pharma_biotech | 7,557 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0047 | AXSM | Axsome Therapeutics, Inc. | pharma_biotech | 7,479 | 866 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0048 | FIG | Figma, Inc. | software | 7,456 | 1,400 | no |  |  |  |  | Duet tech large | done: Too hard |

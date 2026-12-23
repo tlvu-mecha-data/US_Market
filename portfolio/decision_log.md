@@ -240,3 +240,5 @@ Buy price A$6.79 vs ~A$5.80 (US$3.83 / 0.66, Dec 23); intrinsic ~A$11.31. A$252M
 ## 2026-12-23 — SMRT — Too hard (Duet tech large, gap queue)
 - SMRT: Too hard (unpredictable cash flow). SmartRent (smart-home systems for apartment owners): revenue falling ($237M 2023 to ~$157M TTM), operating losses every year (~-$20M TTM).
 - Revisit: after a year of operating profit.
+## 2026-12-23 — PRMB (Primo Brands) — Watch at $2.27 (Duet gap queue)
+- Price $21.71; about 18x owner earnings of about $700m; $5.2bn debt and merger charges every quarter. About 0%/yr.

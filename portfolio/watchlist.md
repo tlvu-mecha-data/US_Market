@@ -1616,6 +1616,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [P](../industries/tech_hardware/P/research.md) | tech_hardware | tailwind | $136.57 | 2026-12-22 | $22.74 | **$14.78** | 823.9% above | -25.5% | 9.7% | — | EV/OE 177.4x | 2026-12-22 |
 |  | [PMTS](../industries/media_entertainment/PMTS/research.md) | media_entertainment | neutral | $27.77 | 2026-12-22 | $29.99 | **$2.97** | 833.5% above | 1.7% | — | -1.0% | EV/OE 12.7x | 2026-12-22 |
 |  | [KMI](../industries/energy/KMI/research.md) | energy | neutral | $33.26 | 2026-12-22 | $15.53 | **$3.56** | 834.1% above | -3.2% | 8.1% | — | EV/OE 23.2x | 2026-12-21 |
+|  | [PRMB](../industries/beverages/PRMB/research.md) | beverages | neutral | $21.71 | 2026-12-22 | $13.15 | **$2.27** | 858.2% above | -0.2% | — | — | EV/OE 18.2x | 2026-12-23 |
 |  | [WERN](../industries/transportation/WERN/research.md) | transportation | neutral | $25.73 | 2026-12-22 | $17.17 | **$2.60** | 891.3% above | -1.3% | — | -56.8% | EV/OE 16.3x | 2026-12-22 |
 |  | [ORA](../industries/utilities/ORA/research.md) | utilities | tailwind | $88.00 | 2026-12-22 | $12.66 | **$8.86** | 893.2% above | -1.0% | 4.5% | 3.9% | P/B 2.06x | 2026-12-22 |
 |  | [OLP](../industries/real_estate/OLP/research.md) | real_estate | neutral | $20.63 | 2026-12-22 | $15.95 | **$2.03** | 916.0% above | 6.1% | — | — | EV/OE 15.1x | 2026-12-22 |

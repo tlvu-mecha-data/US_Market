@@ -1,0 +1,53 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
+
+ticker: "PRMB"
+name: "Primo Brands Corporation"
+industry: "beverages"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual 2022-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, cash flow 2025; Webull snapshot (pre_close = close 2026-12-22). TODO: need 10-K check of the merger charges, how much amortisation is of bought intangibles, and stock pay. Risk screen: going concern, auditor and related-party checks not done (SEC site blocked); debt is high."
+notes: "Deep dive 2026-12-23 (Duet gap queue). Bottled and delivered water (Poland Spring, Pure Life, Primo, Sparkletts), formed by the Primo Water and BlueTriton merger in Nov 2024. One-off charges every quarter ($730m in 2025, about $284m over the last four quarters). Owner earnings about $700m = operating income before one-offs about $808m, counting half of those charges as a normal cost (about $650m), after 25% tax, plus depreciation and amortisation ($610m in 2025) above capex ($434m) [Inference]."
+
+market:
+  price: 21.71
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 365.2
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 74
+  long_term_debt: 5088
+  lease_liabilities: 0
+  cash: 477
+  short_term_investments: 0
+  operating_cash_needed: 100
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2022, revenue: 4441, net_income: -127, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 212, other_adjustments: 75}
+  - {year: 2023, revenue: 4699, net_income: 93, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 293, other_adjustments: 17}
+  - {year: 2024, revenue: 5153, net_income: -16, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 346, other_adjustments: 204}
+  - {year: 2025, revenue: 6664, net_income: 60, dividends: 151, buybacks_net: 411, equity_end: , d_and_a: 610, capex: 434, sbc: , interest_expense: 327, other_adjustments: 730}
+
+assumptions:
+  normalized_owner_earnings: 700
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.20
+  margin_of_safety: 0.35
+  buy_price_override:
