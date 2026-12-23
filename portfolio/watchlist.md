@@ -524,6 +524,7 @@ _Generated 2026-12-23 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NJR](../industries/utilities/NJR/research.md) | utilities | tailwind | $51.41 | 2026-12-17 | $38.72 | **$27.10** | 89.7% above | 10.1% | 15.3% | 45.8% | P/B 1.99x | 2026-12-22 |
 |  | [MCK](../industries/healthcare_services/MCK/research.md) | healthcare_services | neutral | $1,058.97 | 2026-12-18 | $873.69 | **$556.98** | 90.1% above | 6.0% | — | — | EV/OE 25.6x | 2026-12-21 |
 |  | [KLIC](../industries/semiconductors/KLIC/research.md) | semiconductors | neutral | $56.12 | 2026-12-22 | $49.19 | **$29.51** | 90.1% above | 1.7% | — | -101.3% | EV/OE 17.9x | 2026-12-22 |
+|  | [EXLS](../industries/business_services/EXLS/research.md) | business_services | neutral | $44.92 | 2026-12-22 | $40.31 | **$23.62** | 90.2% above | 5.1% | 22.1% | — | EV/OE 26.1x | 2026-12-23 |
 |  | [ARW](../industries/business_services/ARW/research.md) | business_services | neutral | $172.88 | 2026-12-21 | $227.89 | **$90.85** | 90.3% above | 7.9% | 16.4% | -1.2% | EV/OE 11.8x | 2026-12-22 |
 |  | [ALLE](../industries/building_construction/ALLE/research.md) | building_construction | neutral | $180.44 | 2026-12-21 | $143.70 | **$94.77** | 90.4% above | 6.3% | — | 13.8% | EV/OE 22.7x | 2026-12-22 |
 |  | [FND](../industries/retail/FND/research.md) | retail | neutral | $43.17 | 2026-12-21 | $42.09 | **$22.66** | 90.5% above | 4.5% | 17.2% | 1.1% | EV/OE 20.5x | 2026-12-22 |

@@ -1,0 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "EXLS"
+name: "ExlService Holdings, Inc."
+industry: "business_services"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements 2021-2025, quarters to Q3 2026 and Sep 2026 balance sheet (USD); Nasdaq close 2026-12-22"
+notes: "Revenue ($m) 2021-25: 1,122, 1,412, 1,631, 1,838, 2,088; 2026 quarters 570, 595, 634. Operating income 143, 192, 239, 264, 314; 2026 quarters 92, 87, 89. Net income 115, 143, 185, 198, 251; 2026 quarters 67, 65, 69. Operating cash 184, 166, 211, 269, 351; capex 37, 45, 53, 46, 53. Buybacks 118, 73, 126, 203, 322; no dividend. Sep 2026: cash and short-term investments 333, debt 511 (up from 301 at Dec 2025; goodwill rose 162, likely an acquisition, TODO), equity 928; 151.0m shares, 152.6m diluted Q3."
+
+market:
+  price: 44.92
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 152.6
+
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 10
+  long_term_debt: 501
+  lease_liabilities: 0
+  cash: 154
+  short_term_investments: 179
+  operating_cash_needed: 150
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: , net_income: , dividends: 0, buybacks_net: , equity_end: 719, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 1122, net_income: 115, dividends: 0, buybacks_net: 118, equity_end: 693, d_and_a: 50, capex: 37, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 1412, net_income: 143, dividends: 0, buybacks_net: 73, equity_end: 758, d_and_a: 56, capex: 45, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 1631, net_income: 185, dividends: 0, buybacks_net: 126, equity_end: 889, d_and_a: 50, capex: 53, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 1838, net_income: 198, dividends: 0, buybacks_net: 203, equity_end: 930, d_and_a: 55, capex: 46, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 2088, net_income: 251, dividends: 0, buybacks_net: 322, equity_end: 913, d_and_a: 59, capex: 53, sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 275
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.12
+  growth_6_10: 0.06
+  terminal_growth: 0.03
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

@@ -11940,3 +11940,7 @@ Meritage Homes. Interest earned on $677M cash was in the net-margin owner earnin
 - Why: First-lien BDC at 0.83x NAV with falling earnings
 - Method: P/B tied to sustainable ROE (financial)
 - Review on: next annual results (early 2027).
+
+## 2026-12-23 — EXLS — Watch at $23.62 vs $44.92 (~5%/yr)
+- Biggest risk: AI cutting operations work; price assumes growth
+- Write-up: see the company folder (Duet tech lane).
