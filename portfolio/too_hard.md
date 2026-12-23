@@ -2865,3 +2865,4 @@ by the screening code; move one here when a person has looked at it.
 | BCIC | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | BCP Investment: Business-development lender with loan losses (last 12 months about -$3.29 a share); price $5.06 vs book $13.13; 21% dividend yield points to a cut. (Webull, Duet) | n/a |
 | SRG | real_estate | 2026-12-23 | unpredictable cash flow | Seritage Growth Properties: Former Sears property company selling its assets; losing money; price $1.07 vs book $5.24. Value depends on asset sales. (Webull, Duet) | n/a |
 | SLQT | insurance | 2026-12-23 | leverage | SelectQuote: Medicare insurance broker losing money with heavy debt; price $6.91, down from $35.20 in a year after a reverse split. (Webull, Duet) | n/a |
+| NCTY | banks | 2026-12-23 | hard to verify | The9 Ltd: Chinese crypto-mining firm; trading shows as halted on Webull (Dec 23); share count up about 47% a year; data in CNY. (Webull, Duet) | n/a |

@@ -2401,3 +2401,6 @@ Former Sears property company selling its assets; losing money; price $1.07 vs b
 
 ## 2026-12-23 — SLQT (SelectQuote): Too hard (Duet, gap queue financial micro-caps)
 Medicare insurance broker losing money with heavy debt; price $6.91, down from $35.20 in a year after a reverse split. Source: Webull snapshot and statements, Dec 23.
+
+## 2026-12-23 — NCTY (The9 Ltd): Too hard (Duet, gap queue financial micro-caps)
+Chinese crypto-mining firm; trading shows as halted on Webull (Dec 23); share count up about 47% a year; data in CNY. Source: Webull snapshot and statements, Dec 23.
