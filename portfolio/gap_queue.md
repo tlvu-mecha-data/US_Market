@@ -272,7 +272,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0258 | ZBIO | Zenas BioPharma, Inc. | pharma_biotech | 1,674 | 11 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0259 | AVLN | Avalyn Pharma Inc. | pharma_biotech | 1,657 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0260 | WWB | WINDWARD BIO GROUP AG | pharma_biotech | 1,652 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0261 | AEHR | AEHR TEST SYSTEMS | industrial_machinery | 1,645 | 72 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0261 | AEHR | AEHR TEST SYSTEMS | industrial_machinery | 1,645 | 72 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0262 | VIR | Vir Biotechnology, Inc. | pharma_biotech | 1,643 | 333 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0263 | ENOV | Enovis CORP | medical_devices | 1,641 | 2,306 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0264 | ADRX | ADARx Pharmaceuticals, Inc. | pharma_biotech | 1,633 | 7 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
@@ -280,7 +280,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0266 | ~~TRIN~~ | Trinity Capital Inc. | asset_managers_brokers | 1,608 | 364 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0267 | IMNM | Immunome Inc. | pharma_biotech | 1,603 | 2 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0268 | WGS | GeneDx Holdings Corp. | healthcare_services | 1,591 | 461 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0269 | ARLO | Arlo Technologies, Inc. | business_services | 1,582 | 597 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0269 | ARLO | Arlo Technologies, Inc. | business_services | 1,582 | 597 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0270 | QS | QuantumScape Corp | autos | 1,571 |  | no |  | yes |  |  | Duet | left out (safety check) |
 | G-0271 | PGEN | PRECIGEN, INC. | pharma_biotech | 1,570 | 157 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0272 | CMPS | COMPASS Pathways plc | pharma_biotech | 1,566 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
@@ -349,7 +349,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0335 | OCUL | OCULAR THERAPEUTIX, INC | pharma_biotech | 1,218 | 50 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0336 | MLYS | Mineralys Therapeutics, Inc. | pharma_biotech | 1,215 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0337 | CBLL | Ceribell, Inc. | medical_devices | 1,210 | 109 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0338 | QNST | QUINSTREET, INC | business_services | 1,209 | 1,426 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0338 | QNST | QUINSTREET, INC | business_services | 1,209 | 1,426 | yes |  |  |  |  | Duet | done (HC small lane, Watch $5.10) |
 | G-0339 | MLTX | MoonLake Immunotherapeutics | pharma_biotech | 1,203 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0340 | DMC | DEL MONTE CORP | materials | 1,201 | 4,378 | yes |  |  |  |  | Duet | open |
 | G-0341 | AMBQ | Ambiq Micro, Inc. | semiconductors | 1,195 | 120 | no |  |  |  |  | Duet tech large | done: Too hard |
@@ -373,7 +373,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0359 | NUTX | Nutex Health Inc. | healthcare_services | 1,096 | 797 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0360 | ~~JCAP~~ | Jefferson Capital, Inc. / DE | banks | 1,090 | 694 | yes |  |  |  |  | Duet (mid/small financials lane) | done |
 | G-0361 | INBX | Inhibrx Biosciences, Inc. | pharma_biotech | 1,089 | 2 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0362 | LQDT | LIQUIDITY SERVICES INC | business_services | 1,089 | 478 | yes |  |  |  |  | Duet | claimed (HC small lane) |
+| G-0362 | LQDT | LIQUIDITY SERVICES INC | business_services | 1,089 | 478 | yes |  |  |  |  | Duet | done (HC small lane, Watch $14.34) |
 | G-0363 | TV | GRUPO TELEVISA, S.A.B. | media_entertainment | 1,076 | 3,240 | no |  |  |  |  | Duet tech large | done: Too hard |
 | G-0364 | CSTL | CASTLE BIOSCIENCES INC | healthcare_services | 1,073 | 378 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0365 | AHCO | AdaptHealth Corp. | healthcare_services | 1,069 | 3,154 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |

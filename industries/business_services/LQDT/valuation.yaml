@@ -1,0 +1,42 @@
+ticker: "LQDT"
+name: "Liquidity Services, Inc."
+industry: "business_services"
+type: operating
+status: watch
+risk: medium
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual FY2022-FY2026 (Sep year end), 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K FY2026 for buyer/seller cash held and stock pay. Risk screen not done (SEC site blocked)."
+notes: "Online auction marketplaces for surplus and salvage goods (GovDeals, AllSurplus, Machinio). Owner earnings about 35m = FY2026 operating income 48.8m after 28% tax; capex about D&A. About 120m of cash treated as money owed to sellers (payables 113m) [Inference]."
+market:
+  price: 34.68
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 32.6
+balance_sheet:
+  period: "30 Sep 2026 (Webull)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 225
+  short_term_investments: 0
+  operating_cash_needed: 120
+  minority_interest: 0
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 35
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.28
+  growth_1_5: 0.10
+  growth_6_10: 0.06
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

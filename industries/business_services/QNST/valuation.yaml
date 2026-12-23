@@ -1,0 +1,42 @@
+ticker: "QNST"
+name: "QuinStreet, Inc."
+industry: "business_services"
+type: operating
+status: watch
+risk: high
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual FY2022-FY2026 (Jun year end), 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K FY2026 for client concentration and stock pay. Risk screen not done (SEC site blocked)."
+notes: "Online ads that sell insurance, credit and home-service leads. Losses FY2022-FY2024, operating income 6m (FY2025) and 35m (FY2026) as car insurers raised ad budgets. Owner earnings normalised at about 30m after 25% tax, below the FY2026 run rate because ad budgets swing [Inference]."
+market:
+  price: 21.30
+  price_date: "2026-12-22"
+  price_source: "Webull close"
+  diluted_shares_m: 58.2
+balance_sheet:
+  period: "30 Sep 2026 (Webull)"
+  short_term_debt: 0
+  long_term_debt: 70
+  lease_liabilities: 0
+  cash: 142
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 30
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.07
+  growth_6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.10
+  reinvestment_roic: 0.12
+  holding_years: 5
+  exit_ev_oe: 13
+  target_return: 0.20
+  margin_of_safety: 0.3
+  buy_price_override:

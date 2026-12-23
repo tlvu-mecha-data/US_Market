@@ -269,7 +269,7 @@ G-0257,HAPN,"Happen, Inc.",banks,Consumer and commercial lenders,Nasdaq,"1,685",
 G-0258,ZBIO,"Zenas BioPharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,674",over $1B,11,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0259,AVLN,Avalyn Pharma Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,657",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0260,WWB,WINDWARD BIO GROUP AG,pharma_biotech,Pharma and biotech,Nasdaq,"1,652",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0261,AEHR,AEHR TEST SYSTEMS,industrial_machinery,Measurement and test instruments,Nasdaq,"1,645",over $1B,72,yes,,,,,False,Duet,claimed (HC small lane)
+G-0261,AEHR,AEHR TEST SYSTEMS,industrial_machinery,Measurement and test instruments,Nasdaq,"1,645",over $1B,72,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0262,VIR,"Vir Biotechnology, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,643",over $1B,333,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0263,ENOV,Enovis CORP,medical_devices,Medical devices and supplies,NYSE,"1,641",over $1B,"2,306",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0264,ADRX,"ADARx Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,633",over $1B,7,no,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -277,7 +277,7 @@ G-0265,LUXE,LuxExperience B.V.,retail,E-commerce,NYSE,"1,615",over $1B,"3,133",n
 G-0266,TRIN,Trinity Capital Inc.,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,"1,608",over $1B,364,yes,,,,,False,Duet (mid/small financials lane),done
 G-0267,IMNM,Immunome Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,603",over $1B,2,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0268,WGS,GeneDx Holdings Corp.,healthcare_services,Physician and outpatient services,Nasdaq,"1,591",over $1B,461,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0269,ARLO,"Arlo Technologies, Inc.",business_services,"Business services (payments, security, other)",NYSE,"1,582",over $1B,597,yes,,,,,False,Duet,claimed (HC small lane)
+G-0269,ARLO,"Arlo Technologies, Inc.",business_services,"Business services (payments, security, other)",NYSE,"1,582",over $1B,597,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0270,QS,QuantumScape Corp,autos,Auto parts,Nasdaq,"1,571",over $1B,,no,,yes,,,False,Duet,left out (safety check)
 G-0271,PGEN,"PRECIGEN, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"1,570",over $1B,157,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0272,CMPS,COMPASS Pathways plc,pharma_biotech,Pharma and biotech,Nasdaq,"1,566",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
@@ -346,7 +346,7 @@ G-0334,PGY,Pagaya Technologies Ltd.,banks,Specialty and consumer finance,Nasdaq,
 G-0335,OCUL,"OCULAR THERAPEUTIX, INC",pharma_biotech,Pharma and biotech,Nasdaq,"1,218",over $1B,50,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0336,MLYS,"Mineralys Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,215",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0337,CBLL,"Ceribell, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"1,210",over $1B,109,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0338,QNST,"QUINSTREET, INC",business_services,"Business services (payments, security, other)",Nasdaq,"1,209",over $1B,"1,426",yes,,,,,False,Duet,claimed (HC small lane)
+G-0338,QNST,"QUINSTREET, INC",business_services,"Business services (payments, security, other)",Nasdaq,"1,209",over $1B,"1,426",yes,,,,,False,Duet,"done (HC small lane, Watch $5.10)"
 G-0339,MLTX,MoonLake Immunotherapeutics,pharma_biotech,Pharma and biotech,Nasdaq,"1,203",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0340,DMC,DEL MONTE CORP,materials,Agriculture,NYSE,"1,201",over $1B,"4,378",yes,,,,,False,Duet,open
 G-0341,AMBQ,"Ambiq Micro, Inc.",semiconductors,Semiconductors,NYSE,"1,195",over $1B,120,no,,,,,False,Duet tech large,done: Too hard
@@ -370,7 +370,7 @@ G-0358,JBIO,"Jade Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1
 G-0359,NUTX,Nutex Health Inc.,healthcare_services,Hospitals and care facilities,Nasdaq,"1,096",over $1B,797,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0360,JCAP,"Jefferson Capital, Inc. / DE",banks,Consumer and commercial lenders,Nasdaq,"1,090",over $1B,694,yes,,,,,False,Duet (mid/small financials lane),done
 G-0361,INBX,"Inhibrx Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,089",over $1B,2,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0362,LQDT,LIQUIDITY SERVICES INC,business_services,"Business services (payments, security, other)",Nasdaq,"1,089",over $1B,478,yes,,,,,False,Duet,claimed (HC small lane)
+G-0362,LQDT,LIQUIDITY SERVICES INC,business_services,"Business services (payments, security, other)",Nasdaq,"1,089",over $1B,478,yes,,,,,False,Duet,"done (HC small lane, Watch $14.34)"
 G-0363,TV,"GRUPO TELEVISA, S.A.B.",media_entertainment,TV and radio broadcasting,NYSE,"1,076",over $1B,"3,240",no,,,,,True,Duet tech large,done: Too hard
 G-0364,CSTL,CASTLE BIOSCIENCES INC,healthcare_services,Medical labs,Nasdaq,"1,073",over $1B,378,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0365,AHCO,AdaptHealth Corp.,healthcare_services,Home health and other health services,Nasdaq,"1,069",over $1B,"3,154",no,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -2782,7 +2782,7 @@ G-0257,HAPN,"Happen, Inc.",banks,Consumer and commercial lenders,Nasdaq,"1,685",
 G-0258,ZBIO,"Zenas BioPharma, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,674",over $1B,11,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0259,AVLN,Avalyn Pharma Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,657",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0260,WWB,WINDWARD BIO GROUP AG,pharma_biotech,Pharma and biotech,Nasdaq,"1,652",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0261,AEHR,AEHR TEST SYSTEMS,industrial_machinery,Measurement and test instruments,Nasdaq,"1,645",over $1B,72,yes,,,,,False,Duet,claimed (HC small lane)
+G-0261,AEHR,AEHR TEST SYSTEMS,industrial_machinery,Measurement and test instruments,Nasdaq,"1,645",over $1B,72,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0262,VIR,"Vir Biotechnology, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,643",over $1B,333,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0263,ENOV,Enovis CORP,medical_devices,Medical devices and supplies,NYSE,"1,641",over $1B,"2,306",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0264,ADRX,"ADARx Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,633",over $1B,7,no,,,,,False,Duet,"done (HC small lane, Too hard)"
@@ -2790,7 +2790,7 @@ G-0265,LUXE,LuxExperience B.V.,retail,E-commerce,NYSE,"1,615",over $1B,"3,133",n
 G-0266,TRIN,Trinity Capital Inc.,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,"1,608",over $1B,364,yes,,,,,False,Duet (mid/small financials lane),done
 G-0267,IMNM,Immunome Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,603",over $1B,2,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0268,WGS,GeneDx Holdings Corp.,healthcare_services,Physician and outpatient services,Nasdaq,"1,591",over $1B,461,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0269,ARLO,"Arlo Technologies, Inc.",business_services,"Business services (payments, security, other)",NYSE,"1,582",over $1B,597,yes,,,,,False,Duet,claimed (HC small lane)
+G-0269,ARLO,"Arlo Technologies, Inc.",business_services,"Business services (payments, security, other)",NYSE,"1,582",over $1B,597,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0270,QS,QuantumScape Corp,autos,Auto parts,Nasdaq,"1,571",over $1B,,no,,yes,,,False,Duet,left out (safety check)
 G-0271,PGEN,"PRECIGEN, INC.",pharma_biotech,Pharma and biotech,Nasdaq,"1,570",over $1B,157,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0272,CMPS,COMPASS Pathways plc,pharma_biotech,Pharma and biotech,Nasdaq,"1,566",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
@@ -2859,7 +2859,7 @@ G-0334,PGY,Pagaya Technologies Ltd.,banks,Specialty and consumer finance,Nasdaq,
 G-0335,OCUL,"OCULAR THERAPEUTIX, INC",pharma_biotech,Pharma and biotech,Nasdaq,"1,218",over $1B,50,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0336,MLYS,"Mineralys Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,215",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0337,CBLL,"Ceribell, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"1,210",over $1B,109,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0338,QNST,"QUINSTREET, INC",business_services,"Business services (payments, security, other)",Nasdaq,"1,209",over $1B,"1,426",yes,,,,,False,Duet,claimed (HC small lane)
+G-0338,QNST,"QUINSTREET, INC",business_services,"Business services (payments, security, other)",Nasdaq,"1,209",over $1B,"1,426",yes,,,,,False,Duet,"done (HC small lane, Watch $5.10)"
 G-0339,MLTX,MoonLake Immunotherapeutics,pharma_biotech,Pharma and biotech,Nasdaq,"1,203",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0340,DMC,DEL MONTE CORP,materials,Agriculture,NYSE,"1,201",over $1B,"4,378",yes,,,,,False,Duet,open
 G-0341,AMBQ,"Ambiq Micro, Inc.",semiconductors,Semiconductors,NYSE,"1,195",over $1B,120,no,,,,,False,Duet tech large,done: Too hard
@@ -2883,7 +2883,7 @@ G-0358,JBIO,"Jade Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1
 G-0359,NUTX,Nutex Health Inc.,healthcare_services,Hospitals and care facilities,Nasdaq,"1,096",over $1B,797,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0360,JCAP,"Jefferson Capital, Inc. / DE",banks,Consumer and commercial lenders,Nasdaq,"1,090",over $1B,694,yes,,,,,False,Duet (mid/small financials lane),done
 G-0361,INBX,"Inhibrx Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,089",over $1B,2,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0362,LQDT,LIQUIDITY SERVICES INC,business_services,"Business services (payments, security, other)",Nasdaq,"1,089",over $1B,478,yes,,,,,False,Duet,claimed (HC small lane)
+G-0362,LQDT,LIQUIDITY SERVICES INC,business_services,"Business services (payments, security, other)",Nasdaq,"1,089",over $1B,478,yes,,,,,False,Duet,"done (HC small lane, Watch $14.34)"
 G-0363,TV,"GRUPO TELEVISA, S.A.B.",media_entertainment,TV and radio broadcasting,NYSE,"1,076",over $1B,"3,240",no,,,,,True,Duet tech large,done: Too hard
 G-0364,CSTL,CASTLE BIOSCIENCES INC,healthcare_services,Medical labs,Nasdaq,"1,073",over $1B,378,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0365,AHCO,AdaptHealth Corp.,healthcare_services,Home health and other health services,Nasdaq,"1,069",over $1B,"3,154",no,,,,,False,Duet,"done (HC small lane, Too hard)"
