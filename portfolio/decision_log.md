@@ -12027,3 +12027,6 @@ The last operating companies in data/company_industries.csv with no verdict anyw
 ## 2026-12-23 — LSAK — Too hard (Duet)
 - LSAK: Too hard. Operating profit ~$11.5M TTM on ~$735M revenue with $252M of debt; latest quarter a loss.
 - Revisit: after steady operating profit above ~$40M a year.
+
+## 2026-12-23 — PATK — second look, Too hard to Watch at $24.52 (Duet)
+Patrick Industries valued as the combined Patrick LCI (approved all-stock merger, 1.244 PATK per LCII). Combined mid-cycle operating profit ~$580M, owner earnings ~$440M, debt $2.23B, ~62.4M shares. Intrinsic $63.42, 20% price $24.52, price $77.82 (~16x). An LCII share is worth 1.244 of these. Details: industries/autos/PATK/.

@@ -49,3 +49,11 @@
 
 ## Correction (2026-12-22)
 - Stock-based pay had been subtracted a second time from operating profit, where it is already a cost (methodology/03_valuation.md). Owner earnings raised and revalued: intrinsic $63.03 -> $71.41, buy price $17.29 -> $22.01. Owner earnings now ~$270M; expected return at the current price ~3.7% a year (valuation.md has the full table). Earlier lines that show the old owner-earnings sum are kept as written.
+
+## Second look (2026-12-23): valued as the combined Patrick LCI
+- Why: the merger with LCI Industries is approved (1.244 PATK shares for each LCII share; close expected 1H 2027), so a PATK share is now a piece of the combined company. Valuing the two together answers the earlier "not yet studied".
+- [Fact, Webull] Combined revenue $8.55B (2021), $10.09B, $7.25B, $7.46B, $8.07B (2025). Operating profit before one-off lines: $750M, $1,049M, $383M, $476M, $556M; nine months 2026 $492M (PATK $207M, LCII $285M). Sep 30 2026: debt $2,231M ($1,379M PATK, $852M LCII), cash $262M.
+- [Inference] Combined shares ~62.4M (PATK 32.12M + LCII 24.31M x 1.244). LCII trades at 1.225 PATK, close to the deal ratio.
+- Owner earnings ~$440M a year (unlevered): mid-cycle operating profit ~$580M x 0.76. No merger savings counted; stock pay is inside operating profit.
+- EV at $77.82: ~$6.9B (~16x owner earnings). Tool result: intrinsic $63.42, $38.05 after a 40% margin of safety, $24.52 for 20% a year. **Buy price $24.52 per PATK share** (an LCII share is worth 1.244 of these). Expected return at today's price ~3% a year.
+- Verdict changed: **Watch, buy price $24.52** (was Too hard). The combined company can be valued; it is priced well above a mid-cycle return. TODO: need the merger proxy for deal costs, synergy targets and the combined debt plan.

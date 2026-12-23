@@ -1,59 +1,61 @@
 # Input for tools/valuation.py
 # Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Second look 2026-12-23: valued as the combined Patrick LCI after the approved all-stock merger (1.244 PATK shares per LCII share).
 
 ticker: "PATK"
-name: "Patrick Industries, Inc."
+name: "Patrick Industries, Inc. (valued as combined Patrick LCI)"
 industry: "autos"
 type: operating
-status: too_hard
-too_hard_reason: "Pending all-stock merger with LCI Industries (approved Nov 18, 2026; close expected 1H 2027) roughly doubles the company; buying PATK means buying the combined Patrick LCI, not yet studied. Standalone values are reference only"
-risk: high                 # components for RVs, boats, manufactured housing and industrial customers, grown by many debt-funded deals [Reference]
-tailwind: negative         # RV and boat downturn since 2023 [Inference]
-updated: "2026-12-22"
-source: "Webull annual statements 2019-2025 and quarters to Q3 2026; merger terms from LCII research (DEFM14A Oct 19, 2026; 8-K Nov 18, 2026); Webull price. Patrick 10-K not read (lean pass)"
-notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Merger: each LCII share becomes 1.244 PATK shares; Patrick is the parent (renamed Patrick LCI), LCII holders get ~48% (see industries/autos/LCII/research.md). Standalone: Q3 2026 had $14.7M of one-off charges (Webull unusual; likely merger costs [Inference]). Acquisitions ~$1.7B 2019-25 (Webull investing outflows other than capex). D&A includes amortization of acquired intangibles. Stock-based pay not shown separately; ~$20M [Inference]."
+status: watch
+too_hard_reason: ""
+risk: high                 # RV and marine cycles, merger integration, $2.2B of combined debt, deal not closed (expected 1H 2027)
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements 2021-2025 and quarters Q1-Q3 2026 for PATK and LCII, Q3 2026 balance sheets, Dec 22 snapshots. Merger terms from the earlier write-up (1.244 PATK per LCII share). 10-K and merger proxy not read (lean pass)"
+notes: "Combined Patrick (PATK) + LCI Industries (LCII). Revenue (PATK + LCII): $8.55B (2021), $10.09B, $7.25B, $7.46B, $8.07B (2025). Operating profit before one-off lines: PATK $352M, $496M, $260M, $258M, $276M; LCII $398M, $553M, $123M, $218M, $280M (2021-2025) [Fact, Webull]. Nine months 2026 before one-offs: PATK $207M, LCII $285M [Fact, Webull]. Sep 30 2026: PATK debt $1,379M, cash $16M; LCII debt $852M, cash $246M [Fact, Webull]. Shares: PATK 32.12M; LCII 24.31M x 1.244 = 30.24M; combined ~62.4M [Inference]."
 
 market:
-  price: 78.31             # Webull close 2026-12-21 (pre_close)
-  price_date: "2026-12-21"
+  price: 77.82             # PATK, Webull 2026-12-22 close (LCII $95.34 = 1.225 PATK, near the 1.244 deal ratio)
+  price_date: "2026-12-22"
   price_source: "Webull snapshot"
-  diluted_shares_m: 32.7   # Q3 2026 diluted average
+  diluted_shares_m: 62.4   # combined: PATK 32.12M + LCII 24.31M x 1.244
 
 balance_sheet:
-  period: "Q3 2026 (27 Sep 2026)"
-  short_term_debt: 6
-  long_term_debt: 1373
+  period: "Q3 2026 (late Sep 2026), PATK + LCII added together"
+  short_term_debt: 10
+  long_term_debt: 2221
   lease_liabilities: 0
-  cash: 16
+  cash: 262
   short_term_investments: 0
-  operating_cash_needed: 0
+  operating_cash_needed: 100
   minority_interest: 0
   non_operating_assets: 0
 
 history:
-  - {year: 2019, revenue: 2337, net_income: 90, dividends: 6, buybacks_net: 4, equity_end: 497, d_and_a: 63, capex: 28, sbc: , interest_expense: 37, other_adjustments: 0}
-  - {year: 2020, revenue: 2487, net_income: 97, dividends: 24, buybacks_net: 23, equity_end: 559, d_and_a: 73, capex: 32, sbc: , interest_expense: 43, other_adjustments: 2}
-  - {year: 2021, revenue: 4078, net_income: 225, dividends: 27, buybacks_net: 0, equity_end: 768, d_and_a: 105, capex: 65, sbc: , interest_expense: 58, other_adjustments: 0}
-  - {year: 2022, revenue: 4882, net_income: 328, dividends: 33, buybacks_net: 77, equity_end: 955, d_and_a: 131, capex: 80, sbc: , interest_expense: 61, other_adjustments: 0}
-  - {year: 2023, revenue: 3468, net_income: 143, dividends: 42, buybacks_net: 17, equity_end: 1045, d_and_a: 145, capex: 59, sbc: , interest_expense: 69, other_adjustments: 0}
-  - {year: 2024, revenue: 3716, net_income: 138, dividends: 50, buybacks_net: 5, equity_end: 1128, d_and_a: 167, capex: 76, sbc: , interest_expense: 79, other_adjustments: 0}
-  - {year: 2025, revenue: 3951, net_income: 135, dividends: 55, buybacks_net: 32, equity_end: 1184, d_and_a: 170, capex: 83, sbc: , interest_expense: 75, other_adjustments: 24}
+  # Combined PATK + LCII. Equity: TODO need annual balance sheets; ROE not scored here.
+  - {year: 2021, revenue: 8550.8, net_income: 512.7, dividends: , buybacks_net: , equity_end: , d_and_a: 113.9, capex: , sbc: , interest_expense: 74.3, other_adjustments: 0}
+  - {year: 2022, revenue: 10089.0, net_income: 723.2, dividends: , buybacks_net: , equity_end: , d_and_a: 136.2, capex: , sbc: , interest_expense: 88.3, other_adjustments: 0}
+  - {year: 2023, revenue: 7252.9, net_income: 207.1, dividends: , buybacks_net: , equity_end: , d_and_a: 143.4, capex: , sbc: , interest_expense: 109.4, other_adjustments: 0}
+  - {year: 2024, revenue: 7456.9, net_income: 281.3, dividends: , buybacks_net: , equity_end: , d_and_a: 156.3, capex: , sbc: , interest_expense: 108.4, other_adjustments: 0}
+  - {year: 2025, revenue: 8072.8, net_income: 323.3, dividends: , buybacks_net: , equity_end: , d_and_a: 154.4, capex: , sbc: , interest_expense: 110.2, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 270   # UNLEVERED standalone reference [Inference]. TTM operating profit $249M + $15M one-off = ~$264M x 0.75
-                                   # = ~$198M + D&A ~$170M - capex ~$80M (SBC ~$20M already inside operating profit; was deducted twice, corrected 2026-12-22) - cushion for the cycle.
+  normalized_owner_earnings: 440   # UNLEVERED [Inference]. Combined operating profit before one-off lines: $750M (2021), $1,049M (2022 peak),
+                                   # $383M (2023 trough), $476M, $556M (2025); nine months 2026 $492M. Mid-cycle ~$580M x 0.76 after tax =
+                                   # ~$441M. Upkeep capex taken as equal to depreciation. Stock pay is already inside operating profit.
+                                   # No merger savings counted. Starting figure: GAAP operating profit plus one-off lines; no interest income.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
+  tax_rate: 0.24
   growth_1_5: 0.03
   growth_6_10: 0.03
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.80
+  payout_ratio: 0.8
   holding_years: 5
-  exit_ev_oe: 11
+  exit_ev_oe: 12
   target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

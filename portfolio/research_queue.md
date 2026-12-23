@@ -2240,7 +2240,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-69 | ~~RSI~~ | restaurants_leisure | neutral | Duet | done | Watch: buy $8.40 vs $13.60; ~9.8%/yr, profitable since 2024, tax risk | 2026-12-22 |
 | CDS-70 | ~~HGV~~ | restaurants_leisure | neutral | Duet | done | Too hard: second look with debt split, 20% price below zero | 2026-12-22 |
 | CDS-71 | ~~BBWI~~ | retail | neutral | Duet | done | Watch: buy $6.43 vs $13.92; ~11.7%/yr, $3.4B debt, margin pressure | 2026-12-22 |
-| CDS-72 | ~~PATK~~ | autos | headwind | Duet | done | Too hard: pending LCI merger (as LCII); standalone ref ~$17 vs $78.31 | 2026-12-22 |
+| CDS-72 | ~~PATK~~ | autos | headwind | Duet | done | Watch $24.52 as combined Patrick LCI (second look 2026-12-23; was Too hard) | 2026-12-23 |
 | CDS-73 | ~~SONO~~ | tech_hardware | neutral | Duet | done | Watch: buy $6.98 vs $20.88; about -6%/yr, uneven profits | 2026-12-22 |
 | CDS-74 | ~~WWW~~ | apparel_luxury | neutral | Duet | done | Watch: buy $9.67 vs $23.26; ~4.2%/yr, turnaround | 2026-12-22 |
 | CDS-75 | ~~EYE~~ | retail | neutral | Duet | done | Watch: buy $7.48 vs $18.55; ~1.8%/yr, profit recovering | 2026-12-22 |
