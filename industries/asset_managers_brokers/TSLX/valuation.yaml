@@ -1,0 +1,91 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: TSLX
+name: Sixth Street Specialty Lending, Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: Business development company. TTM EPS $0.83 (20x), NAV $16.19/share (1.02x), dividend $1.68 a year at the current $0.42 a quarter (10.2%), down from $0.46-0.47 a quarter in late 2025 and early 2026.
+  Q1 2026 had a $66m loss on investments, so trailing EPS is low; operating income held at $41-43m a quarter in 2026 (about $1.77 a share a year, Webull quarterly income statements). NAV per share $15.95
+  (2016) to $16.98 (2025), $16.19 now. ROE 8-17% 2016-25 (~13%). Debt $1.87bn, about 54% of assets.
+market:
+  price: 16.46
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 95.71
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.34
+  dividends: 1.56
+  buybacks_net: null
+  equity_end: 15.95
+- year: 2017
+  revenue: null
+  net_income: 1.86
+  dividends: 1.6
+  buybacks_net: null
+  equity_end: 16.09
+- year: 2018
+  revenue: null
+  net_income: 1.86
+  dividends: 1.78
+  buybacks_net: null
+  equity_end: 16.25
+- year: 2019
+  revenue: null
+  net_income: 2.34
+  dividends: 1.81
+  buybacks_net: null
+  equity_end: 16.83
+- year: 2020
+  revenue: null
+  net_income: 2.65
+  dividends: 1.8
+  buybacks_net: null
+  equity_end: 17.16
+- year: 2021
+  revenue: null
+  net_income: 2.73
+  dividends: 1.84
+  buybacks_net: null
+  equity_end: 16.84
+- year: 2022
+  revenue: null
+  net_income: 1.38
+  dividends: 1.93
+  buybacks_net: null
+  equity_end: 16.48
+- year: 2023
+  revenue: null
+  net_income: 2.61
+  dividends: 2.09
+  buybacks_net: null
+  equity_end: 17.04
+- year: 2024
+  revenue: null
+  net_income: 2.03
+  dividends: 2.08
+  buybacks_net: null
+  equity_end: 17.16
+- year: 2025
+  revenue: null
+  net_income: 1.81
+  dividends: 1.99
+  buybacks_net: null
+  equity_end: 16.98
+financial:
+  bvps: 16.19
+  sustainable_roe: 0.105
+  retention: 0.1
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

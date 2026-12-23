@@ -3,3 +3,12 @@
 ## 2026-12-23 — SUN write-up (Duet, large lane)
 - SUN (Sunoco LP): stays Too hard (Energy Transfer controls it and takes incentive distributions; debt $13.2B + $1.5B preferred). Reference $26.86 vs $66.97 (intrinsic $85.57, ~10.4%/yr).
 - Left without write-ups because Webull's figures are in local currency or the structure can't be valued from them: YPF (pesos), KEP (won), HMY and SSL (rand), BEP and BIP (Brookfield structures).
+
+## 2026-12-23 — GABC (German American Bancorp) — Watch, buy $25.95 (Duet)
+- Price $41.55 (Webull close 2026-12-22). Indiana bank, ROE ~12%, no preferred, 1.35x book; fails the 20c test (~10c) because growth came with share-funded deals; large unrealized bond losses. ~8.5%/yr at today's price. Write-up: industries/banks/GABC/.
+
+## 2026-12-23 — TSLX (Sixth Street Specialty Lending) — Watch, buy $11.51 (Duet)
+- Price $16.46 (Webull close 2026-12-22). BDC at 1.02x NAV with NAV per share flat at $16-17 for ten years; Q1 2026 investment loss and a dividend trim to $0.42 a quarter. ~10%/yr at today's price. Write-up: industries/asset_managers_brokers/TSLX/.
+
+## 2026-12-23 — UWMC (UWM Holdings) — Too hard (Duet)
+- Price $1.04 (Webull close 2026-12-22), down from a 52-week high of $5.72; cause not traced. Wholesale mortgage lender with ROE under 4% in 2021-25 and a two-class share structure. Write-up: industries/consumer_finance/UWMC/.

@@ -1,0 +1,90 @@
+# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+ticker: GABC
+name: German American Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: low
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
+notes: 'TTM EPS $3.88 (10.7x), book $30.71/share (1.35x; no preferred stock), dividend ~$1.24 (3.0%), raised every year 2016-25 ($0.48 to $1.16). ROE 10.4-14.1% 2016-25 (~12%). Diluted shares rose from
+  29.7m (2024) to 36.8m (2025) after a share-funded bank purchase. Sept 30, 2026: assets $8.4bn, goodwill and intangibles $402m (tangible book ~$20.0/share), unrealized bond losses $250m, almost no debt.'
+market:
+  price: 41.55
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 37.58
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.57
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 14.43
+- year: 2017
+  revenue: null
+  net_income: 1.77
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 15.9
+- year: 2018
+  revenue: null
+  net_income: 1.99
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 18.37
+- year: 2019
+  revenue: null
+  net_income: 2.29
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 21.51
+- year: 2020
+  revenue: null
+  net_income: 2.34
+  dividends: 0.76
+  buybacks_net: null
+  equity_end: 23.57
+- year: 2021
+  revenue: null
+  net_income: 3.17
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 25.17
+- year: 2022
+  revenue: null
+  net_income: 2.78
+  dividends: 0.92
+  buybacks_net: null
+  equity_end: 18.93
+- year: 2023
+  revenue: null
+  net_income: 2.91
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 22.43
+- year: 2024
+  revenue: null
+  net_income: 2.83
+  dividends: 1.08
+  buybacks_net: null
+  equity_end: 24.09
+- year: 2025
+  revenue: null
+  net_income: 3.06
+  dividends: 1.16
+  buybacks_net: null
+  equity_end: 31.0
+financial:
+  bvps: 30.71
+  sustainable_roe: 0.12
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

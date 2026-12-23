@@ -1964,9 +1964,9 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-180 | ~~OFG~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $29.20 (~10.5%/yr at $42.83 on Dec 22) | 2026-12-23 |
 | FM-181 | ~~CHCO~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $75.98 (~8%/yr at $123.44 on Dec 22) | 2026-12-23 |
 | FM-182 | ~~TRUP~~ | insurance | neutral | Duet | done | Done 2026-12-23: Too hard (first profit only in 2025; margins unproven) | 2026-12-23 |
-| FM-183 | UWMC | consumer_finance | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-184 | TSLX | asset_managers_brokers | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
-| FM-185 | GABC | banks | neutral | Duet | in progress | Third sweep: small-cap financials and REITs still missing (biggest first) | 2026-12-23 |
+| FM-183 | ~~UWMC~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Too hard (mortgage lender, ROE under 4%, price down ~80% for reasons not traced) | 2026-12-23 |
+| FM-184 | ~~TSLX~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-23: Watch, buy $11.51 (~10%/yr at $16.46 on Dec 22) | 2026-12-23 |
+| FM-185 | ~~GABC~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $25.95 (~8.5%/yr at $41.55 on Dec 22) | 2026-12-23 |
 | FM-186 | ~~STBA~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $30.60 (price $43.75, ~11%/yr) | 2026-12-23 |
 | FM-187 | ~~CSWC~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $13.10 (price $23.09, 1.39x NAV, ~7%/yr) | 2026-12-23 |
 | FM-188 | ~~SAFT~~ | insurance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $40.80 (price $104.22, ~4%/yr) | 2026-12-23 |
