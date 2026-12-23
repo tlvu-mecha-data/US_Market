@@ -1,0 +1,17 @@
+# Quick verdict; not valued. Units USD millions.
+ticker: CVEO
+name: Civeo Corp
+industry: restaurants_leisure
+type: operating
+status: too_hard
+too_hard_reason: 'Too hard: losing money (Webull EPS TTM -$0.64); housing for mining and oil-sands workers in Canada and Australia, tied to commodity cycles and a few big customers.'
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull snapshot Dec 23, 2026 and quarterly/annual income statements; gap-queue screen. Filings not read (SEC site blocked).
+notes: Quick verdict 2026-12-23 (Duet, consumer large lane, gap queue $300-600M).
+market:
+  price: 34.02
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 10.3

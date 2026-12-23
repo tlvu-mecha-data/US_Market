@@ -541,3 +541,4 @@ Texas cold-pressed juice maker; IPO January 2026 at $7.50 ($20M raised). Only th
 - QVCG: Too hard (debt, restructuring, broken per-share data)
 - PSNY: Too hard (losses, negative book, Geely funding)
 - ZKH: Too hard (operating loss TTM)
+- CVEO: Too hard (losing money, commodity-cycle customers)
