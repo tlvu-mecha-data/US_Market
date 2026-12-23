@@ -11926,3 +11926,10 @@ Meritage Homes. Interest earned on $677M cash was in the net-margin owner earnin
 ## 2026-12-23 — YMM (Full Truck Alliance) — quarterly-report check, buy $8.41 (Duet)
 
 - Q3 2026 release matches cash (RMB28.6B), shares (1,042M ADS) and no debt; long-term investments RMB6.66B, below Webull, so non-operating assets cut to $750M. Q3 operating profit RMB1.61B, above the TTM base used. Buy price $8.51 to $8.41; still Watch.
+
+## 2026-12-22 — HTGC (Hercules Capital, Inc.) — Watch at $10.71 (Duet)
+
+- Decision: Watch. Buy price $10.71. Price $15.95; ~~9%/yr expected.
+- Why: Venture-lending BDC at 1.25x NAV
+- Method: P/B tied to sustainable ROE (financial)
+- Review on: next annual results (early 2027).

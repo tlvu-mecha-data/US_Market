@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
+# Duet large non-S&P 500 lane, 2026-12-22.
+ticker: HTGC
+name: Hercules Capital, Inc.
+industry: asset_managers_brokers
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-22'
+source: Webull FY2021-25 financial indicators, Dec 22 snapshot
+notes: Lean deep dive 2026-12-23 (Duet sixth group). Internally managed BDC that lends to venture-backed technology and life-science companies, often with warrants [Reference]. NAV per share $11.22 (FY2021)
+  to $12.13 (FY2025), $12.73 at Sep 2026; EPS incl. gains $1.49, $0.79, $2.31, $1.61, $1.85; ROE 7.5-21% [Fact, Webull]. Normalised ROE 12% for venture-loan risk [Inference].
+market:
+  price: 15.95
+  price_date: '2026-12-22'
+  price_source: Webull (Dec 22 snapshot)
+  diluted_shares_m: 189.5
+history:
+- year: 2021
+  net_income: 1.49
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11.22
+- year: 2022
+  net_income: 0.79
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10.53
+- year: 2023
+  net_income: 2.31
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11.43
+- year: 2024
+  net_income: 1.61
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11.66
+- year: 2025
+  net_income: 1.85
+  dividends: null
+  buybacks_net: 0
+  equity_end: 12.13
+financial:
+  bvps: 12.73
+  sustainable_roe: 0.12
+  retention: 0.2
+  eps_normalized: 1.53
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.2
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3
