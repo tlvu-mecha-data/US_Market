@@ -1428,3 +1428,18 @@ Coffee roaster and green-coffee dealer; profit swings with coffee prices. Net re
 - Price $9.775 (Webull, Dec 23). Newly listed robo-adviser with a $134m loss in its listing quarter and recent profits of about $0.29 a share a year at most (~34x), mostly from interest on client cash that shrinks as rates fall; too little history to pin down normal earnings. Write-up: industries/asset_managers_brokers/WLTH/.
 ## 2026-12-23 — 246 money-losing HC/staples micro-caps — quick Too hard (Duet gap queue)
 - Not profitable over the last 12 months on Webull, so owner earnings can't be forecast; screen flags (dilution, cash runway, thin trading) noted in each too_hard.md row.
+
+## 2026-12-23 — Gap queue: 20 money-losing health care and staples micro-caps, all Too hard (Duet HC large lane)
+Prices Dec 23 (Webull). None has a steady profit record, so none gets a buy price.
+- SNDL (SNDL, cannabis and liquor stores, Canada): losses every year 2021-2025 (2025 -C$16M on C$946M of sales). Price $1.20 vs book $3.01 a share, much of it cash and investments. Reference only.
+- AFRI (Forafric, Morocco flour and pasta): net losses every year 2021-2025; most shares held by insiders (only ~5M of 27M trade); interest eats operating profit.
+- EBS (Emergent BioSolutions): profit swings with US government vaccine and antidote orders: big profits 2020-21, losses 2022-24 (-$760M in 2023), $53M profit in 2025, loss again in the last 12 months. Debt-heavy.
+- TLRY (Tilray, cannabis and beer): losses every year, $2.2B write-down in FY2025, shares up from 48M to 112M (after a reverse split). Price/book 0.15 but book is mostly goodwill.
+- ACB (Aurora Cannabis): losses most years; FY2025 profit came from one-offs; heavy past dilution (17M to 57M shares).
+- AUNA (Auna, hospitals in Peru, Mexico, Colombia): operating profit about PEN 560M, but debt PEN 3.7B vs cash PEN 0.6B; interest takes most of the profit. Leverage.
+- OFIX (Orthofix): losses every year 2019-2025; shares doubled in the 2023 SeaSpine merger. Price $6.15 vs book $10.54.
+- LFCR (Lifecore Biomedical): losses every year, negative book value, heavy interest.
+- OSUR (OraSure): profit only in COVID test years (2019, 2023); sales fell from $405M (2023) to $115M (2025). Price $3.56 vs book $4.45, mostly cash.
+- ENTA (Enanta): royalty income shrinking ($97M 2021 to $63M 2026), losses every year, shares up 36% in FY2026.
+- SSII (SS Innovations, surgical robots, India): losses; only ~42M of 201M shares trade (controlled); thin trading.
+- Clinical or early-commercial biotechs with losses and no profit record: XFOR (X4), OCGN (Ocugen, negative book), AUTL (Autolus), CAMP (Camp4), ALLO (Allogene), PYXS (Pyxis), EDIT (Editas), KROS (Keros), PROF (Profound Medical).

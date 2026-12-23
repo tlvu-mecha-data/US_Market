@@ -2517,3 +2517,23 @@ by the screening code; move one here when a person has looked at it.
 | CODX | medical_devices | 2026-12-23 | unpredictable cash flow | Co-Diagnostics, Inc.: revenue $2M TTM but not profitable on Webull TTM, so owner earnings can't be forecast (market cap under $1M, Webull Dec 23); screen flags: losing money. Quick micro-cap verdict; filings not checked (SEC site blocked) | Two years of operating profit after stock pay, with a stable share count |
 | IMCC | pharma_biotech | 2026-12-23 | unpredictable cash flow | IM Cannabis Corp.: revenue $26M TTM but not profitable on Webull TTM, so owner earnings can't be forecast (market cap under $1M, Webull Dec 23); screen flags: losing money. Quick micro-cap verdict; filings not checked (SEC site blocked) | Two years of operating profit after stock pay, with a stable share count |
 | XXII | food_household | 2026-12-23 | unpredictable cash flow | 22nd Century Group, Inc.: revenue $25M TTM but not profitable on Webull TTM, so owner earnings can't be forecast (market cap under $1M, Webull Dec 23); screen flags: losing money. Quick micro-cap verdict; filings not checked (SEC site blocked) | Two years of operating profit after stock pay, with a stable share count |
+| SNDL | pharma_biotech | 2026-12-23 | unpredictable cash flow | SNDL: losses every year 2021-25; price $1.20 vs book $3.01 (Webull, Duet) | Two years of operating profit |
+| AFRI | food_household | 2026-12-23 | leverage | Forafric: net losses 2021-25, interest eats operating profit, mostly insider-held (Webull, Duet) | n/a |
+| EBS | pharma_biotech | 2026-12-23 | unpredictable cash flow | Emergent BioSolutions: profit swings with government orders (-$760M 2023, +$53M 2025), debt-heavy (Webull, Duet) | Steady profit through a full order cycle |
+| TLRY | pharma_biotech | 2026-12-23 | unpredictable cash flow | Tilray: losses every year, $2.2B write-down FY2025, heavy dilution (Webull, Duet) | n/a |
+| ACB | pharma_biotech | 2026-12-23 | unpredictable cash flow | Aurora Cannabis: losses most years, heavy past dilution (Webull, Duet) | n/a |
+| AUNA | healthcare_services | 2026-12-23 | leverage | Auna: debt PEN 3.7B vs cash PEN 0.6B, interest takes most operating profit (Webull, Duet) | Debt well below 3x operating profit |
+| OFIX | medical_devices | 2026-12-23 | unpredictable cash flow | Orthofix: losses every year 2019-25; shares doubled 2023 (Webull, Duet) | Two years of operating profit |
+| LFCR | pharma_biotech | 2026-12-23 | leverage | Lifecore Biomedical: losses every year, negative book value (Webull, Duet) | n/a |
+| OSUR | medical_devices | 2026-12-23 | unpredictable cash flow | OraSure: profit only in COVID test years; sales down from $405M to $115M (Webull, Duet) | Two years of operating profit |
+| ENTA | pharma_biotech | 2026-12-23 | unpredictable cash flow | Enanta: shrinking royalties, losses every year (Webull, Duet) | n/a |
+| SSII | medical_devices | 2026-12-23 | unpredictable cash flow | SS Innovations: losses, controlled float, thin trading (Webull, Duet) | n/a |
+| XFOR | pharma_biotech | 2026-12-23 | not a business yet | X4 Pharmaceuticals: early-commercial biotech, losses (Webull, Duet) | n/a |
+| OCGN | pharma_biotech | 2026-12-23 | not a business yet | Ocugen: clinical biotech, negative book (Webull, Duet) | n/a |
+| AUTL | pharma_biotech | 2026-12-23 | not a business yet | Autolus: early-commercial cell therapy, losses (Webull, Duet) | n/a |
+| CAMP | pharma_biotech | 2026-12-23 | not a business yet | Camp4: clinical biotech (Webull, Duet) | n/a |
+| ALLO | pharma_biotech | 2026-12-23 | not a business yet | Allogene: clinical biotech (Webull, Duet) | n/a |
+| PYXS | pharma_biotech | 2026-12-23 | not a business yet | Pyxis Oncology: clinical biotech (Webull, Duet) | n/a |
+| EDIT | pharma_biotech | 2026-12-23 | not a business yet | Editas: clinical gene editing (Webull, Duet) | n/a |
+| KROS | pharma_biotech | 2026-12-23 | not a business yet | Keros: clinical biotech, 2025 profit from a licensing deal (Webull, Duet) | n/a |
+| PROF | medical_devices | 2026-12-23 | not a business yet | Profound Medical: early-commercial, losses (Webull, Duet) | n/a |
