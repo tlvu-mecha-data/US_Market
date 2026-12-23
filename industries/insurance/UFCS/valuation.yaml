@@ -1,0 +1,103 @@
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# The numbers below are PLACEHOLDERS. Replace them with figures from the 10-K / SEC EDGAR before using the result.
+
+ticker: "UFCS"
+name: "United Fire Group, Inc."
+industry: "insurance"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: too_hard
+too_hard_reason: "no steady earnings record: underwriting losses in most years 2017-2023 (net losses in 2020 and 2023, EPS near zero in 2018, 2019 and 2022), dividend cut from $1.30 (2019) to $0.60 (2021); profit only recovered in 2024-25"
+risk: medium               # low (25% MOS) | medium (30%) | high (40%)
+tailwind: neutral          # tailwind | neutral | headwind (copy from the industry file)
+updated: "2026-12-23"
+source: "SEC EDGAR 10-K filings"   # where the numbers came from
+notes: ""
+
+market:
+  price: 100.00            # USD per share
+  price_date: "2026-12-23"
+  price_source: ""
+  diluted_shares_m: 100.0  # millions, diluted (10-K cover page or diluted weighted average)
+
+# ---------------------- operating companies ----------------------
+balance_sheet:             # latest balance sheet
+  period: "FY2025"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0     # operating + finance lease liabilities
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0 # ~2% of revenue unless you have a better estimate
+  minority_interest: 0
+  non_operating_assets: 0  # only when certain, valued conservatively
+
+# Yearly history, as long as possible (>= 6 years so ROE and the retained earnings test cover 5 years;
+# cyclicals: a full cycle). equity_end = total shareholders' equity at year end (parent only).
+# ROE uses the PREVIOUS year's equity_end as beginning-of-year equity.
+# buybacks_net = repurchases minus shares issued for cash (not SBC). sbc = stock-based compensation (cash flow statement); shown for information only, it is already a cost inside net income.
+history:
+  - year: 2020
+    revenue: 1000
+    net_income: 100
+    dividends: 30
+    buybacks_net: 20
+    equity_end: 600
+    d_and_a: 40
+    capex: 50
+    maintenance_capex:          # blank → d_and_a × assumptions.maintenance_capex_factor
+    maintenance_wc_increase: 0
+    sbc: 5
+    interest_expense: 5         # only used when add_back_interest is true
+    other_adjustments: 0        # negative removes one-off gains, positive adds back one-off losses
+  - year: 2021
+    revenue: 1080
+    net_income: 110
+    dividends: 32
+    buybacks_net: 20
+    equity_end: 650
+    d_and_a: 42
+    capex: 55
+    sbc: 5
+  - year: 2022
+    revenue: 1150
+    net_income: 120
+    dividends: 34
+    buybacks_net: 25
+    equity_end: 700
+    d_and_a: 44
+    capex: 58
+    sbc: 6
+
+assumptions:
+  normalized_owner_earnings:    # USD m, overrides the calculation when filled
+  normalize_years: 3            # 1 = latest year; cyclicals 5–10
+  maintenance_capex_factor: 1.0 # maintenance capex = D&A × factor when maintenance_capex is blank
+  add_back_interest: false
+  tax_rate: 0.21
+  growth_1_5: 0.08              # owner earnings growth years 1–5
+  growth_6_10:                  # blank → average of growth_1_5 and terminal_growth
+  terminal_growth: 0.03
+  discount_rate: 0.10           # for intrinsic value, not the 20% target
+  reinvestment_roic: 0.20       # payout = 1 − growth/ROIC; blank → payout_ratio
+  payout_ratio:
+  holding_years: 5
+  exit_ev_oe: 15                # conservative: ≤ company's own 10-year median and the industry's
+  target_return: 0.20
+  margin_of_safety:             # blank → by risk
+  buy_price_override:           # optional manual buy price; warns if above the rule
+
+# ---------------------- financial companies (type: financial) ----------------------
+# financial:
+#   bvps: 50.0                  # book value per share, after any missing reserves
+#   sustainable_roe: 0.14
+#   retention: 0.6              # 1 − (dividends + buybacks) / net income
+#   exit_pb: 1.3
+#   discount_rate: 0.10
+#   terminal_growth: 0.03
+#   eps_normalized:             # optional: with growth_1_5, use a two-stage earnings model instead of one-stage P/B
+#   growth_1_5:                 # optional: EPS growth years 1–5 (for fast growers like AXP)
+#   growth_6_10:                # optional: blank → average of growth_1_5 and terminal_growth
+#   holding_years: 5
+#   target_return: 0.20
+#   margin_of_safety:

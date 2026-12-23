@@ -1,0 +1,90 @@
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull).
+ticker: CNOB
+name: ConnectOne Bancorp, Inc.
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual income statements and indicators FY2016-FY2025 (company 10-K
+  figures; SEC EDGAR blocked from this workspace); Webull snapshot 2026-12-22
+notes: TTM EPS $2.86, book $31.80/share, price $26.20. Lean pass (Duet consumer mid/small
+  lane, overflow on small financials).
+market:
+  price: 26.2
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 50.3
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.01
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: 16.62
+- year: 2017
+  revenue: null
+  net_income: 1.34
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: 17.63
+- year: 2018
+  revenue: null
+  net_income: 1.86
+  dividends: 0.3
+  buybacks_net: null
+  equity_end: 18.99
+- year: 2019
+  revenue: null
+  net_income: 2.08
+  dividends: 0.345
+  buybacks_net: null
+  equity_end: 20.85
+- year: 2020
+  revenue: null
+  net_income: 1.79
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 23.01
+- year: 2021
+  revenue: null
+  net_income: 3.22
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 28.41
+- year: 2022
+  revenue: null
+  net_income: 3.02
+  dividends: 0.595
+  buybacks_net: null
+  equity_end: 30.04
+- year: 2023
+  revenue: null
+  net_income: 2.07
+  dividends: 0.665
+  buybacks_net: null
+  equity_end: 31.58
+- year: 2024
+  revenue: null
+  net_income: 1.76
+  dividends: 0.71
+  buybacks_net: null
+  equity_end: 32.36
+- year: 2025
+  revenue: null
+  net_income: 1.63
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 31.3
+financial:
+  bvps: 31.8
+  sustainable_roe: 0.085
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.85
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

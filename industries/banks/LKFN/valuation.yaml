@@ -1,0 +1,90 @@
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull).
+ticker: LKFN
+name: Lakeland Financial Corporation
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull annual income statements and indicators FY2016-FY2025 (company 10-K
+  figures; SEC EDGAR blocked from this workspace); Webull snapshot 2026-12-22
+notes: TTM EPS $4.47, book $29.49/share, price $51.50. Lean pass (Duet consumer mid/small
+  lane, overflow on small financials).
+market:
+  price: 51.5
+  price_date: '2026-12-22'
+  price_source: Webull close
+  diluted_shares_m: 24.7
+history:
+- year: 2016
+  revenue: null
+  net_income: 2.05
+  dividends: 0.727
+  buybacks_net: null
+  equity_end: 17.12
+- year: 2017
+  revenue: null
+  net_income: 2.23
+  dividends: 0.85
+  buybacks_net: null
+  equity_end: 18.72
+- year: 2018
+  revenue: null
+  net_income: 3.13
+  dividends: 1.0
+  buybacks_net: null
+  equity_end: 20.76
+- year: 2019
+  revenue: null
+  net_income: 3.38
+  dividends: 1.16
+  buybacks_net: null
+  equity_end: 23.5
+- year: 2020
+  revenue: null
+  net_income: 3.3
+  dividends: 1.2
+  buybacks_net: null
+  equity_end: 26.03
+- year: 2021
+  revenue: null
+  net_income: 3.74
+  dividends: 1.36
+  buybacks_net: null
+  equity_end: 27.86
+- year: 2022
+  revenue: null
+  net_income: 4.04
+  dividends: 1.6
+  buybacks_net: null
+  equity_end: 22.44
+- year: 2023
+  revenue: null
+  net_income: 3.65
+  dividends: 1.84
+  buybacks_net: null
+  equity_end: 25.55
+- year: 2024
+  revenue: null
+  net_income: 3.63
+  dividends: 1.92
+  buybacks_net: null
+  equity_end: 26.81
+- year: 2025
+  revenue: null
+  net_income: 4.01
+  dividends: 2.0
+  buybacks_net: null
+  equity_end: 30.23
+financial:
+  bvps: 29.49
+  sustainable_roe: 0.13
+  retention: 0.5
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.5
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.25

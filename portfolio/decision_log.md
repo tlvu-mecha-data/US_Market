@@ -12101,3 +12101,33 @@ BBB Foods. Overpricing alone is not a Too hard reason; the 20% price is positive
 - EIG (Employers Holdings): Watch $27.35 vs $40.22 (~11.5%/yr); 2025 ROE only 1.1%; fails 20c.
 - FDUS (Fidus): Watch $13.55 vs $18.74 (~11%/yr); BDC with steady NAV ~$19.5.
 - PFLT (PennantPark Floating Rate): Too hard; NAV per share $11.62 to $10.15, ROE down to 4.5%; reference buy $3.81 vs $6.53.
+
+## 2026-12-23 — HOPE — Watch at $7.07 (Duet, small financials overflow)
+P/B tied to ROE. Price $10.64, expected ~12.3% a year. 5y ROE on start-of-year book 6.9%; retained earnings test -11.7% per $1 retained. Details: industries/banks/HOPE/.
+
+## 2026-12-23 — NBHC — Watch at $24.05 (Duet, small financials overflow)
+P/B tied to ROE. Price $30.12, expected ~14.3% a year. 5y ROE on start-of-year book 9.9%; retained earnings test 0.0% per $1 retained. Details: industries/banks/NBHC/.
+
+## 2026-12-23 — CNOB — Watch at $17.31 (Duet, small financials overflow)
+P/B tied to ROE. Price $26.20, expected ~9.8% a year. 5y ROE on start-of-year book 8.4%; retained earnings test -1.8% per $1 retained. Details: industries/banks/CNOB/.
+
+## 2026-12-23 — LKFN — Watch at $30.74 (Duet, small financials overflow)
+P/B tied to ROE. Price $51.50, expected ~7.3% a year. 5y ROE on start-of-year book 14.9%; retained earnings test 6.8% per $1 retained. Details: industries/banks/LKFN/.
+
+## 2026-12-23 — PEBO — Watch at $23.11 (Duet, small financials overflow)
+P/B tied to ROE. Price $32.06, expected ~11.6% a year. 5y ROE on start-of-year book 10.5%; retained earnings test 18.6% per $1 retained. Details: industries/banks/PEBO/.
+
+## 2026-12-23 — TMP — Watch at $43.86 (Duet, small financials overflow)
+P/B tied to ROE. Price $84.36, expected ~4.2% a year. 5y ROE on start-of-year book 11.8%; retained earnings test 53.3% per $1 retained. Details: industries/banks/TMP/.
+
+## 2026-12-23 — WABC — Watch at $34.07 (Duet, small financials overflow)
+P/B tied to ROE. Price $52.22, expected ~9.5% a year. 5y ROE on start-of-year book 16.7%; retained earnings test 11.4% per $1 retained. Details: industries/banks/WABC/.
+
+## 2026-12-23 — TFIN — Too hard (Duet, small financials overflow)
+Triumph Financial: ROE 2-5% in 2023-25 while it builds TriumphPay; can't estimate. Details: industries/banks/TFIN/.
+
+## 2026-12-23 — UFCS — Too hard (Duet, small financials overflow)
+United Fire Group: underwriting losses most years 2017-2023, dividend cut in 2021; no steady record. Details: industries/insurance/UFCS/.
+
+## 2026-12-23 — UVE — no new write-up (Duet)
+Universal Insurance Holdings was already Too hard (2026-12-18, Florida hurricane exposure). Queue row closed.
