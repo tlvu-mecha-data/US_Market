@@ -77,3 +77,5 @@ It keeps little: FY2021-FY2026 profit $425M, dividends ~$283M, small buybacks, s
 ## Filing check (2026-12-22)
 - Starting figure for the stock-pay correction: GAAP operating profit (normalized), so stock pay was already a cost inside it and the correction stands.
 - Cash-flow cross-check [Inference]: operating cash flow $52.5M (FY2026), $61.7M (FY2025), $80.2M (FY2024) (Webull); less capex ~$11M, stock pay ~$2M (non-cash items $34.5M are mostly $32.7M of non-cash lease cost; TODO: need 10-K for the exact figure) and ~$6M after-tax interest on cash = ~$34M on FY2026 alone, ~$46M on the 3-year average. Those give buy prices of $12.39 and $15.90; the $41M used gives **$14.44, which holds**. At $13.34 the stock is below that only if profit recovers toward the 3-year average; on FY2026 cash flow alone it is ~8% above $12.39.
+
+Plain-English write-up for Murphy (Claude Doc, 2026-12-23): https://claude.ai/artifact/WVsjL1BKoGmqpzWU1W2HKw

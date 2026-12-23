@@ -8,3 +8,4 @@
 - 2026-12-22: corrected double-counted stock-based pay in owner earnings and revalued.
 
 - 2026-12-22 filing check: - Starting figure for the stock-pay correction: GAAP operating profit (normalized), so stock pay was already a cost inside it and the correction stands.
+- 2026-12-23: Claude Doc made: https://claude.ai/artifact/WVsjL1BKoGmqpzWU1W2HKw

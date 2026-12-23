@@ -36,3 +36,5 @@ Updated: 2026-12-22 · Analyst: Duet (staples group) · Outcome: **Watch**, buy 
 ## Filing check (2026-12-22)
 - [Fact] FY2025 results (8-K, Mar 10 2026): sales $480.1M, operating income $24.7M, net income $19.5M, tax $9.4M, stock pay $5.8M (inside operating income, not subtracted again), D&A $13.8M, capex $6.5M, diluted shares 18.47M (17.51M outstanding at year-end; 17.87M used, the Q3 2026 diluted average), cash $93.9M, no debt, buybacks $16.3M; minority interest bought out for $6.2M in 2025 (now zero); lease liabilities $18.9M (rent inside operating profit).
 - Starting figure: GAAP operating profit, no double count. Matches the figures used. **Buy price holds at $9.50.**
+
+Plain-English write-up for Murphy (Claude Doc, 2026-12-23): https://claude.ai/artifact/N4tM8naUtsfbwrxBo7Uyk4

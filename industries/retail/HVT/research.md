@@ -42,3 +42,5 @@ Revisit if: price near $18, or operating profit back above ~$50M.
 ## Filing check (2026-12-22)
 - [Fact] Q3 2026 results (8-K exhibit 99.1, Nov 2026): sales $203.2M (+4.5%, comparable +4.1%), operating income $7.6M (9M $19.1M), net interest income $1.0M, net income $6.3M, diluted EPS $0.39; 9M stock pay $7.8M (inside operating income), D&A $18.4M, capex $23.0M; cash $120.3M, no debt, leases $233.6M (rent inside operating profit); 723K shares bought back for $16.6M in 2026; 2026 capex ~$34M.
 - Starting figure: operating profit, so neither stock pay nor interest on cash is double counted. Change: diluted shares cut from 17.4M (Webull) to 16.3M (net income / diluted EPS). **Buy price changed from $18.26 to $19.49** (intrinsic $30.55; ~16%/yr at $21.61).
+
+Plain-English write-up for Murphy (Claude Doc, 2026-12-23): https://claude.ai/artifact/HXgVGikJUmbQoRrA9SnXhW

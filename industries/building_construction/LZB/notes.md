@@ -5,3 +5,4 @@
 - 2026-12-22: corrected double-counted stock-based pay in owner earnings and revalued.
 
 - 2026-12-22 filing check: - Starting figure: GAAP operating profit before one-off charges (FY2026 adjusted operating income $150.7M adds back only goodwill impairment, restructuring, purchase accounting and a sale-leaseback ga
+- 2026-12-23: Claude Doc made: https://claude.ai/artifact/QUG5g1gnUaem7pXn1JmztZ

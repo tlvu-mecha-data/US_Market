@@ -11894,3 +11894,6 @@ Hilton Grand Vacations. Q3 2026 release: corporate debt $4,885M; non-recourse $2
 
 - US class action (Dec 2024) voluntarily dismissed by the lead plaintiff around Apr 9, 2025 (Stanford SCAC). Short-seller claims remain a governance risk; buy $95.33 held, price $87.87 below it.
 
+
+## 2026-12-23 — Claude Docs (Duet, mid/small consumer lane)
+New Docs: ETD, LZB, ZUMZ, NATR, HVT, JILL (links in each research.md). Existing Docs updated to Dec 22 corrected buy prices: GNTX $18.98, MHO $96.61, FOR $13.74, STRT $39.77. Daily Doc limit (100, shared by all lanes) reached at MNSO; next in order: MNSO, ONON, ATAT, BIRK, then the Dec 22-23 Watch names (MSGE, IMAX, FIGS, PII, CALY, OPLN, TNL, VAC, GTIM, CHA, USNA, VITL, LFVN, MICC).
