@@ -2268,7 +2268,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2256 | KPRX | KIORA PHARMACEUTICALS INC | pharma_biotech | 3 | 1 | no | 54K | yes |  |  | Duet tech large | done: Too hard |
 | G-2257 | LTRN | Lantern Pharma Inc. | pharma_biotech | 3 |  | no | 139K | yes |  |  | Duet tech large | done: Too hard |
 | G-2258 | WBUY | WEBUY GLOBAL LTD | retail | 3 | 20 | no | 525K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |
-| G-2259 | VS | Versus Systems Inc. | it_services | 3 | 2 | no | 5K |  |  | losing money; thin trading ~$5K/day | Duet | claimed (mid/small tech lane) |
+| G-2259 | VS | Versus Systems Inc. | it_services | 3 | 2 | no | 5K |  |  | losing money; thin trading ~$5K/day | Duet | done: Too hard (loss-making, under $1) |
 | G-2260 | CGTL | Creative Global Technology Holdings Ltd | business_services | 3 | 18 | no | 2,686K |  |  | losing money | Duet | open |
 | G-2261 | WXM | WF International Ltd. | building_construction | 3 | 7 | no | 76K |  |  | losing money | Duet | open |
 | G-2262 | AGRZ | Agroz Inc. | materials | 3 | 47 | yes | 156K |  | pass | insiders 56%; data gaps: no balance sheet data | Duet | open |
@@ -2311,7 +2311,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2299 | BLRX | BioLineRx Ltd. | pharma_biotech | 3 | 1 | no | 24K |  |  | losing money; thin trading ~$24K/day | Duet | done (HC small lane, Too hard) |
 | G-2300 | DSS | DSS, INC. | materials | 3 | 16 | no | 14K |  |  | losing money; thin trading ~$14K/day | Duet | open |
 | G-2301 | TOVX | Theriva Biologics, Inc. | pharma_biotech | 3 | 0 | no | 54K | yes |  |  | Duet tech large | done: Too hard |
-| G-2302 | IVDA | Iveda Solutions, Inc. | software | 3 | 5 | no | 49K |  |  | losing money; thin trading ~$49K/day | Duet | claimed (mid/small tech lane) |
+| G-2302 | IVDA | Iveda Solutions, Inc. | software | 3 | 5 | no | 49K |  |  | losing money; thin trading ~$49K/day | Duet | done: Too hard (loss-making, under $1) |
 | G-2303 | EHGO | Eshallgo International Inc | business_services | 2 | 28 | no | 6,642K |  |  | losing money | Duet | open |
 | G-2304 | XGPU | Reliance Global Group, Inc. | insurance | 2 | 11 | no | 76K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-2305 | MDCX | Medicus Pharma Ltd. | pharma_biotech | 2 |  | no | 48K | yes |  | thin trading ~$48K/day | Duet tech large | done: Too hard |
