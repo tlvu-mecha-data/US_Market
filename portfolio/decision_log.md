@@ -1688,3 +1688,4 @@ Prices Dec 23 (Webull). None has a steady profit record, so none gets a buy pric
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) COHU: Too hard (losing money, cyclical)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) UPBD: Too hard ($1.35B debt, subprime leasing)
 - 2026-12-23 (Duet, consumer large lane, gap queue over $300M) CNXC: Too hard (large loss, debt, AI risk)
+- 2026-12-23 (Duet, consumer large lane, gap queue over $300M) PRG: Watch, buy $25.51 vs $45.54 (equity view, ~4.5%/yr)

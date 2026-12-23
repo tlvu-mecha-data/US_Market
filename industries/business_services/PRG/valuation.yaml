@@ -1,0 +1,80 @@
+# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. EQUITY VIEW (lease book funded by debt): OE = TTM net income ~$145M, trimmed for credit losses [Inference].
+ticker: PRG
+name: PROG Holdings, Inc.
+industry: business_services
+type: operating
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: Webull financial indicators FY2021-FY2025, balance sheet 30 Sep 2026, Dec 23 snapshot. Filings not read.
+notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Lease-to-own and buy-now-pay-later for customers with weak credit (Progressive Leasing, Four Technologies).
+  Diluted EPS $3.67 (2021), $1.90, $2.98, $4.53, $3.59 (2025); TTM $3.71. ROE 16-32%. Big buybacks (treasury stock $1.28B). Debt $866M funds the lease book, so valued on equity (levered owner earnings). Customer credit and
+  state lease-to-own rules are the risks.
+market:
+  price: 45.54
+  price_date: '2026-12-22'
+  price_source: Webull snapshot
+  diluted_shares_m: 39.0
+balance_sheet:
+  period: 'Q3 2026 - equity view: debt and cash set to 0'
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 0
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2023
+  revenue: null
+  net_income: 135
+  dividends: null
+  buybacks_net: null
+  equity_end: null
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: null
+  net_income: 198
+  dividends: null
+  buybacks_net: null
+  equity_end: null
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: null
+  net_income: 148
+  dividends: null
+  buybacks_net: null
+  equity_end: 808
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 140
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.03
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.9
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
