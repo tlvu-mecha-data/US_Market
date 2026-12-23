@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet, gap queue financial micro-caps, 2026-12-23). Per-share history.
+ticker: AUBN
+name: "Auburn National Bancorporation, Inc."
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: "Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (finviz copy)"
+notes: "Micro-cap deep dive 2026-12-23 (Duet). Book per share Sep 30, 2026, company release. Sustainable ROE 9% [Inference]: ROE 7-12% 2020-25 except 2023 (1.9%, securities sale), about 10% annualized in 9M 2026."
+market:
+  price: 27.49
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 3.48
+history:
+- year: 2020
+  net_income: 2.0902
+  dividends: null
+  buybacks_net: 0
+  equity_end: 30.1967
+- year: 2021
+  net_income: 2.2675
+  dividends: null
+  buybacks_net: 0
+  equity_end: 29.4635
+- year: 2022
+  net_income: 2.9468
+  dividends: null
+  buybacks_net: 0
+  equity_end: 19.4211
+- year: 2023
+  net_income: 0.3988
+  dividends: null
+  buybacks_net: 0
+  equity_end: 21.8991
+- year: 2024
+  net_income: 1.831
+  dividends: null
+  buybacks_net: 0
+  equity_end: 22.4095
+- year: 2025
+  net_income: 2.0758
+  dividends: null
+  buybacks_net: 0
+  equity_end: 26.3483
+financial:
+  bvps: 25.74
+  sustainable_roe: 0.09
+  retention: 0.7
+  eps_normalized: 2.32
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.0
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

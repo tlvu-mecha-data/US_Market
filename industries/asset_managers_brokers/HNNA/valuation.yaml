@@ -1,0 +1,57 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+ticker: "HNNA"
+name: "Hennessy Advisors, Inc."
+industry: "asset_managers_brokers"
+type: operating
+status: watch
+too_hard_reason: ""
+risk: high                 # micro-cap; assets under management falling for years; founder-led (key person); fees depend on markets; MOS 40%
+tailwind: neutral
+updated: "2026-12-23"
+source: "Webull annual statements FY2020-FY2026 (years end 30 Sep); fiscal 2026 results release (finviz copy, Dec 9, 2026); Webull price 2026-12-23."
+notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-1292). Mutual fund manager (Hennessy Funds). FY2026: revenue $33.2M (-6.5%), operating income $10.9M, net income $8.2M, EPS $1.03; year-end assets under management $3.96B (-6.6%); repaid all $40.25M of notes in June 2026; cash $38.1M, no debt; dividend $0.60 a year."
+
+market:
+  price: 9.87
+  price_date: "2026-12-23"
+  price_source: "Webull"
+  diluted_shares_m: 7.91
+
+balance_sheet:
+  period: "FY2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 38.1
+  short_term_investments: 0
+  operating_cash_needed: 3.0
+  minority_interest: 0
+  non_operating_assets: 0
+
+history:
+  - {year: 2020, revenue: 33.4, net_income: 7.8, dividends: 4.1, buybacks_net: , equity_end: , d_and_a: 0.2, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 32.8, net_income: 7.9, dividends: 4.1, buybacks_net: , equity_end: , d_and_a: 0.2, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 29.7, net_income: 6.2, dividends: 4.2, buybacks_net: , equity_end: , d_and_a: 0.2, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 24.0, net_income: 4.8, dividends: 5.2, buybacks_net: , equity_end: , d_and_a: 0.2, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 29.6, net_income: 7.1, dividends: 4.2, buybacks_net: , equity_end: , d_and_a: 0.2, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 35.5, net_income: 10.0, dividends: 4.3, buybacks_net: , equity_end: , d_and_a: 0.3, capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 33.2, net_income: 8.2, dividends: 4.7, buybacks_net: , equity_end: , d_and_a: 0.3, capex: , sbc: , interest_expense: , other_adjustments: 0}
+
+assumptions:
+  normalized_owner_earnings: 7.2    # UNLEVERED [Inference]. Operating income FY2020-26 averaged ~$10.2M (range $6.3-13.1M)
+                                    # x (1 - 27% tax) = ~$7.4M; trimmed for falling assets under management. Interest on cash excluded (cash taken off EV).
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.27
+  growth_1_5: -0.02                 # [Inference] assets under management down ~6-7% in FY2026; flat revenue over 7 years
+  growth_6_10: 0.0
+  terminal_growth: 0.01
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.6
+  holding_years: 5
+  exit_ev_oe: 8
+  target_return: 0.20
+  margin_of_safety: 0.40
+  buy_price_override:

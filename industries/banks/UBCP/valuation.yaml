@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet, gap queue financial micro-caps, 2026-12-23). Per-share history.
+ticker: UBCP
+name: "United Bancorp, Inc. (Ohio)"
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: "Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (finviz copy)"
+notes: "Micro-cap deep dive 2026-12-23 (Duet). Book per share Sep 30, 2026 ($8.80, cut by bond-price losses). Normal EPS $1.30 [Inference]: EPS $1.27-1.62 every year 2020-25; ROE 11.6-14.5% on Webull's book."
+market:
+  price: 15.63
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 5.71
+history:
+- year: 2020
+  net_income: 1.3848
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11.4514
+- year: 2021
+  net_income: 1.6216
+  dividends: null
+  buybacks_net: 0
+  equity_end: 12.0112
+- year: 2022
+  net_income: 1.508
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10.1001
+- year: 2023
+  net_income: 1.5651
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10.8069
+- year: 2024
+  net_income: 1.2748
+  dividends: null
+  buybacks_net: 0
+  equity_end: 10.6359
+- year: 2025
+  net_income: 1.3447
+  dividends: null
+  buybacks_net: 0
+  equity_end: 11.8476
+financial:
+  bvps: 8.8
+  sustainable_roe: 0.13
+  retention: 0.4
+  eps_normalized: 1.3
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.4
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

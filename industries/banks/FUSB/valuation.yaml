@@ -1,0 +1,60 @@
+# Input for tools/valuation.py (Duet, gap queue financial micro-caps, 2026-12-23). Per-share history.
+ticker: FUSB
+name: "First US Bancshares, Inc."
+industry: banks
+type: financial
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+source: "Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (finviz copy)"
+notes: "Micro-cap deep dive 2026-12-23 (Duet). Book per share Sep 30, 2026, company release. Sustainable ROE 7.5% [Inference]: ROE 3-10% 2020-25, 7.3% year to date 2026."
+market:
+  price: 16.53
+  price_date: '2026-12-23'
+  price_source: Webull (Dec 23 snapshot)
+  diluted_shares_m: 5.13
+history:
+- year: 2020
+  net_income: 0.4039
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.0334
+- year: 2021
+  net_income: 0.6604
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.5915
+- year: 2022
+  net_income: 1.0554
+  dividends: null
+  buybacks_net: 0
+  equity_end: 14.6475
+- year: 2023
+  net_income: 1.3307
+  dividends: null
+  buybacks_net: 0
+  equity_end: 15.7963
+- year: 2024
+  net_income: 1.3353
+  dividends: null
+  buybacks_net: 0
+  equity_end: 17.3141
+- year: 2025
+  net_income: 0.9982
+  dividends: null
+  buybacks_net: 0
+  equity_end: 18.5357
+financial:
+  bvps: 18.82
+  sustainable_roe: 0.075
+  retention: 0.7
+  eps_normalized: 1.41
+  growth_1_5: 0.03
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.9
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.4

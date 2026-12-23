@@ -2748,3 +2748,6 @@ Kentucky savings bank majority-owned by its mutual holding company; ROE under 4%
 
 ## 2026-12-23 — VMET (Versamet Royalties) — Too hard (Duet)
 - Price $7.44 (Webull, Dec 23). Not a financial but a precious-metals royalty and streaming firm listed in March 2026, with only three years of figures, profit helped by other gains, debt up to $358m and its main gold stream not producing until 2027; no expected return set. Write-up: industries/asset_managers_brokers/VMET/.
+
+## 2026-12-23 — AUBN (Auburn National Bancorporation, Inc.): Watch, buy $13.65 (Duet, gap queue financial micro-caps)
+Steady community bank in Auburn, Alabama (AuburnBank, about $1.0B of assets) with almost no bad loans (0.02% of assets) and a 4% dividend. At about 1.07x book and 11x earnings it is fairly priced. Price $27.49 (Dec 23); intrinsic about $22.76; about 7.5% a year at today's price. 
