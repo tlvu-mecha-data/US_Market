@@ -1575,7 +1575,7 @@ G-1573,LIDR,"AEye, Inc.",autos,Trucks and auto parts,Nasdaq,37,under $300M,1,no,
 G-1574,FSP,FRANKLIN STREET PROPERTIES CORP /MA/,real_estate,REITs and investment vehicles,NYSE,37,under $300M,104,no,443545,,,losing money,False,Duet,open
 G-1575,RML,Resolution Minerals Ltd,materials,Metals mining,Nasdaq,37,under $300M,,no,44392,yes,,thin trading ~$44K/day,True,Duet,open
 G-1576,WETH,Wetouch Technology Inc.,tech_hardware,Networking and peripherals,Nasdaq,37,under $300M,49,yes,56868,,fail,dilution 86%/yr; insiders 9%,False,Duet,open
-G-1577,JG,Aurora Mobile Ltd,internet_platforms,Internet platforms and data processing,Nasdaq,37,under $300M,60,yes,44056,,pass,insiders 3%; thin trading ~$44K/day,True,Duet,claimed (mid/small tech lane)
+G-1577,JG,Aurora Mobile Ltd,internet_platforms,Internet platforms and data processing,Nasdaq,37,under $300M,60,yes,44056,,pass,insiders 3%; thin trading ~$44K/day,True,Duet,"done: Too hard (profits too thin, thin trading)"
 G-1578,THCH,TH International Ltd,restaurants_leisure,Restaurants,Nasdaq,37,under $300M,169,no,33397,,,losing money; thin trading ~$33K/day,True,Duet,"claimed (consumer large lane, 2026-12-23)"
 G-1579,DGNX,Diginex Ltd,it_services,IT services and systems,Nasdaq,36,under $300M,6,no,207150,,,losing money,True,Duet,open
 G-1580,ATLX,Atlas Lithium Corp,materials,Construction materials (aggregates),Nasdaq,36,under $300M,0,no,257064,yes,,,False,Duet,open
