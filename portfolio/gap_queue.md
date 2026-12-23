@@ -1174,7 +1174,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1158 | AIBZ | Bitzero Holdings Inc. | banks | 112 | 23 | no | 932K |  |  | losing money | Duet | open |
 | G-1159 | DLNG | Dynagas LNG Partners LP | transportation | 112 | 126 | yes | 97K |  | pass | insiders 15% | Duet | open |
 | G-1160 | KLXE | KLX Energy Services Holdings, Inc. | energy | 112 | 655 | no | 655K |  |  | losing money | Duet | open |
-| G-1161 | MF | MindForge Inc. | internet_platforms | 111 | 26 | no | 371K |  |  | losing money | Duet | claimed (mid/small tech lane) |
+| G-1161 | MF | MindForge Inc. | internet_platforms | 111 | 26 | no | 371K |  |  | losing money | Duet | done: Too hard (loss-making) |
 | G-1162 | SFBC | Sound Financial Bancorp, Inc. | banks | 111 | 41 | yes | 94K |  | pass | insiders 9% | Duet | open |
 | G-1163 | SLSN | SOLESENCE, INC. | food_household | 111 | 61 | yes | 964K |  | fail | dilution 14%/yr; insiders 55% | Duet | open |
 | G-1164 | ACNT | ASCENT INDUSTRIES CO. | materials | 111 | 91 | no | 392K |  |  | losing money | Duet | open |
