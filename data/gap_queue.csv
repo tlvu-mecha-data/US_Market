@@ -629,22 +629,22 @@ G-0627,GOTU,Gaotu Techedu Inc.,business_services,Education,NYSE,430,$300M-$1B,"1
 G-0628,CTEV,Claritev Corp,business_services,"Business services (payments, security, other)",NYSE,430,$300M-$1B,"1,018",no,3253788,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0629,FMAO,FARMERS & MERCHANTS BANCORP INC,banks,Banks,Nasdaq,428,$300M-$1B,134,yes,1865117,,,,False,Duet,"done (HC small lane, Watch $18.30)"
 G-0630,QVCG,"QVC Group, Inc.",retail,E-commerce,Nasdaq,428,$300M-$1B,"8,083",yes,5004802,,,,False,Duet,"done (consumer large lane, 2026-12-23)"
-G-0631,PBFS,"Pioneer Bancorp, Inc./MD",banks,Banks,Nasdaq,427,$300M-$1B,107,yes,382183,,,,False,Duet,open
+G-0631,PBFS,"Pioneer Bancorp, Inc./MD",banks,Banks,Nasdaq,427,$300M-$1B,107,yes,382183,,,,False,Duet,claimed (HC small lane)
 G-0632,SPRY,"ARS Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,426,$300M-$1B,122,no,6188955,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0633,TLWR,Talawar Tx Inc.,pharma_biotech,Pharma and biotech,Nasdaq,424,$300M-$1B,,no,470933,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0634,ITIC,INVESTORS TITLE CO,insurance,Specialty and title insurance,Nasdaq,424,$300M-$1B,302,yes,7167429,,,,False,Duet,open
+G-0634,ITIC,INVESTORS TITLE CO,insurance,Specialty and title insurance,Nasdaq,424,$300M-$1B,302,yes,7167429,,,,False,Duet,claimed (HC small lane)
 G-0635,GYRE,"GYRE THERAPEUTICS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,422,$300M-$1B,131,no,1824134,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0636,CSHR,CoinShares PLC,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,421,$300M-$1B,63,yes,3807353,,,,True,Duet,open
+G-0636,CSHR,CoinShares PLC,asset_managers_brokers,"Brokers, exchanges and trading",Nasdaq,421,$300M-$1B,63,yes,3807353,,,,True,Duet,claimed (HC small lane)
 G-0637,STTK,"Shattuck Labs, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,421,$300M-$1B,1,no,6384642,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0638,ARVN,"ARVINAS, INC.",pharma_biotech,Pharma and biotech,Nasdaq,420,$300M-$1B,275,no,7371270,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0639,AVTX,"Avalo Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,420,$300M-$1B,0,no,12866529,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0640,EMBC,Embecta Corp.,medical_devices,Medical devices and supplies,Nasdaq,419,$300M-$1B,"1,070",yes,10928586,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0641,TECX,"Tectonic Therapeutic, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,419,$300M-$1B,,no,4186294,yes,,,False,Duet,"done (HC small lane, Too hard)"
-G-0642,WTBA,WEST BANCORPORATION INC,banks,Banks,Nasdaq,418,$300M-$1B,107,yes,1954484,,,,False,Duet,open
-G-0643,GBC,GEORGIA BANKING CO INC,banks,Banks,Nasdaq,413,$300M-$1B,71,yes,6002078,,,,False,Duet,open
+G-0642,WTBA,WEST BANCORPORATION INC,banks,Banks,Nasdaq,418,$300M-$1B,107,yes,1954484,,,,False,Duet,claimed (HC small lane)
+G-0643,GBC,GEORGIA BANKING CO INC,banks,Banks,Nasdaq,413,$300M-$1B,71,yes,6002078,,,,False,Duet,claimed (HC small lane)
 G-0644,ZOAR,Zoar Ltd,pharma_biotech,Pharma and biotech,NYSE,412,$300M-$1B,,,71084,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0645,EVEX,"Eve Holding, Inc.",aerospace_defense,Aerospace,NYSE,409,$300M-$1B,,no,1685398,yes,,,False,Duet tech large,done: Too hard
-G-0646,CBK,"Commercial Bancgroup, Inc.",banks,Banks,Nasdaq,408,$300M-$1B,96,yes,1218556,,,,False,Duet,open
+G-0646,CBK,"Commercial Bancgroup, Inc.",banks,Banks,Nasdaq,408,$300M-$1B,96,yes,1218556,,,,False,Duet,claimed (HC small lane)
 G-0647,GLAD,GLADSTONE CAPITAL CORP,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",Nasdaq,403,$300M-$1B,100,yes,2546542,,,,False,Duet,open
 G-0648,BWAY,Brainsway Ltd.,medical_devices,Medical devices and supplies,Nasdaq,401,$300M-$1B,33,yes,1110072,,,,True,Duet,"done (HC small lane, Watch $4.47)"
 G-0649,PSNY,Polestar Automotive Holding UK PLC,autos,Auto makers,Nasdaq,399,$300M-$1B,"1,360",no,1626080,,,,True,Duet,"done (consumer large lane, 2026-12-23)"
