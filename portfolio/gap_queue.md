@@ -1716,7 +1716,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1704 | DPU | Nexpu Ltd. | business_services | 26 | 67 | no | 2,196K |  |  | losing money | Duet | open |
 | G-1705 | LONA | LeonaBio, Inc. | pharma_biotech | 26 |  | no | 382K | yes |  |  | Duet tech large | done: Too hard |
 | G-1706 | BLNK | Blink Energy Co. | tech_hardware | 26 | 88 | no | 971K |  |  | losing money | Duet | done: Too hard (loss-making) |
-| G-1707 | WTF | Waton Financial Ltd | asset_managers_brokers | 26 | 4 | no | 92K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-1707 | WTF | Waton Financial Ltd | asset_managers_brokers | 26 | 4 | no | 92K |  |  | losing money | Duet | done: Too hard, losing money (Duet HC large lane) |
 | G-1708 | ATNM | Actinium Pharmaceuticals, Inc. | pharma_biotech | 26 | 35 | yes | 148K |  | fail | cash ~10 months of losses; insiders 5% | Duet | done (HC small lane, Too hard) |
 | G-1709 | VERU | VERU INC. | pharma_biotech | 26 | 5 | no | 497K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1710 | WKHS | Workhorse Group Inc. | autos | 26 | 27 | no | 592K |  |  | losing money | Duet | done (consumer large lane, 2026-12-23; Too hard row) |

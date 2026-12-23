@@ -2752,3 +2752,4 @@ by the screening code; move one here when a person has looked at it.
 | ORIO | banks | 2026-12-23 | unpredictable cash flow | Orion Digital: Losing money (last 12 months about -$0.45 a share); price $1.10. (Webull, Duet) | n/a |
 | RMCO | real_estate | 2026-12-23 | unpredictable cash flow | Royalty Management Holding: Royalty company with about $7M of revenue, losing money; trading ~$36K a day. (Webull, Duet) | n/a |
 | BTCS | banks | 2026-12-23 | unpredictable cash flow | BTCS Inc.: Crypto staking and treasury company losing money; price $0.54, below the $1 listing minimum. (Webull, Duet) | n/a |
+| WTF | asset_managers_brokers | 2026-12-23 | unpredictable cash flow | Waton Financial: Recent listing, losing money; only ~6M of 48M shares trade; price $0.54. (Webull, Duet) | n/a |
