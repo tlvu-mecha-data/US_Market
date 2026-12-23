@@ -2893,3 +2893,4 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 - 2026-12-23 (Duet, consumer large lane, gap queue) QTRX: Too hard (unpredictable cash flow; micro-cap caution check)
 - 2026-12-23 (Duet, consumer large lane, gap queue) CDXS: Too hard (dilution; micro-cap caution check)
 ## 2026-12-23 — FINV second look (HC small lane): buy price $3.53 holds if ROE gets back to ~7%; at Q3's ~5% pace value ≈ $2.95. Credit stopped worsening in October; Philippines rate cap absorbed; $71M buybacks.
+- 2026-12-23 (Duet, consumer large lane, gap queue) HURC: Too hard (cyclical; micro-cap caution check)
