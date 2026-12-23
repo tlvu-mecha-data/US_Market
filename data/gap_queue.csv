@@ -775,7 +775,7 @@ G-0773,GASS,StealthGas Inc.,transportation,Water transport,Nasdaq,278,under $300
 G-0774,ALT,"Altimmune, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,275,under $300M,0,no,6980004,yes,,,False,Duet tech large,done: Too hard
 G-0775,CLNE,Clean Energy Fuels Corp.,utilities,Electric and gas utilities,Nasdaq,275,under $300M,449,no,2989937,,,losing money,False,Duet,open
 G-0776,MYFW,First Western Financial Inc,banks,Banks,Nasdaq,274,under $300M,111,yes,926367,,pass,insiders 15%,False,Duet,done
-G-0777,MEC,"Mayville Engineering Company, Inc.",industrial_machinery,Fabricated metal products,NYSE,273,under $300M,612,no,6939564,,,losing money,False,Duet,"claimed (consumer large lane, 2026-12-23)"
+G-0777,MEC,"Mayville Engineering Company, Inc.",industrial_machinery,Fabricated metal products,NYSE,273,under $300M,612,no,6939564,,,losing money,False,Duet,"done (consumer large lane, 2026-12-23)"
 G-0778,PESI,PERMA FIX ENVIRONMENTAL SERVICES INC,business_services,Waste management,Nasdaq,273,under $300M,58,no,2824758,,,losing money,False,Duet,"done: Too hard (losing money, shares up ~12%/yr)"
 G-0779,AGEN,AGENUS INC,pharma_biotech,Pharma and biotech,Nasdaq,273,under $300M,134,yes,4606842,,fail,dilution 28%/yr; insiders 2%,False,Duet,"done (HC small lane, Too hard)"
 G-0780,ELLO,Ellomay Capital Ltd.,utilities,Electric and gas utilities,NYSE,273,under $300M,52,yes,57577,,pass,insiders 2%; data gaps: EUR,True,Duet,done: Too hard
