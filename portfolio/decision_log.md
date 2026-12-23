@@ -3260,3 +3260,7 @@ Johnstown, Pennsylvania bank with a loss in 2023 and ROE under 7% every year 202
 ## 2026-12-23 — ILAG — Too hard (Duet tech large, gap queue micro-cap)
 - ILAG: Too hard (unpredictable cash flow). revenue about $5M on the gap list; gap list screen: losing money; losses (EPS TTM -7.5342); Webull market value only about $2.8M (the share count Webull uses may lag recent reverse splits).
 - Revisit: after two years of operating profit with a stable share count.
+
+## 2026-12-23 — HYFM — Too hard (Duet tech large, gap queue micro-cap)
+- HYFM: Too hard (dilution). revenue about $254M on the gap list; gap list screen: losing money; thin trading ~$30K/day; losses (EPS TTM -58.7915); price $0.2349 vs a 52-week high of $3.2, down over 90%, usually a sign of heavy dilution or reverse splits [Inference]; negative equity; Webull market value only about $3.1M (the share count Webull uses may lag recent reverse splits).
+- Revisit: after two years of operating profit with a stable share count.
