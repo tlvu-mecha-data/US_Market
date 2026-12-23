@@ -3885,3 +3885,7 @@ Heavily indebted hotel REIT; the NYSE began delisting proceedings in 2026 over i
 ## 2026-12-23 — WETO — Too hard (Duet, gap queue micro-cap)
 - WETO: Too hard. Share consolidation and heavy issuance, exiting its old business.
 - Revisit: after a full year of the new business with a stable share count.
+
+## 2026-12-23 — UP — Too hard (Duet, gap queue micro-cap)
+- UP: Too hard. Losing money, negative equity, repeated reverse splits.
+- Revisit: after a year of operating profit and positive equity.
