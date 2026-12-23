@@ -409,6 +409,14 @@ below are free for whichever worker runs out first (rule 5).
 | 90-70 | ~~ELAN~~ | pharma_biotech | neutral | Duet | done | Done 2026-12-22: Watch (high risk), buy $9.60 vs $26.85, ~2.6%/yr; $3.0B net debt, fails 20c | 2026-12-22 |
 | 90-71 | ~~BMNR~~ | unassigned | neutral | Duet | done | Done 2026-12-23: Too hard (profit moves with the price of ether it holds; loss -$13.11 a share last 12 months) | 2026-12-23 |
 | 90-72 | ~~CLSK~~ | unassigned | neutral | Duet | done | Done 2026-12-23: Too hard (bitcoin miner; profit moves with the bitcoin price; loss -$3.74 a share last 12 months) | 2026-12-23 |
+| 90-73 | MARA | unassigned | neutral | Duet | in progress | Overflow 2026-12-23: no verdict anywhere; bitcoin miner | 2026-12-23 |
+| 90-74 | CORZ | unassigned | neutral | Duet | in progress | Overflow 2026-12-23: no verdict anywhere; bitcoin miner and AI data-center host | 2026-12-23 |
+| 90-75 | RIOT | unassigned | neutral | Duet | in progress | Overflow 2026-12-23: no verdict anywhere; bitcoin miner | 2026-12-23 |
+| 90-76 | CIFR | unassigned | neutral | Duet | in progress | Overflow 2026-12-23: no verdict anywhere; bitcoin miner and AI data-center host | 2026-12-23 |
+| 90-77 | HUT | unassigned | neutral | Duet | in progress | Overflow 2026-12-23: no verdict anywhere; bitcoin miner and AI data-center host | 2026-12-23 |
+| 90-78 | SBET | unassigned | neutral | Duet | in progress | Overflow 2026-12-23: no verdict anywhere; ether treasury company | 2026-12-23 |
+| 90-79 | BTBT | unassigned | neutral | Duet | in progress | Overflow 2026-12-23: no verdict anywhere; bitcoin miner and ether holder | 2026-12-23 |
+| 90-80 | HIVE | unassigned | neutral | Duet | in progress | Overflow 2026-12-23: no verdict anywhere; bitcoin miner, Canada | 2026-12-23 |
 | 90a | ~~TSLA~~ | autos | headwind | Duet | done | Done 2026-12-22: Too hard (price rests on robotaxi/robots/AI; car profit shrinking, capex >$25B; generous-case reference buy $31.65 (interest fix; was $46.86) vs $391.54, ~-19%/yr). Research: industries/autos/TSLA/ | 2026-12-22 |
 | 90b | ~~LOW~~ | retail | neutral | Duet | done | Done 2026-12-22: Watch, buy price $98.49 (intrinsic $161; price $215.68, 19.8x EV/OE ~$7.8B, ~6%/yr; $37.5B debt, negative equity, flat sales). Research: industries/retail/LOW/ | 2026-12-22 |
 | 90c | ~~SBUX~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-22: Watch, buy price $39.95 (intrinsic $57; price $103.44, ~33x EV/OE ~$3.75B on FY2027 guide, ~1%/yr; turnaround comps +6%, margins still low, dividend > profit). Research: industries/restaurants_leisure/SBUX/ | 2026-12-22 |
