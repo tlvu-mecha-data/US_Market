@@ -1391,7 +1391,7 @@ G-1389,CTW,CTW,it_services,IT services and systems,Nasdaq,61,under $300M,83,no,1
 G-1390,AUC,ATIF Holdings Ltd,business_services,Management consulting and services,Nasdaq,61,under $300M,4,no,1448619,,,losing money,True,Duet,open
 G-1391,SRG,Seritage Growth Properties,real_estate,Real estate services and developers,NYSE,61,under $300M,10,no,245302,,,losing money,False,Duet,open
 G-1392,NCEW,New Century Logistics (BVI) Ltd,transportation,Logistics and travel services,Nasdaq,61,under $300M,49,no,59376,,,losing money,True,Duet,open
-G-1393,ICG,Intchains Group Ltd,semiconductors,Semiconductors,Nasdaq,61,under $300M,8,no,40289,,,losing money; thin trading ~$40K/day,True,Duet,claimed (mid/small tech lane)
+G-1393,ICG,Intchains Group Ltd,semiconductors,Semiconductors,Nasdaq,61,under $300M,8,no,40289,,,losing money; thin trading ~$40K/day,True,Duet,done: Too hard (loss-making)
 G-1394,SLQT,"SelectQuote, Inc.",insurance,Insurance brokers,NYSE,60,under $300M,"1,576",no,484338,,,losing money,False,Duet,open
 G-1395,NCTY,The9 LTD,banks,Specialty and consumer finance,Nasdaq,60,under $300M,4,yes,185821,,fail,dilution 47%/yr; cash ~0 months of losses; insiders 15%; data gaps: currency CNY,True,Duet,open
 G-1396,KULR,"KULR Technology Group, Inc.",tech_hardware,Electronic components,NYSE,60,under $300M,17,no,960017,,,losing money,False,Duet,claimed (mid/small tech lane)
