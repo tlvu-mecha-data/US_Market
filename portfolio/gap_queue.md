@@ -2163,7 +2163,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-2151 | FRTT | Fort Technology Inc | materials | 5 | 12 | no | 113K |  |  | losing money | Duet | open |
 | G-2152 | MSN | EMERSON RADIO CORP | tech_hardware | 5 | 6 | no | 18K |  |  | losing money; thin trading ~$18K/day | Duet | done: Too hard (loss-making, under $1) |
 | G-2153 | DTST | Data Storage Corp | it_services | 5 | 1 | no | 322K |  |  | losing money | Duet | done: Too hard (loss-making) |
-| G-2154 | OPNW | OpenWorld, Inc. | banks | 5 | 16 | no | 87K |  |  | losing money | Duet | claimed (HC large lane) |
+| G-2154 | OPNW | OpenWorld, Inc. | banks | 5 | 16 | no | 87K |  |  | losing money | Duet | done: Too hard, reverse splits (Duet HC large lane) |
 | G-2155 | TSGB | TREASURE GLOBAL INC | business_services | 5 | 43 | no | 352K |  |  | losing money | Duet | open |
 | G-2156 | BAOS | Baosheng Media Group Holdings Ltd | business_services | 5 | 0 | no | 754K | yes |  |  | Duet tech large | done: Too hard |
 | G-2157 | SNES | SenesTech, Inc. | materials | 5 | 3 | no | 21K |  |  | losing money; thin trading ~$21K/day | Duet | open |
