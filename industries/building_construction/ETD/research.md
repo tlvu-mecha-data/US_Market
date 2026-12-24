@@ -4,10 +4,10 @@
 |---|---|
 | Industry | building_construction (furniture maker and retailer) |
 | Exchange | NYSE |
-| Updated | 2026-12-22 |
-| Status | **Watch (at buy price)** |
+| Updated | 2026-12-24 |
+| Status | **Too hard** (Murphy's call, 2026-12-24; was Watch) |
 | Intrinsic value (USD/share) | $23.02 (normalized over the cycle) |
-| Buy price (USD/share) | **$12.68 (second look 2026-12-23; was $14.44)** (20%/yr price; 30% margin of safety gives $16.12) |
+| Buy price (USD/share) | reference only while Too hard: **$12.68 (second look 2026-12-23; was $14.44)** (20%/yr price; 30% margin of safety gives $16.12) |
 | Price | $13.34 (Webull close 2026-12-21), ~2% below buy price, ~20.6%/yr expected on normalized earnings |
 | Downside case | if owner earnings stay at today's level (~$28M): 20%/yr price ~$10.63, ~12%/yr from $13.34 |
 | Risk / margin of safety | Medium / 30% |
@@ -91,3 +91,6 @@ Outcome: **Watch**, buy price cut from $14.44 to **$12.68** (Dec 22 close $13.39
 - **Stock**: fell from ~$20 in early November to $13.39 (-33%).
 - **Biggest risk** [Inference]: the business is shrinking (sales down six years running and -12% last quarter) while a new board and new CEO change the plan. Operating profit may not come back to the old level.
 - **What changed in the valuation**: operating profit normalized at ~$45M (FY2026 level) instead of ~$55M, so owner earnings $35M instead of $41M. TTM operating profit is $37M. If it stays there, the 20%-a-year price is about $10.60.
+
+## Decision (2026-12-24)
+**Too hard.** Too hard (Murphy's call, 2026-12-24): asked whether to do a deep dive now or leave it on Watch, Murphy said "Leave it on too hard." He gave no reason of his own; the point raised to him was the management change (activist-backed board change, CEO leaving, dividend cut, profit drop), with the advice to wait a quarter or two for the new team. The study and the $12.68 figure are kept as a reference only.

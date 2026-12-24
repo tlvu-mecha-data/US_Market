@@ -4369,3 +4369,4 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Correction: a US class action (New York state court, filed Apr 16, 2025) is still open per the FY2025 20-F; the Dec 22-23 notes said none was pending.
 - Look again at Q4 2026 results. Too hard if: sanctions finding, lawsuit loss, dividend stopped by the regulator, another big foreign purchase.
 - 2026-12-24 (Duet, consumer large lane) VIPS: Watch -> Too hard, Murphy's call (voice, 15:19 UTC): "Skip it. Put it in too hard." No reason of his own; China risk was the point raised to him. $11.10 kept as reference only.
+- 2026-12-24 (Duet, consumer large lane) ETD: Watch -> Too hard, Murphy's call (voice, 15:20 UTC): "Leave it on too hard." No reason of his own; the management change was the point raised to him. $12.68 kept as reference only.

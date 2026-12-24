@@ -5,12 +5,12 @@ ticker: "ETD"
 name: "Ethan Allen Interiors Inc."
 industry: "building_construction"
 type: operating
-status: watch
-too_hard_reason: ""
+status: too_hard
+too_hard_reason: "Too hard (Murphy's call, 2026-12-24): asked whether to do a deep dive now or leave it on Watch, Murphy said \"Leave it on too hard.\" He gave no reason of his own; the point raised to him was the management change (activist-backed board change, CEO leaving, dividend cut, profit drop), with the advice to wait a quarter or two for the new team. The study and the $12.68 figure are kept as a reference only."
 risk: medium               # makes most of its furniture in its own plants (US, Mexico, Honduras) and sells it through ~170
                            # company-run design centers plus independent retailers [Reference]; demand tied to home sales
 tailwind: neutral          # furniture demand weak since 2023 with low home sales [Inference]
-updated: "2026-12-22"
+updated: "2026-12-24"
 source: "Webull annual statements FY2020-FY2026 (fiscal years end June 30) and quarters to Q1 FY2027 (Sep 2026); Q1 FY2027 earnings release (Nov 9, 2026); Webull price. FY2025 10-K and FY2026 results 8-K checked 2026-12-22"
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), lean pass on Webull numbers plus the Q1 FY2027 release (Nov 9, 2026, read via stockanalysis.com copy). No debt. Paid special dividends of $3.25 a share in Q1 FY2027 ($0.25 on Aug 26 and $3.00 on Sep 17, 2026), so cash and investments fell from $187.5M to $92.2M. Q1 FY2027 sales -11.8% and adjusted operating margin 2.2%; new 10-12.5% tariffs from Jul 24, 2026 hurt margins. Cyclical: valued on operating profit normalized over FY2020-FY2026, not the FY2022-23 peak. If owner earnings stay near the TTM level (~$28M) the 20%-a-year price is ~$10.63."
 

@@ -16,3 +16,4 @@ Check first whether another lane made one: ONON, JD (both redone by other lanes)
 CZR, LKQ, MGM, NCLH, WYNN, CPNG, RIVN, LI, FLUT, STLA, DKNG, XPEV, VFS, NIO, SRAD, HSAI, MBLY, CVNA, BABA, TCPC, PRAA, OPFI, ACIC, TREE, CCB, ROOT, NAVI, GDOT, NMFC, PFLT, CGBD, PWP, EGBN, ESRT, HRTG, TXG, ADT, TXNM, INGM, ANDG, NIQ, SIM, PLBL, LIND, ALMR, RDWR, DMC and the Dec 23 gap Too hard names. Micro-cap Too hard rows (no write-up folder) get no Doc.
 
 Note 2026-12-24: DECK and VIPS moved to Too hard by Murphy; no Watch Docs for them.
+Note 2026-12-24: ETD moved to Too hard by Murphy too. The VIPS and ETD Claude Docs still show Watch.
