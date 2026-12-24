@@ -12,6 +12,18 @@
 - To learn from: if US sales hold for two or three quarters after a pill is on sale, the base case (US −40%) was too harsh and the good case (~$7.75) was closer.
 - Review: mid-January 2027 (vitiligo decision), late February 2027 (half-year results, FDA date), April 2 vote.
 
+## 2026-12-24 — CTSH (Cognizant) — full 10-year deep dive (Duet)
+
+- **Watch, wait**, buy price $56.79 → **$40.10** (price $60.64, 51% above). Value ~$57 (weak ~$42, good ~$75). MOS 30%, ~10% a year expected.
+- Why: the old study left out ~$750M a year spent buying companies (~$8.1B since 2016). Owner earnings are ~$2.6B before deals and ~$1.85B after.
+- Growth of 4.3% in 9M 2026 was 1.4 points deals, 1.7 points resold products and only ~1.2 points own work. The weaker rupee added ~$149M; adjusted operating profit rose $169M.
+- New facts the Dec 18 look missed: Labor Department inspector general's fraud probe into its green-card and H-1B filings (September 2026, no charges); a jury and judge found discrimination against bench staff, damages open and no reserve; ~$2B of net cash became zero in nine months.
+- Good side: ~16% margin, broad customers, little debt, 89% of profit handed back, bought 34M shares at ~$56 in 2026. EPS doubled in ten years, half of it from the business.
+- Lesson: for any company that buys others every year, take the average deal spending out of owner earnings before setting a price. Accenture's file has the same hole.
+- To learn from: own growth above 3% without resold products for two or three quarters means $45-50 was fair and we were too careful.
+- Review: Q4 results, early February 2027; Palmer claims deadline, April 9, 2027. Too hard if the visa probe brings charges or a visa ban.
+
+
 ## 2026-12-24 — TUYA (Tuya) — full deep dive since the 2021 listing (Duet): Watch, buy $1.40 → $0.98, wait
 - Price $1.49 (Dec 24 close), about 52% above. Value ~$1.99 (weak $1.17, good $2.69), MOS 40%, ~8% a year expected before US tax.
 - Why lower: the old price counted $876M of cash as received on day one. Cash is $1.58 a share but is paid out at about $70M a year; two founders hold 62.6% of the votes. Earnings $29M → $25M, growth 10% → 8%, exit 10x → 5x on top of the cash.

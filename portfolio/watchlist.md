@@ -20,7 +20,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $60.64 | 2026-12-24 | $91.34 | **$56.79** | 6.8% above | 18.3% | 17.7% | 42.8% | EV/OE 10.5x | 2026-12-18 |
 |  | [YMM](../industries/software/YMM/research.md) | software | tailwind | $9.10 | 2026-12-24 | $14.06 | **$8.41** | 8.2% above | 16.1% | — | — | EV/OE 9.0x | 2026-12-22 |
 |  | [ZUMZ](../industries/retail/ZUMZ/research.md) | retail | headwind | $11.27 | 2026-12-24 | $17.22 | **$10.33** | 9.1% above | 21.6% | 2.9% | — | EV/OE 4.9x | 2026-12-22 |
 |  | [BOSC](../industries/tech_hardware/BOSC/research.md) | tech_hardware | neutral | $3.85 | 2026-12-24 | $6.86 | **$3.53** | 9.1% above | 17.0% | — | 41.1% | EV/OE 8.4x | 2026-12-23 |
@@ -313,6 +312,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ACAD](../industries/pharma_biotech/ACAD/research.md) | pharma_biotech | neutral | $18.80 | 2026-12-24 | $19.15 | **$12.45** | 51.0% above | 5.6% | — | — | EV/OE 14.3x | 2026-12-22 |
 |  | [ORI](../industries/insurance/ORI/research.md) | insurance | neutral | $39.03 | 2026-12-24 | $38.50 | **$25.84** | 51.1% above | 9.2% | 15.1% | 100.5% | P/B 1.59x | 2026-12-22 |
 |  | [ALNY](../industries/pharma_biotech/ALNY/research.md) | pharma_biotech | neutral | $172.00 | 2026-12-24 | $197.98 | **$113.75** | 51.2% above | 10.3% | — | — | EV/OE 24.6x | 2026-12-22 |
+|  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $60.64 | 2026-12-24 | $57.28 | **$40.10** | 51.2% above | 10.5% | 17.7% | 42.8% | EV/OE 15.0x | 2026-12-24 |
 |  | [HOPE](../industries/banks/HOPE/research.md) | banks | neutral | $10.69 | 2026-12-24 | $10.10 | **$7.07** | 51.2% above | 12.2% | 6.9% | -11.7% | P/B 0.60x | 2026-12-23 |
 |  | [FC](../industries/business_services/FC/research.md) | business_services | neutral | $11.79 | 2026-12-24 | $12.87 | **$7.79** | 51.3% above | 8.8% | — | — | EV/OE 13.1x | 2026-12-22 |
 |  | [NBTB](../industries/banks/NBTB/research.md) | banks | neutral | $44.92 | 2026-12-24 | $40.07 | **$29.69** | 51.3% above | 9.8% | 11.0% | 10.5% | P/B 1.20x | 2026-12-22 |

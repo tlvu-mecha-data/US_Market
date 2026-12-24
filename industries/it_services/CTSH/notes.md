@@ -8,3 +8,4 @@
 - 9M 2026: growth 4.3% = 1.4 deals + 1.7 resold products + ~1.2 own. Rupee +0.9 point of margin (~$149M) against adjusted profit +$169M.
 - Open: Dec 8, 2026 Palmer trial result; Labor Department probe (not mentioned in the Q3 10-Q); whether 2025 own growth of 3.8% leaned on resold products; India listing decision.
 - Next: Q4 results early Feb 2027. Too hard if the visa probe brings charges or a visa ban.
+- Claude Doc: none existed. Making one was refused on Dec 24 (daily limit of 100 new Docs, resets 00:00 UTC Dec 25). Ready text in `claude_doc_draft.md`.
