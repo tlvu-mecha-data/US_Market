@@ -2768,3 +2768,4 @@ BIDU, WDAY, STM, Q, TSEM, PTC, SKM, SNPS, SPOT, GFS, ON, NOK, TYL, SNDK, CDNS, H
 | DD-PDD | ~~PDD~~ | internet_platforms | tailwind | Duet | done | Done 2026-12-24: Too hard, reference $44.70 (was $82.39; price $90.13). Temu result not published, all profit from China, ~$43 of net cash never paid out, RMB 9.5B other loss unexplained | 2026-12-24 |
 | DD-EDU | ~~EDU~~ | business_services | headwind | Duet | done | Done 2026-12-24: Watch, wait, buy $34.63 (was $40.99; price $44.81). Yuan growth ~16%, not 23%; most cash in China; heavier US tax (PFIC); high-school rules unsettled | 2026-12-24 |
 | DD-RDDT | RDDT | internet_platforms | tailwind | Duet | in progress | Full deep dive since the 2024 listing, claimed 2026-12-24 (closest-to-buy list no. 5) | 2026-12-24 |
+| DD-CTSH | CTSH | it_services | neutral | Duet | in progress | Full 10-year deep dive (Murphy, 2026-12-24: keep the deep dives going, closest to buy price first) | 2026-12-24 |
