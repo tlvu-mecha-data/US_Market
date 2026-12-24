@@ -1,5 +1,7 @@
 # BWAY — BrainsWay Ltd.
 
+> Plain-English write-up for Murphy (Claude Doc "BrainsWay (BWAY) deep dive"): https://claude.ai/artifact/GsM7R2UKUuHVb9fAa2HDtq
+
 | | |
 |---|---|
 | Industry | medical_devices (brain stimulation devices, Israel) |

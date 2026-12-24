@@ -1,5 +1,7 @@
 # TSSI — TSS, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "TSS Inc (TSSI) deep dive"): https://claude.ai/artifact/E5EcVo5Xvdpw9R3yG7nxYT
+
 | | |
 |---|---|
 | Industry | business_services (data center rack integration) |

@@ -1,5 +1,7 @@
 # TCMD — Tactile Systems Technology, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Tactile Systems Technology (TCMD) deep dive"): https://claude.ai/artifact/5yMY2WwLKNogD91JASRUQY
+
 | | |
 |---|---|
 | Industry | medical_devices (home pumps for lymphedema and airway-clearance vests) |

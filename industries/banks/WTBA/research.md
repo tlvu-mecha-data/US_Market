@@ -1,5 +1,7 @@
 # WTBA — West Bancorporation, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "West Bancorporation (WTBA) deep dive"): https://claude.ai/artifact/YQkD2fVs2T1k1KHFH1YDJw
+
 | | |
 |---|---|
 | Industry | banks |

@@ -1,5 +1,7 @@
 # CZNC — Citizens & Northern Corporation
 
+> Plain-English write-up for Murphy (Claude Doc "Citizens & Northern (CZNC) deep dive"): https://claude.ai/artifact/HRNdj3RKX6SXz1Tv6PLPzo
+
 | | |
 |---|---|
 | Industry | banks |

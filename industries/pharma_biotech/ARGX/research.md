@@ -1,5 +1,7 @@
 # ARGX — argenx SE (ADS)
 
+> Plain-English write-up for Murphy (Claude Doc "argenx (ARGX) deep dive"): https://claude.ai/artifact/NZPVL8q9oiLMkVgg4YvXpE
+
 | | |
 |---|---|
 | Industry | pharma_biotech (antibody drugs for autoimmune diseases: Vyvgart) |

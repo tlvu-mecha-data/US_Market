@@ -1,5 +1,7 @@
 # ADMA — ADMA Biologics, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "ADMA Biologics (ADMA) deep dive"): https://claude.ai/artifact/4oAPPCVY87hGZvS2njtRAb
+
 | | |
 |---|---|
 | Industry | pharma_biotech (plasma-derived immune globulin: Asceniv, Bivigam; own plasma collection centers) |

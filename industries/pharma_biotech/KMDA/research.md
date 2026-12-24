@@ -1,5 +1,7 @@
 # KMDA — Kamada Ltd.
 
+> Plain-English write-up for Murphy (Claude Doc "Kamada (KMDA) deep dive"): https://claude.ai/artifact/Gqi7EtXipFXKNnCnx85yKR
+
 | | |
 |---|---|
 | Industry | pharma_biotech (plasma-derived specialty drugs, Israel and US) |
