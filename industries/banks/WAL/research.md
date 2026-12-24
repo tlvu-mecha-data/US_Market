@@ -294,7 +294,8 @@ dear deposits. It does move the case closer to Too hard: ten clean years were pa
 - Operating cash flow below profit: yes (−$2.7B in 2025), but it comes from buying mortgages for sale. Explained. ⚠️
 - Fast growth: yes, to 2022; slower now. ⚠️
 - Thin reserve: yes. ⚠️
-- Restatements, related parties, open enforcement: none found. ✅
+- Related parties: $172M of loans in 2022 tied to one former director, repaid in 2023, none went bad (section 4.6). ⚠️
+- Restatements, open enforcement: none found. ✅
 
 ## 6. Valuation
 
@@ -354,4 +355,4 @@ loans, repossessed property, the reserve and 2027 growth targets.
 | Webull statements FY2016–FY2025, insider trades, prices | Cross-check |
 
 **Not read:** the court papers in the two fraud cases, the regulator's detailed bank reports, and the related-party pages of the 2023 and 2024 proxies
-(cut off by the reader). The annual reports do not say what share of deposits was insured before 2020.
+(cut off by the reader). We did not find what share of deposits was uninsured before 2020.
