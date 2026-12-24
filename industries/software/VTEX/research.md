@@ -50,7 +50,7 @@ See valuation.md. EV ~$0.37B (market value ~$0.53B diluted − ~$165M excess cas
 
 **Watch.** A now-profitable software firm with no debt, but growth has slowed; fair value ~$4.04, so the price needs to fall about 22% to reach the buy price. Main risk: slow growth against bigger global rivals, and Brazil currency swings.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "VTEX (VTEX) research"): https://claude.ai/artifact/BGz8Cg86DhatawDx4kqmYd
 
 ## Annual-report check (2026-12-22)
 

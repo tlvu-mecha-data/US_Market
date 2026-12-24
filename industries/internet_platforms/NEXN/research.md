@@ -50,7 +50,7 @@ See valuation.md. EV ~$0.51B (market value ~$0.59B diluted + $39M leases − ~$1
 
 **Watch.** Good cash flow and heavy buybacks, but thin reported profit; fair value ~$13.80, so the price needs to fall about 19% to reach the buy price. Main risk: thin GAAP profit and dependence on one TV-platform partner in a crowded ad-tech market.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Nexxen International (NEXN) research"): https://claude.ai/artifact/WkyU4EiUF5C1rzthB8B51C
 
 ## Annual-report check (2026-12-22)
 

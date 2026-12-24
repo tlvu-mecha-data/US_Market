@@ -51,7 +51,7 @@ See valuation.md. EV ~$4.1B (market value ~$7.24B − ~$2.72B excess cash − ~$
 
 **Watch.** A dominant, very profitable platform at a China-discount price, but not yet at a buy price. Main risk: China's hiring slump or new rules for online platforms.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "KANZHUN LIMITED (BZ) research"): https://claude.ai/artifact/RmzWPqYJgrLKRjijroLZkP
 
 ## Annual-report check (2026-12-22)
 

@@ -58,7 +58,7 @@ See valuation.md. EV ~$0.69B (market value ~$1.11B + $4M debt − ~$420M owners'
 **Watch, close to buy** (price ~22% above the buy price). Cheap on assets and earnings, but returns on new plants are unproven.
 Main risk: a chip and display downturn while capex stays high and partners take a third of the profit.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Photronics (PLAB) research"): https://claude.ai/artifact/LnVwegKgp6dwEtb5Yoyu1e
 
 ## Annual-report check (2026-12-22)
 

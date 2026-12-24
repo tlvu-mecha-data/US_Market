@@ -50,7 +50,7 @@ See valuation.md. EV ~$2.5B (market value ~$3.4B − ~$0.85B excess cash and inv
 
 **Watch.** A high-margin, debt-free company priced a little under fair value; it needs to fall about 19% to reach the buy price. Main risk: flat sales and dependence on a few screen makers, with key patents aging.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Universal Display (OLED) research"): https://claude.ai/artifact/22Qij85X1FKD7oWNZLSmN1
 
 ## Annual-report check (2026-12-22)
 

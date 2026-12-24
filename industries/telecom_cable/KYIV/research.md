@@ -61,3 +61,4 @@ Watch, buy price $10.24 after the deeper look (high risk, 45% margin of safety).
 
 **Verdict: wait.** At $12.52 it is about 22% above the $10.24 buy price, with ~14.7% a year expected. The business is strong, but US holders get no cash while martial law lasts and the auditor flags going-concern doubt. Buy only at or below $10.24, ideally with signs that dividend limits are easing.
 
+Plain-English doc (Claude Doc "Kyivstar (KYIV) research"): https://claude.ai/artifact/2KLKdnsqgQvE4KFC23ftkR
