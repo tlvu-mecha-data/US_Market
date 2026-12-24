@@ -10,8 +10,8 @@ Valuation type: Financial (P/B tied to sustainable ROE, two-stage earnings model
 > **First Financial** (15%, ROA 1.8%), **Cullen/Frost**, and among the giants **JPMorgan** (14% on book, ~17% on tangible
 > book). In December 2026 US bank stocks entered a **bear market** (record 12-day slide on a flatter yield curve, corporate
 > refinancing stress and rate worries) [Reference: StockAnalysis, FinanceFeeds, Zerohedge]: many trade near 52-week lows.
-> On through-the-cycle ROE, the closest to our 20% target are **ServisFirst (~19% a year expected, price $34.65, buy $31.32)**
-> and **Commerce (~16%, buy $36)**, then East West and U.S. Bancorp (~14%). Citigroup and the troubled names go to the too
+> On through-the-cycle ROE, the closest to our 20% target is **Commerce (~16%, buy $36)**; ServisFirst looked closer (~19%)
+> until the full study of 2026-12-24 cut it to ~12% a year and a buy price of $25.07; then East West and U.S. Bancorp (~14%). Citigroup and the troubled names go to the too
 > hard pile. Wind **neutral**: banks grow with the economy; fintech and stablecoins nibble at payments and deposits.
 
 > Labels: **[Fact]** company filings or SEC data · **[Inference]** our own reasoning · **[Reference]** news or third party.
@@ -111,7 +111,7 @@ Big banks first (JPM, BAC, WFC, USB, PNC), then the best regional and small/mid 
 
 | Ticker | Intrinsic | Buy price | Price 2026-12-18 | P/B | Expected return at price | Margin | Note |
 |---|---|---|---|---|---|---|---|
-| SFBS | $45 | **$31.32** | $34.65 | 1.86x | 18.7% | 30% | **Closest**; ROE 16-24% every year |
+| SFBS | $39 | **$25.07** | $35.71 (Dec 24) | 1.92x | 11.7% | 35% | Full study 2026-12-24 (was $31.32); 65% uninsured, watch list doubled |
 | CBSH | $48 | **$36** | $45.15 | 1.61x | 16.2% | 25% | Most conservative |
 | EWBC | $136 | **$89** | $113.71 | 1.72x | 13.8% | 30% | US-China niche |
 | USB | $59 | **$41** | $52.40 | 1.23x | 13.6% | 30% | Payments arm |

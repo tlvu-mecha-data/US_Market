@@ -19,5 +19,5 @@ CFR: {name: Cullen/Frost Bankers, Inc., status: watch, risk: low, price: 129.90,
   note: "TTM EPS $10.74 (helped by high rates on its big securities book); 10-yr ROE 13.9% (worst 8.8%). Normal 14.5% x BVPS = $9.3, used $9.5."}
 FFIN: {name: First Financial Bankshares, Inc., status: watch, risk: low, price: 25.23, shares: 143, bvps: 12.78, roe: 0.145, eps: 1.85, g: 0.07, keep: 0.4, exit_pb: 2.2, mos: 0.25,
   note: "TTM EPS $2.03; 10-yr ROE 14.9% (worst 13.0%), ROA 1.8% (one of the best in the US). Normal 14.5% x BVPS = $1.85."}
-SFBS: {name: ServisFirst Bancshares, Inc., status: watch, risk: medium, price: 34.65, shares: 109.5, bvps: 18.63, roe: 0.17, eps: 3.15, g: 0.08, keep: 0.75, exit_pb: 2.2, mos: 0.30,
-  note: "TTM EPS $3.13; 10-yr ROE 19.1% (worst 15.8%), efficiency ratio ~30-35% [Reference]. Normal 17% x BVPS = $3.17. Fast grower: commercial real estate and deposit concentration are the risks."}
+SFBS: {name: ServisFirst Bancshares, Inc., status: watch, risk: medium, price: 35.71, shares: 109.4, bvps: 18.18, roe: 0.155, eps: 2.82, g: 0.08, keep: 0.75, exit_pb: 1.8, mos: 0.35,
+  note: "Full deep dive 2026-12-24 (Duet); SFBS/valuation.yaml is edited by hand, do not overwrite it with make_valuations.py."}
