@@ -22,7 +22,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.60 | 2026-12-24 | $15.63 | **$9.38** | 13.0% above | 20.7% | 11.8% | 107.7% | EV/OE 9.1x | 2026-12-23 |
 |  | [MNSO](../industries/retail/MNSO/research.md) | retail | neutral | $9.62 | 2026-12-24 | $22.38 | **$8.46** | 13.7% above | 17.5% | — | — | EV/OE 10.7x | 2026-12-22 |
-|  | [BKE](../industries/retail/BKE/research.md) | retail | neutral | $39.66 | 2026-12-24 | $56.15 | **$34.88** | 13.7% above | 15.7% | 60.2% | — | EV/OE 9.0x | 2026-12-18 |
 |  | [SFBS](../industries/banks/SFBS/research.md) | banks | neutral | $35.71 | 2026-12-24 | $44.75 | **$31.32** | 14.0% above | 18.0% | 18.3% | 12.5% | P/B 1.92x | 2026-12-19 |
 |  | [GHC](../industries/conglomerates/GHC/research.md) | conglomerates | neutral | $1,124.21 | 2026-12-24 | $1,444.67 | **$985.07** | 14.1% above | 14.6% | 8.4% | -0.7% | EV/OE 10.0x | 2026-12-21 |
 |  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.40 | 2026-12-24 | $68.89 | **$46.77** | 14.2% above | 16.8% | 18.1% | 23.2% | P/B 1.38x | 2026-12-23 |
@@ -337,6 +336,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FBK](../industries/banks/FBK/research.md) | banks | neutral | $44.81 | 2026-12-24 | $41.90 | **$29.33** | 52.8% above | 10.2% | 9.5% | 7.3% | P/B 1.15x | 2026-12-23 |
 |  | [BSVN](../industries/banks/BSVN/research.md) | banks | neutral | $51.09 | 2026-12-24 | $49.25 | **$33.39** | 53.0% above | 9.8% | 21.9% | 19.5% | P/B 1.78x | 2026-12-23 |
 |  | [BIRK](../industries/apparel_luxury/BIRK/research.md) | apparel_luxury | neutral | $28.33 | 2026-12-24 | $46.02 | **$18.49** | 53.2% above | 12.9% | — | 22.2% | EV/OE 13.9x | 2026-12-22 |
+|  | [BKE](../industries/retail/BKE/research.md) | retail | neutral | $39.66 | 2026-12-24 | $42.95 | **$25.89** | 53.2% above | 7.0% | 60.2% | — | EV/OE 11.0x | 2026-12-24 |
 |  | [BSRR](../industries/banks/BSRR/research.md) | banks | neutral | $35.41 | 2026-12-24 | $33.88 | **$23.10** | 53.3% above | 9.6% | 11.7% | 10.1% | P/B 1.27x | 2026-12-23 |
 |  | [CNOB](../industries/banks/CNOB/research.md) | banks | neutral | $26.55 | 2026-12-24 | $24.99 | **$17.31** | 53.4% above | 9.4% | 8.4% | -1.8% | P/B 0.83x | 2026-12-23 |
 |  | [TOWN](../industries/banks/TOWN/research.md) | banks | neutral | $31.45 | 2026-12-24 | $27.54 | **$20.49** | 53.5% above | 9.5% | 9.2% | 2.8% | P/B 0.98x | 2026-12-22 |

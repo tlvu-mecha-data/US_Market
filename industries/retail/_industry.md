@@ -165,7 +165,8 @@ Others in the data file: GAP, AEO, SIG, BBWI, RH, M, KSS, AAP, AN, PAG, LAD, KMX
 - **Boot Barn (BOOT): best grower.** Western and work wear, EPS +34% a year for ~10 years, no loss year, little debt
   (debt/assets 0.46), P/E 17, 32% below its high. Fashion risk (western trend) to test. [Fact: Webull] [Inference]
 - **Buckle (BKE): most profitable and cheapest.** Net margin 10–18% every year, ROA 15–26%, pays most profit out as special
-  dividends, no debt [TODO: confirm in 10-K]. P/E 9.2. Slow growth (EPS +8%/yr) and teen fashion risk. [Fact: Webull]
+  dividends, no debt [confirmed in 10-K]. P/E 9.2. Slow growth and teen fashion risk. [Fact: Webull] Full deep dive
+  2026-12-24: wait, buy price $25.89; 2026 profit is down ~5% without one-time money.
 - **Winmark (WINA): best business model, tiny.** Franchisor of Plato's Closet and other resale stores; royalty margins near
   50%, ROA above 45% every year; negative equity from special dividends and borrowing. Market value $0.9B, 48% below high.
 - **Watch, not now:** Five Below and Ollie's (new-store growers, but ROA only ~8% and retained proxy 2–18c); Academy (P/E 9.8
@@ -185,7 +186,7 @@ Others in the data file: GAP, AEO, SIG, BBWI, RH, M, KSS, AAP, AN, PAG, LAD, KMX
 | 7 | **WSM** | High margins, 33% below high; tariff and furniture-cycle test |
 | 8 | **TSCO** | Needs-based rural chain, 35% below high |
 | 9 | **BOOT** | Best small/mid grower |
-| 10 | **BKE** | Most profitable and cheapest small cap; nearest to a buy price on rough maths |
+| 10 | **BKE** | Most profitable and cheapest small cap. Done 2026-12-24 (full): Watch, wait, buy price $25.89 (close $39.66) |
 | 11 | **WINA** | Royalty franchisor, near-perfect model; set a price. Done 2026-12-18: Watch, buy price $120 (close $245.41) |
 | Later | LOW, FIVE, OLLI, DKS, TGT | Good but weaker returns or a deal to digest |
 

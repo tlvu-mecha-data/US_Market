@@ -1,5 +1,17 @@
 
 
+## 2026-12-24 — BKE (The Buckle) — full 10-year deep dive (Duet): Watch, buy $34.88 → $25.89, wait
+
+- Price $39.66 (Dec 24 close), 53% above. Value ~$42.95 (weak $25, good $56), MOS 35%, about 7% a year expected.
+- Why lower: 2026 profit holds a $19.1M card-fee lawsuit payment and ~$2.4M of tariff refunds. Without them nine-month operating profit is down ~5%, not up 9%. Normal operating profit $240M (was $262M); cash counted $150M (was $272M: $27.8M is a staff pay plan and year-end cash never went below $216M); growth 1.5% (was 3%).
+- Two thirds of the margin gain since 2019 is rent spread over busier stores. Since 2022 the stores sell ~10% fewer pieces at higher prices. Each 1% of sales lost costs 3-4% of profit.
+- Operating profit fell from $258M (fiscal 2012) to $121M (2018) without a recession and is $261M now.
+- Chairman Hirschfeld, 84, owns 31.4%; CEO Nelson is 76; no succession plan found. Leases $434M, up a third since Feb 2025.
+- For it: a profit every year, 20% margin, no bank debt, clean audit, 105% of ten years' profit paid out, 9.8% dividend this year.
+- Lesson: read what moved selling expense, not only cost of goods, before using trailing profit; lawsuit money can hide there. Long-term "investments" equal to a deferred pay liability belong to staff.
+- To learn from: if same-store sales return to 4-5% with profit growing, the good case ($34 buy price) was right and we were too careful.
+- Review: holiday-quarter results, mid-March 2027.
+
 ## 2026-12-24 — HVT (Haverty Furniture) — full 10-year deep dive (Duet): Watch, buy $19.49 → $11.37, wait
 
 - Price $21.68, 91% above. Value ~$17.49 (weak ~$11, good ~$31), MOS 35%, about 1% a year expected.
