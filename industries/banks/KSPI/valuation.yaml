@@ -6,57 +6,38 @@ status: watch
 too_hard_reason: ''
 risk: high
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual financial indicators FY2020-25 (KZT), Dec 22 snapshot (USD); Kaspi Q3 2026 release
-notes: 'Deep dive 2026-12-22 (Duet), filing check same day. History in KZT per ADR (1 ADR = 1 share); valuation in USD (Webull book $32.32, FY2025 EPS $11.18, TTM $12.84). Q3 2026 net income KZT 281B ($637M;
-  ~$13.40 per ADR annualized), quarterly dividend KZT 1,000 per ADS; 2026 guide: adjusted EBITDA +~5%, marketplace GMV growth cut to ~12% [Fact: Q3 2026 release via GlobeNewswire/Morningstar]. Growth cut
-  from 8% to 5% in dollars to match the slower guide and tenge weakness [Inference]. ROE 76-96% (2020-24), 51% (2025) after buying control of Hepsiburada [Reference]. Sustainable ROE 35% [Inference]. 2019
-  book set equal to 2020.'
+updated: '2026-12-24'
+source: Kaspi 20-F FY2025 and results releases to 3Q 2026; Webull annual statements FY2016-25 (KZT); Webull price Dec 24
+notes: 'Full deep dive 2026-12-24 (Duet). History is the whole company in KZT billions (net income to shareholders, dividends paid, net
+  buybacks, shareholders'' equity). Valuation in USD per ADS (1 ADS = 1 share). Book: KZT 2,670.2B at Sep 30 2026 / 190.2M shares / 461 KZT
+  per USD = $30.45. Normal EPS $11.25 = about KZT 5,625 at 500 KZT per USD, the middle of the 2024-26 range [Inference]. The return test uses the real dividend (KZT 4,000
+  a year = $8.68) plus 5% growth and an unchanged multiple (8x normal earnings); the earlier version assumed book value growing 17.5% a year,
+  which does not fit flat profit. sustainable_roe and retention below are set to reproduce exactly that dividend and growth. They are not a forecast of reported ROE (about 43% in 2026).'
 market:
-  price: 88.89
-  price_date: '2026-12-22'
-  price_source: Webull (Dec 22 snapshot)
-  diluted_shares_m: 190.0
+  price: 89.67
+  price_date: '2026-12-24'
+  price_source: Webull (Dec 24, during trading)
+  diluted_shares_m: 190.2
 history:
-- year: 2020
-  net_income: 1347.0
-  dividends: null
-  buybacks_net: 0
-  equity_end: 2039.0
-- year: 2021
-  net_income: 2222.0
-  dividends: null
-  buybacks_net: 0
-  equity_end: 2600.0
-- year: 2022
-  net_income: 3016.0
-  dividends: null
-  buybacks_net: 0
-  equity_end: 4304.0
-- year: 2023
-  net_income: 4381.0
-  dividends: null
-  buybacks_net: 0
-  equity_end: 5694.0
-- year: 2024
-  net_income: 5431.0
-  dividends: null
-  buybacks_net: 0
-  equity_end: 7985.0
-- year: 2025
-  net_income: 5592.0
-  dividends: null
-  buybacks_net: 0
-  equity_end: 13114.0
+- {year: 2016, net_income: 5.3, dividends: 0.0, buybacks_net: 0, equity_end: 127.1}
+- {year: 2017, net_income: 65.3, dividends: 15.2, buybacks_net: 0, equity_end: 181.1}
+- {year: 2018, net_income: 105.5, dividends: 0.0, buybacks_net: 75.3, equity_end: 201.5}
+- {year: 2019, net_income: 193.8, dividends: 97.7, buybacks_net: 0, equity_end: 292.0}
+- {year: 2020, net_income: 261.0, dividends: 175.4, buybacks_net: 0, equity_end: 391.1}
+- {year: 2021, net_income: 431.9, dividends: 340.4, buybacks_net: 0, equity_end: 499.7}
+- {year: 2022, net_income: 585.0, dividends: 210.1, buybacks_net: 63.7, equity_end: 819.2}
+- {year: 2023, net_income: 841.4, dividends: 560.1, buybacks_net: 60.7, equity_end: 1078.1}
+- {year: 2024, net_income: 1039.7, dividends: 646.1, buybacks_net: 2.9, equity_end: 1517.2}
+- {year: 2025, net_income: 1073.2, dividends: 0.0, buybacks_net: 21.9, equity_end: 2491.8}
 financial:
-  bvps: 32.32
-  sustainable_roe: 0.35
-  retention: 0.5
-  eps_normalized: 11.0
-  growth_1_5: 0.03
+  bvps: 30.45
+  sustainable_roe: 0.33506
+  retention: 0.14923
+  eps_normalized: 11.25
+  growth_1_5: 0.05
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 2.5
+  exit_pb: 2.956
   holding_years: 5
   target_return: 0.2
   margin_of_safety: 0.4

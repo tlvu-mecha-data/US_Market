@@ -20,7 +20,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $88.89 | 2026-12-22 | $147.98 | **$88.79** | 0.1% above | 21.9% | 98.4% | 25.9% | P/B 2.75x | 2026-12-23 |
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.76 | 2026-12-23 | $97.34 | **$60.18** | 4.3% above | 19.0% | 17.4% | 12.2% | P/B 0.92x | 2026-12-22 |
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $19.86 | 2026-12-23 | $31.11 | **$18.98** | 4.6% above | 18.6% | 17.8% | 10.3% | EV/OE 8.8x | 2026-12-21 |
 |  | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.46 | 2026-12-23 | $33.64 | **$21.40** | 4.9% above | 18.3% | 14.2% | -1.6% | EV/OE 8.4x | 2026-12-22 |
@@ -89,6 +88,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MMI](../industries/real_estate/MMI/research.md) | real_estate | neutral | $21.65 | 2026-12-23 | $30.19 | **$18.12** | 19.5% above | 16.4% | — | -423.5% | EV/OE 11.5x | 2026-12-22 |
 |  | [RAVE](../industries/restaurants_leisure/RAVE/research.md) | restaurants_leisure | neutral | $2.27 | 2026-12-23 | $3.15 | **$1.89** | 20.1% above | 16.2% | 43.5% | 10.2% | EV/OE 7.7x | 2026-12-23 |
 |  | [OWL](../industries/asset_managers_brokers/OWL/research.md) | asset_managers_brokers | neutral | $9.48 | 2026-12-23 | $12.15 | **$7.90** | 20.1% above | 17.7% | — | — | EV/OE 18.2x | 2026-12-22 |
+|  | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.67 | 2026-12-24 | $165.22 | **$74.35** | 20.6% above | 14.7% | 99.5% | 73.9% | P/B 2.94x | 2026-12-24 |
 |  | [GAP](../industries/retail/GAP/research.md) | retail | neutral | $19.26 | 2026-12-23 | $28.39 | **$15.95** | 20.8% above | 14.1% | 16.5% | — | EV/OE 7.4x | 2026-12-22 |
 |  | [MNDY](../industries/software/MNDY/research.md) | software | neutral | $66.31 | 2026-12-23 | $91.06 | **$54.64** | 21.4% above | 17.3% | — | — | EV/OE 19.5x | 2026-12-22 |
 |  | [TIMB](../industries/telecom_cable/TIMB/research.md) | telecom_cable | neutral | $19.37 | 2026-12-23 | $29.94 | **$15.95** | 21.4% above | 14.5% | — | 39.4% | EV/OE 9.2x | 2026-12-22 |
