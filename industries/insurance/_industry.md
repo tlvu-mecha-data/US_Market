@@ -1,7 +1,7 @@
 # Industry: Insurance (P&C, life, reinsurance, brokers)
 
 Wind: neutral  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
-Updated: 2026-12-18
+Updated: 2026-12-24 (Chinese brokers added; rest 2026-12-18)
 Valuation type: Financial (P/B tied to ROE, two-stage earnings model) for insurers; Operating (EV / owner earnings) for brokers.
 
 > **Verdict in one paragraph.** Insurance is a float business: good only where underwriting is disciplined, and the US
@@ -125,6 +125,18 @@ P/B = Webull close 2026-12-17 / book value per share Q3 2026.
 - **Fail retained test:** CB (15c), TRV (16c), MKL (14c), EG (8c), most life insurers (MET 0c, PRU -5c, UNM 2c, PFG 3c,
   CNO 5c, AFL 8c, GL 12c), title FAF (12c), mortgage MTG (3c, buybacks at book).
 - **Low returns:** AIG (10-yr ROE 3%), AXS (7%), EG (10%), HIG (11%), MCY, SAFT, CNO.
+
+### Chinese online insurance brokers (added 2026-12-24, RMB m, FY2025 20-Fs)
+
+| Ticker | Revenue | Growth | Net margin | Operating cash ÷ profit | Marketing ÷ revenue | Service fees ÷ revenue | P/E TTM | Call |
+|---|---|---|---|---|---|---|---|---|
+| YB | 4,373 | +33% | 30% | 114% | 51% | 67% | 2.6 | Too hard, reference $16.64 |
+| WDH | 3,978 | +43% | 14% | 43% | 28% (45% in 9M 2026) | 25% (37% in Q3 2026) | 4.6 | Too hard, reference $0.77 |
+| HUIZ | 1,582 | +27% | 0.2% | n/m | 14% | small | 5.2 | Too hard |
+
+These bear no underwriting risk. All depend on bought internet traffic and on fees from insurers, and share one risk: the Chinese regulator
+bans commissions disguised as technical service fees (notices of 30 Sep 2025 and 19 Aug 2026; expense rules from 1 Jan 2027), on top of
+online marketing rules (30 Sep 2026) and a draft on online insurance. Look at the group again after the first half of 2027.
 
 ## 4. Deep dives (2026-12-18, lean)
 

@@ -1,103 +1,86 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. USD millions; price USD per ADS; shares = millions of ADS, diluted.
 ticker: WDH
 name: Waterdrop Inc.
 industry: insurance
 type: operating
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'Can''t predict earnings 5-10 years out: technical service fees went from about 1% to 37% of revenue in two years with no named customers or pricing, just as Chinese regulators act against
+  paid-traffic selling and commissions booked as service fees; operating profit has swung between a RMB1.9bn loss and RMB478m; profit is not arriving as cash'
 risk: high
 tailwind: neutral
-updated: '2026-12-23'
-source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
-  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
-notes: 'Not an insurer: Waterdrop is a Beijing online insurance broker (health and life products) that also runs a medical crowdfunding platform and digital clinical-trial and health services (Webull profile),
-  filed under insurance as the closest allowed industry. Reports in yuan (CNY); price is per ADS. Shares 360.88m are ADS equivalents (3,608.8m ordinary shares / 10 [Inference: Webull''s per-ADS indicators
-  are exactly 10x the per-share income statement figures]); rate ~7.0 yuan per dollar implied by Webull''s USD and CNY 2025 EPS per ADS ($0.2191 vs CNY 1.5321, my calculation). TTM EPS $0.22 per ADS (4.6x);
-  four quarters to Sept 30, 2026: revenue CNY 5,471m, operating income CNY 412.5m, net income CNY 535.0m (Q4 2025 had a CNY 41.7m tax credit). Revenue grew 65-73% a year in Q1-Q2 2026 (call summaries);
-  2026 target: over 40% revenue growth and over 10% operating profit growth. Book CNY 14.40 per ADS (about $2.06 at 7.0; snapshot $2.15, ~0.47x), with goodwill CNY 85m and intangibles CNY 182m; CNY 110m
-  minority interest left out. Dividend $0.03 per ADS twice a year (6.0% yield per snapshot); Webull''s annual statements show no DPS, though cash dividends paid were CNY 159m (2024) and CNY 130m (2025);
-  share buybacks CNY 515m (2023), 100m (2024), 85m (2025) and a sixth program of up to $50m (Q2 2026). ROE -44% to 14% 2019-25 (losses 2018-21, profits since 2022). Owner earnings build: TTM operating income
-  CNY 412.5m taxed at 25% (actual rate much lower) = CNY 309m, about $44m; interest and investment income left out because cash is counted separately [Inference]. Sept 30, 2026: cash and short-term investments
-  CNY 1,593m (~$228m), short-term debt CNY 381m (~$54m), plus long-term investments CNY 1,359m not counted; receivables CNY 2,579m against payables and accruals CNY 1,827m. EV about $200m, ~4.6x owner earnings.
-  Risk screen: Webull news shows only results, dividends and buybacks; filings are 20-F and 6-Ks; no going-concern, delisting, reverse-split or auditor item seen; the 20-F was not read, so the VIE structure,
-  PCAOB status, China insurance and crowdfunding rules and controlling-holder voting power were not checked. Third look (Dec 23, 2026): inputs changed. Balance sheet converted at the Q3 release rate of
-  6.7045 yuan per dollar (Sep 30, 2026): cash and short-term investments CNY 1,592.7m = $237.6m, short-term loans CNY 381.0m = $56.8m, minority interest CNY 110.3m = $16.5m. Owner earnings cut to $37.8m,
-  the midpoint of TTM operating income taxed at 25% (CNY 309m = $46.1m) and FY2025 free cash flow (operating cash flow CNY 243.9m less capex CNY 46.6m = CNY 197.3m = $29.4m), because cash lags reported
-  profit: FY2025 operating cash flow was 43% of net income, and in the nine months to Sep 30, 2026 the company cash position fell CNY 475m while short-term loans rose CNY 334m [Fact: Webull cash flow, Q3
-  2026 release; my calculations]. Growth cut to 4% because new online financial-marketing rules (effective Sep 30, 2026) and a draft ten-prohibitions list for internet insurance target paid-traffic selling
-  and fees paid as technical services, which made up RMB502m of Q3 insurance income [Reference: Eastmoney Sep 26 and Nov 26, Xinhua Sep 16, 2026]. Founder Peng Shen held 21.7% of shares and 71.3% of votes
-  (13G/A, 2024). Buybacks slowed to about $6.1m from Feb 28 to Nov 30, 2026. 30-day average close $1.007 (Webull bars, Nov 10 to Dec 23); no NYSE notice found.'
+updated: '2026-12-24'
+source: 'SEC EDGAR: 20-F FY2021-FY2025, 6-K results to Q3 2026 (filed 2026-12-02), 2021 prospectus; Webull close 2026-12-23'
+notes: 'Full deep dive 2026-12-24, replaces the Duet quick study and third look. Valuation is a REFERENCE only (too hard). Yuan converted at one constant rate, RMB6.7045 per dollar (Q3 2026 release), in
+  every year so growth is not distorted by currency. Owner earnings RMB200m = $29.8m: average operating profit 2022-2025 is RMB255m, about RMB204m after 20% tax; free cash flow 2025 was RMB197m (operating
+  cash 243.9m less capex and intangibles 46.6m). Interest income left out because the cash is counted separately. Operating cash needed $101.8m = 10% of TTM revenue (RMB547m, it now funds receivables) +
+  RMB136m by which customer premiums owed exceed restricted cash. Non-operating assets $132.1m = long-term debt investments of about RMB1,181m at a 25% haircut. Growth 3%, exit 8x, 40% margin. Buy price
+  set by hand at $0.77, below the rule price, because the rule treats the cash pile as if it were handed to holders on day one; a controlled company pays out about $30m a year, so the manual test leaves
+  the cash inside and values it at sale in year 5.'
 market:
   price: 1.0
   price_date: '2026-12-23'
   price_source: Webull close
-  diluted_shares_m: 360.88
+  diluted_shares_m: 364.9
 history:
-- year: 2018
-  revenue: null
-  net_income: -0.5872
-  dividends: 0
-  buybacks_net: null
-  equity_end: 0.7059
-- year: 2019
-  revenue: null
-  net_income: -1.163
-  dividends: 0
-  buybacks_net: null
-  equity_end: 3.8097
-- year: 2020
-  revenue: null
-  net_income: -2.8107
-  dividends: 0
-  buybacks_net: null
-  equity_end: 8.0693
 - year: 2021
-  revenue: null
-  net_income: -5.7728
-  dividends: 0
-  buybacks_net: null
-  equity_end: 10.0777
+  revenue: 478.2
+  net_income: -257.4
+  dividends: 0.0
+  buybacks_net: 2.5
+  equity_end: 592.6
+  capex: 5.3
+  sbc: 33.7
 - year: 2022
-  revenue: null
-  net_income: 1.5108
-  dividends: 0
-  buybacks_net: null
-  equity_end: 12.1898
+  revenue: 417.9
+  net_income: 90.7
+  dividends: 0.0
+  buybacks_net: 10.0
+  equity_end: 710.9
+  capex: 1.8
+  sbc: 16.7
 - year: 2023
-  revenue: null
-  net_income: 0.4309
-  dividends: 0
-  buybacks_net: null
-  equity_end: 11.7283
+  revenue: 392.4
+  net_income: 24.9
+  dividends: 0.0
+  buybacks_net: 78.5
+  equity_end: 684.0
+  capex: 2.0
+  sbc: 20.0
 - year: 2024
-  revenue: null
-  net_income: 0.988
-  dividends: 0
-  buybacks_net: null
-  equity_end: 13.2351
+  revenue: 413.5
+  net_income: 54.9
+  dividends: 23.7
+  buybacks_net: 16.0
+  equity_end: 715.5
+  capex: 32.6
+  sbc: 13.0
 - year: 2025
-  revenue: null
-  net_income: 1.5321
-  dividends: 0
-  buybacks_net: null
-  equity_end: 14.2759
+  revenue: 593.3
+  net_income: 84.9
+  dividends: 19.4
+  buybacks_net: 13.6
+  equity_end: 768.4
+  capex: 7.0
+  sbc: 7.8
 balance_sheet:
-  short_term_debt: 0
-  long_term_debt: 56.8
-  lease_liabilities: 0
-  cash: 237.6
-  short_term_investments: 0
+  period: Q3 2026 (30 Sep 2026)
+  short_term_debt: 56.8
+  long_term_debt: 0
+  lease_liabilities: 3.1
+  cash: 143.2
+  short_term_investments: 94.4
+  operating_cash_needed: 101.8
   minority_interest: 16.5
+  non_operating_assets: 132.1
 assumptions:
-  normalized_owner_earnings: 37.8
-  normalize_years: 1
+  normalized_owner_earnings: 29.8
+  normalize_years: 4
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.04
+  tax_rate: 0.2
+  growth_1_5: 0.03
   growth_6_10: null
-  terminal_growth: 0.03
+  terminal_growth: 0.02
   discount_rate: 0.1
   reinvestment_roic: null
   payout_ratio: 0.5
@@ -105,4 +88,4 @@ assumptions:
   exit_ev_oe: 8
   target_return: 0.2
   margin_of_safety: 0.4
-  buy_price_override: null
+  buy_price_override: 0.77
