@@ -13,5 +13,5 @@
 ## 2026-12-24 full deep dive (Duet, for Murphy)
 - Read: 10-K FY2017-FY2026 and FY2011 on sec.gov (stored copies stop partway; notes filled in from SEC data tables), 10-Q Oct 24 2026, Q4 FY2020/FY2024/FY2026 and Q2 FY2027 releases, Q1/Q3 FY2026 and Q2 FY2027 calls, 2026 proxy (part), Form 4 list, five peers, NAHB November home sales, RH December warning.
 - Result: Watch, buy price $21.40 -> $18.22 (price $22.46). research.md rewritten.
-- The Claude Doc of 2026-12-23 still shows the old $22.79 buy price; not updated yet (needs Murphy's OK).
+- Claude Doc of 2026-12-23 updated 2026-12-24 to $18.22 at Murphy's ask (same link).
 - Next: Q3 FY2027 results, about mid-February 2027.
