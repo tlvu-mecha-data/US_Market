@@ -1,5 +1,6 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted (converted from RMB at ~7.10 per USD [Inference; TODO exact rate]). Price: USD per ADS. Shares: millions of ADS (1 ADS = 4 ordinary shares [Reference; TODO confirm]).
+# Units: USD millions, converted from yuan (balance sheet and owner earnings at 6.704 per USD, Dec 24, 2026; history at about each year's average rate).
+# Price: USD per ADS. Shares: millions of ADS (1 ADS = 4 ordinary shares), diluted.
 
 ticker: "MNSO"
 name: "MINISO Group Holding Limited (ADS)"
@@ -7,51 +8,51 @@ industry: "retail"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # debt-funded stake in Yonghui Superstores (losses, write-downs), fast overseas store roll-out, China; founder control [Reference]; MOS 40%
+risk: high                 # debt-funded 29% stake in shrinking Yonghui; own stores abroad losing money; founder family holds 63.7%; $550M can be called in January 2028; MOS 40%
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2025 (RMB; FY ended June until 2023, then calendar 2024), quarterly to Q3 2026, balance sheet 30 Sep 2026, cash flow FY2023-25. Q3 2026 results release checked 2026-12-22; 20-F not read (TODO: Yonghui stake carrying value and losses, Q2 2026 RMB637M other operating charge, adjusted net income, ADS ratio, lease liabilities). SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). Revenue RMB9.1B (FY2021) -> 10.1B -> 11.5B (FY2023) -> 17.0B (2024) -> 21.4B (2025); TTM RMB24.4B. Op. income RMB3.3B (2024 and 2025). Net income RMB2.62B (2024) -> 1.21B (2025, after Yonghui-related losses and interest); 2026 Q1-Q3 RMB1.25B / -0.29B / 0.28B. Debt RMB14.2B incl. ~RMB3.7B leases, cash + ST investments RMB7.36B, LT investments RMB5.82B (mostly the ~29% Yonghui stake bought in 2025 [Reference]). 2025: RMB3.2B new debt and RMB3.2B new shares. ~1,180M diluted shares = ~295M ADS."
+updated: "2026-12-24"
+source: "20-Fs FY2021-FY2025 and the Jul-Dec 2023 report (key parts), October 2020 prospectus (first part), H1 2026 report, Q3 2026 release and call; Webull price"
+notes: "Full deep dive since the 2020 listing 2026-12-24 (Duet). Buy price cut from $8.46 to $6.74: since 2023 about RMB 13.5B more was put to work for only 0.3-0.45B more operating profit, 2026 profit is falling, and securities owed in full were booked low. Own stores abroad lost a little in H1 2026 (Reference). Yonghui stake counted at half its market value. ~13% a year expected at $9.62. Not a PFIC, the company says."
 
 market:
-  price: 9.62  # USD per share
+  price: 9.62  # USD per ADS
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 303.5  # ADS equivalents (1 ADS = 4 shares), Webull total shares Dec 22 2026; was 295 (implied by Q3 EPS) before the filing check; equity-linked securities could add more (TODO: need 20-F)
+  diluted_shares_m: 299.0   # ~1,180M average shares Q3 2026 + ~15M options and stock units, / 4 [Inference]
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026), RMB converted at ~7.10"
-  short_term_debt: 581
-  long_term_debt: 1416           # total debt RMB14.18B incl. leases
-  lease_liabilities: 0
-  cash: 1037
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0
+  long_term_debt: 1644      # RMB 9,173M booked + 1,247M owed on the 2032 securities above the booked part + 603M TOP TOY investors
+  lease_liabilities: 0      # RMB 5,008M; all rent, interest part included, is taken out of owner earnings instead
+  cash: 1101
   short_term_investments: 0
-  operating_cash_needed: 282     # [Inference] RMB2B
-  minority_interest: 16
-  non_operating_assets: 410      # LT investments RMB5.82B (~$820M, mostly Yonghui) at 50% [Inference]
+  operating_cash_needed: 405   # RMB 2,014M deposits held for partners and distributors + 700M day-to-day [Guess]
+  minority_interest: 0      # TOP TOY's outside investors are in the debt line
+  non_operating_assets: 601 # Yonghui stake at half of RMB 7,657M market value, MiniMax fund at 70% of 287M
 
-history:
-  - {year: 2021, revenue: 1278, net_income: -199, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 1421, net_income: 90, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 1616, net_income: 249, dividends: 52, buybacks_net: -61, equity_end: , d_and_a: 55, capex: 25, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 2394, net_income: 369, dividends: 175, buybacks_net: 44, equity_end: , d_and_a: 114, capex: 107, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 3020, net_income: 170, dividends: 191, buybacks_net: -447, equity_end: , d_and_a: 170, capex: 141, sbc: , interest_expense: 0, other_adjustments: 0}
-# RMB / 7.10 [Inference]; FY2021-2023 years end 30 June.
+history:   # June years 2021-2023, then calendar years; 2023 equity is Dec 31, 2023
+  - {year: 2021, revenue: 1370, net_income: -214, dividends: 0, buybacks_net: 0, equity_end: 1005, d_and_a: , capex: , sbc: 42, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1561, net_income: 99, dividends: 47, buybacks_net: 0, equity_end: 1088, d_and_a: , capex: , sbc: 13, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1648, net_income: 254, dividends: 53, buybacks_net: 5, equity_end: 1321, d_and_a: , capex: , sbc: 9, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2364, net_income: 364, dividends: 173, buybacks_net: 44, equity_end: 1440, d_and_a: , capex: , sbc: 12, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2987, net_income: 168, dividends: 189, buybacks_net: 75, equity_end: 1493, d_and_a: 168, capex: 139, sbc: 51, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 352   # UNLEVERED ~RMB2.5B: core operating profit ~RMB3.3B after 25% tax; D&A (incl. leased stores) ~ capex; Yonghui result left out (valued as an asset). [Inference]
+  normalized_owner_earnings: 319   # adjusted operating profit 2026 ~3,290 [Inference from guidance] less stock pay 130, investment income 80, lease interest 190 = 2,890; x 74% after tax; / 6.704
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.10
-  growth_6_10: 0.06
-  terminal_growth: 0.03
+  tax_rate: 0.26                   # 23.6% adjusted in 9M 2026, plus tax on moving profit out of China
+  growth_1_5: 0.05
+  growth_6_10: 0.03
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.5
+  payout_ratio: 0.6                # 40% kept to pay for the growth
   holding_years: 5
-  exit_ev_oe: 12
+  exit_ev_oe: 11
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 6.74         # data/value_model.py: takes the money kept for growth out of value; the tool does not
+  expected_return_override: 0.13   # same model at $9.62
