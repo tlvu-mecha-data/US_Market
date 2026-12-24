@@ -10,17 +10,17 @@
 | Intrinsic value (USD/share) | **~$16.75** · weak ~$8 · good ~$28 · with the company's own view of royalties and today's marks ~$23 |
 | Expected return at $18.69 | ~3% a year (weak −14%, company's view 10%, good 17%) |
 | Risk / margin of safety | high / 40% |
-| ROE on start-of-year equity | 39% average 2021-2025, but swings from 3% to 52% with the value of its stakes. On operating profit after tax: ~19% in 2025 |
+| ROE on start-of-year equity | 35% average 2021-2025, but swings from 3% to 52% with the value of its stakes. On operating profit after tax: ~19% in 2025 |
 | $ earned per $1 kept | **~4 cents** 2016-2025. Fails |
 
-> Claude Doc: https://claude.ai/artifact/ASWk8ouhSVdfPGfKECWy7x (still the Dec 22 look: $17.37, not updated to this study)
+> Claude Doc: https://claude.ai/artifact/ASWk8ouhSVdfPGfKECWy7x (updated to this study on Dec 24)
 >
 > Labels: **[Fact]** company filings or official data · **[Inference]** ours · **[Reference]** third party, not verified. USD millions unless noted.
 
 ## 0. Summary
 
 - **What you buy:** a royalty on two GSK inhalers that ends around 2031, a hospital drug business that does not cover its costs yet, $581M of cash, and $535M of stakes in young drug companies.
-- **It looks cheap and isn't.** Operating profit was $170M in the last 12 months, 8x the market value. But **all of it comes from the royalties** ($221M). Everything else loses about $51M after overhead and write-offs, and roughly $20M a year before write-offs.
+- **It looks cheap and isn't.** Operating profit was $170M in the last 12 months, and the market value is only about 8 times that. But **all of it comes from the royalties** ($221M). Everything else loses about $51M after overhead and write-offs, and roughly $20M a year before write-offs.
 - **The royalties are about to be cut.** Medicare pays $67 for a month of Breo from **January 1, 2027**, against a $397 list price. Anoro follows on January 1, 2028: $130 against $465. A first generic Breo is at the FDA, with the patent trial on September 20, 2027.
 - **The stakes are soft.** $324M of the $535M is Armata, which itself warns of "substantial doubt" about its next 12 months. It owes all its debt to Innoviva, and its share fell from $3.67 on September 30 to $2.50.
 - **Verdict:** wait. At $18.69 we expect about 3% a year. A 20% return needs **$9.76**.
