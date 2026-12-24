@@ -1,5 +1,15 @@
 
 
+## 2026-12-24 — PDD (PDD Holdings) — full deep dive since the 2018 listing (Duet): Watch → Too hard
+
+- **Too hard**, buy price $82.39 → reference **$44.70** (price $90.13). Value ~$104 (weak ~$51, good ~$169). MOS 40%, ~4% a year expected at today's price.
+- Why: Temu's result is not published, RMB 9.5B of other losses in 9M 2026 is unexplained, and close to half the price is cash that has never been shared, with no plan to. Our own cases put yearly profit in five years anywhere from RMB 47B to 135B.
+- Why the number is lower: the old price treated the cash as received on day one and credited 60% of kept profit as paid out. It also left out part of the merchant and supplier debts, the 10% China tax on moving profit out, and the RMB 100B own-brand plan.
+- Main findings: all profit is Chinese (2025 before tax: 125.7B in China, −6.1B outside). About 57% of the cash was outside China at end-2025, so the Dec 22 line that it sits in China was wrong. Kept money earned ~12 fen per RMB since 2023.
+- Against us: Li Lu and Duan Yongping reportedly more than doubled their holdings in Q2 2026 [Reference]. PDD also held its profit far better than Alibaba and JD in the price war.
+- Lesson: for foreign filers, read the tax note (profit by place) and the liquidity section (cash by place) first; they show more than the segment note. Check the PFIC asset test for any company where cash is near the market value.
+- To learn from: if payouts start by 2028 and profit grows 7% a year, it was worth ~$169 and we were far too cautious.
+
 ## 2026-12-24 — INVA (Innoviva) — full 10-year deep dive (Duet)
 
 - **Watch, wait**, buy price $17.37 → **$9.76** (price $18.69, 91% above). Value ~$16.75 (weak ~$8, good ~$28). MOS 40%, ~3% a year expected at today's price. Close to Too hard.

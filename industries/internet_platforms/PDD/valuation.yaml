@@ -1,59 +1,63 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted (converted from RMB at ~7.10 per USD [Inference; TODO exact rate]). Price: USD per ADS (1 ADS = 4 ordinary shares). Shares: millions of ADS.
+# Units: USD millions unless noted. Price: USD per ADS (1 ADS = 4 ordinary shares). Shares: millions of ADS.
+# Every RMB figure, all years, is converted at one rate, RMB 6.70 per USD (company: 6.7045 on 30 Sep 2026), so growth is not distorted by currency.
+# The value comes from data/cash_model.py, because profit is kept and not paid out. Growth here is set so the tool lands on the same value.
 
 ticker: "PDD"
 name: "PDD Holdings Inc. (ADS)"
 industry: "internet_platforms"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # China/VIE and policy risk, US/EU trade rules on Temu, opaque disclosure, no dividends or buybacks; MOS 40%
+status: too_hard
+too_hard_reason: "The company does not say what Temu or the China business earns, booked RMB 9.5B of unexplained other losses in 9 months of 2026, and keeps all of its cash (about half of the share price after debts) with no plan to pay any out. Profit in five years could be RMB 47B or 135B. Reference price $44.70"
+risk: high                 # China contracts (VIE) and policy risk, US and EU rules on Temu, thin disclosure, nothing ever paid to owners; MOS 40%
 tailwind: tailwind
-updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2025 (RMB), quarterly Q4 2025-Q3 2026, balance sheet 30 Sep 2026. No results release or 20-F read in this lean pass (TODO: Temu vs Pinduoduo split is not disclosed; check the 20-F risk factors and cash detail). SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue RMB450.8B, op. income RMB104.7B, net income RMB92.3B (EPS ~RMB15.6 per ordinary share, ~RMB62.6 per ADS). Q3 2026: revenue RMB108.3B, op. income RMB31.2B, net income RMB29.5B. FY2025: revenue RMB431.8B (+9.6%), op. income RMB93.1B (-14%), net income RMB97.8B. Cash and short-term investments RMB455.4B, other long-term assets RMB116.1B, no debt; payables RMB112.0B and accrued RMB72.5B (largely merchant funds) (30 Sep 2026). 5,897M diluted ordinary shares (1,474M ADS). No dividend or buyback."
+updated: "2026-12-24"
+source: "PDD 20-Fs FY2018-FY2025 (key parts), Q3 2026 results, 2026 6-Ks, SEC comment letter 2024; Webull statements and prices"
+notes: "Full deep dive 2026-12-24 (Duet). Reference price $82.39 -> $44.70. All profit is made in China; companies abroad lost RMB 6.1B before tax in 2025. Net cash after every liability and China tax is RMB 426B ($43 an ADS), 57% of the gross pile held outside China at end-2025, but never paid out. Kept money earned ~12c per RMB since 2023. By our sum ~61% of assets are cash-like at today's price, so it may be a PFIC for US holders."
 
 market:
-  price: 90.13  # USD per share
+  price: 90.13  # USD per ADS
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 1474
+  diluted_shares_m: 1474   # 5,897M diluted ordinary shares, Q3 2026
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026), RMB converted at ~7.10"
+  period: "30 Sep 2026 (Q3 2026 release), RMB at 6.70"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 64138              # cash and short-term investments RMB455.4B
+  lease_liabilities: 0           # inside operating_cash_needed
+  cash: 97507                    # RMB 653.3B: cash and short-term investments 455.4, restricted 82.2, long-term deposits and debt securities 115.7
   short_term_investments: 0
-  operating_cash_needed: 22000   # [Inference] merchant deposits and payables (~RMB184B of payables and accruals) are not shareholders' cash
+  operating_cash_needed: 67962   # all liabilities RMB 212.3B + China tax 15.1B + new projects that lose value 30B [Guess] = 257.4B; then half of the remaining 395.9B, because owners do not get it [Guess]
   minority_interest: 0
-  non_operating_assets: 11400    # other long-term assets RMB116.1B (~$16.3B; mostly long-term deposits/investments [Inference]) at 70%
+  non_operating_assets: 0
 
 history:
-  - {year: 2020, revenue: 8379, net_income: -1011, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2021, revenue: 13232, net_income: 1094, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 18388, net_income: 4442, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 34879, net_income: 8454, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 55470, net_income: 15836, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 60823, net_income: 13781, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-# RMB / 7.10 [Inference]
+  - {year: 2017, revenue: 260, net_income: -78, dividends: 0, buybacks_net: 0, equity_end: 179, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 1958, net_income: -1525, dividends: 0, buybacks_net: 0, equity_end: 2812, d_and_a: , capex: , sbc: 1021, interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 4499, net_income: -1040, dividends: 0, buybacks_net: 0, equity_end: 3679, d_and_a: , capex: , sbc: 382, interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 8879, net_income: -1072, dividends: 0, buybacks_net: 0, equity_end: 8981, d_and_a: , capex: , sbc: 539, interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 14022, net_income: 1160, dividends: 0, buybacks_net: 0, equity_end: 11211, d_and_a: , capex: 491, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 19486, net_income: 4707, dividends: 0, buybacks_net: 0, equity_end: 17578, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 36961, net_income: 8960, dividends: 0, buybacks_net: 0, equity_end: 27946, d_and_a: , capex: , sbc: 1057, interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 58781, net_income: 16781, dividends: 0, buybacks_net: 0, equity_end: 46763, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 64453, net_income: 14604, dividends: 0, buybacks_net: 0, equity_end: 61699, d_and_a: , capex: 172, sbc: 1179, interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 11500 # UNLEVERED. TTM op. income RMB104.7B (after SBC) x (1 - 20% tax) = ~RMB83.8B (~$11.8B); interest
-                                   # income on the cash pile (~RMB20B a year) excluded. Capex tiny (asset-light). We use ~$11.5B. [Inference]
+  normalized_owner_earnings: 11642 # RMB 100B normal operating profit (last 12 months 104.7B, after share pay) x (1 - 22% tax); interest on the cash is left out [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.2
-  growth_1_5: 0.04                 # [Inference] China growth slowed to single digits; Temu faces tariffs and de minimis changes
-  growth_6_10: 0.03
+  tax_rate: 0.22                   # 18% in Q3 2026; the 15% rate of two main subsidiaries runs to 2026
+  growth_1_5: -0.0218              # solved: lands on the $104 of data/cash_model.py (profit +3% a year, but kept until 2032)
+  growth_6_10: 0.02
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.6                # [Inference] almost all profit is kept as cash (tool counts cash kept); credited at 60% because none is returned to owners and it sits in China
+  payout_ratio: 0.4                # 80% kept as cash, counted at half
   holding_years: 5
-  exit_ev_oe: 8
+  exit_ev_oe: 8                    # today's multiple when the cash is counted at half
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 44.70        # 20% a year in data/cash_model.py, base case. Reference only
+  expected_return_override: 0.043  # base case of the same model
