@@ -1,5 +1,16 @@
 
 
+## 2026-12-24 — NATR (Nature's Sunshine) — full 10-year deep dive (Duet)
+
+- **Watch, wait**, buy price $9.50 → **$6.45** (price $10.39, 61% above). Value ~$11.45 (weak ~$5, good ~$19). MOS 40%, ~3% a year expected at today's price. Close to Too hard.
+- Why it fell from $28: China sales −49% in Q3 2026 after two key seller leaders died and another was restricted; Taiwan and the US weaker; 2026 forecast cut in August and November. The company expects China to weigh on 2027.
+- Why the number is lower: the old price counted $64M of cash as ours, but only $13.3M is in the US and ~$41M sat in China (now $38.5M). Tax 40% instead of 32%. Normal operating profit $20M (ten-year average margin 4.2%). Unvested staff shares added.
+- Main findings: 34% of sales goes to sellers. Active sellers fell by a third from 2013 to 2018 and the count stopped after 2019. 2025 operating profit was below 2012. No regulator or court action over the selling model found.
+- Red flag weighed openly: controls failed at end-2022 and end-2023 (Japan wire theft), fixed in 2024, two clean audited years since. Read as past.
+- Lesson: for any company with most sales abroad, read cash by country and tax paid by country before counting cash or setting the tax rate. For direct sellers, check whether seller counts are still published and add service fees back to commissions.
+- To learn from: if 2027 operating profit stays above $25M with China steady, it was worth ~$19 and we were too careful. Wynnefield and Prescott both bought near $10.
+- Review: Q4 results, about March 9-11, 2027.
+
 ## 2026-12-24 — RM (Regional Management) — full 10-year deep dive (Duet)
 
 - **Watch, wait**, buy price $26.73 → **$24.98** (price $29.27, 17% above). Value ~$50 (weak ~$28, good ~$76). MOS 40%, ~16% a year expected at ~$29.

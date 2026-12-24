@@ -29,7 +29,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ZUMZ](../industries/retail/ZUMZ/research.md) | retail | headwind | $11.27 | 2026-12-24 | $17.22 | **$10.33** | 9.1% above | 21.6% | 2.9% | — | EV/OE 4.9x | 2026-12-22 |
 |  | [BOSC](../industries/tech_hardware/BOSC/research.md) | tech_hardware | neutral | $3.85 | 2026-12-24 | $6.86 | **$3.53** | 9.1% above | 17.0% | — | 41.1% | EV/OE 8.4x | 2026-12-23 |
 |  | [EDU](../industries/business_services/EDU/research.md) | business_services | neutral | $44.81 | 2026-12-24 | $68.31 | **$40.99** | 9.3% above | 21.7% | — | — | EV/OE 9.6x | 2026-12-22 |
-|  | [NATR](../industries/food_household/NATR/research.md) | food_household | neutral | $10.39 | 2026-12-24 | $16.09 | **$9.50** | 9.3% above | 16.1% | 9.3% | -12.3% | EV/OE 7.1x | 2026-12-22 |
 |  | [JILL](../industries/apparel_luxury/JILL/research.md) | apparel_luxury | neutral | $11.62 | 2026-12-24 | $24.25 | **$10.62** | 9.4% above | 17.5% | 66.3% | — | EV/OE 5.3x | 2026-12-22 |
 |  | [PAGS](../industries/it_services/PAGS/research.md) | it_services | neutral | $7.95 | 2026-12-24 | $15.56 | **$7.24** | 9.9% above | 17.4% | — | 18.2% | P/B 0.95x | 2026-12-22 |
 |  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $5.98 | 2026-12-24 | $9.04 | **$5.42** | 10.2% above | 23.3% | — | 21.0% | EV/OE 4.2x | 2026-12-23 |
@@ -430,6 +429,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.52 | 2026-12-24 | $2.41 | **$1.57** | 60.9% above | 9.3% | 12.7% | 17.8% | P/B 0.82x | 2026-12-24 |
 |  | [TM](../industries/autos/TM/research.md) | autos | headwind | $221.43 | 2026-12-24 | $278.91 | **$137.61** | 60.9% above | 7.7% | 12.7% | 14.4% | EV/OE 11.3x | 2026-12-21 |
 |  | [CBAN](../industries/banks/CBAN/research.md) | banks | neutral | $17.18 | 2026-12-24 | $15.82 | **$10.67** | 61.0% above | 8.5% | 9.4% | 8.0% | P/B 0.93x | 2026-12-23 |
+|  | [NATR](../industries/food_household/NATR/research.md) | food_household | neutral | $10.39 | 2026-12-24 | $11.45 | **$6.45** | 61.0% above | 2.9% | 9.3% | -11.0% | EV/OE 10.8x | 2026-12-24 |
 |  | [GABC](../industries/banks/GABC/research.md) | banks | neutral | $41.82 | 2026-12-24 | $39.48 | **$25.95** | 61.2% above | 8.3% | 13.0% | 7.6% | P/B 1.36x | 2026-12-22 |
 |  | [LMAT](../industries/medical_devices/LMAT/research.md) | medical_devices | tailwind | $76.41 | 2026-12-24 | $68.36 | **$47.39** | 61.2% above | 6.7% | 13.4% | 21.6% | EV/OE 26.6x | 2026-12-18 |
 |  | [CBU](../industries/banks/CBU/research.md) | banks | neutral | $53.61 | 2026-12-24 | $44.31 | **$33.23** | 61.3% above | 9.9% | 9.8% | 12.3% | P/B 1.38x | 2026-12-22 |

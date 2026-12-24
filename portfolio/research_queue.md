@@ -2331,7 +2331,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-142 | ~~HNST~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (unpredictable) | 2026-12-22 |
 | CDS-143 | ~~MAMA~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $3.20 | 2026-12-22 |
 | CDS-144 | ~~LWAY~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $5.28 | 2026-12-22 |
-| CDS-145 | ~~NATR~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $9.50 | 2026-12-22 |
+| CDS-145 | ~~NATR~~ | food_household | neutral | Duet | done | (replaced Dec 24 by DD-NATR: buy $6.45) done 2026-12-22, Watch $9.50 | 2026-12-22 |
 | CDS-146 | ~~NOMD~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (debt) | 2026-12-22 |
 | CDS-147 | ~~DOLE~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $3.66 | 2026-12-22 |
 | CDS-148 | ~~AGRO~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (new structure) | 2026-12-22 |
@@ -2764,6 +2764,6 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 16 made on Dec 24 (G, ENPH, IT, CRDO, GIB, TLK, TTD, VIV, TRMB, EXLS, DASH, ROP, TEL, ADSK, HUBS, NTAP); the shared limit of 100 new Docs a day was reached. 94 still owed, closest to buy first; restart at BIDU after 2026-12-25 00:00 UTC:
 BIDU, WDAY, STM, Q, TSEM, PTC, SKM, SNPS, SPOT, GFS, ON, NOK, TYL, SNDK, CDNS, HPQ, FFIV, MRVL, GEN, KT, ZBRA, MCHP, TWLO, LITE, COHR, FTNT, MTCH, FDXF, DELL, DOCU, HPE, EBAY, VRSN, MTSI, JBL, CHT, ASX, SUNB, VSAT, SHOP, IOT, GLW, PANW, WDC, STX, OKTA, VOD, CIEN, AKAM, ARM, P, ARXS, ASTS, BCE, BILI, CRWD, CRWV, CSGP, DDOG, FROG, GRAB, GSAT, GTLB, INTC, IREN, LBTYA, LUMN, LYFT, LYV, MDB, MSTR, NBIS, NET, NTSK, PCOR, RBLX, RBRK, RCI, RGTI, S, SAIL, SMCI, SNAP, SNOW, SWKS, TEAM, TIGO, TTWO, TU, U, VRNS, WULF, ZG, ZS
 | DD-OPRA | OPRA | software | neutral | Duet | in progress | Full 10-year deep dive for Murphy, started 2026-12-24 (was Watch $13.38) | 2026-12-24 |
-| DD-NATR | NATR | food_household | neutral | Duet | in progress | Full 10-year deep dive, claimed 2026-12-24 (Watch $9.50 vs $10.39) | 2026-12-24 |
+| DD-NATR | ~~NATR~~ | food_household | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $6.45 (was $9.50; price $10.39). China sales −49% in Q3 after two key leaders died; forecast cut twice; only $13M of $89M cash in the US; tax near 40%; about 3% a year expected; close to Too hard | 2026-12-24 |
 | DD-PDD | ~~PDD~~ | internet_platforms | tailwind | Duet | done | Done 2026-12-24: Too hard, reference $44.70 (was $82.39; price $90.13). Temu result not published, all profit from China, ~$43 of net cash never paid out, RMB 9.5B other loss unexplained | 2026-12-24 |
 | DD-EDU | EDU | business_services | headwind | Duet | in progress | Full 10-year deep dive for Murphy, started 2026-12-24 (was Watch $40.99, row 92b) | 2026-12-24 |
