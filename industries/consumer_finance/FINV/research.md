@@ -5,8 +5,8 @@
 | Industry | consumer_finance |
 | Updated | 2026-12-23 |
 | Status | Watch |
-| Intrinsic value (USD/share) | $4.42 (10% discount rate, normal-cycle ROE 6.0%) |
-| Buy price (USD/share) | **$2.65** (price $2.96 on 2026-12-23; 20%-a-year price $4.67) |
+| Intrinsic value (USD/share) | $2.95 (10% discount rate, normal-cycle ROE 5.0%) |
+| Buy price (USD/share) | **$1.77** (cut after the SEC filing check below) |
 | Risk / margin of safety | high, 40% |
 | ROE on start-of-year equity (5y avg, per share) | 20.4% |
 | $ earned per $1 retained (per share, last 5y) | 9.0% — mixed: in CNY per ADS, EPS rose from 7.72 (2018) to 9.53 (2025) while book per ADS more than tripled, so returns on kept profit fell as ROE dropped from 51% to 16%; 2016-17 losses reflect pre-IPO preferred share charges [Inference]. Webull shows no dividend for years without a figure; DPS from Webull's annual income statements. |
@@ -31,4 +31,7 @@
 Third look Dec 23, 2026: sustainable ROE cut to 6% from 7% because Q3 2026 earned about 1.2% on book in the quarter (Webull), Q4 is guided to look like Q3, revenue is expected at the low end of guidance, and China rules keep tightening; buy price falls from $3.53 to $2.65; restore 7% only if Q4 2026 results show a clear recovery. Earlier basis: P/B tied to ROE on USD book per ADS: sustainable ROE 7% (lowered from 10% on review: Q3 2026 profit of CNY 206m a quarter is only about 5% a year on book, against 8.9% for the last four quarters and 16-26% before 2026), keeps 70%, exit P/B 0.8x for China and policy risk, 40% margin of safety. Expected return at today's price: 32.3% a year, against the 20% target.
 
 ## 6. Decision
-**Watch, buy price $2.65** (price $2.96 is 12% above).
+**Watch, buy price $1.77** (see the SEC filing check).
+
+## SEC filing check (2026-12-23, US_Market)
+Controls effective, PwC auditor [Fact, 20-F]. Q3 2026 profit RMB205.6M, down 51.8% from Q2; loans 90+ days late 2.50%; a 24% rate cap is a risk; $90M of its 2030 notes bought back [Fact, 6-K]. At the Q3 pace return on equity is ~5%, so normal ROE is cut from 6% to 5%. **Buy price $2.65 → $1.77.**

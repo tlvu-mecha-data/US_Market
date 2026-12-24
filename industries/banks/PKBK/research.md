@@ -54,3 +54,6 @@ P/B tied to ROE: sustainable ROE 13%, keeps 78%, exit P/B 1.2x. Expected return 
 - **Bear case:** a CRE or construction loss cycle in South Jersey and Philadelphia hits a fast-growing, concentrated book funded with brokered and FHLB money, while the six-year-old orders and a 74-year-old founder limit options. **What would make it a buy:** a price near $25.90, or the consent orders ending (then the margin of safety could go back toward 25-30%).
 - Valuation inputs checked and unchanged (book $30.22, ROE 13%, keeps 78%, exit 1.2x book, 40% margin of safety): intrinsic $43.17, buy $25.90.
 - Not checked: criticized and classified loan totals, largest problem loans, loans to insiders, CET1 ratio (10-Q and proxy are on the blocked SEC site).
+
+## SEC filing check (2026-12-23, US_Market)
+Controls effective; regulator orders on money-laundering controls still open [Fact, filings]; brokered deposits $178.6M at Sept 30, 2026 [Fact, 10-Q]. TODO: need the Sept 24, 2026 8-K (officer or director change). No change to the buy price.

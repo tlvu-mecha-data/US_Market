@@ -32,3 +32,6 @@ P/B tied to ROE in US dollars: sustainable ROE 12% (below the 14.6% in reais to 
 
 ## 6. Decision
 **Watch, buy price $3.48** (price $4.02 is 15% above).
+
+## SEC filing check (2026-12-23, US_Market)
+The earlier IT control weakness was fixed in 2025; loans over 90 days late rose to 5.3%; controlling owner has 78% of votes [Fact, 20-F and Q3 2026 release]. No change.

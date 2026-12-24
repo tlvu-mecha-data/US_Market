@@ -1,0 +1,79 @@
+# Input for tools/valuation.py. USD millions; price USD per share.
+ticker: HDL
+name: Super Hi International Holding Ltd.
+industry: restaurants_leisure
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+type: operating
+source: 'SEC EDGAR: latest annual report, latest quarterly report or results release, XBRL data'
+notes: 'Owner earnings: Operating income of ~35 a year at the 2026 pace, taxed at 30%. Cash is net current assets (206), after all short-term
+  bills [Inference]. Lease payments ($51M in 2025) are already a cost.'
+market:
+  price: 10.15
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 65.0
+balance_sheet:
+  period: 31 Dec 2025
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0
+  cash: 206
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 2
+  non_operating_assets: 0
+history:
+- year: 2023
+  revenue: 686.4
+  net_income: 25.7
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 270.1
+  d_and_a: 78.6
+  capex: 32.8
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: 778.3
+  net_income: 21.8
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 360
+  d_and_a: 81
+  capex: 34.7
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 840.8
+  net_income: 36.4
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 390.1
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 25
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

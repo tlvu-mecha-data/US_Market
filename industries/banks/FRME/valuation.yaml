@@ -1,0 +1,71 @@
+# Input for tools/valuation.py. History is per share; USD.
+ticker: FRME
+name: First Merchants Corporation
+industry: banks
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+type: financial
+source: 'SEC EDGAR: 10-K FY2025, 10-Q Q3 2026, XBRL data'
+notes: History is PER SHARE (diluted EPS, dividends, book value). Nonperforming assets rose to 0.57% of assets from 0.36% a year earlier; provisions
+  $41M in nine months from $14M.
+market:
+  price: 33.01
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 62.21
+history:
+- year: 2019
+  revenue: null
+  net_income: 3.19
+  dividends: 0.99
+  buybacks_net: null
+  equity_end: 32.26
+- year: 2020
+  revenue: null
+  net_income: 2.74
+  dividends: 1.04
+  buybacks_net: null
+  equity_end: 34.78
+- year: 2021
+  revenue: null
+  net_income: 3.81
+  dividends: 1.13
+  buybacks_net: null
+  equity_end: 35.81
+- year: 2022
+  revenue: null
+  net_income: 3.81
+  dividends: 1.25
+  buybacks_net: null
+  equity_end: 34.39
+- year: 2023
+  revenue: null
+  net_income: 3.73
+  dividends: 1.35
+  buybacks_net: null
+  equity_end: 37.83
+- year: 2024
+  revenue: null
+  net_income: 3.41
+  dividends: 1.39
+  buybacks_net: null
+  equity_end: 39.76
+- year: 2025
+  revenue: null
+  net_income: 3.88
+  dividends: 1.44
+  buybacks_net: null
+  equity_end: 43.31
+financial:
+  bvps: 42.0
+  sustainable_roe: 0.09
+  retention: 0.6
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 0.95
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

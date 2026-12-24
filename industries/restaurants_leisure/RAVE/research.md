@@ -44,3 +44,6 @@ Rave franchises Pizza Inn and Pie Five pizza restaurants and earns royalties and
 Watch, buy price $1.89 (high risk, 40% margin of safety; was $2.42).
 
 Sources (second look): https://finviz.com/news/395247/rave-restaurant-group-inc-reports-fourth-quarter-and-fiscal-year-end-2026-financial-results ; https://www.fsrmagazine.com/feature/pizza-inn-parent-rave-restaurant-group-fires-ceo-brandon-solano/
+
+## SEC filing check (2026-12-23, US_Market)
+After the CEO was dismissed on Dec 8, 2026, the CFO is interim president and signs as both chief executive and chief financial officer, so one person checks their own work [Fact, 8-K]. Auditor changed Feb 2026 with no disagreement [Fact, 8-K]. Risk is already high; no change.
