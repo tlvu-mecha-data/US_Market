@@ -1,57 +1,63 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted (RMB converted at 7.1). Price: USD per ADS. Shares: millions of ADS (1 ADS = 2 Class A shares).
+# Units: USD millions unless noted. Price: USD per ADS. Shares: millions of ADS (1 ADS = 2 Class A shares).
+# Every RMB figure, all years, is converted at one rate, RMB 6.70 per USD (Yahoo, 2026-12-23), so growth is not distorted by currency.
 
 ticker: "MOMO"
 name: "Hello Group Inc."
 industry: "software"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # Chinese social and dating apps (Momo, Tantan) with live streaming; China revenue shrinking
-                           # ~20% a year; overseas apps (Soulchill etc.) growing; VIE structure, cash held in China
+status: too_hard
+too_hard_reason: "Earnings in 5 years cannot be estimated: China revenue (69% of sales, all of the profit) is falling 20-30% a year with no bottom in sight, overseas still lost money in 2025, and the value is cash (~74% in mainland China) that one 79%-vote founder decides whether to pay out. Reference price $3.68."
+risk: high
 tailwind: headwind
-updated: "2026-12-23"
-source: "Webull annual statements FY2022-FY2025 (RMB), quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; Hello Group Q3 2026 earnings release (Dec 7 2026, via finviz news)"
-notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue RMB12.7B (2022) -> RMB10.4B (2025) -> RMB9.86B TTM; Q3 2026 -9% (China -21%, overseas +39%); Q4 guide -13% to -17%. GAAP operating profit RMB1.08B TTM. Cash, deposits and short-term investments RMB8.98B ($1.26B) vs debt RMB0.41B. Cash counted at 70% because most of it sits in China and paying it out costs withholding tax; RMB1.56B long-term investments counted at zero. Buybacks $75M and dividends $42M in 9M 2026."
+updated: "2026-12-24"
+source: "Hello Group 20-Fs FY2018, FY2020, FY2022, FY2024, FY2025; 6-K results Q4 2025 to Q3 2026; SEC XBRL companyfacts; price Webull close"
+notes: "Full deep dive 2026-12-24 (US_Market). Changes from the Duet study: options with a zero exercise price added to the share count (157.0M ADS, was 143.6M), current exchange rate (6.70, was 7.1), owner earnings cut to $51M for the guided Q4 2026 fall, and the buy price tested on cash being paid out over years, not all on day one."
 
 market:
-  price: 4.14  # USD per share
+  price: 4.14  # USD per ADS
   price_date: "2026-12-23"
   price_source: "Webull close"
-  diluted_shares_m: 143.6  # 287.3M ordinary / 2
+  diluted_shares_m: 157.0  # (281.5M ordinary at 30 Sep 2026 + 32.4M options at a $0.0002 strike + 0.2M RSUs) / 2
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 57.3
-  long_term_debt: 0.4
-  lease_liabilities: 0
-  cash: 885                # 70% of RMB8,975M ($1,264M) [Inference: China holding + withholding tax haircut]
+  period: "30 Sep 2026 (6-K 2026-12-07)"
+  short_term_debt: 60.9          # RMB 408.3M
+  long_term_debt: 9.7            # RMB 1.4M loans + RMB 63.6M still owed on acquisitions
+  lease_liabilities: 7.5
+  cash: 937.7                    # 70% of RMB 8,975M: offshore ~100%, mainland ~60% [Guess]
   short_term_investments: 0
-  operating_cash_needed: 100
-  minority_interest: 7.5
-  non_operating_assets: 0
+  operating_cash_needed: 60      # 2% of revenue + users' account balances + rounding up
+  minority_interest: 7.9
+  non_operating_assets: 0        # RMB 1,561M of long-term investments counted at zero (incl. $95M lent to an online broker)
 
 history:
-  - {year: 2022, revenue: 1789.3, net_income: 209.1, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 1690.5, net_income: 275.7, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 1487.7, net_income: 146.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 1460.2, net_income: 113.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2016, revenue: 553.3, net_income: 146.1, equity_end: 657.0, dividends: 0.0, buybacks_net: 0.0, d_and_a: 8.3, capex: 7.0, sbc: 31.5, interest_expense: 0, other_adjustments: -6.9}
+  - {year: 2017, revenue: 1326.3, net_income: 320.6, equity_end: 1007.8, dividends: 0.0, buybacks_net: 0.0, d_and_a: 12.5, capex: 32.6, sbc: 50.0, interest_expense: 0, other_adjustments: -18.5}
+  - {year: 2018, revenue: 2001.3, net_income: 420.3, equity_end: 1645.2, dividends: 0.0, buybacks_net: 0.0, d_and_a: 36.0, capex: 36.2, sbc: 86.7, interest_expense: 0, other_adjustments: -522.8}
+  - {year: 2019, revenue: 2539.6, net_income: 443.4, equity_end: 2047.6, dividends: 130.9, buybacks_net: 0.0, d_and_a: 53.2, capex: 27.8, sbc: 210.2, interest_expense: 0, other_adjustments: -98.4}
+  - {year: 2020, revenue: 2242.4, net_income: 314.0, equity_end: 2214.2, dividends: 167.8, buybacks_net: 49.3, d_and_a: 54.7, capex: 18.5, sbc: 101.3, interest_expense: 0, other_adjustments: -49.1}
+  - {year: 2021, revenue: 2175.5, net_income: -434.9, equity_end: 1579.9, dividends: 127.3, buybacks_net: 128.8, d_and_a: 39.5, capex: 14.2, sbc: 71.0, interest_expense: 0, other_adjustments: 616.9}
+  - {year: 2022, revenue: 1896.1, net_income: 221.5, equity_end: 1631.4, dividends: 125.5, buybacks_net: 58.6, d_and_a: 16.7, capex: 12.0, sbc: 59.9, interest_expense: 0, other_adjustments: -36.2}
+  - {year: 2023, revenue: 1791.4, net_income: 292.2, equity_end: 1789.1, dividends: 143.0, buybacks_net: 31.7, d_and_a: 11.9, capex: 86.0, sbc: 39.9, interest_expense: 0, other_adjustments: -47.5}
+  - {year: 2024, revenue: 1576.6, net_income: 155.2, equity_end: 1706.4, dividends: 106.9, buybacks_net: 178.7, d_and_a: 8.8, capex: 42.6, sbc: 28.7, interest_expense: 0, other_adjustments: -69.0}
+  - {year: 2025, revenue: 1547.3, net_income: 120.0, equity_end: 1654.4, dividends: 51.7, buybacks_net: 111.9, d_and_a: 12.2, capex: 73.5, sbc: 24.3, interest_expense: 0, other_adjustments: -53.1}
+  - {year: 2026, revenue: 1471.4, net_income: 150.5, equity_end: 1638.6, dividends: 41.9, buybacks_net: 120.8, d_and_a: 15.0, capex: 53.7, sbc: 19.2, interest_expense: 0, other_adjustments: -50.1}  # 12 months to 30 Sep 2026
 
 assumptions:
-  normalized_owner_earnings: 78  # UNLEVERED. Second look 2026-12-23: Q4 2026 guidance RMB2.14-2.24B (-13% to -17%), China revenue ~-30%, top spenders still weakening and higher revenue share to agencies; Q3 operating profit RMB233M a quarter trimmed ~18% to ~RMB760M a year x (1 - 27% tax) ≈ RMB555M ≈ $78M (was $95M) [Inference]
-                                 # ≈ RMB680M ≈ $96M; use $95M (run rate, since profit is falling) [Inference]
+  normalized_owner_earnings: 51  # RMB 550M operating profit (about half of the last 12 months) x 75% + RMB 30M deal amortisation - RMB 100M small acquisitions [Guess]
   normalize_years: 1
-  maintenance_capex_factor: 1.0
+  maintenance_capex_factor: 1.0  # recent capex is mostly buying offices
   add_back_interest: false
-  tax_rate: 0.27
-  growth_1_5: -0.08              # [Inference] China apps shrinking ~20%, overseas +39%
+  tax_rate: 0.25
+  growth_1_5: -0.05              # [Guess]
   growth_6_10: -0.03
   terminal_growth: -0.02
   discount_rate: 0.10
   reinvestment_roic:
   payout_ratio: 1.0
   holding_years: 5
-  exit_ev_oe: 4                  # [Guess] shrinking China internet
+  exit_ev_oe: 4                  # [Guess]
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 3.68       # the tool treats the cash as received on day one; at a realistic payout (~$110M a year) 20% a year needs $3.68. See research.md section 6
