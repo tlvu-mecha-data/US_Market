@@ -4356,3 +4356,7 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 ## 2026-12-24 — Claude Docs, HC large lane
 - Made 11 Docs (APT, USCB, FSBW, TSBK, ELMD, CFFI, NWFL, UG, CHMG, HFBL, PDEX); links are in each research.md. The shared daily limit of 100 was reached at 01:50 UTC Dec 24.
 - Still owed, in this order (closest to buy price first): WST, KMB, HRL, ADM, CL, HUM, MO, BF-B, BDX, CVS, ELAN, MKC, STZ, RVTY, MDLZ, TGT, INCY, JAZZ, SOLV, KR, ZBH, CNC, CRL, CLX, BMY, EL, TSN, MOH, SJM, SYY, FTLF, BIIB, KHC, BAX, BBIO, BG, CAG, CART, CPB, CUVL, GH, INSM, KDP, MDGL, MRNA, NTRA, ROIV, RVMD, SIGA, SMMT, TAP, TEM, VTRS, GIS, HSIC, LW, CPBI (57 in all). Next one: WST. QNBC and FXNC were rewritten later by other lanes, so their Docs are left to those lanes.
+
+## 2026-12-24: Murphy's own calls
+
+- 2026-12-24 (Duet, consumer large lane) DECK: Watch -> Too hard, Murphy's call (voice, 15:11 UTC): "I tried Decker before I couldn't understand the business." Reason is his circle of competence, not new facts; $73.35 kept as reference only.

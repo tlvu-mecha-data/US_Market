@@ -7,7 +7,7 @@ Valuation type: Operating (EV / owner earnings)
 > **Verdict: neutral, leaning headwind for the next 2 years.** Brands are real moats only while they stay in fashion; most
 > companies here earn 8-15% margins in normal years and swing hard. 2025-26 tariffs on Asian-made goods (Vietnam, China,
 > Bangladesh) and the end of duty-free small parcels raised costs; US consumers trade down. The 2026 sell-off made three strong
-> brands cheap: **DECK (~4% above its buy price), LULU (~19% above after a recheck), NKE (~14%/yr expected)**. All three are cheap because sales are
+> brands cheap: **DECK (moved to Too hard by Murphy on 2026-12-24), LULU (~19% above after a recheck), NKE (~14%/yr expected)**. All three are cheap because sales are
 > falling or slowing, so the brand question must be answered before buying.
 > Lean study by US_Market (queue row 68b), 2026-12-21. Labels: [Fact] filings/SEC data · [Inference] ours · [Reference] third party.
 
@@ -62,7 +62,7 @@ Foreign filers (On ONON, Birkenstock BIRK, Gildan GIL, Amer Sports AS) are not i
 | Ticker | Price | Buy price | Intrinsic | EV/OE | Exp. return/yr | Note |
 |---|---|---|---|---|---|---|
 | LULU | 90.66 | **76** | 127 | 10.8x | ~15% | Americas comps -19%, Q4 revenue guide -14 to -17%, new CEO, exits footwear |
-| DECK | 75.70 | **73** | 112 | 11.5x | ~19% | ~4% above; HOKA slowdown |
+| DECK | 75.70 | ref 73 | 112 | 11.5x | ~19% | Too hard (Murphy, 2026-12-24: outside what he understands) |
 | NKE | 31.75 | **21** | 34 | 14x | ~14% | turnaround, China -29% |
 | COLM | 67.15 | **50** | 83 | 12.6x | ~12% | no debt |
 | KTB | 72.56 | **27** | 64 | 17x | ~3% | debt after Helly Hansen |

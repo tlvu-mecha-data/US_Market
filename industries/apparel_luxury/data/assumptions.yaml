@@ -52,7 +52,8 @@ LULU:
   notes: Lean deep dive 2026-12-21, rechecked the same day against the Q3 FY2026 8-K. New CEO Heidi O'Neill (ex-Nike); exits footwear H1 2027; $1.3B buyback authority.
 DECK:
   name: Deckers Outdoor Corporation
-  status: watch
+  status: too_hard
+  too_hard_reason: "Too hard (Murphy's call, 2026-12-24): Murphy tried Deckers before and could not understand the business, so it is outside the businesses he understands. This is his circle of competence, not a new finding about the company. The Dec 23 study and the $73.35 figure are kept as a reference only."
   risk: high
   price: 75.7
   shares: 135.3

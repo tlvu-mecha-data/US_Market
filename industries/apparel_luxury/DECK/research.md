@@ -3,10 +3,10 @@
 | | |
 |---|---|
 | Industry | apparel_luxury |
-| Updated | 2026-12-21 |
-| Status | Watch |
+| Updated | 2026-12-24 |
+| Status | **Too hard** (Murphy's call, 2026-12-24; was Watch) |
 | Intrinsic value (USD/share) | $111.76 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$73.35 (second look 2026-12-23; was $72.64)** (price $75.70 on 2026-12-18; 20%-a-year price $74.07) |
+| Buy price (USD/share) | reference only (no buy price while Too hard): **$73.35 (second look 2026-12-23; was $72.64)** (price $75.70 on 2026-12-18; 20%-a-year price $74.07) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg) | 38.9%  |
 | $ earned per $1 retained | 47.4% per $1 retained (company, 2020–2025); per share 19c (2020-25; borderline) |
@@ -46,3 +46,6 @@ Outcome: **Watch**, buy price **$73.35** (was $72.64; Dec 22 close $75.24, 2.6% 
 - **Analysts** [Reference]: most cut targets after Q2 ($70-$137). Piper Sandler cut to Underweight ($75); Stifel cut to $100 on Dec 16.
 - **Biggest risk** [Inference]: HOKA's growth keeps slowing (now high single digits) while US running shoes get more promotional, and UGG is a fashion brand that can turn.
 - **What changed**: owner earnings stay at $810M (below TTM operating profit after tax of ~$965M excluding the refund, so still cautious). Diluted shares lowered to 134.0M for the buyback, which lifts the buy price slightly.
+
+## Decision (2026-12-24)
+**Too hard.** Too hard (Murphy's call, 2026-12-24): Murphy tried Deckers before and could not understand the business, so it is outside the businesses he understands. This is his circle of competence, not a new finding about the company. The Dec 23 study and the $73.35 figure are kept as a reference only.

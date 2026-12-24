@@ -5,11 +5,11 @@ ticker: DECK
 name: Deckers Outdoor Corporation
 industry: apparel_luxury
 type: operating
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: "Too hard (Murphy's call, 2026-12-24): Murphy tried Deckers before and could not understand the business, so it is outside the businesses he understands. This is his circle of competence, not a new finding about the company. The Dec 23 study and the $73.35 figure are kept as a reference only."
 risk: high
 tailwind: neutral
-updated: '2026-12-21'
+updated: '2026-12-24'
 source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price
 notes: Lean deep dive 2026-12-21. HOKA and UGG; HOKA growth slowed, outlooks cut, tariffs [Reference].
 market:
