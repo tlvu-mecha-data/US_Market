@@ -459,7 +459,7 @@ below are free for whichever worker runs out first (rule 5).
 | 91t | ~~ARMK~~ | restaurants_leisure | see industry | Duet | done | Watch $8.41 (price $60.52) | 2026-12-22 |
 | 91u | ~~MGA~~ | autos | see industry | Duet | done | Watch $23.05 (price $60.42) | 2026-12-22 |
 | 92a | ~~VFS~~ | autos | see industry | Duet | done | Too hard (sells below cost, negative equity) | 2026-12-22 |
-| 92b | ~~EDU~~ | business_services | see industry | Duet | done | Watch $40.99 (interest fix; was $45.43) (price $45.15, ~10% above buy; checked vs 6-K) | 2026-12-22 |
+| 92b | ~~EDU~~ | business_services | see industry | Duet | done | (replaced Dec 24 by DD-EDU: buy $34.63) Watch $40.99 (interest fix; was $45.43) (price $45.15, ~10% above buy; checked vs 6-K) | 2026-12-22 |
 | 92c | ~~NIO~~ | autos | see industry | Duet | done | Too hard (losses every year) | 2026-12-22 |
 | 92d | ~~GIL~~ | apparel_luxury | see industry | Duet | done | Watch $6.05 (price $34.46) | 2026-12-22 |
 | 92e | ~~TAL~~ | business_services | see industry | Duet | done | Watch $11.55 (interest fix; was $12.45) (price $9.97, below buy; checked vs 6-K) | 2026-12-22 |
@@ -2766,4 +2766,4 @@ BIDU, WDAY, STM, Q, TSEM, PTC, SKM, SNPS, SPOT, GFS, ON, NOK, TYL, SNDK, CDNS, H
 | DD-OPRA | OPRA | software | neutral | Duet | in progress | Full 10-year deep dive for Murphy, started 2026-12-24 (was Watch $13.38) | 2026-12-24 |
 | DD-NATR | ~~NATR~~ | food_household | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $6.45 (was $9.50; price $10.39). China sales −49% in Q3 after two key leaders died; forecast cut twice; only $13M of $89M cash in the US; tax near 40%; about 3% a year expected; close to Too hard | 2026-12-24 |
 | DD-PDD | ~~PDD~~ | internet_platforms | tailwind | Duet | done | Done 2026-12-24: Too hard, reference $44.70 (was $82.39; price $90.13). Temu result not published, all profit from China, ~$43 of net cash never paid out, RMB 9.5B other loss unexplained | 2026-12-24 |
-| DD-EDU | EDU | business_services | headwind | Duet | in progress | Full 10-year deep dive for Murphy, started 2026-12-24 (was Watch $40.99, row 92b) | 2026-12-24 |
+| DD-EDU | ~~EDU~~ | business_services | headwind | Duet | done | Done 2026-12-24: Watch, wait, buy $34.63 (was $40.99; price $44.81). Yuan growth ~16%, not 23%; most cash in China; heavier US tax (PFIC); high-school rules unsettled | 2026-12-24 |

@@ -265,7 +265,7 @@ through the loss of three quarters of its sales.
 ## 7. Decision and what would change it
 
 **Watch at $8.43.** A capable business at a fair price, not at a bargain. If you want a Chinese education company, compare it with New
-Oriental first (repo buy price $40.99): similar multiple, faster growth now, steadier payouts.
+Oriental first (repo buy price $34.63 since its Dec 24 full study): similar multiple, faster growth now, steadier payouts.
 
 **Late-January report (Q3 FY2027):**
 1. Ignore the headline loss if it comes from Zhipu; look at **operating income** (a year ago: $93.1M) and sales growth.

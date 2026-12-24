@@ -1,5 +1,15 @@
 
 
+## 2026-12-24 — EDU (New Oriental) — full 10-year deep dive (Duet)
+
+- **Watch, wait**, buy price $40.99 → **$34.63** (price $44.81, 29% above). Value ~$60 (weak ~$36, good ~$80). MOS 40%, ~13% a year expected at today's price, before US tax.
+- Why lower: spare cash (~$16 an ADS) counted at 80% and as it is paid out, not on day one; exit 13x → 12x. The other changes nearly cancel out.
+- Main findings: in yuan, last quarter's 23% sales growth was ~16% and this year's target is ~9-13%. $480M of cash was outside China in May and ~$317M has gone to owners since, so payouts need fresh money from China. The company believes it was a PFIC in FY2026 (heavier US tax); the Dec 22 study missed it. High-school tutoring rules are still unsettled, and Beijing will study longer compulsory education.
+- Good side: rebuilt after the 2021 ban to record operating profit ($643M), no debt, ~88% of FY2026 profit paid to owners.
+- Lesson: for foreign companies that report in dollars, put growth back into the home currency first; and search the 20-F for "passive foreign investment company". TAL was not checked for it.
+- To learn from: if yuan sales still grow 13% or more in FY2028 and $500M+ a year reaches owners, $34.63 was too low.
+- Review: Q2 results, late January 2027.
+
 ## 2026-12-24 — NATR (Nature's Sunshine) — full 10-year deep dive (Duet)
 
 - **Watch, wait**, buy price $9.50 → **$6.45** (price $10.39, 61% above). Value ~$11.45 (weak ~$5, good ~$19). MOS 40%, ~3% a year expected at today's price. Close to Too hard.

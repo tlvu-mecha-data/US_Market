@@ -1,5 +1,5 @@
 # Input for tools/valuation.py
-# Units: USD millions. Price: USD per ADS. Shares: millions of ADS (1 ADS = 10 ordinary shares).
+# Units: USD millions. Price: USD per ADS. Shares: millions of ADS (1 ADS = 10 common shares). Fiscal years end May 31.
 
 ticker: "EDU"
 name: "New Oriental Education & Technology Group Inc. (ADS)"
@@ -7,51 +7,57 @@ industry: "business_services"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # China education policy (2021 tutoring ban wiped out the core business), VIE structure; MOS 40%
-tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2026 (years end 31 May, USD), quarterly to Q1 FY2027 (31 Aug 2026), balance sheet 31 Aug 2026, cash flow FY2024-26. Checked against the Q1 FY2027 results 6-K (SEC, filed Oct 2026): ADS = 10 shares, cash/deposits, deferred revenue, SBC $26M after tax in the quarter. No 20-F read in this lean pass (TODO: segment mix - test prep, overseas study, non-academic tutoring, East Buy livestreaming; deferred revenue; SBC). SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). Revenue $4.28B (FY2021) -> $3.11B (FY2022, after China's July 2021 ban on for-profit K-9 tutoring) -> $3.00B (FY2023) -> $4.31B -> $4.90B -> $5.66B (FY2026). Net income $334M, -$1,188M, $177M, $310M, $372M, $475M; Q1 FY2027 $273M. Cash + ST investments $5.16B, LT investments $0.85B, no debt; other current liabilities $2.40B (mostly tuition paid in advance [Inference]). Dividends ~$96M and buybacks ~$250M in FY2026. Diluted shares ~1,607M = ~161M ADS."
+risk: high                 # China education policy (2021 ban; grades 10-12 unsettled), contract-controlled companies, cash in China, PFIC for US holders; MOS 40%
+tailwind: headwind         # fewer children, tight tutoring rules; was neutral. Same call as TAL
+updated: "2026-12-24"
+source: "20-Fs FY2015-FY2026 (key parts), 6-K Oct 28, 2026 (Q1 FY2027), East Buy HKEX reports FY2023-H1 FY2026; Webull prices"
+notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $40.99 to $34.63: cash counted at 80% and as it is paid out, not on day one; exit 12x. In yuan, Q1 sales grew ~16%, not 23%. $480M of cash was outside China in May 2026. The company believes it was a PFIC in FY2026 (extra tax for US holders, not priced in). ~13% a year expected at $44.81."
 
 market:
-  price: 44.81  # USD per share
+  price: 44.81  # USD per ADS
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 157.0   # 6-K Q1 FY2027: $273.2M GAAP net income / $1.74 diluted EPS per ADS
+  diluted_shares_m: 156.9   # 6-K Q1 FY2027: 1,568.8m diluted common shares / 10
 
 balance_sheet:
   period: "Q1 FY2027 (31 Aug 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 5619               # 6-K Q1 FY2027: cash $1,754.6M + term deposits $1,441.3M (current and non-current) + short-term investments $2,422.7M
+  lease_liabilities: 0     # rent is already a cost inside owner earnings
+  cash: 4624               # 5,618.6 cash, term deposits and short-term investments, less ~840 held by East Buy (estimate) and 155 dividend paid Dec 2026; restricted cash 199 left out
   short_term_investments: 0
-  operating_cash_needed: 2121    # deferred revenue (prepaid tuition) $2,121.1M at 31 Aug 2026 [Fact, 6-K]
-  minority_interest: 360
-  non_operating_assets: 235      # long-term investments $391.3M at 60% [6-K]
+  operating_cash_needed: 2622    # prepaid tuition 2,121 + 20% of the remaining 2,503 for tax and limits on moving cash out of China [Guess]
+  minority_interest: 0     # East Buy is taken out of profit and cash; our 55.6% is in the next line
+  non_operating_assets: 1125     # East Buy stake at our own value 930 (market ~2,020) + long-term investments 391 at half
 
-history:
-  - {year: 2021, revenue: 4277, net_income: 334, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 3105, net_income: -1188, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 2998, net_income: 177, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 4314, net_income: 310, dividends: 0, buybacks_net: 143, equity_end: , d_and_a: 107, capex: 249, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 4900, net_income: 372, dividends: 98, buybacks_net: 448, equity_end: , d_and_a: 146, capex: 242, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2026, revenue: 5661, net_income: 475, dividends: 96, buybacks_net: 250, equity_end: , d_and_a: 178, capex: 247, sbc: , interest_expense: 0, other_adjustments: 0}
+history:   # equity_end = attributable to New Oriental; dividends as declared; other_adjustments not used
+  - {year: 2016, revenue: 1478.3, net_income: 224.9, dividends: 62.7, buybacks_net: 0, equity_end: 1404.6, d_and_a: 48.5, capex: 64.4, sbc: 16.8, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 1799.5, net_income: 274.5, dividends: 0, buybacks_net: 0, equity_end: 1680.9, d_and_a: 55.4, capex: 105.7, sbc: 20.3, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 2447.4, net_income: 296.1, dividends: 71.2, buybacks_net: 0, equity_end: 1991.6, d_and_a: 79.0, capex: 214.3, sbc: 57.4, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 3096.5, net_income: 238.1, dividends: 0, buybacks_net: 56.0, equity_end: 2360.7, d_and_a: 114.0, capex: 269.1, sbc: 71.3, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 3578.7, net_income: 413.3, dividends: 0, buybacks_net: 0, equity_end: 2733.3, d_and_a: 151.0, capex: 309.5, sbc: 62.1, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 4276.5, net_income: 334.4, dividends: 0, buybacks_net: 0, equity_end: 4913.3, d_and_a: 230.4, capex: 429.2, sbc: 68.9, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 3105.2, net_income: -1187.7, dividends: 0, buybacks_net: 0, equity_end: 3705.5, d_and_a: 194.4, capex: 150.7, sbc: 133.0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2997.8, net_income: 177.3, dividends: 0, buybacks_net: 191.6, equity_end: 3604.3, d_and_a: 122.7, capex: 143.0, sbc: 89.7, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4313.6, net_income: 309.6, dividends: 0, buybacks_net: 62.9, equity_end: 3775.9, d_and_a: 106.8, capex: 249.4, sbc: 122.5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 4900.3, net_income: 371.7, dividends: 98.2, buybacks_net: 445.5, equity_end: 3661.9, d_and_a: 145.9, capex: 241.9, sbc: 59.9, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 5661.3, net_income: 475.2, dividends: 188.6, buybacks_net: 230.9, equity_end: 3986.3, d_and_a: 178.7, capex: 246.9, sbc: 88.5, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 380   # (2026-12-22 fix: interest earned on cash (~$80M pre-tax TTM) taken out, since cash is added separately; was 440) TTM GAAP net income $508M (6-K: Q1 FY2027 $273.2M) + D&A $178M - capex $247M (FY2026; Q1 FY2027 capex $65.8M); GAAP deducts SBC. Not grossed up for FY2027 revenue guidance of +14-18%. [Fact-based]
+  normalized_owner_earnings: 360   # last-12-months operating profit 707 less ~95 for East Buy = 612; x 70% after tax (China ~27% plus tax on moving profit out) = 428; less 68 of spending above depreciation. Interest left out because cash is counted [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.08
-  growth_6_10: 0.05
-  terminal_growth: 0.03
+  tax_rate: 0.30
+  growth_1_5: 0.08        # ~9-13% in yuan this year, slowing
+  growth_6_10: 0.04       # high-school pupils peak in 2029
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.7
+  payout_ratio: 1.0       # growth spending already taken off
   holding_years: 5
-  exit_ev_oe: 13
+  exit_ev_oe: 12
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 34.63          # data/value_model.py: 20% a year with $500M a year paid out and the rest of the cash staying inside
+  expected_return_override: 0.13     # same model at $44.81; the tool counts spare cash as received on day one
