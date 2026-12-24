@@ -4360,3 +4360,11 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 ## 2026-12-24: Murphy's own calls
 
 - 2026-12-24 (Duet, consumer large lane) DECK: Watch -> Too hard, Murphy's call (voice, 15:11 UTC): "I tried Decker before I couldn't understand the business." Reason is his circle of competence, not new facts; $73.35 kept as reference only.
+
+## 2026-12-24 — KSPI (Kaspi.kz) — full deep dive (Duet): Watch, buy $74.35, wait
+
+- Buy price $88.79 → $74.35; price $89.67, about 15% a year (about 10% dividend, about 5% growth). The older model let book value grow 17.5% a year with profit growing 3%; the new one uses the real dividend, 5% growth and an unchanged 8x multiple.
+- Ten years (2016-25): profit KZT 5bn → 1,073bn, ROE 51-117%, then flat (+3% in 2025, 0% in 9M 2026). Money kept in 2023-25 has earned about 14 cents per tenge, below the 20-cent rule.
+- Bank: bad loans 6.9%, reserves 74% of them (99% in 2023), capital 14.3% against a bar of about 13.7% with the April 2026 buffer.
+- Correction: a US class action (New York state court, filed Apr 16, 2025) is still open per the FY2025 20-F; the Dec 22-23 notes said none was pending.
+- Look again at Q4 2026 results. Too hard if: sanctions finding, lawsuit loss, dividend stopped by the regulator, another big foreign purchase.

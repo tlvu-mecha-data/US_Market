@@ -2751,7 +2751,7 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 |---|---|---|---|---|---|---|---|
 | DD-WDH | ~~WDH~~ | insurance | neutral | US_Market | done | Done 2026-12-24: Too hard, reference price $0.77 (was Watch $1.04; price $1.00). Growth bought with marketing, profit not arriving as cash, unexplained service fees under regulatory pressure | 2026-12-23 |
 | DD-YB | ~~YB~~ | insurance | neutral | US_Market | done | Done 2026-12-24: Too hard (fee rules from Jan 2027 threaten 67% of revenue); reference price $16.64 vs $12.01. Research in industries/insurance/YB | 2026-12-23 |
-| DD-KSPI | KSPI | banks | neutral | Duet | in progress | Full deep dive, ten years of reports (Murphy asked Dec 24) | 2026-12-24 |
+| DD-KSPI | ~~KSPI~~ | banks | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $74.35 (was $88.79; price $89.67). Profit flat since 2025, bank capital close to its minimum, US lawsuit still open | 2026-12-24 |
 
 ## Claude Docs owed, tech & comm large lane (updated 2026-12-24 01:50 UTC)
 16 made on Dec 24 (G, ENPH, IT, CRDO, GIB, TLK, TTD, VIV, TRMB, EXLS, DASH, ROP, TEL, ADSK, HUBS, NTAP); the shared limit of 100 new Docs a day was reached. 94 still owed, closest to buy first; restart at BIDU after 2026-12-25 00:00 UTC:
