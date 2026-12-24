@@ -7,17 +7,17 @@ industry: "autos"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # dominant niche, no debt, but tied to car production and a few big carmakers; earnings flat for years; MOS 30%
+risk: medium               # dominant niche, no debt; but share of dimming mirrors fell 94% -> 79% (2020-25) and three carmakers are 39% of sales; MOS 30%
 tailwind: headwind
-updated: "2026-12-21"
-source: "Webull annual statements FY2018-FY2025 and balance sheet Q3 2026; Q3 2026 results, FY2026 guidance and 2027 revenue outlook from Gentex's 8-K ex. 99.1 (23 Oct 2026, sec.gov). Equity history = Webull book value per share x shares [Inference]. SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-21 (Duet). 9M 2026: sales $1,974.5M (automotive $1,693.5M), net income $303.7M, EPS $1.44; Q3 sales $647.7M, GM 33.4%, EPS $0.43 (adj. $0.47); buybacks 11.6M shares $270.2M YTD. FY2026 guide: revenue ~$2.65B, GM 34.0-34.5%, opex $395-410M, tax 16-16.5%, capex $100-115M, D&A $100-105M. 2027 revenue $2.80-2.90B (light-vehicle production ~-1%). No debt; cash $136.4M + ST investments $9.2M + LT investments $233.6M (30 Sep 2026). 205.3M shares. Bought VOXX International (premium audio, Klipsch etc.) in 2025."
+updated: "2026-12-24"
+source: "10-year deep dive 2026-12-24: Gentex 10-Ks FY2015-FY2025, 10-Q Q3 2026 and Q3 2026 8-K ex. 99.1 (sec.gov); Webull annual and quarterly statements FY2016-Q3 2026. See research.md for which filings were read in full, in part, or through a page reader."
+notes: "Full deep dive 2026-12-24 (Duet): buy price cut from $18.98 to $15.08. Worldwide share of auto-dimming mirrors 94% (2020) -> 86% (2024) -> 79% (2025); 9M 2026 mirror units -10%. Pre-tax profit $511M (2016) -> $461M (2025) on sales +51%. Of $234M long-term investments, $110M is stakes in private start-ups ($31M written off since Jan 2025). 9M 2026 profit includes ~$18M one-off tariff refunds. CEO's early view of 2027 gross margin 33-34%. 2027 sales guide $2.80-2.90B kept, but first sales guides missed in 5 of the 9 years 2017-25. No debt; 205.3M shares."
 
 market:
   price: 19.86  # USD per share
   price_date: "2026-12-23"
   price_source: "Webull close"
-  diluted_shares_m: 206    # 205.3M outstanding (Webull Q3 2026) plus small dilution
+  diluted_shares_m: 206    # 205.3M outstanding (10-Q, 23 Oct 2026) plus small dilution
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
@@ -26,35 +26,38 @@ balance_sheet:
   lease_liabilities: 0
   cash: 136
   short_term_investments: 9
-  operating_cash_needed: 0
+  operating_cash_needed: 53   # 2% of sales (methodology/03_valuation.md)
   minority_interest: 0
-  non_operating_assets: 234   # long-term investments (mostly fixed income) [Fact: Webull]
+  non_operating_assets: 178   # long-term investments $234M: ~$103M bonds at full value + $20M ASA Electronics stake + $110M private technology stakes at half [Fact: 10-Q; haircut Inference]
 
-# history: Webull annual. Equity = book value per share x diluted shares [Inference]; 2019 [Reference ~$2.1B].
+# history: Webull annual statements (equity as reported). SBC from the FY2025 10-K.
 history:
-  - {year: 2019, revenue: 1859, net_income: 425, dividends: 116, buybacks_net: 254, equity_end: 2100, d_and_a: 105, capex: 88, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2016, revenue: 1679, net_income: 348, dividends: 101, buybacks_net: 82, equity_end: 1910, d_and_a: 89, capex: 128, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 1795, net_income: 407, dividends: 109, buybacks_net: 184, equity_end: 2050, d_and_a: 100, capex: 104, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 1834, net_income: 438, dividends: 117, buybacks_net: 525, equity_end: 1862, d_and_a: 102, capex: 92, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 1859, net_income: 425, dividends: 116, buybacks_net: 254, equity_end: 1938, d_and_a: 105, capex: 88, sbc: , interest_expense: 0, other_adjustments: 0}
   - {year: 2020, revenue: 1688, net_income: 348, dividends: 117, buybacks_net: 247, equity_end: 1964, d_and_a: 105, capex: 56, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2021, revenue: 1731, net_income: 361, dividends: 115, buybacks_net: 295, equity_end: 1939, d_and_a: 99, capex: 74, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 1919, net_income: 319, dividends: 113, buybacks_net: 96, equity_end: 2040, d_and_a: 97, capex: 150, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 2299, net_income: 428, dividends: 112, buybacks_net: 118, equity_end: 2295, d_and_a: 93, capex: 188, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 2313, net_income: 404, dividends: 110, buybacks_net: 179, equity_end: 2455, d_and_a: 95, capex: 151, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 2534, net_income: 385, dividends: 107, buybacks_net: 301, equity_end: 2516, d_and_a: 104, capex: 131, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 1731, net_income: 361, dividends: 115, buybacks_net: 295, equity_end: 1938, d_and_a: 99, capex: 74, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1919, net_income: 319, dividends: 113, buybacks_net: 96, equity_end: 2066, d_and_a: 97, capex: 150, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2299, net_income: 428, dividends: 112, buybacks_net: 118, equity_end: 2313, d_and_a: 93, capex: 188, sbc: 36.6, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2313, net_income: 404, dividends: 110, buybacks_net: 179, equity_end: 2468, d_and_a: 95, capex: 151, sbc: 39.5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2534, net_income: 385, dividends: 107, buybacks_net: 301, equity_end: 2488, d_and_a: 104, capex: 131, sbc: 39.2, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 422   # UNLEVERED. FY2026E revenue ~$2.65B x GM ~34.25% = $908M - opex ~$402M = EBIT ~$505M x (1 - 16.25% tax) = ~$423M,
-                                   # (SBC ~$22M already inside opex, so not subtracted again; corrected 2026-12-22, was 400); capex ~= D&A. Net income 2023-25 $385-428M.
+  normalized_owner_earnings: 390   # UNLEVERED. FY2026E EBIT ~$502M (9M actual $380M + Q4E ~$122M from guidance) - ~$18M one-off tariff refund = ~$485M x (1 - 16.5% tax) = ~$405M,
+                                   # less ~$15M a year for start-up stakes that keep being written off ($14.1M 2025, $16.9M 9M 2026). SBC (~$39M) is already inside EBIT. Capex ~= D&A.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.165
-  growth_1_5: 0.04                 # [Inference] 2027 revenue guide +7.5% (VOXX, new products) but core auto flat; margins pressured
-  growth_6_10: 0.03
+  growth_1_5: 0.02                 # [Inference] was 4%. Operating profit fell 2016-25 ($512M -> $460M); share and units shrinking; Full Display Mirror and price recovery offset
+  growth_6_10: 0.02
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
   payout_ratio: 0.90               # [Fact-based] dividends ~$100M + buybacks ~$300M a year ~= owner earnings
   holding_years: 5
-  exit_ev_oe: 11                   # [Inference] below Gentex's usual 13-18x P/E, reflecting no growth
+  exit_ev_oe: 10                   # [Inference] was 11x. About today's multiple: no help assumed from a re-rating while share is being lost
   target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

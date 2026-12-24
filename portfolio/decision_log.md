@@ -4378,3 +4378,11 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Look again at Q4 2026 results. Too hard if: sanctions finding, lawsuit loss, dividend stopped by the regulator, another big foreign purchase.
 - 2026-12-24 (Duet, consumer large lane) VIPS: Watch -> Too hard, Murphy's call (voice, 15:19 UTC): "Skip it. Put it in too hard." No reason of his own; China risk was the point raised to him. $11.10 kept as reference only.
 - 2026-12-24 (Duet, consumer large lane) ETD: Watch -> Too hard, Murphy's call (voice, 15:20 UTC): "Leave it on too hard." No reason of his own; the management change was the point raised to him. $12.68 kept as reference only.
+
+
+## 2026-12-24 — GNTX (Gentex) — full 10-year deep dive (Duet): Watch, buy $18.98 → $15.08, wait
+- Price $19.86 (Dec 23 close), about 32% above the buy price. Value $25.45 (range $22-30), MOS 30%, EV/OE 9.8x, ~12% a year expected.
+- Why lower: share of dimming mirrors 94% (2020) → 79% (2025) and units still falling; pre-tax profit 2025 below 2016 on 51% more sales; ~$18M of one-off tariff refunds in 2026 profit; $110M of "investments" are start-up stakes being written off. Growth 4% → 2%, exit 11x → 10x, owner earnings $422M → $390M.
+- Not Too hard: simple product, no debt, 93% of free cash handed back in ten years.
+- Lesson: check a "dominant share" claim in the newest 10-K every time. Our ~90% was years old.
+- To learn from: 2027 sales inside $2.80-2.90B at 34.5% gross margin and a steady share would mean 2% growth was too careful.

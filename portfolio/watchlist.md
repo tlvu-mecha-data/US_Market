@@ -21,7 +21,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.76 | 2026-12-23 | $97.34 | **$60.18** | 4.3% above | 19.0% | 17.4% | 12.2% | P/B 0.92x | 2026-12-22 |
-|  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $19.86 | 2026-12-23 | $31.11 | **$18.98** | 4.6% above | 18.6% | 17.8% | 10.3% | EV/OE 8.8x | 2026-12-21 |
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $59.72 | 2026-12-23 | $91.34 | **$56.79** | 5.2% above | 18.7% | 17.7% | 42.8% | EV/OE 10.3x | 2026-12-18 |
 |  | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.50 | 2026-12-23 | $4.71 | **$2.37** | 5.5% above | 18.5% | 12.7% | 8.8% | P/B 0.81x | 2026-12-22 |
 |  | [GRVY](../industries/it_services/GRVY/research.md) | it_services | neutral | $72.99 | 2026-12-23 | $114.98 | **$68.99** | 5.8% above | 32.6% | — | -5.2% | EV/OE 2.4x | 2026-12-22 |
@@ -153,6 +152,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FRME](../industries/banks/FRME/research.md) | banks | neutral | $33.01 | 2026-12-23 | $36.00 | **$25.20** | 31.0% above | 13.7% | 10.2% | 10.1% | P/B 0.79x | 2026-12-23 |
 |  | [IBOC](../industries/banks/IBOC/research.md) | banks | neutral | $58.77 | 2026-12-23 | $72.88 | **$44.71** | 31.5% above | 13.3% | 15.3% | 21.6% | P/B 1.09x | 2026-12-22 |
 |  | [COLM](../industries/apparel_luxury/COLM/research.md) | apparel_luxury | neutral | $66.04 | 2026-12-23 | $82.76 | **$50.23** | 31.5% above | 12.4% | 13.9% | — | EV/OE 12.4x | 2026-12-21 |
+|  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $19.86 | 2026-12-23 | $25.45 | **$15.08** | 31.7% above | 11.7% | 17.7% | 10.3% | EV/OE 9.8x | 2026-12-24 |
 |  | [CCNE](../industries/banks/CCNE/research.md) | banks | neutral | $28.55 | 2026-12-23 | $32.98 | **$21.66** | 31.8% above | 13.3% | 10.5% | 5.3% | P/B 0.99x | 2026-12-23 |
 |  | [CIVB](../industries/banks/CIVB/research.md) | banks | neutral | $24.38 | 2026-12-23 | $30.50 | **$18.47** | 32.0% above | 13.1% | 10.9% | 7.0% | P/B 0.91x | 2026-12-23 |
 |  | [ACN](../industries/it_services/ACN/research.md) | it_services | neutral | $223.89 | 2026-12-23 | $250.28 | **$169.43** | 32.1% above | 12.8% | 29.7% | — | EV/OE 14.8x | 2026-12-18 |
