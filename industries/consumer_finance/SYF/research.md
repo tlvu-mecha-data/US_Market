@@ -2,92 +2,212 @@
 
 | | |
 |---|---|
-| Industry | consumer_finance |
-| Exchange | NYSE [Reference] |
-| Updated | 2026-12-21 |
-| Status | **Watch (close)** |
-| Intrinsic value (USD/share) | $129 (no rate cap); ~$30-59 with a rate cap |
-| Buy price (USD/share) | **$59.15** (20%-a-year price on tangible book; close $62.67 on 2026-12-21, 6% above) |
-| Risk / margin of safety | High / 40% |
-| ROTCE (start-of-year tangible equity) | ~25% average 2017-2025 (11% to 43%) |
-| $ earned per $1 retained (per share) | ~13 cents 2016 to TTM (~10 from 2019); company-wide 76c from 2020. Warning |
+| Industry | consumer_finance (store cards, co-brand cards, health-care card; funded by an online bank) |
+| Exchange | NYSE |
+| Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 21 look) |
+| Status | **Watch: wait.** Not before Congress settles the card rate cap |
+| Buy price (USD/share) | **$52.11** (was $59.15), and **only if no harsh cap is coming**. Price $63.49 on Dec 23 close, 22% above |
+| Intrinsic value (USD/share) | **~$112** with no cap · ~$65 with an 18% cap · **$39 or less** with a lasting 10-15% cap |
+| Expected return at ~$64 | ~14% a year with no cap; a loss with a lasting 10-15% cap |
+| Risk / margin of safety | high / 40% |
+| ROTCE (start-of-year tangible equity) | 25% average 2017-2025 as reported; ~23-24% without two one-off gains |
+| $ earned per $1 kept | ~20 cents 2016 to TTM (just passes), but ~12 cents without the 2018 tax cut (fails) |
 
-> Claude Doc: https://claude.ai/artifact/5vkxPSqCRixLEsckrqotBZ
+> Claude Doc: https://claude.ai/artifact/5vkxPSqCRixLEsckrqotBZ (**older: still shows the Dec 21 numbers, buy $59.15**)
+>
+> Labels: **[Fact]** company filings or official data · **[Inference]** ours · **[Reference]** third party, not verified. USD millions unless noted.
 
-## 0. Thesis summary
+## 0. Summary
 
-- [Inference] Synchrony is the largest US store-card and co-brand card lender: it runs card programs for retailers and brands (among them Lowe's, Amazon, PayPal and Venmo, the CareCredit health-care card, and since 2025 Walmart's OnePay card [Reference]) and funds them mostly with bank deposits ($83.0B at Sep 30, 2026 [Fact: Webull]).
-- [Fact] Q3 2026: EPS $2.68, purchase volume $49.7B (+8%), net charge-off rate 4.79% (down 0.37 points), $1.1B of buybacks; 2026 guide ~$9.50 EPS, mid-single-digit loan growth, charge-offs below 5.5% [Reference: 24/7 Wall St].
-- [Inference] A very profitable lender: return on tangible common equity averaged ~25% (2017-2025, never below 11%), and shares fell from 817m (2016) to 311m through buybacks. But its loans yield ~22%, so it is one of the most exposed companies to the 10% card rate cap push (Nov 2026).
-- Valuation (no rate cap): tangible book $42.84, 22% normal ROTCE, intrinsic ~$129, buy price **$59.15** (20%-a-year price). Close $62.67 on 2026-12-21, **6% above the buy price, ~18% a year expected**. With a rate cap (ROTCE ~8-12%), it would be worth ~$30-59. **Watch, close.**
+- **What it is:** the largest US store-card lender. It runs cards for Amazon, Lowe's, PayPal/Venmo, Sam's Club, TJX, Walmart (through OnePay) and its own CareCredit
+  health card. 68 million active accounts, $103.3B of loans, 83% funded by deposits [Fact: 10-Q Q3 2026].
+- **It is a good business today:** profitable every year from 2016 to 2025, 2020 included, with returns on tangible equity from 11% to 43%.
+- **But it lives on a 21.6% loan yield.** At a 10% rate, the loans as they stand today would lose money (section 5).
+- **The cap is not law, but it is a live risk.** Democrats take Congress in January 2027 with 56 Senate seats, the new Banking chair wants a cap, and the President says "I would do it".
+- **Verdict:** wait. With no cap, $64 gives about 14% a year, short of 20%. With a lasting 10% cap the shares could be worth less than $39.
+- **Why the buy price fell from $59.15 to $52.11:** (1) the $42.84 tangible book counted $1.2B of software that the company moved out of "intangible assets" in June 2026; without it,
+  tangible book is **$38.93**; (2) 2026 profit is flattered by lower losses and almost no reserve building, so normal EPS is ~$8.60, not $9.42; (3) pre-tax profit grew only ~2% a year in ten years,
+  so growth is 4% then 3%, not 5% then 4%.
 
-## 1. How the business makes money
+## 1. How it makes money
 
-- [Fact: Webull] 2025: net interest income $18.5B, provision $5.2B, other expenses $9.1B, net income $3.55B. Retailer share arrangements (payments to partners when programs do well) are part of costs [Inference].
-- [Inference] Partners get a branded card that drives sales; Synchrony takes the credit risk and earns interest (often 25-30% APR on store cards; Philadelphia Fed put new private-label card APRs at 31.78% in Q2 2026 [Reference: Journal Arta]). Deposits are online savings accounts.
-- [Reference] Five sales platforms (Home & Auto, Digital, Diversified & Value, Health & Wellness, Lifestyle); [Inference] the Walmart program restarted in 2025-2026 and will add balances as it grows.
+Per $100 of average loans, first nine months of 2026, annualised [Inference, from 10-Q figures]:
 
-## 2. Industry and position
+| | $ |
+|---|---|
+| Interest and fees from cardholders (late fees are ~2.1 of this) | 21.6 |
+| Funding cost, net of interest earned on cash | −3.1 |
+| Paid to store partners (retailer share arrangements) | −4.2 |
+| Other income (swipe fees + payment protection − rewards) | +0.5 |
+| Running costs | −5.3 |
+| Loans written off, net | −5.2 |
+| Reserve release | +0.2 |
+| **Profit before tax** | **4.5** |
 
-- [Inference] Synchrony is the leader in private-label cards; rivals are Bread Financial, Citi's retail services, TD and Capital One. Partners can switch at contract renewal (Synchrony lost Walmart to Capital One in 2019 and won it back via OnePay [Reference]), so partner bargaining power caps returns.
-- [Reference: Zacks, Journal Arta] Rate cap: President Trump backed a 10% card APR cap again on Nov 21, 2026; it needs Congress, where Democrats take control in January 2027; a Sanders-Hawley bill was filed in 2025. Synchrony's Q3 2026 card yield was 22.31%. The stock fell ~16% in the month to Dec 17 (from $73.48 just after Q3 results [Reference: StockStory]).
-- [Inference] A cap would force Synchrony to cut credit to weaker borrowers, raise fees, or share less with partners; profits could fall by more than half. The CFPB's late-fee rule (2024) was another such risk; it did not take effect [Reference, not checked].
+- The partner payment is a shock absorber: partners are paid only when a program earns above a set level [Fact: 10-K FY2025]. In 2024 losses rose and the payment fell from $3,661m to $3,407m;
+  in 2025 losses fell and it rose to $4,005m.
+- Customers: 74% of card balances score 651 or higher, 18% score 591-650, 8% score 590 or less (Dec 31, 2025) [Fact: 10-K].
+- 17.6% of loans are "deferred interest" offers and 17.8% other promotions (Sep 30, 2026) [Fact].
 
-## 3. Management and capital allocation
+### Store partners
+- Top five in 2025: **Amazon, Lowe's, PayPal, Sam's Club, TJX: 54% of interest and fees, 52% of loans.** Lowe's, PayPal and Sam's Club are each above 10%. All five contracts end **between 2030 and 2035**.
+  22 of the 25 largest end in 2028 or later [Fact: 10-K FY2025]. The filing gives no date for each partner.
+- **Lost:** Walmart ($8.2B of loans sold, Oct 2019); Gap and BP ($3.8B sold, Q2 2022) [Fact: 10-Ks FY2019, FY2022]. In 2016 the top five were Gap, JCPenney, Lowe's, Sam's Club and Walmart: only two of
+  those five are still in the top five.
+- **Won:** Walmart again through OnePay (Sep 2025, its fastest-growing new program [Reference: calls]); Lowe's business card ($0.7B, Apr 2026) [Fact]; Wayfair ($0.5B, second half of 2027, ~$70m reserve in Q4 2026) [Reference: coverage of Dec 8, 2026 8-K].
+- [Inference] The moat is real but shared: partners stay for decades, yet a big one can leave at renewal and the largest ones keep a good part of the profit.
 
-- [Reference] CEO Brian Doubles (since 2021). Spun off from GE in 2014-2015.
-- [Fact: Webull] Buybacks: $1.5B (2017) to $3.3B (2022) and $2.9B (2025); dividend raised from $0.26 (2016) to $1.20 (2025) per share, $0.34 a quarter now. Share count down 62% since 2016.
-- [Inference] Capital return is disciplined and shareholder-friendly; buybacks at 1-2x tangible book with ~25% ROTCE have created value.
+## 2. Ten years of numbers
 
-## 4. Financials
+| Year | Net income (common) | EPS | Loans, year end | Net interest margin | Written off | 30+ days late | Reserve / loans | Paid to partners | Return on equity (company) | ROTCE, start of year |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2016 | 2,251 | 2.71 | 76,337 | 16.10% | 4.57% | 4.32% | 5.69% | 2,902 | 16.5% | n/a |
+| 2017 | 1,935 | 2.42 | 81,947 | 16.35% | 5.37% | 4.67% | 6.80% | 2,937 | 13.4% | 15% |
+| 2018 | 2,790 | 3.74 | 93,139 | 15.97% | 5.63% | 4.76% | 6.90% | 3,099 | 19.4% | 22% |
+| 2019 | 3,747 (a) | 5.56 | 87,215 | 15.78% | 5.65% | 4.44% | 6.42% | 3,858 | 25.1% | 30% (23% without a) |
+| 2020 | 1,343 | 2.27 | 81,867 | 14.29% | 4.58% | 3.07% | 12.54% (b) | 3,645 | 11.2% | 11% |
+| 2021 | 4,179 | 7.34 | 80,740 | 14.74% | 2.92% | 2.62% | 10.76% | 4,528 | 30.8% | 43% |
+| 2022 | 2,974 | 6.15 | 92,470 | 15.63% | 3.00% | 3.65% | 10.30% | 4,331 | 22.6% | 28% |
+| 2023 | 2,196 | 5.19 | 102,988 | 15.15% | 4.87% | 4.74% | 10.26% | 3,661 | 16.4% | 23% |
+| 2024 | 3,427 (c) | 8.55 | 104,721 | 14.76% | 6.31% | 4.70% | 10.44% | 3,407 | 22.5% | 30% (23% without c) |
+| 2025 | 3,469 | 9.28 | 103,808 | 15.24% | 5.65% | 4.49% | 10.06% | 4,005 | 21.1% | 26% |
+| 9M 2026 | 2,512 | 7.5 | 103,346 | 15.36% | 5.21% | 4.34% | 10.01% | 3,193 | 20.6% | |
+| Q3 2026 | 864 | 2.68 | 103,346 | 15.50% | 4.79% | 4.34% | 10.01% | 1,096 | 21.0% | |
 
-| Year | Net income to common ($m) | EPS | DPS | ROTCE (start-of-year TCE) [Inference from Webull] |
+(a) includes $857m after tax of reserves freed by the Walmart sale. (b) new lifetime-loss accounting (CECL) began in 2020. (c) includes an $802m after-tax gain on selling Pets Best.
+[Fact: statistical tables in the 10-Ks for FY2018, FY2019, FY2022, FY2023 and FY2025 and the Q3 2026 10-Q; net income and EPS from Webull, checked against the filings for 2023-2026. ROTCE is our calculation:
+common equity less goodwill and all intangibles, software included.]
+
+What the ten years show [Inference]:
+- **Pre-tax profit grew ~2% a year:** $3,570m (2016) to $4,366m (last twelve months). Loans grew ~3% a year after losing $12B of partner loans.
+- **EPS grew ~14% a year** because the tax rate fell from 37% to ~24% and the share count fell 62%. The tax cut cannot repeat.
+- **Q3 2026 profit fell 17%** ($1,077m to $892m), mostly because reserves were built by $30m against a $152m release a year earlier, plus $123m more in costs (fraud and other operational losses, technology).
+  Loans written off actually fell. EPS fell only 6%.
+
+## 3. Credit, funding and capital
+
+- **2020:** still earned $1.4B after adding $4.2B for bad loans. Stimulus money kept write-offs at 4.58%, so 2020 was not a full test [Inference].
+- **Latest month:** November 2026 write-offs 5.7% (5.5% adjusted; 5.6% a year earlier), 30+ days late 4.5%, the same as a year ago [Reference: coverage of the Dec 7 8-K].
+- **Fed stress test, June 2026:** card losses of 20.5% over nine quarters, and Synchrony still makes $8.8B before tax; core capital never falls below 12.5% from a 12.6% start. Capital One loses $13.9B in the same test
+  [Fact: Federal Reserve]. The test does not include a rate cap.
+- **House stress test:** 3% of loans lost = $3.1B against $9.6B of yearly profit before provisions. Passes.
+- **Funding:** $83.0B of deposits at 3.7%; only $7.1B uninsured; $19.5B of liquid assets. A one-point rate rise adds $33m a year [Fact].
+- **Core capital (CET1) 12.9%**, down from 14.3% a year ago because of buybacks. Management's target is 11% [Reference: call]. Reserves of $10.3B cover almost two years of write-offs.
+- **Accounting change to know:** from June 30, 2026 the company shows $1.2B of internal software in "other assets" instead of "intangible assets" and recast older periods [Fact: 10-Q Note 2]. Its reported tangible book ($42.79) and
+  return on tangible equity (25.2%) moved up or down with it. We keep software out: $16,550m − preferred $1,716m − goodwill $1,363m − intangibles $147m − software ~$1,200m = $12,124m, **$38.93 a share**.
+
+## 4. Management, buybacks and kept money
+
+- CEO Brian Doubles (since 2021) and CFO Brian Wenzel. CEO pay $21.4M for 2025 [Reference: proxy summaries]. Shareholder support for pay was only 61% in 2024, then 91% and 94% [Reference].
+- The CEO holds about 828,000 shares (~$53M). **Insiders have been net sellers:** about 590,000 shares sold by executives and directors in 2026, including 212,000 by the CEO and 88,000 by the CFO, mostly at $67-77
+  [Reference: Webull]. The "buys" listed are equal quarter-end amounts for directors, which look like fees paid in stock. We found no clear open-market purchase. Some sales may be for taxes (not checked).
+- **Buybacks are the main use of cash:** about $21.8B since 2016 cut the shares from 834m to 311m, at an average of roughly $42 [Inference: dollars ÷ net share reduction]. That created a lot of value.
+- **The latest ones look less good:** $2.85B in the first nine months of 2026 at about $74, and Q3 at **$78.21** [Fact], above today's price and right before the cap news. $4.6B is still approved.
+- Dividend $0.34 a quarter (2.1%).
+- **Kept money (the 20-cent test):** 2016-2025 common profit $28.3B; ~$23.4B paid out (83%), ~$4.9B kept. Yearly profit rose ~$1.0B → about **20 cents** per $1. On pre-tax profit at one constant tax rate it is about **12 cents**.
+  Growth needs little new capital, and most profit is handed back, so we do not reject it on this.
+- Auditor KPMG; no material weakness reported at Dec 31, 2025 [Fact: 10-K].
+
+## 5. The 10% card rate cap
+
+### Where it stands (Dec 24, 2026)
+| Date | What happened |
+|---|---|
+| Feb 4, 2025 | Sanders-Hawley bill S. 381: 10% cap "inclusive of all finance charges", other fees limited, ends Jan 1, 2031. Never left committee [Fact: bill text]. The House twin H.R. 1944 (Mar 2025) did not move either |
+| Jan 9-12, 2026 | President Trump asks for a one-year 10% cap from Jan 20. SYF falls 8.4% in a day. No order or rule followed [Reference] |
+| Mar 10, 2026 | Congressional Research Service: a binding limit "generally" needs a law. The CFPB is barred by law from setting rate limits [Fact: CRS IF12861] |
+| Nov 21, 2026 | After the midterms, Trump says "I would do it" and offers to work with Democrats [Reference: AP] |
+| Dec 20, 2026 | Senate confirms a Capital One executive to run the CFPB, 50-47 [Reference] |
+| Dec 23, 2026 | Politico: incoming Banking chair Warren will lead a push. Several moderate Democrats doubt 10% but not all caps. Hawley is the only returning Republican senator openly for it [Reference] |
+| January 2027 | New Congress. Old bills die, so a new one is needed. Democrats hold 56 Senate seats; 60 are needed to end debate [Reference: TIME] |
+
+- We found **no** court case, executive order or regulator rule that sets a 10% cap.
+- Betting market Kalshi (thin trading, read Dec 23): some cap before 2028 **41%**; 18% or lower 32%; 14% or lower 28%; **10% or lower 10%** [Reference].
+- The CFPB's $8 late-fee rule was thrown out in April 2025 [Fact]. Late fees were $1.6B in nine months. The higher prices Synchrony set to offset that rule are still in place [Reference: Jan 2026 call].
+
+### What a cap would do [Inference; our estimates, not the company's]
+Per $100 of today's loans, before any shrinking:
+
+| | No cap | 18% cap | 15% cap | 10% cap |
 |---|---|---|---|---|
-| 2016 | 2,251 | 2.71 | 0.26 | n/a |
-| 2017 | 1,935 | 2.42 | 0.58 | 15% (tax reform charge) |
-| 2018 | 2,790 | 3.74 | 0.78 | 22% |
-| 2019 | 3,747 | 5.56 | 0.87 | 30% |
-| 2020 | 1,343 | 2.27 | 0.88 | 11% |
-| 2021 | 4,179 | 7.34 | 0.88 | 43% (reserve releases) |
-| 2022 | 2,974 | 6.15 | 0.91 | 28% |
-| 2023 | 2,196 | 5.19 | 0.98 | 23% |
-| 2024 | 3,427 | 8.55 | 1.00 | 30% |
-| 2025 | 3,469 | 9.28 | 1.20 | 26% |
-| TTM Q3 2026 | 3,242 | 9.58 | 1.28 | ~25% |
+| Interest and fees | 21.6 | ~16.5 | ~14 | ~9 |
+| Partner payments | −4.2 | ~−1.5 | ~−0.7 | 0 |
+| Funding, costs, write-offs, less some cuts to rewards and marketing | −13.1 | ~−12.6 | ~−12.4 | ~−12.1 |
+| **Profit before tax** | **~4.3** | **~2.4** | **~1** | **~−3** |
+| Return on tangible equity | ~22-26% | ~14% | ~5% | loss |
 
-- [Fact: Webull, Sep 30, 2026] Loans $93.0B, deposits $83.0B, debt $17.0B, equity $16.55B including $1.72B preferred; goodwill $1.36B, intangibles $0.15B.
+- At 10% it could lend only to its safest customers. Most of the present loan book would have to run off.
+- A **one-year** 10% cap that really ends might cost about $15 a share in lost profit and losses. Former Senator Toomey and other critics expect a one-year cap to be extended [Reference: AP].
+- Management: a cap would force issuers to "significantly reduce" credit; its 2026 guidance assumed no cap [Reference: Jan 27, 2026 call]. Morgan Stanley said in January that only Bread Financial would be hurt more [Reference].
 
-## 5. Quality tests
+## 6. Against other card lenders (prices Dec 24, 2026, about 8:25 AM Denver)
 
-- ROTCE ~25% average (2017-2025) and profitable in 2020; five-year ROE 24.9% on book (tool).
-- 20-cent test: the tool's company-wide test 2020-2025 shows 76 cents per $1 kept, but it starts from the weak 2020. Per share, 2016 to TTM: EPS $2.71 to $9.58 (+$6.87) on ~$51 of earnings kept per share (EPS $60.74 less dividends $9.32) → **~13 cents**; from 2019, ~10 cents. [Inference] Per share it fails, because most kept money went into buybacks, which lifted EPS 3.5x but are counted as kept. As for banks, we read this as a warning and lean on ROTCE.
+| | Price | P/E (last 12 months) | Price / tangible book | Loan or card yield | Written off, Q3 2026 | Our buy price |
+|---|---|---|---|---|---|---|
+| **Synchrony** | $64.23 | 6.7x | 1.65x (1.50x as the company reports it) | 22.3% cards | 4.79% | **$52.11** |
+| Bread Financial | $88.48 | 7.0x | 1.32x | 26.8% | 6.40% | $73.87 |
+| Capital One | $171.69 | 10.1x | 1.67x | 17.7% cards | 3.98% US cards | $116.35 |
+| American Express | $305.93 | 17.2x | n/a | mostly fees and wealthy customers | n/a | see `payments/AXP` |
 
-## 6. Valuation (detail in `valuation.md`)
+[Inference] Synchrony has the best returns of the three lenders and better credit than Bread. Capital One is less exposed to a cap (other businesses, lower yield); American Express much less.
+
+## 7. Valuation (detail in `valuation.md`)
+
+**Normal profit, not 2026 profit.** Start from the 2026 guide: ~$9.50 × ~330m average shares = ~$3.13B. Take off ~$140m after tax for write-offs at 5.5% (bottom of the company's 5.5-6.0% range; 2026 is ~5.2%) after partners absorb ~40%.
+Take off ~$265m after tax for the reserves that 4% loan growth needs. That leaves ~$2.73B, or ~$8.65 on ~315m diluted shares. We use **22% on $38.93 = $8.56**.
 
 | Item | Value |
 |---|---|
-| Price (close 2026-12-21) | $62.67 (52-week high $87.28) |
-| Tangible common book per share | $42.84 → 1.46x |
-| Normal ROTCE / normalized EPS | 22% / $9.42 (2026 guide ~$9.50) |
-| Kept to grow book | 25% (book growth ~5.5%) |
-| Exit P/TBV | 1.6x [Guess] |
-| Intrinsic value | $129 |
-| After 40% margin of safety | $77.57 |
-| 20%-a-year price | **$59.15** |
-| Expected return at $62.67 | ~18% a year |
+| Tangible book, software out | $38.93 → 1.63x at $63.49 |
+| Normal ROTCE / EPS | 22% / $8.56 (price is 7.4x) |
+| Growth | 4% for five years, then 3% (loans ~3% and pre-tax profit ~2% a year over ten years) |
+| Exit | 1.55x tangible book = 7x normal profit (year-ends since 2018 mostly ~5-9x) |
+| Intrinsic value, no cap | **$111.86**; after 40% margin of safety $67.12 |
+| Highest price for 20% a year, no cap | **$52.11** |
+| Expected return at $63.49, no cap | ~14% a year |
 
-- Sensitivity (20%-a-year price): 18% ROTCE and 1.2x exit gives $44; 26% and 2.0x gives $75.
-- Rate cap cases [Inference]: if ROTCE fell to 12% (exit 0.9x tangible book), intrinsic ~$59 and the 20%-a-year price ~$30 (~1% a year expected at today's price); at 8%, intrinsic ~$30.
+| Case | Normal ROTCE | Worth today (10% discount rate) | Price for 20% a year |
+|---|---|---|---|
+| Bull, no cap: losses stay low | 24%, exit 1.7x | ~$124 | ~$58 |
+| **Base, no cap** | 22%, exit 1.55x | **~$112** | **$52** |
+| Weak, no cap: write-offs above 6% | 18%, exit 1.2x | ~$88 | ~$40 |
+| 18% cap | ~14%, exit 1.0x | ~$65 | ~$32 |
+| 15% cap | ~5% | below tangible book, $39 | n/a |
+| Lasting 10% cap | loss, then a much smaller bank | well below $39 | n/a |
 
-## 7. Red flags and risks
+- **Weighing the cases** with Kalshi's rough odds (59% no cap at $112, 13% mild cap at $65, 28% harsh cap at ~$25) gives about **$80**. A 40% margin on that is **~$49**, close to the buy price.
+- **The trap:** if the price falls to $52 *because* a cap is passing, $52 is no longer cheap. The buy price counts only when no harsh cap is coming.
 
-- 10% card rate cap: the main risk; binary and political [Reference].
-- Credit cycle: store-card borrowers are hit early in a slowdown; 2026 charge-offs ~4.8-5.5% [Fact/guide].
-- Partner concentration and renewals; new programs (Walmart) bring early losses [Inference].
-- Deposit competition could squeeze margins [Reference: StockStory call summary].
+## 8. Lawsuits and regulators
 
-## 8. Decision
+- The company says possible losses above what it has set aside are immaterial (10-Q Note 15, 10-K FY2025) [Fact].
+- Two class-style cases ended in 2026: a robocall case (dismissed Sep 10) and a CareCredit interest-rate case in New York (sent to arbitration, dismissed Sep 30) [Reference]. An older $34M investor settlement is closed [Reference].
+- History: a $225M settlement with the CFPB and Justice Department in June 2014 over add-on products and unequal treatment, from its GE days [Reference]. We found no open enforcement order, but did not check the regulators' own lists.
+- Proposed capital rules (Mar 2026) would lower the risk weight on retail loans by 10%, a small help [Fact: 10-Q].
 
-**Watch, close. Buy price $59.15** (20%-a-year price on tangible book; intrinsic ~$129 less 40% = $77.57). At $62.67 the stock is 6% above the buy price and offers ~18% a year if returns hold. The deciding question is the rate cap: a buy near $59 still loses money if a 10% cap passes. Revisit if the price falls below ~$59, or as soon as Congress acts on a cap.
+## 9. Five ways to lose money
 
-Sources: Webull statements (FY2016-FY2025, Q4 2025-Q3 2026, balance sheets, cash flows), price; Q3 2026 results coverage (24/7 Wall St, StockStory); Journal Arta (Dec 17, 2026) and Zacks on the rate cap. The Q3 2026 release itself was not read; numbers from coverage are marked [Reference].
+1. A 10-15% cap that lasts.
+2. A "one-year" cap that keeps being extended.
+3. A recession with no stimulus: write-offs near 10%, plus building reserves, would erase a year's profit.
+4. Losing one of the top five partners (none due before 2030).
+5. Buybacks at high prices just before bad news, as in Q3 2026.
+
+## 10. Decision
+
+**Watch, wait. Buy price $52.11, and only with the cap off the table.** Not Too hard yet: the business is plain, the ten-year record is good and the balance sheet passes a hard stress test. What cannot be judged is one vote in Congress.
+If a cap of 15% or lower reaches the floor of either chamber, move it to Too hard.
+
+**Look again:** late January 2027 (Q4 results and 2027 guide), and whenever Warren's bill text appears (level, length, old balances, late fees).
+
+**We would be too careful if** the cap dies in 2027 and EPS passes $10: the 20% price would then be about $58-60.
+
+## Not opened or checked
+
+- Each 10-K was read in part, not cover to cover: the statistical tables and selected sections of FY2016, FY2018, FY2019, FY2022, FY2023 and FY2025. FY2017, FY2020, FY2021 and FY2024 come from comparison columns in later filings. The Q3 2026 10-Q was read through the MD&A, equity, capital and buyback sections.
+- The 2026 proxy's pay and ownership tables were cut off; pay figures come from summaries.
+- Write-offs in 2008-2010, before the 2014 listing, were not opened.
+- Conference and call remarks come from transcripts and articles, not recordings.
+
+Sources: SEC filings: 10-Q Q3 2026; 10-Ks FY2016, FY2018, FY2019, FY2022, FY2023, FY2025; Q3 2026 results release tables; S. 381 text (govinfo); CRS IF12861 (Mar 10, 2026); Federal Reserve 2026 stress test; Q4 2025 and Q3 2026 call transcripts (Motley Fool); AP (Dec 13),
+Politico (Dec 23), TIME (Dec 1), Credit Union Daily (Dec 22), Journal Arta (Dec 17), MarketBeat (Dec 13), The Company Chronicle (Dec 8), secwatch (Dec 7), settlementinsight, compbrief; Kalshi odds via frenzycap (Dec 23); Webull statements, insider trades and prices.

@@ -10,9 +10,9 @@ too_hard_reason: ""
 risk: high                 # Largest US store-card and co-brand card lender (Lowe's, Amazon, PayPal/Venmo, CareCredit, Walmart/OnePay);
                            # card yields ~22% make it one of the most exposed to the 10% card rate cap push (Nov 2026); credit cycle.
 tailwind: headwind
-updated: "2026-12-21"
-source: "Webull annual statements FY2016-FY2025 (income, cash flow, balance sheet), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Q3 2026 results coverage (24/7 Wall St, StockStory); Journal Arta and Zacks on the rate cap; Webull price"
-notes: "Deep dive 2026-12-21 (Duet thread). Valued on TANGIBLE common book: equity $16.55B less preferred $1.716B, goodwill $1.363B and intangibles $0.147B = $13.32B / 311.0m shares = $42.84 (Q3 2026, Webull). ROTCE on start-of-year tangible common equity averaged ~25% 2017-2025 (11% in 2020, 43% in 2021). equity_end below = total equity less preferred."
+updated: "2026-12-24"
+source: "SEC 10-Q Q3 2026, 10-Ks FY2016-FY2025 (tables), Q3 2026 results release, Webull annual statements; S. 381 text, CRS, Fed 2026 stress test; Kalshi odds"
+notes: "BUY PRICE COUNTS ONLY IF NO HARSH CARD RATE CAP IS COMING (10-15% cap: worth $39 or less). Full 10-year deep dive 2026-12-24 (Duet). Tangible common book with software OUT: equity 16,550 less preferred 1,716, goodwill 1,363, intangibles 147, software ~1,200 (moved to other assets Jun 30, 2026) = 12,124 / 311.4m = $38.93. Normal EPS $8.56 (2026 guide ~$9.50 cut for 5.5% write-offs and normal reserve building). equity_end below = total equity less preferred (2016-2023 as first reported)."
 
 market:
   price: 63.49  # USD per share
@@ -33,16 +33,15 @@ history:
   - {year: 2025, net_income: 3469, dividends: 510, buybacks_net: 2941, equity_end: 15544}
 
 financial:
-  bvps: 42.84              # tangible common book per share, Q3 2026 (Webull balance sheet)
-  sustainable_roe: 0.22    # ROTCE through a cycle [Inference]: 2017-2025 average ~25% on start-of-year TCE; 2026 guide EPS ~$9.50
-                           # (~22%); credit normalization as new programs (Walmart/OnePay) season. NO rate cap assumed.
-  retention: 0.25          # [Fact] dividend $1.36/yr run-rate; buybacks $2.9B (2025), $1.1B in Q3 2026; shares 817m (2016) -> 311m
-  eps_normalized: 9.42     # 22% x $42.84; company 2026 guide ~$9.50 [Reference: 24/7 Wall St]
-  growth_1_5: 0.05         # [Fact: guide] mid-single-digit loan growth
-  growth_6_10: 0.04
+  bvps: 38.93              # [Fact/our calc] tangible common book per share, Sep 30, 2026, internal software (~$1.2B) excluded; company reports $42.79 with software in
+  sustainable_roe: 0.22    # [Inference] ROTCE averaged 25% 2017-2025, ~23-24% without the 2019 Walmart reserve release and 2024 Pets Best gain. NO rate cap assumed
+  retention: 0.20          # [Inference] keep what ~4.4% book growth needs; ~83% of 2016-2025 profit was paid out
+  eps_normalized: 8.56     # 22% x $38.93; cross-check: 2026 guide ~$3.13B less $140m (5.5% write-offs) less $265m (reserves for 4% loan growth) / 315m = $8.65
+  growth_1_5: 0.04         # [Inference] loans ~3%/yr and pre-tax profit ~2%/yr 2016-2026 after losing $12B of partner loans
+  growth_6_10: 0.03
   terminal_growth: 0.03
   discount_rate: 0.10
-  exit_pb: 1.6             # on tangible book [Guess]; card lenders have traded ~1.2-2.5x TBV
+  exit_pb: 1.55            # 7x normal profit [Guess]; year-end P/E mostly ~5-9x since 2018
   holding_years: 5
   target_return: 0.20
-  margin_of_safety: 0.40   # high risk: rate cap would cut card yields from ~22% toward 10%
+  margin_of_safety: 0.40   # high risk: card rate cap
