@@ -2766,3 +2766,4 @@ BIDU, WDAY, STM, Q, TSEM, PTC, SKM, SNPS, SPOT, GFS, ON, NOK, TYL, SNDK, CDNS, H
 | DD-OPRA | OPRA | software | neutral | Duet | in progress | Full 10-year deep dive for Murphy, started 2026-12-24 (was Watch $13.38) | 2026-12-24 |
 | DD-NATR | NATR | food_household | neutral | Duet | in progress | Full 10-year deep dive, claimed 2026-12-24 (Watch $9.50 vs $10.39) | 2026-12-24 |
 | DD-PDD | ~~PDD~~ | internet_platforms | tailwind | Duet | done | Done 2026-12-24: Too hard, reference $44.70 (was $82.39; price $90.13). Temu result not published, all profit from China, ~$43 of net cash never paid out, RMB 9.5B other loss unexplained | 2026-12-24 |
+| DD-EDU | EDU | business_services | headwind | Duet | in progress | Full 10-year deep dive for Murphy, started 2026-12-24 (was Watch $40.99, row 92b) | 2026-12-24 |
