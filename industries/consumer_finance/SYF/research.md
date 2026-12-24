@@ -52,9 +52,9 @@ Per $100 of average loans, first nine months of 2026, annualised [Inference, fro
 ### Store partners
 - Top five in 2025: **Amazon, Lowe's, PayPal, Sam's Club, TJX: 54% of interest and fees, 52% of loans.** Lowe's, PayPal and Sam's Club are each above 10%. All five contracts end **between 2030 and 2035**.
   22 of the 25 largest end in 2028 or later [Fact: 10-K FY2025]. The filing gives no date for each partner.
-- **Lost:** Walmart ($8.2B of loans sold, Oct 2019); Gap and BP ($3.8B sold, Q2 2022) [Fact: 10-Ks FY2019, FY2022]. In 2016 the top five were Gap, JCPenney, Lowe's, Sam's Club and Walmart: only two of
+- **Lost:** Walmart (non-renewal announced Jul 2018; above 10% of interest and fees; $8.2B of loans sold, Oct 2019); Gap and BP ($3.8B sold, Q2 2022) [Fact: 10-Ks FY2019, FY2022]. In 2016 the top five were Gap, JCPenney, Lowe's, Sam's Club and Walmart: only two of
   those five are still in the top five.
-- **Won:** Walmart again through OnePay (Sep 2025, its fastest-growing new program [Reference: calls]); Lowe's business card ($0.7B, Apr 2026) [Fact]; Wayfair ($0.5B, second half of 2027, ~$70m reserve in Q4 2026) [Reference: coverage of Dec 8, 2026 8-K].
+- **Won:** PayPal Credit ($7.6B, Jul 2018, exclusive for ten years when signed [Fact: 10-Ks FY2017, FY2018]); Ally Lending ($2.2B of loans, Mar 2024) [Fact]; Walmart again through OnePay (Sep 2025, its fastest-growing new program [Reference: calls]); Lowe's business card ($0.7B, Apr 2026) [Fact]; Wayfair ($0.5B, second half of 2027, ~$70m reserve in Q4 2026) [Reference: coverage of Dec 8, 2026 8-K].
 - [Inference] The moat is real but shared: partners stay for decades, yet a big one can leave at renewal and the largest ones keep a good part of the profit.
 
 ## 2. Ten years of numbers
@@ -86,6 +86,7 @@ What the ten years show [Inference]:
 
 ## 3. Credit, funding and capital
 
+- **2009:** write-offs reached **11.3%** and 8.2% of loans were 30+ days late, yet the business (then part of GE) "was profitable throughout" the crisis [Fact: 2014 share-sale prospectus, S-1].
 - **2020:** still earned $1.4B after adding $4.2B for bad loans. Stimulus money kept write-offs at 4.58%, so 2020 was not a full test [Inference].
 - **Latest month:** November 2026 write-offs 5.7% (5.5% adjusted; 5.6% a year earlier), 30+ days late 4.5%, the same as a year ago [Reference: coverage of the Dec 7 8-K].
 - **Fed stress test, June 2026:** card losses of 20.5% over nine quarters, and Synchrony still makes $8.8B before tax; core capital never falls below 12.5% from a 12.6% start. Capital One loses $13.9B in the same test
@@ -189,7 +190,7 @@ Take off ~$265m after tax for the reserves that 4% loan growth needs. That leave
 
 1. A 10-15% cap that lasts.
 2. A "one-year" cap that keeps being extended.
-3. A recession with no stimulus: write-offs near 10%, plus building reserves, would erase a year's profit.
+3. A deep recession: write-offs hit 11.3% in 2009. It stayed profitable then, but today's rules make it book lifetime losses up front, so a year's profit could disappear.
 4. Losing one of the top five partners (none due before 2030).
 5. Buybacks at high prices just before bad news, as in Q3 2026.
 
@@ -204,10 +205,10 @@ If a cap of 15% or lower reaches the floor of either chamber, move it to Too har
 
 ## Not opened or checked
 
-- Each 10-K was read in part, not cover to cover: the statistical tables and selected sections of FY2016, FY2018, FY2019, FY2022, FY2023 and FY2025. FY2017, FY2020, FY2021 and FY2024 come from comparison columns in later filings. The Q3 2026 10-Q was read through the MD&A, equity, capital and buyback sections.
+- All ten 10-Ks (FY2016-FY2025) and the 2014 S-1 were opened, but **none was read cover to cover**: only the business, partner, results and credit sections or parts of them, some through page extracts that cut off long filings. The Q3 2026 10-Q was read through the MD&A, equity, capital and buyback sections.
 - The 2026 proxy's pay and ownership tables were cut off; pay figures come from summaries.
-- Write-offs in 2008-2010, before the 2014 listing, were not opened.
+- Write-offs for 2008 and 2010 were not in the pages we opened (2009 was).
 - Conference and call remarks come from transcripts and articles, not recordings.
 
-Sources: SEC filings: 10-Q Q3 2026; 10-Ks FY2016, FY2018, FY2019, FY2022, FY2023, FY2025; Q3 2026 results release tables; S. 381 text (govinfo); CRS IF12861 (Mar 10, 2026); Federal Reserve 2026 stress test; Q4 2025 and Q3 2026 call transcripts (Motley Fool); AP (Dec 13),
+Sources: SEC filings: 10-Q Q3 2026; 10-Ks FY2016 to FY2025; S-1 (2014); Q3 2026 results release tables; S. 381 text (govinfo); CRS IF12861 (Mar 10, 2026); Federal Reserve 2026 stress test; Q4 2025 and Q3 2026 call transcripts (Motley Fool); AP (Dec 13),
 Politico (Dec 23), TIME (Dec 1), Credit Union Daily (Dec 22), Journal Arta (Dec 17), MarketBeat (Dec 13), The Company Chronicle (Dec 8), secwatch (Dec 7), settlementinsight, compbrief; Kalshi odds via frenzycap (Dec 23); Webull statements, insider trades and prices.
