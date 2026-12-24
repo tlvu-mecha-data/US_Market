@@ -14,8 +14,8 @@ source: SEC EDGAR companyfacts 10-K FY2026; Webull balance sheet 2026-09-30 and 
 notes: Lean deep dive 2026-12-21. Third of three majors (UMG, Sony). Streaming price rises; AI music licensing deals (Suno/Udio 2025). Access Industries (Blavatnik) controls ~98% of votes; catalogue JV
   with Bain.
 market:
-  price: 33.93  # USD per share
-  price_date: "2026-12-23"
+  price: 34.46  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 526
 balance_sheet:

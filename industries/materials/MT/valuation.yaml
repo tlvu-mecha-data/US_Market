@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet; ArcelorMi
 notes: "Q3 2026 EBITDA $2.02B ($155/t), adjusted net income $868M ($1.15/share), reported net loss $391M (Ukraine impairment); 9M adjusted EPS $2.80, FCF -$1.94B (working capital build), net debt $10.3B. Capex 2026 $4.5-5.0B incl. $1.7-1.9B strategic (Liberia mining, India, renewables); growth projects to add ~$1.8B EBITDA at 2015-20 average spreads. EU tariff rate quota and CBAM cutting imports. Diluted share count down ~39% since Sept 2020."
 
 market:
-  price: 61.24  # USD per share
-  price_date: "2026-12-23"
+  price: 61.62  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 761
 

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 statements; Q3 2026 
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue 16,583 (flat; +7% ex Comirnaty/Paxlovid; launched and acquired products +32%), adjusted EPS $0.87 (flat), reported $0.56. 9M 2026: revenue 46.1B (+2%), adjusted EPS $2.39 (-7%). 2026 guide raised: revenue $62.0-64.0B, adjusted EPS $2.95-3.05 (incl. ~$0.10 Innovent IPR&D), ~$1.1B revenue lost to generics in 2026. Dividends 9M $7.3B ($1.72/yr per share, ~6.6% yield); no buybacks in 2026, $3.3B authorization left. 27 Sep 2026: cash and short-term investments 14,272, debt 62,671, goodwill 71,464, intangibles 45,956. TTM GAAP net income ~4.0B after big write-downs (Q4 2025 and Q2 2026)."
 
 market:
-  price: 26.45  # USD per share
-  price_date: "2026-12-23"
+  price: 26.71  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 5751    # Q3 2026 diluted average; 5,700m outstanding
 

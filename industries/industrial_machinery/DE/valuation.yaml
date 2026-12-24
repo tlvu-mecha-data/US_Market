@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: 'SEC EDGAR companyfacts; Deere Q4 FY2026 release (8-K 2026-11-25, ex. 99.1: FY2026 NI $4,860m, FY2027 NI outlook $4.50-5.25B, equipment operations debt $475m + $8,840m, cash $5,180m); Webull price'
 notes: Lean deep dive 2026-12-18. Fiscal year ends ~1 Nov. Valued on through-the-cycle profit.
 market:
-  price: 638.08  # USD per share
-  price_date: "2026-12-23"
+  price: 641.24  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 271
 balance_sheet:

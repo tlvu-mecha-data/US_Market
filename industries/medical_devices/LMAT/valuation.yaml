@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-18 (Duet thread). FY2026 guide: sales $274.8-276.8m (+11%, +11% organic), op income $74.6-76.1m, EPS $2.77-2.82. B. Braun vascular assets bought Oct 2026 for $19.2m ($9.4m 2025 sales). $172.5m 2.50% convertible notes due Feb 2030, conversion ~$119.18."
 
 market:
-  price: 75.81  # USD per share
-  price_date: "2026-12-23"
+  price: 76.41  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 23.07  # Q3 2026 diluted weighted average (10-Q); 22.88m outstanding 2026-11-02. Convertible (1.45m shares at $119.18) out of the money, counted as debt
 

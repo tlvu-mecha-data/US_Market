@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (years end Oct 31) and FY2026 ye
 notes: "Deep dive 2026-12-22 (Duet). FY2026: revenue $4.25B (+4%, organic +3%): CooperVision $2.84B (+2% organic), CooperSurgical $1.41B (+4%); non-GAAP EPS $4.54 (+10%); GAAP $3.08; free cash flow $710M after $266M of litigation payments [Reference]. Target: ~$2.5B of free cash flow over FY2027-29 [Reference]. Bought back $611M of stock in FY2026 (avg $66.76); $1.4B left [Reference]. Board's top priority is hiring a new CEO; strategic review costs $12.9M [Reference]. Debt $2.76B. FY2021 net income ($2.9B) is a one-time tax benefit. Contact lens growth slowed from high single digits to ~2%."
 
 market:
-  price: 59.14  # USD per share
-  price_date: "2026-12-23"
+  price: 59.07  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 190
 

@@ -13,8 +13,8 @@ source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Net income -$212M (2020), $7M, $218M, $195M, $91M, $32M (2021-25); TTM slightly negative. Almost no debt ($32M) and $177M cash (Sep 2026); bought Pintail Completions in 2025 (~$125M other investing). Class of shares: Rollins family controls ~70% [Reference]. Shares ~212-222M."
 
 market:
-  price: 5.40  # USD per share
-  price_date: "2026-12-23"
+  price: 5.52  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 221.6
 

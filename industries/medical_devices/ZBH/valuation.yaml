@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Zimmer Bi
 notes: "Deep dive 2026-12-22 (Duet). Revenue $8.0B (2019) -> $8.2B (2025): flat for six years (spun off dental/spine as ZimVie in 2022). Q3 2026: sales +3.1% (cc +3.7%), knees -2.6% cc, hips +7.0% cc; adjusted EPS $1.90 flat; GAAP $1.00 [Reference]. 2026 guide: organic +3.0-3.5%, adjusted EPS $8.50-8.60 [Reference]. New global restructuring program started Sep 2026 [Reference]. Bought Paragon 28 (Apr 2025, ~$1.1B) [Inference]. Debt $7.5B, cash $0.4B. Adjusted EPS leaves out ~$0.6B of amortization and restructuring that recurs; owner earnings sit below it."
 
 market:
-  price: 106.03  # USD per share
-  price_date: "2026-12-23"
+  price: 106.63  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 190
 

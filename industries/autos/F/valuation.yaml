@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 and quarterly Q4 2025-Q3 2026; Q
 notes: "Deep dive 2026-12-22 (Duet). TTM to Q3 2026: revenue $187.0B, GAAP net income -$7.8B (Q4 2025 -$11.1B incl. ~$9.2B special charges, mostly EV-related [Reference]); 9M 2026 net income $3.27B. Q3 2026: revenue $49.5B (-2%), adj. EBIT $2.7B, adj. FCF $4.7B, liquidity >$46B. FY2026 adj. EBIT guide $10.5-11.0B (raised three times). Dividend $0.15 a quarter. 4.0B diluted shares."
 
 market:
-  price: 12.59  # USD per share
-  price_date: "2026-12-23"
+  price: 12.75  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 4000
 

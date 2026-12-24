@@ -16,8 +16,8 @@ notes: 'TTM EPS $4.85 (10.8x), book $48.68/share (1.07x; no preferred stock, no 
   a 52-week high of $65.09. Risk screen: Webull stock news was empty; news search showed the April 2026 underwritten common stock offering and a $125m mixed shelf filed in Feb 2026, and quarterly results
   beats and misses; no going-concern, delisting, reverse split, auditor change or regulator action seen; related-party deals and lawsuits in the 10-K were not checked.'
 market:
-  price: 52.26  # USD per share
-  price_date: "2026-12-23"
+  price: 52.72  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 9.49
 history:

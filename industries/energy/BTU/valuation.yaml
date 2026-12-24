@@ -13,8 +13,8 @@ source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). US thermal coal (Powder River Basin, Illinois Basin), Australian thermal and met coal, Centurion met mine (Queensland) ramping up. 2020 loss -$1.87B (write-downs); profit 2021-24; 2025 loss -$53M. Debt only $297M vs cash $434M (Sep 2026), but other long-term liabilities ~$0.99B (mine closing, retiree costs) not counted as debt here: TODO. Shares 98M (2020) -> 157M (2022, debt swaps) -> 122M after buybacks."
 
 market:
-  price: 16.88  # USD per share
-  price_date: "2026-12-23"
+  price: 16.94  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 122
 

@@ -12,9 +12,9 @@ source: 'SEC EDGAR: latest annual report, latest quarterly report or results rel
 notes: 'Owner earnings: Nine-month operating income 128.9 is ~160 a year, cut to 130 for a normal fuel margin (46 cents a gallon now is high)
   and taxed at 25%. All 63.2M shares counted, including those of the pre-IPO owners.'
 market:
-  price: 22.67
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 22.43  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 63.2
 balance_sheet:
   period: Q3 2026

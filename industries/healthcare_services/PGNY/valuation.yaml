@@ -15,8 +15,8 @@ source: "Webull annual statements 2020-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Stock pay is large (~$140m a year of non-cash charges); treated as a real cost (already inside operating income). Buybacks ~$380m 2024-2025 cut shares from ~100m to ~75m. No debt."
 
 market:
-  price: 37.85  # USD per share
-  price_date: "2026-12-23"
+  price: 38.34  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 81.2   # Q3 2026 diluted average
 

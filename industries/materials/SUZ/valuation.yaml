@@ -13,8 +13,8 @@ source: "Webull annual statements FY2019-FY2025 (BRL) and Q3 2026 balance sheet.
 notes: "Lean deep dive 2026-12-22 (Duet large lane, foreign $8-15B list). Sep 2026: debt BRL 93.2B long + 5.6B current + leases 6.2B; cash and investments 21.2B; minority interest jumped from BRL 0.14B (Dec 2025) to 5.8B, likely partners in the tissue business bought from Kimberly-Clark in 2026 [Inference; TODO check 6-K]. Net income swings with BRL/USD on ~US$15B of dollar debt: 2020 -BRL 10.7B, 2024 -7.1B, 2025 +13.4B. Cerrado mill (2.55Mt) started 2024, so capex is falling."
 
 market:
-  price: 8.51  # USD per share
-  price_date: "2026-12-23"
+  price: 8.55  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1231.6
 

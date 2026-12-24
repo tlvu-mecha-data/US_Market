@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0892). Owns water and wastewater rights and utility systems east of Denver and develops the Sky Ranch master-planned community, selling lots and collecting tap fees from homebuilders [Reference]. Caution checks: activist Maran Capital (14.7%, with a partner 10.8%) has nominated 5 of 8 board seats for the 2027 meeting, a contested proxy; FY2027 guidance is EPS $0.17-0.25 after a record FY2026; no debt problems (debt $18M, cash $15M plus $63M of notes from land sales); no going-concern, delisting or reverse-split items found; auditor not checked [Reference: stocktitan, 247wallst]. Average trading ~$1.2M a day."
 market:
-  price: 8.86  # USD per share
-  price_date: "2026-12-23"
+  price: 9.05  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 24.14
 balance_sheet:

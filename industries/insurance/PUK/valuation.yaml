@@ -13,8 +13,8 @@ source: Webull annual financial indicators FY2020-25 (USD), Dec 22 snapshot
 notes: Lean deep dive 2026-12-22 (Duet third group). USD reporter, per ADR (1 ADR = 2 shares). 2021-22 losses tied to the demerger of US unit Jackson (2021) and market moves [Reference]; only 2023-25 used.
   ROE 9.8% (2023), 12.5% (2024), 19.9% (2025; likely includes investment gains [Inference]). Sustainable ROE 13%, growth 7% (Asian life insurance) [Inference].
 market:
-  price: 24.54  # USD per share
-  price_date: "2026-12-23"
+  price: 24.61  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1224.0
 history:

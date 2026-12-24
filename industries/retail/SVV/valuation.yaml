@@ -11,9 +11,9 @@ type: operating
 source: 'SEC EDGAR: latest annual report, latest quarterly report or results release, XBRL data'
 notes: 'Owner earnings: Operating income 124 (2025), ~145 at the 2026 pace, taxed at 27%; new-store spending above depreciation counted as growth.'
 market:
-  price: 10.2
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 10.21  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 157
 balance_sheet:
   period: Q3 2026

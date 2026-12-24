@@ -13,8 +13,8 @@ notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the m
   -5.8% (2024, after selling low-yield securities at a loss and raising capital [Inference]), 10.0% (2025); TTM EPS $3.33. Book per share $32.59 (2021) to $28.56 (2025), $27.82 now. Price $32.29 = 1.16x
   book; dividend yield ~6.9%.
 market:
-  price: 32.44  # USD per share
-  price_date: "2026-12-23"
+  price: 32.67  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 19.1
 history:

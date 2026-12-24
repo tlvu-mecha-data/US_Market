@@ -13,8 +13,8 @@ source: Webull annual indicators FY2020-25 (EUR), Dec 22 snapshot (USD)
 notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History per share in EUR; valuation in USD per ADR (Webull snapshot book $11.86, TTM EPS $2.24). Spain, Mexico (BBVA Mexico ~half of profit),
   Turkey (Garanti), South America. ROE 2.5% (2020) -> 17.3% (2025). Normal ROE 14% [Inference]. 2019 book set equal to 2020 (no data).
 market:
-  price: 23.17  # USD per share
-  price_date: "2026-12-23"
+  price: 23.35  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 5502.0
 history:

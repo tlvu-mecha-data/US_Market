@@ -14,8 +14,8 @@ source: "Webull annual statements FY2022-FY2025 (combined company) less Webull's
 notes: "Deep dive 2026-12-21 (Duet thread). History rows are crop protection proxies (combined Corteva minus the Vylor carve-out); dividends and buybacks are the combined company's, and equity_end is combined equity less ~$14.7B for Vylor [Guess], so ROE and the 20c test are rough. Post-spin debt and cash are split by the same subtraction [Inference]: debt $7.45B - $4.23B = ~$3.2B, cash $3.93B - $2.21B = ~$1.7B. Legacy EIDP/PFAS liabilities added as debt-like [Guess ~$1.0B]."
 
 market:
-  price: 7.67  # USD per share
-  price_date: "2026-12-23"
+  price: 7.73  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 668    # 667.3M Nov 5 2026
 

@@ -14,8 +14,8 @@ source: Webull Q3 2026 income and balance sheet; Webull price (no SEC cache for 
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). ~60,000 apartments split between coastal markets and the Sun Belt. Q3 2026 net income includes a ~$190M property-sale gain. Minority interest $0.80B
   (OP units).
 market:
-  price: 37.97  # USD per share
-  price_date: "2026-12-23"
+  price: 38.71  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 324
 balance_sheet:

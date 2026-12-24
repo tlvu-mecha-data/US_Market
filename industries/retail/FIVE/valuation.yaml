@@ -16,8 +16,8 @@ source: "Webull annual statements FY2018-FY2025 (FY2025 = year to 31 Jan 2026) a
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. TTM net income $667M includes an unusual Q2 FY2026 (gross margin 48.5%, net income $221M on $1.26B sales), most likely tariff refunds or a one-off [Inference: TODO Q2 release]; normal earnings taken near FY2025's $359M grown ~15%. No debt; cash and investments $699M at 31 Oct 2026; first sizeable buyback in Q3 FY2026 (shares 55.2M -> 53.4M)."
 
 market:
-  price: 176.16  # USD per share
-  price_date: "2026-12-23"
+  price: 171.35  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 54.0   # 53.4M outstanding 31 Oct 2026 + small dilution
 

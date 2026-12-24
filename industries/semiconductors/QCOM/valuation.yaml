@@ -16,8 +16,8 @@ source: "Webull annual statements FY2017-FY2026; FY2026 tax items, segments and 
 notes: "Deep dive 2026-12-18 (Duet thread). FY2026 reported net income $13,628M includes a $5.7B tax benefit (valuation allowance release on federal deferred tax assets after new corporate minimum tax guidance); FY2025 reported $5,541M was cut by a similar one-off tax charge (Q4 FY2025 tax expense $6.09B). Without both, FY2025 ~ $11.2B and FY2026 ~ $7.9B. Q1 FY2027 guide: revenue $10.4-11.2B, GAAP EPS $1.03-1.23 (stock pay ~$0.99/share a quarter)."
 
 market:
-  price: 164.19  # USD per share
-  price_date: "2026-12-23"
+  price: 164.86  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1073   # FY2026 diluted average; 1,068M outstanding now; Amazon warrant up to 25M more at $161.26
 

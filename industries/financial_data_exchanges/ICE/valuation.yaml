@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts + ICE 10-K FY2025 (filed 2026-02-05), 10-Q Q3 20
 notes: "Deep dive 2026-12-18. Great exchange core (Brent, TTF gas, NYSE, bond data and indices) inside a company that keeps buying growth with debt. Pro forma for MarketAxess ($5.7B EV, cash, closing Q1 2027). Price far above our buy price."
 
 market:
-  price: 180.26  # USD per share
-  price_date: "2026-12-23"
+  price: 181.88  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 556.0  # 554.0m outstanding (Webull) + ~2m awards (10-Q Q3 2026 diluted 563 − basic 561) [Inference]
 

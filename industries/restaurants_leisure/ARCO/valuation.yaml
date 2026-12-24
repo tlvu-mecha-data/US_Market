@@ -16,8 +16,8 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-18 (Duet thread). Reports in US dollars under IFRS; IFRS 16 leases are kept as a cost here (lease interest and right-of-use depreciation stay inside net income), so only financial debt is subtracted. 2025 net income ($212m) includes an $85.6m net Brazil federal tax credit booked in Q3 2025; underlying ~$126m. TTM to Q3 2026 net income $137.5m ($0.65/share)."
 
 market:
-  price: 6.60  # USD per share
-  price_date: "2026-12-23"
+  price: 6.59  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 210.66 # Q3 2026 diluted (Webull / 6-K Q3 2026)
 

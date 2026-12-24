@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: 'SEC EDGAR companyfacts incl. 10-Q Q3 2026: op. income TTM $90.6B, D&A $79.4B, cash $55.8B + marketable securities $58.4B, debt $180.3B; Webull price'
 notes: Lean deep dive 2026-12-18. AWS (most of profit), retail, ads (~$60B+). Capex now ~3x D&A.
 market:
-  price: 273.24  # USD per share
-  price_date: "2026-12-23"
+  price: 274.21  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 10929
 balance_sheet:

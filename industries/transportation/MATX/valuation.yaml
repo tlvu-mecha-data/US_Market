@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026; Q3 2026
 notes: "Deep dive 2026-12-18 (Duet). 2017 NI excludes the $155m tax-reform gain (Webull extra item). Webull reports SBC inside NI. Capital Construction Fund (tax-deferred cash for new ships, $298.6m at Q3 2026) left out of net cash because it is earmarked for vessels."
 
 market:
-  price: 197.82  # USD per share
-  price_date: "2026-12-23"
+  price: 197.43  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 30.1   # Q3 2026 diluted weighted average (Webull); 29.6m outstanding
 

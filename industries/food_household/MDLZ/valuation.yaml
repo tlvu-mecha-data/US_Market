@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q2 20
 notes: "Deep dive 2026-12-22 (Duet). 2025: revenue 38,537 (+5.8%), gross margin 28.4% (39.1% in 2024) as cocoa costs spiked; net income 2,451, EPS $1.89. Q2 2026: revenue 9,355 (+4.1%), organic +2.2% (volume/mix +0.7 pt), adjusted EPS $0.73 (-2.7% cc), adjusted gross margin 34.0%. 2026 outlook (held in Q3 [Reference]): organic revenue at least +2%, adjusted EPS flat to +5% cc, free cash flow ~$3B. H1 2026 buybacks only $212M, dividends $1,287M. 30 Sep 2026: debt 21,743, cash 1,628, goodwill 24,025, intangibles 19,346. Q3 2026 beat on cocoa-driven margin recovery [Reference: Finviz/Zacks headlines]."
 
 market:
-  price: 63.27  # USD per share
-  price_date: "2026-12-23"
+  price: 63.89  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1275    # 1,270m outstanding 30 Sep 2026
 

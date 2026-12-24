@@ -14,8 +14,8 @@ notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in INR p
   in FY2024 when HDFC Ltd merged in (Jul 2023) and US GAAP purchase accounting added goodwill, so US GAAP ROE (~9%) is well below the ~14% the bank reports under Indian rules [Inference]. Sustainable ROE
   10% on US GAAP book; growth 9% in USD (India loan growth ~12-15% less rupee weakness) [Inference]. 2020 book set equal to 2021 (no data).
 market:
-  price: 28.23  # USD per share
-  price_date: "2026-12-23"
+  price: 28.16  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 5131.0
 history:

@@ -14,8 +14,8 @@ source: "Webull annual 2020-2025 (GBP) income, FY2025 balance sheet, cash flow 2
 notes: "Deep dive 2026-12-22 (Duet foreign lane). 2023 loss from a GBP 27.6bn write-down of US cigarette brands; 2024 included ~GBP 6.9bn of one-offs (Canada settlement charge). Owner earnings ~GBP 8.3bn (~$11.2bn) = operating profit ~GBP 10bn after 23% tax plus non-cash brand amortisation above capex [Inference]. The ITC stake is held at book value only."
 
 market:
-  price: 58.22  # USD per share
-  price_date: "2026-12-23"
+  price: 59.01  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2179
 

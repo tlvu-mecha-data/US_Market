@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $4.84B (+4.4%, +5.2% constant currency), gross margin ~15.9% (vs ~16.6%), operating profit $82.3M, net earnings $34.1M, EPS $0.71 (adj. $1.01). 9M 2026: revenue $14.21B, net earnings $90.1M, EPS $1.89 (adj. $2.51); operating cash flow -$137.0M; dividends $33.5M. Q4 guide EPS $1.03-1.13 (tax rate 44%); shares fell ~17% on results. Dividend now $0.72 semiannual ($1.44/yr; was $3.08 in 2024). New CEO Becky Frankiewicz from Jan 1, 2027. Cash $233.1M, debt $1,103M (30 Sep 2026)."
 
 market:
-  price: 43.86  # USD per share
-  price_date: "2026-12-23"
+  price: 44.18  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 46.8   # 46.5M shares listed (Webull); ~0.3M dilution
 

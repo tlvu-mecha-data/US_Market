@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; North
 notes: "Q3 2026: sales $11.12B (+7%), EPS $7.89 (+3%), operating margin 11.4%, adjusted FCF $1.81B (+44%, incl. $371M equipment sale), net awards $16.4B (book-to-bill 1.5x). Backlog $109.6B (+20% YoY). 9M EPS $21.72 (+14%). FY2026 guide: sales $43.75-44.25B, MTM-adjusted EPS $29.35-29.75, adjusted FCF $3.1-3.5B. FY2027: sales +5-7%, adjusted FCF $3.3-3.7B, capex ~4.5% of sales (~$2.1B). Cash $3.7B, debt $15.2B (30 Sep 2026)."
 
 market:
-  price: 578.61  # USD per share
-  price_date: "2026-12-23"
+  price: 582.24  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 143
 

@@ -14,8 +14,8 @@ notes: TTM EPS $4.38 (11.6x). GAAP book $25.34/share (2.0x) is pushed down by un
   value per diluted share excluding AOCI', not checked in this pass] is ~$37 (1.4x), used here. ROE on GAAP start-of-year book -8% to 18% 2016-25; on ex-AOCI book roughly 9-12%. Diluted shares cut from
   ~178m (2016) to ~91m (2026) by buybacks. Normal ROE 11.5% on ex-AOCI book.
 market:
-  price: 51.58  # USD per share
-  price_date: "2026-12-23"
+  price: 52.01  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 91
 history:

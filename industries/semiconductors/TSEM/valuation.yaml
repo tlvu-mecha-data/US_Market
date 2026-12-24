@@ -12,8 +12,8 @@ source: "Webull annual statements 2021-2025, 2026 quarters and Q3 2026 balance s
 notes: "Revenue ($m) 2021-25: 1,508, 1,678, 1,423, 1,436, 1,566; 2026 quarters 414, 460, 526. Net income 150, 265, 518 (incl. ~$353m Intel merger termination fee), 208, 220; 2026 quarters 65, 91, 120. Capex 314-445 a year vs D&A 258-303. Sep 2026: cash and short deposits 1,473, debt 154, equity 3,208; ~114.5m diluted shares. 52-week range $108.43-319.94."
 
 market:
-  price: 138.20  # USD per share
-  price_date: "2026-12-23"
+  price: 133.07  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 114.5
 

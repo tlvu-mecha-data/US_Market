@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025, quarters to Q3 2026, balance sheets
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 5). Men's dress and casual shoes: Florsheim, Nunn Bush, Stacy Adams, BOGS and BOGS/Forsake outdoor; Florsheim Australia retail [Reference]. Florsheim family (Thomas Florsheim Jr.) runs it [Reference]. Q2 2026 shows cost of goods of only $3.1M on $62.2M sales plus a $15.3M one-off expense (Webull) - likely a large tariff refund booked in cost of goods [Inference]; TODO: need the 10-Q. Q3 2026 operating margin 17.8% vs ~10-13% normally. 2024 cash flow shows ~$22M other financing outflow (possibly a special dividend [Inference])."
 
 market:
-  price: 42.12  # USD per share
-  price_date: "2026-12-23"
+  price: 41.93  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 9.65   # Q3 2026 diluted average
 

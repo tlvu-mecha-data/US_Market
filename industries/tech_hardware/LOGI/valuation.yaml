@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2026 (year to March 31), quarters Q3 
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Swiss company, US filer (10-K). Fiscal year ends March 31. Q2 FY2027 gross margin 41.1% vs 48.3% in Q1 FY2027 (TODO: tariffs or one-off); Q2 FY2027 operating profit includes a $45.7M gain line."
 
 market:
-  price: 98.61  # USD per share
-  price_date: "2026-12-23"
+  price: 99.20  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 143.8  # Q2 FY2027 diluted average (Webull)
 

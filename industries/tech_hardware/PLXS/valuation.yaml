@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2026 (Sep/Oct year-end) (data.sec.gov
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2026 revenue +23%, but cash from operations only $62M (inventory and receivables up ~$770M). Owner earnings set near the 5-year average margin, not the FY2026 high."
 
 market:
-  price: 194.71  # USD per share
-  price_date: "2026-12-23"
+  price: 192.41  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 27.3   # diluted average FY2026
 

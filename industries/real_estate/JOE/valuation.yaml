@@ -14,8 +14,8 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: 'TTM EPS $2.12 (29x), book $13.52/share (4.6x; its land is carried at very old cost), dividend ~$0.72 (1.2%). Owner earnings ~$142m [Inference] = TTM net income ~$122m plus ~$20m after-tax interest.
   Sept 2026: debt $542m (mostly on income properties), cash $118m, 56.6m shares. EPS $0.21 (2016) to $1.99 (2025).'
 market:
-  price: 62.72  # USD per share
-  price_date: "2026-12-23"
+  price: 63.41  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 56.6
 history:

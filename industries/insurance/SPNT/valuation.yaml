@@ -17,8 +17,8 @@ notes: 'TTM EPS $3.98 (6.5x) includes a $222.4m one-off gain in Q4 2025; 2025 EP
   year to date, a loss portfolio transfer with RiverStone on old run-off reserves freeing over $200m, $300m returned in 2026 [Reference: Benzinga call summary]. Risk screen: Webull stock news empty; news
   search since Jan 2026 shows reorganization and the RiverStone deal, no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read the 10-Q.'
 market:
-  price: 25.83  # USD per share
-  price_date: "2026-12-23"
+  price: 26.41  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 115.03
 history:

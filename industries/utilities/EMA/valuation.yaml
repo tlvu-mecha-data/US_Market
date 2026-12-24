@@ -15,8 +15,8 @@ source: "Webull annual statements FY2019-FY2025 (CAD) and Q3 2026 balance sheet;
 notes: "Q3 2026 adjusted EPS C$0.85 (C$0.88 a year ago); YTD C$2.90 (C$2.94). EPS growth guide 5-7%/yr off 2024; rate base growth raised to 7.5-8.5%; capital plan C$21.5B 2027-31, ~82% Florida. Dividend raised ~1%. ~C$600M/yr new equity 2027-29. Merger: 0.755 Emera shares per CU Class A, 0.819 per Class B, 0.865 per ATCO share + New ATCO; Emera holders ~60% after; close Q3/Q4 2027. Common equity Q3 2026 C$12,939M (total 14,361 less C$1,422M preferred) / 308.24M shares."
 
 market:
-  price: 51.78  # USD per share
-  price_date: "2026-12-23"
+  price: 52.12  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 308
 

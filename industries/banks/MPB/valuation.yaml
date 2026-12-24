@@ -17,8 +17,8 @@ notes: 'TTM EPS $2.88 (10.1x), 2025 EPS $2.55; book $35.62/share (0.82x; equity 
   Webull stock news was empty; Benzinga via search shows the 1st Colonial cash-and-stock deal (~$101m) approved by regulators in Feb 2026 and a buyback reauthorized for up to $50m more in April 2026; filings
   list shows regular 10-K and 10-Qs; no going-concern, delisting, auditor change or regulator action found, but I did not read the filings.'
 market:
-  price: 29.26  # USD per share
-  price_date: "2026-12-23"
+  price: 29.60  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 25.34
 history:

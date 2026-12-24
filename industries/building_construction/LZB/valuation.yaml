@@ -15,8 +15,8 @@ source: "10-Ks FY2017-FY2026 (sec.gov), 10-Q Q2 FY2027 (24 Oct 2026), company re
 notes: "Full 10-year deep dive 2026-12-24: buy price cut from $21.40 to $18.22. Profit follows home sales (3.49M in Nov 2026, lowest since 2010). $375M of acquisitions and $160M of capex above depreciation in FY2017-26 added almost no profit. No bank debt; rent (operating leases, $539M) is already inside operating profit, so it is not added to EV."
 
 market:
-  price: 22.46  # USD per share
-  price_date: "2026-12-23"
+  price: 22.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 39.3   # 38.9M shares out (Webull, Dec 2026) + ~0.4M dilution; Q2 FY2027 diluted average 39.8M
 

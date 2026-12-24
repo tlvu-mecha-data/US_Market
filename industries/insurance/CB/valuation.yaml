@@ -11,8 +11,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts 10-K FY2015-FY2025; Webull close 2026-12-17 and book value per share (Q3 2026)
 notes: TTM EPS $28.57; 10-yr avg ROE 11.8% (worst 6.4%), 2023-25 16-18%. Normal 13.5% x BVPS ~ $25.8, trimmed to $25 for softening rates. Berkshire Hathaway owns ~8% [Reference].
 market:
-  price: 360.47  # USD per share
-  price_date: "2026-12-23"
+  price: 362.98  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 395
 type: financial

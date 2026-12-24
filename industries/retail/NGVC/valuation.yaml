@@ -13,8 +13,8 @@ source: "Webull annual FY2021-FY2026 (Sept year end) income, balance sheet, cash
 notes: "Deep dive 2026-12-22 (Duet small cap lane). Owner earnings ~$47m = FY2026 net income $47m + D&A $33m - maintenance capex ~ D&A $33m [Inference]. Store leases (~$240m operating lease liability) left out of debt; finance leases counted."
 
 market:
-  price: 28.21  # USD per share
-  price_date: "2026-12-23"
+  price: 28.65  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 23.25
 

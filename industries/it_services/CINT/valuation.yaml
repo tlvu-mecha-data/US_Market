@@ -15,8 +15,8 @@ source: "Webull annual statements FY2023-FY2025 (BRL then USD), quarters Q4 2025
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue BRL2.23B (2023), BRL2.37B / $439M (2024), $490M (2025), ~$560M TTM. GAAP operating profit $56M (2024), $66M (2025), ~$59M TTM (~11%). Debt $127M (mostly acquisition loans, $85M due within a year) vs $48M cash. Goodwill $285M from acquisitions."
 
 market:
-  price: 2.93  # USD per share
-  price_date: "2026-12-23"
+  price: 3.06  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 134.6
 

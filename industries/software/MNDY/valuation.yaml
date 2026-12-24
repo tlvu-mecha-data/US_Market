@@ -14,8 +14,8 @@ source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and FY2024-FY202
 notes: "Second look 2026-12-22 (Duet, mid/small tech lane; marked Too hard earlier as too expensive to value). Revenue ~$1.43B TTM (quarters $334M, $351M, $365M, $378M; ~+15-20% y/y). GAAP operating profit (stock pay kept as a cost) $2.4M, $19.8M, -$1.5M, $31.2M; ~$83M TTM before ~$31M of charges. Q4 2025 net income lifted by a $61M tax benefit. Cash from operations $311M (2024), $334M (2025), mostly stock pay added back and customers paying ahead. Cash and investments $1.10B, no debt. Diluted shares 52.8M (Q4 2025) -> 43.8M (Q3 2026) after a large buyback [Inference]. Stock down from a 52-week high of $151."
 
 market:
-  price: 66.31  # USD per share
-  price_date: "2026-12-23"
+  price: 67.58  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 43.75   # diluted average Q3 2026
 

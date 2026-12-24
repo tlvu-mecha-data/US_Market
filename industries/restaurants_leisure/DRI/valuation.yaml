@@ -16,8 +16,8 @@ source: "Webull annual statements FY2017-FY2026 and quarters to Q2 FY2027 (data.
 notes: "Deep dive 2026-12-21 (Duet thread). Fiscal year ends late May (FY2026 = year to 31 May 2026, 53 weeks). Operating leases treated as rent; finance leases counted as debt. FY2020 is the COVID year (net loss after impairments); the 20-cent test starts from FY2019. Ruth's Chris (~$715m, FY2024) and Chuy's (~$605m, FY2025) bought with debt."
 
 market:
-  price: 243.34  # USD per share
-  price_date: "2026-12-23"
+  price: 244.86  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 113.6  # Q2 FY2027 diluted average (Webull)
 

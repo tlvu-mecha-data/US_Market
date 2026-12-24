@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price
 notes: Lean deep dive 2026-12-21. Turnaround under CEO Hill (since Oct 2024); Q2 FY2027 revenue -11% to $11.0B, Greater China -29%, digital -14% [Reference, Dec 2026 news].
 market:
-  price: 33.01  # USD per share
-  price_date: "2026-12-23"
+  price: 33.29  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1484.2
 balance_sheet:

@@ -12,8 +12,8 @@ source: "Webull annual statements 2020-2025 and quarterly Q4 2025-Q3 2026; Webul
 notes: "TTM to Q3 2026: revenue 7,288, pre-tax income 3,739, net income 3,670 (tax ~1% thanks to stock-option deductions/NOLs). Cash and short-term investments 10,562, no debt. Q3 2026 revenue 2,313 vs 1,407 in Q4 2025."
 
 market:
-  price: 207.83  # USD per share
-  price_date: "2026-12-23"
+  price: 208.16  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2574
 

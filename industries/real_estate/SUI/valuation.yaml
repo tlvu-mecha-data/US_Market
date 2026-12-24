@@ -14,8 +14,8 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: 'TTM EPS -$6.20 (write-downs; TODO: check Q3 2026 10-Q for the cause). Owner earnings [Inference] ~$880m before interest = ~$5.9 AFFO per unit x ~124m shares and units + ~$150m interest on the $3.8bn
   of debt left after selling Safe Harbor Marinas in 2025. Operating cash flow per share $3.30 (2016) to $7.00 (2025).'
 market:
-  price: 123.32  # USD per share
-  price_date: "2026-12-23"
+  price: 124.97  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 124
 history:

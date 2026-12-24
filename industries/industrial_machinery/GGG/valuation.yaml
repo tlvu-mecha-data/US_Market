@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $140m, debt $104m); Webull price
 notes: Lean deep dive 2026-12-18. Highest margins in the group, no debt; sales flat ~$2.2B since 2022.
 market:
-  price: 71.01  # USD per share
-  price_date: "2026-12-23"
+  price: 71.12  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 165
 balance_sheet:

@@ -14,8 +14,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the 
   $0.24 regular distributions (monthly $0.08), net increase in net assets $0.43/share; borrowings ~$721M vs net assets $654M (~1.1x, our calculation); SFEG exit Oct 2026 repaid $54.6M at par. 39.8M shares.
   Price $13.51 = 0.82x NAV.'
 market:
-  price: 13.73  # USD per share
-  price_date: "2026-12-23"
+  price: 13.86  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 39.82
 history:

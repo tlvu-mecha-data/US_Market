@@ -17,8 +17,8 @@ notes: 'White Plains, New York savings bank holding company (NorthEast Community
   13.6m by buybacks. History starts in 2019: Webull''s 2015-18 figures are missing and 2012-14 are too old; 2019-20 per-share figures use the 21.6m pre-conversion share count [Inference]. Risk screen: Webull
   showed no news for 2026; filings list shows regular 10-K and 10-Qs; no going-concern, delisting, reverse-split or merger item seen; loan mix (construction lending), filing text and auditor not checked.'
 market:
-  price: 25.68  # USD per share
-  price_date: "2026-12-23"
+  price: 26.17  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 13.77
 history:

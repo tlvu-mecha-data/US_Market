@@ -13,8 +13,8 @@ notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$3
   income -$39M -> $322M; TTM ~$379M. Much of the profit is interest earned on clients' HSA cash, so it falls when rates fall. Debt $931M, cash $258M. Buybacks $288M in FY2026. Goodwill and intangibles $2.67B from acquisitions
   (WageWorks 2019).
 market:
-  price: 102.08  # USD per share
-  price_date: "2026-12-23"
+  price: 103.31  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 83.3
 balance_sheet:

@@ -13,8 +13,8 @@ source: Webull annual financial indicators FY2020-25 (CAD), Dec 22 snapshot (USD
 notes: Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in CAD per share (IFRS; 2022 restated loss on IFRS 17 transition and market moves); valuation in USD (Webull book $23.02, EPS FY2025
   $2.24, TTM $2.46). Core EPS (company measure) runs above GAAP [Reference]. Sustainable ROE 12% (core), growth 6% (Asia, wealth) [Inference]. 2019 book set equal to 2020.
 market:
-  price: 40.65  # USD per share
-  price_date: "2026-12-23"
+  price: 41.02  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1652.0
 history:

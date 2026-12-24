@@ -20,8 +20,8 @@ notes: 'Up-C structure: Webull''s 202.88m shares (Sept 30, 2026) include the fou
   10-Q/10-K only, no going-concern, delisting, auditor-change or reverse-split notice seen; did not read the 10-K''s related-party section (founder Michael Sacks controls the vote) or check daily dollar
   volume beyond today''s 26,555 shares (~$0.3m).'
 market:
-  price: 12.16  # USD per share
-  price_date: "2026-12-23"
+  price: 12.44  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 202.88
 history:

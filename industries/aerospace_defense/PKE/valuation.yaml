@@ -15,8 +15,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   parts for jet engine nacelles, missiles, drones and satellites; a large share of sales goes to one engine-maker supply chain
   [Reference]. No debt [Fact].
 market:
-  price: 24.78  # USD per share
-  price_date: "2026-12-23"
+  price: 24.80  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 20.1
 balance_sheet:

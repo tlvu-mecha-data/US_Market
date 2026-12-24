@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and Q3 2026; checked against Ave
 notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted average shares (rough, within ~2% of reported). other_adjustments = unusual-expense line x (1 - 25% tax) [Inference]; 2019 includes the ~$450M pension settlement charge; restructuring (~$40-50M a year) is treated as a recurring cost in normal earnings, not added back."
 
 market:
-  price: 173.58  # USD per share
-  price_date: "2026-12-23"
+  price: 176.04  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 76.0   # 75.51M outstanding Oct 31 2026 (10-Q cover) + ~0.5M dilution
 

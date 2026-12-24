@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2026 (April year-end) and Q2 FY2027 b
 notes: "Deep dive 2026-12-21 (Duet). AMS (recruitment process outsourcing / managed services, London) bought for ~GBP850M (~$1.1B): ~$881M cash (~$300M cash + ~$581M revolver) + ~3.6M shares; AMS run-rate fee revenue ~$650M, adj. EBITDA ~$100M (~$140M within a year targeted); closed 1 Sep 2026. Q2 FY2027: fee revenue $887.8M, diluted EPS $0.80 (adj. $1.42), adj. EBITDA margin 17.1%; integration costs $42.5M. Q3 FY2027 guide: fee revenue $885-915M, adj. EPS $1.30-1.40. Balance sheet 31 Oct 2026: debt $1,039M, cash $583M, goodwill $1.84B, intangibles $430M, 53.9M shares. FY2026: fee revenue ~$2.94B, EPS $5.22 (adj. ~$5.09 normalized in Webull), DPS $1.99."
 
 market:
-  price: 67.40  # USD per share
-  price_date: "2026-12-23"
+  price: 68.86  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 54.5   # 53.9M outstanding after the AMS share issue (Webull Q2 FY2027) plus ~0.6M dilution
 

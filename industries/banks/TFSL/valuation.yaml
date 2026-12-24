@@ -17,8 +17,8 @@ notes: 'Holding company of Third Federal Savings, a Cleveland mortgage savings b
   Shares 279-280m for a decade. Risk screen: Webull news shows only a new CFO (James LaRocca from Jan 5, 2027) and the filings list is routine 10-K and 10-Qs; no going-concern, delisting, reverse split
   or auditor items seen; I did not read the filings or check the mutual-holding-company conversion status.'
 market:
-  price: 13.96  # USD per share
-  price_date: "2026-12-23"
+  price: 14.11  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 280.42
 history:

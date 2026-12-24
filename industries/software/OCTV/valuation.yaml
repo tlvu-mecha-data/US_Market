@@ -12,8 +12,8 @@ source: "Webull annual statements, latest quarters and Sep 2026 balance sheet (c
 notes: "Spun off in 2026; 2023-25 are carve-out figures. Revenue 2023-25: 1,553, 1,617, 1,638; quarters to Sep 2026 448, 387, 398, 415 (TTM ~1,649). Operating profit 324, 396, 337; quarters 134, 64, -2,070 (after a $2,135M write-down of goodwill), 56; TTM ~318 before the write-down. Operating cash 436, 502, 466; quarters 115, 115, 125, 95. Capex (incl. capitalized development) 132, 142, 146; D&A 127, 139, 168. Sep 2026: cash 297, debt 519, equity 5,147 (goodwill and intangibles 5,697); ~268.5M shares. Normalized OE [Inference]: operating profit ~$300M x 0.79 = 237 + D&A ~165 - capex ~132 = ~$270M."
 
 market:
-  price: 20.44  # USD per share
-  price_date: "2026-12-23"
+  price: 20.68  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 268.5
 

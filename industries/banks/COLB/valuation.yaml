@@ -14,8 +14,8 @@ notes: 'TTM EPS $2.89 (8.8x), book $25.62/share (1.0x), dividend $1.44 (6% yield
   with shares; Webull history before 2023 is the legacy company''s. Normal ROE 10%. Checked against the Sept 2026 10-Q: book $25.62/share on 276.3m shares (bought back 20.3m in 2026); 9-month EPS $2.16
   (~11% ROE annualized); no preferred stock.'
 market:
-  price: 25.59  # USD per share
-  price_date: "2026-12-23"
+  price: 25.84  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 275
 history:

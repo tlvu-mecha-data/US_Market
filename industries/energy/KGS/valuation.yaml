@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Rents and runs large
   mostly in the Permian [Reference]. Bought Distributed Power Solutions for $720M on Apr 1 2026 and sold 12.1M new shares for $836M
   in Q2 2026 [Fact]. Debt ~2.8B.
 market:
-  price: 46.57  # USD per share
-  price_date: "2026-12-23"
+  price: 46.74  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 102.2
 balance_sheet:

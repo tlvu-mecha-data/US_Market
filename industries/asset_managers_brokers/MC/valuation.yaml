@@ -17,8 +17,8 @@ notes: 'TTM EPS $2.94 (15x), dividend $2.60 plus specials in good years (5.8%). 
   10-Q, Dec 22): nine-month revenue $1.15bn, up 12%; pay 66% of revenue vs 70% a year earlier; TTM profit after tax including partnership units ~$263m, so ~$250m owner earnings holds near mid-cycle. Stock
   pay ~$160m in nine months, already in costs; 2.95m shares issued for pay and 2.55m bought back ($159m). Sept 30: cash $170m plus investments $518m, pay owed $302m, no borrowings. Buy price unchanged.'
 market:
-  price: 44.70  # USD per share
-  price_date: "2026-12-23"
+  price: 45.38  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 84
 history:

@@ -16,8 +16,8 @@ notes: 'TTM EPS $3.63 (8.5x); 2025 EPS was only $2.01 because of costs tied to a
   $3.06bn, deposits $3.67bn, debt $49m, unrealized losses and other equity -$56m. Risk screen: Webull news showed only Q4 2025 results and analyst notes (DA Davidson cut to Neutral, target $38, Nov 2026);
   no going-concern, delisting, reverse split, auditor change, pending merger or regulator action seen; related-party deals and lawsuits in the 10-K were not checked.'
 market:
-  price: 30.78  # USD per share
-  price_date: "2026-12-23"
+  price: 31.01  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 14.92
 history:

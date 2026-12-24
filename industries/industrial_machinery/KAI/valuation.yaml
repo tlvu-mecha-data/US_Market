@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Parts and systems fo
   processing machines, much of it replacement parts [Reference]. Grows by buying businesses (~141 in 2021, ~298 in 2024, ~188 in
   2025). Debt 455 vs cash 134 at Q3 2026.
 market:
-  price: 274.96  # USD per share
-  price_date: "2026-12-23"
+  price: 275.43  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 11.83
 balance_sheet:

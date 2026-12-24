@@ -15,8 +15,8 @@ source: "Webull annual statements 2020-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Up-C structure: Class A shares (~120M diluted in Q3 2026 for the A-share count) plus founders' units; the full-exchange share count was ~236M in 2025 (Webull diluted), so shares use ~236M and the $167M minority interest is not added to EV. First profitable year 2024. 2025 had a -$108M non-operating item and an $85M tax benefit (likely the tax-receivable agreement and deferred tax release [Inference]). GAAP operating profit is after stock-based pay."
 
 market:
-  price: 12.89  # USD per share
-  price_date: "2026-12-23"
+  price: 12.96  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 236    # full exchange of founders' units [Inference from 2025 Webull diluted count]
 

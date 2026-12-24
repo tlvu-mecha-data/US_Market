@@ -16,8 +16,8 @@ notes: 'TTM EPS $3.77 (9.7x), Q3 2026 EPS $1.06; book $33.04/share (1.11x; no pr
   to Feb 2027. 2016 left out (Webull shows no EPS or book). Price down 21% from a 52-week high of $46.55. Risk screen: Webull news shows the Bank of Houston deal closing after approvals, CEO Curtis Griffith
   retiring Dec 31, 2026 with President Cory Newsom succeeding him, and analyst targets of $44-50; no going-concern, delisting, auditor, lawsuit or regulator items found; did not read the 10-Q.'
 market:
-  price: 36.79  # USD per share
-  price_date: "2026-12-23"
+  price: 37.16  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 18.85
 history:

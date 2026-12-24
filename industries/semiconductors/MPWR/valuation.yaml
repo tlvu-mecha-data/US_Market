@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026 (d
 notes: "Deep dive 2026-12-18 (Duet thread). FY2024 net income $1,592M (restated) includes a one-off ~$1.1B tax benefit from a foreign tax incentive; history uses normalized $481M (pre-tax $573M x 84%). FY2026 = Q1-Q3 actual + Q4 guide midpoint ($1,350M revenue x ~22.5% net margin). Q3 2026: revenue $1,202M (+63% y/y; enterprise data +165%), NI $271M, EPS $5.51, SBC $106M; $453M buyback in Q3."
 
 market:
-  price: 1449.62  # USD per share
-  price_date: "2026-12-23"
+  price: 1435.27  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 49.2   # Q3 2026 diluted average
 

@@ -12,8 +12,8 @@ source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
 notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Western Pennsylvania and Ohio community bank (S&T Bank). Steady: ROE 9.4-11.7% every year 2021-25,
   EPS $2.81-3.74; book per share $30.66 (2021) to $39.14 (2025), $39.91 now; TTM EPS $3.94. Price $43.75 = 1.10x book, dividend yield ~3.5%.'
 market:
-  price: 43.84  # USD per share
-  price_date: "2026-12-23"
+  price: 44.19  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 35.3
 history:

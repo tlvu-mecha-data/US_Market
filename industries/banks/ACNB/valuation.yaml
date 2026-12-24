@@ -16,8 +16,8 @@ notes: 'TTM EPS $5.40 (10.6x); 2025 EPS $3.60 was cut by merger costs (Webull no
   $2.38bn, deposits $2.51bn, debt $46.4m, unrealized bond losses $37.5m in equity. Risk screen: Webull news shows only the dividend raise and special dividend; filing list holds only routine 10-Q/10-K;
   no going-concern, delisting, reverse-split, auditor or regulator items found; filings themselves not read.'
 market:
-  price: 57.00  # USD per share
-  price_date: "2026-12-23"
+  price: 57.89  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 10.16
 history:

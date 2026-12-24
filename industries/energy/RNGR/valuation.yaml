@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0791). Onshore oilfield services: well-service rigs, wireline and fluids, mostly in US shale basins [Reference]. Caution checks: Grant Thornton is the auditor; insiders ~3%; net buybacks except ~2M shares for the American Well Services purchase (~$90M, $60M cash); no going-concern, delisting or reverse-split items found [Reference: Yahoo Finance, Simply Wall St]. Only debt is $24M of leases."
 market:
-  price: 11.24  # USD per share
-  price_date: "2026-12-23"
+  price: 11.52  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 23.7
 balance_sheet:

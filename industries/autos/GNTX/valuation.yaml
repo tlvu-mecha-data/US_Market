@@ -14,8 +14,8 @@ source: "10-year deep dive 2026-12-24: Gentex 10-Ks FY2015-FY2025, 10-Q Q3 2026 
 notes: "Full deep dive 2026-12-24 (Duet): buy price cut from $18.98 to $15.08. Worldwide share of auto-dimming mirrors 94% (2020) -> 86% (2024) -> 79% (2025); 9M 2026 mirror units -10%. Pre-tax profit $511M (2016) -> $461M (2025) on sales +51%. Of $234M long-term investments, $110M is stakes in private start-ups ($31M written off since Jan 2025). 9M 2026 profit includes ~$18M one-off tariff refunds. CEO's early view of 2027 gross margin 33-34%. 2027 sales guide $2.80-2.90B kept, but first sales guides missed in 5 of the 9 years 2017-25. No debt; 205.3M shares."
 
 market:
-  price: 19.86  # USD per share
-  price_date: "2026-12-23"
+  price: 20.10  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 206    # 205.3M outstanding (10-Q, 23 Oct 2026) plus small dilution
 

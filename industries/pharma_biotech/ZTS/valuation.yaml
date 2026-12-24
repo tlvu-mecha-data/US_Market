@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026 (TTM revenue $9.4B, NI $2.5B); Webull price
 notes: Lean deep dive 2026-12-21. Animal health leader (no Medicare pricing law); stock -38% from 52-week high on fewer vet visits and Librela/Simparica worries.
 market:
-  price: 82.91  # USD per share
-  price_date: "2026-12-23"
+  price: 84.35  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 411.6
 balance_sheet:

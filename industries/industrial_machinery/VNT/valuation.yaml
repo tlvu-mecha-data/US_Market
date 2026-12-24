@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Fuel dispensers and 
   from vans (Matco), car-wash and fleet software [Reference]. Spun off from Fortive in 2020 with debt. Debt 1,901 vs cash 258 at Q3 2026;
   shares 170M (2021) to ~135M.
 market:
-  price: 43.89  # USD per share
-  price_date: "2026-12-23"
+  price: 44.19  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 135
 balance_sheet:

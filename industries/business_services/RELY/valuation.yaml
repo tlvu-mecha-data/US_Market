@@ -14,7 +14,7 @@ notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$3
   large (non-cash items ~$158M in 2025) and is already an expense in operating income. Cash $669M, almost no debt. Retained earnings -$138M.
 market:
   price: 27.39  # USD per share
-  price_date: "2026-12-23"
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 223.6
 balance_sheet:

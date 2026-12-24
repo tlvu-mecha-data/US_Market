@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Home health, hospice and senior living, spun off from Ensign in 2019; grows by buying local agencies. Revenue $391m (2020) to $948m (2025), ~$1.17B TTM. TTM operating income $68m. Owner earnings ~$45m = operating income after 25% tax, less ~$7m for minority partners [Inference]. Debt $205m, cash $18m."
 
 market:
-  price: 34.67  # USD per share
-  price_date: "2026-12-23"
+  price: 34.68  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 36.4   # Q3 2026 diluted average
 

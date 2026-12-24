@@ -19,8 +19,8 @@ notes: 'TTM EPS $1.67 (12.0x; Q4 2025 to Q3 2026: $0.20, $0.36, $0.53, $0.58), 2
   $7.68bn. Risk screen: Webull news (analyst moves only; KBW cut its target to $24 in Oct 2026) and filings (10-K, 10-Qs through Sept 2026) plus the Q3 10-Q show the Provident deal and buybacks; no going-concern,
   delisting, auditor change, reverse split or pending merger seen (the last part of the 10-Q was not read); Provident''s past crypto-related lending problems and lawsuits were not checked.'
 market:
-  price: 20.09  # USD per share
-  price_date: "2026-12-23"
+  price: 20.39  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 43.82
 history:

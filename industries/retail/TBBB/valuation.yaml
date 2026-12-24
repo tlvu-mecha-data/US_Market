@@ -14,8 +14,8 @@ source: "Webull annual statements 2022-2025 (MXN), quarters Q4 2025-Q3 2026, Sep
 notes: "Deep dive 2026-12-22 (Duet, foreign staples $2-15B pass). Tiendas 3B, a Mexican hard-discount grocer (small stores, mostly own brands, low prices), listed in New York in 2024 [Reference]. Revenue MXN 32.6B (2022), 44.1B, 57.4B, 78.2B (2025); last four quarters MXN 99.3B (Q3 2026 MXN 28.4B) [Fact, Webull]. Operating profit MXN 520M, 794M, 1,329M, -675M (2025); last four quarters ~MXN 530M [Fact, Webull]. Non-cash items in operating cash flow jumped to MXN 4.9B in 2025, mostly stock-based pay [Inference, TODO: need 20-F]. Diluted shares 162.5M in Q3 2026 vs 115M in 2025 [Fact, Webull]. Capex MXN 3.6B in 2025, mainly new stores. Sep 2026: cash and investments MXN 7.3B; debt MXN 17.1B, of which MXN 16.8B is lease liabilities [Fact, Webull]."
 
 market:
-  price: 65.13  # USD per share
-  price_date: "2026-12-23"
+  price: 64.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 162.5  # Q3 2026 diluted average (Webull total shares 126.5M)
 

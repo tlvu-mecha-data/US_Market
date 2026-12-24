@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; 2026 figur
 notes: "Deep dive 2026-12-19/21 (Duet thread). Q3 2026 (30 Sep 2026): debt 14,055 (48 current + 14,007 long-term), cash 92, 305.0m shares outstanding, 306.5m Q3 diluted average. 2026 guide (raised Q3): revenue $17.425-17.475B, adjusted EBITDA $5.550-5.575B, operating cash flow $4.51-4.57B, property and equipment received $1.97-2.01B, adjusted free cash flow $2.565-2.585B. New $5B buyback program 2027-29."
 
 market:
-  price: 246.42  # USD per share
-  price_date: "2026-12-23"
+  price: 248.44  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 306.5  # Q3 2026 weighted-average diluted (Webull, matches release)
 

@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Regulated electric a
   Plains (South Dakota, Wyoming, Colorado, Nebraska, Iowa, Kansas, Arkansas, Montana) [Inference, see header]. Pre-merger debt 4,467
   vs equity 3,953 at Q3 2026; combined debt not yet reported.
 market:
-  price: 76.30  # USD per share
-  price_date: "2026-12-23"
+  price: 76.69  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 136.7
 balance_sheet:

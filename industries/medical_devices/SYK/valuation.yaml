@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and Q1-Q3 2026 (data.sec.gov blo
 notes: "Deep dive 2026-12-18 (Duet thread). FY2025: MedSurg & Neurotechnology 15,647 (62%), Orthopaedics 9,469 (38%). Inari Medical bought early 2025 (~$4.96B cash for acquisitions in 2025); Spinal Implants sold 2025. March 11 2026 cyberattack shut ordering and shipping for weeks. 2026 guide cut in Oct to 6.5-7% organic, adjusted EPS $14.80-14.90."
 
 market:
-  price: 295.44  # USD per share
-  price_date: "2026-12-23"
+  price: 298.98  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 384.7  # Q3 2026 weighted-average diluted (10-Q); 380.7m outstanding after the $1B Q3 buyback
 

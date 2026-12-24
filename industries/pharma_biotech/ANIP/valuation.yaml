@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Rare-disease brands led by Cortrophin Gel, eye drugs from the 2024 Alimera deal, and generics. Revenue $208m (2020) to $883m (2025), ~$1.04B TTM; losses until 2023. TTM operating income $166m after ~$82m of depreciation and amortization. Owner earnings ~$170m = operating income plus ~$70m amortization of bought drug rights, after 24% tax, less ~$8m preferred and partner payouts [Inference]. Debt $607m (mostly convertible notes), cash $436m. Shares: Webull total 22.7m used to allow for dilution."
 
 market:
-  price: 79.25  # USD per share
-  price_date: "2026-12-23"
+  price: 78.58  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 22.7   # Webull total shares (Q3 2026 diluted average 21.7m)
 

@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q3 2026; Webull price
 notes: 'Lean deep dive 2026-12-18. Latin America''s largest e-commerce and fintech (Brazil, Mexico, Argentina): currency and credit risk.'
 market:
-  price: 1517.36  # USD per share
-  price_date: "2026-12-23"
+  price: 1529.80  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 50.7
 balance_sheet:

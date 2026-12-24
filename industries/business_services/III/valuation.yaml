@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0741). Technology sourcing advice and research for large companies (ISG) [Reference]. Caution checks: PwC is the auditor; the 2026 proxy reports no related-party deals; insiders ~16% (CEO ~10%, Groupe Chevrillon 11%); net buybacks every year; no going-concern, delisting or reverse-split items found [Reference: StockTitan, Simply Wall St]. Average trading ~$2M a day."
 market:
-  price: 6.17  # USD per share
-  price_date: "2026-12-23"
+  price: 6.20  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 47.6
 balance_sheet:

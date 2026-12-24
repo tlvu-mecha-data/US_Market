@@ -15,8 +15,8 @@ source: "SEC 10-Q Q3 2026, 10-Ks FY2016-FY2025 (tables), Q3 2026 results release
 notes: "BUY PRICE COUNTS ONLY IF NO HARSH CARD RATE CAP IS COMING (10-15% cap: worth $39 or less). Full 10-year deep dive 2026-12-24 (Duet). Tangible common book with software OUT: equity 16,550 less preferred 1,716, goodwill 1,363, intangibles 147, software ~1,200 (moved to other assets Jun 30, 2026) = 12,124 / 311.4m = $38.93. Normal EPS $8.56 (2026 guide ~$9.50 cut for 5.5% write-offs and normal reserve building). equity_end below = total equity less preferred (2016-2023 as first reported)."
 
 market:
-  price: 63.49  # USD per share
-  price_date: "2026-12-23"
+  price: 64.11  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 322.4  # Q3 2026 diluted average (Webull); 311.0m outstanding at Sep 30
 

@@ -15,8 +15,8 @@ source: "Webull annual statements FY2019-FY2025 (fiscal years end ~Jan 31; Webul
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane). Year labels here follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026, the company's 'fiscal 2025'). Q2 2026 included $57.4M pre-tax of IEEPA tariff refunds ($1.24 a share), a one-off; adjusted operating earnings were $22.1M (3.2%). Company guide for fiscal 2026 (year to Jan 2027): adjusted EPS $1.50-1.65, GAAP EPS $2.80-2.95, capex $50-55M (Q2 release). Bought Stuart Weitzman in 2025 (Webull FY2026 investing outflow ~$94M other than capex; price not in the release). Operating leases sit in other liabilities (~$519M) and are treated as rent, not debt, as for other lean passes."
 
 market:
-  price: 9.14  # USD per share
-  price_date: "2026-12-23"
+  price: 9.22  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 32.9   # Q3 2026 diluted average 32.9M
 

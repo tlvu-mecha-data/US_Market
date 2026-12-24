@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 March; IFRS
 notes: "Deep dive 2026-12-21 (Duet). FY2026 (Mar 2026): revenue JPY 50.68T, op. income 3.77T, net income 3.85T, EPS JPY 295. H1 FY2027: revenue 26.96T, op. income 2.19T, net income 2.24T (vs 1.77T). FY2027 forecast: revenue 53.5T, op. income 3.9T, net income 3.57T, USD/JPY 157, DPS JPY 100, buybacks up to JPY 1.3T, 1.2B treasury shares cancelled. Toyota Industries privatization: Toyota bought back its own shares held by Toyota Industries (JPY 3.66T per the release). Shares: 13.03B at Mar 2026; Webull 11.73B now (1,173M ADR equivalents)."
 
 market:
-  price: 222.05  # USD per share
-  price_date: "2026-12-23"
+  price: 221.43  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1173   # ADR equivalents (11.73B ordinary shares / 10) [Fact: Webull total_shares]
 

@@ -14,8 +14,8 @@ source: SEC companyfacts FY2015-FY2025 (cached yearly CSV); Webull Dec 22 snapsh
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Financial advice (~10,000 advisers), Columbia Threadneedle asset management, RiverSource annuities/insurance, Ameriprise Bank. Valued on net income
   as owner earnings (no capex need); insurance and bank balance sheets mean corporate debt is netted against excess cash (net claims 0) [Inference]. Diluted shares 184M (2015) -> 98M (2025).
 market:
-  price: 478.60  # USD per share
-  price_date: "2026-12-23"
+  price: 484.98  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 89
 balance_sheet:

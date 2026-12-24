@@ -20,8 +20,8 @@ notes: 'TTM EPS $1.26, book $36.71/share, price $30.12. Lean pass (Duet consumer
   quarter, about 9.7% on book, so sustainable ROE 9.5% and the buy price are kept. The price fell
   from about $37 to $30 in early December 2026 with no news found.'
 market:
-  price: 30.50  # USD per share
-  price_date: "2026-12-23"
+  price: 30.84  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 44.1
 history:

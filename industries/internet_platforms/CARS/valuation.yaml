@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025, cash flow FY2024-FY2025, quarte
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Revenue grew slowly from $624M (2021) to $723M (2025), ~$726M TTM. GAAP operating profit TTM ~$95M (~13%). D&A (~$67M TTM) is mostly amortization of acquired intangibles ($494M on the books); capitalized software plus capex ~$50M a year. 2023 net income lifted by a $100M tax benefit. Shares falling fast: diluted 71.3M (2021) to 55.3M (Q3 2026)."
 
 market:
-  price: 17.00  # USD per share
-  price_date: "2026-12-23"
+  price: 17.01  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 55.3   # diluted average Q3 2026
 

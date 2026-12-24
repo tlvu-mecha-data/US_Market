@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Cemex
 notes: "Q3 2026: sales $4,590M (+8%), operating EBITDA $990M (+12%), margin 21.6%; 9M EBITDA $2,802M (+22%), 9M FCF from operations ~$1.4B; Mexico margin 37%, US EBITDA -5% YTD. Asset sales (Atlanta ready-mix done; SE France with Vicat in talks). 9.125% $1B subordinated notes redeemed Apr 2025; new $1B perpetual subordinated notes Oct 2025 (in equity under IFRS, treated as debt here). TODO: whether the 2021 5.125% $1B subordinated notes are still outstanding; maintenance capex for 2026."
 
 market:
-  price: 9.16  # USD per share
-  price_date: "2026-12-23"
+  price: 9.15  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1450.8 # 43,525M shares / 30 per ADS (Webull)
 

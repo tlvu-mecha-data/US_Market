@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing
 notes: 'Lean deep dive 2026-12-21. Integrated major: Permian (Pioneer 2024), Guyana, LNG, refining, chemicals.'
 market:
-  price: 159.18  # USD per share
-  price_date: "2026-12-23"
+  price: 160.16  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 4079.0
 balance_sheet:

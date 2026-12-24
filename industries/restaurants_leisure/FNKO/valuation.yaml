@@ -14,8 +14,8 @@ source: "Webull annual statements 2020-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Pop! vinyl figures and other licensed collectibles (Loungefly bags) [Reference]. Revenue peaked $1.32B (2022), down to $908M (2025); net losses 2022-2025 totalling -$244M incl. a 2023 tax-asset write-off ($132M tax charge) [Fact, Webull]. 2026 back to small profits: TTM operating profit ~$33M, net income ~$5M [Fact, Webull quarters]. Shares grew from ~36M (2020) to ~58M (Q3 2026) [Fact, Webull diluted averages]. Northland started coverage at Outperform, target $12 (14 Dec 2026) [Reference]. Equity history not pulled (blank)."
 
 market:
-  price: 7.02  # USD per share
-  price_date: "2026-12-23"
+  price: 7.20  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 58.1   # Q3 2026 diluted average
 

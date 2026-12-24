@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 (fiscal 2025 ended Jan 3, 2026) and 
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). 2023 net loss came from a -$69M discontinued item (likely ending the Walmart and Fred Meyer store partnerships [Inference]); 2024 had $50M of one-off charges (Webull unusual). Debt cut from ~$560M (2021) to $234M (Webull). Operating leases (~$390M in other liabilities) treated as rent, as for other lean passes. GAAP operating profit is after stock-based pay."
 
 market:
-  price: 18.97  # USD per share
-  price_date: "2026-12-23"
+  price: 18.76  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 80.1   # Q3 2026 diluted average
 

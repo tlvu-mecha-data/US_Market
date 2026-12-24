@@ -15,8 +15,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet sixth group). Healthcare REIT: senior ho
   $278M (FY2022) to $376M (FY2025); net income $66M, $136M, $138M, $142M [Fact, Webull]. July 2026: sold its 35-property NHC portfolio for $560M cash, a $541.6M gain [Fact, Q3 2026 release]. 2026 normalized
   FFO guide $4.68-4.70 a share; net debt ~$1.0B, 3.6x EBITDA.'
 market:
-  price: 64.89  # USD per share
-  price_date: "2026-12-23"
+  price: 65.57  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 49
 balance_sheet:

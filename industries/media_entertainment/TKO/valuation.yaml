@@ -14,8 +14,8 @@ source: SEC EDGAR companyfacts 10-Q Q3 2026 (TTM); Webull total shares 188.6M (c
 notes: Lean deep dive 2026-12-21. UFC, WWE, PBR, IMG events. UFC media deal with Paramount from 2026 (7 yrs, ~$7.7B [Reference]); WWE Raw on Netflix. Endeavor/Silver Lake control; UFC fighter antitrust
   settlement $375M (2024).
 market:
-  price: 223.87  # USD per share
-  price_date: "2026-12-23"
+  price: 227.05  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 188.6
 balance_sheet:

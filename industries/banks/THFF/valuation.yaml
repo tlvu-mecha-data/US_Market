@@ -18,8 +18,8 @@ notes: 'TTM EPS $7.69 (8.4x), book $55.54/share (1.17x; equity $660.4m on 11.89m
   (agreed Aug 26, 2026, 70% stock at 0.5727 shares or $44.35 cash a share, closing expected Q1 2027), which will issue new shares; Webull news and a name search since Jan 2026 returned nothing; no going-concern
   or regulatory orders seen; I did not read the legal proceedings or capital ratios.'
 market:
-  price: 65.14  # USD per share
-  price_date: "2026-12-23"
+  price: 65.97  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 11.89
 history:

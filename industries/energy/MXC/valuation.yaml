@@ -13,8 +13,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$
   $4.4M, $1.3M, $1.7M, $1.3M (FY2026). ROE 27%, 32%, 8%, 9%, 7%. No debt; cash $0.9M plus $2.6M long-term investments. Insiders ~61%. Thin trading: ~1,000 shares a day, below the ~$50K a day liquidity line [Fact: Webull Dec
   23 volume].'
 market:
-  price: 8.75  # USD per share
-  price_date: "2026-12-23"
+  price: 8.77  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2.05
 balance_sheet:

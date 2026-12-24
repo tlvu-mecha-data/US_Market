@@ -11,8 +11,8 @@ updated: '2026-12-19'
 source: SEC EDGAR companyfacts 10-K + latest 10-Q; Webull close 2026-12-18
 notes: TTM EPS $5.87; 10-yr ROE 15% (worst 10.4% in 2023 after the bond-loss deposit flight). Normal 16% x BVPS = $4.77.
 market:
-  price: 95.33  # USD per share
-  price_date: "2026-12-23"
+  price: 95.54  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1830
 type: financial

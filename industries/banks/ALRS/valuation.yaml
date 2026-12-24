@@ -17,8 +17,8 @@ notes: 'TTM EPS $1.17 (24.8x) is held down by a Q4 2025 loss of $1.28/share, whe
   retirement and benefits services (Q3 2026 call). Dividends exceeded EPS in 2023-25. Risk screen: Webull stock news empty; search news shows a $200m mixed shelf (Sept 2026), a 1.25m-share buyback (Aug
   2026), analyst moves, nonperforming loans 0.17% (Q3 call); no going-concern, delisting, auditor change or regulator action found; filings not read.'
 market:
-  price: 29.07  # USD per share
-  price_date: "2026-12-23"
+  price: 29.19  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 24.74
 history:

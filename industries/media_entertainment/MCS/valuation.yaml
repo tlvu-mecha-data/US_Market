@@ -14,8 +14,8 @@ source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and FY2023-FY202
 notes: "Second look 2026-12-22 (Duet, mid/small tech and comm lane; was Too hard as too expensive to value). Revenue ~$817M TTM (quarters $193M, $154M, $232M, $238M; seasonal). GAAP operating profit $1.7M, -$19.3M, $27.1M, $30.3M; TTM ~$40M after ~$70M a year of D&A. Cash from operations $103M, $104M, $84M (2023-2025), capex $39M, $79M, $83M (theatre and hotel upgrades). Debt $159M, cash $60M; property and equipment $816M at cost less depreciation. Diluted shares ~31.5M. Dividend ~$0.32 a year."
 
 market:
-  price: 24.64  # USD per share
-  price_date: "2026-12-23"
+  price: 25.01  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 31.5   # diluted average Q3 2026
 

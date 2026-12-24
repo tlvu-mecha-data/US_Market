@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026; Webull price
 notes: Lean deep dive 2026-12-21. Prolia/Xgeva biosimilars from 2025, Enbrel Medicare price 2026; MariTide (obesity) is the option.
 market:
-  price: 473.88  # USD per share
-  price_date: "2026-12-23"
+  price: 476.44  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 546.0
 balance_sheet:

@@ -17,8 +17,8 @@ notes: 'Fiscal years end June 30. TTM EPS $2.62 (12.0x), book $16.80/share at Se
   Inc., formerly Greene County Bancorp; SEC filings and news still use Greene County Bancorp [Fact]. Risk screen: news shows steady earnings rises, a 400,000-share buyback (April 2026) and a dividend rise
   (July 2026); no going-concern, merger, auditor or regulator items found; I did not read the 10-K or 10-Q.'
 market:
-  price: 31.34  # USD per share
-  price_date: "2026-12-23"
+  price: 31.93  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 17.03
 history:

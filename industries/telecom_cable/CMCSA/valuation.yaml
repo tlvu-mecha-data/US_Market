@@ -16,8 +16,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Sky bought Oct 2018 (~$39B). Versant (cable networks) spun off Jan 2, 2026. 2025 net income includes ~$8.9B of gains (Hulu stake sale and similar) [Inference from 'unusual income']. Equity-method and other investments ($7.9B) treated as non-operating."
 
 market:
-  price: 27.10  # USD per share
-  price_date: "2026-12-23"
+  price: 27.36  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 3562   # Q3 2026 diluted average (Webull)
 

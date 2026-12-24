@@ -17,8 +17,8 @@ notes: 'TTM EPS $1.81 (9.3x), book $18.46/share (0.91x; no preferred stock shown
   was negative in 2025 (-$0.26) and 2020. Risk screen: Webull stock news was empty; news search showed the First Reliance merger agreement (June 2026) and shareholder approvals (Oct 2026), a dividend raise
   and Q1 2026 results; no going-concern, delisting, reverse split, auditor change or regulator action seen; related-party deals and lawsuits in the 10-K were not checked.'
 market:
-  price: 16.97  # USD per share
-  price_date: "2026-12-23"
+  price: 17.18  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 21.22
 history:

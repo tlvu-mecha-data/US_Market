@@ -15,8 +15,8 @@ source: "Webull annual statements and cash flows FY2022-FY2026 (years end Oct 31
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Stock fell ~40% on 2026-12-09 after Q1 FY2027 guidance of $0.26-0.39 adjusted EPS (vs ~$0.53 expected) [Reference]. Minority partners (Taiwan, China JVs) take ~30% of after-tax profit, so owner earnings are cut by that share and only ~75% of the cash is counted. Capex rose to $258M in FY2026 (growth plants) vs ~$82M depreciation."
 
 market:
-  price: 19.05  # USD per share
-  price_date: "2026-12-23"
+  price: 19.02  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 58.6   # diluted average Q4 FY2026
 

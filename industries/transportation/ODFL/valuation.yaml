@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and Q4 2025-Q3 2026; FY2025 chec
 notes: "Deep dive 2026-12-18 (Duet thread). 2017 net income excludes the $104.9M one-off tax-reform gain. Shares: Webull FY2016-17 counts are pre-2020 split basis, doubled here for per-share work. SBC ~$16M a year (Q2 2026 10-Q equity statement ~$8M per half), already inside net income. Maintenance capex = D&A (capex above D&A is new terminals and doors = growth)."
 
 market:
-  price: 172.02  # USD per share
-  price_date: "2026-12-23"
+  price: 172.20  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 208.1  # Q3 2026 diluted weighted average (Webull)
 

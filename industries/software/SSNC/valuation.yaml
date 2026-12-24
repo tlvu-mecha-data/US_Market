@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Built by acquisitions (DST Systems 2018 for ~$5.4B, Advent 2015). D&A ~$700M a year is mostly amortisation of acquired intangibles; capex (incl. capitalised software) ~$300M. Q3 2026 non-operating cost $156M vs ~$95-100M earlier quarters (TODO: check one-off)."
 
 market:
-  price: 80.92  # USD per share
-  price_date: "2026-12-23"
+  price: 82.20  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 240.6  # Q3 2026 diluted average (Webull)
 

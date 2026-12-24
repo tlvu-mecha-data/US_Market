@@ -17,8 +17,8 @@ source: "Webull annual income statements 2019-2025 (EUR); Ferrovial 9M 2026 resu
 notes: "9M 2026 revenue EUR 7.40B (+10.8% LfL), adjusted EBITDA EUR 1.21B (+21.8% LfL); Highways NA dividends to parent EUR 524M in 9M; 407 ETR approved C$1,050M dividend for Q4 2026. 407 ETR revenue per trip +20.7%, Managed Lanes revenue per transaction +10-17%. Net cash ex-infrastructure EUR 1.66B; consolidated net debt EUR 5.93B (mostly non-recourse project debt). Order book EUR 19.0B, construction EBIT margin 4.1%. New: I-24 (Tennessee), I-285 East (Georgia). 2024 net income includes Heathrow stake sale gain. Webull 720.6M total shares."
 
 market:
-  price: 62.35  # USD per share
-  price_date: "2026-12-23"
+  price: 62.63  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 721
 

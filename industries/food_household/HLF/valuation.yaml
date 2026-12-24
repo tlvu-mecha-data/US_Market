@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Nutrition shakes and supplements sold through independent distributors (multi-level marketing). Sales $5.80B (2021) down to $5.04B (2025), ~$5.28B TTM. Operating income $709m (2021) to $481m (2025); 2026 quarters $128-139m. Owner earnings ~$390m unlevered = ~$520m operating income after 25% tax [Inference]. Debt $1.93B, cash $409m, equity negative (-$404m) after years of debt-funded buybacks. No dividend."
 
 market:
-  price: 18.15  # USD per share
-  price_date: "2026-12-23"
+  price: 17.92  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 107.3  # Q3 2026 diluted average
 

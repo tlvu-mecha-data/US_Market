@@ -17,8 +17,8 @@ notes: 'TTM EPS $3.30 (11.1x), Q3 2026 EPS $0.97 (company $0.99); book $38.67/sh
   news shows a Raymond James downgrade to Market Perform (Oct 2026) and New York rent-regulated multifamily loans at 11% of loans, down 12% in a year; no going-concern, delisting, auditor, lawsuit or regulator
   items found; the terms of the 2026 preferred stock were not checked (10-Q not read).'
 market:
-  price: 36.87  # USD per share
-  price_date: "2026-12-23"
+  price: 37.13  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 17.73
 history:

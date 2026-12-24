@@ -13,8 +13,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Chile'
   plus Santiago electricity distribution; controlled by Italy's Enel (~65%) [Reference]. Profit swings with rainfall and gas costs,
   net income $1,224M (2022, with sale gains), $619M, $154M, $538M (2025) [Fact]. Q3 2026 debt 2,886, equity 5,372.
 market:
-  price: 4.18  # USD per share
-  price_date: "2026-12-23"
+  price: 4.20  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1383.3
 balance_sheet:

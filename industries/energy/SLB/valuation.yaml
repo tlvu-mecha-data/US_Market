@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; SLB Q
 notes: "Q3 2026: revenue $9.45B (+6% YoY), GAAP EPS $0.49, EPS ex charges $0.64 (-7% YoY), adjusted EBITDA $2.07B; CFO $1.51B (9M $3.36B), FCF $0.83B (9M $1.52B). 9M buybacks $1.76B (34.0M shares), dividends $1.31B; dividend $0.295/quarter. Net debt $9.25B. 2026 capital investment ~$2.5B. Shares ~1.476B after the ChampionX all-stock purchase (2025)."
 
 market:
-  price: 46.38  # USD per share
-  price_date: "2026-12-23"
+  price: 47.03  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1480
 

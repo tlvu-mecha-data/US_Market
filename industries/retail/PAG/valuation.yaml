@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Floor-plan notes ($4.26B at 30 Sep 2026) are treated as operating (they fund vehicle inventory of $5.02B) and left out of debt; non-vehicle debt ~$2.37B counted. Equity income from the Penske Transportation Solutions stake is inside net income, so the stake ($2.0B book) is not added again. The retail study (row 62) did not name PAG."
 
 market:
-  price: 213.83  # USD per share
-  price_date: "2026-12-23"
+  price: 215.10  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 65.7   # Q3 2026 diluted average
 

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2026 (Sep year-end) and FY2026 balanc
 notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares (negative from FY2023). Net income includes the Hawthorne cannabis business, now discontinued (extra items -$91M FY2026). other_adjustments add back impairments and remove discontinued results [Inference]."
 
 market:
-  price: 51.22  # USD per share
-  price_date: "2026-12-23"
+  price: 51.93  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 59.1   # FY2026 diluted average; 57.8M outstanding Sep 30 2026
 

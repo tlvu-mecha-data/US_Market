@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026 (debt = finance leases); Webull price
 notes: Lean deep dive 2026-12-21. Cystic fibrosis near-monopoly; Casgevy, Journavx (pain) and kidney drugs are the growth options.
 market:
-  price: 522.31  # USD per share
-  price_date: "2026-12-23"
+  price: 525.41  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 255.2
 balance_sheet:

@@ -18,8 +18,8 @@ notes: 'TTM EPS $1.79 (8.1x), 2025 EPS $1.16; book $13.81/share (1.05x; no prefe
   negative because loans held for sale run through it. Risk screen: Webull''s news list was empty; news search since Jan 2026 shows the name change, EPS guidance and analyst targets ($22.5-26); filings
   are the usual 10-Qs and 10-K; no going-concern, delisting, reverse split or auditor change seen; I did not read the filings, so loan loss rates and credit quality are not checked.'
 market:
-  price: 15.05  # USD per share
-  price_date: "2026-12-23"
+  price: 15.13  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 115.4
 history:

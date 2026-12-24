@@ -13,7 +13,7 @@ notes: "Lean deep dive 2026-12-22 (Duet large lane, foreign $8-15B list). Long s
 
 market:
   price: 4.38  # USD per share
-  price_date: "2026-12-23"
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1961.7
 

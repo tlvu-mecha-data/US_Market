@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (years end 31 Jan) and Q3 FY2027
 notes: "Deep dive 2026-12-22 (Duet). Q3 FY2027 (Aug-Oct 2026): revenue 188,835 (+5.2% on 179.5B a year earlier), operating income 7,770, net income 4,945, EPS $0.62. TTM net income 20,878 incl. gains/losses on equity investments (Q2 had a ~2.9B gain). FY2026: revenue 713,163 (+4.7%), operating income 29,825, net income 21,893, EPS $2.73, CFO 41,565, capex 26,642, dividends 7,507, buybacks 8,088. 31 Oct 2026: cash 13,432, debt 64,292 incl. 5,939 finance leases. Dividend $0.99/yr."
 
 market:
-  price: 123.35  # USD per share
-  price_date: "2026-12-23"
+  price: 124.71  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 7952    # Q3 FY2027 diluted average; 7,922m outstanding 31 Oct 2026
 

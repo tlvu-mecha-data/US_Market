@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Turned from losses (2022-23) to ~17% GAAP operating margin TTM on new multi-band radios and cost cuts [Reference]. 2024 net income lifted by a small tax benefit. No debt."
 
 market:
-  price: 60.84  # USD per share
-  price_date: "2026-12-23"
+  price: 60.69  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 4.03   # diluted average Q3 2026
 

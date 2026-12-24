@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026 (fiscal years end 31 May) and Q1
 notes: "Deep dive 2026-12-21 (Duet thread). Q2 FY2027 (30 Nov 2026): total debt ~2,690 (1,260 due within a year + 1,430 later), cash 169, 397.2m shares outstanding; ~402m diluted used. FY2027 guide (raised 17 Dec 2026): revenue $12.24-12.30B, adjusted EPS $5.55-5.61 (excl. UniFirst costs), net interest ~$104M, tax rate 20.4%. 6M FY2027: OCF 1,079.5, capex 195.8, FCF 883.8, buybacks 841, dividends 389.6. UniFirst deal ($310/share, $155 cash + 0.772 CTAS shares, ~$5.5B EV) sued by FTC + 7 states + DC on 3 Dec 2026; not in this valuation. 4-for-1 split Sept 2024: Webull FY2017-18 per-share data pre-split."
 
 market:
-  price: 225.12  # USD per share
-  price_date: "2026-12-23"
+  price: 228.32  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 402    # 397.2m outstanding 30 Nov 2026 + ~5m options/RSUs [Inference]; Q1 FY27 diluted average 404.3m
 

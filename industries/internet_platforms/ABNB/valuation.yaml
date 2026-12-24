@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q3 2026; Webull price. Guest funds held are a separate line (not counted).
 notes: Lean deep dive 2026-12-18. Asset-light marketplace for short stays; city regulation (New York 2023) is the main risk.
 market:
-  price: 183.60  # USD per share
-  price_date: "2026-12-23"
+  price: 184.62  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 610
 balance_sheet:

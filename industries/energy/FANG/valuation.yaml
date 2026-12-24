@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Diamondback 
 notes: "Q3 2026: net income to FANG $1.60B ($5.69/share), adjusted $1.65B ($5.86); adjusted FCF $2.15B; oil 525 MBO/d, total 1,034 MBOE/d; realized oil $87.30/bbl (elevated by Middle East supply shock). Net debt $12.8B (incl. $2.4B at Viper). Q3 buybacks $251M; base dividend raised 7.3% to $1.18/qtr. 2026 capex $3.95-4.00B. Impairments $1.4B in 2026 YTD; asset sales $723M YTD; acquisitions $1.16B in Q3. Minority = public holders of Viper Energy."
 
 market:
-  price: 172.18  # USD per share
-  price_date: "2026-12-23"
+  price: 174.95  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 279
 

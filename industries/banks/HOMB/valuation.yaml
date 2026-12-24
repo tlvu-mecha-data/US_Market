@@ -15,8 +15,8 @@ notes: 'TTM EPS $2.44 (10.4x), book $22.74/share (1.12x), dividend ~$0.84 (3.3%)
   2021-25 average ~10.8%), so the earlier 11.5% was a little generous. Bought Mountain Commerce Bancorp (Tennessee) for ~5.4m new shares in April 2026; bought back 3.3m shares; credit costs very low ($6.7m
   in 9 months).'
 market:
-  price: 25.46  # USD per share
-  price_date: "2026-12-23"
+  price: 25.74  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 197
 history:

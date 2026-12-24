@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-18 (Duet thread). 9M 2026 sales $25.9m (-12.2%), op margin 31.0%, EPS $2.54. Management sees FY2026 sales down close to 7%. Orion Medical Supplies (UK) bought end Aug 2026 for ~$5.0m. Tender offer expired 2026-10-27: 327,740 shares bought at $75 ($24.7m). No debt. Femcare intangible amortization ended Q1 2026."
 
 market:
-  price: 70.41  # USD per share
-  price_date: "2026-12-23"
+  price: 70.59  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2.85   # 2,849,541 outstanding 2026-11-12 (10-Q cover), after the October tender; options tiny
 

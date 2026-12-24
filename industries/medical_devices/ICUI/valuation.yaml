@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet small cap / foreign lane). IV pumps, IV sets and connectors, and critical care products; bought Smiths Medical in 2022 with debt, moved IV solutions into a venture with Otsuka (stake shown as long-term investment). Revenue $1.27B (2020) to $2.23B (2025). Operating income fell from $123m (2021) to losses, back to $110m TTM (~$175m before $65m of one-time costs). Owner earnings ~$190m unlevered = ~$175m plus ~$65m net amortization of bought products, after 21% tax [Inference]. Debt $1.16B, cash $302m."
 
 market:
-  price: 171.36  # USD per share
-  price_date: "2026-12-23"
+  price: 170.53  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 25.1   # Q3 2026 diluted average
 

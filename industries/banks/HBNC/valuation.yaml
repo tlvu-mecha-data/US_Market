@@ -13,8 +13,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the 
   securities to reposition the balance sheet [Inference: net margin figure and recovery]; TTM EPS $2.08 after the reset. ROE 12-13% (2021-22), 4-5% (2023-24, squeezed margins). Book per share $16.51 (2021)
   to $13.44 (2025), $13.62 now. Price $17.45 = 1.28x book. TODO: 10-K note on the 2025 securities sale.'
 market:
-  price: 17.49  # USD per share
-  price_date: "2026-12-23"
+  price: 17.66  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 51.3
 history:

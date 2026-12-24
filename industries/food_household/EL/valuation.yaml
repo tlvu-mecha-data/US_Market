@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (June years), indicators and Q1 
 notes: "Deep dive 2026-12-22 (Duet). Filed under food_household (household and personal products). FY2022 peak: revenue $17.7B, net income $2.39B. FY2025 net loss $1.13B (write-downs, restructuring); FY2026 revenue $15.05B, net income $182M, adjusted EPS ~$1.76 (Webull normalized). Q1 FY2027 (Sep 2026): net sales $3.72B (+6% organic); Asia/Pacific +10%, China +9%; adjusted operating margin 12.1%; adjusted EPS $0.72 [Reference]. FY2027 guide raised: organic sales +4-5.5%, adjusted operating margin 12.9-13.7%, adjusted EPS $3.20-3.45; restructuring ~$0.44-0.50 a share excluded [Reference]. Dividend cut to $0.35/quarter in 2025. Debt $7.25B, cash $3.20B."
 
 market:
-  price: 104.96  # USD per share
-  price_date: "2026-12-23"
+  price: 104.07  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 366
 

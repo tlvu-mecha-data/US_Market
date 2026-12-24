@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; checked ag
 notes: "Deep dive 2026-12-18 (Duet thread). Medical business sold to Nordic Capital for up to $800M, completed Dec 2026 (BWXT release 2026-12-01); upfront cash and tax not disclosed yet. Q3 2026: debt 2,022, cash 569, medical held-for-sale assets 700 / liabilities 46."
 
 market:
-  price: 141.30  # USD per share
-  price_date: "2026-12-23"
+  price: 141.05  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 92.0   # Q3 2026 weighted-average diluted (Webull); 91.6m outstanding
 

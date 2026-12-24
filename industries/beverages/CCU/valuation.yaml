@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 (CLP), quarters Q4 2025-Q3 2026, bal
 notes: "Deep dive 2026-12-22 (Duet, staples group). Chile's largest brewer and a big soft-drink, water and wine company, also in Argentina, Uruguay, Paraguay, Bolivia and (through a joint venture) Colombia; controlled by Quiñenco and Heineken [Reference]. Revenue CLP 1.82T (2019) to 2.91T (2025); operating profit CLP 234B, 175B, 330B, 219B, 240B, 263B, 193B (2025); last four quarters CLP 213B (incl. a Q2 2026 loss of CLP 20B) [Fact, Webull]. Debt CLP 1.31T, cash and investments CLP 0.35T (Sep 2026); debt went from CLP 0.59T (2021) to 1.38T (2022) [Fact, Webull]."
 
 market:
-  price: 9.40  # USD per share
-  price_date: "2026-12-23"
+  price: 9.47  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 184.75 # 369.5M shares / 2
 

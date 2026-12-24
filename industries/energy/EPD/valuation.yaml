@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing; K-1 partnership (tax forms differ for holders)
 notes: Lean deep dive 2026-12-21. NGL/crude/gas pipelines, fractionators, export docks; Duncan family controls; 27 years of distribution rises.
 market:
-  price: 37.35  # USD per share
-  price_date: "2026-12-23"
+  price: 38.17  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2181.0
 balance_sheet:

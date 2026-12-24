@@ -14,8 +14,8 @@ source: "Innoviva 10-Ks FY2015-FY2025 (key parts), 10-Q Q3 2026, 2026 proxy; Arm
 notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $17.37 to $9.76. All operating profit comes from GSK royalties on Breo and Anoro, which end around 2031. Medicare pays $67 a month for Breo from Jan 1, 2027 (list $397). Hospital drugs grow fast but do not cover costs. Stakes ($535M on the books, mostly Armata) counted at about half; $61M Giapreza royalty debt now included. About 3% a year expected at $18.69. Close to Too hard."
 
 market:
-  price: 18.57  # USD per share
-  price_date: "2026-12-23"
+  price: 18.69  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 72.5   # 71.08 out on Oct 31, 2026 plus stock awards; the 2028 notes add none below $26.22
 

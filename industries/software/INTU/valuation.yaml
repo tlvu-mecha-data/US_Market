@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q1 FY2027 (to 31 Oct 2026); Webull price
 notes: 'Lean deep dive 2026-12-18. Stock -59% from its high: TurboTax outlook cut and AI fears (2026) [Reference].'
 market:
-  price: 279.00  # USD per share
-  price_date: "2026-12-23"
+  price: 284.41  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 265
 balance_sheet:

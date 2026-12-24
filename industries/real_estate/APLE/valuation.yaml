@@ -14,8 +14,8 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: 'TTM EPS $0.78 (24x), dividend ~$0.96 (5.1%, paid monthly). Owner earnings ~$365m before interest [Inference] = FY2025 operating cash flow ~$374m + interest ~$70m, less ~$80m of hotel upkeep capex.
   Sept 2026: debt $1.59bn incl. $111m of leases, cash $43m, 236.1m shares, debt 33% of assets. Shares jumped from a 52-week low of $10.79; analysts raised targets in December 2026.'
 market:
-  price: 18.64  # USD per share
-  price_date: "2026-12-23"
+  price: 18.57  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 236.1
 history:

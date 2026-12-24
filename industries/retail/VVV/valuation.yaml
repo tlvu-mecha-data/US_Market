@@ -15,8 +15,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end 30 Sep) and qu
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Sold the Global Products (lubricants) business in FY2023 for ~$2.65B [Reference] and bought back ~$1.5B of stock; now pure retail services. FY2026: revenue $2.06B (+21%, Breeze purchase ~$600M in investing cash flow), net income $86M after one-off charges (Q1 tax and other charges, Q4 ~$36M). Debt rose to ~$1.97B incl. $330M finance leases."
 
 market:
-  price: 37.31  # USD per share
-  price_date: "2026-12-23"
+  price: 37.03  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 128.3  # FY2026 diluted average
 

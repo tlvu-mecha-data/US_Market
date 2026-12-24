@@ -18,8 +18,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$
   50% because PRC subsidiaries paid no dividends in FY2024-FY2026 and face foreign-exchange and statutory-reserve limits; Hong Kong and New York listed shares at 85% of market value; Macau/Hong Kong cash and held-to-maturity
   at 100%.'
 market:
-  price: 2.81  # USD per share
-  price_date: "2026-12-23"
+  price: 2.97  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 15.9
 balance_sheet:

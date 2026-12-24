@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q3 2026 (op. income TTM $8.76B, debt $20.1B, cash $15.8B); Webull price and share count after the split
 notes: Lean deep dive 2026-12-18. Booking.com, Priceline, Agoda, Kayak, OpenTable. Negative equity from buybacks; ~$6B of cash treated as needed for customer prepayments [Guess].
 market:
-  price: 151.22  # USD per share
-  price_date: "2026-12-23"
+  price: 153.00  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 750
 balance_sheet:

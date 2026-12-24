@@ -14,8 +14,8 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: TTM EPS $23.11 (15x) is a strong-year figure; 10-yr EPS $4.67 (2023) to $18.47 (2021). Normal EPS ~$18 x 47.6m shares + ~$70m acquired-intangible amortisation + after-tax interest ~$93m = owner earnings
   ~$990m before interest. Debt excludes ~$1.4bn of warehouse lines matched by agency loans held for sale (Q3 2026 balance sheet).
 market:
-  price: 356.95  # USD per share
-  price_date: "2026-12-23"
+  price: 355.52  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 47.6
 history:

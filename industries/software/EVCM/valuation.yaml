@@ -16,7 +16,7 @@ notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). GAAP o
 
 market:
   price: 5.96  # USD per share
-  price_date: "2026-12-23"
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 177.1  # diluted average Q3 2026
 

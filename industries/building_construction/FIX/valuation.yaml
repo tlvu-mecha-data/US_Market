@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $2,158m, debt $50m); Webull price
 notes: Lean deep dive 2026-12-18. Mechanical (HVAC, plumbing) and electrical contractor; modular building for data centres; stock -42% from its high.
 market:
-  price: 1207.88  # USD per share
-  price_date: "2026-12-23"
+  price: 1191.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 35.2
 balance_sheet:

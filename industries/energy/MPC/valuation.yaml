@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: 'SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026; Webull price and FY2025 EPS where SEC share tags are missing; minority interest at book (MPLX public units worth ~$21B at market: TODO)'
 notes: Lean deep dive 2026-12-21. Largest US refiner + MPLX midstream.
 market:
-  price: 364.73  # USD per share
-  price_date: "2026-12-23"
+  price: 366.14  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 280.0
 balance_sheet:

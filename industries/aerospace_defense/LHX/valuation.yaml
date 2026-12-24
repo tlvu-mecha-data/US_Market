@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; L3Har
 notes: "Q3 2026: revenue $6.06B (+7%, organic +9%), GAAP EPS $3.28 (+33%), FCF $1.26B (+195%), orders $19.3B, book-to-bill 3.2x, record backlog $53.2B. FY2026 guide: revenue $23.5-23.7B, GAAP EPS $12.25-12.35, FCF $3.0B. 9M 2026: $973M net from subsidiary Series A preferred (government strategic investment in the missile solutions unit); planned MSL public offering; buybacks $598M 9M. Debt $11.0B, cash $3.0B (2 Oct 2026)."
 
 market:
-  price: 274.41  # USD per share
-  price_date: "2026-12-23"
+  price: 274.75  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 188
 

@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025 income, quarters Q4 2025-Q3 2026, Q3 2026 balan
 notes: "Deep dive 2026-12-22 (Duet small cap lane). Israeli maker of aesthetic (skin tightening, body shaping) devices. Owner earnings ~$55m = TTM operating income ~$66m after ~15% tax, interest on cash left out because cash is counted in EV [Inference]. Cyclical consumer spending: we use today's lower level, not the 2022-23 peak."
 
 market:
-  price: 12.16  # USD per share
-  price_date: "2026-12-23"
+  price: 12.22  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 58.2
 

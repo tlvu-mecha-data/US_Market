@@ -12,8 +12,8 @@ source: "Webull annual income statements and cash flows 2021-2025 and Sep 2026 b
 notes: "Revenue (SEK bn) 2021-25: 232.3, 271.5, 263.4, 247.9, 236.7. Net income: 22.7, 18.7, -26.4 (impairments, mostly Vonage), 0.02, 28.4 (incl. SEK 5.3bn unusual gains). Normalised EPS (Webull) SEK 7.07, 6.65, -0.28, 3.67, 7.39. 2025: operating cash 33.0, capex 3.8, dividends 9.5. Sep 2026 (SEK bn): cash 51.1, short investments 7.7, long-term investments 50.1, debt 45.3 incl leases, equity 111.3. ADR 52-week range $8.94-13.55."
 
 market:
-  price: 10.71  # USD per share
-  price_date: "2026-12-23"
+  price: 10.77  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 3330
 

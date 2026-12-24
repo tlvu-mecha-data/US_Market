@@ -14,8 +14,8 @@ notes: 'TTM EPS $7.06 (9.2x), book $122.92/share (0.53x), dividend $1.52 (2.3%).
   below book: diluted shares fell from 134m (2016) to ~44m (2026), so book per share rose from $50.76 to $125.33 (~10% a year) even with modest ROE. Company''s ''adjusted book value'' adds unearned premiums
   [Reference, not checked], which would make the discount larger. ''keep'' set high (0.9) because buybacks below book add more to book per share than retaining the money would. Normal ROE 8%.'
 market:
-  price: 65.54  # USD per share
-  price_date: "2026-12-23"
+  price: 65.98  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 44.0
 history:

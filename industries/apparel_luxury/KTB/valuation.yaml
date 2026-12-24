@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K and latest 10-Q (TTM); Webull price
 notes: Lean deep dive 2026-12-21. Wrangler, Lee, Helly Hansen; debt ~2.7x EBITDA after the deal.
 market:
-  price: 71.52  # USD per share
-  price_date: "2026-12-23"
+  price: 70.51  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 54.6
 balance_sheet:

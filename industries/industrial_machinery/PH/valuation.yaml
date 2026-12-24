@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts (FY2026 10-K total debt $9,520m; 10-Q Q1 FY2027 short-term $2,800m, cash $711m); Webull price
 notes: Lean deep dive 2026-12-18. Serial acquirer (Meggitt 2022, Curtis 2025); aerospace ~1/3 of sales.
 market:
-  price: 954.22  # USD per share
-  price_date: "2026-12-23"
+  price: 955.70  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 128
 balance_sheet:

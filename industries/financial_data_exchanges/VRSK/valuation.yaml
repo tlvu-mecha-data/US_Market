@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts + Verisk 10-K FY2025 (filed 2026-02-18), 10-Q Q3
 notes: "Deep dive 2026-12-17. Insurance-only since 2023 (energy, financial services, 3E and marketing units sold 2022-2025). Retained test per share FAILS: $0.13 per $1 on adjusted EPS (2022-TTM), $0.09 on GAAP EPS (2015-2025). Equity negative since Q1 2026 (debt-funded $1.9B buyback), ROE not meaningful. Court order (Aug/Oct 2026) forces Verisk to keep trying to buy AccuLynx for $2.35B if the FTC clears it."
 
 market:
-  price: 212.48  # USD per share
-  price_date: "2026-12-23"
+  price: 215.45  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 128.5  # 127.8m outstanding (Webull) + ~0.7m options/RSUs [Inference]; Q3 2026 diluted average 129.2m (falling with the ASR)
 

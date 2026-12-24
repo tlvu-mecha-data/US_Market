@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026 and quarterly Q2 FY2026-Q2 FY202
 notes: "Deep dive 2026-12-18 (Duet thread). TTM to Sep 2026: revenue $30.7M, operating income $19.0M, net income $17.9M, EPS $3.69. Q1 FY2027 (Jun 2026) was a record $11.0M quarter (+81%); Q2 fell back to $5.8M (-8% y/y) as one customer rescheduled orders and defense sales dipped. Cash and investments $44.4M, no debt. Dividend $4.00/yr."
 
 market:
-  price: 82.43  # USD per share
-  price_date: "2026-12-23"
+  price: 81.65  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 4.85   # Q2 FY2027 diluted average 4.851M
 

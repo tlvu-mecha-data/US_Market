@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; c
 notes: "Deep dive 2026-12-19 (Duet thread). Shares are split-adjusted (3-for-1, April 2021). Valspar bought June 2017 (~$9.3B incl. debt) with new debt; FY2017 NI includes a ~$566M one-off US tax-reform gain. Suvinil (BASF Brazil architectural paint, ~$525M sales) bought Oct 2025. New Cleveland HQ and R&D center opened 2025 (capex peaked 2023-2025)."
 
 market:
-  price: 344.29  # USD per share
-  price_date: "2026-12-23"
+  price: 346.83  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 242.8  # Q3 2026 diluted average; 241.6m outstanding at 30 Sep 2026
 

@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Valero Q3 20
 notes: "Q3 2026: EPS $23.89 (adjusted $23.90 vs $3.66); refining operating income $8.78B, margin $39.24/bbl vs $13.14; throughput 2.97M bbl/d. Renewable diesel (DGD JV) op. income $353M, ethanol $272M. Op. cash $6.93B; capex $432M; returned 52% of adjusted op. cash. Cash $9.84B, debt $8.58B + finance leases $2.42B; net debt/cap 4%. Minority = Darling's 50% of Diamond Green Diesel. Shares 279M (414M in 2019)."
 
 market:
-  price: 367.29  # USD per share
-  price_date: "2026-12-23"
+  price: 365.52  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 279
 

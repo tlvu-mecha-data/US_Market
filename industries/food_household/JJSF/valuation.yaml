@@ -13,8 +13,8 @@ source: "Webull annual FY2021-FY2026 (Sept year end), FY2026 year-end balance sh
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). SuperPretzel soft pretzels, ICEE frozen drinks, churros and frozen desserts sold to stadiums, schools, theaters and stores. Sales $1.14B (FY2021) to $1.52B (FY2026), down 4% in FY2026. Operating income $89m in FY2026 before a $5m gain (peak $118m FY2024). Owner earnings ~$65m: net income ~$70m less ~$5-10m of capital spending above depreciation (ICEE machines) [Inference]. No debt, $90m cash. Pays out most profit as dividends ($3.20 a share)."
 
 market:
-  price: 90.70  # USD per share
-  price_date: "2026-12-23"
+  price: 91.44  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 18.9   # FY2026 diluted average
 

@@ -13,8 +13,8 @@ source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV); Webull Q4 2025
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Custody bank valued on COMMON book: equity $43.58B less preferred $4.26B = $39.32B / 672.9m shares = $58.43 (Q3 2026, Webull). TTM EPS $9.05; ROE on
   start-of-year common equity 15% (2025), 10-yr avg ~11%, worst 6.7% (2022).'
 market:
-  price: 141.28  # USD per share
-  price_date: "2026-12-23"
+  price: 142.04  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 687
 history:

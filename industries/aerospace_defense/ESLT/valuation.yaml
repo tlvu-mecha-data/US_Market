@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025, Q3 2026 balance sheet and trail
 notes: "Lean deep dive 2026-12-22 (Duet large lane, found on a final check for US-listed lane names over $15B). Israeli defense electronics, drones, munitions, artillery, C4I; customers Israel MoD, Europe, US (Elbit America). Revenue $4.5B (2019) to $7.9B (2025); net income $228M to $534M. 2025: ~$573M raised in a share offering (shares 44.5m -> 46.4m). Sep 2026: cash and short-term deposits $1.23B, debt $0.33B. Webull trailing EPS $14.17 (~$0.66B)."
 
 market:
-  price: 844.39  # USD per share
-  price_date: "2026-12-23"
+  price: 833.98  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 46.9
 

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Webul
 notes: "Lean deep dive 2026-12-22 (Duet large lane, US $5-15B list). Fire service breathing apparatus (SCBA), fixed and portable gas detection, industrial head protection. Legacy product-liability (coal dust/cumulative trauma) charges in 2021 ($185M) and 2023 ($140M, transfer of the liabilities to a third party). A 2026 acquisition lifted goodwill+intangibles from $1.03B to $1.60B and debt from $0.58B to $1.12B (Sep 2026) [Fact: Webull; deal not identified, TODO]. Trailing EPS $7.78."
 
 market:
-  price: 190.29  # USD per share
-  price_date: "2026-12-23"
+  price: 190.66  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 39.2
 

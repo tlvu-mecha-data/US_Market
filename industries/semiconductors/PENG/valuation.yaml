@@ -15,8 +15,8 @@ source: "Webull annual statements FY2023-FY2026 (years end late Aug), quarters F
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Formerly SGH (SMART Global). FY2026 net income lifted by a $58M tax benefit in Q4. $203M of redeemable preferred stock (sold to SK Telecom in 2024 [Reference]) treated as debt-like; basic shares used (Q4 diluted count 71.6M includes the preferred as if converted)."
 
 market:
-  price: 40.45  # USD per share
-  price_date: "2026-12-23"
+  price: 39.88  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 61.0   # 60.2M basic + ~0.8M awards; preferred counted as debt-like instead
 

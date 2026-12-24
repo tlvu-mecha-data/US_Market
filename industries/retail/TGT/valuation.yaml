@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 (Target fiscal years, ending lat
 notes: "Deep dive 2026-12-22 (Duet). Q3 FY2026: net sales 27.1B (+7.1%), comparable sales +5.6% (stores +4.6%, digital +9.8%), GAAP and adjusted EPS $2.65 (vs $1.78 adjusted), operating margin 6.2%; included $301M pretax tariff refunds ($0.50/share). FY2026 guide: sales ~+6%, operating margin ~6.2% (~1.1 pt from tariff refunds), EPS $10.65-11.40 incl. ~$2.14 of tariff refunds (so ~$8.50-9.25 underlying). Q3 buybacks $251M at $155.49; $8.0B authorization left; dividend $4.64/yr. FY2027 capex plan $5-6B. 31 Oct 2026: debt 15.3B, cash 4.46B."
 
 market:
-  price: 160.39  # USD per share
-  price_date: "2026-12-23"
+  price: 157.95  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 457     # Q3 FY2026 diluted average; 452.7m outstanding
 

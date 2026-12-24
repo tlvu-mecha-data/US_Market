@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Occidental Q
 notes: "Q3 2026: net income to common $1.64B ($1.61/share), adjusted EPS $1.91; op. cash before working capital $4.1B, FCF $2.8B, capex $1.3B; production 1,427 Mboe/d; realized oil $85.91/bbl (elevated by Middle East supply shocks). Principal debt cut $1.8B in Q3 to $10.0B; $10.4B repaid in 2026. Q1 2026 had $3.1B income from discontinued operations (OxyChem sale to Berkshire). Preferred $8.29B (Berkshire, 8%) still outstanding; Q3 preferred dividends + redemption premiums $169M."
 
 market:
-  price: 51.93  # USD per share
-  price_date: "2026-12-23"
+  price: 52.54  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1000
 

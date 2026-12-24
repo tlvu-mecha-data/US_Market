@@ -18,8 +18,8 @@ notes: 'TTM EPS $1.69 (10.5x), 2025 EPS $1.47; book $15.31/share (1.16x; no pref
   Jan 2026 shows only the new $75m buyback; filings are the usual 10-Qs and 10-K; no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read the filings, so the
   rise in loan loss provisions is not explained.'
 market:
-  price: 17.80  # USD per share
-  price_date: "2026-12-23"
+  price: 18.01  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 96.93
 history:

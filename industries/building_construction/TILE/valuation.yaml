@@ -15,8 +15,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   for offices, schools and hospitals, sold worldwide [Reference]. Debt cut from ~$560M to $141M since 2020 [Fact/Inference].
   Loss in 2020 from a goodwill write-off [Fact].
 market:
-  price: 28.42  # USD per share
-  price_date: "2026-12-23"
+  price: 28.62  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 58.5
 balance_sheet:

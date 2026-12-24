@@ -14,8 +14,8 @@ source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane). Revenue $79M (2022), $87M, $170M, $252M (2025), ~$350M TTM (Q3 2026 $96M). Operating profit -$10M, $0.1M, $24M, $41M, ~$56M TTM (Webull includes ~$5M of interest income); Q3 2026 dipped to $10M as margins fell. Cash $164M, no debt. Diluted shares 27.3M (2022) -> 35.6M (Q3 2026)."
 
 market:
-  price: 31.67  # USD per share
-  price_date: "2026-12-23"
+  price: 31.70  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 35.6   # diluted average Q3 2026
 

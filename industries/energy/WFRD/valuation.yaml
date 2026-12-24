@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Oilfield services: drilling and well construction, completions, production and well intervention in ~75 countries [Reference]. Went through bankruptcy in 2019 and lost money 2020-21; profitable since 2022, with debt cut from ~$2.9B to $1.48B [Fact/Inference]. Agreed in Dec 2026 to buy InflowControl (Norway) [Reference: Webull news]."
 market:
-  price: 84.05  # USD per share
-  price_date: "2026-12-23"
+  price: 85.29  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 72.5
 balance_sheet:

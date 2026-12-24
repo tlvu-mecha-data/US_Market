@@ -15,8 +15,8 @@ source: "Webull annual statements FY2017-FY2026 and Q1 FY2027 (data.sec.gov bloc
 notes: "Deep dive 2026-12-18 (Duet thread). 10-for-1 split June 2026. Q1 FY2027 (Sep 2026): revenue $4,136M, GAAP EPS $1.18; Q2 guide $4.7B +/- $0.2B, EPS $1.41. China 29.8% of FY2026 revenue, 34.5% of Q1 FY2027. Services ~23% of revenue. Buyback authorization left ~$8.8B."
 
 market:
-  price: 140.57  # USD per share
-  price_date: "2026-12-23"
+  price: 138.60  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1311.1 # Q1 FY2027 diluted average
 

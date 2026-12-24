@@ -14,8 +14,8 @@ source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K fig
 notes: TTM EPS $1.94 (37x) is held down by depreciation and amortisation of bought leases. Owner earnings ~$700m before interest = operating cash flow $504m (FY2025; tenants pay upkeep under net leases)
   + $129m interest paid, nudged up ~10% for 2026 asset growth. $175m preferred counted as debt. Growth uses per-share AFFO growth (~4.5%), since acquisitions are funded with new shares.
 market:
-  price: 73.10  # USD per share
-  price_date: "2026-12-23"
+  price: 74.06  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 130.7
 history:

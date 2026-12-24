@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; C.H. Robinso
 notes: "Q3 2026 revenue $5.36B (+29.5%), adjusted gross profit $808M (+14.5%), adjusted operating margin 33.6%, GAAP EPS $1.67, adjusted $1.80 (+29%). YTD adjusted EPS $4.75; CFO only $229M YTD (working capital up on higher freight rates). Headcount -10% y/y (AI productivity). Buybacks $640M YTD. RXO deal: $17.25 cash + 0.0856 CHRW share per RXO share (~$30.25), implied $5.8B, ~$300M synergies, close 1H 2027. Valued standalone here; re-value after close."
 
 market:
-  price: 147.37  # USD per share
-  price_date: "2026-12-23"
+  price: 147.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 118
 

@@ -18,8 +18,8 @@ notes: 'Formed when Berkshire Hills Bancorp and Brookline Bancorp combined in 20
   buyback plan, Q1 2026 adjusted EPS missing estimates, and a CRE-to-capital ratio cut to 295% (Q3 call summary); filings list is routine 10-Q/10-K; no going-concern, delisting or auditor-change notice
   seen; did not read the filings.'
 market:
-  price: 27.00  # USD per share
-  price_date: "2026-12-23"
+  price: 27.31  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 84.32
 history:

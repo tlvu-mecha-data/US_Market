@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Time Warner bought 2018, WarnerMedia spun off April 2022, DirecTV stake sold 2025: revenue and equity before 2022 are not comparable. Large write-downs in 2020 and 2022; Mexico wireless impairment $2.6B in Q3 2026. Spectrum mostly in investing (C-band ~$23B 2021, EchoStar ~$23B 2026), not in capex."
 
 market:
-  price: 24.18  # USD per share
-  price_date: "2026-12-23"
+  price: 24.44  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 6844   # Q3 2026 diluted average (Webull)
 

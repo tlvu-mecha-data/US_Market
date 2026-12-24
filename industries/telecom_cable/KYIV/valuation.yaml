@@ -12,8 +12,8 @@ source: "Deeper look 2026-12-23: Kyivstar 3Q26 release (Nov 6 2026, via stockana
 notes: "Revenue 2023-25: 915, 919, 1,157; quarters to Sep 2026 321, 323, 339, 349 (TTM ~1,332). Operating profit 363, 348, 274 (2025 after 170 of listing costs); TTM ~475. Operating cash 413, 430, 558; capex 143, 248, 333 (TTM ~316); D&A 166-213. Sep 2026: cash 436 + short-term investments 135, debt 543, equity 1,482; ~232M diluted shares; parent VEON holds most of the shares [Reference]. Normalized OE [Inference]: operating profit ~$470M x 0.82 (Ukraine 18% tax) = 385 + D&A 213 - capex ~310 = ~$288M. Deeper look Dec 23: TTM operating profit 475 (114, 113, 127, 121) x 0.82 = 390 + TTM D&A 244 - capex ~316 = ~$318M. Company says net debt including leases $66M (Sep 30 2026), so leases of ~94 added on top of Webull debt to match. VEON owns 83.6% after the Feb 2026 secondary at $10.50."
 
 market:
-  price: 12.52  # USD per share
-  price_date: "2026-12-23"
+  price: 12.51  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 232
 

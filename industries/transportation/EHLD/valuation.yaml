@@ -12,8 +12,8 @@ source: "Webull annual statements, latest quarters and balance sheet (company fi
 notes: "Spun off 2025; FY2022-24 are predecessor figures (no tax line, same share count). Revenue 2022-25: 24.5, 16.5, 15.6, 13.2; operating income 14.3, 8.0, 3.8, 14.7 (2025 includes a 10.2 one-off gain, so ~4.5 underlying). Quarters 2026: 7.6, 8.6, 8.3 revenue; 2.7, 4.6, 3.7 operating income. 2025 capex 32 (ship purchase). Sep 2026: cash 18.2, debt 28.4, equity 29.0; 2.82M shares, only ~1.1M trade freely. Normalized OE [Inference]: operating income over the cycle ~6.5 (2022-26 average without the gain) less ~2 a year to replace aging ships = ~4.5; shipping profits are not taxed in most of its flag countries [Inference]."
 
 market:
-  price: 11.0
-  price_date: "2026-12-22"
+  price: 11.10  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2.82
 

@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual FY2022-FY2026 (Sep year end), 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K FY2026 for buyer/seller cash held and stock pay. Risk screen not done (SEC site blocked)."
 notes: "Online auction marketplaces for surplus and salvage goods (GovDeals, AllSurplus, Machinio). Owner earnings about 35m = FY2026 operating income 48.8m after 28% tax; capex about D&A. About 120m of cash treated as money owed to sellers (payables 113m) [Inference]."
 market:
-  price: 34.40  # USD per share
-  price_date: "2026-12-23"
+  price: 34.47  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 32.6
 balance_sheet:

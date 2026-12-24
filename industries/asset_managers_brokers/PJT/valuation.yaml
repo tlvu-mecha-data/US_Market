@@ -15,8 +15,8 @@ notes: 'TTM EPS $7.09 (18x), dividend $1.00 (0.8%), plus buybacks. Owner earning
   as revenue rose from $0.58bn (2018) to $1.71bn (2025); mid-cycle set below 2025. Shares ~41m including partnership units (Class A 25.2m; minority interest not added again). Sept 2026: no debt; cash and
   investments ~$0.77bn are about matched by ~$0.78bn of accrued pay, so none is counted. Price down from a 52-week high of $194.'
 market:
-  price: 129.57  # USD per share
-  price_date: "2026-12-23"
+  price: 131.20  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 41
 history:

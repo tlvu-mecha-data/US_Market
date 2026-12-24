@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Safariland body armor, holsters, bomb disposal suits and gear. IPO Nov 2021. Deals: ~$55M (2022), ~$142M (2024), ~$90M (2025), funded by new shares ($91.8M in 2024) and debt (+$84M in 2024 and 2025). Shares 34.6M (2020) -> 42.9M (Sep 2026). Chairman/CEO Warren Kanders controls the company."
 
 market:
-  price: 32.54  # USD per share
-  price_date: "2026-12-23"
+  price: 32.49  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 43.4
 

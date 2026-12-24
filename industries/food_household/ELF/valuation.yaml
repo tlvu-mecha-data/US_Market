@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2026 (March years) and quarters to Se
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Fiscal year ends March. FY2026 includes the Rhode deal ($585m new debt) and a $57.6m 'other operating' charge in the March 2026 quarter (TODO: confirm, likely deal-related). Stock pay is large and is treated as a cost."
 
 market:
-  price: 97.26  # USD per share
-  price_date: "2026-12-23"
+  price: 96.14  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 60.1   # Sep 2026 quarter diluted average
 

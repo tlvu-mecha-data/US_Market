@@ -12,9 +12,9 @@ source: 'SEC EDGAR: latest annual report, latest quarterly report or results rel
 notes: 'Owner earnings: 2026 guidance midpoint for adjusted EBITDA 1,055, less share pay 25 and depreciation and amortisation ~230 = 800, taxed
   at 24% = 608, less ~50 because upkeep spending runs above depreciation [Inference]. Minority owners earn ~34 a year, counted at 400.'
 market:
-  price: 71.8
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 71.93  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 159.2
 balance_sheet:
   period: Q3 2026

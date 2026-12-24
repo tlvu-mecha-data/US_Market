@@ -17,8 +17,8 @@ notes: Duet revisit of a Too hard name (2026-12-22). Moen faucets and showers, T
   Lock and Yale/August smart locks. Net income 2020-22 includes the cabinets business spun off in Dec 2022 (extra items
   174, 213, 147). Charges of 240 (Q2 2026) and 141 (Q3 2026). Debt 2.30B, cash 0.23B (Sep 2026).
 market:
-  price: 45.52  # USD per share
-  price_date: "2026-12-23"
+  price: 45.61  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 119.3
 balance_sheet:

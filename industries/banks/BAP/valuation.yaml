@@ -13,8 +13,8 @@ source: Webull annual financial indicators FY2020-25 (PEN), Dec 22 snapshot (USD
 notes: Lean deep dive 2026-12-22 (Duet third group). History in PEN per share; valuation in USD (Webull book $145.45, FY2025 EPS $25.90, TTM $27.74). ROE 1.3% (2020 COVID provisions), 13.7-18.7% since.
   Sustainable ROE 16% [Inference]. 2019 book set equal to 2020 (no data).
 market:
-  price: 347.70  # USD per share
-  price_date: "2026-12-23"
+  price: 349.08  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 79.4
 history:

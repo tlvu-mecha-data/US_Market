@@ -14,8 +14,8 @@ source: "Webull quarters Q4 FY2026-Q3 FY2027 (years end Jan 31) and Q3 FY2027 ba
 notes: "Second look 2026-12-22 (Duet, mid/small tech lane; was Too hard as too expensive to value). Revenue ~$634M TTM (quarters $150M, $159M, $161M, $164M). GAAP operating profit $2.8M, $21.1M, $13.6M, $20.1M; TTM ~$58M after stock pay. Debt $338M incl. $50M leases, cash $99M, minority $22M (Japan venture). Diluted shares 116.6M -> 106.1M after buybacks. ~$1.08B goodwill from the SimpleNexus purchase."
 
 market:
-  price: 17.73  # USD per share
-  price_date: "2026-12-23"
+  price: 18.29  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 106.1   # diluted average Q3 FY2027
 

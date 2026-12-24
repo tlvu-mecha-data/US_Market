@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2026 (years end 30 June), quarters to
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 5). Connected-fitness bikes, treadmills and app subscriptions; most gross profit now from subscriptions [Reference]. Sales $4.0B (FY2021) to $2.45B (FY2026), still falling ~2% a year. Cost cuts turned operating profit positive in FY2026 ($161M) and $116M in Q1 FY2027 alone. Large non-cash costs (mostly stock pay, ~$300M/yr non-cash items in cash flow) are already in GAAP operating profit. Diluted average 525M in Q1 FY2027 includes convertible notes counted as shares; we use ~455M (445.6M outstanding plus options) and keep the full $1.3B debt to avoid counting the notes twice [Inference]. Equity negative (blank)."
 
 market:
-  price: 5.76  # USD per share
-  price_date: "2026-12-23"
+  price: 5.75  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 455    # see notes
 

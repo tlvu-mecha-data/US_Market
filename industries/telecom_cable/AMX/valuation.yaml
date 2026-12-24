@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026, in MXN 
 notes: "Deep dive 2026-12-21 (Duet thread). All money converted from MXN at a flat 18.0 per USD, so ratios match the peso figures; real USD history differs as the peso moved. Leases (mostly towers from Sitios Latinoamerica, spun off 2022) treated as rent: lease payments (~MXN 34B a year in financing) deducted from owner earnings, lease liabilities (MXN 180B) left out of debt. 2021 net income includes the TracFone sale gain (~MXN 124B). Equity history = Webull book value per ADR x shares / 20."
 
 market:
-  price: 25.42  # USD per share
-  price_date: "2026-12-23"
+  price: 25.49  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2961   # ADR equivalents: Q3 2026 diluted average 59,224m shares / 20 (Webull)
 

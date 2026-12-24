@@ -21,9 +21,9 @@ notes: 'Figures are per ADS; Webull''s annual and quarterly statements are in Ch
   no going-concern, delisting or reverse split found. Third look: the 2025 DPS of 0.306 in hist is USD per ADS (company Q1 2026 release), not CNY like the other years; cash dividends paid in 2025 were CNY
   510.2m (Webull cash flow). The hist row now shows CNY 2.14 per ADS: US$0.306 converted at about 7.0 yuan per dollar, from Webull''s 2025 EPS of CNY 9.53 vs $1.36 per ADS [my calculation].'
 market:
-  price: 2.96
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 3.03  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 243.29
 history:
 - year: 2016

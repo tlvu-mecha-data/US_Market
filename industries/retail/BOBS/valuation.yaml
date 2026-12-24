@@ -12,9 +12,9 @@ source: 'SEC EDGAR: latest annual report, latest quarterly report or results rel
 notes: 'Owner earnings: Nine-month operating income 154.8 includes 42.8 of one-time tariff refunds; without them ~112, ~160 a year, taxed at 25%.
   New-store spending above depreciation counted as growth.'
 market:
-  price: 19.05
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 18.81  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 133.3
 balance_sheet:
   period: Q3 2026

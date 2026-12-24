@@ -13,8 +13,8 @@ source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); 
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Custody for institutions + wealth management for rich families. Webull book includes ~$0.9B preferred [Inference]; common book ~$68.80 used. TTM EPS
   $12.76 likely includes one-off gains [Inference: 2025 EPS $8.74]; normal EPS ~$9.60 (14% ROE). 10-yr ROE avg 13.0%, worst 9.8%; per-share retained test 8.2c (fails).'
 market:
-  price: 155.74  # USD per share
-  price_date: "2026-12-23"
+  price: 156.54  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 192
 history:

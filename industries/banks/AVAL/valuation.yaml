@@ -19,8 +19,8 @@ notes: 'Colombian banking holding company; accounts in COP. Price, book and shar
   since Jan 2026 shows a Citi downgrade to neutral and a Q4 2025 miss; recent 6-Ks are a local note interest payment and an internal merger of trust subsidiaries into Aval Fiduciaria; no delisting, going-concern
   or regulator action seen; the 20-F was not read and the cause of this year''s price fall was not found.'
 market:
-  price: 3.30  # USD per share
-  price_date: "2026-12-23"
+  price: 3.36  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1187.17
 history:

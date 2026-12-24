@@ -12,8 +12,8 @@ source: "Webull annual statements FY2022-FY2026 (year ends Jan 31), Q3 FY2027 ba
 notes: "EPS FY2022-26 -$0.36, -0.49, 0.35, 5.08 (tax benefit ~$840M), 1.48; TTM $1.81. Revenue ~3.2B in FY2026 (+~8%, approximate). FY2026: operating cash 1,165, capex 106, buybacks 827. Q3 FY2027: cash and investments 774 plus long-term 198, no debt, equity 1,673, 186.1m shares."
 
 market:
-  price: 79.55  # USD per share
-  price_date: "2026-12-23"
+  price: 80.84  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 190
 

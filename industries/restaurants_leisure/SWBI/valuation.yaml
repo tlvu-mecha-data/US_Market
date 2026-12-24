@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (years end 30 April), quarters t
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Cyclical: sales $1,059M (FY2021 boom) vs ~$475-535M in normal years. Bought Savage Arms on 21 Oct 2026 for ~$160M: ~9.0M new shares at $13.62 plus $37.5M cash; Savage ~$160M sales, company expects ~$18M extra yearly EBITDAS [Reference]; seller JDH Capital now owns ~16.7% with a board seat. FY2027 sales guidance raised to $681M (Webull news). American Outdoor Brands spun off Aug 2020 (equity drop FY2021)."
 
 market:
-  price: 16.73  # USD per share
-  price_date: "2026-12-23"
+  price: 16.68  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 54.0   # shares outstanding after the Savage deal (Webull total shares 53.99M)
 

@@ -14,8 +14,8 @@ notes: 'TTM EPS $1.69 (8.9x), book $19.42/share (0.77x), dividend $0.48 (3.2%). 
   2017, Howard 2022, UB Bancorp 2022). EPS $0.78 (2016) to $1.56 (2025), $1.69 TTM. Price near its 52-week low ($14.64). Normal ROE 9.0%: checked against the Sept 2026 10-Q (9-month EPS $1.23, ROE ~8.6%
   annualized; full-cycle average ~7.8%), so the earlier 9.5% was too generous. Unrealized losses on held-to-maturity bonds of $383m (~$1.09 a share) are not in book value; no preferred stock; 350.8m shares.'
 market:
-  price: 15.09  # USD per share
-  price_date: "2026-12-23"
+  price: 15.16  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 351
 history:

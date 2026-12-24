@@ -14,8 +14,8 @@ source: "Webull annual 2020-2025 (MXN) income, cash flow 2023-2025, Q3 2026 bala
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Holding company: OXXO convenience stores and fuel (100%), ~47% of Coca-Cola FEMSA (KOF, consolidated), health stores, digital (Spin). Sold most of its Heineken stake in 2023 (MXN 32bn extra item). Outside holders (mainly KOF's public owners) take ~41% of group profit. Owner earnings ~MXN 30bn (~$1.66bn) = operating profit MXN 70bn after ~30% tax, capex ~ D&A, less the outside holders' share [Inference]."
 
 market:
-  price: 121.40  # USD per share
-  price_date: "2026-12-23"
+  price: 121.66  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 340.7
 

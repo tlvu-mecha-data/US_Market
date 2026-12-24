@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual 2021-2025 income, 2024-2025 cash flow, 30 Sep 2026 balance sheet; snapshot. Foreign filer (Israel). TODO: need 20-F for subscriber counts and Brazil exposure. Risk screen of filings not done (SEC site blocked)."
 notes: "Vehicle tracking, stolen-car recovery and fleet telematics subscriptions in Israel, Brazil and other markets. Owner earnings about 57m = 2025 operating income 77m after 20% tax, less capex above D&A (about 3m) and minority share (about 2m) [Inference]."
 market:
-  price: 52.46  # USD per share
-  price_date: "2026-12-23"
+  price: 52.58  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 19.9
 balance_sheet:

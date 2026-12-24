@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   additives, personal care and home care ingredients, and oilfield chemicals [Reference]. No debt and $252M cash (Sep 2026)
   [Fact]. Oilfield sales are the swing part.
 market:
-  price: 75.63  # USD per share
-  price_date: "2026-12-23"
+  price: 75.88  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 24.8
 balance_sheet:

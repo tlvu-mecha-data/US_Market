@@ -16,8 +16,8 @@ notes: 'TTM EPS $2.79 (8.7x), book $26.69/share (0.91x; equity $552.7m on 20.71m
   equity. Risk screen: CEO Dennis Shaffer retired Aug 2026, Chuck Parcher (bank president) took over; brokered funding cut by $276m over eight quarters (Q2 call); DA Davidson cut its target to $30 (Dec
   15, 2026); no going-concern, merger, auditor or regulator items found in news; I did not read the 10-Q.'
 market:
-  price: 24.38  # USD per share
-  price_date: "2026-12-23"
+  price: 24.69  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 20.71
 history:

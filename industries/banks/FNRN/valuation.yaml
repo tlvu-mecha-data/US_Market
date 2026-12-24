@@ -11,8 +11,8 @@ updated: '2026-12-23'
 source: Webull annual indicators and Dec 23 snapshot; company Q3 2026 release (see research.md)
 notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share (Webull). Sustainable ROE 11.0% [Inference]: ROE 9-15% 2020-25.'
 market:
-  price: 14.70  # USD per share
-  price_date: "2026-12-23"
+  price: 14.80  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 16.289
 history:

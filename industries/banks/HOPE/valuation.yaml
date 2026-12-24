@@ -13,8 +13,8 @@ source: Webull annual income statements and indicators FY2016-FY2025 (company 10
 notes: TTM EPS $1.05, book $17.67/share, price $10.64. Lean pass (Duet consumer mid/small
   lane, overflow on small financials).
 market:
-  price: 10.57  # USD per share
-  price_date: "2026-12-23"
+  price: 10.69  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 127.8
 history:

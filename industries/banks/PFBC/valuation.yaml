@@ -17,8 +17,8 @@ notes: 'TTM EPS $10.83 (8.0x), book $66.85/share (1.30x; no preferred stock), di
   call summaries and analyst targets (Piper Sandler Overweight $130, Stephens Equal-Weight $110); no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read the
   10-Q, so the size of problem loans and commercial real estate exposure is not checked.'
 market:
-  price: 88.45  # USD per share
-  price_date: "2026-12-23"
+  price: 89.27  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 11.85
 history:

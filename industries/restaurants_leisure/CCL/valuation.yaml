@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2026 (years end 30 Nov), balance shee
 notes: "Deep dive 2026-12-22 (Duet). FY2026: revenue $27.7B, net income $2.97B, EPS $2.16 (adj. $2.28, adj. net income $3.13B), adj. EBITDA $7.17B, net yields ~+2.4% cc, op. cash flow $6.63B, capex $2.92B; debt cut $3.6B to $23.1B, net debt/EBITDA 3.1x; $2.2B returned ($819M dividends, 70M shares bought). FY2027 guide: net yields ~+2.8% cc, capacity ~+0.5%, adj. EPS ~$2.50, adj. net income ~$3.37B, adj. EBITDA ~$7.43B, capex ~$1.9B newbuild + ~$2.8B other, quarterly dividend $0.20 (+33%). Cash $0.8B (30 Nov 2026)."
 
 market:
-  price: 30.40  # USD per share
-  price_date: "2026-12-23"
+  price: 30.51  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1374   # FY2026 diluted average (Webull); 1,335M shares outstanding
 

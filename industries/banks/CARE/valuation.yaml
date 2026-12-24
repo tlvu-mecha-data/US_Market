@@ -18,8 +18,8 @@ notes: 'TTM EPS $5.92 (4.3x) is inflated by one-offs in the first half of 2026: 
   2026), then a Freedom Broker upgrade (Dec 2026); no going-concern, delisting, reverse-split or auditor items; the Q3 10-Q excerpt did not name the borrower behind the 2026 gains, and nonaccrual loans,
   regulatory agreements and litigation were not read.'
 market:
-  price: 25.57  # USD per share
-  price_date: "2026-12-23"
+  price: 25.68  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 22.09
 history:

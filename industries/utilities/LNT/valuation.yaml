@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; Alliant Energy Q3 2026 results 
 notes: "Q3 2026 GAAP and ongoing EPS $1.52. 2026 ongoing EPS narrowed to $3.41-3.46; 2027 $3.63-3.73 (~+8%). Capex 2027-2030 $15.9B (+19% vs prior plan), 2026 $2.86B. 3.4 GW contracted data-center demand. 2027 dividend target $2.25 (from $2.14). Long-term growth target and equity needs not in the release (TODO). Income tax credits (wind/solar) lift GAAP net income (negative tax 2024-25)."
 
 market:
-  price: 70.40  # USD per share
-  price_date: "2026-12-23"
+  price: 71.31  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 259
 

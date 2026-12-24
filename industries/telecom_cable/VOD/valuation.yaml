@@ -12,8 +12,8 @@ source: "Webull annual statements FY2022-FY2026 (year to March; reported in EUR,
 notes: "Revenue (EUR bn) FY22-26: 37.0, 37.7, 36.7, 37.4, 40.5. Net income: 2.2, 11.8 (Vantage Towers/other gains), 1.1, -4.2 (EUR 5.0bn unusual charges), -0.4. FY2026: operating cash 14.3, capex 7.3, interest paid 2.3, dividends 1.1, buybacks 2.0, debt repaid 6.3. March 2026 (EUR bn): cash 6.5, short investments 9.3, long-term investments 8.6, borrowings 37.6 plus leases 9.6, minority 3.7, equity 54.4. ADR 52-week range $12.38-17.39."
 
 market:
-  price: 16.19  # USD per share
-  price_date: "2026-12-23"
+  price: 16.35  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2317
 

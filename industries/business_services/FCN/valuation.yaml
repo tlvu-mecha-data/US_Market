@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Deep dive 2026-12-21 (Duet). 9M 2026: revenue $2,989M, net income $178.9M, EPS $6.22 (adj. $7.79); Q3 special charge $46.0M (staff cuts, ~$80M yearly savings); litigation costs vs. Orszag $11.1M YTD. FY2026 guide: revenue $3.94-4.10B, GAAP EPS $7.55-8.05, adj. EPS $9.50-10.00. Buybacks $605.3M 9M 2026 (after $857M in 2025); $264.7M left. Debt $852M (term loan $300M + revolver), cash $88M. Billable headcount 6,575. SBC $31.6M 9M 2026."
 
 market:
-  price: 205.61  # USD per share
-  price_date: "2026-12-23"
+  price: 207.39  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 27.8   # 27.2M outstanding (Webull Q3 2026) plus ~0.6M dilution
 

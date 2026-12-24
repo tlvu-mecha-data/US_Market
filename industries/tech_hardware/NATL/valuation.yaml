@@ -15,8 +15,8 @@ source: "Webull annual statements FY2023-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Spun off from NCR in Oct 2023 with ~$2.9B debt. Q3 2026 operating costs unusually low ($92M vs ~$150M) — check for a one-off gain. Pension obligations sit in other liabilities (not added; TODO size)."
 
 market:
-  price: 50.27  # USD per share
-  price_date: "2026-12-23"
+  price: 50.56  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 76.1   # diluted average Q3 2026
 

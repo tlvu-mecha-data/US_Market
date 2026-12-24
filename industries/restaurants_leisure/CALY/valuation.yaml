@@ -14,8 +14,8 @@ source: "Webull annual statements 2023-2025 and balance sheets; Q3 2026 results 
 notes: "Second look 2026-12-22 (Duet, mid/small consumer). Callaway, Odyssey and TravisMathew golf clubs, balls and clothing after the 2025-26 Topgolf separation. Continuing operations: revenue $2.13B (2023), $2.08B, $2.06B (2025); operating profit $194M, $153M, $128M [Fact, Webull]. Nine months 2026: net sales $1,737M, income from operations $297.7M, net income from continuing operations $198.8M; FY2026 guidance net sales $2.065-2.078B, adjusted EBITDA $272-280M, Q4 adjusted EBITDA -$53M to -$45M [Fact, Q3 2026 release]. Sep 30, 2026: cash $433.5M, total debt $76M incl. $26M financing leases; equity-method investments $195.2M (not labelled; likely the kept Topgolf stake, TODO: need 10-Q note); $820.1M received in 2026 from selling a business line; ~$135M of buybacks year to date; Q3 diluted shares 183.3M [Fact, Q3 2026 release]."
 
 market:
-  price: 16.81  # USD per share
-  price_date: "2026-12-23"
+  price: 17.11  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 183.3  # Q3 2026 diluted
 

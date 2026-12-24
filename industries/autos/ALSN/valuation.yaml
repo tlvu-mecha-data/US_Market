@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2025 and balance sheet Q3 2026; Q3 20
 notes: "Deep dive 2026-12-21 (Duet). Bought Dana's Off-Highway Drive & Motion business for ~$2.7B, closed 1 Jan 2026. Q3 2026: sales $1,534M (Allison Transmission $881M record, Off-Highway $653M), net income $191M, EPS $2.30 (adj. $2.90), adj. EBITDA $400M (26.1%), adj. FCF $278M. 9M 2026: sales $4,506M, net income $484M, EPS $5.76 (adj. $8.17), adj. EBITDA $1,166M. FY2026 guide: sales $5.975-6.075B, net income $645-685M, adj. EBITDA $1.53-1.58B, OCF $1.11-1.14B, capex $240-260M, adj. FCF $850-900M, incl. ~$125M one-time deal costs. Debt $4,012M, net debt $3,515M (30 Sep 2026); 82.3M shares."
 
 market:
-  price: 123.89  # USD per share
-  price_date: "2026-12-23"
+  price: 125.59  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 83     # 82.3M outstanding (Webull) plus dilution; Q3 2026 diluted ~83M (net income / EPS)
 

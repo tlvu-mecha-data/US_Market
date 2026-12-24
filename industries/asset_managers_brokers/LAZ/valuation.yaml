@@ -15,8 +15,8 @@ notes: 'TTM EPS $1.65 (21x), dividend $2.00 (5.9%). Owner earnings ~$380m [Infer
   earnings ($273m, $231m) are below that average. Sept 2026: debt $2.06bn, cash $1.45bn, of which only ~$0.7bn is counted because about $1bn of bonuses accrue during the year. Shares ~110m diluted (97.7m
   outstanding plus stock awards). Price down from a 52-week high of $56.70.'
 market:
-  price: 34.05  # USD per share
-  price_date: "2026-12-23"
+  price: 34.54  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 110
 history:

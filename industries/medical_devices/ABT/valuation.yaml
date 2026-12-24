@@ -15,8 +15,8 @@ source: "Webull annual statements 2016-2025, Q1-Q3 2026 and Q3 2026 balance shee
 notes: "Deep dive 2026-12-18 (Duet thread). Exact Sciences bought 2026-03-23 (Cancer Diagnostics, Cologuard). Nutrition (~$8.5B sales) to be spun off by end-2027. FY2026 guide: comparable sales ~+6%, adjusted EPS $5.50-5.55. NEC: ~$670m settlement Aug 2026 (Gill verdict + ~2,000 claims); DOJ Sturgis settlement $385m Sep 2026."
 
 market:
-  price: 106.77  # USD per share
-  price_date: "2026-12-23"
+  price: 108.03  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1738   # Q3 2026 diluted average (Webull); 1,732m outstanding
 

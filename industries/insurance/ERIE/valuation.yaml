@@ -14,8 +14,8 @@ source: SEC companyfacts FY2015-FY2025 (cached insurance yearly CSV, peer metric
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Manages the Erie Insurance Exchange (a policyholder-owned P&C insurer in 12 states + DC) for a fee of up to 25% of the Exchange''s premiums; carries
   no underwriting risk. No debt. Controlled by the Hagen family through Class B voting shares. 10-yr ROE avg 28.6%, worst 22.2%. Shares: ~46.2M Class A plus Class B (each converts to 2,400 A) = ~52.3M equivalent.'
 market:
-  price: 250.84  # USD per share
-  price_date: "2026-12-23"
+  price: 254.04  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 52.3
 balance_sheet:

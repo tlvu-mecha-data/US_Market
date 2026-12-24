@@ -14,8 +14,8 @@ notes: 'TTM EPS $6.75 (10.3x), book $73.54/share (0.94x; no preferred stock), di
   and Enterprise Bancorp). Goodwill from deals is large, so tangible returns are higher. Filing check (Q3 2026 10-Q, Dec 22): nine-month EPS $5.23 vs $2.88 (2025 had $27m of deal costs and a $61m provision;
   2026 $3m and $18m); bought back 2.4m shares for $198m; equity $3.45bn on 46.9m shares, no preferred; goodwill and intangibles $1.20bn (tangible book ~$48/share). Buy price unchanged.'
 market:
-  price: 69.59  # USD per share
-  price_date: "2026-12-23"
+  price: 70.51  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 46.3
 history:

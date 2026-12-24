@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2026 (Sep year-end), quarters FY2026 
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2025 bought Ultra Maritime's sonar/naval business (~$550M) and sold VACCO (gain $183M in FY2025 net income). Heavy acquired-intangible amortization (~$75M/yr) added back."
 
 market:
-  price: 227.66  # USD per share
-  price_date: "2026-12-23"
+  price: 226.31  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 26.0   # 25.9m outstanding Sep 2026; diluted average Q4 26.06m
 

@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (CAD); Pem
 notes: "TTM adjusted EBITDA C$4.40B (Sep 2026); 2026 at upper end of guidance; 2027 guidance C$4.4-4.7B (incl. ~C$600M Marketing & New Ventures); 2027 capital C$1.27B. Proportionate debt/EBITDA 3.8x (3.7-4.0x exit-2027). Net finance costs C$616M TTM. Cedar LNG in service late 2028; GLEC H2 2030. Preferred shares C$1.72B. Dividend C$2.82 (2025) above EPS C$2.66."
 
 market:
-  price: 52.02  # USD per share
-  price_date: "2026-12-23"
+  price: 52.54  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 582
 

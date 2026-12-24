@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025, indicators and Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet). 2025: net sales $24.9B, net loss $5.85B ($9.4B write-downs). Q3 2026: net sales $6.10B (-1.1% organic, volume -1.1); adjusted operating income $939M (-15%); adjusted EPS $0.53; GAAP EPS $0.46; YTD free cash flow $2.4B [Reference]. 2026 guide: organic sales -0.5% to -1.25%, adjusted operating income -16% to -18% (includes ~$700M more spending on brands), adjusted EPS $2.07-2.13, interest ~$890M [Reference]. Write-downs 2026 YTD $7.44B. Separation into two public companies announced 2025 is paused [Reference]. No buybacks in 2026; dividend $1.60/share. Berkshire Hathaway owns ~27% [Inference: public filings, not checked here]."
 
 market:
-  price: 23.90  # USD per share
-  price_date: "2026-12-23"
+  price: 24.57  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1186
 

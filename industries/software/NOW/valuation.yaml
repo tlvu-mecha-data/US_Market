@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025 (split-adjusted), quarterly Q4 2025-
 notes: "TTM to Q3 2026: revenue 15,431, operating income 1,493, net income 1,445. 2025: operating cash 5,444, capex 911, non-cash items (mostly stock pay) 2,680. Q3 2026 goodwill 10,012 and intangibles 3,594 after 2026 acquisitions; debt 7,524; cash and investments 4,607 plus long-term investments 4,404 (counted as non-operating)."
 
 market:
-  price: 78.08  # USD per share
-  price_date: "2026-12-23"
+  price: 80.26  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1043
 

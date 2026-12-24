@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual 2021-2025, 30 Sep 2026 balance sheet; snapshot. TODO: need 10-K for stock pay and vendor concentration. Risk screen of filings not done (SEC site blocked)."
 notes: "Distributes software and cloud subscriptions from emerging vendors to resellers (formerly Wayside Technology). Owner earnings about 24m = operating income about 31m over the last year after 24% tax [Inference]."
 market:
-  price: 45.84  # USD per share
-  price_date: "2026-12-23"
+  price: 47.35  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 18.1
 balance_sheet:

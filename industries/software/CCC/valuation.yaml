@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). D&A ~$74M/yr is mostly amortization of intangibles from the 2017 Advent buyout and is added back. GAAP operating margin rose to ~18% TTM. Shares 733M (Q4 2025, diluted) -> 593M (Q3 2026) after big buybacks from the owner [Inference]."
 
 market:
-  price: 7.74  # USD per share
-  price_date: "2026-12-23"
+  price: 7.75  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 593.4  # diluted average Q3 2026
 

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Two segments: Machine Clothing (fabrics and belts for paper, tissue and packaging machines) and Engineered Composites (3D-woven parts for jet engines, helicopters, defense). 2025 loss -$57M from charges in composites (gross margin fell from 33% to 21%). Bought back $186M of stock in 2025 (shares 31.3M -> 28.4M), partly with new debt (+$125M). TTM EPS $3.09."
 
 market:
-  price: 62.71  # USD per share
-  price_date: "2026-12-23"
+  price: 62.77  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 28.6
 

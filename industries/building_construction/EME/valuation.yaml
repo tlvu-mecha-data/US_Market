@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: 'SEC EDGAR companyfacts incl. 10-Q Q3 2026 (cash $775m, no debt tag: TODO confirm debt and leases); Webull price'
 notes: Lean deep dive 2026-12-18. Largest US electrical and mechanical contractor; data centres and factories drove margins to records.
 market:
-  price: 691.94  # USD per share
-  price_date: "2026-12-23"
+  price: 690.09  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 44.2
 balance_sheet:

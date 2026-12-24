@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Builds and maintains
   and power plants for utilities and energy companies [Reference]. Q2 2026 operating loss of $27M on project problems [Fact]; the
   stock fell from a 52-week high of $205 to ~$74. Debt 784 vs cash 204 at Q3 2026.
 market:
-  price: 75.11  # USD per share
-  price_date: "2026-12-23"
+  price: 75.56  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 54.1
 balance_sheet:

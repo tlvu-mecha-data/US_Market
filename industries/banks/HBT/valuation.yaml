@@ -18,8 +18,8 @@ notes: 'TTM EPS $2.56 (12.3x), 2025 EPS $2.44; book $20.74/share (1.52x; no pref
   below a 52-week high of $38.53. Risk screen: Webull news empty; Q3 2026 10-Q shows the CNB deal and the pending Tri-County deal, no going-concern language; family control, legal proceedings and problem-loan
   totals were in the part not read.'
 market:
-  price: 31.73  # USD per share
-  price_date: "2026-12-23"
+  price: 32.10  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 36.37
 history:

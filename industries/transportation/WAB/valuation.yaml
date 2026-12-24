@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Wabtec Q3 20
 notes: "Q3 2026: sales $3.12B (+8.1%), GAAP EPS $2.42, adjusted $2.83 (+22%), adjusted op. margin 22.9%; op. cash $455M (YTD $1.10B, conversion 69%). Backlog: 12-month $8.99B, total $31.4B. 2026 guide: sales $12.3-12.6B, adjusted EPS $10.85-11.05 (raised). Q3 buybacks $305M, dividends $52M. Debt $6.38B. Bought Frauscher and Dellner Couplers. Adjusted EPS adds back deal amortization."
 
 market:
-  price: 289.51  # USD per share
-  price_date: "2026-12-23"
+  price: 290.83  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 171
 

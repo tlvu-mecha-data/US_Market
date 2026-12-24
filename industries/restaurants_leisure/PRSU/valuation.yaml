@@ -12,9 +12,9 @@ source: 'SEC EDGAR: latest annual report, latest quarterly report or results rel
 notes: 'Owner earnings: 2026 guidance midpoint for adjusted EBITDA 133, less depreciation ~42 and share pay ~8, taxed at 26%. Minority owners
   counted at 100 [Inference].'
 market:
-  price: 48.15
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 47.93  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 28
 balance_sheet:
   period: Q3 2026

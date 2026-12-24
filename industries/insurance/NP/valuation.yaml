@@ -20,8 +20,8 @@ notes: 'Flood-insurance managing general agent (fee business, risk passed to rei
   split or auditor items found in Webull news or filings list (10-K Feb 2026, three 10-Qs); selling holders sold 7.39m shares at $26.05 on Dec 2, 2026 while the company bought back 386,847, so the sponsor
   is still selling down; Piper Sandler downgraded Dec 15; I did not read the filings themselves.'
 market:
-  price: 29.38  # USD per share
-  price_date: "2026-12-23"
+  price: 29.85  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 138.17
 history:

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025 and quarters to Q3 2026; Lockhee
 notes: "Q3 2026: sales $20.7B (+11%), EPS $7.97 (vs $6.95), free cash flow $3.0B, backlog record $292.0B (incl. $52.5B PAC-3 MSE award). FY2026 outlook raised: sales $80.0-82.0B, EPS $30.35-30.75, free cash flow $7.8-8.0B. No buybacks in 9M 2026 (vs $2.25B in 9M 2025); dividends $2.41B. Cash $5.96B, long-term debt $20.5B (27 Sep 2026). F-35 Lot 20 costs running ahead of funding. No reach-forward losses in 9M 2026 vs $1.6B in 9M 2025. Release lists presidential executive orders among factors affecting buybacks and dividends."
 
 market:
-  price: 620.56  # USD per share
-  price_date: "2026-12-23"
+  price: 624.79  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 232
 

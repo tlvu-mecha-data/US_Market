@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026 (SEC structured data site blocke
 notes: "Deep dive 2026-12-18 (Duet thread). Watch. Most D&A is amortization of acquired intangibles (FY2025 $8.06B, FY2024 $9.27B), so maintenance capex is set to actual capex and owner earnings = net income + D&A - capex (SBC already deducted in net income). VMware was bought in FY2024 mostly with new shares, which the cash buyback line does not show."
 
 market:
-  price: 399.65  # USD per share
-  price_date: "2026-12-23"
+  price: 398.38  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 4883   # FY2026 GAAP diluted average (results release)
 

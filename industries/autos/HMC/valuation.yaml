@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2025 (years end 31 Mar, JPY), quarter
 notes: "Deep dive 2026-12-22 (Duet). Years labelled by the March they end (FY2026 = year to 31 Mar 2026). FY2026: revenue JPY21.80T, op. loss JPY414B after a Q4 op. loss of JPY1,006B (EV-related write-downs and charges [Reference]); net loss JPY424B. H1 FY2027: op. income JPY649B, net income JPY517B (EPS JPY133 per share). FY2022-25 net income JPY651-1,107B. Debt JPY13.91T (mostly financial services funding its JPY6.79T long-term and part of JPY4.18T short-term receivables), cash JPY5.69T, LT investments JPY2.15T, equity JPY12.04T (30 Sep 2026). 3,893M shares (5,180M in FY2021) = 1,298M ADS. Dividend JPY70 per share (FY2026)."
 
 market:
-  price: 36.04  # USD per share
-  price_date: "2026-12-23"
+  price: 35.36  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1298
 

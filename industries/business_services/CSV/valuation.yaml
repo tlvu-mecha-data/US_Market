@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025, quarters to Q3 2026, price; Q3 2026
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). Funeral homes and cemeteries (~170 funeral homes, ~30 cemeteries [Reference]). Q3 2026: revenue $100.3M (-2.4%), adjusted EBITDA $27.7M (from $33.0M), cemetery revenue -7.8%, funeral contracts +2.3%. 2026 guidance cut twice: revenue $415-420M, adjusted EBITDA $125-130M, adjusted EPS $2.90-3.05; year-end leverage 4.0-4.1x [Reference]. ~$137M buyback in 2021 funded with debt. Preneed and perpetual-care trust assets (~$322M long-term investments) are matched by deferred revenue and care-fund liabilities, so not counted as surplus."
 
 market:
-  price: 33.23  # USD per share
-  price_date: "2026-12-23"
+  price: 32.92  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 15.8   # Q3 2026 diluted average
 

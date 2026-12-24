@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet, mid/small tech lane). Revenue $359M (2021), $399M, $405M, $359M, $408M (2025); 2026 quarters $113M, $143M, $197M. Operating profit $56M, $27M, $51M, -$1M, $82M (2025 incl. a ~$45M gain, likely a patent settlement [Inference]); 2026 quarters $17M, $35M, $73M, TTM ~$141M. Q3 2026 may include patent licence income (TODO). Cash $513M, no debt. Diluted shares ~45M -> 47.6M. Founder Patrizio Vinciarelli controls the votes [Reference]."
 
 market:
-  price: 132.50  # USD per share
-  price_date: "2026-12-23"
+  price: 130.57  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 47.6   # diluted average Q3 2026
 

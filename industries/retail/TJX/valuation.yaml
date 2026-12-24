@@ -15,8 +15,8 @@ source: "Webull annual statements FY2017-FY2026 (years end late Jan / early Feb)
 notes: "Deep dive 2026-12-18 (Duet thread). Year = TJX fiscal year (FY2026 ended 31 Jan 2026). Operating lease liabilities (~$10bn) are NOT counted as debt because rent is already inside operating income. FY2027 GAAP EPS includes a one-off IEEPA tariff refund (+$0.16-0.19/share net); normalized owner earnings use adjusted EPS."
 
 market:
-  price: 138.94  # USD per share
-  price_date: "2026-12-23"
+  price: 139.58  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1109   # Q3 FY2027 diluted average (8-K); 1,094.5m outstanding 31 Oct 2026
 

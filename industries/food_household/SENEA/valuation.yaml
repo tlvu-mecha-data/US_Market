@@ -13,8 +13,8 @@ source: "Webull annual FY2021-FY2026 (March year end), Q2 FY2027 balance sheet (
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Largest US canner of vegetables, mostly store brands and Libby's; uses LIFO inventory accounting, so profit swings with crop and steel costs. Operating income: $181m (FY2021), $64m, $21m, $107m, $78m, $148m (FY2026); average ~$100m. Owner earnings ~$75m = ~$100m average after 25% tax; depreciation about equals plant spending [Inference]. Debt $198m, cash $11m; inventory $796m. Buybacks cut shares from 45.8m (FY2021) to 33.8m."
 
 market:
-  price: 35.66  # USD per share
-  price_date: "2026-12-23"
+  price: 35.76  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 33.8   # Webull total shares (Class A + B)
 

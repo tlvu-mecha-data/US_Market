@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2026 (years end ~31 Mar), quarters to
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 5). Brands: The North Face, Vans, Timberland, plus smaller ones; Supreme sold in 2024 and other brands since (discontinued items FY2023-25) [Reference]. Debt cut from ~$6B+ to $3.54B using sale proceeds (Webull: debt repaid $2.0B FY2025, $0.59B FY2026). Dividend cut from ~$2.00/yr (FY2022) to $0.36/yr. FY2024 included $632M one-off charges and a $734M tax charge. Very seasonal: Q2-Q3 (autumn/winter) earn the year's profit. Equity history not pulled (blank)."
 
 market:
-  price: 17.62  # USD per share
-  price_date: "2026-12-23"
+  price: 17.83  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 399.7  # Q2 FY2027 diluted average
 

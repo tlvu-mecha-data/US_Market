@@ -20,8 +20,8 @@ notes: 'Not an insurer: Crawford is a claims-management and loss-adjusting servi
   delisting, reverse-split or auditor items in Webull news (none) or the filing list; a 10-K/A for 2025 was filed March 19, 2026 (reason not checked); Q3 10-Q excerpt showed no regulator or merger items,
   but legal proceedings and pension funding were not read.'
 market:
-  price: 12.12  # USD per share
-  price_date: "2026-12-23"
+  price: 12.06  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 47.66
 history:

@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). US defense electroni
   counter-drone and infrared systems [Reference]. Italy's Leonardo owns ~72% (only ~76M of 267M shares trade freely) [Fact, Webull].
   Became public in 2022 via merger with RADA (FY2021 figures are RADA's). Debt 175 vs cash 294.
 market:
-  price: 37.36  # USD per share
-  price_date: "2026-12-23"
+  price: 37.75  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 268.3
 balance_sheet:

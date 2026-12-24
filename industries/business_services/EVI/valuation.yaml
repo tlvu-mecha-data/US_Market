@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0813). Distributes and installs commercial laundry equipment in the US, growing by buying local distributors [Reference]. Caution checks: a controlled company (CEO Henry Nahmad ~38-41%; directors and officers ~56% of the vote); leases from insiders and former owners ~$0.9M a year; stock-heavy pay and a 2025 plan adding 3M shares; no going-concern, delisting or reverse-split items found; auditor not found [Reference: 2025 proxy via search, Simply Wall St]."
 market:
-  price: 17.14  # USD per share
-  price_date: "2026-12-23"
+  price: 17.09  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 14.68
 balance_sheet:

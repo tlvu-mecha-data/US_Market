@@ -14,8 +14,8 @@ notes: 'TTM EPS $140.76; 9-yr ROE on start-of-year book ~10% (worst -2.2% in 202
   the Sept 2026 10-Q: book ~$1,513/share on 12.23m shares (preferred redeemed in 2025); 9-month EPS $91.90; Q3 insurance combined ratio ~91% with $116m favorable reserve development and $75m of Middle East
   war losses; $685m of buybacks in 2026.'
 market:
-  price: 1863.03  # USD per share
-  price_date: "2026-12-23"
+  price: 1885.89  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 12.3
 history:

@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Grain trading and storage, ethanol plants and farm fertilizer. Revenue swings with crop prices ($8.1B 2020, $17.3B 2022, $11.0B 2025). Net income $96-131m in 2021-2025 (avg ~$110m); TTM $204m is lifted by ~$30m a quarter of other income, likely clean-fuel tax credits on ethanol [Inference]. Owner earnings ~$145m unlevered = ~$120m normal net income plus after-tax interest on long-term debt [Inference]. Short-term debt $495m funds grain stocks that can be sold quickly, so it is left out; long-term debt $591m, cash $58m."
 
 market:
-  price: 42.20  # USD per share
-  price_date: "2026-12-23"
+  price: 41.87  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 34.2   # Q3 2026 diluted average
 

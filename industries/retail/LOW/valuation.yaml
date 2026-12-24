@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 (fiscal years end late Jan/early
 notes: "Deep dive 2026-12-22 (Duet). Years below are Lowe's fiscal years (FY2025 = year to 30 Jan 2026). Q3 FY2026: sales $22.76B (+9.3%, mostly FBM/ADG acquisitions), comps +1.8%, EPS $2.98 (adj. $3.10 incl. $0.34 tariff refund), op. margin 11.3%. FY2026 outlook: sales ~$92.5B, comps ~+0.5%, op. margin ~11.1% (adj. 11.5%), EPS ~$11.75 (adj. ~$12.25), net interest ~$1.5B, capex up to $2.5B. FY2025: ~$10.1B spent on acquisitions (FBM, ADG), funded partly with debt; buybacks paused. Debt $37.5B, cash $3.4B, equity -$6.4B (30 Oct 2026)."
 
 market:
-  price: 218.14  # USD per share
-  price_date: "2026-12-23"
+  price: 219.40  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 560
 

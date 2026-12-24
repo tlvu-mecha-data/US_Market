@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts + Nasdaq 10-K FY2025 (filed 2026-02-12), 10-K FY
 notes: "Deep dive 2026-12-18. Three parts: Capital Access Platforms (listings, data, Nasdaq-100 index licences), Financial Technology (Verafin, AxiomSL, Calypso software), Market Services (trading). Retained per-share test fails on 5 years (Adenza bought with 85.6m new shares). Index revenue +39% Q3 2026 on record ETF assets, so owner earnings are averaged FY2025 and TTM."
 
 market:
-  price: 114.24  # USD per share
-  price_date: "2026-12-23"
+  price: 115.11  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 559.4  # 554.96m outstanding (Webull) + 4.4m dilutive awards (10-Q Q3 2026: diluted 563.3 − basic 558.9) [Inference]
 

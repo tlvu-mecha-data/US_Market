@@ -13,8 +13,8 @@ source: SEC companyfacts FY2015-FY2026 (cached yearly CSV; fiscal year ends Sept
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Adviser-led wealth management (~8,800 advisers), Raymond James Bank, capital markets. ROE ~15-18% in recent years; US_Market study table: retained
   test 10c company / 17c per share. Normal ROE 16% x book $68.37 = ~$11 [Inference].'
 market:
-  price: 153.73  # USD per share
-  price_date: "2026-12-23"
+  price: 154.88  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 202
 history:

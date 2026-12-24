@@ -14,8 +14,8 @@ source: "Webull FY2022-FY2025 income, FY2023-FY2025 cash flow, quarters Q4 2025-
 notes: "Deep dive 2026-12-23 (Duet, mid/small tech lane). Revenue $289M (2022), 403M, 492M, 623M (2025); TTM ~$764M (quarters $158M, $188M, $168M, $250M; Q3 is tuition season). GAAP operating profit -$30M, -$22M, -$7M, $11M; TTM ~$60M after heavy stock pay. Cash from operations $81M, $99M, $100M; capex ~$6-10M. Cash $410M, no debt; ~$356M of payables are largely client funds in transit [Inference], so most of the cash is treated as needed. Diluted shares ~129.7M; buybacks $35M (2024), $69M (2025)."
 
 market:
-  price: 21.93  # USD per share
-  price_date: "2026-12-23"
+  price: 22.22  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 129.7   # diluted average Q3 2026
 

@@ -12,8 +12,8 @@ source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
 notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Hawaii community bank (Central Pacific Bank). ROE 10.3-14.6% every year 2021-25; EPS $1.97-2.87;
   book per share $20.14 (2021), $16.76 (2022, bond losses), $22.47 (2025), $22.79 now; TTM EPS $3.32. Price $32.35 = 1.42x book, dividend yield ~3.8%.
 market:
-  price: 32.45  # USD per share
-  price_date: "2026-12-23"
+  price: 32.75  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 25.4
 history:

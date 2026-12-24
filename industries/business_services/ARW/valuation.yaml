@@ -15,8 +15,8 @@ source: Webull annual statements FY2019-2025, quarters to Q3 2026, Q3 2026 balan
 notes: Lean deep dive 2026-12-22 (Duet eighth pass). Distributes electronic components (chips, passives) and enterprise IT;
   ~3% operating margin. Cut shares from ~79M (2020) to ~51.6M with buybacks; no dividend. Debt 2.75B, cash 0.22B at Q3 2026.
 market:
-  price: 175.66  # USD per share
-  price_date: "2026-12-23"
+  price: 175.06  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 51.6
 balance_sheet:

@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025, quarterly Q4 2025-Q3 2026, Q3 2026 
 notes: "EPS 2018-25 $1.12, 2.03, 1.55, 1.94, 1.80, 1.25, 6.09 (2024 gain from selling ag business into AGCO joint venture), 1.76. TTM GAAP loss after a $575M charge in Q2 2026. TTM revenue 3,849; operating profit before one-time items ~672. 2025 buybacks 864. Q3 2026: debt 1,534, cash 215, stake in AGCO JV ~608, equity 4,976, 230m shares."
 
 market:
-  price: 56.42  # USD per share
-  price_date: "2026-12-23"
+  price: 58.29  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 229.6
 

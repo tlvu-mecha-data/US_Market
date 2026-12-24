@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Titanium, nickel all
   defense (formerly Allegheny Technologies); left commodity stainless steel 2020-21 [Reference]. Q3 2026 debt 1,858, cash 442,
   minority 127.
 market:
-  price: 221.82  # USD per share
-  price_date: "2026-12-23"
+  price: 224.32  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 137
 balance_sheet:

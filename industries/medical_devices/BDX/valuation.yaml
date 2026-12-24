@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (years end 30 Sept) and 30 Sep 2
 notes: "Deep dive 2026-12-22 (Duet). FY2026 (continuing operations, after the Biosciences & Diagnostics unit was combined with Waters on Feb 9, 2026): revenue 19.46B (+4.9%, +3.9% FXN), GAAP EPS $5.06 continuing ($4.09 incl. discontinued), adjusted EPS $12.70 (+6.7%). Cash from the Waters deal $3.92B; debt repaid $2.70B; buybacks $2.43B; FCF $2.93B (CFO 3.61B, capex 0.67B). FY2027 guide: revenue growth low single digits, adjusted EPS $13.10-13.30. 30 Sep 2026: debt 16.35B, cash 0.73B, goodwill 25.9B."
 
 market:
-  price: 210.63  # USD per share
-  price_date: "2026-12-23"
+  price: 212.41  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 277     # 271.5m outstanding 30 Sep 2026 plus dilution
 

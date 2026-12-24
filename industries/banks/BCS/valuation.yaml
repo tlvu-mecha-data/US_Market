@@ -13,8 +13,8 @@ notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in GBP 
   (Webull Q3 2026 balance sheet: shareholders'' equity £77.1B, other equity £12.0B, 13,379M shares). Common book £65.1B = 486p/share = ~$25.82/ADR [Inference]. Q3 2026: EPS 12.3p, RoTE 11.7% (9M 13.8%),
   CET1 14.2%, £500M buyback [Reference: Grafa, investegate summary]. Sustainable ROE on common book 10.5%.'
 market:
-  price: 20.97  # USD per share
-  price_date: "2026-12-23"
+  price: 21.02  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 3317.0
 history:

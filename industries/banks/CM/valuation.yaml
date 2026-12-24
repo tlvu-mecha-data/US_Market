@@ -13,8 +13,8 @@ notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in CAD 
   value per share C$65.11 on 900.6M shares, preferred and other equity instruments C$9,044M, diluted EPS C$10.63, ROE 16.6%. Webull''s book ($53.78) included preferred; common book converted = $46.59. Sustainable
   ROE raised to 15%.'
 market:
-  price: 105.16  # USD per share
-  price_date: "2026-12-23"
+  price: 105.66  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 901.0
 history:

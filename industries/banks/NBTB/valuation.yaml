@@ -13,8 +13,8 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: TTM EPS $4.17 (10.6x), book $37.40/share (1.18x; no preferred stock), dividend ~$1.60 (3.6%). ROE on start-of-year book 8.7-12.7% every year 2016-25 (~10.6%); EPS $1.80 (2016) to $3.33 (2025). Bought
   Salisbury Bancorp (2023) and Evans Bancorp (2025) with new shares.
 market:
-  price: 44.51  # USD per share
-  price_date: "2026-12-23"
+  price: 44.92  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 51.8
 history:

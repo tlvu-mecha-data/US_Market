@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Canadi
   (Northparkes, Cerro Lindo, Fosterville and others) [Reference]. 2024 loss came from ~107 of write-downs [Fact]. Q2
   2026 had a ~79 gain on a sale [Fact].
 market:
-  price: 30.71  # USD per share
-  price_date: "2026-12-23"
+  price: 30.79  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 206.0
 balance_sheet:

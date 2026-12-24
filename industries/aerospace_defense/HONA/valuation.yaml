@@ -12,8 +12,8 @@ source: "Webull annual carve-out statements FY2023-FY2025 (published Jun 2026), 
 notes: "Spun off from Honeywell in 2026. Q3 2026 (to Sep 26): revenue $4,644M, operating result $901M after ~$181M interest, net income $726M, first dividend $0.40. Debt $15,853M, cash $1,558M, equity -$2,489M at Q3. Carve-out years carry no interest and only allocated corporate costs."
 
 market:
-  price: 173.29  # USD per share
-  price_date: "2026-12-23"
+  price: 174.00  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 318
 

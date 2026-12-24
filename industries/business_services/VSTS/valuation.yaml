@@ -12,8 +12,8 @@ source: "Webull annual statements FY2022-FY2026 (fiscal year ends ~1 Oct), FY202
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Uniform and workplace supplies rental, spun off from Aramark Sep 2023 with ~$1.5B of new debt (FY2023 financing). Revenue $2.83B (FY2023) -> $2.65B (FY2026); operating income $218M -> $125M; net income $213M -> $23M; dividend stopped in 2025. Debt paid down $370M (FY2024) and $148M (FY2026). Shares 132M."
 
 market:
-  price: 16.65  # USD per share
-  price_date: "2026-12-23"
+  price: 16.73  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 133.7
 

@@ -18,8 +18,8 @@ notes: 'Los Angeles Korean-American community bank (PCB Bank). TTM EPS $2.96 (8.
   derivative contracts; Webull news was empty; the Sept 2026 10-Q excerpt showed no going-concern, regulatory action or merger, but its controls section and legal proceedings were not read, so whether the
   weakness is fixed was not checked.'
 market:
-  price: 24.96  # USD per share
-  price_date: "2026-12-23"
+  price: 25.27  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 14.06
 history:

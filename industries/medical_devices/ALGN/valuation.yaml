@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025, indicators and Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet). 2025: revenue $4.03B, net income $410M (restructuring and legal charges). Q3 2026: revenue $1.015B (+1.9%); clear aligner $839M (+4.2%), cases 690.6K (+6.6%); imaging/CAD-CAM $175M (-7.6%); GAAP EPS $1.90, non-GAAP $2.80; SBC $39M; restructuring $28.5M; legal $76M in 9 months incl UK VAT $43M [Reference]. FY2026 guide: revenue $4.11-4.13B, GAAP op margin ~16.2%, non-GAAP ~23.7%, capex $125-150M; ~$500M buybacks in 2026 [Reference]. No debt; cash $1.14B. 2020 net income includes a $1.4B one-time tax benefit."
 
 market:
-  price: 146.45  # USD per share
-  price_date: "2026-12-23"
+  price: 147.23  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 71
 

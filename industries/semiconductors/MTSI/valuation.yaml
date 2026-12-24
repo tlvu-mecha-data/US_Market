@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2026 (year ends early Oct), FY2026 ba
 notes: "EPS FY2020-26 -$0.69, 0.54, 6.18 (tax benefit), 1.28, 1.04, -0.73, 4.31. FY2026 net margin ~25% on ~$1.33B revenue, tax rate low. FY2026: operating cash 357, capex 75, repaid 164 of debt. FY2026 year end: cash and investments 792 plus long-term 122, debt 408 (convertibles 341 due within a year), equity 1,697, 76.4m shares."
 
 market:
-  price: 250.41  # USD per share
-  price_date: "2026-12-23"
+  price: 245.41  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 76.8
 

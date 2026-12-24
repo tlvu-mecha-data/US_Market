@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Natural gas pipeline
   Utica, Midwest); spun off from DTE Energy in 2021; bought three ONEOK pipelines in 2024 [Reference]. Q3 2026 debt 3,277, cash
   231, JV stakes 1,220 (their income is in owner earnings, so not added again), minority 140.
 market:
-  price: 126.40  # USD per share
-  price_date: "2026-12-23"
+  price: 127.80  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 102.2
 balance_sheet:

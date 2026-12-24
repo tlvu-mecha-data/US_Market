@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Government services 
   [Reference]. Losses FY2022-24 under heavy deal debt; debt cut from ~$4.7B to 3,531 [Fact; Reference]. Goodwill and intangibles
   7,277 of 11,162 assets. Cash 521. Revenue -4% in FY2026 after a divestiture [Fact; Reference].
 market:
-  price: 24.85  # USD per share
-  price_date: "2026-12-23"
+  price: 24.93  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 245
 balance_sheet:

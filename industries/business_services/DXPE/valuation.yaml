@@ -23,8 +23,8 @@ notes: 'Lean deep dive 2026-12-21 (Duet). Houston-based distributor of pumps, MR
   pump packaging (Innovative Pumping Solutions) and on-site supply rooms (Supply Chain Services). Founder-CEO David Little
   since 1996. Serial acquirer: 6 deals in 2025, 5 in 9M 2026, funded by a term loan.'
 market:
-  price: 162.86  # USD per share
-  price_date: "2026-12-23"
+  price: 160.55  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 16.35
 balance_sheet:

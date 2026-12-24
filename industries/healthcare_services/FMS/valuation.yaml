@@ -14,8 +14,8 @@ source: "Webull annual 2020-2025 (EUR) income, FY2025 balance sheet, cash flow 2
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Owner earnings ~EUR 1.15bn (~$1.35bn) = operating profit EUR 1.83bn after 22% tax (EUR 1.43bn), capex ~ D&A after lease depreciation, less ~EUR 0.2-0.3bn owed to clinic partners [Inference]. Clinic leases (EUR 2.9bn) counted as debt."
 
 market:
-  price: 21.53  # USD per share
-  price_date: "2026-12-23"
+  price: 21.64  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 558.6
 

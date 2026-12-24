@@ -16,8 +16,8 @@ notes: 'Full 10-year deep dive 2026-12-24 (Duet). History in BRL millions, IFRS,
   book growth (1.6%) and 80% is cash received (6.5%). Book $3.09 = R$195.3bn IFRS equity (all of the R$10bn new capital
   in) / 11,175.6M shares / R$5.65. 1 ADR = 1 preferred share. Webull book per share uses half the share count, do not use it.'
 market:
-  price: 2.50  # USD per share
-  price_date: "2026-12-23"
+  price: 2.52  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 11175.6
 history:

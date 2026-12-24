@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). GRAIL bought 2021 (~$8B), written down ~$4.5B (2022) and more, spun off 2024; retained earnings fell from $4.07B (2019) to -$0.39B (2025)."
 
 market:
-  price: 231.91  # USD per share
-  price_date: "2026-12-23"
+  price: 232.75  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 154    # Q3 2026 diluted average
 

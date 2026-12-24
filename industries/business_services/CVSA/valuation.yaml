@@ -13,8 +13,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$
   University of the Caribbean medical schools, Ross vet school [Fact: Webull profile]. Revenue $1.38B (FY2022) -> $1.95B (FY2026); operating income $77M -> $379M; net income from continuing operations $268M (FY2026), EPS $7.49.
   Buybacks: diluted shares 48.4M -> 35.7M; $238M in FY2026. Debt $500M, cash $222M. Cash from operations $470M, capex $78M (FY2026). For-profit education faces US Education Department rules and student-loan policy [Inference].'
 market:
-  price: 116.22  # USD per share
-  price_date: "2026-12-23"
+  price: 115.21  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 34.0
 balance_sheet:

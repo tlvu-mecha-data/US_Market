@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; Con Edison Q3 2026 results (8-K
 notes: "Q3 2026 GAAP and adjusted EPS $2.07 (vs $1.90 adjusted). 2026 adjusted EPS guide tightened to $6.05-6.15. New shares cut EPS by $0.14 in the first nine months. Sold its Mountain Valley Pipeline stake (gain $0.37/share, excluded). Steam investment plan agreed, awaiting approval. Dividend raised every year for 50+ years [Reference]. 2023 GAAP includes the gain on selling Con Edison Clean Energy Businesses."
 
 market:
-  price: 116.59  # USD per share
-  price_date: "2026-12-23"
+  price: 118.09  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 377
 

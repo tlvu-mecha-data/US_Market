@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2025 and Q3 2026 balance sheet (cash 
 notes: "Deep dive 2026-12-21 (Duet thread). Net income is attributable to CF; noncontrolling interest (CHS's ~11% of CF Nitrogen, Blue Point partners) earns ~$250-350M a year, so owner earnings are taken consolidated and the NCI is added to EV at book [Inference]. equity_end = Webull book value per share x diluted shares (CF holders only)."
 
 market:
-  price: 109.59  # USD per share
-  price_date: "2026-12-23"
+  price: 110.72  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 147    # 146.3M (Webull total shares, Dec 2026) + small dilution
 

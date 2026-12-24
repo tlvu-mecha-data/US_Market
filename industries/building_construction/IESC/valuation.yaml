@@ -14,8 +14,8 @@ source: SEC EDGAR companyfacts (FY2026 10-K, year to 30 Sep 2026); Webull price
 notes: 'Lean deep dive 2026-12-18. Electrical contractor (data centres, homes) and switchgear maker; controlled by Tontine (Jeffrey Gendell, ~55%+) [Reference]: minority holders have little say. Stock -55%
   from its high.'
 market:
-  price: 181.42  # USD per share
-  price_date: "2026-12-23"
+  price: 178.02  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 40.4
 balance_sheet:

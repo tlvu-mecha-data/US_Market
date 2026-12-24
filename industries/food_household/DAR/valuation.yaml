@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Diamond Green Diesel is equity-accounted (investment $2.49B at Q3 2026); its share of profit swings from ~$0.1B to ~$0.4B a year. TTM net income $845m includes a very strong Q2 2026 (equity income $350m). Owner earnings use 2019-2025 average CFO less capex."
 
 market:
-  price: 48.14  # USD per share
-  price_date: "2026-12-23"
+  price: 48.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 160.1  # Q3 2026 diluted average
 

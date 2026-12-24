@@ -12,9 +12,9 @@ source: 'SEC EDGAR: latest annual report, latest quarterly report or results rel
 notes: 'Owner earnings: Operating income of ~35 a year at the 2026 pace, taxed at 30%. Cash is net current assets (206), after all short-term
   bills [Inference]. Lease payments ($51M in 2025) are already a cost.'
 market:
-  price: 10.15
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 10.15  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 65.0
 balance_sheet:
   period: 31 Dec 2025

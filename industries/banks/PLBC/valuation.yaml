@@ -17,8 +17,8 @@ notes: 'Northern California and Nevada community bank. TTM EPS $5.97 (8.6x): qua
   21% from a 52-week high of $65.10. Risk screen: news showed analyst target raises ($59-69) in 2026 and a Stephens downgrade to Equal-Weight on Dec 16, 2026; filings list shows regular 10-K and 10-Qs;
   no going-concern, delisting, reverse-split or pending-merger item seen; filing text and auditor not checked.'
 market:
-  price: 51.00  # USD per share
-  price_date: "2026-12-23"
+  price: 51.25  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 6.94
 history:

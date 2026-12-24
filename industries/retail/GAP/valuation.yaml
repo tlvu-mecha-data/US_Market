@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 (FY2025 = year to 31 Jan 2026) a
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Operating margin 3.8% FY2023 -> 7.4% FY2024 -> 7.3% FY2025 under CEO Richard Dickson (since 2023 [Reference]). TTM net income $1,322M includes a ~$313M pre-tax one-off gain (Q1 FY2026) and an unusual Q2 FY2026 gross margin (52.8%, likely tariff refunds [Inference]); normal net income taken at ~$850M. Note: Webull shows price $18.98 and market value ~$6.7B; P/E ~8 on normal earnings."
 
 market:
-  price: 19.26  # USD per share
-  price_date: "2026-12-23"
+  price: 19.15  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 356    # 352M outstanding 31 Oct 2026; Q3 diluted 360M (buybacks in 2026)
 

@@ -15,8 +15,8 @@ source: "Webull annual statements 2020-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. IPO Oct 2021. Debt $291M (incl. $15M finance leases); cash $21M. Operating leases (~$700M) treated as rent. Capex $158M in 2025 vs D&A $75M: mostly new restaurants (growth). Net income tiny: ~$20M TTM, helped by tax credits; pretax ~$11M TTM. 2020 left out of the history table (no capex figure fetched)."
 
 market:
-  price: 13.82  # USD per share
-  price_date: "2026-12-23"
+  price: 13.94  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 62.6   # Q3 2026 diluted 62.6M; 61.7M total shares
 

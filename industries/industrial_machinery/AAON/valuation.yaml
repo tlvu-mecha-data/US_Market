@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Rooftop heating and 
   air-handling equipment for data centres (BASX) [Reference]. Debt 416 vs cash nil at Q3 2026; receivables 677 (up sharply), cash from
   operations near zero in 2025.
 market:
-  price: 88.39  # USD per share
-  price_date: "2026-12-23"
+  price: 87.30  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 83.6
 balance_sheet:

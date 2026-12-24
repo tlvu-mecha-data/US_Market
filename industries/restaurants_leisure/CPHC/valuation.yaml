@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 8). Canterbury Park in Shakopee, Minnesota: horse racetrack, a card casino (poker and table games), food and events, plus development of its spare land (Canterbury Commons) [Reference]. Revenue ~$60M a year since 2021; operating profit $17.8M (2021), $10.9M (2022), $11.5M (2023, incl. $6.3M one-off gain), $6.4M (2024, incl. $1.7M gain), $2.5M (2025); last four quarters ~$3.4M [Fact, Webull]. Almost no debt; cash and investments $22.3M; long-term notes receivable $29.0M (tied to the land development) and long-term investments $4.8M (Sep 2026) [Fact, Webull; Inference on what they are]."
 
 market:
-  price: 15.37  # USD per share
-  price_date: "2026-12-23"
+  price: 15.38  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 5.21   # Q3 2026 diluted average
 

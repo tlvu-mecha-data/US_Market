@@ -18,8 +18,8 @@ notes: 'TTM EPS $2.79 (10.0x; Q4 2025 to Q3 2026: $0.71, $0.68, $0.70, $0.71; co
   delisting, auditor change or reverse split seen; heavy deal-driven share growth is the main flag, and management said nonperforming assets should fall in Q4 (level not checked); lawsuits and related-party
   loans not checked.'
 market:
-  price: 27.99  # USD per share
-  price_date: "2026-12-23"
+  price: 28.17  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 32.35
 history:

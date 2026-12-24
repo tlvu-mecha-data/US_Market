@@ -12,8 +12,8 @@ source: "Webull annual statements FY2022-FY2026 (year to 30 Sep, CAD) converted 
 notes: "CAD millions FY2022-26 (Sep year end): revenue 12,867, 14,296, 14,676, 15,913, 16,574; net income 1,466, 1,631, 1,693, 1,658, 1,813; operating cash 1,865, 2,112, 2,205, 2,234, 2,479; capex 378, 409, 361, 368, 385; D&A 467, 507, 537, 614, 623 (includes right-of-use and acquired-intangible amortization); buybacks 942, 774, 925, 1,226, 1,571; dividends 0, 0, 0, 135, 144; interest paid 152 in FY2026; restructuring 109 in FY2026, 293 in FY2025. Sep 2026: cash 502, debt 3,956 incl. leases ~600, goodwill 11,932, equity 10,445; 206.7m shares out, 211.3m diluted average FY2026."
 
 market:
-  price: 84.23  # USD per share
-  price_date: "2026-12-23"
+  price: 85.78  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 209
 

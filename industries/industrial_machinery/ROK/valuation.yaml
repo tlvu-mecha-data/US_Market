@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2026 (fiscal years end 30 Sep), Q3 FY
 notes: "FY2026: sales $8.99B (+8%, organic +8%), segment margin 22.2%, GAAP EPS $12.54, adjusted $13.42 (+27%); FCF $1.70B (113% conversion, incl. $108M tariff refunds); buybacks $1.25B (3.1M shares). Debt $3.28B, cash $0.43B at 30 Sep 2026. FY2027 guide: organic +6-9%, reported +4.5-7.5% (divestitures -1.5%), adjusted EPS $14.50-15.50, GAAP $13.78-14.78. Sensia JV dissolved in FY2026."
 
 market:
-  price: 402.88  # USD per share
-  price_date: "2026-12-23"
+  price: 404.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 112
 

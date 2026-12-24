@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025 (years end Nov 30), quarters Q4 
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Revenue jumped in FY2025 from the ShareFile purchase (Oct 2024). ~$104M/yr amortization of acquired intangibles added back, but buying new products is how Progress keeps revenue from shrinking, so owner earnings are set below the full add-back. Dividend stopped in 2025; cash goes to debt and buybacks."
 
 market:
-  price: 29.75  # USD per share
-  price_date: "2026-12-23"
+  price: 30.25  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 41.5   # diluted average Q3 FY2026
 

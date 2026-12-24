@@ -12,8 +12,8 @@ source: "Webull annual statements FY2022-FY2025, Q3 2026 balance sheet; GE Verno
 notes: "Q3 2026 orders $29.3B (+96% organic), revenue $12.6B (+27%), net income $1.3B, EPS $4.81, adjusted EBITDA $1.9B (15.4%), FCF $5.4B; YTD FCF $15.3B. 2026 guide raised: revenue $46.5-47.5B, adjusted EBITDA margin 13.5-14.5%, FCF $16-17B (boosted by customer down payments and slot reservations). Backlog $197B; gas backlog + slots 122 GW (>=130 GW by year end); Electrification backlog $42.2B. Wind EBITDA loss $400-500M in 2026. Buybacks $9.9B since Dec 2024; authorization $20B. Prolec GE remaining 50% bought (price not in release; $4.0B remeasurement gain in YTD net income). Trench Group purchase ~$9.0B announced Oct 2026, close late 2027. 2025 net income includes a $2.1B tax benefit."
 
 market:
-  price: 814.77  # USD per share
-  price_date: "2026-12-23"
+  price: 813.74  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 270
 

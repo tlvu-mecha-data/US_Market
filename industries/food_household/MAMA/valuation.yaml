@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2026 (years end 31 January), quarters
 notes: "Deep dive 2026-12-22 (Duet, staples group). Makes refrigerated prepared foods (meatballs, sausage, pasta, sides, deli meals) for grocery and club-store delis; grows by adding retailers and buying small food makers [Reference]. Revenue $41M (FY2021) to $172M (FY2026); operating profit $3.5M, $0.1M, $2.8M, $8.9M, $4.9M, $7.1M; last four quarters $5.5M, with Q3 FY2027 at -$3.2M as gross margin fell to 15% [Fact, Webull]. Raised ~$19M (FY2026) and ~$105M more in FY2027 from share sales: cash $137M, debt $5.5M, equity $167M (Oct 2026) [Fact, Webull; Inference on the FY2027 raise from the change in equity]."
 
 market:
-  price: 9.68  # USD per share
-  price_date: "2026-12-23"
+  price: 9.85  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 47.3   # shares outstanding Oct 2026 (above the Q3 diluted average after the share sale)
 

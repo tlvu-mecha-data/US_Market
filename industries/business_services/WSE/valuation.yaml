@@ -13,9 +13,9 @@ notes: 'Owner earnings: FY2026 net income 498.7 (after 95 of share pay) cut to 4
   balances, which falls with interest rates. Cash: only 1,129 of company money counted against 329 of notes; the 27.8bn on the balance sheet is
   mostly customer money [Inference].'
 market:
-  price: 12.43
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 12.48  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 1029.7
 balance_sheet:
   period: FY Mar 2026

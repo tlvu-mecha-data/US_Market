@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Generic drugs, a few branded drugs and AvKARE distribution (partly owned, hence minority interest). Revenue $1.99B (2020) to $3.02B (2025), ~$3.20B TTM. TTM operating income $479m after ~$60m one-time charges. Owner earnings ~$500m unlevered = operating income plus purchased-intangible amortization (~$180m, Inference), after ~21% tax. Debt $3.19B, cash $157m. GAAP net income small because of ~$240m interest and minority share."
 
 market:
-  price: 22.99  # USD per share
-  price_date: "2026-12-23"
+  price: 22.50  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 348.4  # all shares outstanding Q3 2026 (Webull)
 

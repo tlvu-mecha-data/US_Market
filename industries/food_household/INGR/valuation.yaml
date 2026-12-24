@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly to Q3 2026 (script
 notes: "Deep dive 2026-12-18 (Duet thread). 2026 outlook cut twice: adjusted EPS $9.25-9.70 (reported $8.04-8.49) vs 2025 $11.18 reported. Tate & Lyle: 595p cash, EV ~GBP3.7B (~$5.0B), shareholders approved 2026-07-28, waiting on antitrust; $130m synergies by end-2030."
 
 market:
-  price: 86.20  # USD per share
-  price_date: "2026-12-23"
+  price: 87.35  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 63.3   # 62.3m outstanding at 30 Sep 2026 (Webull) plus ~1m options/units; Q3 diluted average 63.7m
 

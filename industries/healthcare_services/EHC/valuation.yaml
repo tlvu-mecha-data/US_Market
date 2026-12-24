@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 and quarters Q4 2025-Q3 2026 (da
 notes: "Deep dive 2026-12-21 (Duet thread), lean pass. FY2018-2021 include home health and hospice (Enhabit, spun off July 2022); history below uses continuing-operations income (Webull ni_pre_extra) from 2021, so 2018-2020 are left out. 2022 equity fell because of the spin. 2026 guide (Oct 2026): revenue $6.45-6.50B, adj. EBITDA $1,395-1,415M, adj. EPS $6.23-6.37."
 
 market:
-  price: 126.43  # USD per share
-  price_date: "2026-12-23"
+  price: 126.92  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 99.7   # Q3 2026 diluted average (98.65m outstanding 30 Sep 2026)
 

@@ -15,8 +15,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). HVAC (Marley cooling
   and Detection & Measurement (pipe locators, transit fare systems, aids to navigation) [Reference]. Sold shares for ~$544M in
   2025 and buys companies regularly; goodwill and intangibles 3,116 of 4,852 assets. Q3 2026 debt 1,335, cash 119.
 market:
-  price: 158.45  # USD per share
-  price_date: "2026-12-23"
+  price: 158.04  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 50.6
 balance_sheet:

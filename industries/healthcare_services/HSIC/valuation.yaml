@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025, indicators and Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet). Non-GAAP EPS (excludes acquired-intangible amortization, restructuring, advisory costs): 2025 ~$4.80 [Inference from guide history]; 2026 guide raised to $5.50-5.56, includes ~$0.19 one-time tariff refund [Reference]. Q3 2026: sales $3.47B (+4.0%); dental $1.81B (+5.4%), medical $1.14B (+1.1%), technology +5.2%; GAAP EPS $1.06, non-GAAP $1.56; buybacks $450M YTD at ~$79.50 [Reference]. KKR strategic partnership since Jan 2025 (stake size not in release). Restructuring every year (~$100-130M pre-tax). Redeemable minority interests $1.57B (partly owned units). October 2023 cyberattack."
 
 market:
-  price: 85.94  # USD per share
-  price_date: "2026-12-23"
+  price: 86.53  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 112
 

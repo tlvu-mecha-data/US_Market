@@ -13,8 +13,8 @@ updated: '2026-12-22'
 source: SEC companyfacts FY2014-FY2025 (cached yearly CSV); Webull Q3 2026 income and balance sheet; Webull price
 notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). ~62,000 apartments in coastal California and Seattle; supply-constrained markets.
 market:
-  price: 278.26  # USD per share
-  price_date: "2026-12-23"
+  price: 282.10  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 64.3
 balance_sheet:

@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Fortive Q3 2
 notes: "Q3 2026 revenue $1.11B (+7.8%, core +7.2%), GAAP EPS $0.57, adjusted $0.77 (+13%), FCF $284M, TTM FCF $1,062M. 2026 adjusted EPS raised to $3.10-3.14 (~+15%). Buybacks ~$1.0B YTD; ~$2.3B (~13% of shares) since the Ralliant spin in mid-2025; shares 313.4M → 298.1M. Net debt ~$3.14B. Vontier spun 2020, Ralliant 2025 (history not comparable; 2024-25 restated for continuing ops)."
 
 market:
-  price: 64.68  # USD per share
-  price_date: "2026-12-23"
+  price: 65.05  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 300
 

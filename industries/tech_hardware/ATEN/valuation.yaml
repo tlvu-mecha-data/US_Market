@@ -15,8 +15,8 @@ source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Stock went from $16.64 to $45.80 in a year (AI data-center demand). $220M convertible notes issued 2025; $360M cash and investments. FY2021 net income lifted by a $63M tax-asset release."
 
 market:
-  price: 46.48  # USD per share
-  price_date: "2026-12-23"
+  price: 46.05  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 75.7   # diluted average Q3 2026
 

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (years end ~31 Jan), quarters to
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Skate/surf and streetwear clothing, shoes and hardgoods for teens and young adults, ~700 stores in the US, Canada, Europe (Blue Tomato) and Australia (Fast Times) [Reference]. No debt; cash plus short-term investments $85M at 31 Oct 2026 (seasonal low; $161M at 31 Jan 2026) [Fact, Webull]. Shares cut from 25.8M (FY2020) to 15.3M by buybacks [Fact, Webull]. FY2024 includes a ~$44M goodwill write-off [Fact, Webull unusual items]. Shares fell ~14% on 4 Dec 2026 after Q3 results [Reference: Benzinga]."
 
 market:
-  price: 11.41  # USD per share
-  price_date: "2026-12-23"
+  price: 11.27  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 15.27  # shares out 31 Oct 2026 (Q3 diluted average 14.86M) [Fact, Webull]
 

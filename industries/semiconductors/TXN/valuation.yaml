@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026 (d
 notes: "Deep dive 2026-12-18 (Duet thread). FY2026 = Q1-Q3 actual + Q4 guide midpoint (revenue $6.05B, EPS $2.62). Q3 2026: revenue $6,055M (+28% y/y), net income $2,425M, EPS $2.62, operating margin 47.5%. TTM capex $2.6B vs $5.1B peak in 2023; TTM CHIPS Act proceeds $1.1B plus $0.5B investment tax credit."
 
 market:
-  price: 293.70  # USD per share
-  price_date: "2026-12-23"
+  price: 293.69  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 921    # Q3 2026 diluted average
 

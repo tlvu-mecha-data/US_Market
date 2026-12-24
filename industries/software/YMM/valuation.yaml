@@ -16,8 +16,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue CNY 4.66B (2021) -> 12.49B (2025), ~13.0B TTM; GAAP operating profit TTM ~CNY 5.13B (~39%) with stock pay kept as a cost. Large cash pile: CNY 28.6B cash and short-term investments plus CNY 7.8B long-term investments, no debt. Interest income (~CNY 0.9B a year) left out of owner earnings because the cash is counted separately. Long-term investments counted at 80% as non-operating assets."
 
 market:
-  price: 9.11  # USD per share
-  price_date: "2026-12-23"
+  price: 9.10  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1042   # 20,842.5M diluted ordinary shares Q3 2026 / 20
 

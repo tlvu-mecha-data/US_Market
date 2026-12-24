@@ -13,8 +13,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Specialty contractor spun off from MDU Resources in 2024: electrical and mechanical work (data centers, hospitals) and power transmission and distribution lines [Reference]. Debt $566M vs cash $264M [Fact]."
 market:
-  price: 91.69  # USD per share
-  price_date: "2026-12-23"
+  price: 91.91  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 51.24
 balance_sheet:

@@ -19,8 +19,8 @@ notes: 'Net-lease equity REIT (industrial, healthcare, restaurant and retail bui
   192.0m (diluted 156m in 2016-19, 197.6m in 2025). EV about $6.5bn, ~16x owner earnings. Risk screen: Webull news shows only JP Morgan cutting its target to $24 (Dec 10, 2026); the filings list includes
   a 10-Q/A for Q2 2026 filed the same day as the original 10-Q (reason not checked); no going-concern, delisting, reverse split or auditor items seen; I did not read the filings or check tenant concentration.'
 market:
-  price: 18.32  # USD per share
-  price_date: "2026-12-23"
+  price: 18.55  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 191.95
 history:

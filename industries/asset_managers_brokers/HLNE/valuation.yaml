@@ -18,8 +18,8 @@ notes: 'TTM EPS $6.74 (11.4x) on ~54m diluted shares. Checked against the 10-Q f
   44.0m Class A shares are 77.0% of the partnership, so ~13.1m partnership units are held by insiders (Class B shares, 11.8m, carry votes only). Net income attributable to holders of consolidated funds
   ($40m in the quarter) is excluded. $1.69bn of fund investments on the balance sheet, part of it owned by consolidated funds, not separately valued. Stock fell from ~$151 to ~$77 in the past year.'
 market:
-  price: 75.03  # USD per share
-  price_date: "2026-12-23"
+  price: 76.21  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 57.1
 history:

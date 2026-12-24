@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 9). Gaming headsets, controllers and accessories for consoles and PC (Turtle Beach, ROCCAT, PDP after a 2024 purchase) [Reference]. Revenue $235M (2019), $360M (2020), $366M (2021), $240M (2022), $258M (2023), $373M (2024, PDP added), $320M (2025); operating profit $11M, $51M, $20M, -$51M, -$16M, $20M (incl. $10.8M one-offs), $26M (incl. $6.1M one-off gain); last four quarters ~$8M with H1 2026 losses [Fact, Webull]. Debt $80M, cash $11M (Sep 2026). Bought back ~$24M of stock in 2024 and ~$17M in 2025 [Fact, Webull cash flow]."
 
 market:
-  price: 15.34  # USD per share
-  price_date: "2026-12-23"
+  price: 15.63  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 18.2   # Q3 2026 diluted average
 

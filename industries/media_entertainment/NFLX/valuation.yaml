@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026; Q3 2026 shareholder letter (8-K EX-99.1, 2026-10-20); Webull price
 notes: Lean deep dive 2026-12-21. Shares post 10-for-1 split (Nov 2025). Lost Warner Bros to Paramount Skydance (Feb 2026), kept $2.8B fee, pivoted to buybacks. Stock -42% from $108.95 high.
 market:
-  price: 64.75  # USD per share
-  price_date: "2026-12-23"
+  price: 65.59  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 4195
 balance_sheet:

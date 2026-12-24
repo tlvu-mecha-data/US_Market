@@ -16,8 +16,8 @@ notes: 'TTM EPS $1.89 (17.9x), book $16.04/share (2.11x; no preferred stock), di
   in the first nine months of 2026 and a new $100m program (10-Q). Only three years of figures on Webull since it listed recently. Risk screen: Webull news empty; Q3 2026 10-Q shows the bank well capitalized,
   no going-concern doubt, no regulatory actions or pending acquisitions described; legal proceedings item and family control details were in the part not read.'
 market:
-  price: 33.77  # USD per share
-  price_date: "2026-12-23"
+  price: 33.99  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 239.38
 history:

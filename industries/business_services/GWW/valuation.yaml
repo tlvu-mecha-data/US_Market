@@ -19,8 +19,8 @@ source: Webull annual and quarterly statements, checked against Grainger's Q3 20
 notes: 'Lean deep dive 2026-12-19 (Duet). Largest US MRO (maintenance, repair, operating) supplies distributor. Two arms:
   High-Touch Solutions (Grainger branches, DCs, KeepStock onsite) and Endless Assortment (Zoro US, ~50%-owned MonotaRO Japan).'
 market:
-  price: 1426.35  # USD per share
-  price_date: "2026-12-23"
+  price: 1433.16  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 47.1
 balance_sheet:

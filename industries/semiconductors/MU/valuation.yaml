@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026; Q1 FY2027 from Micron's 10-Q (f
 notes: "Deep dive 2026-12-18 (Duet thread). Q1 FY2027: revenue $63,613M (DRAM $46,497M, NAND $16,595M), GAAP net income $47,211M, EPS $41.19; Q2 guide $68.0B +/- $1.5B, GAAP EPS $43.15. Bought back 25M shares for $19.12B on Dec 9-17, 2026 (avg ~$765). Customer deposits $26.7B, refundable 2028-2033."
 
 market:
-  price: 771.03  # USD per share
-  price_date: "2026-12-23"
+  price: 760.19  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1121   # Q1 FY2027 diluted 1,146M less 25M bought back Dec 9-17, 2026 [Fact: 10-Q]
 

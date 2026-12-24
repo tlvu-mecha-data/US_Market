@@ -15,8 +15,8 @@ notes: 'Lean deep dive 2026-12-22 (Duet fourth group). Healthcare REIT: senior h
   and skilled nursing [Reference]. Listed Feb 2024 after merging non-traded REITs; shares rose from ~66M (2023) to ~232M via the IPO and follow-on offerings [Fact, Webull]. Losses 2022-24; net income $70M
   in 2025. Debt $1,384M, cash $223M at Sep 30, 2026 [Fact, Webull].'
 market:
-  price: 65.04  # USD per share
-  price_date: "2026-12-23"
+  price: 66.31  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 232
 balance_sheet:

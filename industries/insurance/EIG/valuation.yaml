@@ -13,8 +13,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the 
   and other western states. ROE 9.8% (2021), 4.5%, 12.1%, 11.4%, 1.1% (2025; TODO: likely reserve strengthening, check 10-K); TTM EPS $1.69. Book per share $43.73 (2021) to $46.98 (2025), $44.66 now (2022
   dip from bond losses). Price $40.22 = 0.90x book.'
 market:
-  price: 40.08  # USD per share
-  price_date: "2026-12-23"
+  price: 40.10  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 17.5
 history:

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Q3 2026 release: revenue 448.2 (491.6), deliveries 978 (+2.6%), ASP $446.7k (-12.1%), homebuilding GM 28.0% (-410bp), SG&A ~11.8%, net income to GRBK 59.2, EPS $1.35 ($1.77); 9M EPS $4.44 ($5.29), GM 29.0%. Net orders Q3 926 (+3.1%), cancellations 8.2%; backlog 629 homes / $379M; 104 communities. Lots owned 40,869; 51,435 owned or controlled, 79.5% owned. Cash 100, debt 338, homebuilding net debt to capital 9.6%. BVPS $46.10 (+14%). Buybacks Q3 $17.9M. No dividend on common; $47.6M preferred stock (included with minority interest below). No guidance."
 
 market:
-  price: 48.57  # USD per share
-  price_date: "2026-12-23"
+  price: 49.00  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 43.0    # 42.43m shares (Webull total), plus dilution
 

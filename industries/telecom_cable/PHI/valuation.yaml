@@ -16,8 +16,8 @@ source: "Webull annual statements FY2021-FY2025, cash flow FY2024-FY2025 and Q3 
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue PHP 192B (2021) -> 218B (2025), slow growth. GAAP operating profit PHP 53-55B in 2024-2025 (2022 was cut by ~PHP 44B of extra depreciation). Capex PHP 63-68B a year runs above D&A (PHP 56-59B). Owner earnings = operating profit + D&A - capex - taxes. Long-term investments (PHP 59B, mostly fintech and other stakes) counted at 50%."
 
 market:
-  price: 14.90  # USD per share
-  price_date: "2026-12-23"
+  price: 15.00  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 216.1
 

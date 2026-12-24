@@ -15,8 +15,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). North American less-
   GXO (2021) and RXO (2022); small European transport arm [Reference]. Net income 2021-22 excludes discontinued operations.
   Q3 2026 debt 3,124 (operating leases not included, TODO), cash 260.
 market:
-  price: 194.57  # USD per share
-  price_date: "2026-12-23"
+  price: 192.55  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 119
 balance_sheet:

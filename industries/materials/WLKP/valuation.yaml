@@ -17,8 +17,8 @@ source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Pays out more than it earns ($1.89 a unit vs
   EPS $1.38-1.82 in 2022-25) [Fact]; controlled by Westlake, which buys its ethylene [Reference].
 market:
-  price: 19.66  # USD per share
-  price_date: "2026-12-23"
+  price: 19.78  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 35.2
 balance_sheet:

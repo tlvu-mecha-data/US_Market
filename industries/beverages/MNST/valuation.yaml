@@ -16,8 +16,8 @@ source: "Webull annual statements FY2018-FY2025 and quarterly FY2026 (SEC data s
 notes: "Deep dive 2026-12-18 (Duet thread). 2-for-1 split March 2023 (per-share data before it not comparable). 2024: ~$3.7B net buyback, partly funded by a loan, repaid in 2025. Coca-Cola owns ~19% and is the main distribution partner."
 
 market:
-  price: 44.40  # USD per share
-  price_date: "2026-12-23"
+  price: 44.52  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1980   # Q3 2026 weighted-average diluted (Webull / Q3 2026 release)
 

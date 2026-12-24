@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; 2026 figur
 notes: "Deep dive 2026-12-18 (Duet thread). Calendar fiscal year. Q3 2026 (30 Sep 2026): debt 5,173 (195 current + 4,978 long-term), cash 173, shares outstanding 136.05m. 2026 guide: adjusted EPS $3.94-4.04, adjusted operating cash flow $1,055-1,115m, maintenance capex $335m, adjusted free cash flow ~$750m."
 
 market:
-  price: 75.15  # USD per share
-  price_date: "2026-12-23"
+  price: 75.82  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 137.2  # Q3 2026 weighted-average diluted (8-K); 136.05m outstanding
 

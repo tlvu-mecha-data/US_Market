@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $1.359B (+0.4%; -0.2% adjusted), net income $49.9M, EPS $0.49 (vs $0.43); contract talent $758.8M (+1.7%), permanent placement $116.9M (+6.2%), Protiviti $483.5M (-2.9%). First staffing growth since 2022 (CEO). 9M 2026: revenue $3.996B, net income $90M, EPS $0.90; dividends paid $179.8M (about 2x profit); buybacks $6.8M. Cash $321.3M, no debt (30 Sep 2026); cash was $537.6M end-2024."
 
 market:
-  price: 33.58  # USD per share
-  price_date: "2026-12-23"
+  price: 34.18  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 101.0  # 2025 diluted average 100.3M; 102.35M shares listed incl. unvested restricted stock
 

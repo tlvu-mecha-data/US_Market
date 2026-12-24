@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025; checked against Silgan FY2025 1
 notes: "Deep dive 2026-12-21 (Duet thread). equity_end = Webull book value per share x diluted shares (rough). other_adjustments = unusual-expense line x (1 - 25% tax) [Inference]; 2017 removes the $111.6M tax-reform gain. Balance sheet is seasonal (food-can pack season peaks in Q3): cash set to a mid-year level, see balance_sheet note. The Trivium deal (close mid-2027) is not in the numbers."
 
 market:
-  price: 37.76  # USD per share
-  price_date: "2026-12-23"
+  price: 38.55  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 106.5  # 105.68M outstanding Oct 31 2026 (10-Q cover) + ~0.8M dilution
 

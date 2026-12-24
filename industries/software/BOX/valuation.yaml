@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2026 (Jan year-end), quarters Q4 FY20
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Stock pay ~$230M/yr is ~2x GAAP operating profit; valued on GAAP profit (stock pay as a cost). $495M redeemable preferred (KKR) counted as debt. FY2024-FY2026 net income lifted by tax-asset releases."
 
 market:
-  price: 45.98  # USD per share
-  price_date: "2026-12-23"
+  price: 46.01  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 143.3  # diluted average Q3 FY2027
 

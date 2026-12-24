@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026 (d
 notes: "Deep dive 2026-12-19 (Duet thread). Praxair + Linde AG merged Oct 2018, so FY2016-2018 are Praxair-only and not comparable; history starts 2019. GAAP net income is held down by merger purchase accounting (amortization of Linde AG intangibles/step-up, ~$0.75B pre-tax a year by 2026) and cost-reduction charges; other_adjustments add these back after tax so net income matches Linde's adjusted net income. FY2026 = Q1-Q3 actual + Q4 at guidance midpoint (adj. EPS $4.45)."
 
 market:
-  price: 504.70  # USD per share
-  price_date: "2026-12-23"
+  price: 508.25  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 462.5  # Q3 2026 diluted average 462.5m; 459.1m outstanding at 30 Sep 2026
 

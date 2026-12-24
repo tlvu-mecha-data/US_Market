@@ -14,8 +14,8 @@ notes: Lean deep dive 2026-12-22 (Duet third group). History in COP per ADR (1 A
   ROE 1.0% (2020), 13.2-18.4% (2021-24), 8.9% (2025). Valuation in USD (Webull book $77.05, FY EPS $4.85, TTM $5.70). Normal EPS $8.00 (about 10-11% of book) and sustainable ROE 12% [Inference]. 2019 book
   set equal to 2020.
 market:
-  price: 81.66  # USD per share
-  price_date: "2026-12-23"
+  price: 82.57  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 240.5
 history:

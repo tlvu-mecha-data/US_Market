@@ -13,8 +13,8 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: 'TTM EPS -$0.35, common book $17.99/share (0.81x) after taking out $499m of preferred stock (Webull''s $21.13 includes it), dividend $0.48 (3.3%). Merged with PacWest in late 2023 and took a $1.9bn
   loss that year (EPS -$11.53); 2025 EPS $1.17 (ROE ~6.5%). Sept 2026: equity $3.35bn incl. preferred, 158.5m shares; Warburg Pincus and Centerbridge invested $400m in the merger.'
 market:
-  price: 14.53  # USD per share
-  price_date: "2026-12-23"
+  price: 14.65  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 158.5
 history:

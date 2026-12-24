@@ -17,8 +17,8 @@ notes: 'TTM EPS $1.97 (16.4x) versus $3.47 in 2025: Q2 2026 was a loss of $22.9m
   low ($31.80-42.34). Risk screen: news since Jan 2026 is merger approvals and analyst targets ($44-48); no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read
   the 10-Q, so the size of First Foundation''s multifamily and office loans and remaining merger marks are not checked.'
 market:
-  price: 32.37  # USD per share
-  price_date: "2026-12-23"
+  price: 32.88  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 45.55
 history:

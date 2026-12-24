@@ -14,8 +14,8 @@ source: "SEC EDGAR: 20-Fs FY2018-FY2026 (income statement, cash flow, balance sh
 notes: "Full deep dive 2026-12-24 (US_Market), replaces the short study. Operating income TTM Aug 2026 $538.7M on revenue $3,325.6M (16.2%), above any pre-ban year (best 13.7%, FY2016), so owner earnings use a 14% margin. Investment gains and losses and interest are left out of owner earnings. Long-term investments traced: Zhipu AI stake plus ~$660M put into funds and private companies in Mar-May 2026 (20-F note 22)."
 
 market:
-  price: 9.97  # USD per ADS
-  price_date: "2026-12-23"
+  price: 9.94  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 558.0   # 186.01M diluted shares x 3, six months to 31 Aug 2026 (6-K). The 551.9M used before was the Q2 count, which leaves out dilution because Q2 was a loss.
 

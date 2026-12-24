@@ -17,8 +17,8 @@ notes: 'Business development company. TTM EPS $0.95 (10.5x) after investment los
   Debt $1.30bn, about 54% of assets. Shares flat at 64.6-64.9m since 2021. 2016-17 left out (private ramp-up years before its Nov 2018 listing [Reference]). Risk screen: no going-concern, delisting, reverse-split
   or auditor items in Webull news or the filing list; the 10-Q excerpt read did not show non-accrual levels or first-lien share, so credit quality was not checked.'
 market:
-  price: 10.01  # USD per share
-  price_date: "2026-12-23"
+  price: 10.13  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 64.87
 history:

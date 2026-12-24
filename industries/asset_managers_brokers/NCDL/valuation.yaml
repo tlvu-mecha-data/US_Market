@@ -18,8 +18,8 @@ notes: 'Business development company (filed with asset managers, like TSLX; it i
   fell from 54.1m (2024 average) to 49.39m after 2025 buybacks ($65.7m in the first nine months of 2025); none in 2026. Risk screen: the Q3 2026 10-Q (first 100k characters) shows no going-concern, merger
   or adviser-change items and no buybacks in 2026; I could not read the non-accrual figures, the lien mix or the legal-proceedings section; Webull stock news was empty.'
 market:
-  price: 11.11  # USD per share
-  price_date: "2026-12-23"
+  price: 11.26  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 49.39
 history:

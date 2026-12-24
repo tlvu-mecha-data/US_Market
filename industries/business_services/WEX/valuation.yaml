@@ -13,8 +13,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$
   which funds card receivables with deposits, so we value the equity, not the EV. Revenue $1.85B (2021) -> $2.66B (2025). Net income $304M (2025); TTM EPS $11.61. Buybacks: diluted shares 45.3M (2021) -> 33.3M now. Corporate
   debt ~$3.5B plus deposits; goodwill and intangibles $4.0B. Earnings move with fuel prices and interest rates.'
 market:
-  price: 176.47  # USD per share
-  price_date: "2026-12-23"
+  price: 180.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 34.0
 balance_sheet:

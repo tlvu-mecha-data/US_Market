@@ -17,8 +17,8 @@ notes: 'Peruvian bank, insurer and wealth group; accounts in PEN. TTM EPS $5.52 
   History rows are in PEN. Risk screen: Webull news empty; 6-Ks show the April 2026 purchase with InRetail Peru of IXP Holding (InFinance XP, formerly Financiera Oh!) from IFH Retail Corp for US$130m in
   total, likely within the Intercorp group (not confirmed), new auditor Tanaka, Valdivia, Arribas for 2027-29; no going-concern, delisting or lawsuit items seen; Q3 6-K and 20-F not read.'
 market:
-  price: 47.18  # USD per share
-  price_date: "2026-12-23"
+  price: 47.27  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 109.61
 history:

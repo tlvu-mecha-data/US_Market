@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 (FY2025 = year to 31 Jan 2026) a
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Operating margin 2-4% FY2018-20, 9% FY2021, 2.5% FY2022, 11-15% FY2023-25. Valued on normal net income ~$420M (op margin ~11%) below TTM $587M [Inference]. No debt since FY2024; buybacks large (shares 66.2M FY2018 -> 41.7M)."
 
 market:
-  price: 188.43  # USD per share
-  price_date: "2026-12-23"
+  price: 186.39  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 42.5   # 41.7M outstanding 31 Oct 2026; Q3 diluted 43.0M
 

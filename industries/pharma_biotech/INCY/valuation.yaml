@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Incyte Q3
 notes: "Deep dive 2026-12-22 (Duet). 2025: revenue $5.14B, net income $1.29B. Q3 2026: revenue $1.56B (+14%); Jakafi $827M (+4%), Opzelura $255M (+36%), other hematology/oncology $235M (+38%), royalties $191M; GAAP loss from a $1.23B in-process R&D charge for buying Vega Therapeutics ($1.25B, July 2026) [Reference]. 2026 guide: product sales $5.21-5.30B; Jakafi $3.22-3.27B; Opzelura $1.10-1.12B incl one-time $246M Medicaid rebate settlement [Reference]. Jakafi US patent protection ends around 2028 [Inference: widely reported, not in the release]. No debt; cash and securities $3.9B. Bought back ~$2B of stock in 2024. Pharma rule: deduct the recurring cost of buying drugs (Escient 2024 ~$750M, Vega 2026 $1.25B)."
 
 market:
-  price: 114.28  # USD per share
-  price_date: "2026-12-23"
+  price: 114.94  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 204
 

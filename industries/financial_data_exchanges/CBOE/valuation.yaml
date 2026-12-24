@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts + Cboe 10-K FY2025 (filed 2026-02-20), 10-Q Q3 2
 notes: "Deep dive 2026-12-17. Index options (SPX, VIX) are ~2/3 of net revenue and ~70% of segment profit. 2026 is a record year (index options ADV +28% 9M), so owner earnings are averaged FY2025 and TTM. Great business, price far above our buy price."
 
 market:
-  price: 373.10  # USD per share
-  price_date: "2026-12-23"
+  price: 373.37  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 104.3  # 104.04m outstanding (Webull) + ~0.25m dilutive awards (10-Q Q3 2026 diluted − basic) [Inference]
 

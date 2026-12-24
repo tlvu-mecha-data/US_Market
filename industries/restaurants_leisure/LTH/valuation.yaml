@@ -16,8 +16,8 @@ source: "Webull annual statements FY2019-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Revenue $1.90B (2019) -> $3.00B (2025) -> ~$3.29B TTM; net income $374M in 2025 (incl. ~$94M other gains), TTM $419M. Capex $0.89B in 2025, ~$1.12B TTM, vs D&A ~$326M; sale-leaseback proceeds ~$0.2-0.35B a year (other investing inflows). The travel & leisure study (row 70) had it on 'watch, not now'."
 
 market:
-  price: 43.62  # USD per share
-  price_date: "2026-12-23"
+  price: 43.95  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 229    # Q3 2026 diluted average 229.1M
 

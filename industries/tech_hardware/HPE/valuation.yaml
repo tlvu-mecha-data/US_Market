@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2026 (fiscal years end 31 Oct), FY202
 notes: "FY2026: net income 4,433 (EPS 3.07), operating cash 6,566, capex 2,704 (incl. leased equipment), dividends 873, buybacks 1,606, debt repaid 3,705. FY2025 net income 57 (Juniper deal costs; Juniper bought Jul 2025 for ~$14B cash). Year-end FY2026: debt 18,645, cash 5,753, financing receivables 6,291 long-term (non-operating), goodwill 23,911, equity 27,621; 1,316m shares plus mandatory convertible preferred."
 
 market:
-  price: 49.95  # USD per share
-  price_date: "2026-12-23"
+  price: 50.92  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1380
 

@@ -13,8 +13,8 @@ source: "Webull annual and quarterly statements, latest quarter balance sheet, W
 notes: "Revenue $909M (2022), $1,046M, $1,228M, $1,449M (2025); nine months 2026 $1,059M (+~19%). Operating profit $52M, $41M, -$63M (2024, IPO stock awards), $73M (2025); nine months 2026 $63M [Fact, Webull]. No debt; cash $120M (Sep 30 2026). Listed Sep 2024."
 
 market:
-  price: 51.30  # USD per share
-  price_date: "2026-12-23"
+  price: 50.91  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 63.9
 

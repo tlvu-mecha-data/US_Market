@@ -11,8 +11,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts 10-K FY2015-FY2025; Webull close 2026-12-17 and book value per share (Q3 2026)
 notes: TTM EPS $22.97; ROE 22-41% since 2019 (worst 11.8% in 2017). Normal 24% x BVPS = $20.5. E&S growth slowing in the soft market (2026) [Reference].
 market:
-  price: 404.02  # USD per share
-  price_date: "2026-12-23"
+  price: 407.71  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 23.3
 type: financial

@@ -14,9 +14,9 @@ notes: 'Full deep dive 2026-12-24 (Duet). History is the whole company in KZT bi
   a year = $8.68) plus 5% growth and an unchanged multiple (8x normal earnings); the earlier version assumed book value growing 17.5% a year,
   which does not fit flat profit. sustainable_roe and retention below are set to reproduce exactly that dividend and growth. They are not a forecast of reported ROE (about 43% in 2026).'
 market:
-  price: 89.67
-  price_date: '2026-12-24'
-  price_source: Webull (Dec 24, during trading)
+  price: 89.75  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 190.2
 history:
 - {year: 2016, net_income: 5.3, dividends: 0.0, buybacks_net: 0, equity_end: 127.1}

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2025 (fiscal years end 30 Sep) and Q3
 notes: "Q3 FY2026 (30 Jun 2026): marketable securities 406.0, cash 31.1, margin loan/debt 20.8, deferred income tax 65.2, equity 337.7; 1.37775m shares. Revenue FY2025 87.7 (op income 9.5); Q2 FY2026 revenue 22.7 (+25%), Q3 26.98 (+15%) [Reference: Benzinga]. Bought Revir Technologies Oct 2026 for cash, no material effect [Reference]. Holdings not checked (TODO: 10-K/10-Q securities note)."
 
 market:
-  price: 456.35  # USD per share
-  price_date: "2026-12-23"
+  price: 455.00  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1.3775
 

@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Overhauls and repair
   Pratt and Whitney Canada, GE) for airlines, business jets, helicopters and the military [Reference]. Listed Oct 2024; Carlyle still
   a large owner [Reference]. Debt 2,471 vs cash 191 at Q3 2026.
 market:
-  price: 29.01  # USD per share
-  price_date: "2026-12-23"
+  price: 29.00  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 331
 balance_sheet:

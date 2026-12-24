@@ -12,8 +12,8 @@ source: "Webull annual statements 2021-2025 (USD) and Q3 2026 balance sheet; NYS
 notes: "Net income ($m) 2021-25: 2,006, 3,966, 4,222, 1,565, 180; net margin 1-25%; ROE 36% (2022) to 1% (2025). Capex $4.2B in 2023 down to $2.2B in 2025. TTM EPS $0.56. Sep 2026: cash and short investments $5.3B, debt $3.2B, minority $0.4B; 896m shares. 52-week range $25.69-81.00."
 
 market:
-  price: 45.28  # USD per share
-  price_date: "2026-12-23"
+  price: 44.83  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 896
 

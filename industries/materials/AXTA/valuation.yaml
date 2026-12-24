@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Car refinish paint (
   on condition of selling AkzoNobel's European refinish business; UK regulator signalled the same remedy Nov 25 [Reference, Benzinga
   via Webull]. Q3 2026 debt 2,995, cash 650.
 market:
-  price: 37.69  # USD per share
-  price_date: "2026-12-23"
+  price: 37.70  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 217
 balance_sheet:

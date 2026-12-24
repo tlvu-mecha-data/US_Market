@@ -14,8 +14,8 @@ source: "Webull annual statements 2018-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-19 (Duet thread). Grows by buying underperforming nursing homes (mostly leased, some owned) and turning them around. Operating leases (~$2.09bn, rent ~$67m a quarter) are a cost in EBIT, so not added as debt. 2026 adjusted EPS guide ($7.94-8.02) excludes stock pay and other items; we use GAAP (~$6.90 for 2026). Owner earnings: maintenance capex taken = D&A; the rest of capex plus acquisitions is growth."
 
 market:
-  price: 199.05  # USD per share
-  price_date: "2026-12-23"
+  price: 201.73  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 59.3   # Q3 2026 diluted average 59.3m (58.35m outstanding at 2026-09-30)
 

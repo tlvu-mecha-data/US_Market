@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Designs and runs energy-efficiency and grid programs for utilities and cities, plus municipal engineering consulting [Reference]. Lost money 2020-22; profit since 2023 [Fact]. 2025 and recent quarters include tax benefits [Fact]."
 market:
-  price: 76.56  # USD per share
-  price_date: "2026-12-23"
+  price: 76.63  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 15.33
 balance_sheet:

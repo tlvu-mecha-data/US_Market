@@ -13,8 +13,8 @@ source: SEC EDGAR companyfacts 10-K + latest 10-Q; Webull close 2026-12-18
 notes: '[Inference] TTM Q3 2026 operating income $665m + amortisation $35m = $700m x 0.76 = $532m, + ~$90m after tax from its 38% stake in LSV Asset Management (equity income) = ~$620m. Cash = FY2025 (TODO
   latest).'
 market:
-  price: 100.14  # USD per share
-  price_date: "2026-12-23"
+  price: 100.71  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 122
 type: operating

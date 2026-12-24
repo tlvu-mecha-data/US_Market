@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (years end ~31 Jan), quarters to
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Women's clothing for ages ~45+, ~200 stores plus online and catalogue [Reference]. Near-bankrupt in 2020-21 (losses $129M and $139M, negative equity FY2021-FY2023) then restructured; debt cut from $243M to $72M [Fact, Webull]. Started a dividend in FY2025 ($0.09/quarter now). Operating profit fell from $79M (FY2023) to $47M (FY2026); TTM ~$43M [Fact, Webull]. Q3 FY2027 sales $151.0M (+0.3%), adjusted EPS $0.67 missed; shares fell ~28% on 9 Dec 2026; Jefferies downgraded to Hold [Reference: Benzinga]. Equity left blank for years it was negative."
 
 market:
-  price: 11.66  # USD per share
-  price_date: "2026-12-23"
+  price: 11.62  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 15.45  # Q3 FY2027 diluted average
 

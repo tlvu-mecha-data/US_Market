@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (years end late June) and Q1 FY2
 notes: "Deep dive 2026-12-22 (Duet). FY2026: sales $84.6B, net income $1.76B, adjusted EPS ~$4.57. Q1 FY2027: sales $21.7B (+2.8%), US local cases +2.7%, adjusted EPS $1.19 (+3.5%); FY2027 guide adjusted EPS +9-11%, sales growth at low end of 6-7% [Reference]. Jetro Restaurant Depot (166 cash-and-carry stores for independent restaurants) bought Dec 16, 2026: $21.6B cash + 91.5m Sysco shares (~$29.1B); funded with ~$21B new debt and hybrids; $250M net cost synergies in 3 years; mid-to-high single-digit adjusted EPS accretion year 1 [Reference]. Sysco plans to cut net leverage by at least 1.0x within 24 months [Reference]. Jetro profit not disclosed: estimated from the accretion guide at ~$1.9B operating profit [Inference]."
 
 market:
-  price: 78.29  # USD per share
-  price_date: "2026-12-23"
+  price: 78.58  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 587     # 491.9m + 91.5m issued to Jetro holders + dilution
 

@@ -13,8 +13,8 @@ source: "Webull annual statements FY2019-FY2025 (CAD) and Q3 2026 balance sheet;
 notes: "Lean deep dive 2026-12-22 (Duet large lane, foreign $8-15B list). Engineering and design consulting (water, infrastructure, buildings, environment), ~60% of revenue in the US. Revenue C$3.7B (2019) to C$6.5B (2025); net income C$194M to C$479M. Sep 2026: debt C$1.86B + leases C$0.60B + current C$0.29B, cash C$0.45B. Shares 114.1m at end 2025, 110.7m at Sep 2026 (buybacks). Webull trailing EPS US$3.32."
 
 market:
-  price: 90.47  # USD per share
-  price_date: "2026-12-23"
+  price: 91.03  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 112.1
 

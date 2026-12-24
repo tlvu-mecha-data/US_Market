@@ -13,8 +13,8 @@ source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); 
 notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Valued on TANGIBLE common book: equity $28.16B less preferred $3.02B, goodwill $8.47B, intangibles $0.04B = $16.64B / 143.7m shares = $115.77 (Q3 2026,
   Webull). TTM ROTCE ~16.6%. 10-yr ROE avg 11.1%, worst 8.8%; per-share retained test 9c (fails).'
 market:
-  price: 190.53  # USD per share
-  price_date: "2026-12-23"
+  price: 192.07  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 150
 history:

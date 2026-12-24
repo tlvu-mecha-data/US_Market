@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (years end ~late Mar), quarters 
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Michael Kors and Jimmy Choo; Versace sold to Prada (agreed 10 Apr 2025, closed 2 Dec 2025), shown as discontinued, so FY2024 onward revenue is restated without Versace and FY2020-23 are not [Fact: 8-K Q2 FY2027]. Debt cut to $461M, cash $125M, net debt $336M at 26 Sep 2026 [Fact: 8-K]. FY2027 outlook (adjusted): revenue ~$3.42B, operating income ~$175M, EPS ~$2.20, diluted shares ~108M (Q3 ~103M) [Fact: 8-K]. Q2 bought back 10.3M shares for $150M at ~$14.56; $721M left in the program [Fact: 8-K]. Equity history not pulled (blank); equity at 26 Sep 2026 only $65M."
 
 market:
-  price: 13.76  # USD per share
-  price_date: "2026-12-23"
+  price: 13.82  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 103.0  # company outlook for Q3 FY2027 diluted shares
 

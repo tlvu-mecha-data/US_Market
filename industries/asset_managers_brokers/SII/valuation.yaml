@@ -18,8 +18,8 @@ notes: 'TTM EPS $4.43 (21.9x), book $15.59/share (6.2x; goodwill and intangibles
   Uranium Trust (a fund it manages, not Sprott itself) in talks for an all-share merger with Yellow Cake (Dec 18, 2026), which would grow assets it manages; filings are routine 6-Ks for a Canadian issuer;
   no going-concern, delisting, auditor-change or reverse-split notice seen; did not read the 6-K texts or check insider ownership.'
 market:
-  price: 97.54  # USD per share
-  price_date: "2026-12-23"
+  price: 97.47  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 25.7
 history:

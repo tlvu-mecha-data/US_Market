@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025, 10-Q Q3 2026 (TTM revenue $72.0B, NI $21.5B); Webull price
 notes: Lean deep dive 2026-12-21. GLP-1 (Mounjaro, Zepbound, oral orforglipron); price cuts under the 2025 White House deal; Novo and others compete.
 market:
-  price: 1329.23  # USD per share
-  price_date: "2026-12-23"
+  price: 1349.81  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 893.4
 balance_sheet:

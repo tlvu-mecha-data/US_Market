@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; APA Q3 2025 
 notes: "Q3 2025 at ~$67 oil: adjusted EPS $0.93, adjusted CFO $1.19B, FCF $339M, upstream capex ~$0.54-0.61B, net debt $4.01B; production ~464k boe/d reported (387k adjusted for Egypt tax barrels and minority). Q3 2026 release text not retrieved; press summaries say it beat and raised guidance for a third straight quarter, with heavier 2027 spending planned (Reference). Debt $3.30B at Q3 2026, cash $75M. Other long-term liabilities $3.78B mostly asset retirement (North Sea) - $1.5B added as debt-like (Inference). Egypt minority interest $0.93B."
 
 market:
-  price: 41.57  # USD per share
-  price_date: "2026-12-23"
+  price: 41.91  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 340
 

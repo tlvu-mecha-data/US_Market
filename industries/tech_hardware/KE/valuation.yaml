@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2026 (June years), quarters Q2 FY2026
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Fiscal year ends June 30. Revenue peaked at $1.82B (FY2023) and fell to $1.43B (FY2026) as car-electronics orders shrank; TTM ~$1.46B, rising again in recent quarters. Operating profit before one-offs ~$50-90M over five years (FY2026 includes a ~$14M gain in Q4; FY2024 included ~$25M of charges). Owner earnings use the mid-cycle average with capex assumed about equal to depreciation. Trades below book value ($24.28 a share)."
 
 market:
-  price: 18.67  # USD per share
-  price_date: "2026-12-23"
+  price: 18.63  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 24.6   # diluted average Q1 FY2027
 

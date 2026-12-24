@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual FY2023-FY2026 (Jun year end), 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K for federal student aid share, lease liabilities and stock pay. Risk screen of filings not done (SEC site blocked)."
 notes: "Nursing and allied health colleges in California and other states (High Desert Medical College and others); listed in 2024. Owner earnings about 8.3m = FY2026 operating income 11.5m after 28% tax [Inference]."
 market:
-  price: 9.27  # USD per share
-  price_date: "2026-12-23"
+  price: 9.36  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 13.9
 balance_sheet:

@@ -18,8 +18,8 @@ notes: 'Business development company lending to venture-backed growth companies 
   filings are the usual 10-Qs and 10-K plus a 10-K/A in May 2025 (reason not checked); no going-concern, delisting, reverse split or auditor change seen; I did not read the filings, so non-accrual loans
   and portfolio concentration are not checked.'
 market:
-  price: 16.27  # USD per share
-  price_date: "2026-12-23"
+  price: 16.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 97.38
 history:

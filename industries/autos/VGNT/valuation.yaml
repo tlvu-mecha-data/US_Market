@@ -12,9 +12,9 @@ source: 'SEC EDGAR: latest annual report, latest quarterly report or results rel
 notes: 'Owner earnings: 2026 free cash flow guidance 275-325, midpoint 300, plus ~80 of after-tax interest; matches operating income of ~600 less
   a cut to a normal car cycle, taxed.'
 market:
-  price: 48.42
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 48.51  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 71.7
 balance_sheet:
   period: Q3 2026

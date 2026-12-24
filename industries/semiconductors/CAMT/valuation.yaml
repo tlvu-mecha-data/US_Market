@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 and Q1-Q3 2026 (data.sec.gov not
 notes: "Deep dive 2026-12-18 (Duet thread). Q4 2026 guide ~$180M, FY2026 ~$595M, 2027 initial outlook >$800M. Cash + deposits + securities $877.1M (30 Sep 2026). $500M 0% convertible notes due Sep 2030, conversion price ~$109.34 (4.57M shares)."
 
 market:
-  price: 81.88  # USD per share
-  price_date: "2026-12-23"
+  price: 81.35  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 47.1   # 46.73M shares outstanding (30 Sep 2026) + ~0.4M for options/RSUs. The 4.57M note shares are NOT added: at $92 the notes are below their $109 conversion price, so they are counted as $500M debt instead.
 

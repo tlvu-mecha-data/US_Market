@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025, quarters to Q3 2026 (10 Oct 2026), 
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 5). Auto parts stores (Advance, Carquest) for both DIY buyers and repair shops [Reference]. Sold Worldpac in 2024 (~$1.5B investing inflow; gain in discontinued items) and closed a large number of stores in 2025 (one-off charges $309M 2024, $258M 2025) [Reference]. Borrowed ~$1.65B in 2025 (Webull) and holds ~$3.1B cash against $3.4B debt. Operating margin fell from ~7.5% (2021) to ~4% before one-offs (TTM). Dividend cut from $6.00 (2022) to $1.00. Leases (~$1.9B other liabilities) treated as rent. Equity history not pulled (blank)."
 
 market:
-  price: 36.05  # USD per share
-  price_date: "2026-12-23"
+  price: 36.36  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 60.9   # Q3 2026 diluted average
 

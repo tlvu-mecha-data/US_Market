@@ -18,8 +18,8 @@ notes: 'TTM EPS $1.22 (10.2x): Q4 2025 $0.56, then $0.20, $0.26 and $0.21 in Q1-
   finished, sale of the auto loan book, a securities restructuring and sale of a business line to Fifth Third for $130m [Reference: Benzinga]; no going-concern, delisting, reverse split or regulator action
   seen; I did not read the 10-Q.'
 market:
-  price: 12.48  # USD per share
-  price_date: "2026-12-23"
+  price: 12.60  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 221.47
 history:

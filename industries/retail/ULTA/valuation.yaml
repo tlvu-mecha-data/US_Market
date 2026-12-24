@@ -15,8 +15,8 @@ source: "Webull annual statements FY2017-FY2026 (years end late Jan / early Feb)
 notes: "Deep dive 2026-12-18 (Duet thread). Webull labels the year by the calendar year it ends in (FY2026 = Ulta fiscal 2025, ended 31 Jan 2026). Operating lease liabilities (~$1.9bn) are not counted as debt because rent is already in operating income. Short-term debt $700m at 31 Oct 2026 is the seasonal holiday revolver ($62m at 31 Jan 2026)."
 
 market:
-  price: 612.99  # USD per share
-  price_date: "2026-12-23"
+  price: 612.46  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 42.6   # Q3 diluted average (Webull); 41.9m outstanding
 

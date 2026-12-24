@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0804). Sells first-aid and safety kits (First Aid Only), scissors, knives and other cutting tools to retailers and businesses [Reference]. Caution checks: insiders ~12% (CEO ~8.5%), insider selling only in May-Oct 2026; HSBC $65M credit line to May 2027 with covenants met; no going-concern, delisting or reverse-split items found; auditor not found [Reference: Simply Wall St, company 10-K excerpt]. Average trading ~$2.5M a day."
 market:
-  price: 64.63  # USD per share
-  price_date: "2026-12-23"
+  price: 63.51  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 3.97
 balance_sheet:

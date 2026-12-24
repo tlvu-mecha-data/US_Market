@@ -16,8 +16,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Pizza Hut sold Aug-Sep 2026 (net proceeds $2.38B, pre-tax gain $1.68B), so TTM GAAP EPS ($12.46) is not normal. Equity negative (-$6.2B at Q3 2026) from debt-funded buybacks: ROE meaningless; judged on ROA, ROIC and the per-share retained earnings test."
 
 market:
-  price: 165.73  # USD per share
-  price_date: "2026-12-23"
+  price: 167.88  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 270.0  # 268.3m outstanding (Webull) + ~2m dilution; Q3 2026 diluted average was 274m before Q3 buybacks
 

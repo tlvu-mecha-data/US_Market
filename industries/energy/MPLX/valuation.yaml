@@ -15,8 +15,8 @@ source: Webull annual statements FY2020-2025, Q3 2026 balance sheet, Webull pric
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Pipelines, gathering and processing, logistics for its parent
   Marathon Petroleum (owns ~64% of units [Reference]). Q3 2026 debt 26,608, cash 1,297. 8.5% yield; K-1 tax form.
 market:
-  price: 58.64  # USD per share
-  price_date: "2026-12-23"
+  price: 59.34  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1019
 balance_sheet:

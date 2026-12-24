@@ -14,8 +14,8 @@ notes: 'TTM EPS $3.95 (7.8x), but Q2 2026 had $259m of non-interest income (vs ~
   2026), ~$3.50 a year. Book $32.13/share (0.96x; no preferred stock), dividend ~$1.12 (3.6%). ROE on start-of-year book 7.1-11.6% 2016-25 (~8.9%). Shares rose from ~79m to ~92m in 2026 after buying other
   banks. Sept 30: goodwill and intangibles $909m (tangible book ~$22.3/share), unrealized bond losses $146m.'
 market:
-  price: 31.13  # USD per share
-  price_date: "2026-12-23"
+  price: 31.45  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 92.5
 history:

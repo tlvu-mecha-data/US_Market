@@ -16,8 +16,8 @@ notes: 'TTM EPS $3.79 (7.5x), but Q4 2025 had a $15.5m reserve release (negative
   from 14.4m (2016) to 24.7m (2025) and 29.5m in 2026 quarters, mostly from share-funded bank purchases. Risk screen: Webull news empty; news search shows only analyst notes (targets $34-37) and a June
   2026 mixed shelf filing; no going-concern, delisting, auditor or regulator item found; filings list shows regular 10-K and 10-Qs; did not read the filings themselves.'
 market:
-  price: 28.55  # USD per share
-  price_date: "2026-12-23"
+  price: 28.81  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 29.62
 history:

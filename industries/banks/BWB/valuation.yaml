@@ -16,8 +16,8 @@ notes: 'TTM EPS $1.95 (9.7x), book $16.98/share on common (1.11x; $66.5m of pref
   (Feb 2026, may dilute), new buyback of up to $30m (Dec 23, 2026, Benzinga), $7.3m of securities gains in Q1 2026; heavy multifamily and commercial real estate lending in the Twin Cities; no going-concern,
   auditor or regulator items found in news; I did not read the 10-Q.'
 market:
-  price: 19.04  # USD per share
-  price_date: "2026-12-23"
+  price: 19.32  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 27.96
 history:

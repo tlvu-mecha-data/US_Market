@@ -15,8 +15,8 @@ source: "Webull annual statements FY2017-FY2026 and Q1 FY2027 (data.sec.gov and 
 notes: "Deep dive 2026-12-18 (Duet thread). FY2026 revenue $5,653m: devices $2,892m, masks and other $2,085m, software $676m. MatrixCare sold in Q1 FY2027 ($451m net). FY2027 guide: revenue $5.75-5.85B, non-GAAP EPS $12.00-12.25, >$1.85B returned to shareholders."
 
 market:
-  price: 241.81  # USD per share
-  price_date: "2026-12-23"
+  price: 243.21  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 141.5  # 140.6m outstanding at 30 Sep 2026 after the $936m Q1 buyback (Webull), plus ~1m for options and units
 

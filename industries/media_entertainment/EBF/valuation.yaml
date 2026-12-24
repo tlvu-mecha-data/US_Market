@@ -15,8 +15,8 @@ source: "Webull annual statements FY2023-FY2026 (Feb years), quarters to Aug 202
 notes: "Deep dive 2026-12-22 (Duet thread, US tech/comm under $1B; filed under media by the repo's industry map). Revenue $432M (FY2023) -> $392M (FY2026), ~$398M TTM. Operating profit $66M, $56M, $52M, $53M (~13%); TTM ~$50M. No debt; cash $54M. Dividend $1.00 a year (~5.3%); special dividends in past years [Reference]."
 
 market:
-  price: 18.50  # USD per share
-  price_date: "2026-12-23"
+  price: 18.48  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 25.3
 

@@ -14,8 +14,8 @@ source: 'SEC EDGAR companyfacts incl. 10-Q Q3 2026: op. income TTM $138.4B, D&A 
   price'
 notes: Lean deep dive 2026-12-18. Search, YouTube, Google Cloud, Waymo. Stock -31% from its high.
 market:
-  price: 289.42  # USD per share
-  price_date: "2026-12-23"
+  price: 292.91  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 12368
 balance_sheet:

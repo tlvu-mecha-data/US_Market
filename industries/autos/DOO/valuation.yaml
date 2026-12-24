@@ -13,8 +13,8 @@ source: "Webull annual and quarterly statements, latest quarter balance sheet, W
 notes: "BRP (Ski-Doo, Sea-Doo, Can-Am) reports in Canadian dollars; converted at the Bank of Canada rate already used in this repo (2026-12-17, 1.4449 CAD per USD). Fiscal years end Jan 31 and are named by the calendar year they end in. Revenue C$5.95B (FY2021), C$7.65B, C$10.03B, C$9.96B (FY2024 peak), C$7.90B, C$8.44B (FY2026). Operating profit before one-off lines C$664M, C$1,179M, C$1,367M, C$1,411M, C$699M, C$681M [Fact, Webull]. FY2025 net loss came from the sold marine business (C$278M discontinued loss). Oct 31 2026: debt C$2,987M incl. C$451M leases, cash and investments C$868M; equity only C$374M after buybacks. History rows in USD millions (converted)."
 
 market:
-  price: 59.57  # USD per share
-  price_date: "2026-12-23"
+  price: 60.18  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 73.9
 

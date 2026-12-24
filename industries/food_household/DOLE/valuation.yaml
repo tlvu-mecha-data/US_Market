@@ -14,8 +14,8 @@ source: "Webull annual statements 2021-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, staples group 2). Irish-listed grower, shipper and distributor of fresh fruit (bananas, pineapples) and vegetables, formed in 2021 when Total Produce merged with Dole Food [Reference]. Revenue $5.9B (2021, part year) to $9.2B (2025); operating profit -$9M (2021), $175M, $272M (incl. $52M gains), $281M (incl. $37M), $236M (2025, incl. $17M); last four quarters $232M incl. a $48M Q3 2026 gain [Fact, Webull]. Losses from discontinued businesses $21-56M a year [Fact, Webull]. Debt cut from $1.36B (2021) to $0.78B; cash $0.30B (Sep 2026) [Fact, Webull]."
 
 market:
-  price: 14.10  # USD per share
-  price_date: "2026-12-23"
+  price: 14.03  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 94.9   # Q3 2026 diluted average
 

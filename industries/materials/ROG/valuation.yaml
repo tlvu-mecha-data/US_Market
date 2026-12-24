@@ -16,8 +16,8 @@ source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balan
 notes: Lean deep dive 2026-12-22 (Duet eighth pass). Engineered materials (circuit-board laminates for radar and 5G, ceramic
   substrates for electric-car power modules, foams such as Poron). Sales fell from 971M (2022) to 811M (2025). Net cash ~229M.
 market:
-  price: 121.12  # USD per share
-  price_date: "2026-12-23"
+  price: 119.73  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 17.9
 balance_sheet:

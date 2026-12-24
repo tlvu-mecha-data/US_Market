@@ -16,8 +16,8 @@ notes: 'TTM EPS $3.37 (10.2x); 2025 EPS $2.31 was cut by merger costs (Webull no
   buying back up to 5% (~837k shares) in April 2026. Risk screen: Webull news shows only earnings and analyst notes (Piper Sandler overweight, KBW market perform) and the buyback; filing list holds only
   routine 10-Q/10-K; no going-concern, delisting, reverse-split, auditor or regulator items found; filings themselves not read.'
 market:
-  price: 34.60  # USD per share
-  price_date: "2026-12-23"
+  price: 35.17  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 16.77
 history:

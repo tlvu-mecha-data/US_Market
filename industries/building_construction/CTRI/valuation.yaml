@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Replaces gas pipes and builds and repairs power lines for US and Canadian utilities, plus storm work [Reference]. Carved out of Southwest Gas and listed in 2024; losses 2022-24 with write-downs [Fact]. Joined the S&P SmallCap 600 on Dec 1, 2026 [Reference: Webull news]."
 market:
-  price: 25.57  # USD per share
-  price_date: "2026-12-23"
+  price: 25.59  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 101.0
 balance_sheet:

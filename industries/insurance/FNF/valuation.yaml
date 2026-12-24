@@ -14,8 +14,8 @@ notes: 'TTM EPS $3.92 (10.8x), dividend ~$2.08 (5.2% yield), book $27.50/share (
   book 6.9-31% (average ~16%). Normal EPS $4.6 (~16-17% on book) through the housing cycle. Checked against the Sept 2026 10-Q: FNF shareholders'' book $7.37bn = $27.50/share on 268m shares; 9-month EPS
   $4.34 including $284m of investment gains; unrealized losses (mostly at F&G) of $2.4bn are already in book.'
 market:
-  price: 42.62  # USD per share
-  price_date: "2026-12-23"
+  price: 43.44  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 272
 history:

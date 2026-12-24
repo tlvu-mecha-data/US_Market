@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-1306, screened as money-losing on the last four quarters). Makes school desks, chairs and classroom furniture in California and Arkansas [Reference]. Caution checks: profit in each of the last four fiscal years (FY Jan 2023-26: $16.5M, 21.9M, 21.6M, 2.6M) but the last four quarters show a small loss; debt $3.7M vs cash $22M; shares cut from 16.2M to 15.8M; no buyout, going-concern, reverse-split or delisting items found [Reference: Webull, finviz, barchart headlines]. Revenue ~$191M over the last four quarters. FY2024-25 profit was helped by federal school relief money that has run out [Inference]."
 market:
-  price: 4.78  # USD per share
-  price_date: "2026-12-23"
+  price: 4.98  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 15.77
 balance_sheet:

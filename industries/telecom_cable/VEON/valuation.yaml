@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2025, cash flow FY2024-FY2025, quarte
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Reports in USD. Sold its Russian business in 2023 (a $2.83B loss on discontinued operations), so only 2023 onward is the current company. Revenue $3.70B (2023) -> $4.40B (2025), ~$4.95B TTM; GAAP operating profit TTM ~$1.38B. Capex ~$0.9-1.0B a year (~20-22% of revenue). Owner earnings = operating profit + D&A - capex - cash taxes - minority partners."
 
 market:
-  price: 76.04  # USD per share
-  price_date: "2026-12-23"
+  price: 76.02  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 68.0   # ~1,700M ordinary shares / 25
 

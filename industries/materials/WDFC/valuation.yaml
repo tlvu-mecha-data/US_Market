@@ -15,8 +15,8 @@ source: Webull annual statements FY2021-2026 (August years), FY2026 balance shee
 notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). WD-40 multi-use spray and Specialist maintenance products, plus smaller home
   care brands it is selling [Reference]. Outsources manufacturing; ~55% gross margin. Debt 86 vs cash 71. Pays ~65% of profit as dividends.
 market:
-  price: 223.65  # USD per share
-  price_date: "2026-12-23"
+  price: 229.99  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 13.5
 balance_sheet:

@@ -15,8 +15,8 @@ source: "Webull annual statements 2018-2025, Q1-Q3 2026 and Q3 2026 balance shee
 notes: "Deep dive 2026-12-18 (Duet thread). FY2026 guide (Oct 29): revenue $5.20-5.25B (+12-13%), non-GAAP gross margin ~64%, non-GAAP operating margin ~24%. CEO Jake Leach. New $1.0B buyback authorization. CMS final rule (Nov 2025): CGMs move to monthly rental and national remote-item-delivery bidding; bids late 2026, prices from 2028-01-01 [Reference: DLA Piper]. ~15% of Dexcom's business is fee-for-service Medicare [Reference: company COO via MedTech Dive]."
 
 market:
-  price: 80.56  # USD per share
-  price_date: "2026-12-23"
+  price: 81.62  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 376    # 373.0m outstanding 30 Sep 2026 + ~3m options/RSUs. Q3 diluted average 383.5m also counts the convertible notes as shares; we count them as debt instead.
 

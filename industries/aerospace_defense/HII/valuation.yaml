@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; HII Q3 2026 
 notes: "Q3 2026 revenue $3.54B (+10.8%), EPS $5.48 (vs $3.68); margins Ingalls 6.7%, Newport News 6.9%, Mission Technologies 9.0%. FCF Q3 $429M, YTD -$182M. 2026 guide: shipbuilding revenue $10.5-10.7B, shipbuilding margin 6.0-6.5%, FCF $500-600M, capex ~$500M; FCF 2026-27 cumulative $1.2-1.3B. Awards $43.1B YTD; ~90% of shipbuilding revenue through 2030 secured. Non-service pension income (~$0.2B a year in other income) is non-cash."
 
 market:
-  price: 317.30  # USD per share
-  price_date: "2026-12-23"
+  price: 322.18  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 39.4
 

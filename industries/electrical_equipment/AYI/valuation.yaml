@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Lighting fixtures an
   Intelligent Spaces unit (Distech building controls, QSC audio-video bought Jan 2025 for ~$1.2B) [Reference]. Aug 31, 2026
   debt 697, cash 636.
 market:
-  price: 311.43  # USD per share
-  price_date: "2026-12-23"
+  price: 313.37  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 31.15
 balance_sheet:

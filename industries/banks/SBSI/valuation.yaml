@@ -13,8 +13,8 @@ notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the m
   8.3% (2025); TTM EPS $3.31. Book per share $28.20 (2021), $23.65 (2022 bond losses), $28.52 (2025), $28.27 now. Large securities book (bank holds many municipal bonds [Inference]). Price $28.31 = 1.00x
   book, dividend yield ~5.2%.
 market:
-  price: 28.41  # USD per share
-  price_date: "2026-12-23"
+  price: 28.70  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 29.8
 history:

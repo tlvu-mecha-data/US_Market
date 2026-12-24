@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: 'SEC EDGAR companyfacts (FY2026 10-K: debt $454m, cash $566m); Webull price'
 notes: Lean deep dive 2026-12-18. Fire hydrants, valves, meters for US water utilities (replacement of old pipes).
 market:
-  price: 22.19  # USD per share
-  price_date: "2026-12-23"
+  price: 22.34  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 157.3
 balance_sheet:

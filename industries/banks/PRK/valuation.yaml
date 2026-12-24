@@ -13,8 +13,8 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: TTM EPS $11.39 (13.6x), book $94.83/share (1.64x; no preferred stock), dividend ~$4.28 plus specials (2.8%). ROE on start-of-year book 11.2-14.3% every year 2016-25 (~12.9%); EPS $5.59 (2016) to
   $11.11 (2025), about 8% a year.
 market:
-  price: 156.37  # USD per share
-  price_date: "2026-12-23"
+  price: 157.08  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 18.1
 history:

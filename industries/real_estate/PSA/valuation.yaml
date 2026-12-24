@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts TTM Q3 2026; Webull price; long-term debt $11,992M + preferred $4,720M
 notes: Lean deep dive 2026-12-21. Largest US self-storage owner; low leverage.
 market:
-  price: 325.70  # USD per share
-  price_date: "2026-12-23"
+  price: 327.18  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 185.1
 balance_sheet:

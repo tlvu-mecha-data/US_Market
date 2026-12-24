@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2025 and quarterly Q4 2025-Q3 2026; Q
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: RBR $482.5M (+11.6%), adj. EBITDA $77.3M (16.0%), adj. EPS $2.62, net income $28.4M incl. $5.9M credit loss. FY2026 guide: RBR $1.855-1.885B, adj. EBITDA 14.5-15.0% of RBR, adj. EPS $9.20-9.40. Buybacks $234.9M YTD (1.73M shares, 10% of shares); authorization $1.1B to end-2028. Debt $813.9M, cash $25.6M (30 Sep 2026). YTD operating cash flow $15.3M (vs $67.0M), receivables $482M. SBC $46.5M 2025, $40.0M 9M 2026 (not added back in adj. EBITDA). RelateCare bought Q2 2026 (~1,100 managed-services staff)."
 
 market:
-  price: 178.24  # USD per share
-  price_date: "2026-12-23"
+  price: 180.03  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 16.3   # Q3 2026 diluted average 16.27M (Webull); 15.78M outstanding
 

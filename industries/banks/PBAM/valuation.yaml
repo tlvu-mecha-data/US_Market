@@ -9,8 +9,8 @@ updated: "2026-12-23"
 source: "Webull annual 2023-2025 income and balance sheets (published 2026-07-17, so its SEC filing history is short), snapshot (Webull close 2026-12-22, book value per share 50.85). TODO: need 10-K for loan mix and credit quality. Risk screen of filings not done (SEC site blocked)."
 notes: "Business bank in Southern California (CalPrivate Bank) [Inference from name; TODO: 10-K]. ROE on start-of-year equity about 18% in 2025; no dividend. We use 14% as sustainable [Inference]."
 market:
-  price: 76.50  # USD per share
-  price_date: "2026-12-23"
+  price: 77.14  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 5.83
 history: []

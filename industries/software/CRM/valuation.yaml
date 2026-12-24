@@ -14,8 +14,8 @@ source: 'SEC EDGAR companyfacts incl. 10-Q Q3 FY2027 (to 31 Oct 2026): long-term
   shares ~800m after buybacks'
 notes: Lean deep dive 2026-12-18. Seat-based CRM most exposed to AI agents; P/E ~14.
 market:
-  price: 153.80  # USD per share
-  price_date: "2026-12-23"
+  price: 156.67  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 800
 balance_sheet:

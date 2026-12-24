@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 20
 notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue 13.1B (+7%); Growth Portfolio 7.7B (+12%; Opdivo Qvantig, Breyanzi, Reblozyl, Camzyos, Opdualag); Legacy 5.4B (+1%; Eliquis +25% to 4.7B, Revlimid -47%, Pomalyst -81%, Opdivo -6%). GAAP EPS $1.05, non-GAAP $1.35 (-17%) after $1.6B acquired IPRD. 2026 guide: revenue $49.75-50.25B (raised), non-GAAP EPS $6.35-6.55 (cut from $6.75-7.00; incl. -$0.60 IPRD). Cobenfy 9M sales only $176M. 30 Sep 2026: cash and marketable securities 13.0B, debt 42.9B, net debt 29.9B (34.0B at end-2025). Dividend $2.48/yr (~4.5% yield)."
 
 market:
-  price: 56.10  # USD per share
-  price_date: "2026-12-23"
+  price: 56.53  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2050    # 2,044m outstanding 30 Sep 2026
 

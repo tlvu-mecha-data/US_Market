@@ -12,8 +12,8 @@ updated: '2026-12-19'
 source: SEC EDGAR companyfacts 10-K + latest 10-Q; Webull close 2026-12-18
 notes: '[Inference] TTM Q2 FY2027 operating income $530m + amortisation $15m = $545m x 0.74 = $403m. Restructuring advice (No. 1 globally [Reference]) rises when M&A falls.'
 market:
-  price: 126.94  # USD per share
-  price_date: "2026-12-23"
+  price: 128.47  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 67
 type: operating

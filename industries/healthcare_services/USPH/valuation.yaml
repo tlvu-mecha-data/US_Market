@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). ~750 outpatient physical therapy clinics, each part-owned by the therapists who run it, plus workplace injury prevention. Revenue $423m (2020) to $781m (2025), ~$837m TTM. TTM operating income $76m. Owner earnings ~$59m before the partners' share = operating income after 23% tax; partners' stakes ($358m at book) are counted in EV [Inference]. Debt $246m, cash $38m. GAAP EPS to common is often negative because partner buyout values are marked up through equity (Q3 2026 -$26.6m)."
 
 market:
-  price: 97.30  # USD per share
-  price_date: "2026-12-23"
+  price: 97.77  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 15.0   # Q3 2026 diluted average ~14.9-15.2m
 

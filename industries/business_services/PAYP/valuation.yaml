@@ -13,8 +13,8 @@ notes: Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$3
   in the US in 2026. Last four quarters net income JPY18.4B, 13.5B, 18.4B, 17.3B (~JPY67.7B, ~$437M); equity JPY426B ($2.75B, ~$4.06 a share) -> ROE ~16%. Balance sheet JPY5.7T with deposits and card loans, so valued on book
   value and ROE. P/E ~22, P/B ~3.6.
 market:
-  price: 15.11  # USD per share
-  price_date: "2026-12-23"
+  price: 14.77  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 677.0
 history:

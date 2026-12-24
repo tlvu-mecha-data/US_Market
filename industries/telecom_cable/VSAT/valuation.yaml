@@ -12,8 +12,8 @@ source: "Webull annual statements FY2022-FY2026 (year to March) and Sep 2026 bal
 notes: "Revenue ($m) FY22-26: 2,417, 2,556, 4,284 (Inmarsat from June 2023), 4,520, 4,640. Net income to common (ex discontinued) -115, -218, -1,058 (impairments), -575, -34. FY2026: operating cash 1,590 (after 327 interest), capex 993, debt repaid 633. Sep 2026: debt 6,440, cash 1,759, goodwill 1,624 and intangibles 2,308, equity 4,592; 139.1m shares. 52-week range $33.72-93.03."
 
 market:
-  price: 63.92  # USD per share
-  price_date: "2026-12-23"
+  price: 60.96  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 139.1
 

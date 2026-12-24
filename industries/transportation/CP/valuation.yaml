@@ -16,8 +16,8 @@ source: "Webull annual statements FY2018-FY2025 and quarterly FY2026 (CAD); chec
 notes: "Deep dive 2026-12-18 (Duet thread). NYSE price in USD; financials in CAD converted at 1.4449. Q3 2026 debt C$25,846m, cash C$399m; C$1.8B new notes 2026-10-06 not in the Q3 balance sheet."
 
 market:
-  price: 92.74  # USD per share
-  price_date: "2026-12-23"
+  price: 93.21  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 872.0  # 869.6m outstanding (Webull 2026-12-18) + ~2m options; Q3 2026 diluted average 877.6m
 

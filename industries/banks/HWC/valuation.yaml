@@ -14,8 +14,8 @@ notes: 'TTM EPS $4.98 (10.2x), book $53.27/share (0.95x), tangible book ~$37.83 
   2026 profit was cut by a $98.6m pre-tax loss on selling $1.48bn of low-yield bonds and ~$30m of costs for buying One Florida Bank (OFB Bancshares, $378m cash, closed Aug 1, 2026); without them 2026 earnings
   run near $6.40 a share. Bought back 3.1m shares for $223m in 9 months. ROE on start-of-year book -1% (2020, energy-loan losses) to 15% (2022); 11-12% in 2023-25. Normal ROE 11.5%.'
 market:
-  price: 50.97  # USD per share
-  price_date: "2026-12-23"
+  price: 51.44  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 79.5
 history:

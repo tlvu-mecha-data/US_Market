@@ -15,8 +15,8 @@ notes: 'Lean deep dive 2026-12-22 (Duet fifth group). Healthcare REIT owning ski
   expanded into the UK (Care REIT, 2025) [Reference]. Grew fast by issuing shares: diluted shares 97M (2022) to 257M (Sep 2026) [Fact, Webull]. Revenue $196M (2022) to $476M (2025); net income -$8M to $320M
   (2025 incl. $32M sale gains). Debt $2,070M, cash $480M, notes receivable $557M at Sep 30, 2026 [Fact, Webull].'
 market:
-  price: 39.63  # USD per share
-  price_date: "2026-12-23"
+  price: 39.86  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 258
 balance_sheet:

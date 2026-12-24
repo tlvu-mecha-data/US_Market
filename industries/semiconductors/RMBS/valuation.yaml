@@ -15,8 +15,8 @@ source: "Webull annual statements FY2019-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2023 net income lifted by a ~$145M deferred-tax release; FY2022 loss from a ~$96M write-off. Patent licence cash comes in fixed instalments, so revenue and cash differ (TODO 10-K)."
 
 market:
-  price: 96.78  # USD per share
-  price_date: "2026-12-23"
+  price: 94.35  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 108.8  # Q3 2026 diluted average (Webull)
 

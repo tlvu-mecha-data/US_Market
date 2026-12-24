@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Runs ~
   Argentina 2000, concession to 2038) plus Italy, Armenia, Uruguay, Brazil and Ecuador [Reference]. Argentine peso and inflation
   accounting make figures hard to compare [Inference]. 2024 profit lifted by a ~$265m financial gain [Fact].
 market:
-  price: 24.42  # USD per share
-  price_date: "2026-12-23"
+  price: 24.35  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 163.2
 balance_sheet:

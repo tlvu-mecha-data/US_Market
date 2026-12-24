@@ -15,8 +15,8 @@ source: "Webull annual statements FY2022-FY2026 (years end May 31), quarters Q2 
 notes: "Deep dive 2026-12-22 (Duet thread, small cap tech and comm lane). Very seasonal: summer quarter (Jun-Aug) always loses money. FY2026 net income includes ~$100M gain from selling buildings (sale-leaseback) [Inference from 'gain on sale of assets']. Shares cut from 35.6M (FY2022) to 18.9M with buybacks. Owner earnings use a FY2022-26 average because FY2024-26 operating margins (~1%) look depressed."
 
 market:
-  price: 34.23  # USD per share
-  price_date: "2026-12-23"
+  price: 34.11  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 18.9   # diluted average Q1 FY2027
 

@@ -16,8 +16,8 @@ notes: 'TTM EPS $4.29 (14.8x), book $28.74/share (2.2x; no preferred stock), no 
   $100m. Nine-month EPS $3.26 vs $3.03; net earned premiums +36%; combined ratio ~90% both years (my calculation). 2026 profit is running at ~17% of average book. Two amended 2024 annual reports were filed
   in Aug-Sep 2025; I could not read why. Buy price unchanged, but more of the book is now goodwill.'
 market:
-  price: 63.12  # USD per share
-  price_date: "2026-12-23"
+  price: 64.10  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 44.4
 history:

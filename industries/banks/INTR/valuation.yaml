@@ -18,8 +18,8 @@ notes: 'Brazilian digital bank; Webull reports its statements in Brazilian reais
   and a Brazil-wide rally on Nov 27 after the new finance minister was named; filings are regular 6-Ks, including the end of its Brazilian BDR program (Nov 10); no going-concern, delisting, reverse split
   or auditor change seen; I did not read the results releases, so bad-loan ratios and cost of risk are not checked.'
 market:
-  price: 4.04  # USD per share
-  price_date: "2026-12-23"
+  price: 4.07  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 441.54
 history:

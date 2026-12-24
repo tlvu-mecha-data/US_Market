@@ -15,8 +15,8 @@ notes: TTM EPS $3.26 (19.1x); dividend $2.48+ a year (4.0%). Owner earnings [Inf
   no debt and little capital needed. Cash and seed investments net of what is needed to run the firm taken as ~$200m [Inference; balance-sheet detail not checked in this pass]. EPS $2.00 (2016) to $2.97
   (2025), with a peak of $4.31 in 2021 when REIT funds boomed. Revenue $565m FY2025.
 market:
-  price: 62.46  # USD per share
-  price_date: "2026-12-23"
+  price: 62.91  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 51.4
 history:

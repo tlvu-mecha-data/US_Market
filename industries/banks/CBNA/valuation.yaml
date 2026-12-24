@@ -18,8 +18,8 @@ notes: 'McLean, Virginia holding company for Chain Bridge Bank, N.A., a branchle
   shows no going-concern, regulatory action, merger, dividend or buyback, and its Class B-to-Class A conversion figures do not add up (106,250 vs 46,750 shares); share of deposits from political campaigns
   was not read.'
 market:
-  price: 51.22  # USD per share
-  price_date: "2026-12-23"
+  price: 51.66  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 6.56
 history:

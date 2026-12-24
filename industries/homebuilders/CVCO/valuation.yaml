@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end late March) an
 notes: "Q2 FY2027 (to 26 Sep 2026): revenue 656.4 (+17.9%, includes American Homestar bought in prior-year Q3), homes sold 5,972 (+15.3%), factory-built GM 21.1% (22.9%), net income 55.4, EPS $7.17 (incl. ~$0.70 one-off insurance refund), backlog $348M (8-10 weeks), utilization ~75%, buybacks ~$30M. 6M: revenue 1,266.3 (+13.7%), EPS $12.59 ($12.96), capex 55.2. Cash 271.9 + 17.2 short-term investments, debt 7.3. No numeric guidance."
 
 market:
-  price: 652.51  # USD per share
-  price_date: "2026-12-23"
+  price: 654.67  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 7.75    # 7.63m shares (Webull total), plus dilution
 

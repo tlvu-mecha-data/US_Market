@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Reports in USD. Revenue $251M (2021) -> $614M (2025), ~$713M TTM. GAAP operating profit TTM ~$118M (~17%). Non-operating gains (2023, 2025) came mostly from its stake in OPay, a Nigerian payments company [Reference]; long-term investments ($308M) counted at 60%. Almost no debt. Pays $0.80 a year in dividends."
 
 market:
-  price: 14.59  # USD per share
-  price_date: "2026-12-23"
+  price: 14.48  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 90.5   # diluted average Q3 2026
 

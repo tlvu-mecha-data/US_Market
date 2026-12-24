@@ -17,8 +17,8 @@ notes: 'TTM EPS $2.82 (9.9x), 2025 EPS $2.23. Common book $26.13/share (1.06x) a
   near the 52-week low ($27.27-44.46). Risk screen: news since Jan 2026 is earnings, analyst target cuts ($38-41) and a mixed shelf (March 2026); no going-concern, delisting, reverse split, auditor change
   or regulator action seen; I did not read the 10-Q''s credit tables.'
 market:
-  price: 28.05  # USD per share
-  price_date: "2026-12-23"
+  price: 28.28  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 46.38
 history:

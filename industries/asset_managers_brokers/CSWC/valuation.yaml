@@ -12,8 +12,8 @@ source: Webull financial indicators FY2022-FY2026 (years end Mar 31) and Dec 22 
 notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Internally managed BDC (no outside manager fees) lending first-lien loans to lower-middle-market
   companies, plus small equity stakes. NAV per share steady $16.37-16.86 since FY2022; ROE 6.5-12.4%; grows by issuing new shares above NAV. Price $23.09 = 1.39x NAV, dividend yield ~11.2%.
 market:
-  price: 23.03  # USD per share
-  price_date: "2026-12-23"
+  price: 23.21  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 66.5
 history:

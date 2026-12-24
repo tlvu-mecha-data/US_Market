@@ -12,8 +12,8 @@ source: "Webull annual statements 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 b
 notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-1371). Sports nutrition and supplement brands (FitLife, MusclePharm, MRC, Irwin Naturals bought 2025), sold online and through GNC. Q3 2026 revenue $25.6M: legacy $12.6M (-24%), Irwin $13.0M; adjusted EBITDA $3.3M (TTM $13.7M); net debt $38.6M."
 
 market:
-  price: 6.76  # USD per share
-  price_date: "2026-12-23"
+  price: 6.65  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 9.91
 

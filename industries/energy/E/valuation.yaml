@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and Q3 2026 balance sheet (EUR); Eni
 notes: "Q3 2026 adjusted net profit EUR 2.8B (more than double), proforma adjusted EBIT EUR 6B, CFFO before WC EUR 4.29B, organic capex EUR 1.3B; company net debt EUR 6.7B, proforma gearing 9%. 2026 outlook at $95 Brent: adjusted CFFO EUR 16.5B, net capex < EUR 4.5B, production +6-7%. 2026 buyback raised to EUR 3.8B; dividend EUR 1.10/share + extraordinary EUR 0.46 (Dec 2026). Plenitude deconsolidated (Ares joint control, Eni 65%). Webull debt incl. leases EUR 39.9B less cash and liquid investments EUR 20.1B = EUR 19.8B used here (higher than company net debt; company counts other financial assets). Hybrid bonds (~EUR 5B, TODO) not separately added."
 
 market:
-  price: 52.15  # USD per share
-  price_date: "2026-12-23"
+  price: 52.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1457
 

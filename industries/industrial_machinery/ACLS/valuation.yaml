@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Ion implant machines
   silicon carbide power chips and China [Reference]. No debt beyond leases; cash and investments ~615 (incl. ~143 long-term). Building a
   plant in Korea (operating 2028) [Fact, 10-Q]. No merger seen in the part of the Q3 2026 10-Q read.
 market:
-  price: 98.85  # USD per share
-  price_date: "2026-12-23"
+  price: 96.24  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 31.1
 balance_sheet:

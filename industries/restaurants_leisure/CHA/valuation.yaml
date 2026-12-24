@@ -14,8 +14,8 @@ source: "Webull annual statements 2022-2025 (CNY), quarters Q4 2025-Q3 2026, bal
 notes: "Deep dive 2026-12-22 (Duet, foreign restaurant). Premium fresh-milk tea chain (CHAGEE / Bawang Chaji), mostly franchised, 7,702 teahouses at Sep 2026 (7,264 in Greater China, 438 overseas) [Fact, Q3 2026 release]. Revenue CNY 0.49B (2022), 4.64B, 12.41B, 12.91B (2025); operating profit CNY -116M, 1,074M, 2,887M, 1,347M (2025, including IPO stock pay) [Fact, Webull]. 2026 quarters: operating profit CNY 547M, 525M, 606M [Fact, Webull]. Q3 2026: revenue +25.1%, GMV +12.0%, same-store GMV Greater China +2.1%, overseas -2.7%; stock pay CNY 38.7M; US$80M of ADSs bought back; special dividend ~US$1.95 a share paid ~Dec 4 2026; policy to pay at least 50% of prior-year net income for 2027-29; COO Dengfeng Yin became CEO Nov 30 2026, founder Junjie Zhang stays Chairman [Fact, Q3 2026 release]. Sep 2026: cash, deposits and investments ~CNY 8.9B; short-term borrowings CNY 742M."
 
 market:
-  price: 14.09  # USD per share
-  price_date: "2026-12-23"
+  price: 14.01  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 190.8  # Q3 2026 diluted average
 

@@ -18,8 +18,8 @@ notes: 'Commodities and financial-markets broker and clearer; valued on book lik
   Risk screen: Webull news empty; filings list shows the company renamed from Marex Group plc to Marex Group Ltd in mid-2026; 2025 20-F risk factors mention a US$28.9m close-out claim by Ocean Freight Trident
   in the English High Court, an arbitration with DK Trading over crude oil, and regulator requests after FTX; the Q3 2026 release exhibit and the rest of the 20-F were not read.'
 market:
-  price: 61.40  # USD per share
-  price_date: "2026-12-23"
+  price: 61.75  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 72.35
 history:

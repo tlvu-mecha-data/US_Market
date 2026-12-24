@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Eastman Q3 2
 notes: "Q3 2026 sales $2,385M (+8%), GAAP EPS $2.19, adjusted $1.84 (vs $1.14); CFO $290M, 9-month CFO only $377M. 2026 guide: adjusted EPS $6.00-6.20, operating cash flow ~$850M with Q4 working-capital release. Fibers (acetate tow) EBIT down on contract pricing; intermediates helped by Middle East supply tightness. Net debt ~$4.45B. Adjusted EPS history: ~$7.1 (2019), ~$7.3 (2022), ~$8.2 (2024), ~$5.2 (2025)."
 
 market:
-  price: 55.70  # USD per share
-  price_date: "2026-12-23"
+  price: 55.85  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 115
 

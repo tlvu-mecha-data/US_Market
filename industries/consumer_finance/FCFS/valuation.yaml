@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 (income, cash flow), quarters Q4
 notes: "Deep dive 2026-12-21 (Duet thread). Pawn loans are treated as operating assets (like inventory), so debt counts in EV. 2016 merged with Cash America (all stock); 2021 bought AFF/American First Finance; 2025 bought H&T (UK); Ramsdens (UK) pending. equity_end left blank (Webull ROE quoted in research.md). SBC is inside GAAP profit."
 
 market:
-  price: 176.50  # USD per share
-  price_date: "2026-12-23"
+  price: 178.61  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 43.34  # Q3 2026 diluted average (Webull); 42.89m outstanding
 

@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (years end Feb) and Q2 FY2027 ba
 notes: "Deep dive 2026-12-22 (Duet). Beer is ~94% of sales and nearly all profit (39% operating margin). Q2 FY27: net sales $2.63B (+6%), beer shipments +5.5% but depletions -0.6% (Modelo Especial and Corona down) [Reference]. FY27 guide: comparable EPS $11.20-11.90, beer net sales -1% to +1%, free cash flow $1.6-1.7B, capex ~$800M [Reference]. Net leverage target ~3.0x; buybacks $530M YTD; dividend $4.12/yr [Reference]. GAAP losses in FY2020/22/23/25 came from Canopy Growth (cannabis) write-downs and wine write-downs and sale of mainstream wine brands. Ohio/Mexico brewery building is mostly done; capex falling."
 
 market:
-  price: 134.63  # USD per share
-  price_date: "2026-12-23"
+  price: 133.89  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 171
 

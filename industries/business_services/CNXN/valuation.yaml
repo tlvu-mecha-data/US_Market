@@ -13,8 +13,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$
   Hall families) control ~57% [Reference: free float 10.8M of 25.2M shares]. Diluted EPS $2.65 (2021), $3.37, $3.15, $3.29, $3.27 (2025); TTM $4.05. Net margin ~3%; ROE 9-12%. No debt; cash and short-term investments $343M
   (30 Sep 2026). Book $38.86 a share.'
 market:
-  price: 82.87  # USD per share
-  price_date: "2026-12-23"
+  price: 82.77  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 25.6
 balance_sheet:

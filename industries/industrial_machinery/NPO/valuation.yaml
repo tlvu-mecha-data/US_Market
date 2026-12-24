@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Sealing products for
   Technologies) and coatings, cleaning and parts for semiconductor equipment (Advanced Surface Technologies) [Reference]. Sold older
   businesses in 2020-22 (one-off gains in those years) [Fact]. Debt 521 vs cash 83 at Q3 2026.
 market:
-  price: 264.60  # USD per share
-  price_date: "2026-12-23"
+  price: 264.18  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 21.4
 balance_sheet:

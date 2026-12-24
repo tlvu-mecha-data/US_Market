@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Sells Wakix (pitolisant) for narcolepsy; nearly all revenue. Revenue $160m (2020) to $868m (2025), ~$989m TTM. TTM operating income $219m after $57m of license and deal charges. Owner earnings ~$200m: operating income plus most of those charges, after 21% tax, less an allowance because buying drug licenses is part of its business [Inference]. Cash and investments $1.05B, debt $149m. Generic Wakix expected around 2030 under patent settlements [Reference, not verified], so growth turns negative in years 6-10."
 
 market:
-  price: 41.35  # USD per share
-  price_date: "2026-12-23"
+  price: 41.28  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 59.7   # Q3 2026 diluted average
 

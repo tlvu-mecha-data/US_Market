@@ -13,8 +13,8 @@ source: "Webull annual statements 2019-2025 (per ordinary share), Q3 2026 balanc
 notes: "Q3 2026 adjusted earnings $10.81B (vs $5.43B a year earlier), income $12.06B, CFFO $21.0B, FCF $16.3B; net debt $39.7B, gearing 16.6%; new $5B buyback; dividend $0.3906 per ordinary share a quarter. 2026 cash capex $23-25B. Bought ARC Resources ($14B, Sep 2 2026, ~370k boe/d). LNG Canada Phase 2 FID. Q3 helped by record refining margin ($42/bbl) and liquids ~$84/bbl: 2026 is above mid-cycle. Debt includes ~$27B leases."
 
 market:
-  price: 97.47  # USD per share
-  price_date: "2026-12-23"
+  price: 98.05  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2840
 

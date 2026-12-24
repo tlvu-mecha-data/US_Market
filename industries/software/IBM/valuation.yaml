@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Webull cl
 notes: "Q3 2026: total debt 63,817 (part funds IBM Financing receivables), cash and investments 11,058 + 1,950 long-term, goodwill 74,916, intangibles 13,603, equity 36,206. 2025 operating cash 13,193, capex 1,738. Non-operating assets 10,000 = [Inference] financing receivables that back financing debt."
 
 market:
-  price: 280.08  # USD per share
-  price_date: "2026-12-23"
+  price: 284.53  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 955
 

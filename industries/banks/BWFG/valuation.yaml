@@ -16,8 +16,8 @@ notes: 'TTM EPS $5.66 (10.9x), book $41.91/share (1.47x; equity $334.1m on 7.97m
   news was empty; search news shows steady results, rising analyst targets (KBW $79) and a new Brooklyn branch; 2024 credit losses show lumpy commercial real estate risk; no going-concern, merger, auditor
   or regulator items found; I did not read the 10-Q.'
 market:
-  price: 61.09  # USD per share
-  price_date: "2026-12-23"
+  price: 61.18  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 7.97
 history:

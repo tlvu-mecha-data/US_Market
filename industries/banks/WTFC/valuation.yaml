@@ -12,8 +12,8 @@ notes: 'TTM EPS $13.04 (10x), book $108.04/share (1.21x). ROE on start-of-year b
   check 2026-12-22 (Duet): Q3 2026 earnings release (company PDF): book value per common share $101.74, tangible $88.18 (Webull $108.04 included $425M preferred). Q3 diluted EPS $3.37 (record), ROE 12.8%,
   ROTCE 14.9%, net charge-offs 0.15%, NPA 0.25% of assets, CET1 10.5%.'
 market:
-  price: 130.62  # USD per share
-  price_date: "2026-12-23"
+  price: 131.46  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 67.5
 history:

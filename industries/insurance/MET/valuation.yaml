@@ -13,8 +13,8 @@ notes: Second look 2026-12-22 (Duet, Too hard names more work could value; first
   swings with interest rates. GAAP EPS $5.68 (FY2020) to $4.71 (FY2025), TTM $7.68 [Fact, Webull]; adjusted EPS nine months 2026 $7.63, Q3 $2.78, adjusted ROE 19.2% [Fact, Q3 2026 release]. Normalised EPS
   $7.10 sits between GAAP average (~$5.4) and adjusted run-rate (~$10) [Inference]. History book per share is GAAP (Webull) and drops in 2022 from bond losses, so the ROE history is distorted.
 market:
-  price: 91.29  # USD per share
-  price_date: "2026-12-23"
+  price: 92.18  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 640.0
 history:

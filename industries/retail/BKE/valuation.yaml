@@ -14,8 +14,8 @@ source: "Webull annual statements FY2017-FY2026 and quarters to Q3 FY2027 (data.
 notes: "Deep dive 2026-12-18 (Duet thread). Webull year labels: FY2026 = year ended 2026-01-31 (Buckle calls it fiscal 2025). Dec 7, 2026: $2.50 special + $0.35 regular dividend, payable 2027-01-29, record 2027-01-15. Operating leases ($384m at FY2026 end) are store rent, already a cost in owner earnings, so not added as debt."
 
 market:
-  price: 39.16  # USD per share
-  price_date: "2026-12-23"
+  price: 39.66  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 51.04  # Q3 FY2027 diluted weighted average (Webull); 51.51m shares outstanding incl. unvested restricted stock
 

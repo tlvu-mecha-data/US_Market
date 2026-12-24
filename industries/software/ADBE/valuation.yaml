@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: 'SEC EDGAR companyfacts incl. 10-Q Q3 FY2026 (to 28 Aug 2026): TTM sales $24.5B, op. income $8.9B; debt ~$6.2B; cash + investments $5.6B; Webull price'
 notes: Lean deep dive 2026-12-18. P/E ~11 after the 2026 'AI eats software' sell-off; see also project files companies/ADBE/ (competitors, churn notes).
 market:
-  price: 205.06  # USD per share
-  price_date: "2026-12-23"
+  price: 209.30  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 395.5
 balance_sheet:

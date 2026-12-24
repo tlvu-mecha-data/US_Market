@@ -16,8 +16,8 @@ source: "Gravity 20-Fs FY2015 to FY2025 (key parts), 6-K results Q1 to Q3 2026, 
 notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $68.99 to $43.36: the old one counted all the cash as received on day one. Cash is about $66 of the $73 price at today's won rate, but GungHo decides if it is paid out. First dividend ever paid Sep 2026 (KRW 4,400, about $3.20). Expected return about 7% a year before US tax. Close to Too hard."
 
 market:
-  price: 72.99  # USD per share
-  price_date: "2026-12-23"
+  price: 73.61  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 6.9489
 

@@ -19,8 +19,8 @@ notes: 'Insurance agency with an Up-C structure: 12.91m Class A shares carry the
   is ~26x owner earnings. Price is 27% below a 52-week high of $31.42. Risk screen: news is two December price-target cuts (Piper Sandler downgrade to neutral, KBW); filings are routine 10-Q/10-K; no going-concern,
   delisting or regulator item seen; I did not read the filings.'
 market:
-  price: 22.53  # USD per share
-  price_date: "2026-12-23"
+  price: 22.71  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 54.08
 history:

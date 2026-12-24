@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance shee
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Cleaning, laundry and kitchen services for nursing homes. Revenue $1.64B (2021) to $1.84B (2025), ~$1.88B TTM. Operating income fell from $117m (2020) to $45-58m (2021-2025), back to $114m TTM. Owner earnings ~$85m = TTM operating income after 25% tax; little equipment [Inference]. No debt, $169m cash and investments; receivables $334m from nursing homes. Dividend stopped in 2023; buybacks cut shares to 67m."
 
 market:
-  price: 25.72  # USD per share
-  price_date: "2026-12-23"
+  price: 25.89  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 69.4   # Q3 2026 diluted average
 

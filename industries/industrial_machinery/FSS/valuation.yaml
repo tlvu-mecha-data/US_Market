@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts (FY2025 total debt $567m; 10-Q Q3 2026 cash $74m); Webull price
 notes: Lean deep dive 2026-12-18. Street sweepers, sewer and vacuum trucks, safety signals; ~70% sold to US cities and towns [Reference]. SIC files it under autos; studied here.
 market:
-  price: 122.89  # USD per share
-  price_date: "2026-12-23"
+  price: 124.64  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 61.5
 balance_sheet:

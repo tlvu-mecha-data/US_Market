@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Subsea production sy
   projects) and surface wellheads; spun off Technip Energies in 2021 [Reference]. Q3 2026 debt 482 incl. finance leases, cash
   1,049 (partly customer prepayments). Equity history not loaded (2020 write-down of $3.4B distorts ROE).
 market:
-  price: 62.04  # USD per share
-  price_date: "2026-12-23"
+  price: 62.42  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 393
 balance_sheet:

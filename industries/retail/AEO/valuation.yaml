@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2025 (fiscal years end ~31 Jan of the
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). Almost no debt ($66.5M revolver drawn at Q3 for holiday stock); cash $80M at Q3, $239M at Jan 2026. Operating leases treated as rent. Write-downs: FY2020 $280M (COVID), FY2023 $153M, FY2025 $102M (Webull unusual items). Shares 206M (FY2021, after convertible settlement) -> 168M."
 
 market:
-  price: 19.30  # USD per share
-  price_date: "2026-12-23"
+  price: 19.06  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 171.0  # Q3 FY2026 diluted 171.5M; 167.7M total shares Dec 2026
 

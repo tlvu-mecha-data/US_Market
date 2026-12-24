@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). FY2025 net income $414M includes a ~$232M tax-allowance release. No debt; cash and investments $1.48B. Founders control the vote (Class B)."
 
 market:
-  price: 168.79  # USD per share
-  price_date: "2026-12-23"
+  price: 169.00  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 49.9   # Q3 2026 diluted average (Webull)
 

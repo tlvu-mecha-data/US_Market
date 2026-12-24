@@ -13,8 +13,8 @@ notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the 
   (equipment, life sciences) plus sponsor cash-flow loans. Profitable every year; NAV per share $19.93 (2021) to $18.26 (2025), $17.83 now; ROE 7-10% since 2023 (Webull). Debt about 61% of assets. Price
   $11.08 = 0.62x NAV, dividend yield ~11%. TODO: Q3 2026 release (non-accruals, NII vs dividend).'
 market:
-  price: 11.01  # USD per share
-  price_date: "2026-12-23"
+  price: 11.22  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 53.7
 history:

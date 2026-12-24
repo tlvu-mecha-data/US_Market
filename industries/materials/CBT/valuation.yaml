@@ -17,8 +17,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Carbon black for tir
   additives and other performance materials [Reference]. Cyclical; FY2026 (to Sept) operating profit 477 after ~72 one-off charges,
   down from 621. Debt 1,252 vs cash 254. Partners own part of some plants (book minority 136).
 market:
-  price: 62.97  # USD per share
-  price_date: "2026-12-23"
+  price: 63.22  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 52.2
 balance_sheet:

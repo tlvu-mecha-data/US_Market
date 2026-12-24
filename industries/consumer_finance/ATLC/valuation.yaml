@@ -19,8 +19,8 @@ notes: 'Subprime credit card and consumer lender. TTM EPS $11.36 including disco
   of $114.34. Risk screen: news is a BTIG buy reiteration (Dec 14); Q3 2026 10-Q shows the word-mark sale, auto business sale and bank partners (The Bank of Missouri, WebBank, First Bank and Trust) with
   no problems reported and no going-concern language; legal proceedings and risk factors not read.'
 market:
-  price: 72.83  # USD per share
-  price_date: "2026-12-23"
+  price: 74.12  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 15.32
 history:

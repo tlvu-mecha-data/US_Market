@@ -14,8 +14,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Electr
   transmission in Minas Gerais, Brazil; controlled by the state of Minas Gerais [Reference]. Profitable every year 2020-2025 and pays
   out most of its profit [Fact]. Q3 2026 debt BRL 25.4B, equity 30.7B.
 market:
-  price: 1.93  # USD per share
-  price_date: "2026-12-23"
+  price: 1.90  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2860.7
 balance_sheet:

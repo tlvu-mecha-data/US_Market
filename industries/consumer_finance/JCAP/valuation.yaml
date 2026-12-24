@@ -18,8 +18,8 @@ notes: 'Buyer and collector of charged-off and bankrupt consumer debt. TTM EPS $
   portfolio for $196.3m in Dec 2025 (10-Q). Price is 21% below a 52-week high of $23.90. Risk screen: Webull news empty; Q3 2026 10-Q shows majority control by J.C. Flowers affiliates and the secondary
   sale, no going-concern language; legal proceedings, regulatory matters and debt maturities were in the part not read.'
 market:
-  price: 18.92  # USD per share
-  price_date: "2026-12-23"
+  price: 19.11  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 57.45
 history:

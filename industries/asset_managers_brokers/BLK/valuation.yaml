@@ -12,8 +12,8 @@ updated: '2026-12-19'
 source: SEC EDGAR companyfacts 10-K + latest 10-Q; Webull close 2026-12-18
 notes: '[Inference] TTM Q3 2026 operating income $7.42B + ~$0.5B deal amortisation (GIP, HPS, Preqin; TODO exact) = ~$7.9B x 0.76 = $6.0B, trimmed to $5.9B for market levels (fees follow markets).'
 market:
-  price: 1129.72  # USD per share
-  price_date: "2026-12-23"
+  price: 1142.03  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 164.5
 type: operating

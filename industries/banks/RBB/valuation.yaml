@@ -18,8 +18,8 @@ notes: 'Los Angeles-based bank serving mainly Asian-American communities. TTM EP
   loans down to 0.55% of loans (Q3 call summary); filings list shows regular 10-K and 10-Qs; no going-concern, delisting, reverse-split or merger item seen; past management and regulatory issues around
   2023 [Reference], filing text and auditor not checked.'
 market:
-  price: 21.73  # USD per share
-  price_date: "2026-12-23"
+  price: 21.89  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 16.83
 history:

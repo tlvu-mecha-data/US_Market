@@ -13,8 +13,8 @@ source: "Webull annual statements FY2020-FY2025 and the 2026-12-22 snapshot (boo
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass, US $1-5B). Shares 74m (2020) -> 128m (2025), +70%: growth funded by new stock and debt. Dividend $2.10 (2025) vs GAAP EPS $1.34; dividend is set off 'distributable earnings' (non-GAAP), not read this pass."
 
 market:
-  price: 37.16  # USD per share
-  price_date: "2026-12-23"
+  price: 37.46  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 138
 

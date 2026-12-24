@@ -15,8 +15,8 @@ source: "Webull annual statements FY2017-FY2026 (Sept year-end; income, cash flo
 notes: "Deep dive 2026-12-21 (Duet thread). Fiscal year ends Sept 30. Conservative share count: diluted 84.8m (includes convertible notes on an if-converted basis) AND all $521m of debt counted, so the converts are counted twice [Inference: understates value a little]. equity_end left blank."
 
 market:
-  price: 22.35  # USD per share
-  price_date: "2026-12-23"
+  price: 22.72  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 84.78  # Q4 FY2026 diluted average (Webull); 61.35m shares issued (Webull)
 

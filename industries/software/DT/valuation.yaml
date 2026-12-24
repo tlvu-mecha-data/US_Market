@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2026 (year to March 31), quarters Q3 
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Fiscal year ends March 31; FY2027 = year to Mar 2027. FY2025 net income lifted by a $393M deferred-tax release. Q2 FY2027: borrowed $1.41B and paid ~$419M in other financing (likely an accelerated buyback; TODO 10-Q); shares out 294.7m (Mar 2026) -> 286.3m (Sep 2026)."
 
 market:
-  price: 52.39  # USD per share
-  price_date: "2026-12-23"
+  price: 52.82  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 296.0  # Q2 FY2027 diluted average 301.7m less part of the ~8m share drop not yet in the average [Inference]
 

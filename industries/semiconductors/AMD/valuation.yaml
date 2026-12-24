@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, quarterly Q4 2025-Q3 2026, Q3 2026 
 notes: "TTM to Q3 2026: revenue 45,436, operating income 8,050, net income 7,619 (Q3 had a 555 tax benefit). D&A ~3,000 a year, mostly amortization of Xilinx intangibles. Cash and investments 15,776, debt 7,079, goodwill 25,470, intangibles 15,101."
 
 market:
-  price: 487.62  # USD per share
-  price_date: "2026-12-23"
+  price: 481.10  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1661
 

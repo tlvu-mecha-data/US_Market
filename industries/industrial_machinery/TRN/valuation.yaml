@@ -13,8 +13,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Leases and builds ra
   much of profit comes from selling leased railcars out of its fleet (gains ~58-289 a year in 2022-2025) [Fact/Inference]. Debt 5,325
   vs equity 1,131 at Q3 2026; 78.9M shares. Treated like a lessor (P/B-ROE).
 market:
-  price: 28.03  # USD per share
-  price_date: "2026-12-23"
+  price: 28.09  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 82.9
 balance_sheet:

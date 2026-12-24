@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2026 (June year-end), quarters Q2 FY2
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Owner earnings from operating profit + acquired-intangible amortization (~$400M/yr) + special charges, after tax and capex; cross-checked with free cash flow (~$810M levered, ~$1.05B unlevered FY2026). Sold the AMC unit in 2024 and repaid ~$2.6B debt."
 
 market:
-  price: 21.23  # USD per share
-  price_date: "2026-12-23"
+  price: 21.47  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 242.1  # diluted average Q1 FY2027
 

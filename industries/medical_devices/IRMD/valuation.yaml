@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-18 (Duet thread). FY2026 guide: revenue $91.6-93.1m, GAAP EPS $1.90-1.94, non-GAAP $2.07-2.11; Q4 guide $25.0-26.5m (~$100m run rate). Management: 2027 revenue growth upper teens, gross margin 77-78%. Special dividend $1.00 declared 2026-12-14 (record 12-28, paid 2027-01-11)."
 
 market:
-  price: 90.29  # USD per share
-  price_date: "2026-12-23"
+  price: 90.25  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 12.88  # Q3 2026 diluted weighted average (Webull, matches release); 12.79m outstanding
 

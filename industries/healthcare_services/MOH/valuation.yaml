@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Molina Q3
 notes: "Deep dive 2026-12-22 (Duet). EPS: 2019 $11.5, 2022 $13.5 (adjusted ~$17.9), 2023 $18.8, 2024 $20.4, 2025 $8.9; 2026 guide adjusted at least $5.25, GAAP at least $2.38, incl -$1.50 from the new Florida Medicaid contract and -$1.00 from traditional Medicare Advantage, which it exits for 2027 [Reference]. Q3 2026 MCR 92.9%; membership 4.86m (Marketplace 267k from 655k) [Reference]. Parent cash ~$608M; debt $3.8B; no buybacks in 2026 [Reference]. Insurer treatment: cash and investments back policy liabilities, not taken off EV."
 
 market:
-  price: 222.44  # USD per share
-  price_date: "2026-12-23"
+  price: 228.87  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 52.5
 

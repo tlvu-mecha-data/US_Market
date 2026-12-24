@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2025 (EUR); Q3 2026 results and upgra
 notes: "Deep dive 2026-12-21 (Duet). 9M 2026: shipments 10,170 (-3%), revenue EUR 5,682M (+6%), EBITDA 2,230M (39.2%), EBIT 1,716M, net profit 1,307M, diluted EPS 7.39, industrial FCF 1,496M, capex 715M. Net industrial cash EUR 219M at 30 Sep 2026 (total debt incl. financial services ~EUR 2.9B at Dec 2025 funds client car loans). FY2026 guide: revenue ~7.65B, adj. EBITDA >=3.00B, adj. EBIT >=2.285B, adj. diluted EPS >=9.85, industrial FCF up to 1.65B. Order book into 2028."
 
 market:
-  price: 413.40  # USD per share
-  price_date: "2026-12-23"
+  price: 416.49  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 176.5  # ~175.3M outstanding (Webull) plus small dilution; 9M 2026 diluted avg ~177M (EUR 1,307M / 7.39)
 

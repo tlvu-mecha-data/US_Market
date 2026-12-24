@@ -13,8 +13,8 @@ source: "Webull annual 2020-2025 income, cash flow 2023-2025, Q3 2026 balance sh
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Owner earnings ~$480m = free cash flow $447m (2025) plus after-tax interest, less ~$60m stock pay counted already in cash flow; cross-check adjusted EPS $2.30 x 218m = $502m [Inference]. 2024 profit cut by $397m of charges (QIAstat-Dx/NeuMoDx exit)."
 
 market:
-  price: 48.61  # USD per share
-  price_date: "2026-12-23"
+  price: 48.82  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 216
 

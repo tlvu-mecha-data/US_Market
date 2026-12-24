@@ -15,8 +15,8 @@ source: "Webull annual statements FY2018-FY2025 (fiscal years end 31 Jan of the 
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Fiscal years named as the company does (FY2025 = year to 31 Jan 2026). No debt; cash and investments ~$947M (incl. $251M long-term). Revenue $3.95B (FY2018) -> $6.17B (FY2025). TTM net income $587M includes an unusual Q2 FY2026 (gross margin 49% vs ~37% normal)."
 
 market:
-  price: 68.41  # USD per share
-  price_date: "2026-12-23"
+  price: 67.35  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 86.8   # Q3 FY2026 diluted average; 85.7M outstanding
 

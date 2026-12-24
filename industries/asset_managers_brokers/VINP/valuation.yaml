@@ -21,8 +21,8 @@ notes: 'Brazil-based alternative asset manager (private equity, real estate, cre
   delisting, reverse-split or auditor items in Webull news; agreed Oct 21, 2026 to buy reinsurer Austral Resseguradora for R$336m and in April 2026 to combine its Argentine fund arm with BACS Asset Management;
   UBS and JP Morgan cut price targets in Sept-Nov 2026; the Q3 6-K exhibits and 20-F were not read.'
 market:
-  price: 8.86  # USD per share
-  price_date: "2026-12-23"
+  price: 9.00  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 66.27
 history:

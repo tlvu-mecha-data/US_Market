@@ -12,9 +12,9 @@ source: 'SEC EDGAR: latest annual report, latest quarterly report or results rel
 notes: 'Owner earnings: 2025 cash from operations 972 + after-tax net interest ~168 - equipment and software 249 net of sales - lease payments
   192 = ~700, less ~60 for the France Workwear business sold in 2025. Leases are deducted as a cost, so they are not in debt.'
 market:
-  price: 24.44
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 24.63  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 507
 balance_sheet:
   period: 31 Dec 2025

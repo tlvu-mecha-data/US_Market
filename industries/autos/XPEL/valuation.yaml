@@ -16,8 +16,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group 3). No dividends; all profit reinvested (acquisitions of installers and distributors, ~$28M in 2025). Property and equipment rose from $37M (Dec 2025) to $115M (Sep 2026) and debt from ~$0 to $44M, likely building its own film production [Inference; TODO: need 10-Q]. GAAP operating profit is after stock-based pay."
 
 market:
-  price: 35.20  # USD per share
-  price_date: "2026-12-23"
+  price: 35.46  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 27.6   # Q3 2026 diluted average
 

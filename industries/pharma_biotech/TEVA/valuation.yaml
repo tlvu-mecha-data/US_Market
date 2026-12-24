@@ -15,8 +15,8 @@ source: "Webull annual statements 2018-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small health care and staples lane). Owner earnings from free cash flow, not GAAP: GAAP is distorted by impairments and legal charges, non-GAAP leaves out legal payments that are real cash. Teva's FCF counts cash collected on sold receivables (~$1.2B/yr in investing) and is after interest, tax and legal settlement payments."
 
 market:
-  price: 40.55  # USD per share
-  price_date: "2026-12-23"
+  price: 40.83  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1183   # Q3 2026 diluted average
 

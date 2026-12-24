@@ -16,8 +16,8 @@ source: "Webull annual statements FY2022-FY2026 (February years), cash flow FY20
 notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Fiscal year ends February. Revenue ZAR 2.75B (FY2022) -> 5.48B (FY2026), +19% a year; GAAP operating profit ZAR 1.41B (FY2026, ~26%). Capex ZAR 1.22B (tracking devices fitted in customers' vehicles) runs above D&A (ZAR 1.01B) because subscriber growth needs new devices; capex equal to D&A treated as upkeep. TTM estimated at ~10% above FY2026. High payout of dividends."
 
 market:
-  price: 57.67  # USD per share
-  price_date: "2026-12-23"
+  price: 58.81  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 30.9
 

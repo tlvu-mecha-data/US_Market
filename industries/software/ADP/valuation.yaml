@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: SEC EDGAR companyfacts incl. 10-Q Q1 FY2027 (to 30 Sep 2026); Webull price
 notes: Lean deep dive 2026-12-18. Payroll and HR for ~1M employers; ROIC 79% (5y).
 market:
-  price: 312.50  # USD per share
-  price_date: "2026-12-23"
+  price: 317.59  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 400
 balance_sheet:

@@ -14,8 +14,8 @@ source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Cheni
 notes: "Q3 2026: revenue $6.17B, net income to Cheniere $1.17B (9M $736M, hedge marks), consolidated adjusted EBITDA $1.90B (9M $6.04B), DCF $1.23B (9M $4.07B). FY2026 guide raised: EBITDA $8.75-9.25B, DCF $6.05-6.55B. 9M buybacks ~7.7M shares / ~$1.8B; dividend raised >12% to $0.625/quarter. CCL Midscale Train 7 complete Aug 2026 (+20% capacity); Trains 8-9 (~5 mtpa) 2H 2028; SPL expansion (up to ~20 mtpa) and CCL expansion (up to ~24 mtpa) awaiting FID. Debt $23.9B (current $1.35B), liquidity $8.08B. New SPAs: QatarEnergy up to 4 mtpa, Petrobras 0.8 mtpa (22 years)."
 
 market:
-  price: 309.48  # USD per share
-  price_date: "2026-12-23"
+  price: 314.60  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 206
 

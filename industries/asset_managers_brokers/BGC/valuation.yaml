@@ -15,8 +15,8 @@ notes: 'TTM EPS $0.49 (22x), book $2.33/share, dividend $0.08 (0.8%). Revenue $2
   of stock and partner pay). Owner earnings ~$270m for all holders (my estimate) = operating income $320m plus depreciation above capex (~$38m), taxed at ~25%. Sept 30, 2026: debt $1.78bn, cash $822m, goodwill
   and intangibles $1.05bn. Shares 470.6m in total, including Class B shares held by Cantor Fitzgerald (Howard Lutnick''s former firm); bought back ~$280m of stock in 2025. EV ~$6.0bn is ~22x owner earnings.'
 market:
-  price: 10.67  # USD per share
-  price_date: "2026-12-23"
+  price: 10.88  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 470.6
 history:

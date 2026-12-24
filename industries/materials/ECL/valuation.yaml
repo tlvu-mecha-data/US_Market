@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarterly Q4 2025-Q3 2026; c
 notes: "Deep dive 2026-12-21 (Duet thread). ChampionX (upstream energy) split off June 2020: FY2020 net income here is continuing operations ($967M; reported -$1,205M after a $2,173M discontinued loss). Purolite bought Dec 2021 (~$3.7B). Ovivo Electronics bought 16 Dec 2025 ($1,625M cash). CoolIT Systems (data-center liquid cooling) bought 2 Jul 2026 ($4,627M cash net; $3,251M goodwill + $1,756M intangibles), funded by $5.0B of notes issued May 2026."
 
 market:
-  price: 304.65  # USD per share
-  price_date: "2026-12-23"
+  price: 306.82  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 282.1  # Q3 2026 diluted average; 280.5m outstanding at 30 Sep 2026
 

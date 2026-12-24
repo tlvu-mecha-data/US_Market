@@ -14,8 +14,8 @@ source: "Webull annual statements FY2018-FY2025 and quarterly Q4 2025-Q3 2026 (d
 notes: "Deep dive 2026-12-18 (Duet thread). FY2026E = Q1-Q3 actual + Q4 guide midpoint (revenue $310M, GAAP EPS $2.855 x 34.4M diluted shares). Q3 2026: revenue $287.8M (+28% y/y), GAAP net income $90.0M, release GAAP diluted EPS $2.64 (Webull $2.61, share-count basis). $750M 0% convertible notes due 2030 treated as debt; shares exclude the notes' if-converted shares."
 
 market:
-  price: 290.00  # USD per share
-  price_date: "2026-12-23"
+  price: 289.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 32.3   # 31.8M outstanding + ~0.5M options/RSUs; convertible notes counted as debt, not shares
 

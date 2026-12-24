@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2026 (year ended May 31, includes Fre
 notes: "Fiscal year changed to calendar. Sep-2026 quarter: revenue $22.9B, adjusted operating margin 5.3%, GAAP EPS $1.21, adjusted $3.74. Calendar 2026 guide: adjusted EPS $18.00-18.60 (raised), revenue ~+12%, capex $3.9B, pension contributions $475M. Freight spin done June 1 2026: kept 19.9% ($3.3B), got ~$4.1B dividend, retired ~$4.9B debt. Buybacks ~$2.0B Jun-Sep; $4.3B left. Cash $11.2B incl. ~$2.7B tariff refunds owed to customers (excluded here). Operating leases ~$16B added as debt (Inference, TODO: 10-K) with ~$0.5B after-tax lease interest added back to owner earnings."
 
 market:
-  price: 309.44  # USD per share
-  price_date: "2026-12-23"
+  price: 311.50  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 236
 

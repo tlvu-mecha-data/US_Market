@@ -14,8 +14,8 @@ source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.se
 notes: "Deep dive 2026-12-21 (Duet thread). Net income excludes discontinued items and the 2017 tax-reform gain ($297M) [Fact: Webull extra items]. Equity_end = book value per share x approx. year-end shares [Inference]. 2024: ~$2.2B spent on purchases (Wake Stone etc. [Reference])."
 
 market:
-  price: 283.45  # USD per share
-  price_date: "2026-12-23"
+  price: 286.24  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 128.2   # shares outstanding 30 Sep 2026 (Webull)
 

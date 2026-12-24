@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Floor plan ($2.12B, notes_st_debt) excluded from EV as working capital for cars. Non-vehicle debt = long-term debt $3.62B + current portion $0.26B (includes real estate mortgages and ~$0.28B finance leases). Cash $881M at Q3 2026 vs $33M at end 2025 [unexplained; may be temporary, Inference]. Bought Inchcape UK retail (2024) and other UK and US stores. Q4 2025 had $70M of charges (Webull unusual), 2025 total $214M."
 
 market:
-  price: 255.95  # USD per share
-  price_date: "2026-12-23"
+  price: 261.49  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 11.95  # 11.95M total shares Dec 2026; Q3 diluted 11.9M
 

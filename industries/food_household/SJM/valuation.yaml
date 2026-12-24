@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (April years), indicators and Q2
 notes: "Deep dive 2026-12-22 (Duet). Bought Hostess (Nov 2023, ~$5.6B incl debt) with debt; wrote down ~$2.3B in FY2025 and ~$1.0B in FY2026 (GAAP losses both years). Adjusted EPS (Webull normalized): FY2024 $8.35 (company $9.94), FY2026 $5.30 [company adjusted ~$9.6, Inference]. Q2 FY2027 (Oct 2026): net sales $2.28B (-2%); adjusted operating income $535M (+36%), adjusted EPS $3.20 incl $0.22 tariff refunds; Uncrustables +7%; Sweet Baked Snacks volume -11% [Reference]. FY2027 guide raised: sales -1% to -2%, adjusted EPS $10.80-11.20 incl ~$0.75 net tariff refunds, free cash flow $1.1B, capex $325M, interest ~$330M [Reference]. Adjusted EPS excludes amortization of bought brands (~$230M a year). Dividend $4.48/yr. Debt $6.71B, cash $44M."
 
 market:
-  price: 127.74  # USD per share
-  price_date: "2026-12-23"
+  price: 129.93  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 107
 

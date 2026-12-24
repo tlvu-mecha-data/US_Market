@@ -12,9 +12,9 @@ source: 'SEC EDGAR: 10-K FY2025, 10-Q Q3 2026, XBRL data'
 notes: 'History is PER SHARE (diluted EPS, dividends, book value). Nonperforming loans rose $35.3M in nine months to $155.8M: the main warning.
   Core capital ratio 11.0%, down from 11.7%.'
 market:
-  price: 44.47
-  price_date: '2026-12-23'
-  price_source: Webull close
+  price: 44.81  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 49.44
 history:
 - year: 2018

@@ -14,8 +14,8 @@ notes: 'TTM EPS $11.60 (6.3x), book $50.64/share (1.44x; no preferred stock), di
   6% (2023), 27% (2024), 25% (2025). EPS $1.32 (2016) to $9.77 (2025). Price is down 35% from a 52-week high of $112. About half the shares are held by the founding Joseph family (Webull counts 26.6m as
   freely traded out of 55.4m).'
 market:
-  price: 72.97  # USD per share
-  price_date: "2026-12-23"
+  price: 73.24  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 55.4
 history:

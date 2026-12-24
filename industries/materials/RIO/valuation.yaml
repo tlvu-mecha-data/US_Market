@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and 2025 balance sheet; Rio Tinto 20
 notes: "H1 2026 revenue $31.0B (+15%), underlying EBITDA $14.8B (+28%), underlying earnings $6.85B (+43%), OCF $9.2B, capex (Rio share) $5.0B, FCF $3.8B; net debt $14.1B (30 Jun 2026). Interim dividend 211c (+43%), 50% payout. Copper, aluminium and lithium >50% of EBITDA in H1 2026. Simandou first sales April 2026; Rincon lithium ~200 ktpa by 2028. Capex 2025 $12.3B (vs D&A $6.6B) for growth projects; Arcadium lithium bought 2025 (~$7B)."
 
 market:
-  price: 78.27  # USD per share
-  price_date: "2026-12-23"
+  price: 78.29  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1638
 

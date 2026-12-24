@@ -18,8 +18,8 @@ notes: 'Business development company (externally managed by KA Credit Advisors).
   investments at fair value and 5.4% at cost (Centerline Communications added; American Soccer, Segal Lake, Egg and 4over also cited), new-loan spreads down to 538 bps; analysts cut targets to $12.50-14.50
   in Nov 2026; filings are routine 10-Q and 10-K; no going-concern, merger or reverse-split items seen; I did not read the legal proceedings or fee terms.'
 market:
-  price: 12.10  # USD per share
-  price_date: "2026-12-23"
+  price: 12.12  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 65.95
 history:

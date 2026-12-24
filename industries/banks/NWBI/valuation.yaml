@@ -13,8 +13,8 @@ source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figu
 notes: 'TTM EPS $1.36 (9.3x), book $12.91/share (0.98x; no preferred stock), dividend $0.80 (6.3%), unchanged since 2023. ROE 4.3-9.9% 2016-25 (~7.5%); trailing ~10.5% after buying Penns Woods Bancorp in
   2025 with new shares. Sept 30, 2026: assets $17.3bn, goodwill and intangibles $478m (tangible book ~$9.65/share), unrealized bond losses $168m.'
 market:
-  price: 12.70  # USD per share
-  price_date: "2026-12-23"
+  price: 12.83  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 146.56
 history:

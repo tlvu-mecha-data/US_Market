@@ -14,8 +14,8 @@ notes: 'TTM EPS $1.51 (12.9x), book $17.84/share (1.10x), dividend $0.80 (4.1%).
   flat since 2021. Share count ~137m (2025) to ~175m in 2026: checked against the Sept 2026 10-Q, CVB bought Heritage Commerce Corp (Bay Area) on April 17, 2026 for 40.6m new shares ($845m); book $17.84/share;
   9-month EPS $1.11 after $41m of merger costs; almost no credit losses. 196 straight quarters of profit [Reference]. Normal ROE 10.5%.'
 market:
-  price: 19.60  # USD per share
-  price_date: "2026-12-23"
+  price: 19.78  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 175.5
 history:

@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list).
   in about 600 US counties and pays out nearly all cash each quarter; grows by swapping new units for acreage [Reference].
   No debt [Reference]. Profit follows oil and gas prices.
 market:
-  price: 25.87  # USD per share
-  price_date: "2026-12-23"
+  price: 26.00  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 50.4
 balance_sheet:

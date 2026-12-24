@@ -14,8 +14,8 @@ source: "Webull annual statements FY2020-FY2026 (June year-end; FY2021 ended Apr
 notes: "Deep dive 2026-12-21 (Duet). FY2026: revenue $3.95B (+4.9%), EPS cont. $5.69 incl. $0.65 one-off IRS exam tax benefit; adj. EPS $5.31 (+13.9%); bought back 10.5M shares (7.9%) for $500.3M; dividend raised 10% to $0.46/qtr. FY2027 guide: revenue $4.11-4.16B, adj. EBITDA $1.11-1.14B, adj. EPS $6.04-6.24, tax ~23%. Q1 FY2027 (seasonal loss quarter): revenue $224.3M, loss/share $1.53; 2.2M shares bought for $100.3M; ~$500M left on buyback plan. Equity -$242M at 30 Sep 2026 (seasonal) after buybacks. IRS Direct File ended after the 2025 season [Reference]."
 
 market:
-  price: 48.48  # USD per share
-  price_date: "2026-12-23"
+  price: 48.21  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 124    # 122.4M outstanding (Webull Q1 FY2027) plus ~1.5M dilution
 

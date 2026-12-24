@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Southwest Q3
 notes: "Q3 2026 revenue $8.4B (+21%, RASM +21.6% record), GAAP EPS $0.55, adjusted $0.66, adjusted operating margin 5.4% despite +$821M fuel. Q3 included $214M gains on asset sales ($118M sale-leaseback). 2026 adjusted EPS $2.60-2.85; Q4 $0.55-0.80 at ~$4.55/gal fuel. Net capex 2026 $2.5-2.75B; 67 Boeing 737 deliveries in 2026. $1.25B buybacks in 9 months, none in Q3; $1.5B new debt. Liquidity $5.6B. Capital Markets Day March 2, 2027 with multi-year targets. Operating lease liabilities not in Webull debt (~$1.5B, Inference, TODO: 10-K)."
 
 market:
-  price: 43.01  # USD per share
-  price_date: "2026-12-23"
+  price: 43.65  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 490
 

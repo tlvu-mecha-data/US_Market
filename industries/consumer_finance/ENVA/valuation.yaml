@@ -15,8 +15,8 @@ source: "Webull annual statements FY2016-FY2025 (income, cash flow), quarters Q4
 notes: "Deep dive 2026-12-21 (Duet thread). Tangible book = equity $1,568.6m - goodwill $279.3m - intangibles $1.9m = $1,287.4m / 24.71m shares = $52.10 (Q3 2026). No dividend; capital returned by buybacks. equity_end = Webull book per share x diluted shares [Inference]; 2020 profit lifted by the switch to fair value accounting and the OnDeck purchase [Inference]."
 
 market:
-  price: 173.23  # USD per share
-  price_date: "2026-12-23"
+  price: 174.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 26.43  # Q3 2026 diluted average (Webull); 24.71m outstanding
 

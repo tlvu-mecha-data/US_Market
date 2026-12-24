@@ -12,8 +12,8 @@ updated: '2026-12-22'
 source: Webull annual statements, latest quarterly balance sheet, Webull price
 notes: "Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Micro-cap (gap queue G-0972). Molds plastic and fiberglass composite parts, mostly truck hoods and panels for Volvo, Navistar and PACCAR, plus power-sports and building parts, with plants in Ohio and Mexico [Reference]. Caution checks: Q3 2026 sales up 54% but helped by a one-time Volvo tooling pull-forward; gross margin guidance cut to 16-17%; nine-month free cash flow -$16M as it builds in Mexico; cash fell from $38M to $5M; small buybacks; no going-concern, delisting or reverse-split items found; auditor and insider ownership not checked [Reference: finviz, morningstar company release]."
 market:
-  price: 19.88  # USD per share
-  price_date: "2026-12-23"
+  price: 19.70  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 8.84
 balance_sheet:

@@ -15,8 +15,8 @@ notes: 'Merged with PotlatchDeltic in early 2026 (share count ~160m to ~296m), a
   ~$320m before interest = 2026 operating cash flow run rate (~$252m for 9 months, Q1 hurt by merger costs) + ~$40m interest - ~$110m capex, plus some recurring land sales. Lumpy: Q3 2026 profit was lifted
   by land and real-estate sales. Dividend $0.26 a quarter ($1.04 a year, ~5.7% yield). Buying back shares in 2026 (~$165m in 9 months).'
 market:
-  price: 18.97  # USD per share
-  price_date: "2026-12-23"
+  price: 19.10  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 296
 history:

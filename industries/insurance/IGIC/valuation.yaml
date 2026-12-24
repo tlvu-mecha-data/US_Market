@@ -17,8 +17,8 @@ notes: 'TTM EPS $2.34 (10.1x): Q4 2025 $0.75, Q1-Q3 2026 $0.44, $0.49, $0.66, be
   news since Jan 2026 shows only the $1.15 special dividend; filings list shows routine 6-Ks and a 20-F and 20-F/A (April 2026), but the 6-K pages I opened were cover pages without exhibits; no going-concern,
   delisting, reverse split or pending merger seen; share-count drop, related parties and litigation not checked.'
 market:
-  price: 23.39  # USD per share
-  price_date: "2026-12-23"
+  price: 23.79  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 42.32
 history:

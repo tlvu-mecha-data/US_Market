@@ -15,8 +15,8 @@ source: "Webull annual statements FY2019-FY2025, quarters Q4 2025-Q3 2026 and Q3
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Owner earnings at a mid-cycle ~13% operating margin (2019-2025 average). 2019 profit included a $169M patent settlement from ON Semi. No debt; dividend $0.86/share."
 
 market:
-  price: 46.23  # USD per share
-  price_date: "2026-12-23"
+  price: 44.91  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 56.6   # diluted average Q3 2026
 

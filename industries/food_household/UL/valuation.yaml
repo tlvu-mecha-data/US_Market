@@ -14,8 +14,8 @@ source: "Webull annual 2020-2025 (EUR) income, FY2025 balance sheet, cash flow 2
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Ice cream (Magnum) spun off Dec 2025 (2025 extra item EUR 3.8bn); 2024-25 revenue shown without it, 2020-23 with it. Owner earnings ~EUR 6.6bn (~$7.75bn) = operating profit ~EUR 9.0-9.5bn after 25% tax, capex a bit above D&A, less ~EUR 0.55bn for outside holders (mainly Hindustan Unilever) [Inference]."
 
 market:
-  price: 65.38  # USD per share
-  price_date: "2026-12-23"
+  price: 65.86  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2181
 

@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts TTM Q3 2026; Webull price
 notes: Lean deep dive 2026-12-21. Manufactured-home and RV communities; residents own homes, rent land; very low turnover.
 market:
-  price: 63.47  # USD per share
-  price_date: "2026-12-23"
+  price: 63.78  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 200.2
 balance_sheet:

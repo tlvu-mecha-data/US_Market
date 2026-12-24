@@ -12,8 +12,8 @@ source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet; Church & 
 notes: "Deep dive 2026-12-22 (Duet). Brands: Arm & Hammer, OxiClean, Trojan, TheraBreath, Hero acne patches, Batiste, Waterpik, Touchland (bought 2025). Sold vitamins (VMS) and exited other small lines in 2025. Q3 2026: organic sales +5.1% (volume +4.6%), gross margin 46.8% (+1.7 points), adjusted EPS $0.92 (+13.6%) [Reference]. 2026 guide: organic ~+5%, adjusted EPS ~+7% (~$3.76), operating cash ~$1.175B, capex ~$125M [Reference]. Debt $2.2B, cash $0.45B; new $1B buyback approval. Write-downs in 2022 (Waterpik) and 2024 (vitamins) cut reported profit."
 
 market:
-  price: 110.19  # USD per share
-  price_date: "2026-12-23"
+  price: 110.75  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 242
 

@@ -18,8 +18,8 @@ notes: 'TTM EPS $2.14 (6.3x); common book $17.34/share (0.78x) after taking out 
   show a planned sale of its retail and consumer-direct mortgage origination channels to CMG (letter of intent, $6-7m restructuring charges mostly in Q4 2026, may not close), a $3.1m deposit fraud loss,
   a $30m buyback approved Oct 2026; no going-concern, regulator action, auditor change or large share issuance seen in the first 100k characters of the 10-Q; lawsuits and related-party deals not checked.'
 market:
-  price: 13.55  # USD per share
-  price_date: "2026-12-23"
+  price: 13.73  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 34.58
 history:

@@ -15,8 +15,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end 31 Jul) and qu
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. FY2026 (to Jul 2026) revenue $2.84B (-4%), operating income $421M (-25%), net income $148M (-47%). Dividend $8.88/share (~$317M a year) exceeded net income in FY2024-26. Shareholders' equity now negative (-$47M). Seasonal: Aug-Oct quarters lose money."
 
 market:
-  price: 123.33  # USD per share
-  price_date: "2026-12-23"
+  price: 124.85  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 35.8   # FY2026 diluted average
 

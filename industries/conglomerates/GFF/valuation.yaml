@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end 30 Sep) and FY
 notes: "FY2026: continuing revenue 1,848, operating income 413 (incl. 6.7 unusual charge), continuing EPS 5.19, discontinued +85.6M (EPS 7.08 total). Investing inflow 300.8 and new long-term investment 139.5 + long-term note receivable 215.6 [Inference: proceeds from selling the AMES consumer business; TODO confirm in 10-K]. Debt 1,045, cash 99, equity 307 (shrunk by buybacks: shares 54.6m FY2023 → 45.1m). Continuing revenue restated from FY2024."
 
 market:
-  price: 95.32  # USD per share
-  price_date: "2026-12-23"
+  price: 95.44  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 45.37   # FY2026 diluted average
 

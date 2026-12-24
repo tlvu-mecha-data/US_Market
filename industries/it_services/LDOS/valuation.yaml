@@ -13,8 +13,8 @@ updated: '2026-12-18'
 source: 'SEC EDGAR companyfacts 10-Q Q3 2026; debt FY2025 10-K (TODO: Q3 2026 debt; tag stale); Webull price'
 notes: Lean deep dive 2026-12-18.
 market:
-  price: 139.44  # USD per share
-  price_date: "2026-12-23"
+  price: 139.63  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 125
 balance_sheet:

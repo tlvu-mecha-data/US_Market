@@ -20,8 +20,8 @@ notes: 'TTM EPS $5.74 (8.9x), 2025 EPS $5.47; book $28.26/share (1.80x; no prefe
   deal and the debt raise above; no going-concern, delisting, reverse split or auditor change seen; I did not read the deal presentation, so the closing date, expected accretion and the new goodwill are
   not checked.'
 market:
-  price: 51.09  # USD per share
-  price_date: "2026-12-23"
+  price: 51.32  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 39.55
 history:

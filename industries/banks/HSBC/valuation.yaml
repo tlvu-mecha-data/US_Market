@@ -13,8 +13,8 @@ notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). Per ADR (1 ADR 
   2026 (company PDF): NAV $10.08 and TNAV $9.36 per ordinary share at 30 June 2026 ($50.40 and $46.80 per ADR), total shareholders'' equity $196.7B incl. AT1, 17,164M shares, H1 basic EPS $0.85, RoTE 18.2%;
   Q3 2026 RoTE 18.0% for 9M, CET1 13.9% [hsbc.com quick read]. Webull''s book ($57.13/ADR) included AT1; common NAV used. Sustainable ROE 12.5%.'
 market:
-  price: 78.12  # USD per share
-  price_date: "2026-12-23"
+  price: 78.41  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 3421.0
 history:

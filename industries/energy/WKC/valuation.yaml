@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-
 notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Formerly World Fuel Services: sells and delivers jet fuel, marine fuel and land fuels and power/gas to businesses worldwide. Revenue $20-59B a year on net income $54-116M (2020-24); 2025 loss -$614M with ~$758M unusual charges (write-downs, likely goodwill and exits). Shares 64M (2020) -> 51.2M after buybacks. Debt $694M, cash $218M (Sep 2026)."
 
 market:
-  price: 35.33  # USD per share
-  price_date: "2026-12-23"
+  price: 35.46  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 51.5
 

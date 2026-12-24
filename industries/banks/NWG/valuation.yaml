@@ -14,8 +14,8 @@ notes: 'Lean deep dive 2026-12-22 (Duet third group). History in GBP per ADR (1 
   Common book ~470p/share (Dec 2025) grown ~2-3% to Q3 = ~$12.70/ADR [Inference]. Q3 2026: attributable profit £1,532M, EPS 19.3p, RoTE 21.6% (9M 20.2%), CET1 13.5%, impairment 21bp [Reference: kalkine].
   Sustainable ROE on common book 15%.'
 market:
-  price: 15.25  # USD per share
-  price_date: "2026-12-23"
+  price: 15.33  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 3950.0
 history:

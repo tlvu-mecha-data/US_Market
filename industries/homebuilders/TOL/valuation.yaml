@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end Oct 31) and Oc
 notes: "Q4 FY2026 release: FY2026 deliveries 10,484 (FY2025 11,292), ASP $1.008M, adjusted home sales GM 25.8% (27.3%), GAAP 23.7%, impairments and write-offs 109.8 (65.9), net signed contracts 9,862 units / $9.81B (flat), Q4 contracts -14.7% units, backlog $4.81B / 4,097 homes (-12%), buybacks $708.8M at ~$143. FY2027 guidance: 8,500-9,500 deliveries at $1.000-1.010M, adjusted GM 25.0%, SG&A 11.0%, 525-535 communities. Net debt to capital 10.9%; 73,900 lots, 41% owned."
 
 market:
-  price: 130.49  # USD per share
-  price_date: "2026-12-23"
+  price: 131.23  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 91.0    # 90.392m outstanding at 31 Oct 2026, plus small dilution
 

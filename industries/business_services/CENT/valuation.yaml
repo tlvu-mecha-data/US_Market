@@ -13,8 +13,8 @@ source: "Webull annual FY2021-FY2026 (Sept year end), FY2026 year-end balance sh
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). Pet supplies (Nylabone, Kaytee, Aqueon, flea and tick) and lawn and garden (Pennington grass seed, Amdro); founder family controls voting through Class B. Sales fell from $3.34B (FY2022) to $2.94B (FY2026) while operating income rose to $288m (FY2026); average FY2021-26 ~$240m. Owner earnings ~$210m unlevered = ~$270m normal operating income plus some depreciation above upkeep spending, after 24% tax, less a cushion [Inference]. Debt $1.19B, cash $1.09B. Buybacks cut shares from 66.9m (FY2024) to 62.7m. Two share classes (CENT voting, CENTA non-voting) trade near the same price."
 
 market:
-  price: 34.78  # USD per share
-  price_date: "2026-12-23"
+  price: 35.26  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 62.0   # FY2026 diluted average (all classes)
 

@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Equinor Q3 2
 notes: "Q3 2026 adjusted operating income $12.35B, adjusted net income $2.86B ($1.20/share), CFFO after tax $8.14B, organic capex $3.28B, net debt ratio 3.8%. Realised liquids $92.3/bbl, European gas $20.0/mmBtu (Middle East conflict). 2026 production growth ~4%; buybacks up to $3B in 2026 (cut from $5B in 2025); dividend $0.39/qtr. Shares down from 3.33B (2019) to 2.37B."
 
 market:
-  price: 38.48  # USD per share
-  price_date: "2026-12-23"
+  price: 38.54  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2370
 

@@ -14,8 +14,8 @@ notes: 'TTM EPS $3.66 (8.8x), common book $34.78/share (0.92x) after taking out 
   (~8%); 2025 GAAP EPS $2.03 held down by Sandy Spring merger costs and a $142m provision (Webull ''normalized'' EPS $3.71). Sept 2026: equity $5.05bn, goodwill and intangibles $2.02bn, unrealized securities
   loss $374m in equity, 140.4m shares.'
 market:
-  price: 32.61  # USD per share
-  price_date: "2026-12-23"
+  price: 32.80  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 140.4
 history:

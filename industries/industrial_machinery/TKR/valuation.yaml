@@ -16,8 +16,8 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Engineered bearings 
   industrial motion products such as gear drives, couplings, lubrication systems and linear motion [Reference]. Debt 1,935 vs cash 434
   at Q3 2026; minority 172 (mostly India listed unit).
 market:
-  price: 108.98  # USD per share
-  price_date: "2026-12-23"
+  price: 110.19  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 70
 balance_sheet:

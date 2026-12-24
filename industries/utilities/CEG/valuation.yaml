@@ -16,8 +16,8 @@ source: "SEC EDGAR companyfacts; CEG 10-K FY2025; Q3 2026 results (8-K Nov 2026)
 notes: "Deep dive 2026-12-18. Return on all new equity (3y avg to 3y avg, SEC data): n/m (spun off 2022, Calpine bought 2026). See research.md."
 
 market:
-  price: 281.66  # USD per share
-  price_date: "2026-12-23"
+  price: 280.65  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 354
 

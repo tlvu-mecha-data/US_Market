@@ -14,8 +14,8 @@ source: "Webull annual 2020-2025 (DKK) income, quarters Q4 2025-Q3 2026, Q3 2026
 notes: "Deep dive 2026-12-22 (Duet foreign lane). Q1 2026 operating profit DKK 59.6bn looks boosted by a one-off; Q2-Q3 2026 run at ~DKK 25bn a quarter vs ~DKK 32bn in Q4 2025. Owner earnings ~DKK 70bn (~$10.8bn): half-year run-rate net income ~DKK 76bn, cut for further price pressure; D&A taken as maintenance capex, the rest of the DKK 90bn capex is new capacity [Inference]. Novo Nordisk Foundation controls the votes via A shares."
 
 market:
-  price: 39.28  # USD per share
-  price_date: "2026-12-23"
+  price: 39.61  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 4404
 

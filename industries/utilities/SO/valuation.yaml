@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2025; Southern Q3 2026 earnings call 
 notes: "Q3 2026 adjusted EPS $1.94 (+$0.34); 2026 adjusted EPS outlook raised to $4.70 (+9%); 9M adjusted $4.40. Capital plan $81B base + ~$4B, possibly ~$100B over five years; ~$2B equity still needed through 2030 after $5.3B forward equity settled ($1.2B in Q3 at ~$95). Large-load contracts 21 GW signed, 7 GW late stage. Alabama and Georgia base rates flat until at least 2029; Georgia rate case expected 2028; Georgia PSC changed party control. FFO/debt target 17% by 2029; ~$27B DOE loans available. [Reference]"
 
 market:
-  price: 93.43  # USD per share
-  price_date: "2026-12-23"
+  price: 94.38  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1164    # Webull total shares after 2026 equity settlements
 

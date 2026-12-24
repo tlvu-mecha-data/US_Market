@@ -17,8 +17,8 @@ notes: 'TTM EPS $1.39 (9.1x), 2025 EPS $1.45; book $12.09/share (1.04x; no prefe
   the Middlefield merger (approved, closing Q1 2026), results and analyst moves (Raymond James downgrade Nov 2026); the March 2026 10-K/A only added a clawback-policy exhibit; no going-concern, delisting,
   auditor change or regulator action seen; cause of the weak Q3 fee line and lawsuits not checked.'
 market:
-  price: 12.59  # USD per share
-  price_date: "2026-12-23"
+  price: 12.66  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 59.25
 history:

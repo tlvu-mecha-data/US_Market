@@ -12,8 +12,8 @@ source: "Webull annual statements 2021-2025, quarterly Q4 2025-Q3 2026, Q3 2026 
 notes: "TTM to Q3 2026: revenue 56,526, operating income 7,034; net income swings with marks on equity stakes (Q2 2026 +1,709 non-operating, Q1 -1,428). 2025 net income 10,093 included a large deferred tax benefit (-4,779 deferred tax). Long-term investments 20,241 (stakes in other companies) counted as non-operating. Debt 15,664, cash 10,068."
 
 market:
-  price: 61.22  # USD per share
-  price_date: "2026-12-23"
+  price: 61.67  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2050
 

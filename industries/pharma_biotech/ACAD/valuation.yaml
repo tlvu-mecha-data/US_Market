@@ -15,8 +15,8 @@ source: "Webull annual statements 2021-2025 and quarters to Q3 2026 (data.sec.go
 notes: "Deep dive 2026-12-22 (Duet mid/small lane). 2025 net income $391m includes a ~$252m tax benefit; 2024 included a ~$147m one-off gain (sale of a priority review voucher [Reference]). No debt; cash and short-term investments $976m (plus some long-term investments, TODO)."
 
 market:
-  price: 19.05  # USD per share
-  price_date: "2026-12-23"
+  price: 18.80  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 175.5  # Q3 2026 diluted average
 

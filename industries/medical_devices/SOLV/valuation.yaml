@@ -12,8 +12,8 @@ source: "Webull annual statements 2021-2025 and Q3 2026 balance sheet; Solventum
 notes: "Deep dive 2026-12-22 (Duet). Spun off from 3M Apr 1, 2024 with ~$8B of debt; sold Purification & Filtration (2025, ~$4.1B) and repaid ~$3.1B [Reference/Inference from cash flow]. Revenue ~$8.1-8.3B for five years (flat). 2025 net income $1.56B includes the P&F sale gain. Q3 2026: sales -7% (organic -2.8%, ERP order timing), adjusted EPS $1.45 [Reference]. 2026 guide: organic +2.5-3.0%, adjusted EPS $7.20-7.30, free cash flow only $200-300M because of ~$0.6B a year of 3M separation costs and restructuring [Reference]. Bought Acera Surgical (Dec 2025). Plans to separate Health Information Systems [Reference]. Debt $5.3B, cash $0.45B. Equity left blank (carve-out years before 2024)."
 
 market:
-  price: 88.77  # USD per share
-  price_date: "2026-12-23"
+  price: 90.23  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 172
 

@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts + Visa 10-K FY2026 (filed 2026-11-05), FY2024, F
 notes: "Deep dive 2026-12-17. Retained test per share $0.21 per $1 (company basis n/a, pays out all). Wonderful business at a full price: buy price needs a ~50% fall (Visa last came close in Oct 2022, ~$170)."
 
 market:
-  price: 440.76  # USD per share
-  price_date: "2026-12-23"
+  price: 447.41  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 1870.0 # as-converted class A at 30 Sep 2026 = 1,867 (10-K Note 15) + ~3 for options [Inference]
 

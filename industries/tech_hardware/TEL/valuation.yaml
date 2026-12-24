@@ -12,8 +12,8 @@ source: "Webull annual statements FY2019-FY2026 (fiscal years end late September
 notes: "FY2026: net income 3,253 (EPS 11.06), operating cash 4,525, capex 1,122, dividends 869, buybacks 1,810. FY2024 EPS 10.33 included a large tax benefit; FY2025 EPS 6.16 included a tax charge. FY2026 year-end: debt 5,639, cash 1,697, goodwill 7,420, equity 13,723."
 
 market:
-  price: 218.13  # USD per share
-  price_date: "2026-12-23"
+  price: 220.36  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 289
 

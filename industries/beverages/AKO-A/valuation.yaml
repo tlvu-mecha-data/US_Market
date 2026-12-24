@@ -15,9 +15,9 @@ source: "SEC XBRL (20-F FY2015-FY2025, IFRS, CLP); 6-K 2026-10-27 (3Q26 earnings
 notes: "Coca-Cola bottler in Chile, Brazil, Argentina and Paraguay. ROE on start-of-year equity 28% in 2025. Class B (AKO-B) gets 10% more dividend but costs ~18% more, so Class A is the cheaper claim; both trade thinly."
 
 market:
-  price: 23.49
-  price_date: "2026-12-23"
-  price_source: "Yahoo Finance daily close (not on Webull)"
+  price: 23.49  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull close"
   diluted_shares_m: 165.65 # Class A ADS equivalents: 78.88m A + 78.88m B x 1.10 (B dividends are 10% higher)
 
 balance_sheet:

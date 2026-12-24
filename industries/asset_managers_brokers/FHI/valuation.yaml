@@ -12,8 +12,8 @@ updated: '2026-12-19'
 source: SEC EDGAR companyfacts 10-K + latest 10-Q; Webull close 2026-12-18
 notes: '[Inference] TTM Q3 2026 operating income $538m + amortisation $18m = $556m x 0.75 = $417m. Money-market funds are ~2/3 of assets: profit falls when rates fall.'
 market:
-  price: 58.78  # USD per share
-  price_date: "2026-12-23"
+  price: 59.71  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 71
 type: operating

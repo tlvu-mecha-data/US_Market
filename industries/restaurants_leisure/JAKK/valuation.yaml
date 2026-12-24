@@ -14,8 +14,8 @@ source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, balance s
 notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Licensed toys (Disney, Nintendo and others) and Disguise Halloween costumes [Reference]. Paid off all debt by 2023 (from $177M in 2019); started a $0.25 quarterly dividend in 2025 [Fact, Webull]. Very seasonal: Q3 earns the year's profit, Q1/Q4 lose money. Revenue fell from $796M (2022) to $571M (2025). 2022 profit includes a $41M tax benefit; 2021-22 operating profit includes ~$31M and ~$44M of gains in unusual items [Fact, Webull]. Share count rose from ~3.6M (2020) to ~12M (2026) [Fact, Webull diluted averages], TODO: need 10-K on the 2019-20 debt-for-equity and later conversions."
 
 market:
-  price: 30.86  # USD per share
-  price_date: "2026-12-23"
+  price: 31.13  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 12.05  # Q3 2026 diluted average
 

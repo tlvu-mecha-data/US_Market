@@ -12,8 +12,8 @@ source: "Webull annual statements FY2020-FY2026 (years end 30 June), Q1 FY2027 i
 notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-0877). Contract maker of powered surgical drivers and handpieces, mostly for one large orthopedic device company. FY2026 sales $77.5M (+16%), operating income $13.0M, net income $13.7M incl. $5.7M gain on stock investments. Bought Advanced Precision Machining Feb 2026."
 
 market:
-  price: 70.72  # USD per share
-  price_date: "2026-12-23"
+  price: 70.88  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 3.32   # Q1 FY2027 diluted average 3.315m; 3.20m outstanding
 

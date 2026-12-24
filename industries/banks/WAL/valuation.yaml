@@ -14,8 +14,8 @@ notes: 'Full 10-year deep dive 2026-12-24 (Duet). All per-share figures are for 
   Sustainable ROE 12.5% (2023-TTM 2026 average ~14%, less ~1.5 points for normal-cycle charge-offs and $100B-bank costs).
   Exit P/B 1.1x (was 1.2x). Margin of safety 40% (high risk; was 35%).'
 market:
-  price: 62.76  # USD per share
-  price_date: "2026-12-23"
+  price: 63.94  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 107.8
 # history is per common share: net_income = diluted EPS, equity_end = common book value per share

@@ -18,8 +18,8 @@ notes: 'TTM EPS $3.31 (11.1x) includes a $10.4m gain on sale of an equity invest
   (Benzinga, Oct 28, 2026), which would add roughly 5m shares (~26%) [Inference]; no going-concern, delisting, auditor change or regulator action seen in the Q2 10-Q part read; legal proceedings section
   not read.'
 market:
-  price: 36.87  # USD per share
-  price_date: "2026-12-23"
+  price: 37.09  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 18.92
 history:

@@ -13,8 +13,8 @@ updated: '2026-12-21'
 source: SEC EDGAR companyfacts 10-K FY2025 and 10-Q Q3 2026 (TTM); Webull price
 notes: Lean deep dive 2026-12-21. Full-service trials for small/mid biotechs; founder-led; no debt.
 market:
-  price: 640.95  # USD per share
-  price_date: "2026-12-23"
+  price: 650.90  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 28.4
 balance_sheet:

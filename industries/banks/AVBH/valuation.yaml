@@ -17,8 +17,8 @@ notes: 'San Jose, California business bank that listed in 2025. TTM EPS $3.15 (1
   shows a small buyback (25,000 shares) and no going-concern, regulatory order or merger item, but its non-performing loans, legal proceedings and later sections were not read; short public record is the
   main flag.'
 market:
-  price: 31.69  # USD per share
-  price_date: "2026-12-23"
+  price: 32.04  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 11.0
 history:

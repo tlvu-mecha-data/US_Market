@@ -15,8 +15,8 @@ source: "Webull annual statements 2019-2025 and quarters to Q3 2026; Webull pric
 notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Listed 2019 via SPAC (Haymaker) after Steiner Leisure spin. Intangibles $499M (cruise line contracts, brands). Debt $70.5M (cut from $230M in 2021); cash $32M. Very low tax (Bahamas). Shares issued in 2020-21 to survive the cruise shutdown; buybacks since 2025."
 
 market:
-  price: 30.26  # USD per share
-  price_date: "2026-12-23"
+  price: 30.34  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 102.0  # Q3 2026 diluted 101.9M; 100.1M total shares
 

@@ -12,8 +12,8 @@ source: "Webull annual statements 2019-2025, Q3 2026 balance sheet; Pentair Q3 2
 notes: "Q3 2026 sales $976M (-4%, core -5%); Pool -18% (segment income -38%) on finished inventory cut by big channel partners; Flow +4%, Water Solutions +1%. GAAP EPS $0.91, adjusted $1.18. 2026 adjusted EPS ~$4.70 reaffirmed, GAAP ~$3.76; sales ~-3%; Q4 sales +7-9%. YTD FCF $620M (vs $719M). Buybacks $350M YTD. Taco Group Holdings ($1.4B, hydronic heating and cooling incl. data centers) closed Oct 1, 2026, after the Q3 balance sheet: debt added here as +$1.4B (Inference: debt-funded). Stock 52-week range $50.88-107.49."
 
 market:
-  price: 65.78  # USD per share
-  price_date: "2026-12-23"
+  price: 66.57  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 162
 

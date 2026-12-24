@@ -14,8 +14,8 @@ source: "Webull annual statements FY2021-FY2025, Q3 2026 balance sheet, 2026-12-
 notes: "Lean deep dive 2026-12-22 (Duet sixth pass, foreign US-listed $2-15B). Solar, wind and storage in Israel, Europe and the US (Clenera). Revenue $102M (2021) -> $582M (2025); net income to owners $11M -> $132M (2025 incl. ~$96M one-off gains); TTM EPS $0.66. Capex $453M -> $1,813M a year; debt raised $1.46B and new shares $0.29B in 2025. Debt $6.63B, cash $0.74B (Sep 2026). Shares 98M (2021) -> 140M."
 
 market:
-  price: 79.96  # USD per share
-  price_date: "2026-12-23"
+  price: 80.78  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 140
 

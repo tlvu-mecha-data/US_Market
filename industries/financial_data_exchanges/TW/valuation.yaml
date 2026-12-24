@@ -14,8 +14,8 @@ source: "SEC EDGAR companyfacts + TW 10-K FY2025 (filed 2026-02-05), 10-Q Q3 202
 notes: "Deep dive 2026-12-17. Whole-business basis: shares include LSEG's 23.06m LLC units (Class C/D), net income incl. their share. Retained test per share 27c per $1 (2020-2025, core EPS) passes. Wonderful business; price well above buy price."
 
 market:
-  price: 125.22  # USD per share
-  price_date: "2026-12-23"
+  price: 126.23  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 233.4  # 232.13m at 30 Sep 2026 = Class A 112.14 + Class B 96.93 + Class C 18.00 + Class D 5.06 (C and D each carry one LLC unit exchangeable 1:1 for Class A) [Fact: 10-Q Q3 2026 balance sheet]
                            # + ~0.5m dilution from options/RSUs (Q3 2026 diluted − basic) + 0.73m LLC units to Trumid managers at closing [Fact: 8-K 2026-10-19]

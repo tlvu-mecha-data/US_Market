@@ -15,8 +15,8 @@ source: "Webull annual statements FY2021-FY2026 (year to July 31), quarters Q2 F
 notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Fiscal year ends July 31. Debt = $679M convertible notes. Buybacks $579M over Q2-Q4 FY2026. Q1 FY2027 cash from operations -$76M is seasonal (annual billing)."
 
 market:
-  price: 131.19  # USD per share
-  price_date: "2026-12-23"
+  price: 133.02  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 83.0   # Q1 FY2027 diluted average (Webull)
 

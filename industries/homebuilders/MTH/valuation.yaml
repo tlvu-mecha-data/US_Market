@@ -12,8 +12,8 @@ source: "Webull annual statements FY2018-FY2025 (split-adjusted) and Q3 2026 bal
 notes: "Q3 2026 release: closings 3,187 (-14%), home closing revenue 1,162.4 (-17%), ASP $365k (-4%), home closing GM 17.4% (adjusted 17.9%, vs 20.1%), SG&A 11.0%, net orders 3,083 (-15%), absorption -21%, backlog 1,611 homes / $637M, 348 communities. 9M 2026: EPS $3.22 (-37%), buybacks $285M (4.1M shares), dividends $94M (177% of earnings returned). Debt 1,851.8, cash 677.5, net debt to capital 18.9%. ~71,800 lots owned or controlled. TTM EPS $4.43."
 
 market:
-  price: 55.78  # USD per share
-  price_date: "2026-12-23"
+  price: 56.30  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 64.6    # 64.42m shares at 30 Sep 2026 (Webull), plus small dilution
 
