@@ -4412,3 +4412,10 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: check what "tangible" book contains. Other lenders may have moved software out of intangibles too.
 - To learn from: if the cap dies in 2027 and EPS passes $10, $52 was too low (20% price ~$58-60).
 
+## 2026-12-24 — PKBK (Parke Bancorp) — full 10-year deep dive (Duet): Watch at $25.90 → Too hard, reference price $24.19
+- Price $28.16 (Dec 24, 10:25 AM ET). Value $41.01 (bear $25.90, bull $51.81), MOS 40%, ~16% a year expected in the base case.
+- Why Too hard: two consent orders over anti-money-laundering controls (FDIC and New Jersey) have been open since October 2020. Bank gate 1 says stop. Same treatment as Citigroup.
+- Also: earlier orders in 2012 over bad lending, $9.5M of cash stolen in 2023, founder's son runs lending, $0.07-0.11 earned per $1 kept, 2025-26 recovery came from rates and not growth.
+- For it: profitable every year since 2008, 16% leverage capital, 0.28% of loans not paying, bought back stock below book.
+- Lesson: run gate 1 before setting a price. Three earlier looks found the open orders and only raised the margin of safety.
+- To learn from: if the orders end in 2027 and ROE stays at 15%, $24 was too low (20% price about $31).

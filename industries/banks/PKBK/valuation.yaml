@@ -1,39 +1,37 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER COMMON SHARE: net_income = diluted EPS, dividends = DPS,
+# equity_end = common book value per share (preferred stock taken out). USD.
 ticker: PKBK
 name: Parke Bancorp, Inc.
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'Bank gate 1: two consent orders (FDIC and New Jersey) over weak anti-money-laundering controls, open since October 2020 with no end date; second set of orders since 2012'
 risk: high
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'Sewell, New Jersey holding company for Parke Bank (seven branches in New Jersey and Pennsylvania plus a Philadelphia loan office, 10-Q). TTM EPS $3.97 (7.0x), book $30.22/share after taking out
-  $0.3m of Series B convertible preferred (325 shares) from $356.1m of equity (0.93x; no goodwill line), dividend ~$0.80 (2.9%; $0.72 paid in 2025, 23% of EPS). ROE 9.1-18.7% in 2016-25 (12.1% in 2025,
-  ~13% TTM); very lean, with 2025 non-interest expense $28.0m on revenue of $79.9m. Sept 30, 2026: assets $2.33bn, loans $2.10bn, deposits $1.78bn, other borrowings $165.0m plus $13.4m long-term debt; foreclosed
-  real estate (OREO) $7.2m, up from $2.9m at Dec 31, 2025. Diluted shares flat at about 11.9-12.2m since 2016; 300,000 shares bought back in 2025, none in 2026. Nine-month 2026 net income $36.3m vs $26.7m.
-  Price is down 21% from a 52-week high of $35.48. Risk screen: Webull news empty; the Sept 2026 10-Q excerpt shows no going-concern, regulatory agreement or merger item, but loan mix, non-performing loans
-  and legal proceedings were beyond the part read; [Reference] it has a heavy construction and commercial real estate book and earlier regulatory scrutiny over cannabis-related deposits, not checked.'
+updated: '2026-12-24'
+source: 10-K FY2025 and older annual reports, 10-Q Q3 2026, proxy 2026, 2020 consent orders (8-K exhibits); Webull annual statements FY2016-FY2025 cross-checked; Webull price 2026-12-24
+notes: 'Full 10-year deep dive 2026-12-24 (Duet). Valuation is a REFERENCE only while the orders are open. Book $30.22 = $356.1M equity
+  less $0.3M preferred over 11.78M shares at 2026-09-30. Sustainable ROE 12.5% (2023-2025 averaged 11.0%, TTM ~15%, 10-year average 15.6%
+  lifted by 2018-2022, when cannabis deposits were free money). Exit P/B 1.1x (was 1.2x; it trades at 0.93x). Margin of safety 40%.
+  2016-2017 book corrected: the earlier file counted preferred stock as common book.'
 market:
-  price: 27.83  # USD per share
-  price_date: "2026-12-23"
-  price_source: "Webull close"
-  diluted_shares_m: 11.77
+  price: 28.16  # USD per share
+  price_date: "2026-12-24"
+  price_source: "Webull, 10:25 AM ET"
+  diluted_shares_m: 11.9
 history:
 - year: 2016
   revenue: null
   net_income: 1.45
   dividends: 0.3
   buybacks_net: null
-  equity_end: 13.92
+  equity_end: 11.89
 - year: 2017
   revenue: null
   net_income: 1.03
   dividends: 0.37
   buybacks_net: null
-  equity_end: 13.89
+  equity_end: 12.36
 - year: 2018
   revenue: null
   net_income: 2.07
@@ -84,11 +82,11 @@ history:
   equity_end: 27.88
 financial:
   bvps: 30.22
-  sustainable_roe: 0.13
+  sustainable_roe: 0.125
   retention: 0.78
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.2
+  exit_pb: 1.1
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.40   # SECOND LOOK Dec 23: two BSA/AML consent orders (FDIC and NJDOBI) in force since Q4 2020 (FY2025 10-K); cannabis deposits; construction + CRE ~43% of loans. Was 0.25.
+  margin_of_safety: 0.40
