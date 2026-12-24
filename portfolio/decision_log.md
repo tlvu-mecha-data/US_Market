@@ -4672,3 +4672,14 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a company buys growth and stops publishing its key number in the same year, take the purchase out before reading the growth rate.
 - To learn from: members and music revenue growing without Ximalaya through 2027 would mean $6.82 was too low (~$7.50).
 
+## 2026-12-24 — SFBS (ServisFirst Bancshares) — full 10-year deep dive (Duet): Watch, buy $31.32 → $25.07, wait
+
+- Price $35.71 (Dec 24 close), 42% above. Value $38.57 (bear $23, bull $52), MOS 30% → 35%, about 12% a year expected.
+- Why lower: normal ROE 17% → 15.5% (equity is now 11% of assets, not 8%; the margin is the best since 2018 and will not all last), sale at 1.8x book instead of 2.2x, small bond losses taken off book.
+- Main findings: the bank earned 16–23% on equity every year since 2016 and spends 30 cents per dollar of revenue. But 65% of deposits are uninsured, ~10% of funding is overnight money from other banks, and loans on the watch list went from $121M to $239M in nine months, mostly investor property.
+- Gates: no order found at the FDIC or the Federal Reserve. Stress test passes by only ~$26M and just fails at a normal margin.
+- Kept money earned 14 cents per dollar over ten years. No buyback in ten years; the first plan (2M shares) was approved in October 2026.
+- Corrects our December 18 note: Tom Broughton, 70, is still CEO. No successor is named.
+- Lesson: do not carry a ten-year average ROE forward when the bank now holds a third more equity per dollar of assets.
+- To learn from: if the watch list shrinks through 2027 and ROE stays above 17%, the buy price was ~$29 and this was too careful.
+- Review: late January 2027 (Q4 2026 results).

@@ -21,7 +21,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [MNSO](../industries/retail/MNSO/research.md) | retail | neutral | $9.62 | 2026-12-24 | $22.38 | **$8.46** | 13.7% above | 17.5% | — | — | EV/OE 10.7x | 2026-12-22 |
-|  | [SFBS](../industries/banks/SFBS/research.md) | banks | neutral | $35.71 | 2026-12-24 | $44.75 | **$31.32** | 14.0% above | 18.0% | 18.3% | 12.5% | P/B 1.92x | 2026-12-19 |
 |  | [GHC](../industries/conglomerates/GHC/research.md) | conglomerates | neutral | $1,124.21 | 2026-12-24 | $1,444.67 | **$985.07** | 14.1% above | 14.6% | 8.4% | -0.7% | EV/OE 10.0x | 2026-12-21 |
 |  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.40 | 2026-12-24 | $68.89 | **$46.77** | 14.2% above | 16.8% | 18.1% | 23.2% | P/B 1.38x | 2026-12-23 |
 |  | [BBW](../industries/retail/BBW/research.md) | retail | neutral | $19.63 | 2026-12-24 | $31.92 | **$17.15** | 14.5% above | 16.1% | 48.6% | — | EV/OE 7.5x | 2026-12-22 |
@@ -211,6 +210,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WFC](../industries/banks/WFC/research.md) | banks | neutral | $79.84 | 2026-12-24 | $84.64 | **$56.10** | 42.3% above | 10.8% | 11.7% | 31.7% | P/B 1.36x | 2026-12-19 |
 |  | [URBN](../industries/retail/URBN/research.md) | retail | neutral | $67.35 | 2026-12-24 | $84.69 | **$47.31** | 42.4% above | 9.5% | 16.8% | 51.6% | EV/OE 11.6x | 2026-12-22 |
 |  | [AYI](../industries/electrical_equipment/AYI/research.md) | electrical_equipment | tailwind | $313.37 | 2026-12-24 | $347.41 | **$220.08** | 42.4% above | 11.0% | 18.1% | 56.2% | EV/OE 15.8x | 2026-12-22 |
+|  | [SFBS](../industries/banks/SFBS/research.md) | banks | neutral | $35.71 | 2026-12-24 | $38.57 | **$25.07** | 42.4% above | 11.7% | 18.3% | 12.5% | P/B 1.96x | 2026-12-24 |
 |  | [GENC](../industries/industrial_machinery/GENC/research.md) | industrial_machinery | tailwind | $20.47 | 2026-12-24 | $20.53 | **$14.37** | 42.5% above | 6.8% | — | 23.1% | EV/OE 14.2x | 2026-12-22 |
 |  | [FNLC](../industries/banks/FNLC/research.md) | banks | neutral | $31.32 | 2026-12-24 | $34.65 | **$21.98** | 42.5% above | 11.0% | 13.9% | 7.9% | P/B 1.23x | 2026-12-23 |
 |  | [BLX](../industries/banks/BLX/research.md) | banks | neutral | $49.70 | 2026-12-24 | $60.57 | **$34.81** | 42.8% above | 10.9% | 12.9% | 49.3% | P/B 1.17x | 2026-12-23 |
