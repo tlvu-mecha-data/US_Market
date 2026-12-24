@@ -101,7 +101,7 @@ Backups: EZCORP (EZPW), World Acceptance (WRLD).
 | Company | Buy price | Close Dec 21 | Gap | Expected a year | Main point |
 |---|---|---|---|---|---|
 | Synchrony (SYF) (full study Dec 24) | $52.11 (was $59.15) | $63.49 (Dec 23) | 22% above | ~14% (no cap) | Buy price counts only if no harsh cap; $39 or less with a lasting 10-15% cap |
-| Regional Management (RM) | $26.73 | $28.97 | 8% above | ~18% | 0.77x tangible book; losses rising, debt 4.6x equity |
+| Regional Management (RM) (full study Dec 24) | $24.98 (was $26.73) | $29.27 (Dec 24) | 17% above | ~16% | 0.77x tangible book; loans tripled in ten years, pre-tax profit +58%; losses ~12%, debt 4.6x equity; 2026 profit helped by partnership fees booked early |
 | Sallie Mae (SLM) | $13.17 | $15.21 | 15% above | ~16% | 2026 guidance cut twice; study's rough price counted preferred as book |
 | Bread Financial (BFH) | $73.87 | $85.14 | 15% above | ~16% (no cap) | Highest card yield, most exposed to a cap |
 | Ally (ALLY) | $32.29 | $36.96 | 14% above | ~16.5% | Needs 12% ROTCE to hold (5-7% in 2023-25) |

@@ -1,5 +1,14 @@
 
 
+## 2026-12-24 — RM (Regional Management) — full 10-year deep dive (Duet)
+
+- **Watch, wait**, buy price $26.73 → **$24.98** (price $29.27, 17% above). Value ~$50 (weak ~$28, good ~$76). MOS 40%, ~16% a year expected at ~$29.
+- Why: loans tripled since 2016 but pre-tax profit rose only 58%; profit per $100 of loans halved and return on equity held at ~12% only because debt went from 2.4 to 4.6 times equity. One extra point of losses costs ~$1.80 a share.
+- Why the number is lower: normal return on tangible equity 12% (was 13%) for dearer debt and partnership fees booked up front (~$3m of Q3 profit, ~$5m of Q4); growth 4% then 3%.
+- Rate caps: the card cap does not reach it. A 36% cap on all loans (S. 3793, S. 2781) would; ~$35m a year against $61m of pre-tax profit.
+- Lesson: when a lender's return on equity is steady, check profit per dollar of loans and leverage separately; and check when new fee income is booked.
+- Review: Q4 results, early February 2027. A 36% all-loan bill moving in Congress → Too hard.
+
 ## 2026-12-24 — PDD (PDD Holdings) — full deep dive since the 2018 listing (Duet): Watch → Too hard
 
 - **Too hard**, buy price $82.39 → reference **$44.70** (price $90.13). Value ~$104 (weak ~$51, good ~$169). MOS 40%, ~4% a year expected at today's price.

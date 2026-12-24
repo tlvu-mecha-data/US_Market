@@ -7,41 +7,41 @@ industry: "consumer_finance"
 type: financial
 status: watch
 too_hard_reason: ""
-risk: high                 # Branch-based installment lender to non-prime borrowers (354 branches, 20 states); net credit losses ~11%
-                           # a year; funded debt 4.6x equity, no deposits; 2026 guidance cut in July, Q4 losses guided above plan.
+risk: high                 # Installment lender to non-prime borrowers (354 branches, 20 states); ~11-12% of loans lost a year since 2023;
+                           # debt 4.6x equity (5.1x tangible), no deposits; one extra point of losses costs ~$1.80 a share.
 tailwind: headwind
-updated: "2026-12-21"
-source: "Webull annual statements FY2016-FY2025 (income, cash flow), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, indicators; Q3 2026 results release (SEC 8-K exhibit 99.1, Oct 28, 2026); finviz summary; Webull price"
-notes: "Deep dive 2026-12-21 (Duet thread). Tangible book = equity $381.4m - intangibles $36.4m = $345.0m / 9.187m shares = $37.55 (Q3 2026). equity_end = Webull book per share x diluted shares [Inference]."
+updated: "2026-12-24"
+source: "SEC 10-Q Q3 2026, 10-K FY2025 (parts), 10-Ks and Q4 releases FY2014-FY2024 (parts), 2012 S-1/A, 2026 proxy; Q2 and Q3 2026 call transcripts; Dec 1, 2026 bond release; Webull statements and price"
+notes: "Full 10-year deep dive 2026-12-24 (Duet), replaces Dec 21 ($26.73). Tangible book: equity 381.4 less goodwill and intangibles 36.4 = 345.0 / ~9.25m diluted = $37.30. 2026 profit is flattered by bank-partnership fees booked up front (~$3m of Q3 net income, ~$5m guided for Q4). equity_end = reported year-end equity (the Dec 21 file used book per share x average shares, too high)."
 
 market:
-  price: 29.27  # USD per share
-  price_date: "2026-12-24"
+  price: 28.88  # USD per share
+  price_date: "2026-12-23"
   price_source: "Webull close"
-  diluted_shares_m: 9.36   # Q3 2026 diluted average (Webull); 9.19m outstanding
+  diluted_shares_m: 9.25   # [Inference] ~9.19m outstanding Sep 30, 2026 plus stock awards; 9.36m was the Q3 average, before all of the quarter's buyback
 
 history:
-  - {year: 2016, net_income: 24, dividends: 0, buybacks_net: 25, equity_end: 219}
-  - {year: 2017, net_income: 30, dividends: 0, buybacks_net: 0, equity_end: 242}
-  - {year: 2018, net_income: 35, dividends: 0, buybacks_net: 0, equity_end: 286}
-  - {year: 2019, net_income: 45, dividends: 0, buybacks_net: 25, equity_end: 324}
-  - {year: 2020, net_income: 27, dividends: 2, buybacks_net: 12, equity_end: 278}
-  - {year: 2021, net_income: 89, dividends: 10, buybacks_net: 67, equity_end: 307}
-  - {year: 2022, net_income: 51, dividends: 11, buybacks_net: 21, equity_end: 313}
-  - {year: 2023, net_income: 16, dividends: 12, buybacks_net: 0, equity_end: 317}
-  - {year: 2024, net_income: 41, dividends: 12, buybacks_net: 4, equity_end: 355}
-  - {year: 2025, net_income: 44, dividends: 11, buybacks_net: 24, equity_end: 390}
+  - {year: 2016, net_income: 24.0, dividends: 0, buybacks_net: 25.0, equity_end: 207.5}
+  - {year: 2017, net_income: 30.0, dividends: 0, buybacks_net: 0, equity_end: 239.4}
+  - {year: 2018, net_income: 35.3, dividends: 0, buybacks_net: 0, equity_end: 279.2}
+  - {year: 2019, net_income: 44.7, dividends: 0, buybacks_net: 25.0, equity_end: 302.8}
+  - {year: 2020, net_income: 26.7, dividends: 2.2, buybacks_net: 12.0, equity_end: 272.1}
+  - {year: 2021, net_income: 88.7, dividends: 9.5, buybacks_net: 67.4, equity_end: 282.7}
+  - {year: 2022, net_income: 51.2, dividends: 11.4, buybacks_net: 20.6, equity_end: 308.6}
+  - {year: 2023, net_income: 16.0, dividends: 11.9, buybacks_net: 0, equity_end: 322.3}
+  - {year: 2024, net_income: 41.2, dividends: 12.1, buybacks_net: 3.5, equity_end: 357.1}
+  - {year: 2025, net_income: 44.4, dividends: 11.5, buybacks_net: 24.0, equity_end: 373.1}
 
 financial:
-  bvps: 37.55              # tangible book per share, Q3 2026 (Webull balance sheet)
-  sustainable_roe: 0.13    # [Inference] normalized EPS ~$4.90 / $37.55: TTM EPS $4.94; ROE 5-17% in 2022-2025 (avg ~12%), 14% avg 2016-2019
-  retention: 0.50          # [Fact] dividend $1.20/yr (~25% of EPS) plus buybacks
-  eps_normalized: 4.90
-  growth_1_5: 0.05         # [Fact] 2026 guide: portfolio +5-7%; receivables +7.6% in Q3 2026
-  growth_6_10: 0.04
+  bvps: 37.30              # [Fact/our calc] tangible book per diluted share, Sep 30, 2026
+  sustainable_roe: 0.12    # [Inference] ROE on start equity averaged 12.1% 2022-2025; TTM without up-front partnership fees ~12-13% on tangible; old 2.4% debt is being replaced at ~6%
+  retention: 0.35          # [Inference] what ~4% growth needs without more leverage; the rest pays the $1.20 dividend and buybacks
+  eps_normalized: 4.48     # 12% x $37.30. Bridge on 9.25m shares: TTM $5.14, less $0.43 partnership fees, less $0.91 dearer debt (cost of funds 4.4% to ~4.9%), plus $0.68 lasting partnership gain (~a quarter of what management claims) [Inference]
+  growth_1_5: 0.04         # [Fact] 2026 guide 5-7% portfolio growth; [Inference] 4% with leverage held flat
+  growth_6_10: 0.03
   terminal_growth: 0.03
   discount_rate: 0.10
-  exit_pb: 0.9             # ~7x normalized earnings [Guess]; today 0.77x tangible book
+  exit_pb: 0.85            # ~7x normal profit [Guess], same multiple as SYF; today 0.77x and 5.9x
   holding_years: 5
   target_return: 0.20
   margin_of_safety: 0.40
