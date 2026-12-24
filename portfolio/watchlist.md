@@ -14,15 +14,15 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [GCT](../industries/transportation/GCT/research.md) | transportation | neutral | $66.46 | 2026-12-17 | $94.41 | **$50.79** | 30.9% above | 11.4% | 41.8% | 51.8% | EV/OE 13.0x | 2026-12-17 |
+|  | [GCT](../industries/transportation/GCT/research.md) | transportation | neutral | $65.32 | 2026-12-24 | $94.41 | **$50.79** | 28.6% above | 11.9% | 41.8% | 51.8% | EV/OE 12.7x | 2026-12-17 |
 
 ### Watch
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [CUVL](../industries/pharma_biotech/CUVL/research.md) | pharma_biotech | neutral | $5.73 | 2026-12-24 | $9.03 | **$5.42** | 5.8% above | 19.3% | — | 6.7% | EV/OE 6.0x | 2026-12-23 |
 |  | [TUYA](../industries/software/TUYA/research.md) | software | tailwind | $1.49 | 2026-12-24 | $2.34 | **$1.40** | 6.2% above | 89.7% | — | — | EV/OE 1.4x | 2026-12-22 |
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $60.64 | 2026-12-24 | $91.34 | **$56.79** | 6.8% above | 18.3% | 17.7% | 42.8% | EV/OE 10.5x | 2026-12-18 |
+|  | [CUVL](../industries/pharma_biotech/CUVL/research.md) | pharma_biotech | neutral | $5.80 | 2026-12-24 | $9.03 | **$5.42** | 7.1% above | 18.7% | — | 6.7% | EV/OE 6.1x | 2026-12-23 |
 |  | [YMM](../industries/software/YMM/research.md) | software | tailwind | $9.10 | 2026-12-24 | $14.06 | **$8.41** | 8.2% above | 16.1% | — | — | EV/OE 9.0x | 2026-12-22 |
 |  | [OPRA](../industries/software/OPRA/research.md) | software | neutral | $14.48 | 2026-12-24 | $23.65 | **$13.38** | 8.3% above | 17.3% | — | — | EV/OE 10.0x | 2026-12-22 |
 |  | [RDDT](../industries/internet_platforms/RDDT/research.md) | internet_platforms | tailwind | $115.27 | 2026-12-24 | $176.68 | **$106.01** | 8.7% above | 18.7% | -5.0% | — | EV/OE 25.5x | 2026-12-22 |
