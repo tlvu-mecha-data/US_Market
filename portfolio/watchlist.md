@@ -21,7 +21,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [ZUMZ](../industries/retail/ZUMZ/research.md) | retail | headwind | $11.27 | 2026-12-24 | $17.22 | **$10.33** | 9.1% above | 21.6% | 2.9% | — | EV/OE 4.9x | 2026-12-22 |
-|  | [BOSC](../industries/tech_hardware/BOSC/research.md) | tech_hardware | neutral | $3.85 | 2026-12-24 | $6.86 | **$3.53** | 9.1% above | 17.0% | — | 41.1% | EV/OE 8.4x | 2026-12-23 |
 |  | [JILL](../industries/apparel_luxury/JILL/research.md) | apparel_luxury | neutral | $11.62 | 2026-12-24 | $24.25 | **$10.62** | 9.4% above | 17.5% | 66.3% | — | EV/OE 5.3x | 2026-12-22 |
 |  | [PAGS](../industries/it_services/PAGS/research.md) | it_services | neutral | $7.95 | 2026-12-24 | $15.56 | **$7.24** | 9.9% above | 17.4% | — | 18.2% | P/B 0.95x | 2026-12-22 |
 |  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $5.98 | 2026-12-24 | $9.04 | **$5.42** | 10.2% above | 23.3% | — | 21.0% | EV/OE 4.2x | 2026-12-23 |
@@ -168,6 +167,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FHB](../industries/banks/FHB/research.md) | banks | neutral | $21.50 | 2026-12-24 | $23.16 | **$15.70** | 36.9% above | 11.8% | 10.0% | 19.3% | P/B 0.93x | 2026-12-22 |
 |  | [NFLX](../industries/media_entertainment/NFLX/research.md) | media_entertainment | tailwind | $65.59 | 2026-12-24 | $68.41 | **$47.89** | 37.0% above | 12.7% | 37.5% | 54.7% | EV/OE 23.8x | 2026-12-21 |
 |  | [HRMY](../industries/pharma_biotech/HRMY/research.md) | pharma_biotech | neutral | $41.28 | 2026-12-24 | $46.30 | **$30.10** | 37.2% above | 6.5% | — | — | EV/OE 8.1x | 2026-12-22 |
+|  | [BOSC](../industries/tech_hardware/BOSC/research.md) | tech_hardware | neutral | $3.85 | 2026-12-24 | $5.09 | **$2.80** | 37.3% above | 8.7% | 10.8% | — | EV/OE 10.5x | 2026-12-24 |
 |  | [TCBX](../industries/banks/TCBX/research.md) | banks | neutral | $33.80 | 2026-12-24 | $41.53 | **$24.61** | 37.3% above | 12.6% | 7.0% | 19.5% | P/B 0.93x | 2026-12-23 |
 |  | [TRS](../industries/materials/TRS/research.md) | materials | headwind | $38.42 | 2026-12-24 | $39.93 | **$27.95** | 37.4% above | 9.0% | 9.5% | — | EV/OE 13.7x | 2026-12-21 |
 |  | [FAF](../industries/insurance/FAF/research.md) | insurance | neutral | $59.95 | 2026-12-24 | $64.00 | **$43.60** | 37.5% above | 11.9% | 9.9% | -1.2% | P/B 1.14x | 2026-12-22 |

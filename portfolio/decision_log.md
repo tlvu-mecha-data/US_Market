@@ -1,5 +1,17 @@
 
 
+## 2026-12-24 — BOSC (B.O.S.) — full 10-year deep dive (Duet)
+
+- **Watch, wait**, buy price $3.53 → **$2.80** (price $3.85, 37% above). Value ~$5.10 (weak ~$2.20, good ~$8.40). MOS 40%, ~9% a year expected.
+- Why: tax was set at 10% for ever (Israel's rate is 23%, old losses now counted once); money tied up by growth was left out; spare cash is meant for acquisitions, so a quarter is taken off.
+- 98% of sales growth from 2021 to 2025 came from the parts division that sells to IAI, Elbit and Rafael. Its sales fell 2% in 9M 2026 and its profit 29%, although signed orders are a record $35M ($24M for 2027).
+- Shares went from 2.2M to 7.1M in ten years and brought in ~$11M, about today's cash. Free cash after deals was ~$1.3M. Past deals were mostly written off; now it wants targets up to $20M.
+- Correction: the Dec 23 note said ~$4M of shares was sold through the market program in Q4 2025. The 20-F shows none; old warrants and options were used.
+- Good side: more cash than debt, clean auditor opinions, ten years of cash equal to profit, price near equity without goodwill (~$4.00 a share).
+- Lesson: when a company with old tax losses is valued, use the full tax rate and count the losses once. When the share count jumps, read the equity note before naming the cause.
+- To learn from: if the 2027 orders keep growing and parts margins return to 25%, it was worth ~$8.40 and we were too careful.
+- Review: end of March 2027 (2026 results and 2027 forecast); any acquisition above ~$5M.
+
 ## 2026-12-24 — CUVL (Clinuvel) — full 10-year deep dive (Duet): Watch → Too hard for now
 
 - Reference price A$5.42 ($3.53) → **$1.80** (A$2.75); price $3.78. Value ~$3.96 (weak ~$1.56, good ~$7.75), MOS 40%, ~3% a year expected. The file is now in US dollars.
