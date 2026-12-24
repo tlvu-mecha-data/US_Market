@@ -1,14 +1,14 @@
 # Industry: IT services (consulting, outsourcing, government IT, IT resellers)
 
 Wind: neutral (headwind risk from AI)  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
-Updated: 2026-12-18
+Updated: 2026-12-24 (CTSH full deep dive; the rest 2026-12-18)
 Valuation type: Operating (EV / owner earnings). Stock pay is a cost.
 
 > **Verdict in one paragraph.** IT services firms sell people's time (consultants, engineers, outsourcing teams). Good ones
 > earn steady 12-16% margins with little capital (ROIC 20-45%), and pay most of it out. In 2026 the market decided that AI
 > coding and agents will shrink billable hours: Accenture fell from $283 to a $116 low, EPAM and Amdocs halved [Fact:
 > Webull]. That fear may be partly right (we can't know yet), but it has made the best names **cheap for the first time in
-> this whole project**: **Cognizant (~19% a year expected at $58.14, buy price $57)** and **Accenture (~14%, buy $169)**,
+> this whole project**: **Cognizant (corrected 2026-12-24: ~10% a year at $60.64, buy price $40, was $57)** and **Accenture (~14%, buy $169; does not yet count its yearly spending on deals, so probably too high)**,
 > then Leidos (~12%, government IT). Amdocs is cheaper still, but its largest-customer fight with T-Mobile and a 14-18%
 > revenue fall guided for FY2027 make it too hard. Wind: **neutral with AI headwind risk**: demand to install AI is real,
 > but price per project is likely to fall.
@@ -62,7 +62,7 @@ USD millions; FY = last fiscal year in SEC data. ROE on start-of-year equity (n/
 
 | Ticker | Intrinsic | Buy price | Price 2026-12-17 | EV/OE | Expected return at price | Margin | Note |
 |---|---|---|---|---|---|---|---|
-| CTSH | $91 | **$57** | $58.14 | 10.1x | 19.4% | 30% | **~2% above buy price** |
+| CTSH (redone 2026-12-24) | $57 | **$40** | $60.64 | 15.0x after deals | 10.5% | 30% | ~$750M a year of deals now counted |
 | ACN | $250 | **$169** | $213.98 | 14.2x | 14.0% | 30% | Best business here |
 | LDOS | $160 | **$88** | $134.74 | 14.4x | 11.6% | 30% | Normal margin 10.5% |
 | EPAM | $174 | **$104** | $149.23 | 14.8x | 9.9% | 35% | Profits flat since 2021 |
@@ -78,3 +78,5 @@ PSN (poor 10-yr returns), NTCT, TASK, INOD (one big customer, AI data labelling 
 - OE before interest from GAAP operating income (SBC expensed), deal amortisation added back after tax. Leidos valued on a
   10.5% normal margin (12.3% TTM). Accenture's recurring "business optimisation" costs left in as a cost.
 - TODO: Leidos Q3 2026 debt (FY2025 figure used).
+- 2026-12-24 (CTSH deep dive): IT services firms buy companies every year. Take that spending out of owner earnings, or count only growth without deals. TODO: redo ACN, EPAM, CACI and LDOS this way.
+- Split growth into own work, deals and resold third-party products. At Cognizant 4.3% growth in 9M 2026 was only ~1.2% own work.

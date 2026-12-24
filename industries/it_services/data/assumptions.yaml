@@ -16,6 +16,7 @@ ACN:
   mos: 0.30
   source: "SEC EDGAR companyfacts 10-K FY2026 (Aug) balance sheet, 10-Q Q1 FY2027 for TTM; Webull price"
   notes: "Lean deep dive 2026-12-18. Stock fell from $283 to a $116 low in 2026 on AI fears [Fact: Webull 52-week range]."
+# CTSH: superseded 2026-12-24. Its valuation.yaml is now kept by hand after a full deep dive; do not regenerate it from here.
 CTSH:
   name: Cognizant Technology Solutions Corporation
   status: watch
