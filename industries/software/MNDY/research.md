@@ -49,7 +49,7 @@ See valuation.md. EV ~$2.0B (43.75M diluted shares × $68.17 − ~$0.95B spare c
 
 **Watch.** About 25% above its buy price; worth a filing check of stock pay and the buyback. Main risk: growth slowing faster, or AI tools replacing seat-based software.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "monday.com (MNDY) research"): https://claude.ai/artifact/Gpfbfcp3z5egJKCoUm9dRK
 
 ## Annual-report check (2026-12-22)
 

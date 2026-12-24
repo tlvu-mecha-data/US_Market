@@ -48,4 +48,4 @@ See valuation.md. EV ~$0.6B (~200M shares × $4.65 − ~$0.30B spare cash after 
 
 **Watch.** About 18% above its buy price, mostly because of the cash. Checked against the Q3 2026 release; the 10-Q share count is still to confirm. Main risk: cable operators delaying orders again, or the share count being higher than used.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Vistance Networks (VISN) research"): https://claude.ai/artifact/EoM8Wh9ffQRgBdsTVkmcu2

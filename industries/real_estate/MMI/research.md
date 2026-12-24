@@ -51,7 +51,7 @@ See valuation.md. EV ~$520M (38.3M shares × $21.82 − $186M spare cash − $12
 
 **Watch.** A debt-free cyclical at a low point; about 20% above the buy price. Main risk: rates staying high so property sales stay slow for years.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Marcus & Millichap (MMI) research"): https://claude.ai/artifact/9wTcw6TpxCN5JLG8SqE9tJ
 
 ## Annual-report check (2026-12-22)
 

@@ -65,7 +65,7 @@ See valuation.md. EV/OE 8.5x on 7.21M diluted shares × $3.91.
 
 **Watch.** Close to its buy price. Main risk: defense orders slowing, or more share sales.
 
-Plain-English doc: TODO (Claude Doc owed; daily limit until 2026-12-24 00:00 UTC)
+Plain-English doc (Claude Doc "B.O.S. Better Online Solutions (BOSC) research"): https://claude.ai/artifact/HNTKK4HZRvBqsXM3M4kVdA
 
 Sources (deeper look): https://finviz.com/news/427746/bos-reports-financial-results-for-the-third-quarter-and-first-nine-months-of-2026 ; https://www.stocktitan.net/sec-filings/BOSC/20-f-bos-better-online-solutions-ltd-files-annual-report-foreign-issu-9a859013caaa.html
 

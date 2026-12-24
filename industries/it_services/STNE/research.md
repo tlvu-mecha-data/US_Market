@@ -58,7 +58,7 @@ See valuation.md. Not used for a financial; price is ~0.94x total book and ~1.2x
 
 **Watch (at buy price).** Priced at our buy level on book value and returns; the swing factors are Brazil's rates, the real and competition. Main risk: Brazil's interest rates and currency, and price wars in payments.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "StoneCo (STNE) research"): https://claude.ai/artifact/3x7iTu26zeRG4iU9GJjy14
 
 ## Annual-report check (2026-12-22)
 
