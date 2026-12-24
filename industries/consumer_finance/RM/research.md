@@ -21,7 +21,7 @@
 
 - **What it is:** 354 branches in 20 states, plus mail and online, lending about $1,800 (small) or $5,800 (large) at a time to people banks turn away. $2.21B of loans. No bank deposits: it borrows $1.75B [Fact: 10-Q Q3 2026].
 - **Loans tripled in ten years, profit did not.** Loans grew 3.1 times from 2016 to September 2026 while pre-tax profit grew 58%. Profit before tax per $100 of loans fell from about $5.9 to $2.9.
-  Return on equity held near 12% only because debt went from 2.4 to 4.6 times equity.
+  Return on equity slipped only from about 15% to 12% because debt went from 2.4 to 4.6 times equity.
 - **2026 profit looks better than it is.** Fees from a new bank partnership are booked on the day a loan is made, not spread over its life. Management puts the partnership at about $3m of the $15.1m Q3 profit and about $5m of Q4.
   Without it, Q3 profit was about $12m against $14.4m a year earlier, and Q4 is guided lower still.
 - **Losses are not coming down:** 11.9% of loans a year in the first nine months of 2026, against 11.5% a year earlier; 7.5% of loans are 30+ days late, against 7.0%.
