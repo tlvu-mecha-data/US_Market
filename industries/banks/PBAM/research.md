@@ -1,5 +1,7 @@
 # PBAM — Private Bancorp of America
 
+> Plain-English write-up for Murphy (Claude Doc "Private Bancorp of America (PBAM) deep dive"): https://claude.ai/artifact/DyKeAach8YwDhEagHbDnqz
+
 | | |
 |---|---|
 | Industry | banks |

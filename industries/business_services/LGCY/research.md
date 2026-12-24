@@ -1,5 +1,7 @@
 # LGCY — Legacy Education Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Legacy Education (LGCY) deep dive"): https://claude.ai/artifact/EWqB2k3kyPDJxdnMUmoCao
+
 | | |
 |---|---|
 | Industry | business_services (career colleges: nursing and allied health) |

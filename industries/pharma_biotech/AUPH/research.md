@@ -1,5 +1,7 @@
 # AUPH — Aurinia Pharmaceuticals Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Aurinia Pharmaceuticals (AUPH) deep dive"): https://claude.ai/artifact/CZgocELMu7gGTCwstxnaZE
+
 | | |
 |---|---|
 | Industry | pharma_biotech (Lupkynis for lupus nephritis) |

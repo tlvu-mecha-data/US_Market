@@ -1,5 +1,7 @@
 # ITIC — Investors Title Company
 
+> Plain-English write-up for Murphy (Claude Doc "Investors Title (ITIC) deep dive"): https://claude.ai/artifact/1kvA7kjKvbWm8jVXFEm3n5
+
 | | |
 |---|---|
 | Industry | insurance |

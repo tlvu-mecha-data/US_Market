@@ -1,5 +1,7 @@
 # HBCP — Home Bancorp, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Home Bancorp (HBCP) deep dive"): https://claude.ai/artifact/W6cdAXNR5UAqcL4ChkSdE1
+
 | | |
 |---|---|
 | Industry | banks |

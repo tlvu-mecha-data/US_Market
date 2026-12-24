@@ -1,5 +1,7 @@
 # PXED — Phoenix Education Partners, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Phoenix Education Partners (PXED) deep dive"): https://claude.ai/artifact/VGpb6SXEoFS1nerWYUFXnR
+
 | | |
 |---|---|
 | Industry | business_services (online university for working adults) |

@@ -1,5 +1,7 @@
 # OBT — Orange County Bancorp, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Orange County Bancorp (OBT) deep dive"): https://claude.ai/artifact/8n2PfjdaafWWM2MJnAqcmi
+
 | | |
 |---|---|
 | Industry | banks |

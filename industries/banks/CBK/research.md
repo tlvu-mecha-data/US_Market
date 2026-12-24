@@ -1,5 +1,7 @@
 # CBK — Commercial Bancgroup, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Commercial Bancgroup (CBK) deep dive"): https://claude.ai/artifact/QDrQkiTh9A7LD3KG6EnAvx
+
 | | |
 |---|---|
 | Industry | banks |
