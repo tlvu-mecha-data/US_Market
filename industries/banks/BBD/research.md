@@ -94,7 +94,7 @@ worked, so price matters, but in the ten years since the end of 2016 holding did
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | % of loans | 4.1 | 5.5 | 4.7 | 3.5 | 3.3 | 2.2 | 2.8 | 4.3 | 5.1 | 4.0 | 4.1 | **4.6** |
 
-[Fact: annual reports; 2020-22 Reference: Inter Research]
+[Fact: 20-Fs and annual result reports]
 
 - **2015-16 recession:** late loans went from 3.5% (2014) to 5.5% (2016). Loan-loss cost rose 43% to R$21.7bn in 2016. ROE stayed
   at 20% because margins were wide and coverage was 188-198%. That cushion has not come back.
@@ -137,7 +137,7 @@ worked, so price matters, but in the ten years since the end of 2016 holding did
 ## 5. People, pay and control
 
 - **Control:** Fundação Bradesco, a charity run by the bank's own long-serving executives, held 57% of the votes, directly and through
-  holdings (Cidade de Deus, NCF), at the end of 2017 [Fact: 20-F FY2017]; the 2025 governance report shows about 45% Cidade de Deus, 17% Foundation, 8% NCF
+  holdings (Cidade de Deus, NCF), at the end of 2017, and the 20-Fs still report one majority holder [Fact: 20-F FY2017, FY2024]; the 2025 governance report shows about 45% Cidade de Deus, 17% Foundation, 8% NCF
   [Fact, 2023 base date]. Preferred holders, which is what BBD is, have almost no vote but get 10% more dividend.
 - **CEO Marcelo Noronha** since Nov 2023. The turnaround plan of Feb 2024 (rich clients, small businesses, digital retail, fewer branches) is on track in profit: ROE
   6.9% (Q4 2023) → 12.7% → 15.6%. Costs still grew 8.5% in 2025. The 2025 forecast was met or beaten: loans grew 11% against 4-8%
@@ -148,8 +148,8 @@ worked, so price matters, but in the ten years since the end of 2016 holding did
 - **Pay:** cap of R$910M for all managers in 2026, about 3.7% of 2025 profit [Fact: Mar 10, 2026 meeting]. High; it was R$680M in 2018 (pay and pension).
 - **Payouts and buybacks:** a buyback of up to 106.6M shares runs to May 2028, under 1% of shares and small beside the 605M just issued.
 - **Past trouble:** three executive officers and a former board member were charged in 2016 in the "Zelotes" tax-court bribery case; the bank's own review found nothing
-  unlawful [Fact: 20-F FY2016]. A US investor lawsuit over it was settled for $14.5M in 2019 [Fact]. TODO: confirm in a filing how the
-  criminal case ended. In Dec 2026 the bank corrected Trabuco's published degree after a regulator letter (minor) [Fact].
+  unlawful [Fact: 20-F FY2016]. A US investor lawsuit over it was settled for $14.5M in 2019 [Fact]. The criminal court acquitted
+  the two former executives still on trial, and the prosecutor had not appealed [Fact: 20-F FY2022, FY2023]. In Dec 2026 the bank corrected Trabuco's published degree after a regulator letter (minor) [Fact].
 
 ## 6. Competition
 
@@ -227,8 +227,8 @@ returns about 22% a year. All three have to happen.
 - **Next dates:** Q4 results with the 2027 forecast (annual accounts due Feb 4, 2027); Q1 on May 4; the CSLL rise in April. Next payout: R$0.366 a
   preferred share before tax (about $0.053 after), Brazilian record date Dec 28, paid by Jul 30, 2027 [Fact].
 - **Could not open or read in full:** SEC pages were read through a web reader that stops at the first 120,000 characters and answers from a stored copy, so the later parts of every 20-F (ownership tables, legal
-  notes, segment and reserve notes, auditor's report) and the 2023 annual results filing (cover page only) were not read. FY2018, FY2021-24 20-Fs were not opened; those years come
-  from company result reports and Webull. Total net charge-offs per year: not found (Q3 2026 write-offs were about R$11bn, from a garbled table). TODO: fill these when the files can be downloaded.
+  notes, segment and reserve notes, auditor's report) and the 2023 annual results filing (cover page only) were not read. All eleven 20-Fs from FY2015 to
+  FY2025 were opened; profit for 2021-25 comes from company result reports and Webull because the accounts sit in the unread part. Total net charge-offs per year: not found (Q3 2026 write-offs were about R$11bn, from a garbled table). TODO: fill these when the files can be downloaded.
 
 ## 10. Decision
 
@@ -241,6 +241,11 @@ rate on the banking side, fails the retained earnings test, and has paid dollar 
 [2025 report](https://www.sec.gov/Archives/edgar/data/0001160330/000129281426000263/bbdbook4q25_6k.htm) ·
 [20-F FY2025](https://www.sec.gov/Archives/edgar/data/0001160330/000129281426001753/bbdform20f_2025.htm) ·
 [20-F FY2020](https://www.sec.gov/Archives/edgar/data/1160330/000129281421001938/bbdform20f_2020.htm) ·
+[20-F FY2024](https://www.sec.gov/Archives/edgar/data/1160330/000129281425001244/bbdform20f_2024.htm) ·
+[20-F FY2023](https://www.sec.gov/Archives/edgar/data/1160330/000129281424001682/bbdform20f_2023.htm) ·
+[20-F FY2022](https://www.sec.gov/Archives/edgar/data/1160330/000129281423001924/bbdform20f_2022.htm) ·
+[20-F FY2021](https://www.sec.gov/Archives/edgar/data/1160330/000129281422001941/bbdform20f_2021.htm) ·
+[20-F FY2018](https://www.sec.gov/Archives/edgar/data/1160330/000129281419001594/bbdform20f_2018.htm) ·
 [20-F FY2017](https://sec.gov/Archives/edgar/data/1160330/000129281418001496/bbdform20f_2017.htm) ·
 [20-F FY2015](https://www.sec.gov/Archives/edgar/data/1160330/000129281416004250/bbdform20f_2015.htm) ·
 [2016 report](https://www.sec.gov/Archives/edgar/data/0001160330/000129281417000261/bbdbook4q16_6k.htm) ·
