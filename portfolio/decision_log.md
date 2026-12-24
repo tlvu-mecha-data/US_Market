@@ -1,5 +1,12 @@
 
 
+## 2026-12-24 — TAL (TAL Education) — full deep dive (US_Market)
+- **Watch**, buy price $10.74 → **$8.43** (price $9.97, now 18% above). Value $14.04, MOS 40%, EV/OE 10.3x, ~19% a year expected at today's price.
+- Why lower: growth 12% → 8% and exit 14x → 12x, after sales growth halved to 15.5%, the tablet market fell ~31% in Q3 and fewer children enter school. The new facts on cash, investments and shares almost cancel out.
+- Investment gains and losses traced mostly to a ~0.79% stake in Zhipu AI (press-reported stake; the numbers fit). Zhipu fell ~70% from Aug 31 to Nov 30, so a headline net loss is likely in late January.
+- ~$660M put into funds and private companies in Mar-May 2026 while buybacks nearly stopped. 2020 restatement and 2023 SEC settlement noted: closed, kept on Watch.
+- To learn from: if late January shows operating profit well above $93M and cash going back to owners, 8% growth was too cautious.
+
 ## 2026-12-23 — YPF, KEP, HMY, SBSW valued in US dollars (Duet, large lane)
 Murphy asked to continue studying; these four had been left out because Webull reports them in pesos, won or rand. All stay Too hard.
 - YPF: reference $31.50 vs $38.70 (intrinsic $94.40); ~16%/yr, ~7.6x; company reports in US$; about 23% above the reference price.
