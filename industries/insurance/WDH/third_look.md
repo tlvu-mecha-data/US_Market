@@ -1,5 +1,8 @@
 # WDH (Waterdrop Inc.): Third look (Dec 23, 2026)
 
+> **Superseded 2026-12-24** by the full deep dive in `research.md` (now Too hard, reference price $0.77). Corrections: most cash was held
+> offshore by the listed parent as investments, not 3% (section 4 below is wrong on this); long-term investments were left out of the value.
+
 **Verdict: Wait. Buy price cut from $1.24 to $1.04.** The price is $1.00 (Webull close, Dec 23). On paper it sits just under the new buy price, but the bear case is about $0.91, and the profits are not yet turning into cash. Spec with the new inputs: /home/claude/work/sub/deep/WDH.yaml (dry run: intrinsic value $2.09, buy $1.04, about 22% a year at $1.00).
 
 ## 1. Q3 2026 results and guidance

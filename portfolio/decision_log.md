@@ -4321,3 +4321,10 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - **NTWK**: Too hard. NetSol: small, lumpy licence deals; losses in FY2022 and FY2023; a large part of profit belongs to minority owners of its Pakistani arm.
 - **MLAB**: Rejected. Mesa Labs: spent ~$565M on acquisitions FY2020-24, lost $254M in FY2024 on write-downs, earned $6.7M in FY2026; fails the test that kept money must earn 20 cents per dollar; $149.55 is over 100x profit.
 - **RSVR** (Reservoir Media): signed a deal on Dec 16, 2026 to be bought for $11.75 a share in cash; price $11.74, nothing left to earn. No study.
+
+## 2026-12-24 — WDH (Waterdrop Inc.): Watch at $1.04 → Too hard, reference price $0.77 (US_Market, full deep dive)
+- Price $1.00 (Webull, Dec 23). Asked by Murphy: deep dive on every name at its buy price.
+- Why: growth is bought (marketing 24% → 45% of revenue, operating profit only +15% in 9M 2026); profit is not turning into cash (43% in 2025, net cash down RMB809M in 9M 2026); 37% of revenue is an unexplained fee line in regulators' sights; ROE 9.7%; kept money earned nothing (profit 2022 RMB608M, 2025 RMB569M).
+- Correction to the third look: most cash was offshore at the parent, and long-term investments were missing from the value. Both help the value, but lower owner earnings ($29.8M from $37.8M) and treating the cash as staying inside the company outweigh them.
+- Better in the same business: YB (29.9% net margin, cash 114% of profit). Same rule risk; own deep dive under way.
+- Look again after the FY2026 annual report (April 2027).
