@@ -100,7 +100,7 @@ High Income 6.3% against 4.5%. Global Opportunities 5.3% against 11.2%, US Mid-C
 | **International Value** | 35% of the money, 27% in 2023–24 and then 31% of sales. Led by David Samra | If half left: ~$195M of sales, ~$1 a share |
 
 [Fact: 10-Ks FY2016–25, Dec 9 release]
-- **What happens when a team or manager leaves: clients follow.** The 10-K says departures have "contributed to clients' decisions to withdraw funds". U.S. Value went from $7.9B at end-2025 to closed on Aug 30, 2026; one of its managers had already been due to step back in June. The CFO put the cost at about 3 cents a share a quarter.
+- **What happens when a team or manager leaves: some clients follow.** The 10-K says departures have "contributed to clients' decisions to withdraw funds", though none has hurt the firm materially so far. U.S. Value went from $7.9B at end-2025 to closed on Aug 30, 2026; one of its managers had already been due to step back in June. The CFO put the cost at about 3 cents a share a quarter.
 - What softens it: teams share in the fees they bring, so pay falls with sales; part of managers' stock is cut if clients leave within a set time after they retire. [Fact: 10-Ks]
 - On the Q3 call management would not say how much is left with the $5.9B client or with its biggest clients. [Fact: Q3 call]
 
