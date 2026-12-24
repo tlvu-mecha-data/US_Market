@@ -20,7 +20,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.60 | 2026-12-24 | $15.63 | **$9.38** | 13.0% above | 20.7% | 11.8% | 107.7% | EV/OE 9.1x | 2026-12-23 |
 |  | [MNSO](../industries/retail/MNSO/research.md) | retail | neutral | $9.62 | 2026-12-24 | $22.38 | **$8.46** | 13.7% above | 17.5% | — | — | EV/OE 10.7x | 2026-12-22 |
 |  | [SFBS](../industries/banks/SFBS/research.md) | banks | neutral | $35.71 | 2026-12-24 | $44.75 | **$31.32** | 14.0% above | 18.0% | 18.3% | 12.5% | P/B 1.92x | 2026-12-19 |
 |  | [GHC](../industries/conglomerates/GHC/research.md) | conglomerates | neutral | $1,124.21 | 2026-12-24 | $1,444.67 | **$985.07** | 14.1% above | 14.6% | 8.4% | -0.7% | EV/OE 10.0x | 2026-12-21 |
@@ -362,6 +361,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WABC](../industries/banks/WABC/research.md) | banks | neutral | $52.87 | 2026-12-24 | $48.87 | **$34.07** | 55.2% above | 9.2% | 16.7% | 11.4% | P/B 1.55x | 2026-12-23 |
 |  | [HG](../industries/insurance/HG/research.md) | insurance | neutral | $36.28 | 2026-12-24 | $38.31 | **$23.37** | 55.2% above | 9.4% | 13.6% | 55.4% | P/B 1.22x | 2026-12-23 |
 |  | [NWFL](../industries/banks/NWFL/research.md) | banks | neutral | $30.36 | 2026-12-24 | $30.92 | **$19.54** | 55.4% above | 9.3% | 10.0% | 8.6% | P/B 1.17x | 2026-12-23 |
+|  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.60 | 2026-12-24 | $12.48 | **$6.82** | 55.4% above | 8.7% | 10.2% | 56.9% | EV/OE 11.0x | 2026-12-24 |
 |  | [AROW](../industries/banks/AROW/research.md) | banks | neutral | $33.30 | 2026-12-24 | $33.74 | **$21.41** | 55.6% above | 9.1% | 11.1% | 3.6% | P/B 1.20x | 2026-12-23 |
 |  | [ISTR](../industries/banks/ISTR/research.md) | banks | neutral | $24.88 | 2026-12-24 | $23.91 | **$15.97** | 55.8% above | 9.4% | 8.6% | 9.9% | P/B 0.89x | 2026-12-23 |
 |  | [CALM](../industries/food_household/CALM/research.md) | food_household | neutral | $63.57 | 2026-12-24 | $74.58 | **$40.78** | 55.9% above | 4.2% | — | 19.1% | EV/OE 12.8x | 2026-12-22 |

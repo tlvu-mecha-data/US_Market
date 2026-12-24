@@ -4662,3 +4662,13 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Not Too hard: plain fee business, payouts ~98% covered by cash in 2020-25. K-1 tax form; the company says it may not suit IRAs.
 - Lesson: for a listed partnership holding one stake, read the operating partnership's debt and why the unit count fell. The drop from 114M to 92M units was Equitable's swap, not a buyback.
 - To learn from: if active stock outflows stop and margins stay at 34%+, $24 was too low (20% price about $32).
+
+## 2026-12-24 — TME (Tencent Music) — full deep dive since the 2018 listing (Duet): Watch, buy $9.38 → $6.82, wait
+- Price $10.60 (Dec 24 close), about 55% above. Value $12.49 (weak $6.72, good $18.18), MOS 40%, EV/OE 11.0x, ~9% a year expected before US tax.
+- Why lower: ~RMB 1B a year of interest income was in owner earnings while the cash was also counted; growth 3% (was 4%), exit 11x (was 13x), tax 22% (was 15%); cash counted at 75% and as it is paid out, stakes at 60%.
+- Main finding: Q3 2026 revenue rose 5.6% only because of Ximalaya (bought in May for RMB 14.0B, ~28x profit). Without it, revenue fell ~4% and music ~1% by our estimate. The company stopped publishing members, users and monthly fee in 2026.
+- Close to Too hard, not there: simple business, cash from operations every year, ~$1B a year now going back to holders. A falling year-end member count, or clean operating profit under RMB 2.0B a quarter, would move it.
+- 20-cent test: ~23 cents since 2018, but ~4 cents on Ximalaya. Likely PFIC for 2026 by our own sum.
+- Lesson: when a company buys growth and stops publishing its key number in the same year, take the purchase out before reading the growth rate.
+- To learn from: members and music revenue growing without Ximalaya through 2027 would mean $6.82 was too low (~$7.50).
+

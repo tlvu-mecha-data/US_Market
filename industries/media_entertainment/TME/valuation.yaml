@@ -1,54 +1,61 @@
-# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Input for tools/valuation.py
+# Units: USD millions, converted from yuan (balance sheet and owner earnings at 6.704 per USD, Dec 24, 2026; history at each year's approximate average rate, equity at year-end rate).
+# Price: USD per ADS. Shares: millions of ADS (1 ADS = 2 Class A shares), diluted.
+
 ticker: "TME"
 name: "Tencent Music Entertainment Group"
 industry: "media_entertainment"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high
+risk: high                 # core revenue shrinking, member numbers no longer published, ByteDance's free app, controlled by Tencent, 94% of revenue in contract-held companies, likely PFIC; MOS 40%
 tailwind: neutral
-updated: "2026-12-23"
-source: "Webull annual statements 2021-2025 and Sep 2026 balance sheet (reported in CNY, converted at ~7.0 CNY per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the 20-F); NYSE ADR close 2026-12-21 (1 ADS = 2 Class A shares; ~1,574m ADS)"
-notes: "Revenue (CNY bn) 2021-25: 31.2, 28.3, 27.8, 28.4, 32.9; net income 3.0, 3.7, 4.9, 6.6, 11.1 (2025 includes CNY 2.3bn unusual gains; Webull normalised EPS CNY 2.93 per share). Net margin 10% (2021) to 34% (2025). 2025: operating cash 10.2, capex 1.2, dividends 2.0. Sep 2026 (CNY bn): cash 22.6, short investments 12.8, long-term investments 22.4, debt 22.1, minority 2.8, equity 80.6. 52-week range $7.66-18.24."
+updated: "2026-12-24"
+source: "424B4 Dec 2018, 20-Fs FY2018-FY2025 (parts), year-end releases, Q1-Q3 2026 releases, H1 2026 accounts, 424B2 Sep 2026, Q2-Q3 2026 calls; Webull statements and price; press as reference only"
+notes: "Full deep dive since the 2018 listing 2026-12-24 (Duet). Buy price cut from $9.38 to $6.82: ~RMB 1B of interest income was counted in profit and again as cash; revenue without Ximalaya fell ~4% in Q3 2026 (our estimate); growth 3% was 4%, exit 11x was 13x, tax 22% was 15%, cash counted at 75% and as it is paid out. ~9% a year expected at $10.60. Member numbers no longer published. Likely PFIC for 2026. Close to Too hard."
 
 market:
-  price: 10.60  # USD per share
+  price: 10.60  # USD per ADS
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 1574
+  diluted_shares_m: 1579.9   # Q3 2026 release
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026), converted from CNY at 7.0; long-term investments counted at half"
-  short_term_debt: 854
-  long_term_debt: 2273
-  lease_liabilities: 29
-  cash: 3233
-  short_term_investments: 4131   # current term deposits RMB12.72B + non-current term deposits RMB16.14B (Q3 2026 release; the second was missing before) at 7.0
-  operating_cash_needed: 300
-  minority_interest: 406
-  non_operating_assets: 1599
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 873      # RMB 5,855M bank loans
+  long_term_debt: 2374      # RMB 5,878M bank loans + 10,034M notes
+  lease_liabilities: 0      # rent is already a cost
+  cash: 7681                # RMB 51,492M: cash 22,633, term deposits 12,719 current and 16,140 long
+  short_term_investments: 0
+  operating_cash_needed: 1704    # membership fees paid in advance RMB 5,324M (794) + 25% cut on the 3,640 of net spare cash (910) [Guess]
+  minority_interest: 494    # outside owners' profit RMB 276M a year at 12x
+  non_operating_assets: 2353     # Spotify ~4.28M shares at $621.60, 2% of Universal, SM and others = 3,921, counted at 60% [Guess]
 
-history:
-  - {year: 2021, revenue: 4463, net_income: 433, dividends: 0, buybacks_net: 480, equity_end: 7081, d_and_a: 143, capex: 394, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2022, revenue: 4048, net_income: 525, dividends: 0, buybacks_net: 435, equity_end: 6487, d_and_a: 166, capex: 150, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 3965, net_income: 703, dividends: 0, buybacks_net: 163, equity_end: 7400, d_and_a: 143, capex: 166, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 4057, net_income: 949, dividends: 215, buybacks_net: 253, equity_end: 9764, d_and_a: 140, capex: 147, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 4700, net_income: 1579, dividends: 283, buybacks_net: -6, equity_end: 11441, d_and_a: 196, capex: 170, sbc: , interest_expense: , other_adjustments: 0}
+history:   # equity_end = attributable to holders. 2025 net income includes a one-time RMB 2,373M gain on Universal shares
+  - {year: 2018, revenue: 2870, net_income: 277, dividends: 0, buybacks_net: 0, equity_end: 5486, d_and_a: 56, capex: 22, sbc: 74, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 3681, net_income: 576, dividends: 0, buybacks_net: 0, equity_end: 6261, d_and_a: 84, capex: 41, sbc: 75, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 4225, net_income: 602, dividends: 0, buybacks_net: 0, equity_end: 8007, d_and_a: 119, capex: 73, sbc: 83, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 4843, net_income: 469, dividends: 0, buybacks_net: 521, equity_end: 7895, d_and_a: 155, capex: 427, sbc: 117, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 4206, net_income: 546, dividends: 0, buybacks_net: 452, equity_end: 6974, d_and_a: 172, capex: 156, sbc: 124, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3918, net_income: 695, dividends: 0, buybacks_net: 161, equity_end: 7874, d_and_a: 142, capex: 164, sbc: 104, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 3947, net_income: 923, dividends: 210, buybacks_net: 246, equity_end: 9298, d_and_a: 136, capex: 143, sbc: 95, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 4578, net_income: 1538, dividends: 276, buybacks_net: 0, equity_end: 11481, d_and_a: 191, capex: 165, sbc: 95, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 1270  # UNLEVERED (annual-report check 2026-12-22). TTM operating profit RMB11.2B (9M 2026 RMB8.40B + Q4 2025 RMB2.84B) less ~RMB0.7B of other gains = ~RMB10.5B x (1 - 15% tax) = ~RMB8.9B (~$1.27B). IFRS operating profit already counts stock pay; interest on cash left out because cash is counted separately.
+  normalized_owner_earnings: 1105  # normal operating profit RMB 9,500M (last 12 months 9,895 without interest and gains; Q3 2026 pace 9,164) x 78% after tax / 6.704. Stock pay and write-offs on bought companies stay in as costs [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.04  # Second look 2026-12-23: was 6%. Q3 2026 music revenue +10.2% includes the newly consolidated Ximalaya; social entertainment -15.7%; ByteDance's Qishui Music ~167M monthly users (+69%) [Reference]
+  tax_rate: 0.22                   # ~17% in 9M 2026 plus ~5% on profit moved out of China
+  growth_1_5: 0.03
   growth_6_10: 0.03
-  terminal_growth: 0.03
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 1.0
   holding_years: 5
-  exit_ev_oe: 13
+  exit_ev_oe: 11                   # a step under TCOM, EDU, TAL and YMM (12x): slower growth
   target_return: 0.20
-  margin_of_safety: 0.4
-  buy_price_override:
+  margin_of_safety: 0.40
+  buy_price_override: 6.82         # data/value_model.py: 20% a year with $900M a year paid out and the rest of the cash staying inside
+  expected_return_override: 0.087  # same model at $10.60; the tool counts spare cash as received on day one
