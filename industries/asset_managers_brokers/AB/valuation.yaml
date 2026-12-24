@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. Full 10-year deep dive 2026-12-24. Kept by hand: do NOT regenerate from an assumptions file.
+# History is PER UNIT (EPS, DPS, book value per unit). Everything else USD millions; price USD per unit.
 ticker: AB
 name: AllianceBernstein Holding L.P.
 industry: asset_managers_brokers
@@ -8,20 +8,17 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
-  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
-notes: 'Publicly traded partnership whose only asset is its stake in AllianceBernstein L.P. ($1.21bn investment, no debt; Webull balance sheet Sept 30, 2026). TTM EPS $3.38 (9.2x): Q4 2025 $0.90, Q1-Q3
-  2026 $0.92, $0.77, $0.79; TTM net income $311.9m. Distributions $0.96, $0.83, $0.82, $0.88 over the last four quarters, $3.49 a year (11.2%); it pays out about all it earns. Book $13.12/share after taking
-  out $1.3m shown as preferred ($13.14 per Webull). EPS $2.22 (2016) to $2.97 (2025), with $3.71-3.88 in good markets (2021, 2024). ROE 12.7-23.9% 2016-25. Units fell from 114.1m diluted (2024) to 101.1m
-  (2025) and 91.8m now, and book per unit fell from $18.40 to $13.43 in 2025 [Inference: unit exchanges by the parent, not checked]. Owner earnings: net income is cash-like here (operating cash flow per
-  unit $3.82 in 2025, no capex); I use $300m, a bit under TTM $311.9m. Risk screen: news since Jan 2026 is yield lists and analyst ratings (TD Cowen Hold $35, Barclays Equal-Weight $37); no going-concern,
-  delisting, reverse split or regulator action seen; I did not read the 10-Q.'
+updated: '2026-12-24'
+source: 10-Ks FY2018, FY2022, FY2023, FY2025 (key parts), Q4 releases FY2008, FY2015-FY2025, 10-Qs and releases Q1-Q3 2026, Q3 2026 call, September 2026 proxy (parts), November 2026 AUM release; Webull
+  price. History rows are PER UNIT (Webull EPS, DPS paid, book value) for the ROE test only. See research.md section 11.
+notes: 'Full 10-year deep dive 2026-12-24 (Duet): buy price cut from $28.31. Holding (NYSE: AB) owns 31.1% of the operating partnership; Equitable owns 68.3% and controls it. Normal payout $3.20 a unit
+  (last 12 months $3.49), exit 10x instead of 12x, our share of the operating partnership''s debt now counted. 89% of asset growth since 2016 came from markets, 8% from clients; clients took out $24B net
+  in 2022-25. Only 27% of stock assets beat their benchmark over 3 years. Schedule K-1; largely unsuitable for IRAs.'
 market:
-  price: 31.29  # USD per share
-  price_date: "2026-12-24"
-  price_source: "Webull close"
-  diluted_shares_m: 91.83
+  price: 31.29
+  price_date: '2026-12-24'
+  price_source: Webull close
+  diluted_shares_m: 91.93
 history:
 - year: 2016
   revenue: null
@@ -84,26 +81,27 @@ history:
   buybacks_net: null
   equity_end: 13.43
 balance_sheet:
-  short_term_debt: 0
+  short_term_debt: 235  # operating partnership owed $755M (mostly to Equitable) x 31.1% look-through; Holding itself has none
   long_term_debt: 0
   lease_liabilities: 0
   cash: 0
   short_term_investments: 0
   minority_interest: 0
+  period: Q3 2026 (30 Sep 2026)
 assumptions:
-  normalized_owner_earnings: 300
+  normalized_owner_earnings: 300.6  # $3.20 a unit x 91.93M + $6.4M look-through interest. $3.20 = margin of 31.5% (now 33.5%, ten-year range 25-34%), CarVal units due Dec 2027, commissions paid in advance
   normalize_years: 1
   maintenance_capex_factor: 1.0
-  add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.03
-  growth_6_10: null
-  terminal_growth: 0.03
+  add_back_interest: true
+  tax_rate: 0.06
+  growth_1_5: 0.035  # [Inference] markets ~5-6%, clients -1%, fee rate and unit count -1% to -1.5%; includes Corebridge assets (~$0.09-0.18 a unit)
+  growth_6_10: 0.025
+  terminal_growth: 0.025
   discount_rate: 0.1
   reinvestment_roic: null
-  payout_ratio: 0.95
+  payout_ratio: 0.97  # 2020-25 payouts were ~98% covered by cash
   holding_years: 5
-  exit_ev_oe: 12
+  exit_ev_oe: 10.57  # = 10x payout per unit plus debt. Own average ~11x (2016-25), T. Rowe 9.6x, Artisan 7.5x. Was 12x
   target_return: 0.2
-  margin_of_safety: 0.25
+  margin_of_safety: 0.3
   buy_price_override: null

@@ -20,7 +20,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.29 | 2026-12-24 | $48.07 | **$28.31** | 10.5% above | 17.2% | 17.9% | — | EV/OE 9.6x | 2026-12-23 |
 |  | [TROW](../industries/asset_managers_brokers/TROW/research.md) | asset_managers_brokers | neutral | $95.12 | 2026-12-24 | $125.64 | **$84.74** | 12.2% above | 15.8% | 24.0% | -23.6% | EV/OE 9.3x | 2026-12-19 |
 |  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.60 | 2026-12-24 | $15.63 | **$9.38** | 13.0% above | 20.7% | 11.8% | 107.7% | EV/OE 9.1x | 2026-12-23 |
 |  | [MNSO](../industries/retail/MNSO/research.md) | retail | neutral | $9.62 | 2026-12-24 | $22.38 | **$8.46** | 13.7% above | 17.5% | — | — | EV/OE 10.7x | 2026-12-22 |
@@ -103,6 +102,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MBWM](../industries/banks/MBWM/research.md) | banks | neutral | $52.13 | 2026-12-24 | $61.47 | **$40.63** | 28.3% above | 13.8% | 15.2% | 19.7% | P/B 1.21x | 2026-12-23 |
 |  | [FNB](../industries/banks/FNB/research.md) | banks | neutral | $15.16 | 2026-12-24 | $16.65 | **$11.80** | 28.4% above | 13.8% | 8.1% | 20.4% | P/B 0.78x | 2026-12-22 |
 |  | [CZFS](../industries/banks/CZFS/research.md) | banks | neutral | $72.06 | 2026-12-24 | $88.67 | **$56.06** | 28.5% above | 13.8% | 11.8% | 5.6% | P/B 0.99x | 2026-12-23 |
+|  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.29 | 2026-12-24 | $44.07 | **$24.34** | 28.6% above | 13.6% | 17.9% | — | EV/OE 10.4x | 2026-12-24 |
 |  | [KBDC](../industries/asset_managers_brokers/KBDC/research.md) | asset_managers_brokers | neutral | $12.12 | 2026-12-24 | $13.47 | **$9.43** | 28.6% above | 14.0% | 14.3% | 36.4% | P/B 0.77x | 2026-12-23 |
 |  | [NCDL](../industries/asset_managers_brokers/NCDL/research.md) | asset_managers_brokers | neutral | $11.26 | 2026-12-24 | $13.46 | **$8.75** | 28.7% above | 17.8% | 7.2% | — | P/B 0.66x | 2026-12-23 |
 |  | [NEXN](../industries/internet_platforms/NEXN/research.md) | internet_platforms | neutral | $10.66 | 2026-12-24 | $13.79 | **$8.28** | 28.8% above | 12.6% | — | — | EV/OE 11.1x | 2026-12-22 |
