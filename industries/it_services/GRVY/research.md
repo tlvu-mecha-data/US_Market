@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 28% average 2021-2025, but falling: 40% (2023), 18% (2024), 12% (2025), because cash piles up |
 | $ earned per $1 kept | **~1 cent** 2020-2025; ~13 cents 2016-2025. Fails |
 
-> Claude Doc: https://claude.ai/artifact/N8Z48bLVGqtpYUsGY4ZDiq (still the Dec 22 look: $68.99, not updated to this study)
+> Claude Doc: https://claude.ai/artifact/N8Z48bLVGqtpYUsGY4ZDiq (updated 2026-12-24 to this study)
 >
 > Labels: **[Fact]** company filings or official data · **[Inference]** ours · **[Reference]** third party, not verified. KRW billions unless noted.
 > Won rates: 1,338.9 per dollar at the Seoul close on Dec 23, 2026; 1,420 for value (section 6).
