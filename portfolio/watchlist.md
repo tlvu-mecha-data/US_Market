@@ -22,7 +22,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [APAM](../industries/asset_managers_brokers/APAM/research.md) | asset_managers_brokers | neutral | $31.74 | 2026-12-24 | $47.08 | **$28.74** | 10.4% above | 17.2% | 115.3% | — | EV/OE 9.4x | 2026-12-22 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.29 | 2026-12-24 | $48.07 | **$28.31** | 10.5% above | 17.2% | 17.9% | — | EV/OE 9.6x | 2026-12-23 |
-|  | [TCOM](../industries/internet_platforms/TCOM/research.md) | internet_platforms | tailwind | $43.20 | 2026-12-24 | $67.84 | **$38.89** | 11.1% above | 16.3% | — | — | EV/OE 11.3x | 2026-12-22 |
 |  | [HVT](../industries/retail/HVT/research.md) | retail | neutral | $21.68 | 2026-12-24 | $30.55 | **$19.49** | 11.2% above | 15.9% | 20.6% | — | EV/OE 8.2x | 2026-12-22 |
 |  | [TROW](../industries/asset_managers_brokers/TROW/research.md) | asset_managers_brokers | neutral | $95.12 | 2026-12-24 | $125.64 | **$84.74** | 12.2% above | 15.8% | 24.0% | -23.6% | EV/OE 9.3x | 2026-12-19 |
 |  | [TME](../industries/media_entertainment/TME/research.md) | media_entertainment | neutral | $10.60 | 2026-12-24 | $15.63 | **$9.38** | 13.0% above | 20.7% | 11.8% | 107.7% | EV/OE 9.1x | 2026-12-23 |
@@ -257,6 +256,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CIB](../industries/banks/CIB/research.md) | banks | neutral | $82.57 | 2026-12-24 | $89.69 | **$56.70** | 45.6% above | 10.3% | 8.1% | 35.0% | P/B 1.07x | 2026-12-22 |
 |  | [ASB](../industries/banks/ASB/research.md) | banks | neutral | $25.90 | 2026-12-24 | $26.41 | **$17.78** | 45.7% above | 10.7% | 6.7% | 21.7% | P/B 0.91x | 2026-12-22 |
 |  | [LEGH](../industries/building_construction/LEGH/research.md) | building_construction | neutral | $26.95 | 2026-12-24 | $30.33 | **$18.50** | 45.7% above | 9.3% | 13.0% | -3.6% | EV/OE 11.9x | 2026-12-22 |
+|  | [TCOM](../industries/internet_platforms/TCOM/research.md) | internet_platforms | tailwind | $43.20 | 2026-12-24 | $52.42 | **$29.63** | 45.8% above | 10.0% | 9.2% | — | EV/OE 12.9x | 2026-12-24 |
 |  | [UMC](../industries/semiconductors/UMC/research.md) | semiconductors | tailwind | $12.52 | 2026-12-24 | $13.21 | **$8.58** | 45.8% above | 8.7% | 18.3% | -12.6% | EV/OE 15.0x | 2026-12-22 |
 |  | [LNG](../industries/energy/LNG/research.md) | energy | neutral | $314.60 | 2026-12-24 | $360.88 | **$215.34** | 46.1% above | 10.0% | — | — | EV/OE 12.2x | 2026-12-22 |
 |  | [ALG](../industries/industrial_machinery/ALG/research.md) | industrial_machinery | tailwind | $144.42 | 2026-12-24 | $176.40 | **$98.75** | 46.3% above | 11.2% | 13.0% | 6.1% | EV/OE 13.0x | 2026-12-22 |

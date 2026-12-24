@@ -4598,3 +4598,12 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Not Too hard: each line can be valued, dollars are mostly outside China, dividends are paid every quarter. Close to it: 77% of votes with one person, fees on truckers under pressure since 2021.
 - Lesson: for a Chinese platform that invoices for its users, split out tax and grants before trusting the profit trend.
 - To learn from: invoicing margin above RMB 400M a quarter through 2027 with grants near zero would mean $6.34 was too low (~$7.00).
+
+## 2026-12-24 — TCOM (Trip.com Group) — full 10-year deep dive (Duet): Watch, buy $38.89 → $29.63, wait
+- Price $43.20 (Dec 24 close), about 46% above. Value $51.79 (weak $31.72, good $72.37), MOS 40%, EV/OE 12.9x, ~10% a year expected before US tax.
+- Why lower: the July 2026 antitrust decision (RMB 5.2B) bans the exclusive and lowest-price hotel deals behind the old profit, so RMB 2.2B a year is taken off; growth 7%/4% (was 8%/6%), exit 12x (was 14x), tax 21% (was 17%); cash counted at 70% and as it is paid out; 84M options at $24 now in the share count.
+- Main finding: of RMB 99.2B of cash, RMB 49.1B (~$11 a share) is spare after travelers' and suppliers' money and debt. Over half of 2025 net profit was one-time gains, mostly MakeMyTrip shares.
+- Not Too hard: simple commission business, cash from operations positive every year but 2020, harsh cases still give a number. Overseas profit is not published, so nothing extra is counted for it.
+- Fails the 20-cent test: ~10-14 cents since 2015. Qunar's RMB 43B of goodwill is still 27% of equity.
+- Lesson: after an antitrust case, do not take the year before it as normal. Ask which practice earned the profit.
+- To learn from: hotel revenue growing again and margin above 25% two quarters after March 2027 would mean $29.63 was too low (~$33).

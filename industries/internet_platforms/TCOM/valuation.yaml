@@ -1,5 +1,6 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted (converted from RMB at ~7.10 per USD [Inference; TODO exact rate]). Price: USD per ADS. Shares: millions of ADS (1 ADS = 1 ordinary share).
+# Units: USD millions, converted from yuan (balance sheet and owner earnings at 6.704 per USD, Dec 24, 2026; history at each year's average rate).
+# Price: USD per ADS. Shares: millions of ADS (1 ADS = 1 ordinary share), full count with options.
 
 ticker: "TCOM"
 name: "Trip.com Group Limited (ADS)"
@@ -7,53 +8,57 @@ industry: "internet_platforms"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # China/VIE; SAMR antitrust fine RMB5.18B in July 2026 for "monopolistic conduct", remedies unclear; MOS 40%
-tailwind: tailwind
-updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2025 (RMB), quarterly to Q3 2026 (30 Sep 2026), balance sheet 30 Sep 2026, cash flow FY2023-25; SAMR fine [Reference: Finimize and iTiger summaries of the Q2 2026 results]. No 20-F read in this lean pass. SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). Revenue RMB20.0B (2022) -> RMB62.4B (2025). Op. income RMB11.2B (2023), 14.1B (2024), 15.7B (2025). Net income 2025 RMB33.3B includes ~RMB20B non-operating gains (TODO: likely MakeMyTrip stake sale). 2026: Q1 op. RMB3.9B; Q2 op. -RMB1.5B after the RMB5.18B SAMR fine (company: RMB2.7B net income without it); Q3 op. RMB5.5B, net RMB4.8B. Cash + ST investments RMB80.3B, LT investments RMB48.9B, debt RMB30.6B. Diluted shares 698M (2025 avg) -> 640M (Q3 2026) after buybacks."
+risk: high                 # July 2026 antitrust decision resets hotel commissions; cash mostly in China; contract-held licenses; overseas profit not published; MOS 40%
+tailwind: tailwind         # travel spending and booking online keep growing; the new hotel rules cut into it for a while
+updated: "2026-12-24"
+source: "20-Fs FY2016-FY2025 (key parts), Q1-Q3 2026 releases, 6-K on the fine July 27, 2026, 2026 calls; Webull statements and price; broker and press views as reference only"
+notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $38.89 to $29.63: the old profit was earned with exclusive and lowest-price hotel deals that are now banned (RMB 2.2B taken off), growth 7%/4% was 8%/6%, exit 12x was 14x, tax 21% was 17%, cash counted at 70% and as it is paid out. ~10% a year expected at $43.20. 2025 profit was more than half one-time gains."
 
 market:
-  price: 43.20  # USD per share
+  price: 43.20  # USD per ADS
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 645
+  diluted_shares_m: 655.4   # 618.4M basic (Q3 2026 average) + 84.26M options at $24.22 average, counted for their worth at $43.20 (37M)
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026), RMB converted at ~7.10"
-  short_term_debt: 4305
-  long_term_debt: 9
-  lease_liabilities: 0
-  cash: 11304                    # cash + short-term investments RMB80.3B
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 4559     # RMB 30,566M, incl. $1.5B convertible and $0.5B exchangeable notes
+  long_term_debt: 10
+  lease_liabilities: 0      # rent is already a cost
+  cash: 14791               # RMB 99,160M: cash incl. restricted 53,366, short-term investments 26,891, deposits held to maturity 18,903
   short_term_investments: 0
-  operating_cash_needed: 4225    # [Inference] RMB30B kept back for customer prepayments and supplier payables
-  minority_interest: 263
-  non_operating_assets: 4817     # LT investments RMB48.9B (~$6.9B) at 70% [Inference]
+  operating_cash_needed: 5099    # money owed to travelers, suppliers and others net of what it is owed RMB 19,466M (2,904) + 30% cut on the 7,318 of net spare cash (2,195) [Guess]
+  minority_interest: 278    # RMB 1,866M incl. redeemable
+  non_operating_assets: 2728     # stakes RMB 30,479M at about market, counted at 60% [Guess]
 
-history:
-  - {year: 2020, revenue: 2580, net_income: -457, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2021, revenue: 2820, net_income: -77, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 2822, net_income: 198, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 6269, net_income: 1397, dividends: 0, buybacks_net: 172, equity_end: , d_and_a: 148, capex: 85, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 7506, net_income: 2404, dividends: 0, buybacks_net: 63, equity_end: , d_and_a: 156, capex: 83, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 8790, net_income: 4689, dividends: 200, buybacks_net: 550, equity_end: , d_and_a: 154, capex: 112, sbc: , interest_expense: 0, other_adjustments: 0}
-# RMB / 7.10 [Inference]. 2025 net income includes ~RMB20B non-operating gains.
+history:   # equity_end = attributable to holders. buybacks_net: negative = shares sold for cash (2016, 2021 Hong Kong listing); shares issued for Qunar and MakeMyTrip not shown
+  - {year: 2016, revenue: 2896, net_income: -216, dividends: 0, buybacks_net: -1604, equity_end: 10774, d_and_a: , capex: , sbc: 536, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 3962, net_income: 317, dividends: 0, buybacks_net: 0, equity_end: 12550, d_and_a: , capex: , sbc: 271, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 4677, net_income: 168, dividends: 0, buybacks_net: 0, equity_end: 13099, d_and_a: , capex: , sbc: 258, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 5162, net_income: 1015, dividends: 0, buybacks_net: 0, equity_end: 14970, d_and_a: , capex: , sbc: 248, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 2654, net_income: -471, dividends: 0, buybacks_net: 0, equity_end: 14544, d_and_a: , capex: , sbc: 271, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 3104, net_income: -85, dividends: 0, buybacks_net: -1238, equity_end: 17004, d_and_a: , capex: , sbc: 261, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 2978, net_income: 208, dividends: 0, buybacks_net: 0, equity_end: 16684, d_and_a: , capex: , sbc: 177, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 6287, net_income: 1401, dividends: 0, buybacks_net: 228, equity_end: 17258, d_and_a: 148, capex: 85, sbc: 259, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 7402, net_income: 2370, dividends: 0, buybacks_net: 302, equity_end: 19799, d_and_a: 154, capex: 82, sbc: 284, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 8680, net_income: 4631, dividends: 200, buybacks_net: 611, equity_end: 23776, d_and_a: 152, capex: 111, sbc: 316, interest_expense: 0, other_adjustments: 0}
+# 2025 net income includes RMB 15.2B gain on MakeMyTrip shares (tax 2.1B) and 4.0B of share price changes.
 
 assumptions:
-  normalized_owner_earnings: 1824  # (2026-12-22 fix: interest on cash taken out of owner earnings (cash is added separately): TTM op. income ex-fine RMB15.6B x (1-17%) = RMB12.95B; was 2042) ~RMB14.5B: TTM op. income ex-fine ~RMB15.6B + ~RMB1.5B net interest/other, less ~17% tax.
-                                   # GAAP op. income already deducts SBC; capex (RMB0.8B) below D&A (RMB1.1B). [Inference]
+  normalized_owner_earnings: 1605  # last-12-months operating profit before the fine RMB 15,819M, less 1,600 hotel commission and 600 tickets and trains = 13,619; x 79% after tax; / 6.704. Stock pay is already a cost; interest, grants and gains left out [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.17
-  growth_1_5: 0.08
-  growth_6_10: 0.06
-  terminal_growth: 0.03
+  tax_rate: 0.21                   # ~16% in Q3 2026 plus 5% on profit moved out of China
+  growth_1_5: 0.07
+  growth_6_10: 0.04
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.4                # dividends + buybacks RMB5.3B in 2025; share count fell ~8% in 2026
+  payout_ratio: 1.0
   holding_years: 5
-  exit_ev_oe: 14
+  exit_ev_oe: 12                   # same as EDU, TAL and YMM
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 29.63        # data/value_model.py: 20% a year with $1.2B a year paid out and the rest of the cash staying inside
+  expected_return_override: 0.10   # same model at $43.20; the tool counts spare cash as received on day one
