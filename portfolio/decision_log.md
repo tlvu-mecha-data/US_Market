@@ -1,5 +1,17 @@
 
 
+## 2026-12-24 — JILL (J.Jill) — full deep dive since the 2017 listing (Duet): Watch → Too hard for now
+
+- Buy price $10.62 → reference **$5.70**; price $11.62. Value ~$15 (weak ~$3, good ~$31), MOS 40%, ~5% a year expected.
+- Why: about $16M of FY2026 operating profit is one-time tariff refunds. Without them the business earns ~$21–32M, against $51M in FY2025 and $86M in FY2023. The old study used ~$48M as normal.
+- Why Too hard and not wait: normal profit could be $15M or $55M; the active customer count is not published any more, so we cannot check whether older customers are replaced; new CEO, new product and falling sales at once. Q4 same-store and online sales guided −6 to −8%.
+- 2020: 95% of lenders had to sign within days, or a bankruptcy plan would have cancelled the shares. The rescue gave new holders about a third of the company.
+- TowerBrook (~49%) started selling at ~$11.50 in December and will sell into every buyback until December 2028.
+- For it: ~69% gross margin, 94% of stores profitable [company deck], debt $74M due only in 2030, clean auditor opinion.
+- Lesson: in 2026 results of any importer, look for tariff refunds in cost of goods before setting normal profit. For a retailer use year-end cash, not the October peak.
+- To learn from: if same-store and online sales turn up in 2027 and margin returns to 8–9% without refunds, the good case was right and this was too careful.
+- Review: late March 2027 (Q4 FY2026 results).
+
 ## 2026-12-24 — ZUMZ (Zumiez) — full 10-year deep dive (Duet): Watch → Too hard
 
 - Reference price $10.33 → **$4.93**; price $11.27. Value ~$8.21 (weak ~$2, good ~$24), MOS 40%, about −8% a year expected.
