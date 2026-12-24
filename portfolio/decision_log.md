@@ -1,5 +1,14 @@
 
 
+## 2026-12-24 — TUYA (Tuya) — full deep dive since the 2021 listing (Duet): Watch, buy $1.40 → $0.98, wait
+- Price $1.49 (Dec 24 close), about 52% above. Value ~$1.99 (weak $1.17, good $2.69), MOS 40%, ~8% a year expected before US tax.
+- Why lower: the old price counted $876M of cash as received on day one. Cash is $1.58 a share but is paid out at about $70M a year; two founders hold 62.6% of the votes. Earnings $29M → $25M, growth 10% → 8%, exit 10x → 5x on top of the cash.
+- Better than feared: $739M of the cash was dollars in Hong Kong (end 2025), five dividends declared since August 2024, contract-controlled company closed, no debt.
+- Worse than it looked: 2026's operating profit jump ($3.4M → $25.7M in nine months) is stock pay running out; before it, $24.3M → $27.1M. Margin 48.3% → 45.8%. Stock of parts doubled. Net expansion fell to 51% in 2022.
+- US risks: likely PFIC each year 2022-2025; FCC list growing (robots, inverters, routers); three senators asked for a sanctions listing in 2021. Close to Too hard.
+- Lesson: when profit jumps at a company that paid staff in shares, compare profit before stock pay first.
+- To learn from: a payout of $500M would lift the 20% price to ~$1.26; profit before stock pay over $50M would mean 8% growth was too low.
+
 ## 2026-12-24 — RDDT (Reddit) — full deep dive since the 2024 listing (Duet)
 
 - **Watch, wait**, buy price $106.01 → **$74.90** (price $115.27, 54% above). Value ~$127 (weak ~$62, good ~$201). MOS 40%, ~9% a year expected at today's price. Close to Too hard.

@@ -20,7 +20,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [TUYA](../industries/software/TUYA/research.md) | software | tailwind | $1.49 | 2026-12-24 | $2.34 | **$1.40** | 6.2% above | 89.7% | — | — | EV/OE 1.4x | 2026-12-22 |
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $60.64 | 2026-12-24 | $91.34 | **$56.79** | 6.8% above | 18.3% | 17.7% | 42.8% | EV/OE 10.5x | 2026-12-18 |
 |  | [CUVL](../industries/pharma_biotech/CUVL/research.md) | pharma_biotech | neutral | $5.80 | 2026-12-24 | $9.03 | **$5.42** | 7.1% above | 18.7% | — | 6.7% | EV/OE 6.1x | 2026-12-23 |
 |  | [YMM](../industries/software/YMM/research.md) | software | tailwind | $9.10 | 2026-12-24 | $14.06 | **$8.41** | 8.2% above | 16.1% | — | — | EV/OE 9.0x | 2026-12-22 |
@@ -332,6 +331,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HAFC](../industries/banks/HAFC/research.md) | banks | neutral | $27.88 | 2026-12-24 | $27.40 | **$18.35** | 51.9% above | 9.6% | 12.9% | 13.1% | P/B 1.02x | 2026-12-22 |
 |  | [TOL](../industries/homebuilders/TOL/research.md) | homebuilders | neutral | $131.23 | 2026-12-24 | $157.79 | **$86.33** | 52.0% above | 9.4% | 19.2% | 4.7% | EV/OE 11.9x | 2026-12-21 |
 |  | [FCNCA](../industries/banks/FCNCA/research.md) | banks | neutral | $1,988.88 | 2026-12-24 | $1,881.86 | **$1,308.39** | 52.0% above | 9.2% | 15.1% | 22.9% | P/B 1.13x | 2026-12-22 |
+|  | [TUYA](../industries/software/TUYA/research.md) | software | neutral | $1.49 | 2026-12-24 | $2.20 | **$0.98** | 52.0% above | 8.3% | -23.4% | — | EV/OE -0.2x | 2026-12-24 |
 |  | [CODA](../industries/aerospace_defense/CODA/research.md) | aerospace_defense | neutral | $9.13 | 2026-12-24 | $8.58 | **$6.00** | 52.1% above | 8.3% | — | 6.7% | EV/OE 16.5x | 2026-12-22 |
 |  | [STC](../industries/insurance/STC/research.md) | insurance | neutral | $46.47 | 2026-12-24 | $47.00 | **$30.55** | 52.1% above | 13.0% | 11.9% | -11.0% | P/B 0.85x | 2026-12-23 |
 |  | [CROX](../industries/apparel_luxury/CROX/research.md) | apparel_luxury | neutral | $142.12 | 2026-12-24 | $179.58 | **$93.37** | 52.2% above | 10.6% | 852.9% | -28.8% | EV/OE 10.9x | 2026-12-22 |

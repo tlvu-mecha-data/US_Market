@@ -1451,7 +1451,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M162 | ~~WB~~ | internet_platforms | see industry | Duet | done | Watch, buy $2.72 vs $5.27 (~0%/yr); revised from $5.51 after checking the 20-F: investment stakes counted at zero | 2026-12-22 |
 | M163 | ~~OPRA~~ | software | see industry | Duet | done | (replaced Dec 24 by DD-OPRA: buy $10.72) Watch, buy $13.38 vs $14.45 (~17%/yr) Annual-report check 12-22: buy $13.38 held. | 2026-12-22 |
 | M164 | ~~DCBO~~ | software | see industry | Duet | done | Second look 2026-12-22: Watch, buy $6.78 vs $38.71 (~-12%/yr). Was Too hard: too expensive to value. | 2026-12-22 |
-| M165 | ~~TUYA~~ | software | see industry | Duet | done | Watch (close to buy; price below its cash), buy $1.40 vs $1.51 (high if the cash is returned) Annual-report check 12-22: buy $1.40 held. | 2026-12-22 |
+| M165 | ~~TUYA~~ | software | see industry | Duet | done | (replaced Dec 24 by DD-TUYA: buy $0.98) Watch (close to buy; price below its cash), buy $1.40 vs $1.51 (high if the cash is returned) Annual-report check 12-22: buy $1.40 held. | 2026-12-22 |
 | M166 | ~~YALA~~ | internet_platforms | see industry | Duet | done | Watch (at buy price), buy $5.98 vs $6.03 (~28%/yr) Annual-report check 12-22: buy $5.98 held. | 2026-12-22 |
 | M167 | ~~DDI~~ | it_services | see industry | Duet | done | Too hard (being bought out at $16.25), buy $17.97 vs $16.22 (~0.2% to the deal price) | 2026-12-22 |
 | M168 | ~~CGNT~~ | software | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
@@ -2770,5 +2770,5 @@ BIDU, WDAY, STM, Q, TSEM, PTC, SKM, SNPS, SPOT, GFS, ON, NOK, TYL, SNDK, CDNS, H
 | DD-RDDT | ~~RDDT~~ | internet_platforms | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $74.90 (was $106.01; price $115.27). US members flat at 23M for seven quarters, search visits falling fast since October, login wall in testing, both AI data deals near their end; needs 16% growth, worth ~$85 if growth halves | 2026-12-24 |
 | DD-CTSH | CTSH | it_services | neutral | Duet | in progress | Full 10-year deep dive (Murphy, 2026-12-24: keep the deep dives going, closest to buy price first) | 2026-12-24 |
 | DD-YMM | YMM | software | neutral | Duet | in progress | Full deep dive since the 2021 listing (Murphy, Dec 24) | 2026-12-24 |
-| DD-TUYA | TUYA | software | tailwind | Duet | in progress | Full deep dive since the 2021 listing (Murphy, 2026-12-24: keep the deep dives going, closest to buy price first), no. 2 | 2026-12-24 |
+| DD-TUYA | ~~TUYA~~ | software | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $0.98 (was $1.40; price $1.49). Cash $1.58 a share, mostly dollars in Hong Kong, but paid out at ~$70M a year and two founders decide; 2026 profit jump is stock pay running out; likely PFIC; FCC list growing | 2026-12-24 |
 | DD-CUVL | CUVL | pharma_biotech | headwind | Duet | in progress | Full 10-year deep dive (Murphy, 2026-12-24: keep the deep dives going, closest to buy price first), no. 1 | 2026-12-24 |

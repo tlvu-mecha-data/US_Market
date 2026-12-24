@@ -1,5 +1,5 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per ADS. Shares: millions of ADS (1 ADS = 1 Class A share), diluted.
+# Units: USD millions unless noted. Price: USD per ADS (1 ADS = 1 Class A share). Shares: millions, diluted.
 
 ticker: "TUYA"
 name: "Tuya Inc."
@@ -7,12 +7,11 @@ industry: "software"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # Hangzhou-based cloud platform and chip modules that let appliance makers build smart-home devices
-                           # [Reference]; Chinese company with VIE-style risks; most customers are device makers selling abroad
-tailwind: tailwind
-updated: "2026-12-22"
-source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
-notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Reports in USD. Revenue $208M (2022) -> $322M (2025), ~$357M TTM. Turned profitable at the operating line in 2025; GAAP operating profit TTM ~$34M (~9%) with stock pay kept as a cost. Most net profit is interest on $976M of cash and short-term investments; no debt. The market value (~$0.93B) is below the cash. Where the cash is held (China vs abroad) not checked. $100M of cash held back for operations."
+risk: high                 # founders control 62.6% of votes and the cash; orders halved in 2022; US security rules; likely PFIC for US holders
+tailwind: neutral          # was tailwind: smart-home demand grows, but FCC limits, tariffs and dearer chips work against it
+updated: "2026-12-24"
+source: "20-F FY2025 (key parts), 20-Fs FY2021-FY2024 and 2021 prospectus (extracts), 6-K Q3 2026, results releases; Webull statements and price"
+notes: "Full deep dive since the 2021 listing, 2026-12-24 (Duet). Buy price cut from $1.40 to $0.98: the old one counted all the cash as received on day one. Cash $1.58 a share, mostly dollars in Hong Kong; about $70M a year is paid out. 2026 profit jump is stock pay running out, before it +11% in nine months. Expected return about 8% a year before US tax. Close to Too hard."
 
 market:
   price: 1.49  # USD per share
@@ -24,34 +23,37 @@ balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 976.1
+  lease_liabilities: 0          # 8.4, covered by other current assets
+  cash: 971.9                   # cash, time deposits and Treasury notes, short and long term
   short_term_investments: 0
-  operating_cash_needed: 100
+  operating_cash_needed: 50     # ~40 left to pay on the new office (60.3 contracted at end-2025) and 10 of working cash
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 0       # ~20 of start-up stakes counted at zero
 
 history:
-  - {year: 2022, revenue: 208.2, net_income: -146.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 230.0, net_income: -60.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 298.6, net_income: 5.0, dividends: 36, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 321.8, net_income: 57.9, dividends: 37, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 105.8, net_income: -70.5, equity_end: 223.6, dividends: 0, buybacks_net: 0, d_and_a: 3.4, capex: 2.5, sbc: 5.2, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 179.9, net_income: -66.9, equity_end: 169.0, dividends: 0, buybacks_net: 0, d_and_a: 5.7, capex: 3.2, sbc: 9.4, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 302.1, net_income: -175.4, equity_end: 1113.7, dividends: 0, buybacks_net: 53.6, d_and_a: 10.4, capex: 6.2, sbc: 66.1, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 208.2, net_income: -146.2, equity_end: 962.2, dividends: 0, buybacks_net: 59.2, d_and_a: 8.2, capex: 0.7, sbc: 69.0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 230.0, net_income: -60.3, equity_end: 970.6, dividends: 0, buybacks_net: 2.2, d_and_a: 6.5, capex: 1.5, sbc: 65.2, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 298.6, net_income: 5.0, equity_end: 1007.4, dividends: 33.0, buybacks_net: 0.2, d_and_a: 5.1, capex: 13.1, sbc: 67.8, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 321.8, net_income: 57.9, equity_end: 1022.6, dividends: 69.8, buybacks_net: 0, d_and_a: 5.2, capex: 7.1, sbc: 22.3, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 29  # UNLEVERED. TTM operating profit ~$34M (stock pay kept as a cost) x (1 - 15% tax) ≈ $29M;
-                                 # interest on cash left out because the cash is counted separately [Inference]
+  normalized_owner_earnings: 25  # no interest in it: last-12-months operating profit before stock pay 36.5, less 7 of normal stock pay [Guess], less 15% tax [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.15
-  growth_1_5: 0.10               # [Inference] revenue +16% a year 2022-2025; Q3 2026 $98.6M vs a 2025 quarterly average of $80M
-  growth_6_10: 0.05
+  growth_1_5: 0.08               # [Guess] profit before stock pay +11% in 9M 2026, +5% in Q3; part of it currency
+  growth_6_10: 0.04
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.6              # pays a yearly dividend
+  payout_ratio: 0.9
   holding_years: 5
-  exit_ev_oe: 10                 # [Guess]
+  exit_ev_oe: 5                  # on top of the cash; last four year ends averaged ~$171M above cash
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 0.98       # the tool treats the cash as received on day one. Here ~$70M a year is paid out and the rest stays inside earning 3%. See data/value_model.py
+  expected_return_override: 0.083  # same model, at $1.49, before US tax
