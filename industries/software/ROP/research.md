@@ -1,6 +1,7 @@
 # Roper Technologies (ROP) — research
 
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $230.43** (price $450.68, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/PjxKnkui3mmMLvu4WUqvFQ
 
 ## 1. The answer
 Roper buys small, dominant niche software businesses (insurance, legal, healthcare, freight, government) and runs them for cash. Cash flow is steady and growing, but growth now comes from paying high prices for new deals, so returns on the money kept are low. At about 23.5x owner earnings the expected return is about 7.0% a year. Buy price $230.43.

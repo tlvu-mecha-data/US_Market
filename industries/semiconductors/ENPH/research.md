@@ -1,6 +1,7 @@
 # Enphase Energy (ENPH) — research
 
 Updated: 2026-12-22 · Industry: semiconductors / solar (headwind) · Outcome: **Watch, buy price $13.31** (price $21.87, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/6M3YK8THJVTBXqxq6jiamt
 
 ## 1. The answer
 Enphase makes microinverters (small power converters under each rooftop solar panel), home batteries and software. It boomed in 2021-23 but home solar demand fell with high interest rates and policy changes, and profit collapsed (TTM EPS $0.66 vs $3.06 in 2023). The stock is down ~70% from its 52-week high and the company is now worth only ~$2.9B, so it may no longer be in the S&P 500 (TODO check). On owner earnings of about $200M it costs about 13.2x, and the expected return is about 5.2% a year. Buy price $13.31.

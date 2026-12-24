@@ -1,6 +1,7 @@
 # Autodesk, Inc. (ADSK) — research
 
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $106.95** (price $215.97, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/74Y4okkLJMwvdSmp8iP3He
 
 ## 1. The answer
 Autodesk sells the standard design software for architects, engineers, builders and film studios (AutoCAD, Revit, Fusion, Maya), now as subscriptions. Revenue grows ~10% a year and cash flow is strong, but stock pay is large. At about 28.7x owner earnings the expected return is about 4.3% a year. Buy price $106.95.

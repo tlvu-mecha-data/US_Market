@@ -1,6 +1,7 @@
 # TE Connectivity (TEL) — research
 
 Updated: 2026-12-22 · Industry: tech_hardware (neutral) · Outcome: **Watch, buy price $112.48** (price $217.94, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/3mFq5aZLkUDdMyFPPiFK27
 
 ## 1. The answer
 TE makes the connectors and sensors inside cars, factory machines, planes and now AI data centres. It is the world leader, earns ~25% on equity and returns most cash, but it is tied to the car and industrial cycle. At about 21.2x owner earnings the expected return is about 5.0% a year. Buy price $112.48.

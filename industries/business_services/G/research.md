@@ -1,6 +1,7 @@
 # Genpact (G) — research
 
 Updated: 2026-12-23 · Industry: business services (neutral) · Outcome: **Watch, buy price $30.95** (price $43.07, NYSE close 2026-12-22)
+Claude Doc: https://claude.ai/artifact/FQbAAur8o5sKrwBE15VkFW
 
 ## 1. The answer
 Genpact runs finance, accounting, procurement, customer-service and analytics work for large companies, mostly from India and other low-cost centres, and is adding AI and data services. It grows steadily (revenue $4.0B in 2021 to about $5.3B over the last four quarters, operating margin about 15%), pays a rising dividend and buys back about 2% of its shares a year. The worry is that AI agents will do much of the routine back-office work it is paid for. On owner earnings of about $610M it costs about 13.5x, and the expected return is about 12.3% a year. Buy price $30.95.

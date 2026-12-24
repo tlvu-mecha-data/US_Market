@@ -1,6 +1,7 @@
 # DASH — DoorDash, Inc.
 
 | | |
+Claude Doc: https://claude.ai/artifact/9nADfytwRLVU4zAnH31VyE
 |---|---|
 | Industry | internet_platforms (local delivery marketplace: restaurants, grocery, retail; DashPass subscription; ads; Wolt and Deliveroo abroad) |
 | Exchange | Nasdaq |

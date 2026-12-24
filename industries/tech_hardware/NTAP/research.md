@@ -1,6 +1,7 @@
 # NetApp (NTAP) — research
 
 Updated: 2026-12-22 · Industry: tech hardware (tailwind) · Outcome: **Watch, buy price $97.49** (price $198.40, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/3b2cpu6RVvm5MaBgBrB8CD
 
 ## 1. The answer
 NetApp sells data storage systems (all-flash arrays) and storage software that also runs inside Amazon, Microsoft and Google clouds. After years of flat revenue (~$6.3B), sales are rising again: the quarter to Oct 2026 brought $2.3B, and TTM EPS is $7.84 vs $6.35 for FY2026. It returns about all its cash through dividends and buybacks. On owner earnings of about $1.6B it costs about 24.0x, and the expected return is about 2.2% a year. Buy price $97.49.

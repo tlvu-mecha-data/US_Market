@@ -1,6 +1,7 @@
 # CGI (GIB) — research
 
 Updated: 2026-12-22 · Industry: IT services (neutral) · Outcome: **Watch, buy price $48.63** (NYSE price $84.31, Webull close 2026-12-22)
+Claude Doc: https://claude.ai/artifact/Jr4oGnyLb9i2GXSoVroV2p
 
 ## 1. The answer
 CGI is a Montreal-based IT services firm (consulting, systems integration and long outsourcing contracts for governments, banks and utilities in Canada, the US and Europe). It is steady: revenue grew from CAD 12.9B (FY2022) to 16.6B (FY2026), net margin about 11%, and the founders' family still controls the votes. It uses most of its cash on buybacks (shares out fell from 238m in Sep 2022 to 207m in Sep 2026, about 13%) and small acquisitions. On owner earnings of about $1.46B it costs about 14.0x, and the expected return is about 8.0% a year. Buy price $48.63.

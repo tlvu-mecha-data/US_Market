@@ -1,6 +1,7 @@
 # Telkom Indonesia (TLK) — research
 
 Updated: 2026-12-22 · Industry: telecom and cable (neutral) · Outcome: **Watch, buy price $6.29** (ADR price $11.60, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/96xeED9jhA1rmqxR94QdVU
 
 ## 1. The answer
 Telkom Indonesia is the state-controlled leader in Indonesian mobile (Telkomsel, with Singtel as partner), fixed broadband (IndiHome) and data centers. Revenue has been flat near IDR 147T and net income fell from IDR 24.9T (2021) to 17.5T (2025) as mobile competition rose; the ADR halved from $21.7 to $11.6 this year. On owner earnings of about $1.25B it costs about 11.9x, and the expected return in dollars is about 8.3% a year. Buy price $6.29.

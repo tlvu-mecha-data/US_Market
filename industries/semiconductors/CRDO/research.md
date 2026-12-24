@@ -1,6 +1,7 @@
 # Credo Technology (CRDO) — research
 
 Updated: 2026-12-22 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $60.57** (price $100.83, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/TGxQsGVzJEipqyPpCCvHsf
 
 ## 1. The answer
 Credo sells active electrical cables (copper cables with chips inside) and high-speed connection chips that link servers and switches in AI data centers. Sales went from ~$190M (FY2024) to ~$1.9B TTM, and it now earns ~$600M a year, almost tax-free for now. The stock is down from ~$309 to ~$100 within a year. Growth depends on a few cloud customers. On owner earnings of about $520M (after normal tax) it costs about 36.3x, and the expected return is about 10.3% a year. Buy price $60.57.

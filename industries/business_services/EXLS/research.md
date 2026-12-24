@@ -1,6 +1,7 @@
 # ExlService (EXLS) — research
 
 Updated: 2026-12-23 · Industry: business services (neutral) · Outcome: **Watch, buy price $23.62** (price $44.92, Nasdaq close 2026-12-22)
+Claude Doc: https://claude.ai/artifact/AJ8aPVkVZy74Pr6nuic9Bq
 
 ## 1. The answer
 EXL runs data analytics, AI and back-office operations for insurers, banks, health-care payers and other large companies, mostly from India. It has grown fast and steadily: revenue doubled from $1.1B (2021) to about $2.3B over the last four quarters, operating margin about 15%, and it uses most of its cash to buy back shares (about 10% fewer since 2021). It pays no dividend. At about 26.1x owner earnings, the price already counts on years of double-digit growth, so the expected return is about 5.1% a year. Buy price $23.62.

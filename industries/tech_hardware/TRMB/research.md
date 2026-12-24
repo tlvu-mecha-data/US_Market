@@ -1,6 +1,7 @@
 # Trimble (TRMB) — research
 
 Updated: 2026-12-22 · Industry: tech hardware / software (neutral) · Outcome: **Watch, buy price $29.79** (price $56.29, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/MTqLhmuamq8GYMjkZTchJx
 
 ## 1. The answer
 Trimble sells positioning hardware and, more and more, subscription software for builders, surveyors and trucking. It sold most of its farm business into a joint venture with AGCO in 2024 and is now mostly software and services. Profit is lumpy (a big gain in 2024, a $575M charge in Q2 2026), but underlying operating profit is about $670M a year on ~$3.85B revenue. On owner earnings of about $600M it costs about 22.9x, and the expected return is about 5.4% a year. Buy price $29.79.

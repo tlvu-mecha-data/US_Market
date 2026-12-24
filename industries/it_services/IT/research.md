@@ -1,6 +1,7 @@
 # Gartner (IT) — research
 
 Updated: 2026-12-22 · Industry: IT services / research (headwind) · Outcome: **Watch, buy price $102.63** (price $170.57, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/KG47P2G782pfPvUJCqpn1w
 
 ## 1. The answer
 Gartner sells research subscriptions and advice to IT, finance and other business leaders, plus conferences and consulting. It has been a superb cash machine that buys back huge amounts of stock, but the share price has fallen from over $500 (2024) to ~$170 as new subscription sales slowed and investors worry that AI tools can replace much of what clients pay for. At ~12x TTM earnings it is far cheaper than its history. On owner earnings of about $950M it costs about 13.2x, and the expected return is about 8.8% a year. Buy price $102.63.

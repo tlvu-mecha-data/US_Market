@@ -1,6 +1,7 @@
 # HubSpot (HUBS) — research
 
 Updated: 2026-12-22 · Industry: software (headwind) · Outcome: **Watch, buy price $76.27** (price $160.94, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/Lx2M1usSeR8vG5Vyg4Zrdv
 
 ## 1. The answer
 HubSpot sells customer-relationship (CRM), marketing, sales and service software, mostly to small and mid-size businesses. Revenue still grows ~18% a year (TTM $3.6B), and after years of losses it now earns a small GAAP profit (TTM net income ~$213M). The stock has fallen from ~$407 to ~$160 as investors worry that AI agents will shrink seat-based software. HubSpot has used the drop to buy back ~10% of its shares in a year. On owner earnings of about $200M it costs about 34.4x, and the expected return is about 2.2% a year. Buy price $76.27.

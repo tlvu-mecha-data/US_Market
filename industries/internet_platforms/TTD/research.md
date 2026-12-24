@@ -1,6 +1,7 @@
 # The Trade Desk (TTD) — research
 
 Updated: 2026-12-22 · Industry: internet_platforms (tailwind) · Outcome: **Watch, buy price $8.08** (price $15.29, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/7mTjcSrJn2uoG9pd6sjdGw
 
 ## 1. The answer
 The Trade Desk is the largest independent platform for buying digital ads (outside Google, Meta and Amazon). The share price has collapsed (52-week high $40.90, now $15.29) as growth slowed and Amazon's ad platform competes on price. It has no debt and $1.6B of cash, but stock pay is large, so owners earn ~$0.3B a year. At about 20.0x owner earnings the expected return is about 4.5% a year with modest growth. Buy price $8.08.

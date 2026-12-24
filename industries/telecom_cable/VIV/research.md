@@ -1,6 +1,7 @@
 # Telefonica Brasil / Vivo (VIV) — research
 
 Updated: 2026-12-22 · Industry: telecom and cable (neutral) · Outcome: **Watch, buy price $6.84** (ADR price $12.69, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/W78ZLL2yz11NpkJAz7sopy
 
 ## 1. The answer
 Vivo is Brazil's largest mobile carrier and a big fiber broadband provider, controlled by Spain's Telefonica. Revenue has grown about 8% a year in reais since 2021 and net income is steady at BRL 5-6B, with little bank debt (most of its debt is tower and site leases). It returns money through dividends, interest on capital and buybacks. On owner earnings of about $1.45B after lease payments it costs about 14.5x, and the expected return in dollars is about 4.6% a year. Buy price $6.84.
