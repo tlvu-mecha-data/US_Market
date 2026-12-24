@@ -2758,6 +2758,7 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 | DD-PKBK | ~~PKBK~~ | banks | neutral | Duet | done | Done 2026-12-24: Too hard while the 2020 anti-money-laundering orders are open (was Watch $25.90); reference price $24.19 vs $28.16. Look again when both orders end | 2026-12-24 |
 | DD-GRVY | ~~GRVY~~ | it_services | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $43.36 (was $68.99; price $73.25). Cash is ~$66 of the price but GungHo (59.3%) decides if it is paid out; one dividend ever; game profits short-lived | 2026-12-24 |
 | DD-INVA | ~~INVA~~ | pharma_biotech | headwind | Duet | done | Done 2026-12-24: Watch, wait, buy $9.76 (was $17.37; price $18.69). All operating profit is GSK royalties that end ~2031; Medicare cuts Breo to $67 a month on Jan 1, 2027; hospital drugs not covering costs; stakes counted at about half | 2026-12-24 |
+| DD-RM | RM | consumer_finance | headwind | Duet | in progress | Full 10-year deep dive for Murphy (replaces the Dec 21 look, row 79j) | 2026-12-24 |
 
 ## Claude Docs owed, tech & comm large lane (updated 2026-12-24 01:50 UTC)
 16 made on Dec 24 (G, ENPH, IT, CRDO, GIB, TLK, TTD, VIV, TRMB, EXLS, DASH, ROP, TEL, ADSK, HUBS, NTAP); the shared limit of 100 new Docs a day was reached. 94 still owed, closest to buy first; restart at BIDU after 2026-12-25 00:00 UTC:
