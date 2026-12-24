@@ -133,9 +133,9 @@
 
 ## 8. Who runs it
 
-- **CEO Philippe Wolgen**, in charge since 2005, owns 6.8%, about $13M. He built this from nothing, without debt. Three of the other six directors own no shares [Fact].
+- **CEO Philippe Wolgen**, in charge since 2005, owns 6.8%, about $13M. The company was built from nothing, without debt. Three of the other six directors own no shares [Fact].
 - **Pay:** $2.9M in FY2026, $3.4M in FY2025, about 10% of operating profit [Fact].
-- **He was to hand over by June 2026.** The contract now runs to June 2029 [Fact].
+- **A handover was due by June 2026.** The CEO's contract now runs to June 2029 [Fact].
 - **Owners keep voting no on pay:** 40% against in 2023, about 52% in 2024, 63% in 2025, **67% in November 2026**. A vote to remove the board then failed, 77% to 23% [Fact for 2025-26; 2024 Reference].
 - The finance chief left in July 2024. Staff was cut from 104 to 87 after June 2026 [Fact].
 - **Related party:** a director's clinic runs a vitiligo trial site and was paid $119,000 in FY2026. Small [Fact].
