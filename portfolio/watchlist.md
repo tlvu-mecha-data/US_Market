@@ -22,7 +22,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.76 | 2026-12-23 | $97.34 | **$60.18** | 4.3% above | 19.0% | 17.4% | 12.2% | P/B 0.92x | 2026-12-22 |
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $59.72 | 2026-12-23 | $91.34 | **$56.79** | 5.2% above | 18.7% | 17.7% | 42.8% | EV/OE 10.3x | 2026-12-18 |
-|  | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.50 | 2026-12-23 | $4.71 | **$2.37** | 5.5% above | 18.5% | 12.7% | 8.8% | P/B 0.81x | 2026-12-22 |
 |  | [GRVY](../industries/it_services/GRVY/research.md) | it_services | neutral | $72.99 | 2026-12-23 | $114.98 | **$68.99** | 5.8% above | 32.6% | — | -5.2% | EV/OE 2.4x | 2026-12-22 |
 |  | [TUYA](../industries/software/TUYA/research.md) | software | tailwind | $1.50 | 2026-12-23 | $2.34 | **$1.40** | 6.9% above | 82.2% | — | — | EV/OE 1.6x | 2026-12-22 |
 |  | [INVA](../industries/pharma_biotech/INVA/research.md) | pharma_biotech | headwind | $18.57 | 2026-12-23 | $26.72 | **$17.37** | 6.9% above | 32.7% | — | 5.2% | EV/OE 3.5x | 2026-12-22 |
@@ -433,6 +432,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LDOS](../industries/it_services/LDOS/research.md) | it_services | neutral | $139.44 | 2026-12-23 | $159.90 | **$87.62** | 59.1% above | 10.9% | 20.6% | 72.2% | EV/OE 14.8x | 2026-12-18 |
 |  | [GABC](../industries/banks/GABC/research.md) | banks | neutral | $41.33 | 2026-12-23 | $39.48 | **$25.95** | 59.3% above | 8.6% | 13.0% | 7.6% | P/B 1.35x | 2026-12-22 |
 |  | [VALU](../industries/asset_managers_brokers/VALU/research.md) | asset_managers_brokers | neutral | $39.44 | 2026-12-23 | $35.81 | **$24.75** | 59.3% above | 3.3% | 25.2% | -2.3% | EV/OE 14.9x | 2026-12-23 |
+|  | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.50 | 2026-12-23 | $2.41 | **$1.57** | 59.6% above | 9.5% | 12.7% | 17.8% | P/B 0.81x | 2026-12-24 |
 |  | [WF](../industries/banks/WF/research.md) | banks | neutral | $67.83 | 2026-12-23 | $79.02 | **$42.41** | 59.9% above | 7.8% | 10.3% | 15.8% | P/B 0.69x | 2026-12-22 |
 |  | [LMAT](../industries/medical_devices/LMAT/research.md) | medical_devices | tailwind | $75.81 | 2026-12-23 | $68.36 | **$47.39** | 60.0% above | 6.9% | 13.4% | 21.6% | EV/OE 26.4x | 2026-12-18 |
 |  | [MCY](../industries/insurance/MCY/research.md) | insurance | neutral | $72.97 | 2026-12-23 | $65.11 | **$45.58** | 60.1% above | 9.3% | 10.5% | 126.6% | P/B 1.44x | 2026-12-22 |

@@ -4386,3 +4386,13 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Not Too hard: simple product, no debt, 93% of free cash handed back in ten years.
 - Lesson: check a "dominant share" claim in the newest 10-K every time. Our ~90% was years old.
 - To learn from: 2027 sales inside $2.80-2.90B at 34.5% gross margin and a steady share would mean 2% growth was too careful.
+
+## 2026-12-24 — BBD (Bradesco) — full 10-year deep dive (Duet): Watch, buy $2.37 → $1.57, wait
+- Price $2.50 (Dec 23 close), about 60% above. Value $2.41 (bear $1.69, bull $3.93), MOS 35%, about 9.5% a year expected in dollars after payout tax.
+- Why lower: the old model let dollar book grow 6.5% a year with no currency loss and re-rated the share to 1.0x book. Dollar book per share grew 0.2% a year from 2016 to now, and a holder earned about zero in ten years with dividends. New: real loses 3.5% a year, 17.5% payout tax, exit at today's 0.8x.
+- New facts the Dec 23 look missed: bank profit tax (CSLL) 20% → 25% from April 2027; chairman Trabuco leaves to be finance minister.
+- Late loans 4.6% (small business 3.7% → 4.9%), reserves cover 143% of them against 188% at end-2024. Fails the retained earnings test (6 cents per real, 2015-25). R$10bn share sale just under book.
+- Not Too hard: the insurer (41% of profit, 22% ROE) is good and the bank is simple enough to value.
+- Lesson: for any foreign bank, put the currency loss and payout tax in the model. ITUB ($5.30) and BSBR ($2.46) were valued without them and are probably too high.
+- To learn from: late loans under 4% with ROE 15%+ through 2027 would mean 13% was too low (20% price about $1.85).
+
