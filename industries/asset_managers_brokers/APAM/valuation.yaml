@@ -1,4 +1,4 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# Input for tools/valuation.py (Duet, full deep dive 2026-12-24). History is PER SHARE:
 # net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
 ticker: APAM
 name: Artisan Partners Asset Management Inc.
@@ -8,21 +8,18 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22; owner earnings: see notes (USD millions). History rows
-  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
-notes: 'TTM EPS $4.23 (7.4x), dividend ~$3.52 (11.3%; pays out about all profit, part as a year-end special). Owner earnings ~$300m for all holders [Inference] = FY2025 operating income $400m taxed at ~24%,
-  leaving out gains on seed investments and consolidated funds. Shares 81.1m include the founders'' partnership units (minority interest not added again; its $142m figure is mostly outside investors in
-  consolidated funds). Sept 2026: debt $189m, cash $378m (about matched by accrued pay), so only cash equal to debt is counted. Price down from a 52-week high of $43.26. Filing check (Q3 2026 10-Q and earnings
-  call transcript, Dec 22): AUM fell 8% in Q3 to $169bn on $10.6bn net outflows, $7.8bn of it from two one-off events (U.S. Value team wind-down $1.9bn, Global Value client rebalancing $5.9bn); credit and
-  alternatives took in $1.1bn. Q3 revenue $312.5m, adjusted operating margin 35.5% (about 33% year to date), cash $352m, borrowings $189m. Run-rate check: ~$166bn after the year-end fund distribution at
-  ~70bp is ~$1.17bn of fees plus ~$30m performance fees, about 5% below TTM revenue of $1.26bn; at a 33% margin that is ~$395m of operating income, so owner earnings of ~$300m still hold. Growth cut from
-  3% to 2% because equity strategies keep losing money to index funds. GAAP 9-month operating income $289m vs $268m a year earlier.'
+updated: '2026-12-24'
+source: 'SEC filings: 10-K FY2016-FY2025, 10-Q Q3 2026, 2026 proxy, year-end releases (read in part, see research.md section 11); Webull close 2026-12-24 and per-share history'
+notes: 'Full 10-year deep dive 2026-12-24. Owner earnings $270m [Inference]: AUM ~$161.7bn after December fund payouts x ~70bp = ~$1,132m of fees, plus $15m of performance fees in a normal year (10-year average
+  $9m, last three $16m, 2025 $29m) = ~$1,147m; 32.5% margin = ~$373m; less $8.6m interest; 25.5% tax. Stock pay and cash awards are already costs, so dilution is not taken off again. The tax charge is the full rate, so
+  payments under the tax agreement ($265m liability) are covered by the lower cash tax and are not taken off again. Net claims $15m = debt $189m + unpaid part of the Grandview price $26m (put in short_term_debt) - spare
+  cash $130m ($352m less accrued pay, the November dividend and working cash) - seed investments $70m (carried at $91m). Office leases left out because rent is already a cost. Money set aside for staff awards counts as zero.
+  Shares 81.7m include the partnership units, so no minority interest. Growth 0%: markets about +6.5% a year, clients -5.5%, payouts -1%.'
 market:
   price: 31.74  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 81.1
+  diluted_shares_m: 81.7
 history:
 - year: 2016
   revenue: null
@@ -85,26 +82,27 @@ history:
   buybacks_net: null
   equity_end: 5.44
 balance_sheet:
-  short_term_debt: 0
+  short_term_debt: 26
   long_term_debt: 189
   lease_liabilities: 0
-  cash: 189
+  cash: 130
   short_term_investments: 0
   minority_interest: 0
+  non_operating_assets: 70
 assumptions:
-  normalized_owner_earnings: 275
+  normalized_owner_earnings: 270
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.21
-  growth_1_5: 0.02
-  growth_6_10: null
-  terminal_growth: 0.03
+  growth_1_5: 0.0
+  growth_6_10: 0.01
+  terminal_growth: 0.02
   discount_rate: 0.1
   reinvestment_roic: null
   payout_ratio: 1.0
   holding_years: 5
-  exit_ev_oe: 12
+  exit_ev_oe: 10
   target_return: 0.2
   margin_of_safety: 0.3
   buy_price_override: null

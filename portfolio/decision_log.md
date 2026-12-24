@@ -1,5 +1,18 @@
 
 
+## 2026-12-24 — APAM (Artisan Partners) — full 10-year deep dive (Duet): Watch, buy $28.74 → $22.98, wait
+
+- Price $31.74 (Dec 24 close), 38% above. Worth ~$37 at 10% a year (weak ~$24, good ~$59), MOS 30%, about 11% a year expected, nearly all dividends.
+- Why lower: the old price had growth of 2% a year and a jump from 9.5x to 12x. Now 0% for five years and 10x.
+- Main finding: client money grew $80B in ten years. Markets added $130B and clients took out $42B. Another $24B left in nine months of 2026, twice all of 2025; the U.S. Value team closed.
+- Depends on few: biggest client 12% of the money (9% in 2016), International Value 35% under David Samra.
+- Market test: in 2022 sales fell 19% and operating profit 37%. A normal fall now means about $2.10–2.20 a share.
+- Dividend: $4.03 in 2026 (12.7%), more like $3.30–3.80 at today's client money.
+- Not Too hard: simple, honest accounts, little debt, profit every year.
+- Lesson: for asset managers, split the growth of client money into markets and clients over ten years before choosing a growth rate, and don't assume a higher sale multiple while clients leave. AB and TROW used 12x too.
+- To learn from: if flows turn to zero for two or three quarters, $28–35 was fair and we were too careful.
+- Review: client money about January 11; Q4 results early February 2027.
+
 ## 2026-12-24 — JILL (J.Jill) — full deep dive since the 2017 listing (Duet): Watch → Too hard for now
 
 - Buy price $10.62 → reference **$5.70**; price $11.62. Value ~$15 (weak ~$3, good ~$31), MOS 40%, ~5% a year expected.
