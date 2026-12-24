@@ -165,7 +165,7 @@ The $165 intrinsic value uses the house 10% discount rate, which is generous for
 
 **Watch, buy price $74.35. Wait.**
 
-Look again at the **Q4 2026 results**. Raise the buy price if two or more hold:
+Look again at the **Q4 2026 results**, likely late February or early March 2027 (the last three came out Feb 26, 2024, Feb 25, 2025 and Mar 2, 2026, so the "late January" in earlier notes looks wrong). Raise the buy price if two or more hold:
 - Kazakhstan profit grows 10% or more in 2027 guidance
 - bad loans fall below 6.5% **and** reserves stop falling
 - the bank's capital ratio stays above 14.5% while the dividend is paid
