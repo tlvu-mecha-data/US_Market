@@ -1,6 +1,6 @@
 # Input for tools/valuation.py. Units: AUD millions unless noted (company reports in AUD). Price: AUD per share. Shares: millions.
 ticker: "CUVL"
-name: "Clinuvel Pharmaceuticals Ltd"
+name: "Clinuvel Pharmaceuticals Ltd (prices in Australian dollars)"
 industry: "pharma_biotech"
 type: operating
 status: watch
@@ -12,9 +12,9 @@ source: "Webull annual statements FY2021-FY2026 (years end 30 June, AUD) and FY2
 notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-0939). Australian; listed on ASX (CUV) and Nasdaq (CUVL, one share each). FY2026 revenue A$94.0M, operating income A$40.5M, net income A$33.9M; cash and term deposits A$252M, almost no debt. Dec 16 2026: Phase III vitiligo study showed no significant benefit; shares fell 33%."
 
 market:
-  price: 5.73  # USD per share
+  price: 5.80  # USD per share
   price_date: "2026-12-24"
-  price_source: "Webull close"
+  price_source: "Webull close US$3.78 / 0.652 AUDUSD (Yahoo)"
   diluted_shares_m: 50.8
 
 balance_sheet:

@@ -15,8 +15,8 @@ source: "SEC EDGAR companyfacts (10-K FY2023–FY2025, 10-Q Q3 2026 filed 2026-1
 notes: "Imported from the owner's my-agent research (data/my_agent_research_gct.md). Industry folder transportation [Guess]: the 10-K shows 95% of service revenue is logistics."
 
 market:
-  price: 66.46             # USD per share
-  price_date: "2026-12-17"
+  price: 65.32  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 35.8   # Q3 2026 diluted 35.82M; 35.62M outstanding at 31 Oct 2026
 
