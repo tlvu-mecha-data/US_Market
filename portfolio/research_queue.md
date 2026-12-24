@@ -2756,7 +2756,7 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 | DD-KSPI | ~~KSPI~~ | banks | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $74.35 (was $88.79; price $89.67). Profit flat since 2025, bank capital close to its minimum, US lawsuit still open | 2026-12-24 |
 | DD-BBD | ~~BBD~~ | banks | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $1.57 (was $2.37; price $2.50). Falling real wiped out ten years of growth, late loans rising with thinner reserves, bank tax up from April 2027 | 2026-12-24 |
 | DD-PKBK | ~~PKBK~~ | banks | neutral | Duet | done | Done 2026-12-24: Too hard while the 2020 anti-money-laundering orders are open (was Watch $25.90); reference price $24.19 vs $28.16. Look again when both orders end | 2026-12-24 |
-| DD-GRVY | GRVY | it_services | neutral | Duet | in progress | Full 10-year deep dive for Murphy (closest to its buy price: $73.25 vs $68.99) | 2026-12-24 |
+| DD-GRVY | ~~GRVY~~ | it_services | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $43.36 (was $68.99; price $73.25). Cash is ~$66 of the price but GungHo (59.3%) decides if it is paid out; one dividend ever; game profits short-lived | 2026-12-24 |
 
 ## Claude Docs owed, tech & comm large lane (updated 2026-12-24 01:50 UTC)
 16 made on Dec 24 (G, ENPH, IT, CRDO, GIB, TLK, TTD, VIV, TRMB, EXLS, DASH, ROP, TEL, ADSK, HUBS, NTAP); the shared limit of 100 new Docs a day was reached. 94 still owed, closest to buy first; restart at BIDU after 2026-12-25 00:00 UTC:

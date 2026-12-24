@@ -1,6 +1,7 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted (KRW converted at 1,430 per USD, the rate implied by Webull's USD book value per share).
-# Price: USD per ADS (1 ADS = 1 common share). Shares: millions.
+# Units: USD millions unless noted. Price: USD per ADS (1 ADS = 1 common share). Shares: millions.
+# Every won figure, all years, is converted at one rate, KRW 1,420 per USD (average of the last two year-end rates in the 20-Fs,
+# 1,477.86 and 1,444.55, and the Dec 23, 2026 close of 1,338.9), so growth is not distorted by currency.
 
 ticker: "GRVY"
 name: "Gravity Co., Ltd."
@@ -8,12 +9,11 @@ industry: "it_services"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # Korean game publisher living off one franchise (Ragnarok Online) in PC and mobile versions;
-                           # hit-driven; ~59% owned by Japan's GungHo Online [Reference]; thinly traded
+risk: high                 # one franchise, most games built by outsiders and short-lived; 59.3% owned by GungHo; PFIC for US holders
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2022-FY2025 (KRW), quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
-notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue KRW464B (2022), 726B (2023 peak), 501B (2024), 561B (2025), ~634B TTM; operating profit KRW105B, 160B, 85B, 77B, ~99B TTM. Cash and short-term investments KRW623B (~$435M), no debt. Paid a ~KRW4,958 (~$3.47) dividend in Q2 2026."
+updated: "2026-12-24"
+source: "Gravity 20-Fs FY2015 to FY2025 (key parts), 6-K results Q1 to Q3 2026, 6-Ks of Aug 7 and Dec 16, 2026; Webull annual statements (KRW); won rate Seoul close Dec 23, 2026"
+notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $68.99 to $43.36: the old one counted all the cash as received on day one. Cash is about $66 of the $73 price at today's won rate, but GungHo decides if it is paid out. First dividend ever paid Sep 2026 (KRW 4,400, about $3.20). Expected return about 7% a year before US tax. Close to Too hard."
 
 market:
   price: 72.99  # USD per share
@@ -25,34 +25,40 @@ balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 435.5              # KRW622.7B / 1,430
+  lease_liabilities: 0          # already taken off the cash below
+  cash: 404.9                   # KRW 575bn: 616.5bn cash and deposits, less liabilities not covered by other current assets (26bn) and 2% of sales to run the business (~13bn), rounded
   short_term_investments: 0
-  operating_cash_needed: 35
+  operating_cash_needed: 0      # already taken off
   minority_interest: 0.3
-  non_operating_assets: 0
+  non_operating_assets: 0       # KRW 52.7bn of prepaid game rights counted at zero
 
-history:
-  - {year: 2022, revenue: 324.2, net_income: 58.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 507.4, net_income: 92.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 350.2, net_income: 59.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 392.0, net_income: 47.2, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+history:   # d_and_a and capex blank where the statement we opened did not show them; interest income (after 25% tax) taken out of 2023-2025 only
+  - {year: 2016, revenue: 36.2, net_income: 0.5, equity_end: 22.0, dividends: 0, buybacks_net: 0, d_and_a: 0.4, capex: 0.1, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 99.7, net_income: 9.4, equity_end: 31.4, dividends: 0, buybacks_net: 0, d_and_a: 0.4, capex: 1.5, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 202.0, net_income: 22.1, equity_end: 53.6, dividends: 0, buybacks_net: 0, d_and_a: 1.0, capex: 1.6, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 254.2, net_income: 28.1, equity_end: 81.4, dividends: 0, buybacks_net: 0, d_and_a: , capex: 1.7, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 285.9, net_income: 44.2, equity_end: 124.6, dividends: 0, buybacks_net: 0, d_and_a: , capex: 2.6, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 291.5, net_income: 46.4, equity_end: 173.3, dividends: 0, buybacks_net: 0, d_and_a: 4.4, capex: 3.0, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 326.5, net_income: 58.6, equity_end: 232.1, dividends: 0, buybacks_net: 0, d_and_a: 5.0, capex: 2.0, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 510.9, net_income: 93.0, equity_end: 326.1, dividends: 0, buybacks_net: 0, d_and_a: 5.4, capex: 4.1, sbc: 0, interest_expense: 0, other_adjustments: -6.1}
+  - {year: 2024, revenue: 352.7, net_income: 59.8, equity_end: 399.8, dividends: 0, buybacks_net: 0, d_and_a: 6.5, capex: 3.4, sbc: 0, interest_expense: 0, other_adjustments: -9.0}
+  - {year: 2025, revenue: 394.8, net_income: 47.5, equity_end: 448.5, dividends: 0, buybacks_net: 0, d_and_a: 7.6, capex: 4.5, sbc: 0, interest_expense: 0, other_adjustments: -8.4}
 
 assumptions:
-  normalized_owner_earnings: 45  # UNLEVERED. Average operating profit 2022-TTM ~KRW105B; use KRW85B (below average,
-                                 # because results swing with game launches) ≈ $59M × (1 − 24% tax) ≈ $45M [Inference]
+  normalized_owner_earnings: 38.7  # KRW 55bn, no interest income in it: normal operating profit 80bn (2025: 77bn, last 12 months: 99bn) x 75% after tax, less ~5bn a year of game rights paid ahead of expense [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.24
-  growth_1_5: 0.0                # [Inference] one ageing franchise
-  growth_6_10: -0.02
-  terminal_growth: -0.02
+  tax_rate: 0.25
+  growth_1_5: 0.0                  # [Guess]
+  growth_6_10: -0.03               # [Guess]
+  terminal_growth: -0.03           # [Guess]
   discount_rate: 0.10
   reinvestment_roic:
   payout_ratio: 0.5
   holding_years: 5
-  exit_ev_oe: 5                  # [Guess] hit-driven, controlled
+  exit_ev_oe: 2                    # = 1.45x operating profit on top of the cash. Year-ends 2016-2025: median 2.3x operating profit, last four years 0.1x, 1.0x, 1.0x, -0.5x
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 43.36        # the tool treats the cash as received on day one. Here it stays inside for five years earning 2% after tax, half of profit is paid out, 16.5% Korean tax is withheld. See research.md section 7
+  expected_return_override: 0.071  # same model, at $73.25, before US tax

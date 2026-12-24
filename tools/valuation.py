@@ -278,6 +278,10 @@ def value_operating(data: dict) -> tuple[dict, str]:
             warnings.append(f"Manual buy price {usd(fixed)} is above the rule-based price {usd(buy_rule)}.")
         buy = fixed
     irr = solve_decreasing(lambda x: ev_for_return(oe0, g1, payout, n, exit_mult, x), ev["ev"])
+    irr_fixed = g(a, "expected_return_override")  # e.g. cash-rich companies: the tool counts excess cash as received on day one
+    if irr_fixed is not None:
+        warnings.append(f"Expected return set by hand to {pct(float(irr_fixed))} (the tool's own figure would be {pct(irr)}).")
+        irr = float(irr_fixed)
 
     res = {
         "ticker": data.get("ticker"), "type": "operating", "price": ev["price"], "intrinsic_value": iv,

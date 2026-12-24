@@ -1,5 +1,14 @@
 
 
+## 2026-12-24 — GRVY (Gravity) — full 10-year deep dive (Duet)
+
+- **Watch, wait**, buy price $68.99 → **$43.36** (price $73.25, 69% above). Value ~$105 if owners could use all the cash, ~$76 if it is worth half to them. MOS 40%, ~7% a year expected at today's price. Close to Too hard.
+- Why lower: the old price treated all the cash (~$66 a share) as received on day one and sold the games at 5x earnings. GungHo owns 59.3% and decides; outside owners got their first dividend ever in September 2026 (~$3.20). The market has paid ~1x operating profit or less for the games at the last four year-ends.
+- Main findings: phone games are 81% of sales and live 6 to 24 months; the 2023 hit lost 86% of its sales in two years; outside studios built the games behind 81% of sales. Kept money earned ~1 cent per dollar in 2020-2025.
+- US holders: the company believes it was a passive foreign investment company in 2022-2025, so US tax is heavier than usual. Not priced in.
+- To learn from: if the March 2027 dividend is large or a yearly payout policy appears, the 20%-a-year price is ~$67 with KRW 400B paid out, and we were too cautious.
+- Same lesson as MOMO: other cash-rich names valued with the tool's day-one cash may have buy prices that are too high. Not checked.
+
 ## 2026-12-24 — WAL (Western Alliance) — full 10-year deep dive (Duet)
 
 - **Watch**, buy price $60.18 → **$52.36** (price $62.76, 20% above). Value $88.81 (bear $56, bull $112), MOS 35% → 40%, ~15.5% a year expected at today's price.

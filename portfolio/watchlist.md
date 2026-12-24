@@ -21,7 +21,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $59.72 | 2026-12-23 | $91.34 | **$56.79** | 5.2% above | 18.7% | 17.7% | 42.8% | EV/OE 10.3x | 2026-12-18 |
-|  | [GRVY](../industries/it_services/GRVY/research.md) | it_services | neutral | $72.99 | 2026-12-23 | $114.98 | **$68.99** | 5.8% above | 32.6% | — | -5.2% | EV/OE 2.4x | 2026-12-22 |
 |  | [TUYA](../industries/software/TUYA/research.md) | software | tailwind | $1.50 | 2026-12-23 | $2.34 | **$1.40** | 6.9% above | 82.2% | — | — | EV/OE 1.6x | 2026-12-22 |
 |  | [INVA](../industries/pharma_biotech/INVA/research.md) | pharma_biotech | headwind | $18.57 | 2026-12-23 | $26.72 | **$17.37** | 6.9% above | 32.7% | — | 5.2% | EV/OE 3.5x | 2026-12-22 |
 |  | [NATR](../industries/food_household/NATR/research.md) | food_household | neutral | $10.26 | 2026-12-23 | $16.09 | **$9.50** | 8.0% above | 16.6% | 9.3% | -12.3% | EV/OE 7.0x | 2026-12-22 |
@@ -519,6 +518,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SAN](../industries/banks/SAN/research.md) | banks | neutral | $11.34 | 2026-12-23 | $10.60 | **$6.75** | 67.9% above | 7.0% | 12.3% | — | P/B 1.27x | 2026-12-22 |
 |  | [DINO](../industries/energy/DINO/research.md) | energy | headwind | $88.17 | 2026-12-23 | $87.48 | **$52.49** | 68.0% above | 6.8% | 15.9% | — | EV/OE 10.6x | 2026-12-22 |
 |  | [HAYW](../industries/industrial_machinery/HAYW/research.md) | industrial_machinery | tailwind | $14.95 | 2026-12-23 | $14.95 | **$8.88** | 68.3% above | 8.9% | 9.7% | -8.9% | EV/OE 16.5x | 2026-12-22 |
+|  | [GRVY](../industries/it_services/GRVY/research.md) | it_services | neutral | $72.99 | 2026-12-23 | $105.14 | **$43.36** | 68.3% above | 7.1% | 28.3% | 1.1% | EV/OE 2.7x | 2026-12-24 |
 |  | [UNH](../industries/healthcare_services/UNH/research.md) | healthcare_services | neutral | $346.31 | 2026-12-23 | $418.70 | **$205.67** | 68.4% above | 10.1% | 22.5% | -10.0% | EV/OE 17.1x | 2026-12-19 |
 |  | [BHB](../industries/banks/BHB/research.md) | banks | neutral | $34.60 | 2026-12-23 | $31.95 | **$20.54** | 68.4% above | 7.1% | 9.8% | 1.6% | P/B 1.08x | 2026-12-23 |
 |  | [BRC](../industries/industrial_machinery/BRC/research.md) | industrial_machinery | neutral | $77.67 | 2026-12-23 | $77.72 | **$46.08** | 68.5% above | 10.5% | 16.6% | 22.8% | EV/OE 13.5x | 2026-12-22 |

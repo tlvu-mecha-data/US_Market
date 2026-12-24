@@ -1,3 +1,8 @@
 # GRVY reading log
 - 2026-12-22: Webull annual statements FY2022-2025 (KRW), quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; Gravity Q3 2026 earnings release (Nov 13 2026, via finviz news); snapshot $72.98. Buy $68.99, ~33%/yr.
 - 2026-12-22 annual-report check: Checked against the FY2025 annual results (Feb 13, 2026; 20-F filed later): revenue KRW560B, operating profit KRW77B (FY2024 KRW85B), cash and short-term financial instruments KRW618.6B at year end (KRW622.7B at Q3 2026), no borrowings, about 6.95M ADS and no buybacks. Owner earnings base of KRW85B sits between FY2025 and the ~KRW99B TTM. Buy price $68.99 held.
+- 2026-12-24 full 10-year deep dive (Duet): 20-Fs FY2015-FY2025 (FY2025 main sections and notes 10, 12, 25; older ones first ~100k characters only), 6-Ks of May 8, Aug 7, Nov 13 and Dec 16 2026, GungHo results and board opinion, Ramius/Moon Capital 2006 filing. Buy $68.99 -> $43.36 (price $73.25), ~7%/yr expected.
+  - The valuation tool counts excess cash as received on day one. Here GungHo (59.3%) decides, so the buy price and expected return are set by hand from a five-year cash path (cash stays inside at 2% after tax, half of profit paid out less 16.5% tax, exit = cash + 2x owner earnings, won at 1,420). `expected_return_override` was added to tools/valuation.py for this.
+  - First dividend ever: KRW 4,400 (Sep 2026, ~$3.20 before tax). Webull's yield is this one payment. The $3.47 of Dec 22 was wrong.
+  - Likely PFIC for US holders (company's own statement, 2022-2025).
+  - Next: Q4 results mid-Feb 2027; year-end dividend at the March 2027 board; Ragnarok Online 3 in H1 2027.
