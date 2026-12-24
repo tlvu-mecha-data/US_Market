@@ -75,7 +75,7 @@ not exact. TODO: deep dives check book value, EPS and dividends in the 10-Ks.
 
 ## 4. Verdict
 
-Best business: **Berkshire Hathaway**. Closest to a buy price after the deep dives: **Graham Holdings** (buy $985 vs $1,121.24); the study's first pass had Seaboard. Small ones (SXI, GFF, DJCO) look expensive on
+Best business: **Berkshire Hathaway**. Graham Holdings looked closest to a buy price after the first deep dives, but the full 10-year study of 2026-12-24 cut its buy price from $985 to **$636.45** (price $1,124.21); the study's first pass had Seaboard. Small ones (SXI, GFF, DJCO) look expensive on
 normal earnings.
 
 Rough 20%-a-year prices (10 years, growth and exit multiple as shown; deep dives refine):
@@ -100,7 +100,7 @@ Rough 20%-a-year prices (10 years, growth and exit multiple as shown; deep dives
 | BRK-B | Watch (US_Market) | $275 | `BRK-B/research.md` |
 | L | Watch (US_Market) | $54 | `L/research.md` |
 | SEB | Watch (Duet) | $2,180 | `SEB/research.md` |
-| GHC | Watch (Duet), closest (~14% above, ~14.7%/yr) | $985 | `GHC/research.md` |
+| GHC | Watch (Duet; full 10-year study 2026-12-24, was $985): wait, 77% above, ~5%/yr | $636.45 | `GHC/research.md` |
 | SXI | Watch (Duet) | $71 | `SXI/research.md` |
 | GFF | Watch (Duet) | $52 | `GFF/research.md` |
 | DJCO | Watch (Duet) | $254 | `DJCO/research.md` |

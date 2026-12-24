@@ -21,7 +21,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [MNSO](../industries/retail/MNSO/research.md) | retail | neutral | $9.62 | 2026-12-24 | $22.38 | **$8.46** | 13.7% above | 17.5% | — | — | EV/OE 10.7x | 2026-12-22 |
-|  | [GHC](../industries/conglomerates/GHC/research.md) | conglomerates | neutral | $1,124.21 | 2026-12-24 | $1,444.67 | **$985.07** | 14.1% above | 14.6% | 8.4% | -0.7% | EV/OE 10.0x | 2026-12-21 |
 |  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.40 | 2026-12-24 | $68.89 | **$46.77** | 14.2% above | 16.8% | 18.1% | 23.2% | P/B 1.38x | 2026-12-23 |
 |  | [BBW](../industries/retail/BBW/research.md) | retail | neutral | $19.63 | 2026-12-24 | $31.92 | **$17.15** | 14.5% above | 16.1% | 48.6% | — | EV/OE 7.5x | 2026-12-22 |
 |  | [NICE](../industries/software/NICE/research.md) | software | neutral | $89.83 | 2026-12-24 | $126.83 | **$78.20** | 14.9% above | 16.1% | — | 109.6% | EV/OE 10.8x | 2026-12-22 |
@@ -580,6 +579,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GIB](../industries/it_services/GIB/research.md) | it_services | neutral | $85.78 | 2026-12-24 | $94.02 | **$48.63** | 76.4% above | 7.6% | 19.8% | — | EV/OE 14.2x | 2026-12-22 |
 |  | [VLY](../industries/banks/VLY/research.md) | banks | neutral | $12.35 | 2026-12-24 | $10.76 | **$7.00** | 76.5% above | 8.8% | 7.9% | 3.0% | P/B 0.90x | 2026-12-22 |
 |  | [EXE](../industries/energy/EXE/research.md) | energy | neutral | $86.14 | 2026-12-24 | $100.86 | **$48.78** | 76.6% above | 8.3% | 29.0% | -45.6% | EV/OE 11.7x | 2026-12-23 |
+|  | [GHC](../industries/conglomerates/GHC/research.md) | conglomerates | neutral | $1,124.21 | 2026-12-24 | $909.22 | **$636.45** | 76.6% above | 4.9% | 8.3% | -0.9% | EV/OE 19.1x | 2026-12-24 |
 |  | [CVSA](../industries/business_services/CVSA/research.md) | business_services | neutral | $115.21 | 2026-12-24 | $129.79 | **$65.20** | 76.7% above | 6.8% | — | — | EV/OE 15.4x | 2026-12-23 |
 |  | [DORM](../industries/autos/DORM/research.md) | autos | headwind | $131.31 | 2026-12-24 | $148.59 | **$74.22** | 76.9% above | 7.2% | 14.5% | 20.5% | EV/OE 16.5x | 2026-12-21 |
 |  | [HMN](../industries/insurance/HMN/research.md) | insurance | neutral | $46.62 | 2026-12-24 | $35.11 | **$26.33** | 77.0% above | 7.0% | 7.1% | 15.1% | P/B 1.33x | 2026-12-22 |

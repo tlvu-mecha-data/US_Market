@@ -1,5 +1,16 @@
 
 
+## 2026-12-24 — GHC (Graham Holdings) — full 10-year deep dive (Duet): Watch, buy $985.07 → $636.45, wait
+
+- Price $1,124.21 (Dec 24 close), 77% above. Value ~$909 (weak ~$620, good ~$1,325), MOS 30%, about 5% a year expected.
+- Why lower: half of the pension surplus ($1,095M) had been added on top of cash flow that already leaves out what the pension pays for. Tax on ~$815M of stock gains was missing. Start-up losses (~$75M) and head office (~$74M) are now charged in full, and TV uses a falling two-year average.
+- New fact: on Dec 11, 2026 Purdue Global gave notice to end the Kaplan contract on Dec 31, 2029. Kaplan gets ~$680M as a ten-year note, half guaranteed by Purdue University. Fair in value, but ~$65M a year of profit ends. A new agreement must be signed by March 10, 2027.
+- Ten years: ~$1.76B of deals, ~$400M of write-offs, operating profit before write-offs $261M (2016-17) to $256M (2024-25). Buybacks at ~$542 (2020-24) made the money.
+- For it: little debt after stocks, modest pay, plain letters, healthcare from nothing to $96M. A full break-up with the pension emptied might bring ~$1,170 a share after tax, but the family has the votes and plans none.
+- Lesson: when a company's own cash measure is "before pension service cost", an overfunded pension is already in it. And check the 8-Ks of the last month: the biggest news was ten days old and in no annual report.
+- To learn from: if healthcare grows 8% and the start-up losses end within four years, the good case was right and we were too careful.
+- Review: late February 2027 (Q4 2026), then March 10, 2027 (Purdue).
+
 ## 2026-12-24 — BKE (The Buckle) — full 10-year deep dive (Duet): Watch, buy $34.88 → $25.89, wait
 
 - Price $39.66 (Dec 24 close), 53% above. Value ~$42.95 (weak $25, good $56), MOS 35%, about 7% a year expected.

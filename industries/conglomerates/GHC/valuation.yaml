@@ -1,15 +1,16 @@
 # Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full 10-year deep dive 2026-12-24. Pieces are built in data/cases_2026-12-24.py.
 ticker: "GHC"
 name: "Graham Holdings Company"
 industry: "conglomerates"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # many small businesses; Kaplan (education rules, international students) and TV (ad cycle) swing; MOS 30%
+risk: medium               # eight kinds of business, little net debt; TV shrinking, Medicare pays >90% of home health, foreign-student visas; family control. MOS 30%
 tailwind: neutral
-updated: "2026-12-21"
-source: "Webull annual statements FY2016-FY2025 and Q3 2026; FY2025 results release (Business Wire, 24 Feb 2026) for segments, pension surplus and investments; Webull close 2026-12-21"
-notes: "Q3 2026 (30 Sep): debt 856 (148 current + 705 long-term + 3), cash 154, short-term investments (mostly marketable equities) 1,074, long-term investments 202, noncontrolling interest 61; 4.1688m shares outstanding. FY2025 release: prepaid pension cost (surplus) 2,772.4; cash + marketable equities + investments 1,400.4; total borrowings 880.8."
+updated: "2026-12-24"
+source: "10-Q Q3 2026, 10-K FY2025 (parts), results releases FY2015-FY2025, 8-K 11 Dec 2026, Investor Day 16 Dec 2026, 2026 proxy, letters 2018-2025; SEC company data; Webull price. See research.md section 12."
+notes: "Full deep dive 2026-12-24 (Duet): buy price cut from $985.07. Old study counted half the pension surplus as cash on top of cash flow that already gets the benefit, ignored tax on stock gains, and missed that Purdue Global ends the Kaplan contract on 31 Dec 2029 for a ~$680M ten-year note."
 
 market:
   price: 1124.21  # USD per share
@@ -18,46 +19,45 @@ market:
   diluted_shares_m: 4.243   # Q3 2026 diluted average
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 151
-  long_term_debt: 705
-  lease_liabilities: 0      # TODO: operating leases from 10-K (Kaplan, healthcare, dealerships)
-  cash: 154
-  short_term_investments: 1074
+  period: "Q3 2026 (30 Sep 2026), plus the Dublin Business School sale (27 Oct 2026)"
+  short_term_debt: 148
+  long_term_debt: 705       # borrowings 853.4 in all. Vehicle floor plan loans 123.8 are NOT here: their interest is charged to the dealers instead
+  lease_liabilities: 0      # operating leases 425: rent is already a cost in operating income
+  cash: 180                 # cash 154.3 + Dublin sale ~127.5 before tax, less Skin Clique 18.4 and our guess for the Audi dealership and tax
+  short_term_investments: 858   # stocks 1,069.7 less 26% tax on ~815 of gains
   operating_cash_needed: 50
-  minority_interest: 61
-  non_operating_assets: 1297   # long-term investments 202 + pension surplus 2,772 after 21% tax (2,190) valued at 50% (1,095) [Inference: surplus can't be drawn as cash; it covers future pension costs]
+  minority_interest: 90     # book 66.9, marked up [Inference]
+  non_operating_assets: 565 # Purdue contract to 2029 + note 432, affiliates and small stakes 251 at 80% = 200, less extra pension plan owed after tax 67. Pension surplus 2,789 is NOT here.
 
-# history: Webull. equity_end approximated as book value per share x shares (TODO: exact from 10-K); 2016-18 left blank.
-history:
-  - {year: 2016, revenue: 2482, net_income: 167, dividends: 27, buybacks_net: , equity_end: , d_and_a: 91, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2017, revenue: 2592, net_income: 299, dividends: 28, buybacks_net: , equity_end: , d_and_a: 104, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2018, revenue: 2696, net_income: 270, dividends: 29, buybacks_net: , equity_end: , d_and_a: 104, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2019, revenue: 2932, net_income: 326, dividends: 30, buybacks_net: , equity_end: 3311, d_and_a: 112, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2020, revenue: 2889, net_income: 299, dividends: 30, buybacks_net: , equity_end: 3539, d_and_a: 131, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2021, revenue: 3186, net_income: 350, dividends: 30, buybacks_net: , equity_end: 4394, d_and_a: 129, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2022, revenue: 3924, net_income: 67, dividends: 31, buybacks_net: , equity_end: 3703, d_and_a: 132, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 4415, net_income: 204, dividends: 31, buybacks_net: 193, equity_end: 3950, d_and_a: 136, capex: 93, sbc: , interest_expense: 51, other_adjustments: 0}
-  - {year: 2024, revenue: 4791, net_income: 720, dividends: 30, buybacks_net: 114, equity_end: 4303, d_and_a: 174, capex: 83, sbc: , interest_expense: 69, other_adjustments: 0}
-  - {year: 2025, revenue: 4912, net_income: 291, dividends: 31, buybacks_net: 3, equity_end: 4794, d_and_a: 125, capex: 72, sbc: , interest_expense: 63, other_adjustments: 0}
+history:   # SEC company data, results releases. capex = cash paid
+  - {year: 2015, revenue: 2586, net_income: -101, dividends: , buybacks_net: 23, equity_end: 2490.7, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2016, revenue: 2482, net_income: 169, dividends: 27, buybacks_net: 108.9, equity_end: , d_and_a: 91, capex: 67, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 2592, net_income: 302, dividends: 28, buybacks_net: 50.8, equity_end: , d_and_a: 104, capex: 60, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 2696, net_income: 271, dividends: 29, buybacks_net: 118.0, equity_end: 2916.8, d_and_a: 104, capex: 98, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 2932, net_income: 328, dividends: 30, buybacks_net: 2.1, equity_end: 3319.2, d_and_a: 112, capex: 94, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 2889, net_income: 300, dividends: 30, buybacks_net: 161.8, equity_end: 3759.3, d_and_a: 131, capex: 70, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 3186, net_income: 352, dividends: 30, buybacks_net: 55.7, equity_end: 4399.6, d_and_a: 129, capex: 163, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 3924, net_income: 67, dividends: 31, buybacks_net: 71.4, equity_end: 3731.4, d_and_a: 132, capex: 83, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 4415, net_income: 205, dividends: 31, buybacks_net: 193.2, equity_end: 3975.7, d_and_a: 136, capex: 93, sbc: 6.7, interest_expense: 51, other_adjustments: 0}
+  - {year: 2024, revenue: 4791, net_income: 725, dividends: 30, buybacks_net: 114.1, equity_end: 4256.7, d_and_a: 174, capex: 83, sbc: 6.3, interest_expense: 69, other_adjustments: 0}
+  - {year: 2025, revenue: 4912, net_income: 292, dividends: 31, buybacks_net: 3.5, equity_end: 4794.0, d_and_a: 125, capex: 72, sbc: 5.7, interest_expense: 63, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 320   # UNLEVERED. Operating cash flow less capex: 2023 166, 2024 324, 2025 275 (Webull), plus after-tax
-                                   # interest (~$50M) → ~$215-375M; 2024 had a political-ad year for TV. Non-cash pension credit
-                                   # (2025 $127.5M) and stock gains ($200M) are excluded. SBC small (TODO: 10-K amount).
+  normalized_owner_earnings: 218   # UNLEVERED, after tax, WITHOUT the Purdue contract (it ends; valued above). Before tax: TV 152 (2025-26 average) + Kaplan 100 + healthcare 88
+                                   # + manufacturing 42 + dealers 29 (after floor plan interest) - other businesses 75 - head office 74 + costs the pension pays 60 = 322; x 74% = 238; less 20 capex above depreciation.
+                                   # Check: cash flow after capex, last 12 months ~$217M incl. ~$48M Purdue profit after tax and after ~$37M interest after tax.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.04                 # [Inference] healthcare growing fast (op income 51 → 96), Kaplan recovering (101 → 160), TV flat
-                                   # over the 2-year cycle, buybacks ~1-2%/yr
+  tax_rate: 0.26
+  growth_1_5: 0.05                 # [Inference] mostly start-up losses fading over 7 years and healthcare +5%; TV -3%, Kaplan +2%. Matches the piece-by-piece sum.
   growth_6_10: 0.03
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.7
+  payout_ratio: 1.0                # growth above needs no bought companies; any deals would come out of this
   holding_years: 5
-  exit_ev_oe: 12                   # [Guess] conglomerate discount; ~10x today on our numbers
+  exit_ev_oe: 14                   # [Inference] about what our own piece-by-piece value works out to; ~19x at today's price
   target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:
