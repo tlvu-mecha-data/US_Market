@@ -1,5 +1,16 @@
 
 
+## 2026-12-24 — HVT (Haverty Furniture) — full 10-year deep dive (Duet): Watch, buy $19.49 → $11.37, wait
+
+- Price $21.68, 91% above. Value ~$17.49 (weak ~$11, good ~$31), MOS 35%, about 1% a year expected.
+- Why lower: normal operating profit $31M, not $40M (average of the seven years outside 2020-23); store spending $28M a year, not $22M; $46M of the cash is customers' deposits and $10M is owed for computers.
+- $4.7M of nine-month 2026 profit is one-time tariff refunds. Without them Q3 EPS fell from $0.28 to $0.25.
+- Sales are lower than in 2007 and 2016. The average ticket is up 65% since 2019 but the store writes about 38% fewer tickets.
+- For it: no bank debt, 111% of ten years' profit paid out ($17.02 a share of dividends), owned stores, strong lift if housing recovers (42 cents of each extra sales dollar).
+- Lesson: for a retailer, divide sales by the average ticket before trusting same-store growth, and take customers' deposits off the cash.
+- To learn from: if 2027 same-store sales grow faster than the ticket and profit passes $45M, the good case ($31) was closer and this was too careful.
+- Review: late February 2027 (Q4 2026 results and the 2027 guide).
+
 ## 2026-12-24 — APAM (Artisan Partners) — full 10-year deep dive (Duet): Watch, buy $28.74 → $22.98, wait
 
 - Price $31.74 (Dec 24 close), 38% above. Worth ~$37 at 10% a year (weak ~$24, good ~$59), MOS 30%, about 11% a year expected, nearly all dividends.

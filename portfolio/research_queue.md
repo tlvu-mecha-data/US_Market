@@ -2277,7 +2277,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-88 | ~~LOCO~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $8.05 | 2026-12-22 |
 | CDS-89 | ~~MBUU~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $10.80 | 2026-12-22 |
 | CDS-90 | ~~OXM~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch at $10.29 | 2026-12-22 |
-| CDS-91 | ~~HVT~~ | retail | neutral | Duet | done | done 2026-12-22, Watch at $18.26 | 2026-12-22 |
+| CDS-91 | ~~HVT~~ | retail | neutral | Duet | done | (replaced Dec 24 by DD-HVT: Watch, buy $11.37) done 2026-12-22, Watch at $18.26 | 2026-12-22 |
 | CDS-92 | ~~RCKY~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch at $15.47 | 2026-12-22 |
 | CDS-93 | ~~CTRN~~ | retail | neutral | Duet | done | done 2026-12-22, Watch at $20.40 | 2026-12-22 |
 | CDS-94 | ~~GCO~~ | retail | neutral | Duet | done | done 2026-12-22, Watch at $13.26 | 2026-12-22 |
@@ -2781,3 +2781,4 @@ BIDU, WDAY, STM, Q, TSEM, PTC, SKM, SNPS, SPOT, GFS, ON, NOK, TYL, SNDK, CDNS, H
 | DD-APAM | ~~APAM~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $22.98 (was $28.74; price $31.74). Clients took out $42B in ten years and $24B more in nine months of 2026, all growth came from markets; U.S. Value team closed; biggest client 12%, one team 35%; $4.03 dividend likely falls to ~$3.30–3.80 | 2026-12-24 |
 | DD-TME | TME | media_entertainment | neutral | Duet | in progress | Full deep dive since the 2018 listing, started 2026-12-24 | 2026-12-24 |
 | DD-SFBS | SFBS | banks | neutral | Duet | in progress | Full 10-year deep dive for Murphy, started 2026-12-24 | 2026-12-24 |
+| DD-HVT | ~~HVT~~ | retail | headwind | Duet | done | Done 2026-12-24: Watch, wait, buy $11.37 (was $19.49; price $21.68). $4.7M of 2026 profit is tariff refunds; normal profit $31M not $40M; $46M of the $120M cash is customers' deposits; ~38% fewer sales tickets than 2019; family elects 8 of 11 directors. Review late February 2027 (Q4 results) | 2026-12-24 |
