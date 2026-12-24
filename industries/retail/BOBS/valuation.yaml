@@ -1,0 +1,46 @@
+# Input for tools/valuation.py. USD millions; price USD per share.
+ticker: BOBS
+name: Bob's Discount Furniture, Inc.
+industry: retail
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+type: operating
+source: 'SEC EDGAR: latest annual report, latest quarterly report or results release, XBRL data'
+notes: 'Owner earnings: Nine-month operating income 154.8 includes 42.8 of one-time tariff refunds; without them ~112, ~160 a year, taxed at 25%.
+  New-store spending above depreciation counted as growth.'
+market:
+  price: 19.05
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 133.3
+balance_sheet:
+  period: Q3 2026
+  short_term_debt: 0
+  long_term_debt: 69
+  lease_liabilities: 0
+  cash: 110
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 120
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.08
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

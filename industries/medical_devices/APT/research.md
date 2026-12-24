@@ -41,3 +41,6 @@ Main risk: housing slowdown (building supply) and tariffs on imported products; 
 
 ## 8. What would change my mind
 A price near $5.50, or building-supply growth that lifts operating income above $6M.
+
+## SEC filing check (2026-12-23, US_Market)
+Auditor changed Sept 14, 2026 with no disagreement; controls effective; one customer was 24% of 2025 revenue [Fact, filings]. No change.

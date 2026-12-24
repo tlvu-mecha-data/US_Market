@@ -88,7 +88,7 @@ history:
   equity_end: 65.31
 financial:
   bvps: 10.31
-  sustainable_roe: 0.06
+  sustainable_roe: 0.05
   retention: 0.7
   terminal_growth: 0.03
   discount_rate: 0.1

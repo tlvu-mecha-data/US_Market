@@ -3,8 +3,8 @@ ticker: "LFS"
 name: "LEIFRAS Co., Ltd. (ADS)"
 industry: "business_services"
 type: operating
-status: watch
-too_hard_reason: ""
+status: too_hard
+too_hard_reason: "Over-claimed government daycare fees by overstating qualified staff (FY2023-24, repaid); control weaknesses (20-F FY2025)"
 risk: high
 tailwind: neutral
 updated: "2026-12-23"

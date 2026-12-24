@@ -1,0 +1,77 @@
+# Input for tools/valuation.py. History is per share; USD.
+ticker: FBK
+name: FB Financial Corporation
+industry: banks
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+type: financial
+source: 'SEC EDGAR: 10-K FY2025, 10-Q Q3 2026, XBRL data'
+notes: 'History is PER SHARE (diluted EPS, dividends, book value). Nonperforming loans rose $35.3M in nine months to $155.8M: the main warning.
+  Core capital ratio 11.0%, down from 11.7%.'
+market:
+  price: 44.47
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 49.44
+history:
+- year: 2018
+  revenue: null
+  net_income: 2.55
+  dividends: 0.2
+  buybacks_net: null
+  equity_end: 21.87
+- year: 2019
+  revenue: null
+  net_income: 2.65
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 24.57
+- year: 2020
+  revenue: null
+  net_income: 1.67
+  dividends: 0.36
+  buybacks_net: null
+  equity_end: 27.35
+- year: 2021
+  revenue: null
+  net_income: 3.97
+  dividends: 0.44
+  buybacks_net: null
+  equity_end: 30.13
+- year: 2022
+  revenue: null
+  net_income: 2.64
+  dividends: 0.52
+  buybacks_net: null
+  equity_end: 28.36
+- year: 2023
+  revenue: null
+  net_income: 2.57
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 31.05
+- year: 2024
+  revenue: null
+  net_income: 2.48
+  dividends: 0.68
+  buybacks_net: null
+  equity_end: 33.59
+- year: 2025
+  revenue: null
+  net_income: 2.45
+  dividends: 0.76
+  buybacks_net: null
+  equity_end: 37.65
+financial:
+  bvps: 39.11
+  sustainable_roe: 0.105
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.15
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

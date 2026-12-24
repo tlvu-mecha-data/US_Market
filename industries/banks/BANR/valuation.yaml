@@ -1,0 +1,70 @@
+# Input for tools/valuation.py. History is per share; USD.
+ticker: BANR
+name: Banner Corporation
+industry: banks
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+type: financial
+source: 'SEC EDGAR: 10-K FY2025, 10-Q Q3 2026, XBRL data'
+notes: 'History is PER SHARE (diluted EPS, dividends, book value). Nonperforming assets $63.0M, 0.35% of assets: low and steady.'
+market:
+  price: 60.91
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 36.44
+history:
+- year: 2019
+  revenue: null
+  net_income: 4.18
+  dividends: 2.64
+  buybacks_net: null
+  equity_end: 45.54
+- year: 2020
+  revenue: null
+  net_income: 3.26
+  dividends: 1.23
+  buybacks_net: null
+  equity_end: 46.94
+- year: 2021
+  revenue: null
+  net_income: 5.76
+  dividends: 1.64
+  buybacks_net: null
+  equity_end: 48.43
+- year: 2022
+  revenue: null
+  net_income: 5.67
+  dividends: 1.76
+  buybacks_net: null
+  equity_end: 42.21
+- year: 2023
+  revenue: null
+  net_income: 5.33
+  dividends: 1.92
+  buybacks_net: null
+  equity_end: 47.9
+- year: 2024
+  revenue: null
+  net_income: 4.88
+  dividends: 1.92
+  buybacks_net: null
+  equity_end: 51.28
+- year: 2025
+  revenue: null
+  net_income: 5.64
+  dividends: 1.94
+  buybacks_net: null
+  equity_end: 56.09
+financial:
+  bvps: 58.56
+  sustainable_roe: 0.105
+  retention: 0.65
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.15
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

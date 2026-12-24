@@ -30,3 +30,6 @@ Lean deep dive (Duet, from the gap queue, micro-caps under $300M in machinery, m
 - **Other flags.** [Fact: 20-F FY2026, Item 3] Auditor BDO China Shu Lun Pan (Shanghai); material weaknesses in IT general controls (no misstatements found); the company believes it was a **PFIC** for FY2026, which means harsh US tax treatment for a US holder unless a QEF or mark-to-market election is made (ask a tax adviser before buying).
 - **Liquidity.** [Fact: Webull daily bars Sep 29 - Dec 22, 2026] Most days trade 1,000-8,000 shares (~$3K-$24K); a few days 10,000-25,000. A $20-30K order is ~7,000-10,500 shares, roughly 2-3 average days of all trading; buying at ~20-25% of each day's volume to avoid moving the price would take about 2-3 weeks [Inference].
 - **Revised value.** Reachable cash and securities counted at ~$61.7M: Hong Kong/Macau cash and held-to-maturity in full, mainland cash at 50%, listed shares at 85%; $5M kept for operations; operating owner earnings ~$1.5M. Intrinsic ~$4.68 a share. Margin of safety raised to 45% (PRC cash, PFIC tax, unread related-party section): buy price **$2.57**, vs $2.83 (~10% above).
+
+## SEC filing check (2026-12-23, US_Market)
+IT control weakness with no misstatement, BDO China auditor, late 20-F in 2024, passive foreign investment company for US tax [Fact, 20-F]. No change to the buy price.

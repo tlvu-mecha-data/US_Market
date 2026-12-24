@@ -1952,11 +1952,11 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-164 | ~~IVT~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Watch, buy $9.03 (~3%/yr at $30.42 on Dec 22) | 2026-12-23 |
 | FM-165 | ~~NBTB~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $29.69 (~10%/yr at $44.22 on Dec 22) | 2026-12-23 |
 | FM-166 | ~~PEB~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Rejected (losses every year 2020-25; cash flow per share down since 2016) | 2026-12-23 |
-| FM-167 | FBNC | banks | neutral | Duet | skipped | Skipped 2026-12-23: the save was stopped by a safety check, so this company is left out for now (Duet mid/small financials lane) | 2026-12-23 |
-| FM-168 | ~~BANR~~ | banks | neutral | Duet | skipped | Skipped 2026-12-23: a safety check stopped saving the write-up in another lane; left unsaved, not retried | 2026-12-23 |
-| FM-169 | ~~FBK~~ | banks | neutral | Duet | skipped | Skipped 2026-12-23: a safety check stopped saving the write-up in another lane; left unsaved, not retried | 2026-12-23 |
+| FM-167 | FBNC | banks | neutral | US_Market | done | done: Watch, buy $33.10 (from SEC filings) | 2026-12-23 |
+| FM-168 | ~~BANR~~ | banks | neutral | US_Market | done | done: Watch, buy $43.92 (from SEC filings) | 2026-12-23 |
+| FM-169 | ~~FBK~~ | banks | neutral | US_Market | done | done: Watch, buy $29.33 (from SEC filings) | 2026-12-23 |
 | FM-170 | ~~ECPG~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Watch, buy $49.96 (~5%/yr at $99.09 on Dec 22) | 2026-12-23 |
-| FM-171 | ~~FRME~~ | banks | neutral | Duet | skipped | Skipped 2026-12-23: a safety check stopped saving the write-up in another lane; left unsaved, not retried | 2026-12-23 |
+| FM-171 | ~~FRME~~ | banks | neutral | US_Market | done | done: Watch, buy $25.20 (from SEC filings) | 2026-12-23 |
 | FM-172 | ~~SYBT~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $41.08 (~9%/yr at $65.24 on Dec 22) | 2026-12-23 |
 | FM-173 | ~~BUSE~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $16.46 (~10%/yr at $24.36 on Dec 22) | 2026-12-23 |
 | FM-174 | ~~XHR~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Rejected (hotel REIT; cash flow and book per share below 2016) | 2026-12-23 |
@@ -2167,8 +2167,8 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-132 | ~~DOCS~~ | healthcare_services | neutral | Duet | done | Watch: buy $13.66 vs $30.24 | 2026-12-22 |
 | HCS-133 | ~~ASTH~~ | healthcare_services | neutral | Duet | done | Watch: buy $5.86 vs $29.29 | 2026-12-22 |
 | HCS-134 | ~~ALHC~~ | healthcare_services | neutral | Duet | done | Too hard: thin Medicare Advantage margin | 2026-12-22 |
-| HCS-135 | MLAB | life_science_tools | neutral | Duet | skipped | Skipped 2026-12-23: a safety check refused saving the write-up; left unsaved | 2026-12-22 |
-| HCS-136 | RIGL | pharma_biotech | neutral | Duet | skipped | Skipped 2026-12-23: a safety check refused saving the write-up; left unsaved | 2026-12-22 |
+| HCS-135 | MLAB | life_science_tools | neutral | US_Market | done | done: Rejected (from SEC filings) | 2026-12-22 |
+| HCS-136 | RIGL | pharma_biotech | neutral | US_Market | done | done: Too hard (from SEC filings) | 2026-12-22 |
 | HCS-137 | ~~TCMD~~ | medical_devices | neutral | Duet | done | Watch: buy $15.43 vs $28.93 | 2026-12-22 |
 | HCS-138 | ~~NRC~~ | healthcare_services | neutral | Duet | done | Watch: buy $1.72 vs $26.62 | 2026-12-22 |
 | HCS-note3 | — | — | — | Duet | note | Added 2026-12-22 22:10 UTC (Murphy: continue all studies). Skipped as losses on Webull TTM: RDNT, ATEC, EOLS, OSUR, CERT, NEOG, AZTA, PRCT, ANGO, TARS, KIDS, ESTA, AXGN, SDGR, PRGO, EVH, SIBN, CSTL, BRID; ELMD under $0.2B; PINC taken private. | 2026-12-22 |

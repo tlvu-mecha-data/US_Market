@@ -1,0 +1,79 @@
+# Input for tools/valuation.py. USD millions; price USD per share.
+ticker: SOLS
+name: Solstice Advanced Materials Inc.
+industry: materials
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-23'
+type: operating
+source: 'SEC EDGAR: latest annual report, latest quarterly report or results release, XBRL data'
+notes: 'Owner earnings: 2026 guidance midpoint for adjusted EBITDA 1,055, less share pay 25 and depreciation and amortisation ~230 = 800, taxed
+  at 24% = 608, less ~50 because upkeep spending runs above depreciation [Inference]. Minority owners earn ~34 a year, counted at 400.'
+market:
+  price: 71.8
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 159.2
+balance_sheet:
+  period: Q3 2026
+  short_term_debt: 0
+  long_term_debt: 1962
+  lease_liabilities: 0
+  cash: 714
+  short_term_investments: 0
+  operating_cash_needed: 150
+  minority_interest: 400
+  non_operating_assets: 0
+history:
+- year: 2023
+  revenue: 3649
+  net_income: 621
+  dividends: 0
+  buybacks_net: 0
+  equity_end: null
+  d_and_a: null
+  capex: 299
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: 3770
+  net_income: 594
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 3258
+  d_and_a: null
+  capex: 296
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 3886
+  net_income: 237
+  dividends: 1500
+  buybacks_net: 0
+  equity_end: 1411
+  d_and_a: 201
+  capex: 336
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 560
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.06
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 14
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

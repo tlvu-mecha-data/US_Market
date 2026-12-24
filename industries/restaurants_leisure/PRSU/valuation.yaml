@@ -1,0 +1,68 @@
+# Input for tools/valuation.py. USD millions; price USD per share.
+ticker: PRSU
+name: Pursuit Attractions and Hospitality, Inc.
+industry: restaurants_leisure
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: tailwind
+updated: '2026-12-23'
+type: operating
+source: 'SEC EDGAR: latest annual report, latest quarterly report or results release, XBRL data'
+notes: 'Owner earnings: 2026 guidance midpoint for adjusted EBITDA 133, less depreciation ~42 and share pay ~8, taxed at 26%. Minority owners
+  counted at 100 [Inference].'
+market:
+  price: 48.15
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 28
+balance_sheet:
+  period: Q3 2026
+  short_term_debt: 0
+  long_term_debt: 89
+  lease_liabilities: 0
+  cash: 64
+  short_term_investments: 0
+  operating_cash_needed: 30
+  minority_interest: 100
+  non_operating_assets: 0
+history:
+- year: 2024
+  revenue: 366.5
+  net_income: 368.5
+  dividends: null
+  buybacks_net: 0
+  equity_end: 517
+  d_and_a: 43
+  capex: 56.2
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 452.4
+  net_income: 22.7
+  dividends: 0
+  buybacks_net: 10.2
+  equity_end: 581.8
+  d_and_a: 46.1
+  capex: 75
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 62
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.07
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null

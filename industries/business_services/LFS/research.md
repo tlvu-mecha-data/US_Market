@@ -1,5 +1,7 @@
 # LEIFRAS (LFS) — research
 
+> **Now Too hard (2026-12-23), see the SEC filing check at the end.**
+
 Updated: 2026-12-23 · Industry: business services (neutral) · Outcome: **Watch, buy price $1.18** (price $1.25, Webull previous close 2026-12-22)
 
 ## 1. The answer
@@ -34,3 +36,6 @@ Leifras runs sports schools for children in Japan (soccer, basketball and others
 
 ## 8. Verdict
 Watch, buy price $1.18 (high risk, 40% margin of safety).
+
+## SEC filing check (2026-12-23, US_Market)
+In October 2024 Hakodate City found its daycare sites had over-claimed fees by overstating qualified workers in FY2023 and FY2024; the money has been repaid [Fact, 20-F]. Control weaknesses (US accounting staff, formal controls, IT) [Fact, 20-F]. **Moved to Too hard: honesty comes before price.**
