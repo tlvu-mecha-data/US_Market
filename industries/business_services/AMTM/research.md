@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~7% in FY2026 (first profitable years after the 2024 merger) |
 | $ earned per $1 retained | too short a history to test |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/XhzZr6jZKoasXhht65pPjg
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2022-2026 (years end ~Oct 1) and FY2026 balance sheet (data.sec.gov blocked from Duet) [Fact].
 

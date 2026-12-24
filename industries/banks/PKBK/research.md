@@ -12,6 +12,8 @@
 | $ earned per $1 retained (per share, last 5y) | 7.6% — passes: EPS $1.45 (2016) to $3.16 (2025) and book per share doubled with a flat share count. DPS from Webull's annual income statements. |
 | Expected return at today's price | 18.8% a year |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/Ancq7U5KZaQYYus5f7DRmJ
+
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
 > **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
 

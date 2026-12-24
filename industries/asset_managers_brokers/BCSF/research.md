@@ -12,6 +12,8 @@
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful for a BDC, which pays out nearly all income; NAV per share fell from $19.34 (2019) to $16.49 now, mostly in 2020 and 2026, while paying $1.36-1.80 a year. DPS from Webull's annual income statements (includes specials). |
 | Expected return at today's price | 19.4% a year |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/Sp1mtN4dyW3ukUUiGCZnCH
+
 > Labels: **[Fact]** company filings (via Webull's copy of the 10-K numbers; SEC EDGAR is blocked from this workspace) ·
 > **[Inference]** ours · **[Reference]** third party, not verified. Lean deep dive (Duet mid/small financials lane).
 

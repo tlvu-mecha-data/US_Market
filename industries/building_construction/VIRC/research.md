@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~15-20% on equity FY2024-25, ~2% FY2026 |
 | $ earned per $1 retained | Fair: equity grew with profit and little was paid out, but profit has fallen back |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/DBjG5wzZbxWBdD38CeC9Qh
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~15% 2022, ~12% 2023, ~10% 2024, ~6% 2025; equity years approximate |
 | $ earned per $1 retained | Negative: EPS fell from $4.33 (2021) to $2.60 (2025) while all profit was kept and spent on buybacks and purchases. Fails |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/L9ip1YA6RJnYLsGauttyPv
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2021-2025, quarters to Q3 2026 and Q3 2026 balance sheet [Fact].
 

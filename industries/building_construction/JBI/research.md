@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~25% 2023, ~13% 2024, ~10% 2025 (equity approximate) |
 | $ earned per $1 retained | Not meaningful: goodwill-heavy balance sheet from its 2021 listing |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/CWior9oRyG3SUMLYXobUtf
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

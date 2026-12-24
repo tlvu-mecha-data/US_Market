@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~8% 2022, ~23% 2023, ~27% 2024, ~26% 2025 (equity and history D&A/capex approximate) |
 | $ earned per $1 retained | ~31 cents (EPS $0.66 in 2021 to $3.23 in 2025 on ~$8.20/share kept; no dividend). Passes |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/HnbbHuhJhDBuEJYDRnoLbM
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary
