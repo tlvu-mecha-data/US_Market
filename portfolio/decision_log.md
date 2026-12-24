@@ -1,5 +1,17 @@
 
 
+## 2026-12-24 — CUVL (Clinuvel) — full 10-year deep dive (Duet): Watch → Too hard for now
+
+- Reference price A$5.42 ($3.53) → **$1.80** (A$2.75); price $3.78. Value ~$3.96 (weak ~$1.56, good ~$7.75), MOS 40%, ~3% a year expected. The file is now in US dollars.
+- Why Too hard: one drug for one rare disease, and two daily pills for it are at the FDA (dersimelagon by end of February 2027, bitopertin by mid-2027). Profit after tax in FY2031 could be $3M or $25M. US sales fell 10% in FY2026. Even the good case needs $3.69 for 20% a year.
+- Cash is $163M, 85% of market value, but ~6% of ten years of profit reached owners; ~6 cents earned per $1 kept since FY2021; S$30M Singapore plant planned; 67% voted against pay in November 2026. We count 60% of the free cash.
+- For it: ten profitable years, no debt, no new shares since 2016, CEO owns 6.8%. If the cash were paid out it would be a different case.
+- US holder: move to a Nasdaq-only parent in April 2027 (1 new for 10 old, A$0.50 special dividend); likely PFIC at this price by our sum.
+- Corrections: research spending did not jump to A$18M (costs were re-sorted), and "controls effective" covered disclosure controls only.
+- Lesson: for any drug company, look up every rival's FDA decision date before setting growth. Two earlier looks named no rival. Keep the price and the model in the same currency.
+- To learn from: if US sales hold for two or three quarters after a pill is on sale, the base case (US −40%) was too harsh and the good case (~$7.75) was closer.
+- Review: mid-January 2027 (vitiligo decision), late February 2027 (half-year results, FDA date), April 2 vote.
+
 ## 2026-12-24 — TUYA (Tuya) — full deep dive since the 2021 listing (Duet): Watch, buy $1.40 → $0.98, wait
 - Price $1.49 (Dec 24 close), about 52% above. Value ~$1.99 (weak $1.17, good $2.69), MOS 40%, ~8% a year expected before US tax.
 - Why lower: the old price counted $876M of cash as received on day one. Cash is $1.58 a share but is paid out at about $70M a year; two founders hold 62.6% of the votes. Earnings $29M → $25M, growth 10% → 8%, exit 10x → 5x on top of the cash.

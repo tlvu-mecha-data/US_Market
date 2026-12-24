@@ -1,56 +1,65 @@
-# Input for tools/valuation.py. Units: AUD millions unless noted (company reports in AUD). Price: AUD per share. Shares: millions.
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share (Nasdaq CUVL; 1 ADS = 1 share). Shares: millions, before the planned 1-for-10 swap.
+# CHANGED 2026-12-24: this file was in Australian dollars before (price A$5.80, buy A$5.42). Now US dollars, so a US price can be dropped in as it is.
+# History: Australian-dollar accounts, every year at one rate, 0.652 USD per AUD, so growth is not distorted by currency.
+# The value comes from data/runoff_model.py, year by year. Growth here is set so the tool lands on the same value.
+
 ticker: "CUVL"
-name: "Clinuvel Pharmaceuticals Ltd (prices in Australian dollars)"
+name: "Clinuvel Pharmaceuticals Ltd (US dollars)"
 industry: "pharma_biotech"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # one drug (SCENESSE for EPP); vitiligo Phase III missed Dec 2026; small foreign filer, SEC filings not read; MOS 40%
-tailwind: neutral
-updated: "2026-12-23"
-source: "Webull annual statements FY2021-FY2026 (years end 30 June, AUD) and FY2026 balance sheet; vitiligo trial coverage (Kalkine, Dec 16 2026); Webull US price 2026-12-23 converted at AUD/USD 0.66 [Inference]."
-notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-0939). Australian; listed on ASX (CUV) and Nasdaq (CUVL, one share each). FY2026 revenue A$94.0M, operating income A$40.5M, net income A$33.9M; cash and term deposits A$252M, almost no debt. Dec 16 2026: Phase III vitiligo study showed no significant benefit; shares fell 33%."
+status: too_hard
+too_hard_reason: "All sales come from one drug for one rare disease, and two rival pills get their FDA decisions in 2027 (by end of February and mid-2027). Profit after tax in five years could be $3M or $25M. The cash is 85% of the market value, but owners have received about 6% of ten years of profit. Reference price $1.80"
+risk: high                 # one drug, one disease, one ingredient maker; cash kept; pay voted down four years running; thin trading; MOS 40%
+tailwind: headwind         # two daily pills for the same disease are at the FDA
+updated: "2026-12-24"
+source: "FY2026 20-F (key parts), annual reports FY2016-FY2026 (key parts), half-year reports FY2025-26, scheme announcement Dec 2026, AGM results Nov 2026, rival company releases; Webull statements and prices"
+notes: "Full deep dive 2026-12-24 (Duet). Reference price A$5.42 ($3.53) -> $1.80 (A$2.75). US sales fell 10% in FY2026 while rivals ran trials. Vitiligo Phase 3 missed Dec 16 2026. Move to a new British Virgin Islands parent, Nasdaq only, planned April 2027 with a 1-for-10 swap and a A$0.50 special dividend. Likely PFIC for US holders at this price by our sum."
 
 market:
-  price: 5.80  # USD per share
+  price: 3.78  # USD per share
   price_date: "2026-12-24"
-  price_source: "Webull close US$3.78 / 0.652 AUDUSD (Yahoo)"
+  price_source: "Webull close"
   diluted_shares_m: 50.8
 
 balance_sheet:
-  period: "FY2026 year end (30 Jun 2026)"
-  short_term_debt: 0.39
-  long_term_debt: 1.55
-  lease_liabilities: 0
-  cash: 19.3
-  short_term_investments: 232.8
-  operating_cash_needed: 126   # [Inference] Dec 23 second look: count only half of the A$252M cash, because management has kept it rather than returned it (second pay strike Nov 2026, move to BVI law planned April 2027)
+  period: "30 Jun 2026 (20-F), Australian dollars at 0.652"
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 1.3
+  cash: 164.4                    # A$252.1M of cash and term deposits
+  short_term_investments: 0
+  operating_cash_needed: 82.2    # dividend paid since 1.6, needed to run 5, Singapore plant 23; then only 60% of the rest is counted, because owners get so little of it [Guess]
   minority_interest: 0
   non_operating_assets: 0
 
 history:
-  - {year: 2021, revenue: 48.0, net_income: 24.7, dividends: 1.2, buybacks_net: , equity_end: , d_and_a: 0.9, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 65.7, net_income: 20.9, dividends: 1.2, buybacks_net: , equity_end: , d_and_a: 0.8, capex: 0.4, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 78.3, net_income: 30.6, dividends: 2.0, buybacks_net: , equity_end: , d_and_a: 0.8, capex: 1.0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 88.2, net_income: 35.6, dividends: 2.5, buybacks_net: 0.8, equity_end: , d_and_a: 1.1, capex: 5.6, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 95.0, net_income: 36.2, dividends: 2.5, buybacks_net: 0.1, equity_end: , d_and_a: 1.2, capex: 0.3, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2026, revenue: 94.0, net_income: 33.9, dividends: 2.5, buybacks_net: -0.6, equity_end: 272.9, d_and_a: , capex: 1.6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 11.1, net_income: 4.7, dividends: 0.00, buybacks_net: 0.00, equity_end: 16.6, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 16.8, net_income: 8.6, dividends: 0.00, buybacks_net: 0.00, equity_end: 25.7, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 20.6, net_income: 11.8, dividends: 0.62, buybacks_net: 0.00, equity_end: 37.3, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 21.3, net_income: 9.8, dividends: 0.80, buybacks_net: 0.00, equity_end: 47.0, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 31.3, net_income: 16.1, dividends: 0.81, buybacks_net: 0.00, equity_end: 64.4, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 42.8, net_income: 13.6, dividends: 0.81, buybacks_net: 0.00, equity_end: 81.9, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 51.1, net_income: 20.0, dividends: 1.29, buybacks_net: 0.00, equity_end: 107.3, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 57.5, net_income: 23.2, dividends: 1.61, buybacks_net: 0.46, equity_end: 132.4, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 61.9, net_income: 23.6, dividends: 1.63, buybacks_net: 0.07, equity_end: 157.0, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 61.3, net_income: 22.1, dividends: 1.63, buybacks_net: 0.00, equity_end: 177.9, d_and_a: , capex: 1.06, sbc: 1.59, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 28     # UNLEVERED [Inference]. FY2026 operating income A$40.5M x (1 - 30% tax) = A$28.4M;
-                                    # interest on the A$252M of cash left out (cash is taken off EV). R&D (A$18M) may fall after the vitiligo miss.
+  normalized_owner_earnings: 19.5   # FY2026 operating income 27.92 (after share pay) x (1 - 30% tax); interest on the cash is left out
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.30
-  growth_1_5: 0.03                  # [Inference] EPP sales flat in FY2026 after years of growth
-  growth_6_10: 0.02
-  terminal_growth: 0.0
+  growth_1_5: -0.065                # solved: lands on the $3.96 of data/runoff_model.py (US sales -40%, Europe -20% by FY2031)
+  growth_6_10: -0.04
+  terminal_growth: -0.04
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.5                 # pays a small dividend; cash keeps piling up
+  payout_ratio: 0.1
   holding_years: 5
-  exit_ev_oe: 9                     # [Inference] one-drug company
+  exit_ev_oe: 6
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 1.80         # 20% a year in data/runoff_model.py, base case. Reference only
+  expected_return_override: 0.034  # base case of the same model
