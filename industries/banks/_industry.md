@@ -125,7 +125,8 @@ Big banks first (JPM, BAC, WFC, USB, PNC), then the best regional and small/mid 
 **Watch not now:** MTB, FITB, HBAN, RF, CFG, BNY, STT, NTRS, WTFC, BOKF, UMBF, BANF, WABC, CVBF, HOMB, CBU, PB, SSB, ONB,
 BPOP, FBP, CASH (fintech partnerships, high provisions), FCNCA (SVB purchase gain inflates history).
 **Too hard:** C (open 2020 consent orders on risk controls, 10-yr ROE 7%), KEY and TFC (losses or near-zero ROE in a bad
-year, bond-book losses), ZION and WAL (2023 deposit runs; WAL heavy uninsured/mortgage-warehouse deposits), FLG (former NYCB,
+year, bond-book losses), ZION and WAL (2023 deposit runs; WAL heavy uninsured/mortgage-warehouse deposits; WAL has since moved
+to Watch, $52.36, see `WAL/research.md`), FLG (former NYCB,
 losses), small banks with big office-property books.
 
 ## 4. Method notes

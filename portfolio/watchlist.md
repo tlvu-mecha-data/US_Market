@@ -20,7 +20,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.76 | 2026-12-23 | $97.34 | **$60.18** | 4.3% above | 19.0% | 17.4% | 12.2% | P/B 0.92x | 2026-12-22 |
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $59.72 | 2026-12-23 | $91.34 | **$56.79** | 5.2% above | 18.7% | 17.7% | 42.8% | EV/OE 10.3x | 2026-12-18 |
 |  | [GRVY](../industries/it_services/GRVY/research.md) | it_services | neutral | $72.99 | 2026-12-23 | $114.98 | **$68.99** | 5.8% above | 32.6% | — | -5.2% | EV/OE 2.4x | 2026-12-22 |
 |  | [TUYA](../industries/software/TUYA/research.md) | software | tailwind | $1.50 | 2026-12-23 | $2.34 | **$1.40** | 6.9% above | 82.2% | — | — | EV/OE 1.6x | 2026-12-22 |
@@ -81,6 +80,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [XP](../industries/asset_managers_brokers/XP/research.md) | asset_managers_brokers | neutral | $16.62 | 2026-12-23 | $25.80 | **$13.95** | 19.1% above | 15.4% | 25.7% | 19.0% | P/B 1.65x | 2026-12-22 |
 |  | [ACGL](../industries/insurance/ACGL/research.md) | insurance | neutral | $102.37 | 2026-12-23 | $137.66 | **$85.89** | 19.2% above | 15.6% | 21.3% | 25.2% | P/B 1.45x | 2026-12-18 |
 |  | [MMI](../industries/real_estate/MMI/research.md) | real_estate | neutral | $21.65 | 2026-12-23 | $30.19 | **$18.12** | 19.5% above | 16.4% | — | -423.5% | EV/OE 11.5x | 2026-12-22 |
+|  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.76 | 2026-12-23 | $88.81 | **$52.36** | 19.9% above | 15.5% | 18.1% | 12.1% | P/B 0.96x | 2026-12-24 |
 |  | [RAVE](../industries/restaurants_leisure/RAVE/research.md) | restaurants_leisure | neutral | $2.27 | 2026-12-23 | $3.15 | **$1.89** | 20.1% above | 16.2% | 43.5% | 10.2% | EV/OE 7.7x | 2026-12-23 |
 |  | [OWL](../industries/asset_managers_brokers/OWL/research.md) | asset_managers_brokers | neutral | $9.48 | 2026-12-23 | $12.15 | **$7.90** | 20.1% above | 17.7% | — | — | EV/OE 18.2x | 2026-12-22 |
 |  | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.67 | 2026-12-24 | $165.22 | **$74.35** | 20.6% above | 14.7% | 99.5% | 73.9% | P/B 2.94x | 2026-12-24 |

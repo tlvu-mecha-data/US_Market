@@ -6,84 +6,37 @@ status: watch
 too_hard_reason: ''
 risk: high
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: 'TTM EPS $9.11 (6.9x), book $70.87/share (0.89x). ROE on start-of-year book 12.3-21.5% every year 2016-25 (~16% average; 12-13% since the 2023 regional-bank scare). EPS $2.50 (2016) to $8.73 (2025).
-  Normal ROE 13%. Filing check 2026-12-22 (Duet): Q3 2026 release (via finviz) shows common book $68.14 and tangible book $62.22 per share; Webull''s $70.87 includes preferred stock, so common book used.
-  Q3 EPS $2.45 (ROTCE 15.5%), net charge-offs 0.30%, nonaccruals down 14% to $485M; loan and deposit growth guidance cut a third time [Reference: finviz].'
+updated: '2026-12-24'
+source: 10-K FY2025, FY2020 (five-year table) and FY2012; 10-Q Q3 2026; quarterly releases; Webull annual statements for FY2016-FY2025 cross-check
+notes: 'Full 10-year deep dive 2026-12-24 (Duet). All per-share figures are for COMMON shareholders (earlier version included
+  $295M of preferred stock in book from 2021). Book used = $68.14 common book at 2026-09-30 less $1.74 unrealised losses on
+  held-to-maturity bonds after tax, less $0.96 to lift the loan reserve from 0.93% to 1.15% of loans = $65.44.
+  Sustainable ROE 12.5% (2023-TTM 2026 average ~14%, less ~1.5 points for normal-cycle charge-offs and $100B-bank costs).
+  Exit P/B 1.1x (was 1.2x). Margin of safety 40% (high risk; was 35%).'
 market:
   price: 62.76  # USD per share
   price_date: "2026-12-23"
   price_source: "Webull close"
-  diluted_shares_m: 110
+  diluted_shares_m: 107.8
+# history is per common share: net_income = diluted EPS, equity_end = common book value per share
 history:
-- year: 2016
-  revenue: null
-  net_income: 2.5
-  dividends: 0
-  buybacks_net: null
-  equity_end: 18.0
-- year: 2017
-  revenue: null
-  net_income: 3.1
-  dividends: 0
-  buybacks_net: null
-  equity_end: 21.14
-- year: 2018
-  revenue: null
-  net_income: 4.14
-  dividends: 0
-  buybacks_net: null
-  equity_end: 24.9
-- year: 2019
-  revenue: null
-  net_income: 4.84
-  dividends: 0.5
-  buybacks_net: null
-  equity_end: 29.42
-- year: 2020
-  revenue: null
-  net_income: 5.04
-  dividends: 1.0
-  buybacks_net: null
-  equity_end: 33.85
-- year: 2021
-  revenue: null
-  net_income: 8.67
-  dividends: 1.4
-  buybacks_net: null
-  equity_end: 46.54
-- year: 2022
-  revenue: null
-  net_income: 9.71
-  dividends: 1.45
-  buybacks_net: null
-  equity_end: 49.18
-- year: 2023
-  revenue: null
-  net_income: 6.54
-  dividends: 1.46
-  buybacks_net: null
-  equity_end: 55.52
-- year: 2024
-  revenue: null
-  net_income: 7.09
-  dividends: 1.49
-  buybacks_net: null
-  equity_end: 60.94
-- year: 2025
-  revenue: null
-  net_income: 8.73
-  dividends: 1.56
-  buybacks_net: null
-  equity_end: 69.88
+- {year: 2016, revenue: null, net_income: 2.50, dividends: 0, buybacks_net: null, equity_end: 18.00}
+- {year: 2017, revenue: null, net_income: 3.10, dividends: 0, buybacks_net: null, equity_end: 21.14}
+- {year: 2018, revenue: null, net_income: 4.14, dividends: 0, buybacks_net: null, equity_end: 24.90}
+- {year: 2019, revenue: null, net_income: 4.84, dividends: 0.50, buybacks_net: null, equity_end: 29.42}
+- {year: 2020, revenue: null, net_income: 5.04, dividends: 1.00, buybacks_net: null, equity_end: 33.85}
+- {year: 2021, revenue: null, net_income: 8.67, dividends: 1.20, buybacks_net: null, equity_end: 43.78}
+- {year: 2022, revenue: null, net_income: 9.71, dividends: 1.42, buybacks_net: null, equity_end: 46.47}
+- {year: 2023, revenue: null, net_income: 6.54, dividends: 1.45, buybacks_net: null, equity_end: 52.83}
+- {year: 2024, revenue: null, net_income: 7.09, dividends: 1.49, buybacks_net: null, equity_end: 58.27}
+- {year: 2025, revenue: null, net_income: 8.73, dividends: 1.56, buybacks_net: null, equity_end: 67.20}
 financial:
-  bvps: 68.14
-  sustainable_roe: 0.13
+  bvps: 65.44
+  sustainable_roe: 0.125
   retention: 0.8
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.2
+  exit_pb: 1.1
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.35
+  margin_of_safety: 0.40

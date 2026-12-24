@@ -17,7 +17,7 @@
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Asked for by Murphy on 2026-12-24 ("the same 10-year deep dive"). Reading log and gaps: section 11 and `notes.md`.
 > Plain-English write-up for Murphy (Claude Doc "Gentex (GNTX) deep dive"): https://claude.ai/artifact/TUFaCDWzskN4DrsDfcUZaD
-> (as of 2026-12-24 the Doc still shows the old $18.98; not yet updated).
+> (updated 2026-12-24 to the $15.08 study).
 
 ## 0. Thesis summary
 
