@@ -24,7 +24,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $60.64 | 2026-12-24 | $91.34 | **$56.79** | 6.8% above | 18.3% | 17.7% | 42.8% | EV/OE 10.5x | 2026-12-18 |
 |  | [CUVL](../industries/pharma_biotech/CUVL/research.md) | pharma_biotech | neutral | $5.80 | 2026-12-24 | $9.03 | **$5.42** | 7.1% above | 18.7% | — | 6.7% | EV/OE 6.1x | 2026-12-23 |
 |  | [YMM](../industries/software/YMM/research.md) | software | tailwind | $9.10 | 2026-12-24 | $14.06 | **$8.41** | 8.2% above | 16.1% | — | — | EV/OE 9.0x | 2026-12-22 |
-|  | [RDDT](../industries/internet_platforms/RDDT/research.md) | internet_platforms | tailwind | $115.27 | 2026-12-24 | $176.68 | **$106.01** | 8.7% above | 18.7% | -5.0% | — | EV/OE 25.5x | 2026-12-22 |
 |  | [ZUMZ](../industries/retail/ZUMZ/research.md) | retail | headwind | $11.27 | 2026-12-24 | $17.22 | **$10.33** | 9.1% above | 21.6% | 2.9% | — | EV/OE 4.9x | 2026-12-22 |
 |  | [BOSC](../industries/tech_hardware/BOSC/research.md) | tech_hardware | neutral | $3.85 | 2026-12-24 | $6.86 | **$3.53** | 9.1% above | 17.0% | — | 41.1% | EV/OE 8.4x | 2026-12-23 |
 |  | [JILL](../industries/apparel_luxury/JILL/research.md) | apparel_luxury | neutral | $11.62 | 2026-12-24 | $24.25 | **$10.62** | 9.4% above | 17.5% | 66.3% | — | EV/OE 5.3x | 2026-12-22 |
@@ -349,6 +348,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AEO](../industries/retail/AEO/research.md) | retail | neutral | $19.06 | 2026-12-24 | $22.76 | **$12.39** | 53.8% above | 8.4% | 17.6% | — | EV/OE 10.4x | 2026-12-22 |
 |  | [OSBC](../industries/banks/OSBC/research.md) | banks | neutral | $21.39 | 2026-12-24 | $22.86 | **$13.91** | 53.8% above | 9.8% | 12.9% | 11.3% | P/B 1.20x | 2026-12-23 |
 |  | [LGCY](../industries/business_services/LGCY/research.md) | business_services | neutral | $9.36 | 2026-12-24 | $14.01 | **$6.08** | 53.9% above | 8.6% | — | — | EV/OE 14.0x | 2026-12-23 |
+|  | [RDDT](../industries/internet_platforms/RDDT/research.md) | internet_platforms | neutral | $115.27 | 2026-12-24 | $126.63 | **$74.90** | 53.9% above | 8.8% | -5.0% | — | EV/OE 27.8x | 2026-12-24 |
 |  | [CFFI](../industries/banks/CFFI/research.md) | banks | neutral | $95.78 | 2026-12-24 | $98.39 | **$62.21** | 54.0% above | 9.5% | 12.5% | 6.3% | P/B 1.16x | 2026-12-23 |
 |  | [RGA](../industries/insurance/RGA/research.md) | insurance | neutral | $250.33 | 2026-12-24 | $258.48 | **$162.43** | 54.1% above | 9.6% | 8.6% | 29.3% | P/B 1.40x | 2026-12-22 |
 |  | [KB](../industries/banks/KB/research.md) | banks | neutral | $107.72 | 2026-12-24 | $118.45 | **$69.87** | 54.2% above | 8.8% | 9.0% | 12.2% | P/B 0.88x | 2026-12-22 |

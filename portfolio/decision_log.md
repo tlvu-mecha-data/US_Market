@@ -1,5 +1,16 @@
 
 
+## 2026-12-24 — RDDT (Reddit) — full deep dive since the 2024 listing (Duet)
+
+- **Watch, wait**, buy price $106.01 → **$74.90** (price $115.27, 54% above). Value ~$127 (weak ~$62, good ~$201). MOS 40%, ~9% a year expected at today's price. Close to Too hard.
+- Why: US members (logged in) have been flat at about 23M for seven quarters, and US daily users fell 5% in one quarter. Growth now comes from ad prices (+34% in Q3 2026), not people.
+- New facts the Dec 22 look missed: search visits fell by over 1M a week in October (shares −29% on Oct 30); Reddit is testing a login wall; the Google data deal enters its last 120 days on Jan 1, 2027, and only $30.5M is contracted for 2027.
+- What the price needs: 16% growth in owner earnings for five years to be worth buying at $74.90. If growth halves, value is ~$85 and today's buyer loses about 2% a year.
+- Good side: $908M operating profit after stock pay, $3.0B of cash, no debt, share count flat since 2024.
+- Lesson: for any site that lives on visitors, split users into those who log in and those who come from search, and look up why the shares had their worst day before calling a price close. Also count every option and staff share, not the diluted average.
+- To learn from: if US members reach 26M in 2027 and money per member still grows 20%, it was worth ~$201 and we were too careful.
+- Review: Q4 results, early February 2027; Google data deal, by April 30, 2027; UK under-16 ban, May 26, 2027.
+
 ## 2026-12-24 — OPRA (Opera) — full deep dive since the 2018 listing (Duet)
 
 - **Watch, wait**, buy price $13.38 → **$10.72** (price $14.48, 35% above). Value ~$18.40 (weak ~$8, good ~$27). MOS 40%, ~10% a year expected. Close to Too hard.
