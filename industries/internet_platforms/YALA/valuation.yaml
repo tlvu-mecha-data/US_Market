@@ -1,5 +1,5 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per ADS. Shares: millions of ADS (1 ADS = 1 Class A share), diluted.
+# Units: USD millions unless noted. Price: USD per ADS (1 ADS = 1 Class A share). Shares: millions, all options counted.
 
 ticker: "YALA"
 name: "Yalla Group Limited"
@@ -7,51 +7,53 @@ industry: "internet_platforms"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # Dubai-based voice-chat rooms (Yalla, Yalla Ludo) and casual games for Arabic speakers [Reference];
-                           # depends on paying users buying virtual gifts; founder-controlled; regional politics
+risk: high                 # one founder has 85.5% of votes and pays no dividend; flat business; costly new games; PFIC for US holders
 tailwind: neutral
-updated: "2026-12-23"
-source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
-notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Reports in USD. Revenue $304M (2022) -> $342M (2025), ~$336M TTM. GAAP operating profit ~$122M in 2024-2025 and ~$95M TTM (~28%), with stock pay kept as a cost. Very low tax so far; UAE corporate tax (9%) assumed. $770M cash and short-term investments plus $140M long-term investments (counted at zero, not described), no debt. Checked against the Q3 2026 release - cash $264.8M, term deposits $216.6M, short-term investments $288.9M, restricted $1.8M; 149.5M basic and 173.6M diluted shares; Q3 revenue +0.9% y/y, operating income $25.7M vs $33.8M a year earlier; Q4 2026 guidance $83-90M; ~$28M of buybacks in 9M 2026 under a $150M program. Diluted share count (173.6M) used for per-share values; Webull's market value uses 151.8M."
+updated: "2026-12-24"
+source: "20-F FY2025 (key parts), 20-Fs FY2020-FY2024 and 2020 prospectus (extracts), quarterly results and calls to Q3 2026; Webull statements and price"
+notes: "Full deep dive since the 2020 listing, 2026-12-24 (Duet). Buy price cut from $5.42 to $4.00: the old one counted $720M of cash as received on day one and a 7x exit. Cash and investments are $912M, $5.15 a share, about 86% of the price, mostly dollars in Hong Kong at end-2025, but no dividend since listing and buybacks almost stopped in Q3 2026. Operating profit before stock pay was $127M in 2021 and $133M in 2025; interest did most of the growing. Expected return about 10% a year before US tax. Close to Too hard."
 
 market:
   price: 5.98  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 173.6
+  diluted_shares_m: 177.0    # 149.5 in issue + 29.8 staff options at a $0.29 strike, net of what they pay in; reported diluted 173.6
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
   lease_liabilities: 0
-  cash: 770.4
+  cash: 772.2                 # cash, restricted cash, term deposits, short-term investments
   short_term_investments: 0
-  operating_cash_needed: 50
-  minority_interest: -12.7
-  non_operating_assets: 0      # long-term investments ($139.9M) not described in the Q3 2026 release, so counted at zero
+  operating_cash_needed: 40
+  minority_interest: 0        # -12.7 in the books: losses of the 60%-owned game unit
+  non_operating_assets: 139.9 # long-term investments: bonds held to maturity, bank notes, one private fund
 
-history:
-  - {year: 2022, revenue: 303.6, net_income: 79.8, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 318.9, net_income: 117.3, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 339.7, net_income: 135.7, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 341.9, net_income: 149.8, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+history:   # buybacks_net is gross spend; depreciation and capital spending are small (2022: 16.3) and left out
+  - {year: 2019, revenue: 63.5, net_income: 28.9, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 134.9, net_income: 3.2, equity_end: 233.5, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: 60.8, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 273.1, net_income: 82.6, equity_end: 335.9, dividends: 0, buybacks_net: 25.4, d_and_a: 0, capex: 0, sbc: 43.9, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 303.6, net_income: 79.8, equity_end: 440.6, dividends: 0, buybacks_net: 1.6, d_and_a: 0, capex: 0, sbc: 26.7, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 318.9, net_income: 117.3, equity_end: 567.7, dividends: 0, buybacks_net: 8.5, d_and_a: 0, capex: 0, sbc: 17.9, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 339.7, net_income: 135.7, equity_end: 704.4, dividends: 0, buybacks_net: 13.9, d_and_a: 0, capex: 0, sbc: 14.7, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 341.9, net_income: 149.8, equity_end: 810.3, dividends: 0, buybacks_net: 56.6, d_and_a: 0, capex: 0, sbc: 10.3, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 73  # UNLEVERED. Second look 2026-12-23: Q4 2026 revenue guide $83-90M, full-year 2026 revenue flat, marketing up 73% y/y in Q3 and set to rise further in H1 2027 for new games; normalized operating profit ~$80M (was ~$95M TTM) x (1 - 9% UAE tax) ≈ $73M (was $87M) [Inference]
-
+  normalized_owner_earnings: 70  # no interest in it: last-12-months operating profit 95.2 after stock pay, cut to 77 for heavier game marketing [Inference], less 9% UAE tax
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.09
-  growth_1_5: 0.02               # [Inference] revenue +4% a year 2022-2025, flat TTM
+  growth_1_5: 0.02               # [Inference] operating profit before stock pay +1% a year 2021-2025
   growth_6_10: 0.02
   terminal_growth: 0.0
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.5              # buybacks; no dividend yet
+  payout_ratio: 0.5
   holding_years: 5
-  exit_ev_oe: 7                  # [Guess]
+  exit_ev_oe: 4                  # on top of the cash; the market paid ~3.4x on average at the 2022-2025 year ends
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 4.00       # the tool treats the cash as received on day one. Here ~$40M a year is paid out and the rest stays inside earning 3%. See data/value_model.py
+  expected_return_override: 0.10 # same model, at $5.98, before US tax

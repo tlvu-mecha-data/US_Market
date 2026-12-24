@@ -1,5 +1,16 @@
 
 
+## 2026-12-24 — YALA (Yalla) — full deep dive since the 2020 listing (Duet): Watch, buy $5.42 → $4.00, wait
+- Price $5.98 (Dec 24 close), about 50% above. Value ~$8.72 (weak $4.57, good $13.77), MOS 40%, ~10% a year expected before US tax. Close to Too hard.
+- Why lower: the old price counted $720M of cash as received on day one and sold the business at 7x. Cash and investments are $912M, $5.15 a share, but no dividend since listing, ~$134M of buybacks in six years, and only $0.8M in Q3 2026. The CEO has 85.5% of the votes. Exit now 4x on top of the cash, and all 29.8M nearly free options are counted.
+- Business flat: operating profit before stock pay $127M (2021) and $133M (2025). Interest ($29M) and lower stock pay ($34M) made most of the growth. Officers' cash pay went from $0.8M to $17-21M a year.
+- New games: marketing up 73-106% in Q2-Q3 2026; the game unit is only 60% owned and loses ~$12M a year; guidance implies ~$11M of profit in Q4.
+- Better than feared: cash at end-2025 was mostly dollars in Hong Kong; the 2021 claims that sales and cash were fake look wrong. User counts stay unaudited, and the share of sales from big spenders is not disclosed.
+- US holder: the company says it was a PFIC for 2023-2025.
+- Lesson: when profit grows at a cash-rich company, take interest and stock pay out first. Yalla's "80 to 150" was mostly those two.
+- To learn from: a payout of $500M would lift the 20% price to ~$5.07; games passing chat at a margin over 25% would mean 2% growth was too low.
+- Review: Q4 results, about March 8-10, 2027.
+
 ## 2026-12-24 — BOSC (B.O.S.) — full 10-year deep dive (Duet)
 
 - **Watch, wait**, buy price $3.53 → **$2.80** (price $3.85, 37% above). Value ~$5.10 (weak ~$2.20, good ~$8.40). MOS 40%, ~9% a year expected.

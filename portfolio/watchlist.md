@@ -23,7 +23,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ZUMZ](../industries/retail/ZUMZ/research.md) | retail | headwind | $11.27 | 2026-12-24 | $17.22 | **$10.33** | 9.1% above | 21.6% | 2.9% | — | EV/OE 4.9x | 2026-12-22 |
 |  | [JILL](../industries/apparel_luxury/JILL/research.md) | apparel_luxury | neutral | $11.62 | 2026-12-24 | $24.25 | **$10.62** | 9.4% above | 17.5% | 66.3% | — | EV/OE 5.3x | 2026-12-22 |
 |  | [PAGS](../industries/it_services/PAGS/research.md) | it_services | neutral | $7.95 | 2026-12-24 | $15.56 | **$7.24** | 9.9% above | 17.4% | — | 18.2% | P/B 0.95x | 2026-12-22 |
-|  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $5.98 | 2026-12-24 | $9.04 | **$5.42** | 10.2% above | 23.3% | — | 21.0% | EV/OE 4.2x | 2026-12-23 |
 |  | [APAM](../industries/asset_managers_brokers/APAM/research.md) | asset_managers_brokers | neutral | $31.74 | 2026-12-24 | $47.08 | **$28.74** | 10.4% above | 17.2% | 115.3% | — | EV/OE 9.4x | 2026-12-22 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.29 | 2026-12-24 | $48.07 | **$28.31** | 10.5% above | 17.2% | 17.9% | — | EV/OE 9.6x | 2026-12-23 |
 |  | [TCOM](../industries/internet_platforms/TCOM/research.md) | internet_platforms | tailwind | $43.20 | 2026-12-24 | $67.84 | **$38.89** | 11.1% above | 16.3% | — | — | EV/OE 11.3x | 2026-12-22 |
@@ -295,6 +294,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [USLM](../industries/materials/USLM/research.md) | materials | tailwind | $102.53 | 2026-12-24 | $101.32 | **$68.73** | 49.2% above | 8.3% | 21.9% | 39.9% | EV/OE 20.3x | 2026-12-22 |
 |  | [BIO](../industries/life_science_tools/BIO/research.md) | life_science_tools | neutral | $353.23 | 2026-12-24 | $337.90 | **$236.53** | 49.3% above | 3.0% | — | -223.7% | EV/OE 17.5x | 2026-12-22 |
 |  | [SRCE](../industries/banks/SRCE/research.md) | banks | neutral | $75.86 | 2026-12-24 | $74.36 | **$50.78** | 49.4% above | 10.3% | 13.7% | 19.3% | P/B 1.38x | 2026-12-22 |
+|  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $5.98 | 2026-12-24 | $9.46 | **$4.00** | 49.5% above | 10.0% | 26.2% | 39.7% | EV/OE 2.7x | 2026-12-24 |
 |  | [RHI](../industries/business_services/RHI/research.md) | business_services | headwind | $34.18 | 2026-12-24 | $38.09 | **$22.85** | 49.6% above | 10.7% | 29.8% | — | EV/OE 11.7x | 2026-12-22 |
 |  | [FSLR](../industries/semiconductors/FSLR/research.md) | semiconductors | neutral | $149.78 | 2026-12-24 | $190.58 | **$100.09** | 49.6% above | 7.7% | 13.0% | 41.6% | EV/OE 9.9x | 2026-12-22 |
 |  | [INDB](../industries/banks/INDB/research.md) | banks | neutral | $70.51 | 2026-12-24 | $63.03 | **$47.10** | 49.7% above | 10.0% | 7.4% | 6.4% | P/B 0.96x | 2026-12-22 |
