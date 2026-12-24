@@ -5,11 +5,11 @@ ticker: "VIPS"
 name: "Vipshop Holdings Limited (ADS)"
 industry: "internet_platforms"
 type: operating
-status: watch
-too_hard_reason: ""
+status: too_hard
+too_hard_reason: "Too hard (Murphy's call, 2026-12-24): asked whether to do a 10-year deep dive or skip, Murphy said \"Skip it. Put it in too hard.\" He gave no reason of his own; the point raised to him was the same China risk that put Hello Group and Waterdrop in Too hard. The Dec 22 study and the $11.10 figure are kept as a reference only."
 risk: high                 # China consumer, shrinking revenue, competition from PDD/Douyin/Taobao, VIE; MOS 40%
 tailwind: headwind
-updated: "2026-12-22"
+updated: "2026-12-24"
 source: "Webull annual statements FY2020-FY2025 (RMB), quarterly to Q3 2026, balance sheet 30 Sep 2026, cash flow FY2022-25. Checked against the Q3 2026 results 6-K (SEC, Nov 2026): 477.2M diluted ADS; Q3 revenue -4.4%, active customers 38.3M (40.1M), Q4 guide -5% to -10%; Zhengzhou and Harbin Shan Shan outlets deconsolidated in June 2026 (equity-method investees rose from RMB3.1B to RMB7.7B, which explains the Q2 non-operating gain [Inference]); SBC RMB236M a quarter; special dividend $0.73 per ADS; $300M bought back in 2026 so far. No 20-F read. SEC EDGAR companyfacts not used."
 notes: "Deep dive 2026-12-22 (Duet). Revenue RMB101.9B (2020), 117.1B (2021), 103.2B, 112.9B, 108.4B, 105.9B (2025); 2026 Q1-Q3 RMB26.6B / 24.7B / 20.4B. Op. income RMB5.8B (2020) -> 9.1B (2023-24) -> 8.1B (2025); 2026 Q1-Q3 2.50B / 1.50B / 1.31B. Net income 2025 RMB7.24B; Q2 2026 RMB4.31B incl. a RMB5.7B non-operating gain. Cash + ST investments RMB26.7B, LT investments RMB13.4B, ST debt RMB6.9B, payables RMB10.2B (30 Sep 2026). Dividends RMB1.8B + buybacks RMB4.9B in 2025. Diluted shares 138.7M ordinary (2021) -> 95.4M (Q3 2026) = ~477M ADS."
 

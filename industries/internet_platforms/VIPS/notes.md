@@ -6,3 +6,4 @@
 
 ## 2026-12-22 filing check (Duet)
 - [Fact] Filing check: inputs already checked vs the Q3 2026 6-K earlier today. Buy price $11.10 holds.
+- 2026-12-24 Murphy (voice call, 15:19 UTC), asked deep dive or skip: "Skip it. Put it in too hard." Moved Watch -> Too hard; $11.10 kept as reference. Claude Doc (Dec 23): https://claude.ai/artifact/TpCT7xmeNsMVCWxLSSLhKT

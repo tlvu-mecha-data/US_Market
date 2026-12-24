@@ -1,6 +1,6 @@
 # Vipshop (VIPS, ADS) — research
 
-Updated: 2026-12-22 · Outcome: **Watch**, buy price **$11.87** per ADS (price $11.50, Dec 21 close: ~3% below the buy price) · Risk: high (MOS 40%) · Industry: internet platforms (China discount e-commerce)
+Updated: 2026-12-24 · Outcome: **Too hard** (Murphy's call, Dec 24; was Watch, buy price $11.10 per ADS after the Dec 22 correction, now reference only; first figure $11.87 (price $11.50, Dec 21 close: ~3% below the buy price) · Risk: high (MOS 40%) · Industry: internet platforms (China discount e-commerce)
 
 Lean deep dive (Duet, consumer discretionary lane, part 4). Numbers: Webull statements (RMB), checked against the Q3 2026 results 6-K filed with the SEC (Nov 2026). [Fact, 6-K] 5 ADS = 1 ordinary share; 477.2M diluted ADS. FX ~RMB7.10/USD [Inference].
 
@@ -44,3 +44,6 @@ Checked against Vipshop's FY2025 annual results (same figures as the 20-F; prnas
 
 ## Correction 2026-12-22 (interest on cash counted twice)
 - Owner earnings changed from 775 to 709 ($M): interest on cash (~RMB0.6B a year) taken out, since cash is added separately: ~RMB5.0B. Buy price $11.87 -> $11.10 (price $11.50).
+
+## Decision (2026-12-24)
+**Too hard.** Too hard (Murphy's call, 2026-12-24): asked whether to do a 10-year deep dive or skip, Murphy said "Skip it. Put it in too hard." He gave no reason of his own; the point raised to him was the same China risk that put Hello Group and Waterdrop in Too hard. The Dec 22 study and the $11.10 figure are kept as a reference only.
