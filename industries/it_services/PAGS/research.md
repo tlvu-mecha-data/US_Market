@@ -186,7 +186,7 @@ PagBank gives small shops card machines and pays them early for card sales. The 
 If the real never fell again, the 20% price would be about $6.65. So $7.95 is not a buy even without the currency point.
 
 **The best argument against us:** 5.4 times profit, 8% dividend, more capital than it needs, fewer shares each year, and interest rates coming down from a 15% peak.
-If two points of rate cuts stayed in profit, ROE would be near 18% and $7.95 could return over 20% a year. We wait because the first 1.25 points did not stay.
+If two points of rate cuts stayed in profit, ROE would be near 18% and $7.95 would return about 15% a year; it takes a price of 1.15x book as well to reach 21%. And the first 1.25 points did not stay.
 
 ## 9. What would prove us wrong, and what we did not read
 
