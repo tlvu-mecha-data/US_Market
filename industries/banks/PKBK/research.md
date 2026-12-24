@@ -16,7 +16,7 @@
 
 > Labels: **[Fact]** company filings or regulator documents · **[Inference]** our reasoning · **[Reference]** third party, not
 > verified · **[Guess]** an assumption we chose. USD; per-share numbers are for common shareholders.
-> Claude Docs (two, both still show the Dec 23 verdict, Watch at $25.90): https://claude.ai/artifact/Ancq7U5KZaQYYus5f7DRmJ and
+> Claude Docs (two, both updated 2026-12-24 to this verdict at Murphy's ask): https://claude.ai/artifact/Ancq7U5KZaQYYus5f7DRmJ and
 > https://claude.ai/artifact/Dwz6RQ9Wf6T2cs3cPfXWsd
 
 ## 0. Thesis summary
