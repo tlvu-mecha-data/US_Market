@@ -1,5 +1,13 @@
 
 
+## 2026-12-24 — LZB (La-Z-Boy) — full 10-year deep dive (Duet)
+
+- **Watch**, buy price $21.40 → **$18.22** (price $22.46, 23% above). Value $31.67 (bear $19.50, bull $41.96), MOS 30%, EV/OE 9.2x, ~13% a year expected at today's price.
+- Why lower: normal operating profit $118M (was $125M); 25% of owner earnings goes to buying and opening stores; $40M more cash set aside for the warehouse project; exit 11x → 10x.
+- Main finding: $535M put into growth in ten years added only 2-5 cents of yearly operating profit per dollar. Owned stores 171 → 230 since FY2023 while store profit fell $162M → $108M.
+- November home sales were the lowest since July 2010, and LZB has not reported since. Read the mid-February 2027 report before buying, even at the price.
+- To learn from: if orders in older stores turn up and margin goes back above 7%, the 20%-a-year price would be ~$25 and we were too cautious.
+
 ## 2026-12-24 — MOMO — Full deep dive: Buy → Too hard, reference price $3.68 (US_Market)
 
 - Price $4.14. Intrinsic $7.33 (bear $3.83, bull $14.09), nearly all of it cash. 40% margin of safety gives $4.40; 20% a year needs $3.68 if ~$110M a year is paid out.

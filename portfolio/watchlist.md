@@ -22,7 +22,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $62.76 | 2026-12-23 | $97.34 | **$60.18** | 4.3% above | 19.0% | 17.4% | 12.2% | P/B 0.92x | 2026-12-22 |
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $19.86 | 2026-12-23 | $31.11 | **$18.98** | 4.6% above | 18.6% | 17.8% | 10.3% | EV/OE 8.8x | 2026-12-21 |
-|  | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.46 | 2026-12-23 | $33.64 | **$21.40** | 4.9% above | 18.3% | 14.2% | -1.6% | EV/OE 8.4x | 2026-12-22 |
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $59.72 | 2026-12-23 | $91.34 | **$56.79** | 5.2% above | 18.7% | 17.7% | 42.8% | EV/OE 10.3x | 2026-12-18 |
 |  | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.50 | 2026-12-23 | $4.71 | **$2.37** | 5.5% above | 18.5% | 12.7% | 8.8% | P/B 0.81x | 2026-12-22 |
 |  | [GRVY](../industries/it_services/GRVY/research.md) | it_services | neutral | $72.99 | 2026-12-23 | $114.98 | **$68.99** | 5.8% above | 32.6% | — | -5.2% | EV/OE 2.4x | 2026-12-22 |
@@ -99,6 +98,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FHI](../industries/asset_managers_brokers/FHI/research.md) | asset_managers_brokers | neutral | $58.78 | 2026-12-23 | $84.25 | **$47.94** | 22.6% above | 14.6% | 26.9% | — | EV/OE 10.4x | 2026-12-19 |
 |  | [PLAB](../industries/semiconductors/PLAB/research.md) | semiconductors | neutral | $19.05 | 2026-12-23 | $26.96 | **$15.53** | 22.7% above | 10.9% | — | 0.9% | EV/OE 8.2x | 2026-12-22 |
 |  | [BCC](../industries/business_services/BCC/research.md) | business_services | neutral | $55.40 | 2026-12-23 | $90.73 | **$45.06** | 22.9% above | 14.8% | 27.3% | -45.2% | EV/OE 8.2x | 2026-12-22 |
+|  | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.46 | 2026-12-23 | $31.67 | **$18.22** | 23.3% above | 13.0% | 14.2% | -1.6% | EV/OE 9.2x | 2026-12-24 |
 |  | [CBSH](../industries/banks/CBSH/research.md) | banks | neutral | $44.86 | 2026-12-23 | $48.48 | **$36.36** | 23.4% above | 16.3% | 16.8% | 12.3% | P/B 1.60x | 2026-12-19 |
 |  | [NEXN](../industries/internet_platforms/NEXN/research.md) | internet_platforms | neutral | $10.24 | 2026-12-23 | $13.79 | **$8.28** | 23.7% above | 13.9% | — | — | EV/OE 10.6x | 2026-12-22 |
 |  | [HBAN](../industries/banks/HBAN/research.md) | banks | neutral | $13.39 | 2026-12-23 | $18.12 | **$10.81** | 23.9% above | 14.3% | 10.8% | 33.4% | P/B 1.41x | 2026-12-22 |

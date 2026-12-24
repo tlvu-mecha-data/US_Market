@@ -1,5 +1,6 @@
 # Input for tools/valuation.py
 # Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full deep dive 2026-12-24 (Duet, for Murphy). Reasons for every number: research.md section 6.
 
 ticker: "LZB"
 name: "La-Z-Boy Incorporated"
@@ -7,53 +8,57 @@ industry: "building_construction"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # recliners and upholstered furniture, made mostly in its own US plants and sold through ~370 La-Z-Boy Furniture
-                           # Galleries (company-owned and independent) plus Joybird online [Reference]; demand tied to housing turnover
-tailwind: neutral          # furniture demand weak since 2022 with low home sales [Inference]
-updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2026 (fiscal years end late April) and quarters to Q2 FY2027 (Oct 2026); Webull price. Company 10-K not read (lean pass)"
-notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. No borrowings; cash $251M at Oct 2026. Webull shows one-off charges of $21.4M in Q1 FY2027, $20.0M in Q4 FY2026, $17.4M in FY2026 and $20.6M in FY2025 (reason not read). Operating leases sit in other liabilities (~$519M non-current) and are treated as rent, not debt, as for other lean passes. SBC not shown separately; APIC rose ~$15-17M a year [Inference: SBC near that]."
+risk: medium               # debt-free, but cyclical: lost $123M in FY2009; existing home sales at a 16-year low in Nov 2026
+tailwind: neutral
+updated: "2026-12-24"
+source: "10-Ks FY2017-FY2026 (sec.gov), 10-Q Q2 FY2027 (24 Oct 2026), company releases; Webull price"
+notes: "Full 10-year deep dive 2026-12-24: buy price cut from $21.40 to $18.22. Profit follows home sales (3.49M in Nov 2026, lowest since 2010). $375M of acquisitions and $160M of capex above depreciation in FY2017-26 added almost no profit. No bank debt; rent (operating leases, $539M) is already inside operating profit, so it is not added to EV."
 
 market:
   price: 22.46  # USD per share
   price_date: "2026-12-23"
   price_source: "Webull close"
-  diluted_shares_m: 39.0   # 39.4M shares out at Oct 2026; Q2 FY2027 diluted average 39.8M
+  diluted_shares_m: 39.3   # 38.9M shares out (Webull, Dec 2026) + ~0.4M dilution; Q2 FY2027 diluted average 39.8M
 
 balance_sheet:
   period: "Q2 FY2027 (24 Oct 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
+  lease_liabilities: 0        # $539M of operating leases; rent ($107M in FY2026) is already a cost in operating profit
   cash: 251
   short_term_investments: 0
-  operating_cash_needed: 50   # [Inference]
+  operating_cash_needed: 90   # [Inference] ~2% of sales ($43M) + ~$45M still to be spent on the three-hub distribution project above normal capex. Customer deposits were $78M (Apr 2026)
   minority_interest: 12
   non_operating_assets: 0
 
 history:
-  - {year: 2021, revenue: 1734, net_income: 106, dividends: 17, buybacks_net: 35, equity_end: 773, d_and_a: 33, capex: 38, sbc: , interest_expense: 1, other_adjustments: 0}
-  - {year: 2022, revenue: 2357, net_income: 150, dividends: 28, buybacks_net: 92, equity_end: 811, d_and_a: 40, capex: 77, sbc: , interest_expense: 1, other_adjustments: 0}
-  - {year: 2023, revenue: 2349, net_income: 151, dividends: 30, buybacks_net: 2, equity_end: 942, d_and_a: 40, capex: 69, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 2047, net_income: 123, dividends: 33, buybacks_net: 42, equity_end: 1003, d_and_a: 49, capex: 54, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 2109, net_income: 100, dividends: 35, buybacks_net: 66, equity_end: 1021, d_and_a: 47, capex: 74, sbc: , interest_expense: 0, other_adjustments: 21}
-  - {year: 2026, revenue: 2127, net_income: 102, dividends: 38, buybacks_net: 51, equity_end: 1050, d_and_a: 47, capex: 76, sbc: , interest_expense: 0, other_adjustments: 17}
+  - {year: 2016, revenue: 1525, net_income: 79, dividends: 18, buybacks_net: 44, equity_end: 547, d_and_a: 27, capex: 25, sbc: 8, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 1520, net_income: 86, dividends: 21, buybacks_net: 34, equity_end: 590, d_and_a: 29, capex: 20, sbc: 9, interest_expense: 1, other_adjustments: 0}
+  - {year: 2018, revenue: 1584, net_income: 81, dividends: 22, buybacks_net: 54, equity_end: 612, d_and_a: 32, capex: 36, sbc: 9, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 1745, net_income: 69, dividends: 24, buybacks_net: 9, equity_end: 683, d_and_a: 31, capex: 48, sbc: 11, interest_expense: 1, other_adjustments: 24}
+  - {year: 2020, revenue: 1704, net_income: 77, dividends: 25, buybacks_net: 40, equity_end: 701, d_and_a: 31, capex: 46, sbc: 8, interest_expense: 1, other_adjustments: 27}
+  - {year: 2021, revenue: 1734, net_income: 106, dividends: 17, buybacks_net: 35, equity_end: 773, d_and_a: 33, capex: 38, sbc: 13, interest_expense: 1, other_adjustments: 14}
+  - {year: 2022, revenue: 2357, net_income: 150, dividends: 28, buybacks_net: 92, equity_end: 811, d_and_a: 40, capex: 77, sbc: 12, interest_expense: 1, other_adjustments: -10}
+  - {year: 2023, revenue: 2349, net_income: 151, dividends: 30, buybacks_net: 2, equity_end: 942, d_and_a: 40, capex: 69, sbc: 12, interest_expense: 0, other_adjustments: 14}
+  - {year: 2024, revenue: 2047, net_income: 123, dividends: 33, buybacks_net: 42, equity_end: 1003, d_and_a: 49, capex: 54, sbc: 14, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2109, net_income: 100, dividends: 35, buybacks_net: 66, equity_end: 1021, d_and_a: 47, capex: 74, sbc: 17, interest_expense: 0, other_adjustments: 22}
+  - {year: 2026, revenue: 2127, net_income: 102, dividends: 38, buybacks_net: 51, equity_end: 1050, d_and_a: 47, capex: 76, sbc: 16, interest_expense: 0, other_adjustments: 14}
 
 assumptions:
-  normalized_owner_earnings: 82    # UNLEVERED [Inference]. Second look 2026-12-23: operating profit before one-off charges normalized cut to ~$125M (was ~$130M):
-                                   # H1 FY2027 ~$41M vs ~$58M a year earlier (-29%), and plant-closure charges come every year. x 0.75 tax = ~$94M + D&A ~$48M - capex ~$60M. SBC inside operating profit.
+  normalized_owner_earnings: 80    # UNLEVERED [Inference]: operating profit $118M x 0.74 = $87M + D&A $50M - capex $57M (maintenance plus some new stores).
+                                   # $118M = adjusted TTM $135M - ~$9M for the weaker Q3 FY2027 guide - ~$8M of "one-off" charges that recur. SBC stays a cost.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.03                 # [Inference] housing turnover recovery vs flat sales since FY2023
+  tax_rate: 0.26
+  growth_1_5: 0.03                 # [Inference] some housing recovery; sales have only kept up with inflation since FY2016
   growth_6_10: 0.03
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.85               # dividend $0.97/yr (~4.4%) plus buybacks
+  payout_ratio: 0.75               # the other 25% (~$20M a year) buys dealers and opens stores; actual spend in FY2022-26 was about $70M a year
   holding_years: 5
-  exit_ev_oe: 11
+  exit_ev_oe: 10                   # fair for 3% growth at a 10% cost of capital
   target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:
