@@ -6,7 +6,7 @@
 | Exchange | NYSE |
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 21 look) |
 | Status | **Watch: wait** |
-| Buy price (USD/share) | **$24.98** (was $26.73). Price $29.27 on Dec 24, 17% above; $28.88 on Dec 23 |
+| Buy price (USD/share) | **$24.98** (was $26.73). Price $29.27 on Dec 24, 17% above |
 | Intrinsic value (USD/share) | **~$50** · weak case ~$28 · good case ~$76 |
 | Expected return at ~$29 | ~16% a year (weak case ~4%, good case ~25%) |
 | Risk / margin of safety | high / 40% |
@@ -27,7 +27,7 @@
 - **Losses are not coming down:** 11.9% of loans a year in the first nine months of 2026, against 11.5% a year earlier; 7.5% of loans are 30+ days late, against 7.0%.
 - **Cheap debt is ending:** $297m borrowed in 2021 at 2.4% and 3.9% is now being paid off, and the newest bond (Dec 1, 2026) costs 6.02%.
 - **The card rate cap does not reach it.** Two bills for a 36% cap on *all* consumer loans would, and the partnership is partly a way to price above state caps.
-- **Verdict:** wait for $24.98. It is cheap (0.77x tangible book, 5.9x profit) but thin: one extra point of losses costs about $1.80 a share, more than a third of normal profit.
+- **Verdict:** wait for $24.98. It is cheap (0.78x tangible book, 5.9x profit) but thin: one extra point of losses costs about $1.80 a share, more than a third of normal profit.
 - **Why the buy price fell from $26.73:** normal return on tangible equity 12%, not 13% (dearer debt, fees booked early); growth 4% then 3%, not 5% then 4%, because it cannot keep adding debt; exit at 0.85x tangible book, not 0.9x
   (the same ~7x profit).
 
@@ -154,7 +154,7 @@ What it shows [Inference]:
 
 | Item | Value |
 |---|---|
-| Tangible book | $345.0m / ~9.25m shares = $37.30 → 0.77x at $28.88 |
+| Tangible book | $345.0m / ~9.25m shares = $37.30 → 0.78x at $29.27 |
 | Normal return on tangible equity / EPS | 12% / $4.48 |
 | Growth | 4% for five years, then 3% |
 | Exit | 0.85x tangible book = ~7x normal profit (year-ends since 2018 mostly ~5-9x) |

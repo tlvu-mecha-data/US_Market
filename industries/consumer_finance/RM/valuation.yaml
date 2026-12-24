@@ -15,8 +15,8 @@ source: "SEC 10-Q Q3 2026, 10-K FY2025 (parts), 10-Ks and Q4 releases FY2014-FY2
 notes: "Full 10-year deep dive 2026-12-24 (Duet), replaces Dec 21 ($26.73). Tangible book: equity 381.4 less goodwill and intangibles 36.4 = 345.0 / ~9.25m diluted = $37.30. 2026 profit is flattered by bank-partnership fees booked up front (~$3m of Q3 net income, ~$5m guided for Q4). equity_end = reported year-end equity (the Dec 21 file used book per share x average shares, too high)."
 
 market:
-  price: 28.88  # USD per share
-  price_date: "2026-12-23"
+  price: 29.27  # USD per share
+  price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 9.25   # [Inference] ~9.19m outstanding Sep 30, 2026 plus stock awards; 9.36m was the Q3 average, before all of the quarter's buyback
 

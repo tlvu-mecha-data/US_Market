@@ -48,7 +48,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NICE](../industries/software/NICE/research.md) | software | neutral | $89.83 | 2026-12-24 | $126.83 | **$78.20** | 14.9% above | 16.1% | — | 109.6% | EV/OE 10.8x | 2026-12-22 |
 |  | [DSWL](../industries/materials/DSWL/research.md) | materials | neutral | $2.97 | 2026-12-24 | $4.68 | **$2.57** | 15.4% above | — | 8.3% | 8.7% | EV/OE -6.3x | 2026-12-23 |
 |  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $97.65 | **$66.01** | 15.4% above | 16.2% | 56.9% | 29.2% | EV/OE 15.3x | 2026-12-22 |
-|  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $28.88 | 2026-12-23 | $50.01 | **$24.98** | 15.6% above | 15.9% | 16.2% | 24.2% | P/B 0.77x | 2026-12-24 |
 |  | [PFBC](../industries/banks/PFBC/research.md) | banks | neutral | $89.27 | 2026-12-24 | $114.60 | **$77.09** | 15.8% above | 16.3% | 20.4% | 19.1% | P/B 1.34x | 2026-12-23 |
 |  | [PLBC](../industries/banks/PLBC/research.md) | banks | neutral | $51.25 | 2026-12-24 | $64.80 | **$44.15** | 16.1% above | 16.3% | 19.5% | 10.3% | P/B 1.36x | 2026-12-23 |
 |  | [GAIN](../industries/asset_managers_brokers/GAIN/research.md) | asset_managers_brokers | neutral | $13.86 | 2026-12-24 | $18.48 | **$11.93** | 16.2% above | 15.6% | 18.8% | 20.1% | P/B 0.84x | 2026-12-23 |
@@ -61,6 +60,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [APT](../industries/medical_devices/APT/research.md) | medical_devices | neutral | $6.49 | 2026-12-24 | $7.96 | **$5.57** | 16.5% above | 12.6% | — | -51.9% | EV/OE 9.5x | 2026-12-23 |
 |  | [INTR](../industries/banks/INTR/research.md) | banks | neutral | $4.07 | 2026-12-24 | $6.22 | **$3.48** | 16.8% above | 16.1% | 5.5% | 145.6% | P/B 0.84x | 2026-12-23 |
 |  | [UBER](../industries/internet_platforms/UBER/research.md) | internet_platforms | tailwind | $61.67 | 2026-12-24 | $88.66 | **$52.63** | 17.2% above | 15.4% | 54.6% | — | EV/OE 19.2x | 2026-12-22 |
+|  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.27 | 2026-12-24 | $50.01 | **$24.98** | 17.2% above | 15.5% | 16.2% | 24.2% | P/B 0.78x | 2026-12-24 |
 |  | [VLGEA](../industries/retail/VLGEA/research.md) | retail | neutral | $35.32 | 2026-12-24 | $48.40 | **$30.08** | 17.4% above | 14.1% | 11.4% | 24.3% | EV/OE 9.2x | 2026-12-22 |
 |  | [MC](../industries/asset_managers_brokers/MC/research.md) | asset_managers_brokers | neutral | $45.38 | 2026-12-24 | $55.69 | **$38.55** | 17.7% above | 15.3% | 36.2% | — | EV/OE 14.0x | 2026-12-22 |
 |  | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.52 | 2026-12-24 | $30.01 | **$13.17** | 17.9% above | 15.5% | 31.5% | — | P/B 1.46x | 2026-12-21 |
