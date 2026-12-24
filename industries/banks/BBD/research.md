@@ -16,7 +16,7 @@
 > Labels: **[Fact]** company filing · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. R$ = Brazilian reais. Exchange rate used: **R$5.65 per dollar** (market close R$5.6476, official rate
 > R$5.6568, Dec 23, 2026 [Reference]). Section 9 lists what we could not open.
-> Claude Doc: https://claude.ai/artifact/KmiYWjDwwYuVXbJCdj5uyz
+> Claude Doc: https://claude.ai/artifact/KmiYWjDwwYuVXbJCdj5uyz (still the Dec 22 version with the old $2.59 buy price)
 
 ## 0. The answer in short
 
