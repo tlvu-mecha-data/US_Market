@@ -20,7 +20,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [YMM](../industries/software/YMM/research.md) | software | tailwind | $9.10 | 2026-12-24 | $14.06 | **$8.41** | 8.2% above | 16.1% | — | — | EV/OE 9.0x | 2026-12-22 |
 |  | [ZUMZ](../industries/retail/ZUMZ/research.md) | retail | headwind | $11.27 | 2026-12-24 | $17.22 | **$10.33** | 9.1% above | 21.6% | 2.9% | — | EV/OE 4.9x | 2026-12-22 |
 |  | [BOSC](../industries/tech_hardware/BOSC/research.md) | tech_hardware | neutral | $3.85 | 2026-12-24 | $6.86 | **$3.53** | 9.1% above | 17.0% | — | 41.1% | EV/OE 8.4x | 2026-12-23 |
 |  | [JILL](../industries/apparel_luxury/JILL/research.md) | apparel_luxury | neutral | $11.62 | 2026-12-24 | $24.25 | **$10.62** | 9.4% above | 17.5% | 66.3% | — | EV/OE 5.3x | 2026-12-22 |
@@ -231,6 +230,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ARCC](../industries/asset_managers_brokers/ARCC/research.md) | asset_managers_brokers | neutral | $18.29 | 2026-12-24 | $18.61 | **$12.76** | 43.3% above | 10.8% | 12.7% | 6.6% | P/B 0.95x | 2026-12-22 |
 |  | [HBCP](../industries/banks/HBCP/research.md) | banks | neutral | $56.88 | 2026-12-24 | $60.55 | **$39.64** | 43.5% above | 11.3% | — | — | P/B 0.99x | 2026-12-23 |
 |  | [FBIZ](../industries/banks/FBIZ/research.md) | banks | neutral | $65.33 | 2026-12-24 | $70.47 | **$45.52** | 43.5% above | 11.3% | 15.7% | 25.0% | P/B 1.39x | 2026-12-23 |
+|  | [YMM](../industries/software/YMM/research.md) | software | neutral | $9.10 | 2026-12-24 | $11.53 | **$6.34** | 43.5% above | 11.0% | 7.0% | — | EV/OE 12.0x | 2026-12-24 |
 |  | [BPOP](../industries/banks/BPOP/research.md) | banks | neutral | $131.37 | 2026-12-24 | $140.80 | **$91.52** | 43.5% above | 11.2% | 15.2% | 17.1% | P/B 1.33x | 2026-12-22 |
 |  | [WTFC](../industries/banks/WTFC/research.md) | banks | neutral | $131.46 | 2026-12-24 | $130.81 | **$91.57** | 43.6% above | 11.6% | 11.3% | 20.3% | P/B 1.29x | 2026-12-22 |
 |  | [LFVN](../industries/food_household/LFVN/research.md) | food_household | neutral | $3.56 | 2026-12-24 | $4.17 | **$2.48** | 43.6% above | 7.2% | 17.2% | — | EV/OE 8.2x | 2026-12-22 |

@@ -4532,3 +4532,11 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - For it: profitable every year since 2008, 16% leverage capital, 0.28% of loans not paying, bought back stock below book.
 - Lesson: run gate 1 before setting a price. Three earlier looks found the open orders and only raised the margin of safety.
 - To learn from: if the orders end in 2027 and ROE stays at 15%, $24 was too low (20% price about $31).
+
+## 2026-12-24 — YMM (Full Truck Alliance) — full deep dive since the 2021 listing (Duet): Watch, buy $8.41 → $6.34, wait
+- Price $9.10 (Dec 24 close), about 44% above. Value $11.53 (weak $5.07, good $16.84), MOS 40%, EV/OE 12.0x, ~11% a year expected before US tax.
+- Why lower: cash counted as it is paid out and not on day one (−$1.47), dollars at 90% and yuan at 60% (−$0.51), lower normal profit and 28% tax (−$1.09); a stronger yuan and a 12x exit add back about $1.
+- Main finding: ~RMB 720M of the RMB 834M rise in Q3 operating profit came from the freight invoicing line, where value-added tax net of local grants fell. ~29% of last-12-months operating profit sits there; we count half.
+- Not Too hard: each line can be valued, dollars are mostly outside China, dividends are paid every quarter. Close to it: 77% of votes with one person, fees on truckers under pressure since 2021.
+- Lesson: for a Chinese platform that invoices for its users, split out tax and grants before trusting the profit trend.
+- To learn from: invoicing margin above RMB 400M a quarter through 2027 with grants near zero would mean $6.34 was too low (~$7.00).
