@@ -7,6 +7,7 @@
 - Main findings: ~$23 a share kept since 2022, yet EPS went $9.71 → $9.11. 26% of loans go to other lenders, where two alleged-fraud loans cost $152.5M in Q1 2026. Investor real-estate charge-offs are separate: $85.4M in nine months.
 - Fails the retained test ($0.12-0.14) and narrowly fails the bank stress test. Close to Too hard; one more false-collateral loss moves it there.
 - To learn from: if charge-offs drop under 0.30% and ROE returns to 14%, the 20%-a-year price is ~$65 and we were too cautious.
+- Follow-up the same day: the 2016–2019 and 2021–2024 annual reports were opened. Verdict and $52.36 unchanged, but closer to Too hard: loans grew 44% in 2021 while the reserve was cut, and the reserve on loans to lenders was 0.08% in 2024.
 
 ## 2026-12-24 — LZB (La-Z-Boy) — full 10-year deep dive (Duet)
 

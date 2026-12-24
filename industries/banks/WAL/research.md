@@ -4,7 +4,7 @@
 |---|---|
 | Industry | banks (regional, national niche lines; Phoenix, Arizona) |
 | Exchange | NYSE |
-| Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the short write-up of 2026-12-22) |
+| Updated | 2026-12-24 (full 10-year deep dive, Duet; same day: the 2016–2019 and 2021–2024 annual reports added, section 4.6) |
 | Status | **Watch** (wait). Close to Too hard: see gate 1 and section 7 |
 | Intrinsic value (USD/share) | **$88.81** base (bear $56, bull $112) |
 | Buy price (USD/share) | **$52.36** (was $60.18). Price $62.76 at the 2026-12-23 close, 20% above; $63.54 at 10:23 AM ET on 2026-12-24 |
@@ -59,7 +59,8 @@
 ### 1.3 Capital needs
 
 Growth needs equity. Assets went from $17.2B (2016) to $36.5B (2020) to $92.8B (2025) to $98.1B (Sep 2026). That took nearly all
-profit plus ~$819M of new stock in 2021. [Fact: 10-K FY2020, FY2025; Webull cash flow]
+profit plus new stock: $56M of common in 2016, **$540M of common and $295M of preferred in 2021, and $158M of common in 2022**.
+[Fact: 10-K FY2016, FY2021, FY2023 cash flows]
 
 ## 2. Industry and competitive position
 
@@ -104,10 +105,10 @@ knowledge failed twice in one year. [Inference]
 Shares more than doubled in two years. Ten clean years (2013–2023) came after a real-estate bust, in a period with no
 long recession. Low losses in 2016–2022 are therefore weak proof of good lending.
 
-**March 2023:** deposits fell $6.1B (11%) in the quarter, from $53.6B to $47.6B. Only ~68% of deposits were insured at March 31,
-"significantly higher" than at year-end; the company gave no year-end figure in that release. Borrowings rose from $6.3B to $15.9B and it took $109.7M
+**March 2023:** deposits fell $6.1B (11%) in the quarter, from $53.6B to $47.6B. **At the end of 2022, $29.5B of deposits were uninsured, 55% of the
+total** (56% in 2021). Insured or collateralised deposits were only 47%; they rose to 80% by the end of 2023. Borrowings rose from $6.3B to $15.9B and it took $109.7M
 of after-tax repositioning charges. The share price touched about $7. It survived and stayed profitable for the year.
-[Fact: company release of April 2023, Q1 2023 results; Webull prices]
+[Fact: 10-K FY2022 and FY2023, Q1 2023 results; Webull prices]
 
 ## 3. Management and capital allocation
 
@@ -133,7 +134,8 @@ Spoken candor is fair and late; written candor is weak. The January comment cost
 ### 3.3 Where the money went
 
 - 2019–2025 dividends ~$979M. First dividend was in 2019. Now $0.46 a quarter (2.9%). [Fact; Reference for the last raise]
-- AmeriHome (2021), paid partly with ~$819M of net new stock. [Fact: Webull cash flow]
+- AmeriHome (April 2021): $1.02B in cash, net of cash acquired, helped by the $835M of common and preferred stock sold that year. 2.3M of the
+  common shares went at $91.00. [Fact: 10-K FY2021]
 - Buybacks: 2.8M shares at $42.53 (2019); 0.8M at $80.82 (2025); 1.9M at $76.62 (nine months 2026). New $400M plan approved
   December 2026, about 6% of the company. Buying below book value is good for owners; the 2025–26 purchases were 21–29% above
   today's price. [Fact; Reference: Benzinga for the new plan]
@@ -212,7 +214,7 @@ counterparties, outside validation. We cannot check this from outside. [Referenc
 - Unrealised bond losses in equity: $786M, up from $344M at the end of 2025. That is why common book grew only 1.4% in nine
   months. Another $246M on held-to-maturity bonds is not in book value.
 - Preferred stock $295M, plus $293M of preferred in a property subsidiary. Both rank ahead of common shareholders.
-- Uninsured deposits: $22.9B at the end of 2025 (30%), up from $17.6B a year before. Cash and unused borrowing lines (~$48B) cover them about
+- Uninsured deposits: $15.2B (2023), $17.6B (2024), $22.9B at the end of 2025 (30%). Cash and unused borrowing lines (~$48B) cover them about
   twice over. Much better prepared than in 2023, but uninsured money is growing again. [Fact: 10-K FY2025]
 - Assets are $98B. Passing $100B brings extra rules; the company puts the cost at $25–30M a year. [Reference: call]
 
@@ -233,6 +235,48 @@ charge-offs would cost $1.2–1.8B a year: survivable, but likely with no buybac
 **Watch or Too hard?** Two amber lights on gate 1 and a narrow fail on gate 3 are not a clear disqualification, and we can put
 numbers on the losses. So we keep Watch, with the largest margin of safety and lower inputs. If one more collateral-fraud loan
 appears, it goes to Too hard (section 7).
+
+### 4.6 What the 2016–2019 and 2021–2024 annual reports add [Fact: the 10-K of each year, unless marked]
+
+**Growth was extreme just before the trouble.**
+
+| End of year | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+|---|---|---|---|---|---|---|---|---|---|
+| Loans, $B | 13.2 | 15.1 | 17.7 | 21.1 | 27.1 | 39.1 | 51.9 | 50.3 | 53.7 |
+| Growth | | 14% | 17% | 19% | 28% | **44%** | **33%** | −3% | 7% |
+
+In 2021 loans grew 44% while the loss reserve was *cut* from $279M to $253M. Most of the 2021 growth was home loans ($6.9B) and lending
+to private-equity funds ($2.7B). By our gate 1 the bank was Too hard in 2020–2022. It is not on the last three years.
+
+**The reserve on loans to lenders was almost nothing.** "Warehouse lending" covers lines to mortgage companies and note-finance loans.
+
+| End of year | 2021 | 2022 | 2023 | 2024 |
+|---|---|---|---|---|
+| Warehouse loans, $M | 5,156 | 5,561 | 6,618 | 8,207 |
+| Loss reserve on them, $M | 3.0 | 8.4 | 5.8 | 6.4 |
+| Reserve, % | 0.06% | 0.15% | 0.09% | 0.08% |
+
+The 2024 report says the collateral base of these loans is "tightly monitored and controlled by the Company". The next year it found that one
+note-finance borrower had allegedly not given the first-lien collateral. The $26.1M charge-off on that loan alone is four times the whole 2024 reserve
+for the group. [Fact for the numbers; Inference that the Cantor loan sat in this group, because it was a note-finance line]
+The reports list this lending as a concentration every year from 2016, but none of the eight warned of double-pledged or false collateral as a risk of it.
+
+**Stable deposits cost a lot.** Earnings credits and referral fees went from $163M (2022) to $423M (2023) to $669M (2024).
+Free deposits fell from 45% of the total (2021) to 26% (2023) and 28% (2024). That is a lasting cut to profit, and it is in our 12.5% ROE already.
+
+**Problem property loans are not new.** At the end of 2023, hotel and other investor property loans were $454M of $719M of problem loans (63%).
+
+**Dealings with insiders: one to note, now closed.** In 2022 loans to related parties went from zero to $172M, with $476M of commitments, and the bank bought $914M
+of home loans from related parties. The balance was tied to one former director and their businesses. The proxies name one non-independent outside
+director, Patricia Arvielo, president of New American Funding, a mortgage lender; Arvielo left the board in April 2023. [Fact; Inference that both refer to
+the same person] None of the loans went bad and all were repaid in 2023. Commitments were $82M at the end of 2024. Before 2022 they were small
+($47M in 2016, $11M in 2019).
+
+**In its favour:** problem assets were 15.1% of capital plus reserves in 2015 and 9.4% in 2018, so today's 12.6% is not outside its history. No
+report shows a material weakness or an open regulatory order. The GE hotel loans ($1.27B, bought in 2016) had no large losses through 2019.
+
+**Effect on the verdict:** none on the number. The reserve adjustment (0.93% → 1.15%, $135M) and the 12.5% ROE already allow for a thin reserve and
+dear deposits. It does move the case closer to Too hard: ten clean years were partly growth and thin reserves, not proof of careful lending.
 
 ## 5. Invert: what makes this investment fail?
 
@@ -296,19 +340,18 @@ $10. ROE 14% with a 1.3x exit gives ~$65.
 **Next check:** Q4 2026 results, expected in the second half of January 2027 [Inference from last year's date]. Look at charge-offs without fraud, non-paying business
 loans, repossessed property, the reserve and 2027 growth targets.
 
-## Sources read, and what could not be opened
+## Sources read, and what could not be read
 
 | Document | Read |
 |---|---|
 | 10-Q Q3 2026 | Discussion and tables read in full |
 | 10-Q Q1 2026 | Fraud, charge-off and legal sections |
 | 10-K FY2025 | Main sections and tables |
-| 10-K FY2020 | Five-year table (covers 2016–2020) |
-| 10-K FY2012 | Five-year table (covers the crisis) |
-| Proxy 2026 | Pay, ownership, bonus plan; the table of bonus weights was not read |
+| 10-K FY2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024 | All eight opened. Business and most risk factors; then loan mix, reserves, problem loans, deposits, related parties, stock issues and controls found by search. Not read page by page |
+| 10-K FY2020, FY2012 | Five-year tables (2016–2020 and the crisis) |
+| Proxy 2026; proxies 2023 and 2024 | Pay, ownership, bonus plan (not the table of bonus weights); director independence |
 | Releases for 2023–2026, Jan–Oct 2026 call summaries, Sep 2026 conference summary | Read; calls through third parties |
 | Webull statements FY2016–FY2025, insider trades, prices | Cross-check |
 
-**Not opened:** the full annual reports for 2016–2019 and 2021–2024 (numbers for those years come from the later five-year table,
-the FY2025 report, releases and Webull); the court papers in the two fraud cases; the regulator's detailed bank reports. The share of insured
-deposits at the end of 2022 was not found.
+**Not read:** the court papers in the two fraud cases, the regulator's detailed bank reports, and the related-party pages of the 2023 and 2024 proxies
+(cut off by the reader). The annual reports do not say what share of deposits was insured before 2020.
