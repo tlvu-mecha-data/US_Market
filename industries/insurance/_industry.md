@@ -130,12 +130,13 @@ P/B = Webull close 2026-12-17 / book value per share Q3 2026.
 
 | Ticker | Revenue | Growth | Net margin | Operating cash ÷ profit | Marketing ÷ revenue | Service fees ÷ revenue | P/E TTM | Call |
 |---|---|---|---|---|---|---|---|---|
-| YB | 4,373 | +33% | 30% | 114% | 51% | 67% | 2.6 | See `YB/` (deep dive under way) |
+| YB | 4,373 | +33% | 30% | 114% | 51% | 67% | 2.6 | Too hard, reference $16.64 |
 | WDH | 3,978 | +43% | 14% | 43% | 28% (45% in 9M 2026) | 25% (37% in Q3 2026) | 4.6 | Too hard, reference $0.77 |
 | HUIZ | 1,582 | +27% | 0.2% | n/m | 14% | small | 5.2 | Too hard |
 
-These bear no underwriting risk. All depend on bought internet traffic and on fees from insurers, and share one risk: Chinese rules on filed
-commission rates, online marketing (in force 30 Sep 2026) and a pending draft on online insurance [Reference].
+These bear no underwriting risk. All depend on bought internet traffic and on fees from insurers, and share one risk: the Chinese regulator
+bans commissions disguised as technical service fees (notices of 30 Sep 2025 and 19 Aug 2026; expense rules from 1 Jan 2027), on top of
+online marketing rules (30 Sep 2026) and a draft on online insurance. Look at the group again after the first half of 2027.
 
 ## 4. Deep dives (2026-12-18, lean)
 

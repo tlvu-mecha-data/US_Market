@@ -1,62 +1,76 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py
+# Units: USD millions, converted at 6.7045 yuan per US$. Price: USD per ADS (1 ADS = 6 shares). Shares: millions of ADS, diluted.
 ticker: YB
 name: Yuanbao Inc.
 industry: insurance
 type: operating
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'Can''t predict earnings 5-10 years out: 67% of 2025 revenue is system-service fees from insurers,
+  and China''s regulator bans hidden commissions paid as technical service fees (Sept 2025 notice, Aug 2026 plan,
+  expense rules from Jan 1, 2027); management gives no 2027 guidance. Also: control weakness open since the IPO,
+  auto-deduction complaints, founder has 90.6% of votes. Reference buy price only.'
 risk: high
 tailwind: neutral
-updated: '2026-12-23'
-source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23; owner earnings: see notes (USD millions). History rows
-  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
-notes: "Not an insurer: Yuanbao is a Beijing online insurance distributor (broker) earning commissions from insurers, filed under insurance as the closest allowed industry. Reports in yuan (CNY); price\
-  \ is per ADS. Shares 46.08m are ADS equivalents (276.48m ordinary shares / 6 [Inference: the ratio matches Webull's per-ADS indicators exactly]); rate ~7.14 yuan per dollar implied by Webull's USD TTM\
-  \ EPS (my calculation). TTM EPS $4.58 per ADS (2.6x); four quarters to June 2026 net income R\xA51,508m on revenue R\xA55,041m. Q3 2026 adjusted EPS $1.49 per ADS on revenue $214.2m (Benzinga, Dec 17);\
-  \ Webull statements stop at June 30, 2026. Book $12.10/ADS (0.99x). Dividend $1.26 per ADS (10.5%) announced with Q1 2026 results, plus a $15m buyback. Revenue R\xA5471m (2021) to R\xA54,373m (2025);\
-  \ losses for common holders in 2021-23 came from preferred-share charges before the listing (net income itself positive from 2022). Owner earnings build: TTM operating income R\xA51,637.5m taxed at 25%\
-  \ (actual TTM rate ~12%) = R\xA51,228m, about $172m [Inference]. June 30, 2026: cash and short-term investments R\xA55,136m (~$719m), no debt, current liabilities R\xA51,995m (accrued R\xA51,193m); I\
-  \ count only cash net of all current liabilities, ~R\xA53,142m or ~$440m [Inference]. EV ~$113m is under 1x owner earnings. Risk screen: Webull news shows only results, the dividend/buyback and a Citigroup\
-  \ neutral initiation ($21.80 target, Feb 2026); no going-concern, delisting, reverse-split or auditor items found; the Q3 6-K exhibits and the 20-F were not read, so the company structure (VIE), PCAOB\
-  \ and China insurance-regulation risks were not checked; price fell 40% from the 52-week high of $19.98."
+updated: '2026-12-24'
+source: 20-F FY2025 (filed 2026-04-30), prospectus 424B4 (2025-04-30), 6-K Q3 2026 (2026-12-17), SEC EDGAR; Webull
+  price
+notes: 'Full deep dive 2026-12-24 from the 20-F FY2025, IPO prospectus, quarterly 6-Ks and Forms 144/13G. Too hard;
+  the valuation is a REFERENCE only. All yuan converted at 6.7045 per US$ (rate used in the Q3 2026 release), history
+  included, so growth is yuan growth. Net income = company-level net income before preferred-share accretion; equity
+  = ordinary equity plus convertible preferred before the April 2025 listing (RMB853.6m 2023, 1,787.1m 2024, 3,346.3m
+  2025). Owner earnings $78m = TTM operating income RMB1,784.5m, less two-thirds of TTM system-service revenue (RMB3,348.6m)
+  lost to the fee rules with half of the loss offset by lower marketing spend, taxed at 22% [Guess]. If fees hold
+  the same method gives $208m; if they vanish, about $13m. Net cash $456m = cash, deposits and short-term investments
+  excluding restricted cash, less ALL current liabilities, deferred tax and leases = RMB3,396m, less a 10% haircut
+  for China withholding tax. Shares: 288.5m diluted / 6 = 48.08m ADS (Q3 2026). October private buyback (591,000
+  ADS, $6.5m) is after the balance sheet date and left out of both cash and shares.'
 market:
-  price: 12.01  # USD per share
-  price_date: "2026-12-23"
-  price_source: "Webull close"
-  diluted_shares_m: 46.08
+  price: 12.01
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 48.08
 history:
 - year: 2023
-  revenue: null
-  net_income: -7.3856
+  revenue: 305.0
+  net_income: 30.3
   dividends: 0
-  buybacks_net: null
-  equity_end: 18.9344
+  buybacks_net: 0
+  equity_end: 127.3
+  d_and_a: 0.5
+  capex: 0.7
+  sbc: 5.5
 - year: 2024
-  revenue: null
-  net_income: 9.6698
+  revenue: 489.9
+  net_income: 129.1
   dividends: 0
-  buybacks_net: null
-  equity_end: 39.6423
+  buybacks_net: 0
+  equity_end: 266.6
+  d_and_a: 0.5
+  capex: 0.5
+  sbc: 9.5
 - year: 2025
-  revenue: null
-  net_income: 42.1473
+  revenue: 652.3
+  net_income: 195.0
   dividends: 0
-  buybacks_net: null
-  equity_end: 72.6189
+  buybacks_net: 0
+  equity_end: 499.1
+  d_and_a: 0.6
+  capex: 2.8
+  sbc: 11.1
 balance_sheet:
+  period: Q3 2026 (30 Sep 2026)
   short_term_debt: 0
   long_term_debt: 0
   lease_liabilities: 0
-  cash: 440
+  cash: 456
   short_term_investments: 0
   minority_interest: 0
 assumptions:
-  normalized_owner_earnings: 80
+  normalized_owner_earnings: 78
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
+  tax_rate: 0.22
   growth_1_5: 0.0
   growth_6_10: null
   terminal_growth: 0.03

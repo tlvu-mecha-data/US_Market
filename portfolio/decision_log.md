@@ -4333,5 +4333,12 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Price $1.00 (Webull, Dec 23). Asked by Murphy: deep dive on every name at its buy price.
 - Why: growth is bought (marketing 24% → 45% of revenue, operating profit only +15% in 9M 2026); profit is not turning into cash (43% in 2025, net cash down RMB809M in 9M 2026); 37% of revenue is an unexplained fee line in regulators' sights; ROE 9.7%; kept money earned nothing (profit 2022 RMB608M, 2025 RMB569M).
 - Correction to the third look: most cash was offshore at the parent, and long-term investments were missing from the value. Both help the value, but lower owner earnings ($29.8M from $37.8M) and treating the cash as staying inside the company outweigh them.
-- Better in the same business: YB (29.9% net margin, cash 114% of profit). Same rule risk; own deep dive under way.
+- Same business, better run: YB (29.9% net margin, cash 114% of profit), also moved to Too hard today for the same fee-rule risk.
 - Look again after the FY2026 annual report (April 2027).
+
+## 2026-12-24 — YB (Yuanbao) — full deep dive: Watch $17.21 → Too hard (US_Market)
+- Read the 20-F, prospectus, SEC letters, all quarterly reports and holder filings. Price $12.01 (Dec 23 close); reference buy price $16.64, not a signal.
+- Why: 67% of 2025 revenue is system-service fees; the regulator bans commissions disguised as technical service fees and new expense rules start Jan 1, 2027. Exposure not disclosed, no 2027 guidance. Value runs from $8 to $63 on that one unknown (rule 2).
+- Also: control weakness open since the IPO, auto-deduction complaints (allegations), 90.6% founder votes, cash mostly in China.
+- What could make this wrong: fees hold and the stock is worth several times the price. Check after H1 2027 results.
+- Lesson: "below the buy price" from a quick look rested on a fee whose legality had not been checked. Read the regulation section of the annual report before setting a buy price on a Chinese company.

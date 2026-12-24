@@ -115,8 +115,9 @@ receivables and contract assets rose from RMB1,423M (2024) to RMB2,362M (2025) a
 | Latest quarter (Q3 2026) | revenue +40%, profit −6% | revenue +24%, profit +21%, cash 128% of profit | only premiums disclosed (+11% in 9M) |
 | P/E TTM, 23 Dec 2026 (Webull) | 4.6 | 2.6 | 5.2 |
 
-**Yuanbao is the better business and is also cheaper.** It gets paid quickly, has no crowdfunding losses and turns 30% of sales into
-profit. It shares the same rule risk and has its own deep dive. We found no reason to own Waterdrop instead [Inference].
+**Yuanbao is better run and also cheaper.** It gets paid quickly, has no crowdfunding losses and turns 30% of sales into
+profit. It depends even more on service fees (67%), and its own deep dive today also ended in Too hard for that reason (`../YB/research.md`). We found no reason to own Waterdrop
+instead [Inference].
 
 ### 2.2 Moat: thin
 
@@ -139,6 +140,13 @@ Q3 2026 call]. But it no longer reports total first-year premiums, so nobody out
 - [Fact: 20-F] Actual commission must match the rate insurers file ("consistency of reporting and actual"). This may cut commission
   rates. The company says third-party traffic channels may be judged non-compliant. It has been fined before, for unregistered
   staff and disclosure failures among others.
+- **The ban on disguised commissions.** On 30 September 2025 the regulator told property insurers not to pay commissions indirectly through
+  "publicity fees, technical support fees, loss prevention fees" [Fact: Yuanbao 20-F FY2025]. Its action plan of 19 August 2026 repeats the ban, names
+  **technical service fees**, and targets unreasonable platform traffic fees
+  ([document, Shanghai financial bureau](https://jrj.sh.gov.cn/YWTBZCCX166/20260824/ac3c4c34d28847c4b0970fe23067e042.html)). New expense-booking rules start on
+  1 January 2027 [Reference: 21jingji 2026-11-17, see `../YB/research.md`]. Waterdrop's fee line **tripled in the very quarter after the first
+  notice** (RMB196M in Q3 2025, RMB640M in Q4). That doesn't prove the fees are disguised commission, but it is the question to answer. We did
+  not find the September 2025 notice mentioned in Waterdrop's own 20-F.
 - [Reference: Eastmoney 2026-09-26] New rules on online marketing of financial products took effect on 30 Sep 2026: no "free"
   bait, no silent deductions. Platforms without an insurance licence may not sell insurance disguised as "technical service fees".
   Waterdrop itself holds a brokerage licence, so this may hit its traffic partners first [Inference].
@@ -284,8 +292,8 @@ to **$0.77**. We entered it by hand in `valuation.yaml`.
 ## 7. Decision
 
 **Too hard.** Rule 2: we can't say what Waterdrop will earn in 2031 within a useful range, because the line that carries all its growth
-is one year old at this size, unexplained, and in regulators' sights. It also fails the kept-money test and averages under 10% on equity. If you
-want a Chinese online insurance seller, study Yuanbao first.
+is one year old at this size, unexplained, and in regulators' sights. It also fails the kept-money test and averages under 10% on equity. The other
+Chinese online seller we studied, Yuanbao, is also Too hard because of the same fee rules.
 
 **Corrections to `third_look.md`:**
 - It said only 3% of the cash (RMB89M) sat at the listed parent. The parent also held about RMB2.28bn of investments at end-2025, so most of the cash
@@ -296,7 +304,7 @@ want a Chinese online insurance seller, study Yuanbao first.
 
 **Look again when** (all three, most likely after the FY2026 annual report in April 2027):
 1. FY2026 operating cash flow is at least 80% of net profit, with receivables and contract assets below RMB2.6bn.
-2. The final online insurance rules are out and technical service income holds for two quarters after them.
+2. The final online insurance rules are out, and technical service income holds for two quarters after the new expense rules of 1 January 2027.
 3. The company explains who pays these fees, or publishes total first-year premiums again.
 
 ## Sources read
