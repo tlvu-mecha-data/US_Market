@@ -7,51 +7,53 @@ industry: "internet_platforms"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # profitable only since 2025; ads are ~90% of sales; traffic partly comes from Google search; young public company
-tailwind: tailwind
-updated: "2026-12-22"
-source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
-notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). IPO March 2024; 2024 loss mostly IPO stock pay. Pays almost no tax yet (old losses). Cash and securities $3.03B, no debt. Buybacks $325M in Q2-Q3 2026."
+risk: high                 # profit only since 2025; about 59% of daily users come without logging in, mostly sent by Google, and that flow is shrinking fast; two data deals near their end
+tailwind: neutral          # was tailwind: ad demand is strong, but search now sends fewer people
+updated: "2026-12-24"
+source: "Prospectus (Mar 2024), 10-Ks FY2024 and FY2025, Q3 2026 10-Q, 2026 proxy and quarterly shareholder letters by section; Q3 2026 call; press on the Google and OpenAI deals; Webull price"
+notes: "Full deep dive 2026-12-24 (Duet), since the 2024 listing. Buy price $106.01 -> $74.90. US logged-in users flat at 23M for seven quarters while ad price rose 34%: growth comes from more money per user. Search visits falling by over 1M a week in October 2026; company is testing a login wall. Google data deal in its final 120 days from Jan 1, 2027. Close to Too hard."
 
 market:
   price: 115.27  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 201.9  # Q3 2026 diluted average (Webull)
+  diluted_shares_m: 206.3  # 193.1 out on Oct 28, 2026 plus 9.6 options and 3.6 staff shares (all counted, no credit for option money)
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
+  lease_liabilities: 0            # rent ($26M owed) is already a cost in owner earnings
   cash: 1357.6
   short_term_investments: 1675.8
   operating_cash_needed: 200
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 350       # old tax losses and credits, worth ~$779M in the notes, counted at under half: they are used up over years [Inference]
 
 history:
-  - {year: 2022, revenue: 666.7, net_income: -158.6, dividends: 0, buybacks_net: -7.0, equity_end: 1474.4, d_and_a: 8.0, capex: 6.2, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 804.0, net_income: -90.8, dividends: 0, buybacks_net: -8.4, equity_end: 1440.6, d_and_a: 13.7, capex: 9.7, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 1300.2, net_income: -484.3, dividends: 0, buybacks_net: -689.0, equity_end: 2130.7, d_and_a: 15.6, capex: 6.2, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 2202.5, net_income: 529.7, dividends: 0, buybacks_net: -25.1, equity_end: 2929.0, d_and_a: 15.9, capex: 6.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 666.7, net_income: -158.6, dividends: 0, buybacks_net: -7.0, equity_end: 1474.4, d_and_a: 8.0, capex: 6.2, sbc: 55.3, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 804.0, net_income: -90.8, dividends: 0, buybacks_net: -8.4, equity_end: 1440.6, d_and_a: 13.7, capex: 9.7, sbc: 47.6, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1300.2, net_income: -484.3, dividends: 0, buybacks_net: -689.0, equity_end: 2130.7, d_and_a: 15.6, capex: 6.2, sbc: 801.6, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2202.5, net_income: 529.7, dividends: 0, buybacks_net: -25.1, equity_end: 2929.0, d_and_a: 15.9, capex: 6.7, sbc: 343.2, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 800 # UNLEVERED. Q3 2026 operating profit $262M x 4 = ~$1,046M (TTM $908M) taxed at a normal 23%
-                                 # (it pays ~2% now thanks to old losses) -> ~$805M. GAAP operating profit already counts stock pay
-                                 # (~$370M a year). Interest on the $3.0B cash left out (cash is taken off EV) [Inference]
+  normalized_owner_earnings: 740 # 2026 operating profit ~$1,026M after stock pay (9M $676M + ~$350M for Q4 from guidance), less $65M
+                                 # because half of the two data deals is not counted as lasting = $961M x (1 - 23% tax) [Inference].
+                                 # Interest on the $3.0B cash is left out (cash is counted on its own)
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.23
-  growth_1_5: 0.20               # [Inference] revenue +53% in Q3 2026 y/y; ads per user still a fraction of Meta's; growth slows
-  growth_6_10: 0.10
-  terminal_growth: 0.04
+  tax_rate: 0.23                 # pays ~2% now because of old losses; those are counted apart
+  growth_1_5: 0.16               # [Guess] revenue ~$3.4B in 2026 to ~$6.2B in 2031, operating margin 34%
+  growth_6_10: 0.08              # [Guess]
+  terminal_growth: 0.035
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.85             # needs almost no capex; cash goes to buybacks or piles up
+  payout_ratio: 0.85
   holding_years: 5
-  exit_ev_oe: 20                 # [Guess] mature ad platforms trade ~18-25x owner earnings
+  exit_ev_oe: 17                 # [Guess]
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 74.90      # 20% a year if only the $660M left in the buyback plan reaches holders soon and the other ~$2.2B sits at ~3% for five years.
+                                 # With all cash on day one: $80.7. 60% of value: $76.0. The lowest is used. Script: data/model_2026-12-24.py
+  expected_return_override: 0.088
