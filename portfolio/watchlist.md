@@ -20,7 +20,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [PAGS](../industries/it_services/PAGS/research.md) | it_services | neutral | $7.95 | 2026-12-24 | $15.56 | **$7.24** | 9.9% above | 17.4% | — | 18.2% | P/B 0.95x | 2026-12-22 |
 |  | [APAM](../industries/asset_managers_brokers/APAM/research.md) | asset_managers_brokers | neutral | $31.74 | 2026-12-24 | $47.08 | **$28.74** | 10.4% above | 17.2% | 115.3% | — | EV/OE 9.4x | 2026-12-22 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.29 | 2026-12-24 | $48.07 | **$28.31** | 10.5% above | 17.2% | 17.9% | — | EV/OE 9.6x | 2026-12-23 |
 |  | [TCOM](../industries/internet_platforms/TCOM/research.md) | internet_platforms | tailwind | $43.20 | 2026-12-24 | $67.84 | **$38.89** | 11.1% above | 16.3% | — | — | EV/OE 11.3x | 2026-12-22 |
@@ -170,6 +169,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FAF](../industries/insurance/FAF/research.md) | insurance | neutral | $59.95 | 2026-12-24 | $64.00 | **$43.60** | 37.5% above | 11.9% | 9.9% | -1.2% | P/B 1.14x | 2026-12-22 |
 |  | [PHI](../industries/telecom_cable/PHI/research.md) | telecom_cable | neutral | $15.00 | 2026-12-24 | $16.77 | **$10.90** | 37.6% above | 2.5% | — | 20.9% | EV/OE 12.2x | 2026-12-22 |
 |  | [CCAP](../industries/asset_managers_brokers/CCAP/research.md) | asset_managers_brokers | neutral | $10.21 | 2026-12-24 | $11.39 | **$7.40** | 37.9% above | 19.1% | 8.7% | — | P/B 0.58x | 2026-12-23 |
+|  | [PAGS](../industries/it_services/PAGS/research.md) | it_services | neutral | $7.95 | 2026-12-24 | $9.60 | **$5.76** | 38.0% above | 11.1% | 14.2% | 10.7% | P/B 0.82x | 2026-12-24 |
 |  | [ATLC](../industries/consumer_finance/ATLC/research.md) | consumer_finance | neutral | $74.12 | 2026-12-24 | $98.45 | **$53.69** | 38.0% above | 12.5% | 35.9% | 7.6% | P/B 1.40x | 2026-12-23 |
 |  | [UPWK](../industries/internet_platforms/UPWK/research.md) | internet_platforms | headwind | $7.05 | 2026-12-24 | $8.51 | **$5.11** | 38.1% above | 12.2% | — | — | EV/OE 6.8x | 2026-12-22 |
 |  | [FMNB](../industries/banks/FMNB/research.md) | banks | neutral | $12.66 | 2026-12-24 | $13.82 | **$9.16** | 38.2% above | 11.7% | 13.5% | -0.5% | P/B 1.05x | 2026-12-23 |

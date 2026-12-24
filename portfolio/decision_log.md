@@ -23,6 +23,18 @@
 - To learn from: if North America grows for two quarters or Europe is closed, the good case ($24) was closer and we were too careful.
 - Review: mid-March 2027 (holiday quarter), maybe a January sales update.
 
+## 2026-12-24 — PAGS (PagSeguro) — full deep dive since the 2018 listing (Duet): Watch, buy $7.24 → $5.76, wait
+
+- Price $7.95 (Dec 24 close), 38% above. Worth ~$9.60 at 10% a year, MOS 40%, about 11% a year expected in dollars (weak −2%, good 24%).
+- Why lower: the old price used R$5.17 per dollar (now 5.65), read returns in reais as dollars and left out Brazil's new tax on payouts.
+- Core weak: volume +1.2% against a market up 6.6%; payments gross profit −1.6% although funding got cheaper; 2026 gross profit forecast cut from 6-9% to 3-5%.
+- Lending: 32.4% of loans were 90+ days late at the end of 2022. Now 3.8% (2.6% a year ago), with a target of R$25bn by 2029 from R$5.2bn.
+- Dividend: $0.92 over the last year is a one-time plan; R$1.0bn a year promised for 2027-28, about 8% at this price.
+- For it: 5.4x profit, strong capital, buybacks, and each 1-point rate cut is worth ~R$345M before tax if it is kept.
+- Lesson: for foreign banks and lenders, put the exchange rate, a yearly currency loss and payout tax in before setting any price. STNE (buy $6.40) has the same mistake and is not fixed yet.
+- To learn from: if payments gross profit grows again for two or three quarters with late loans under 4%, we were too careful.
+- Review: Q4 results and 2027 forecast, late February or early March 2027. Too hard if late loans pass 6%.
+
 ## 2026-12-24 — YALA (Yalla) — full deep dive since the 2020 listing (Duet): Watch, buy $5.42 → $4.00, wait
 - Price $5.98 (Dec 24 close), about 50% above. Value ~$8.72 (weak $4.57, good $13.77), MOS 40%, ~10% a year expected before US tax. Close to Too hard.
 - Why lower: the old price counted $720M of cash as received on day one and sold the business at 7x. Cash and investments are $912M, $5.15 a share, but no dividend since listing, ~$134M of buybacks in six years, and only $0.8M in Q3 2026. The CEO has 85.5% of the votes. Exit now 4x on top of the cash, and all 29.8M nearly free options are counted.
