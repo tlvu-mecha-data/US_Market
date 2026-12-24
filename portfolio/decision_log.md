@@ -4598,3 +4598,11 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Not Too hard: each line can be valued, dollars are mostly outside China, dividends are paid every quarter. Close to it: 77% of votes with one person, fees on truckers under pressure since 2021.
 - Lesson: for a Chinese platform that invoices for its users, split out tax and grants before trusting the profit trend.
 - To learn from: invoicing margin above RMB 400M a quarter through 2027 with grants near zero would mean $6.34 was too low (~$7.00).
+
+## 2026-12-24 — AB (AllianceBernstein Holding) — full 10-year deep dive (Duet): Watch, buy $28.31 → $24.34, wait
+- Price $31.29 (Dec 24 close), 29% above. Value ~$44 (weak $26, good $54), MOS 30%, 9.0x the last 12 months' payout, ~14% a year expected before the holder's tax.
+- Why lower: exit 12x → 10x (own average ~11x, now 9x); the operating partnership's $755M of debt counted ($2.55 a unit); normal payout $3.20, not the $3.49 of the last 12 months.
+- Main finding: of $387B of asset growth from 2016 to 2025, markets gave 89% and clients 8%. The first nine months of 2026 show +$0.3B of client money only because Equitable moved ~$12B of its own mortgages in.
+- Not Too hard: plain fee business, payouts ~98% covered by cash in 2020-25. K-1 tax form; the company says it may not suit IRAs.
+- Lesson: for a listed partnership holding one stake, read the operating partnership's debt and why the unit count fell. The drop from 114M to 92M units was Equitable's swap, not a buyback.
+- To learn from: if active stock outflows stop and margins stay at 34%+, $24 was too low (20% price about $32).
