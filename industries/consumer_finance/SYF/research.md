@@ -13,7 +13,7 @@
 | ROTCE (start-of-year tangible equity) | 25% average 2017-2025 as reported; ~23-24% without two one-off gains |
 | $ earned per $1 kept | ~20 cents 2016 to TTM (just passes), but ~12 cents without the 2018 tax cut (fails) |
 
-> Claude Doc: https://claude.ai/artifact/5vkxPSqCRixLEsckrqotBZ (**older: still shows the Dec 21 numbers, buy $59.15**)
+> Claude Doc: https://claude.ai/artifact/5vkxPSqCRixLEsckrqotBZ (updated Dec 24, 2026 to this study)
 >
 > Labels: **[Fact]** company filings or official data · **[Inference]** ours · **[Reference]** third party, not verified. USD millions unless noted.
 
