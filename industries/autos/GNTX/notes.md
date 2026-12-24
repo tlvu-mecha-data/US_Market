@@ -14,4 +14,4 @@
 - Closed old TODOs: stock pay $39.2M (2025); VOXX $187.7M in all; customers Toyota 18%, VW 11%, GM 10%; units 44.8M (2025).
 - Corrected: market share is 79% (2025), not ~90%; long-term investments are mostly private stakes, not bonds.
 - Buy price $18.98 -> $15.08. Next: Q4 2026 results (late Jan 2027), new market share in the 10-K (late Feb 2027).
-- Claude Doc not updated yet (still says $18.98).
+- Claude Doc updated the same day to the $15.08 study, at Murphy's yes.
