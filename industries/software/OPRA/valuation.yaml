@@ -1,5 +1,5 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per ADS. Shares: millions of ADS, diluted.
+# Units: USD millions unless noted. Price: USD per share (ADSs were swapped one for one into ordinary shares on Dec 7, 2026). Shares: millions, diluted.
 
 ticker: "OPRA"
 name: "Opera Limited"
@@ -7,51 +7,54 @@ industry: "software"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # Norway-based web browsers (Opera, Opera GX for gamers) earning from search deals and ads [Reference];
-                           # controlled by Chinese owner Kunlun Tech; depends on search partners such as Google
+risk: high                 # Google pays for about half of revenue after ad-resale costs, on contracts of about a year; 68% owned by Kunlun Tech (China)
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
-notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Reports in USD. Revenue $251M (2021) -> $614M (2025), ~$713M TTM. GAAP operating profit TTM ~$118M (~17%). Non-operating gains (2023, 2025) came mostly from its stake in OPay, a Nigerian payments company [Reference]; long-term investments ($308M) counted at 60%. Almost no debt. Pays $0.80 a year in dividends."
+updated: "2026-12-24"
+source: "Opera 20-Fs FY2018 to FY2025 by section, 6-K results to Q3 2026, Q3 2026 call, Google renewal release of Dec 22, 2026; Webull statements and prices; press on the OPay IPO"
+notes: "Full deep dive 2026-12-24 (Duet), every report since the 2018 IPO. Buy price $13.38 -> $10.72. Gross profit has been flat since Q4 2025 and Q4 2026 guidance implies about -2% on the year, because growth now comes from reselling other sites' ad space. Google 33% of 2025 revenue, 50% after resale costs. OPay stake ($301M in the books, 8.5%) counted at half: its New York IPO was pulled on Oct 30, 2026. Close to Too hard."
 
 market:
   price: 14.48  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 90.5   # diluted average Q3 2026
+  diluted_shares_m: 89.0   # 86.95 out on Sep 30, 2026 less 0.29 bought but not settled, plus ~2.3 for staff shares
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 4.5
-  long_term_debt: 2.4
-  lease_liabilities: 0
-  cash: 109.5
+  short_term_debt: 0
+  long_term_debt: 0
+  lease_liabilities: 0            # rent is already a cost in owner earnings
+  cash: 104.3                     # 109.5 less 5.2 owed for shares already bought
   short_term_investments: 0
   operating_cash_needed: 30
   minority_interest: 0
-  non_operating_assets: 185   # $308M long-term investments (mainly the OPay stake) x 60%
+  non_operating_assets: 150       # OPay stake, $300.9M in the books x 50%
 
-history:
-  - {year: 2021, revenue: 251.5, net_income: -44.0, dividends: 0, buybacks_net: 0, d_and_a: 19.6, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 331.5, net_income: 15.0, dividends: 0, buybacks_net: 0, d_and_a: 13.9, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 397.5, net_income: 153.3, dividends: 72, buybacks_net: 0, d_and_a: 13.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 483.0, net_income: 80.8, dividends: 72, buybacks_net: 0, d_and_a: 15.6, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 614.4, net_income: 108.3, dividends: 72, buybacks_net: 0, d_and_a: 18.9, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+history:   # net income as reported; other_adjustments takes out stake gains and losses, impairments and sold businesses (rounded, ours). capex includes capitalized development from 2020
+  - {year: 2017, revenue: 128.9, net_income: 6.1, equity_end: 583.5, dividends: 0, buybacks_net: 0, d_and_a: 16.6, capex: 3.5, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 161.3, net_income: 35.2, equity_end: 775.5, dividends: 0, buybacks_net: -166.0, d_and_a: 12.7, capex: 2.6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 177.1, net_income: 57.9, equity_end: 912.2, dividends: 0, buybacks_net: -76.9, d_and_a: 18.8, capex: 8.9, sbc: , interest_expense: 0, other_adjustments: -58}
+  - {year: 2020, revenue: 165.1, net_income: 179.2, equity_end: 1048.9, dividends: 0, buybacks_net: 49.0, d_and_a: 20.2, capex: 11.9, sbc: 4.7, interest_expense: 0, other_adjustments: -181}
+  - {year: 2021, revenue: 251.0, net_income: -44.0, equity_end: 1013.0, dividends: 0, buybacks_net: 0.7, d_and_a: 19.6, capex: 6.0, sbc: 10.5, interest_expense: 0, other_adjustments: 43}
+  - {year: 2022, revenue: 331.0, net_income: 15.0, equity_end: 888.2, dividends: 0, buybacks_net: 146.1, d_and_a: 13.9, capex: 10.0, sbc: 9.3, interest_expense: 0, other_adjustments: 18}
+  - {year: 2023, revenue: 396.8, net_income: 153.3, equity_end: 919.9, dividends: 107.2, buybacks_net: 32.7, d_and_a: 13.2, capex: 6.7, sbc: 17.0, interest_expense: 0, other_adjustments: -97}
+  - {year: 2024, revenue: 480.6, net_income: 80.8, equity_end: 940.1, dividends: 70.4, buybacks_net: 0, d_and_a: 15.6, capex: 31.0, sbc: 9.7, interest_expense: 0, other_adjustments: -5}
+  - {year: 2025, revenue: 614.8, net_income: 108.3, equity_end: 1010.7, dividends: 71.2, buybacks_net: 0, d_and_a: 18.9, capex: 15.2, sbc: 31.3, interest_expense: 0, other_adjustments: -36}
 
 assumptions:
-  normalized_owner_earnings: 105 # UNLEVERED. TTM operating profit ~$118M + ~$8M acquired amortization = ~$126M x (1 - 17% tax) ≈ $105M [Inference]
+  normalized_owner_earnings: 95  # last 12 months: operating profit ~$118M x (1 - 17% tax) = $98M; free cash flow $120M less $29M stock pay = $92M [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.17
-  growth_1_5: 0.08               # [Inference] revenue +25% a year 2021-2025, slowing to ~16% TTM; ads in Opera GX growing
-  growth_6_10: 0.05
+  growth_1_5: 0.05               # [Guess] gross profit +16% in 9M 2026 but flat since Q4 2025
+  growth_6_10: 0.03              # [Guess]
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.7              # dividends (~5.5% yield) and buybacks
+  payout_ratio: 0.9              # needs little new capital; hands back more than it makes in 2026
   holding_years: 5
-  exit_ev_oe: 11                 # [Guess]
+  exit_ev_oe: 9                  # [Guess]
   target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:
