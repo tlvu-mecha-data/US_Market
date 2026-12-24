@@ -1,6 +1,6 @@
 # CFFI — C&F Financial Corporation
 
-Claude Doc: TODO (make after the Doc limit resets)
+Claude Doc: https://claude.ai/artifact/9Fnf3wfTgSHJjRQeQoptAL
 
 | | |
 |---|---|

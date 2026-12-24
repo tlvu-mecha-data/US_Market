@@ -1,6 +1,6 @@
 # United-Guardian (UG) — research
 
-Claude Doc: TODO (Doc limit; make after 5 PM Denver Dec 23)
+Claude Doc: https://claude.ai/artifact/Cutc7Z3pkv3V5tbpWH3oEg
 
 ## 1. The answer
 **Watch. Buy price $5.75 vs $9.02 (Dec 23); about 8% a year at today's price, mostly from dividends.** Intrinsic about $8.20. A tiny, debt-free company that has made money for decades and pays out nearly all of it, but sales have drifted down since 2019, so there is little growth behind the dividend.
