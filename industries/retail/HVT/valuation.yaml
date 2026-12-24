@@ -7,51 +7,54 @@ industry: "retail"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # no debt and ~$120M cash, but furniture sales swing with home sales
-tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements 2019-2025, quarters to Q3 2026, price. Q3 2026 results 8-K checked 2026-12-22"
-notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). ~130 furniture stores in the US South [Reference]. Sales $1.05B peak (2022) to $723M (2024), $759M (2025). Gross margin ~60-61%. No debt in any year; leases (~$222M other liabilities) treated as rent. Pays a regular dividend (~$1.32/yr) plus specials in 2020-21. 2020 operating profit includes a ~$35M gain (sale of property [Inference]). Two share classes; diluted count 17.4M vs 15.6M common shares outstanding (Webull)."
+risk: medium               # no debt, but small, family-controlled, furniture swings with home sales and fixed costs are high: MOS raised to 35%
+tailwind: headwind         # November 2026 home sales lowest since 2010; tariffs on sofas due to rise Jan 1, 2027
+updated: "2026-12-24"
+source: "10-Ks FY2016-FY2025 (key parts), 10-Q and release Q3 2026, Q2/Q3 2026 and Q4 2025 call summaries, 2026 proxy; Webull prices and statements"
+notes: "Full 10-year deep dive 2026-12-24 (Duet). Watch $19.49 -> $11.37, wait. Normal operating profit $31M (average of the seven years outside the 2020-23 boom), not $40M. $4.7M of 2026 profit is one-time tariff refunds. $46M of the $120M cash is customers' deposits. Sales are below 2007 and 2016; higher prices hide about 38% fewer sales tickets than 2019. Family holds the Class A shares that elect 8 of 11 directors."
 
 market:
   price: 21.68  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 16.3   # Q3 2026 net income $6.3M / diluted EPS $0.39 = ~16.2M (8-K, Nov 2026), after buying back 723K shares in 2026; was 17.4 (Webull) before the filing check
+  diluted_shares_m: 16.14   # Q3 2026 10-Q diluted average: 14.384 common + 1.210 Class A + 0.550 for unvested stock pay
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
+  period: "30 Sep 2026 (10-Q)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 120
+  lease_liabilities: 0           # $233.6M on the balance sheet; rent is already inside operating profit, so not counted twice
+  cash: 120.3
   short_term_investments: 0
-  operating_cash_needed: 30   # [Inference]
+  operating_cash_needed: 56.1    # customers' deposits $46.2M + computer order $9.9M due Q1 2027 [Fact]. Counts $64.2M
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 0        # 37 owned stores are needed to run the business; selling them would add rent (research.md section 5)
 
 history:
-  - {year: 2019, revenue: 802, net_income: 22, dividends: 15, buybacks_net: 30, equity_end: 261, d_and_a: 21, capex: 17, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2020, revenue: 748, net_income: 59, dividends: 51, buybacks_net: 20, equity_end: 253, d_and_a: 18, capex: 11, sbc: , interest_expense: 0, other_adjustments: -35}
-  - {year: 2021, revenue: 1013, net_income: 91, dividends: 52, buybacks_net: 42, equity_end: 256, d_and_a: 16, capex: 34, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 1047, net_income: 89, dividends: 34, buybacks_net: 30, equity_end: 289, d_and_a: 17, capex: 28, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 862, net_income: 56, dividends: 35, buybacks_net: 7, equity_end: 308, d_and_a: 19, capex: 53, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 723, net_income: 20, dividends: 20, buybacks_net: 5, equity_end: 308, d_and_a: 22, capex: 32, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 759, net_income: 20, dividends: 21, buybacks_net: 5, equity_end: 308, d_and_a: 24, capex: 20, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2015, revenue: 804.9, net_income: 27.8, dividends: , buybacks_net: 14.0, equity_end: 301.7, d_and_a: 25.8, capex: 27.1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2016, revenue: 821.6, net_income: 28.4, dividends: 30.4, buybacks_net: 21.3, equity_end: 281.9, d_and_a: 29.0, capex: 29.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 819.9, net_income: 21.1, dividends: 11.4, buybacks_net: 0, equity_end: 294.1, d_and_a: 30.5, capex: 24.5, sbc: , interest_expense: 0, other_adjustments: 5.9}   # one-time tax charge
+  - {year: 2018, revenue: 817.7, net_income: 30.3, dividends: 35.5, buybacks_net: 18.7, equity_end: 274.6, d_and_a: 29.8, capex: 21.5, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 802.3, net_income: 21.9, dividends: 15.1, buybacks_net: 29.8, equity_end: 260.5, d_and_a: 20.6, capex: 16.8, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 748.3, net_income: 59.1, dividends: 50.5, buybacks_net: 19.7, equity_end: 253.0, d_and_a: 18.2, capex: 10.9, sbc: , interest_expense: 0, other_adjustments: -23.7}  # $31.6M gain on selling three buildings, about 25% tax
+  - {year: 2021, revenue: 1012.8, net_income: 90.8, dividends: 52.4, buybacks_net: 41.8, equity_end: 256.0, d_and_a: 16.3, capex: 34.1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1047.2, net_income: 89.4, dividends: 33.9, buybacks_net: 30.0, equity_end: 289.4, d_and_a: 16.9, capex: 28.4, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 862.1, net_income: 56.3, dividends: 35.2, buybacks_net: 6.9, equity_end: 308.4, d_and_a: 18.6, capex: 53.1, sbc: 8.0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 722.9, net_income: 20.0, dividends: 20.5, buybacks_net: 5.0, equity_end: 307.6, d_and_a: 21.6, capex: 32.1, sbc: 6.7, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 759.0, net_income: 19.7, dividends: 20.8, buybacks_net: 4.8, equity_end: 307.9, d_and_a: 23.8, capex: 19.7, sbc: 7.3, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 32    # UNLEVERED, mid-cycle [Inference]. Operating profit ~$40M (2019 $27M, 2024-25 $20-22M, TTM $29M;
-                                   # 2021-22 boom ~$118M) x 0.75 after tax = 30, + D&A ~$24M - capex ~$22M. Stock pay already in operating profit.
+  normalized_owner_earnings: 19.44  # [Inference] operating profit $31M less 26% tax = 22.9, + D&A 24.5 - capex 28. See data/cases.py
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.02                 # [Inference]
-  growth_6_10: 0.02
-  terminal_growth: 0.02
+  tax_rate: 0.26
+  growth_1_5: 0.01                 # sales are below 2007 and 2016 in plain dollars [Fact]; 1% is a choice [Guess]
+  growth_6_10: 0.01
+  terminal_growth: 0.01
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.85
+  payout_ratio: 0.90               # it has paid out more than it earned over ten years; small part lost to offsetting stock pay
   holding_years: 5
   exit_ev_oe: 10
   target_return: 0.20
