@@ -239,7 +239,7 @@ If the pension could be cashed for ~$900M after tax, the buy price would be abou
 
 - **Read at the source:** Q3 2026 10-Q (statements, notes on pension, investments, debt, segments, and management's discussion); the December 11 8-K; key terms of the 2018 Purdue contract; the 2026 proxy's ownership and pay pages.
 - **In part:** the FY2025 and FY2024 10-Ks; letters for 2018, 2019 and 2021 to 2025; the 2021 and 2026 Investor Days (the second from a third party's transcript).
-- **Not opened:** the 10-Ks for FY2015 to FY2023. Their division numbers come from the yearly results releases through a page reader. The Q1 and Q2 2026 10-Qs. The letters for 2016, 2017 and 2020.
+- **Not read in full:** the 10-Ks for FY2015 to FY2023; for 2018, 2019, 2021 and 2022 only the first part bound in with the letter. Division numbers for those years come from the yearly results releases through a page reader. **Not opened:** the Q1 and Q2 2026 10-Qs, and the letters for 2016, 2017 and 2020.
 - **The company does not say:** what Framebridge loses, total cable and satellite fees, total political ads, the price of the Audi dealership bought in December (we guessed), the interest on the Purdue note, or how much cost is left over when Purdue goes.
 - **Sale prices** for TV stations and dealers are our assumption. We found no source we trust.
 
