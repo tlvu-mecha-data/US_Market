@@ -1,5 +1,5 @@
 # Input for tools/valuation.py
-# Units: USD millions. Price: USD per ADS. Shares: millions of ADS (3 ADS = 1 Class A share [Fact, Q2 FY2027 results 6-K]).
+# Units: USD millions. Price: USD per ADS. Shares: millions of ADS (3 ADS = 1 Class A share). Fiscal years end 28/29 Feb.
 
 ticker: "TAL"
 name: "TAL Education Group (ADS)"
@@ -7,51 +7,57 @@ industry: "business_services"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # China education policy (2021 tutoring ban), VIE structure, noisy investment gains/losses; MOS 40%
-tailwind: neutral
-updated: "2026-12-23"
-source: "Webull annual statements FY2021-FY2026 (years end 28/29 Feb, USD), quarterly to Q2 FY2027 (31 Aug 2026), balance sheet 31 Aug 2026, cash flow FY2024-26. Checked against the Q2 FY2027 results 6-K (SEC, Oct 2026): 551.9M diluted ADS, deferred revenue $930.4M, SBC $23.4M in six months, other income/expense = fair-value swings on investments, high tax = deferred withholding tax on profits sent out of China. No 20-F read. SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). Revenue $4.50B (FY2021) -> $4.39B (FY2022) -> $1.02B (FY2023, after China's 2021 tutoring ban) -> $1.49B -> $2.25B -> $3.01B (FY2026). Op. income -$89M (FY2023), -$116M, -$16M, $233M (FY2026); TTM $497M. Net income FY2026 $531M and Q1 FY2027 $408M are inflated by investment gains; Q2 FY2027 -$47M after -$190M other losses. Cash + ST investments $2.75B, LT investments $1.80B, debt $30M (31 Aug 2026). Buybacks $644M in FY2026. ~184M diluted shares = ~552M ADS."
+risk: high                 # China education policy (2021 tutoring ban), VIE structure, founder control, cash going into outside investments; MOS 40%
+tailwind: headwind         # fewer children every year (new primary pupils 2025 down 22% from the 2023 peak) and tight tutoring rules; was neutral
+updated: "2026-12-24"
+source: "SEC EDGAR: 20-Fs FY2018-FY2026 (income statement, cash flow, balance sheet, notes 4, 9, 11, 13, 14, 22, parent-only schedule) and results releases (6-K) Q1 FY2026-Q2 FY2027. Zhipu price: Yahoo Finance daily close 2513.HK. TAL price: Webull."
+notes: "Full deep dive 2026-12-24 (US_Market), replaces the short study. Operating income TTM Aug 2026 $538.7M on revenue $3,325.6M (16.2%), above any pre-ban year (best 13.7%, FY2016), so owner earnings use a 14% margin. Investment gains and losses and interest are left out of owner earnings. Long-term investments traced: Zhipu AI stake plus ~$660M put into funds and private companies in Mar-May 2026 (20-F note 22)."
 
 market:
-  price: 9.97  # USD per share
+  price: 9.97  # USD per ADS
   price_date: "2026-12-23"
   price_source: "Webull close"
-  diluted_shares_m: 551.9   # 6-K Q2 FY2027 diluted ADS
+  diluted_shares_m: 558.0   # 186.01M diluted shares x 3, six months to 31 Aug 2026 (6-K). The 551.9M used before was the Q2 count, which leaves out dilution because Q2 was a loss.
 
 balance_sheet:
   period: "Q2 FY2027 (31 Aug 2026)"
-  short_term_debt: 30
+  short_term_debt: 142     # bank debt 29.8 + withholding tax already accrued on profits to be moved out of China ~112 (deferred tax 245.2 less ~130 on the Zhipu gain and other small items) [Inference]
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 2456   # DEEPEST LOOK Dec 23: $2,749M less 15% on the ~71% held in China ($1,952M), for withholding tax and limits on moving cash out (FY2026 20-F: only $14.5M paid up to the holding company that year) [Inference]. Was 2749.
-  short_term_investments: 0
-  operating_cash_needed: 930     # deferred revenue (prepaid tuition) $930.4M at 31 Aug 2026 [Fact, 6-K]
+  lease_liabilities: 0     # $387M of learning center leases left out: rent is already a cost inside owner earnings. Adding them would cut about $0.42 from the buy price
+  cash: 1898               # 1,952.6 less the $55.2M dividend paid 18 Dec 2026; restricted cash $253.8M not counted
+  short_term_investments: 796
+  operating_cash_needed: 930     # tuition and service paid in advance (deferred revenue $930.4M)
   minority_interest: 0
-  non_operating_assets: 451  # LT investments $1.80B at 25% (was 50%): second look 2026-12-23. ~$1B moved from cash into undisclosed long-term investments in 6 months, with a $190M fair-value loss in Q2 FY2027; the 20-F does not break them down [Inference]
+  non_operating_assets: 650  # long-term investments $1,803M at Aug: Zhipu ~$204M at 23 Dec price, less 25% tax on the gain and 30% haircut = 110; bank-type products ~178 in full (Feb 2026 figure); funds and private stakes ~1,085 at one third = 362 [Inference]
 
 history:
-  - {year: 2021, revenue: 4496, net_income: -116, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 4391, net_income: -1136, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 1020, net_income: -136, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 1490, net_income: -4, dividends: 0, buybacks_net: 233, equity_end: , d_and_a: 25, capex: 121, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 2250, net_income: 85, dividends: 0, buybacks_net: 13, equity_end: , d_and_a: 48, capex: 112, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2026, revenue: 3009, net_income: 531, dividends: 0, buybacks_net: 644, equity_end: , d_and_a: 72, capex: 94, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2016, revenue: 619.9, net_income: 102.9, dividends: 0, buybacks_net: 0, equity_end: 437.0, d_and_a: 19.2, capex: 35.1, sbc: 25.8, interest_expense: 0, other_adjustments: -44.2}
+  - {year: 2017, revenue: 1043.1, net_income: 116.9, dividends: 0, buybacks_net: 0, equity_end: 644.2, d_and_a: 33.5, capex: 71.1, sbc: 36.1, interest_expense: 0, other_adjustments: -24.0}
+  - {year: 2018, revenue: 1715.0, net_income: 198.4, dividends: 41.2, buybacks_net: 0, equity_end: 1620.7, d_and_a: 59.2, capex: 126.3, sbc: 47.1, interest_expense: 0, other_adjustments: -54.5}
+  - {year: 2019, revenue: 2563.0, net_income: 367.2, dividends: 0, buybacks_net: 0, equity_end: 2483.7, d_and_a: 88.9, capex: 138.4, sbc: 77.3, interest_expense: 0, other_adjustments: -131.5}
+  - {year: 2020, revenue: 3273.3, net_income: -110.2, dividends: 0, buybacks_net: 0, equity_end: 2515.7, d_and_a: 115.2, capex: 178.1, sbc: 117.9, interest_expense: 0, other_adjustments: 205.0}
+  - {year: 2021, revenue: 4495.8, net_income: -116.0, dividends: 0, buybacks_net: 9.9, equity_end: 5201.8, d_and_a: 161.0, capex: 245.1, sbc: 204.9, interest_expense: 0, other_adjustments: -322.2}
+  - {year: 2022, revenue: 4390.9, net_income: -1136.1, dividends: 0, buybacks_net: 196.3, equity_end: 4030.2, d_and_a: 185.3, capex: 246.3, sbc: 174.8, interest_expense: 0, other_adjustments: 521.6}
+  - {year: 2023, revenue: 1019.8, net_income: -135.6, dividends: 0, buybacks_net: 66.4, equity_end: 3844.6, d_and_a: 36.5, capex: 110.3, sbc: 108.6, interest_expense: 0, other_adjustments: 44.9}
+  - {year: 2024, revenue: 1490.4, net_income: -3.6, dividends: 0, buybacks_net: 233.6, equity_end: 3662.1, d_and_a: 29.9, capex: 112.7, sbc: 88.9, interest_expense: 0, other_adjustments: -65.6}
+  - {year: 2025, revenue: 2250.2, net_income: 84.6, dividends: 0, buybacks_net: 13.1, equity_end: 3766.6, d_and_a: 52.3, capex: 111.7, sbc: 64.9, interest_expense: 0, other_adjustments: -87.8}
+  - {year: 2026, revenue: 3008.9, net_income: 530.8, dividends: 0, buybacks_net: 644.1, equity_end: 3774.4, d_and_a: 76.7, capex: 93.2, sbc: 43.1, interest_expense: 0, other_adjustments: -340.4}
+  # other_adjustments turn net income into operating income after 31% tax (losses untaxed): investment gains, impairments and interest out
 
 assumptions:
-  normalized_owner_earnings: 326   # (2026-12-22 fix: interest on cash (~$47M) taken out, since cash is added separately: op. income $497M x 70% less capex above D&A; was 360) TTM op. income $497M + ~$47M interest, taxed at ~30% (China tax plus withholding tax on profits paid out, per 6-K), ~$380M; less capex above D&A; investment gains/losses excluded; GAAP deducts SBC (small). [Inference]
+  normalized_owner_earnings: 320   # TTM revenue 3,326 x 14% margin = 466, less 31% tax (25% China tax, then 10% withholding on ~80% of profit moved out) = ~320; maintenance capex = D&A [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.3
-  growth_1_5: 0.12
-  growth_6_10: 0.07
-  terminal_growth: 0.03
+  tax_rate: 0.31
+  growth_1_5: 0.08        # learning services ~65% of sales growing low double digits and slowing; devices and books ~35% flat (market -21% in 2026)
+  growth_6_10: 0.04       # fewer children: high school pupils peak in 2029
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
   payout_ratio: 0.8
   holding_years: 5
-  exit_ev_oe: 14
+  exit_ev_oe: 12          # one notch below New Oriental's 13 in this repo
   target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:
