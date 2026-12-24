@@ -1,5 +1,16 @@
 
 
+## 2026-12-24 — ZUMZ (Zumiez) — full 10-year deep dive (Duet): Watch → Too hard
+
+- Reference price $10.33 → **$4.93**; price $11.27. Value ~$8.21 (weak ~$2, good ~$24), MOS 40%, about −8% a year expected.
+- Why Too hard: operating profit was $158M in fiscal 2021, a loss in 2023, $17M in 2025 and is guided to about zero this year (Dec 3), with tariff refunds inside it. No year can be called normal, and the price depends on nothing else.
+- Foreign companies in the group lost money before tax in 11 of 12 years ($18.8M in fiscal 2025) while the US ones earned $42.9M. The losses bring no tax relief, so tax was 44%.
+- ~$398M of buybacks since 2020 at ~$30 a share, against a market value of $172M. Leases $216M.
+- For it: no bank debt, $85M of cash at the low of the year, 5-8% margins before 2020, a US business that still earns money.
+- Lesson: read the US/foreign split in the tax note for any company with stores abroad, and check the latest guide before using trailing profit. The Dec 22 look used $18M of normal profit three weeks after a guide to zero. For a seasonal shop, count cash at the low point of the year.
+- To learn from: if North America grows for two quarters or Europe is closed, the good case ($24) was closer and we were too careful.
+- Review: mid-March 2027 (holiday quarter), maybe a January sales update.
+
 ## 2026-12-24 — YALA (Yalla) — full deep dive since the 2020 listing (Duet): Watch, buy $5.42 → $4.00, wait
 - Price $5.98 (Dec 24 close), about 50% above. Value ~$8.72 (weak $4.57, good $13.77), MOS 40%, ~10% a year expected before US tax. Close to Too hard.
 - Why lower: the old price counted $720M of cash as received on day one and sold the business at 7x. Cash and investments are $912M, $5.15 a share, but no dividend since listing, ~$134M of buybacks in six years, and only $0.8M in Q3 2026. The CEO has 85.5% of the votes. Exit now 4x on top of the cash, and all 29.8M nearly free options are counted.

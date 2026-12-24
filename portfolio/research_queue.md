@@ -2299,7 +2299,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-110 | ~~JAKK~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $17.79 | 2026-12-22 |
 | CDS-111 | ~~ESCA~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $9.14 | 2026-12-22 |
 | CDS-112 | ~~JILL~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $10.62 | 2026-12-22 |
-| CDS-113 | ~~ZUMZ~~ | retail | neutral | Duet | done | done 2026-12-22, Watch $10.33 | 2026-12-22 |
+| CDS-113 | ~~ZUMZ~~ | retail | neutral | Duet | done | (replaced Dec 24 by DD-ZUMZ: Too hard, reference $4.93) done 2026-12-22, Watch $10.33 | 2026-12-22 |
 | CDS-114 | ~~HLLY~~ | autos | neutral | Duet | done | done 2026-12-22, Too hard (debt) | 2026-12-22 |
 | CDS-115 | ~~SGC~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $3.16 | 2026-12-22 |
 | CDS-116 | ~~RICK~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (management) | 2026-12-22 |
@@ -2775,3 +2775,4 @@ BIDU, WDAY, STM, Q, TSEM, PTC, SKM, SNPS, SPOT, GFS, ON, NOK, TYL, SNDK, CDNS, H
 | DD-JILL | JILL | apparel_luxury | neutral | Duet | in progress | Full deep dive since the 2017 listing, for Murphy (old buy $10.62, price $11.62) | 2026-12-24 |
 | DD-YALA | ~~YALA~~ | internet_platforms | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $4.00 (was $5.42; price $5.98). $5.15 a share of cash and investments but no dividend, buybacks nearly stopped, CEO has 85.5% of votes; business flat since 2021 without interest; costly new games in a 60%-owned unit; PFIC | 2026-12-24 |
 | DD-BOSC | ~~BOSC~~ | tech_hardware | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $2.80 (was $3.53; price $3.85). 98% of growth since 2021 is defense-heavy parts sales, now flat; shares tripled in ten years; deals mostly written off; full 23% tax counted; orders a record $35M | 2026-12-24 |
+| DD-ZUMZ | ~~ZUMZ~~ | retail | headwind | Duet | done | Done 2026-12-24: Too hard, reference $4.93 (was $10.33; price $11.27). Profit guided to about zero this year, stores abroad lost money in 11 of 12 years, ~$398M of buybacks at ~$30 a share. Look again if Europe is closed or North America grows two quarters in a row | 2026-12-24 |
