@@ -1,6 +1,6 @@
 # Pro-Dex (PDEX) — research
 
-Claude Doc: TODO (Doc limit; make after 5 PM Denver Dec 23)
+Claude Doc: https://claude.ai/artifact/8Rx5ZUi1eZpAwp3T62TBEp
 
 ## 1. The answer
 **Watch (high risk). Buy price $30.25 vs $70.26 (Dec 23); about 0% a year at today's price.** Intrinsic about $50. A well-run, profitable contract maker that keeps buying back stock, but about 75% of sales go to one customer, and the stock already doubled in 2026.

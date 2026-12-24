@@ -1,6 +1,6 @@
 # Summit Therapeutics (SMMT) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (one unapproved drug, no sales). What-if: if ivonescimab reached $1.0B of owner earnings growing 15% a year, the stock would be worth about $36 a share vs $22.51 (Dec 21 close).** That what-if looks attractive, but it rests entirely on a single cancer drug that is not yet approved in the US, and the company loses about $1.1B a year with only $630M of cash.

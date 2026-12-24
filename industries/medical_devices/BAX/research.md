@@ -1,6 +1,6 @@
 # Baxter (BAX) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (leverage). Intrinsic about $20 vs $25.76 (Dec 21 close); the 20%-a-year price is about $0.75, and the model return is about -2.5% a year.** Baxter borrowed heavily to buy Hillrom (2021), wrote much of it off, sold its kidney business to pay down debt, and cut its dividend to almost nothing. Debt ($8.6B) is large next to the share value (~$13B), so most of the company's value goes to lenders first.

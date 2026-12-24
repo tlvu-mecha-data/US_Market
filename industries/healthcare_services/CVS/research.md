@@ -1,7 +1,7 @@
 # CVS Health Corporation (CVS) — research
 
 Updated: 2026-12-22 · Industry: healthcare_services (neutral) · Outcome: **Watch, buy price $28.46** (price $79.11, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 A recovery story: Aetna's margins are mending and 2026 adjusted EPS guidance was raised to at least $8.20, but returns on capital

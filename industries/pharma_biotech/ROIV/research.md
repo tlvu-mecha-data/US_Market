@@ -1,6 +1,6 @@
 # Roivant Sciences (ROIV) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (almost no sales; value rests on trials and a lawsuit). What-if: if its drugs reached $1.0B of owner earnings growing 15% a year, the stock would be worth about $44 a share vs $42.00 (Dec 21 close).** It holds about $5.8 a share of net cash; the other ~$36 a share is a bet on drugs that are not yet approved.

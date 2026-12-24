@@ -1,7 +1,7 @@
 # Becton, Dickinson and Company (BDX) — research
 
 Updated: 2026-12-22 · Industry: medical_devices (tailwind) · Outcome: **Watch, buy price $77.76** (price $207.25, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 A huge, steady medical-supplies maker (needles, syringes, IV pumps and catheters used in almost every hospital), now slimmer after

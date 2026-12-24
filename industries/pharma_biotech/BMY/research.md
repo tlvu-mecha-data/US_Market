@@ -4,7 +4,7 @@ Updated: 2026-12-22 · Industry: pharma_biotech (neutral) · Outcome: **Watch, b
 
 Filing check 2026-12-22: buy price $14.41 (was $15.23) after taking out interest on spare cash that was counted twice; intrinsic about $42.98; about -3% a year at the Dec 21 price.
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 ~12x unlevered owner earnings and a 4.5% dividend, but Eliquis and Opdivo (most of today's profit) lose US patents around 2028,

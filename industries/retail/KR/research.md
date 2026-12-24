@@ -1,7 +1,7 @@
 # The Kroger Co. (KR) — research
 
 Updated: 2026-12-22 · Industry: retail (grocery; neutral) · Outcome: **Watch, buy price $19.68** (price $67.39, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 Largest traditional US supermarket chain. Adjusted EPS is growing (~$5.28 guided this year) mostly through buybacks after the

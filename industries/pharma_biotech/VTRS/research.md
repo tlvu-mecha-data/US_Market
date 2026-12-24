@@ -1,6 +1,6 @@
 # Viatris (VTRS) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (debt plus shrinking generics). Reference: intrinsic about $9.60 a share vs $19.59 (Dec 21 close); the 20%-a-year price is below zero.** It makes about $2.3B of free cash a year, but about $15B of debt (after buying Pacira), yearly price cuts on generics and an FDA problem at an India plant leave little for shareholders at a 20% target.

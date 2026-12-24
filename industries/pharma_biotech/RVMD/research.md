@@ -1,6 +1,6 @@
 # Revolution Medicines (RVMD) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (first drug just launched, no profit yet). What-if: if the launch reached $1.5B of owner earnings growing 15% a year, the stock would be worth about $207 a share vs $174.10 (Dec 21 close).** The pancreatic cancer pill daraxonrasib roughly doubled survival in its Phase 3 trial and is now approved, but the company still loses about $1.1B a year and nobody yet knows how big sales will be.

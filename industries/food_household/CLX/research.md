@@ -1,6 +1,6 @@
 # Clorox (CLX) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch. Buy price $27.03 vs $104.45 (Dec 21 close); about 1.5% a year at today's price.** Intrinsic about $64. Strong brands, but profit per share is lower than in 2019, it pays out more than it earns, and it just borrowed ~$2.6B to buy GOJO (Purell), which cost it a credit-rating cut.

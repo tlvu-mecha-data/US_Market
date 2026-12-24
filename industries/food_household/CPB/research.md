@@ -1,6 +1,6 @@
 # The Campbell's Company (CPB) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (leverage with falling profit). Reference: intrinsic about $2 a share vs $19.77 (Dec 21 close); the 20%-a-year price is below zero.** Soups, sauces (Rao's) and snacks still earn about $1.2B a year before interest, but $7.1B of debt takes most of the value, and profit is guided down 7-12% this year.

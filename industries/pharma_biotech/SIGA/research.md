@@ -1,6 +1,6 @@
 # SIGA Technologies (SIGA) — research
 
-Claude Doc: TODO (Doc limit; make after 5 PM Denver Dec 23)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (unpredictable cash flow). The stock is $2.83 (Dec 23); cash alone is $1.62 a share, with no debt.** SIGA sells one drug, TPOXX for smallpox and mpox, almost only to governments in big, irregular orders. The last US contract is fully delivered and no new US award is in hand, so the next few years of revenue can't be estimated. What-if: if governments keep reordering at about a third of the 2020-25 pace, it is worth about $4.30 a share.

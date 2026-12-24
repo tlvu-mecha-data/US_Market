@@ -1,6 +1,6 @@
 # Henry Schein (HSIC) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch. Buy price $6.09 vs $86.10 (Dec 21 close); about -2% a year at today's price.** Intrinsic about $42. A big, steady dental and medical supply distributor, but GAAP profit has not grown since 2019 and, counting $3.8B of debt and leases plus $1.6B owed to minority partners, the stock costs about 25x owner earnings.

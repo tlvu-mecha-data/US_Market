@@ -1,6 +1,6 @@
 # Humana (HUM) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch (high risk). Buy price $174.01 vs $439.91 (Dec 21 close); about 4% a year at today's price** on my normal-profit estimate (intrinsic ~$525). If Humana hits its own 2028 target (adjusted EPS at least $42 [Reference]), the stock would be cheap at ~10x; I don't count on it, because profit fell from ~$25 a share (2020) to ~$9.50 (2026) and the plan rests on star ratings and government rates.

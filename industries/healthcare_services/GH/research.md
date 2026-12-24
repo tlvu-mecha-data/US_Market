@@ -1,6 +1,6 @@
 # Guardant Health (GH) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (losing ~$420M a year). What-if: even with $400M of owner earnings growing 20% a year, the stock would be worth about $103 a share vs $177.04 (Dec 21 close).** Sales are growing about a third a year, but losses are barely shrinking, equity is negative and the price is about 24x sales.

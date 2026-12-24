@@ -1,6 +1,6 @@
 # Madrigal Pharmaceuticals (MDGL) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (one drug, first profitable quarter only). What-if: if Rezdiffra reached $500M of owner earnings growing 20% a year, the stock would be worth about $681 a share vs $459.97 (Dec 21 close).** That what-if is the most favourable in this batch, but it rests on one drug that has made a profit for only one quarter, in a disease where weight-loss drugs are also approved.

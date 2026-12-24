@@ -1,6 +1,6 @@
 # Incyte (INCY) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch (high risk). Buy price $38.03 vs $116.26 (Dec 21 close); the model return at today's price is about -13% a year.** Intrinsic about $63. Incyte has no debt and $3.9B of cash, but about 60% of its sales come from Jakafi, which faces generic copies around 2028; newer drugs (Opzelura, Monjuvi, Niktimvo) and bought drugs must fill a very large gap.

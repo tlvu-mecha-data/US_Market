@@ -1,6 +1,6 @@
 # Clinuvel Pharmaceuticals (CUVL) — research
 
-Claude Doc: TODO (Doc limit; make after 5 PM Denver Dec 23)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch (high risk). Buy price A$5.42 vs about A$5.80 (US$3.83 on Nasdaq, Dec 23): the price is now about 7% above the buy price** (was A$6.79 before the Dec 23 second look). Intrinsic about A$9.03. Most of the price is cash (A$252M at June 2026 against a market value of about A$295M), and the drug business earns about A$28M a year. In the second look we count only half of that cash, because management has kept it rather than returned it, shareholders voted against pay again in Nov 2026, and the company plans to move under British Virgin Islands law in April 2027.

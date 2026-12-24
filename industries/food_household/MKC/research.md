@@ -1,6 +1,6 @@
 # McCormick (MKC) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (for now). Reference buy price $15.50 vs $45.56 (Dec 21 close), McCormick alone; about 5% a year at today's price.** McCormick agreed (Mar 31, 2026) to combine with Unilever's food business (Hellmann's, Knorr) in a $44.8B deal closing mid-2027: Unilever holders will own 55.1% and McCormick pays $15.7B in cash, mostly borrowed [Reference]. Today's share is a 45% stake in a much bigger, more indebted company with no combined figures yet.

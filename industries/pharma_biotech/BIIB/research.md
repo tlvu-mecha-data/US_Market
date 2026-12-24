@@ -1,6 +1,6 @@
 # Biogen (BIIB) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch (high risk). Buy price $46.58 vs $297.38 (Dec 21 close); at today's price the model gives about -9% a year.** Intrinsic about $114 once the steady cost of buying new drugs is counted. On the company's own non-GAAP profit (~$12.60 a share, which leaves out deal costs) the stock is ~24x, still not cheap. Profit has fallen from $5.9B (2019) to $1.3B (2025) as its MS drugs lost patents.

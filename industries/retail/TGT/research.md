@@ -1,7 +1,7 @@
 # Target Corporation (TGT) — research
 
 Updated: 2026-12-22 · Industry: retail (general merchandise and food; neutral) · Outcome: **Watch, buy price $53.13** (price $159.19, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 The turnaround is real (Q3 FY2026 comparable sales +5.6%, margin 6.2%), and ROE is high (~25-35%), but FY2026 EPS is flattered by

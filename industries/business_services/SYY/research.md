@@ -1,6 +1,6 @@
 # Sysco (SYY) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch (high risk). Buy price $15.47 vs $77.07 (Dec 21 close); about 5% a year at today's price.** Intrinsic value is about $70, near today's price. The 20%-a-year price is low because Sysco just borrowed about $21B to buy Jetro Restaurant Depot (closed Dec 16, 2026): debt is now ~$35B against a ~$45B share value, so most of the company's value goes to lenders first.

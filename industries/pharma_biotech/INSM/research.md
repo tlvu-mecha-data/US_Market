@@ -1,6 +1,6 @@
 # Insmed (INSM) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (fast launch, no profit yet). What-if: if Brinsupri brought $1.5B of owner earnings growing 15% a year, the stock would be worth about $194 a share vs $170.12 (Dec 21 close).** Sales doubled in three quarters to $524M, but the company still lost $100M last quarter, and the final size of the drug is a guess.

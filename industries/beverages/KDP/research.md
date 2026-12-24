@@ -1,7 +1,7 @@
 # Keurig Dr Pepper Inc. (KDP) — research
 
 Updated: 2026-12-22 · Industry: beverages (neutral) · Outcome: **Too hard** (price $32.62, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 Good soda and energy brands (Dr Pepper, Canada Dry, Snapple, Celsius distribution) plus Keurig coffee pods, but in April 2026 it

@@ -1,6 +1,6 @@
 # Moderna (MRNA) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (no steady profit to value). Reference only: even if an approved cancer vaccine brought $1B of profit growing 15% a year, the stock would be worth about $79 a share vs $245.66 (Dec 21 close).** The price rose about 8x from its low after a successful late-stage melanoma trial in August 2026, but the company still loses $2-3B a year.

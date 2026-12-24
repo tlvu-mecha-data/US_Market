@@ -1,6 +1,6 @@
 # General Mills (GIS) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch. Buy price $2.67 vs $30.07 (Dec 21 close); about 2% a year at today's price.** Intrinsic about $19. Cheerios, Blue Buffalo and Pillsbury still bring in about $1.6B of adjusted profit, but profit is falling 8-13% this year, buybacks have stopped, and $13B of debt takes most of the value.

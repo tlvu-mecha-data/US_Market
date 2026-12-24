@@ -1,7 +1,7 @@
 # Colgate-Palmolive Company (CL) — research
 
 Updated: 2026-12-22 · Industry: food_household (household and personal products; headwind) · Outcome: **Watch, buy price $37.51** (price $94.53, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 A steady, high-quality business: global toothpaste leader with 60% gross margins and Hill's pet food growing ~5-6%. It pays out

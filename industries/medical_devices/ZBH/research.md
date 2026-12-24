@@ -1,6 +1,6 @@
 # Zimmer Biomet (ZBH) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch. Buy price $28.01 vs $102.88 (Dec 21 close); about 2% a year at today's price.** Intrinsic about $92, below today's price. The leader in knee and hip implants, but sales have barely grown since 2019, restructuring charges come every year, and ROE has averaged ~5%.

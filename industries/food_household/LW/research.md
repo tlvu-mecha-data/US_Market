@@ -1,6 +1,6 @@
 # Lamb Weston Holdings (LW) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch. Buy price $2.78 vs $50.07 (Dec 21 close); about -2% a year at today's price.** Intrinsic about $28. A leading frozen-fries maker, but the industry overbuilt plants, prices are falling, profit has halved since FY2024, and $3.9B of debt takes much of the value.

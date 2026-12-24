@@ -1,6 +1,6 @@
 # Tempus AI (TEM) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (losses every year). What-if: with $400M of owner earnings growing 20% a year, the stock would be worth about $78 a share vs $71.22 (Dec 21 close).** Sales are growing fast and losses are narrowing, but it has never made money and carries $1.35B of convertible debt.

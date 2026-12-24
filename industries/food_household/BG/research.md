@@ -1,6 +1,6 @@
 # Bunge Global (BG) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (leverage plus commodity swings). Reference: intrinsic about $75 a share vs $87.50 (Dec 21 close) when all $16.7B of debt counts; the 20%-a-year price is below zero.** If half of the $14.7B of easily sold grain and oilseed stocks were counted as cash, intrinsic would be about $111 and the buy price about $27.

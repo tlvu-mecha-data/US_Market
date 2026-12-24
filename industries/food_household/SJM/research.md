@@ -1,6 +1,6 @@
 # The J.M. Smucker Company (SJM) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch. Buy price $29.39 vs $124.48 (Dec 21 close); about 2% a year at today's price.** Intrinsic about $90. Coffee and Uncrustables earn well (about $1.1B of free cash a year), but the debt-funded Hostess deal has been written down by about $3B, and $6.7B of debt keeps the 20%-a-year price low.

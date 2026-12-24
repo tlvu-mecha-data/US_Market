@@ -1,6 +1,6 @@
 # Molson Coors Beverage (TAP) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (shrinking business with debt). Reference: intrinsic about $21 a share vs $36.48 (Dec 21 close); the 20%-a-year price is below zero.** It still makes about $1B of free cash a year, but beer volumes fall 3-5% a year, the 2026 profit guide was cut twice, and $6B of debt takes a large share of the value.

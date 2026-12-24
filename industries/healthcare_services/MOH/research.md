@@ -1,6 +1,6 @@
 # Molina Healthcare (MOH) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch (high risk). Buy price $52.38 vs $220.09 (Dec 21 close); about 0% a year at today's price.** Intrinsic about $231 if profit settles at ~$15 a share. Molina earned ~$20 a share in 2024 but guides only $5.25+ for 2026 as Medicaid costs ran ahead of state rates; the 2027 turn depends on states paying more.

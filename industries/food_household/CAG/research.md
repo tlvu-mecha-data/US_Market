@@ -1,6 +1,6 @@
 # Conagra Brands (CAG) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Too hard (leverage with falling volumes). Reference: intrinsic about $5 a share vs $12.82 (Dec 21 close); the 20%-a-year price is below zero.** Birds Eye, Healthy Choice, Slim Jim and Duncan Hines still earn about $0.7B a year of adjusted profit, but $7.8B of debt takes most of the value and volumes are falling about 2% a year.

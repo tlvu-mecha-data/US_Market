@@ -1,6 +1,6 @@
 # Tyson Foods (TSN) — research
 
-Claude Doc: TODO (daily Doc limit reached 2026-12-22; make after it resets)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
 
 ## 1. The answer
 **Watch (high risk). Buy price $15.18 vs $62.22 (Dec 21 close); about 0% a year at today's price.** Intrinsic about $51 on through-cycle profit. Tyson's profit rises and falls with meat cycles: beef now loses money (tight cattle supply) and chicken profit is expected to fall in fiscal 2027. ROE has averaged ~5% for five years.
