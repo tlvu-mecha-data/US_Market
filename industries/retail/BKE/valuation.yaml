@@ -1,5 +1,5 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Units: USD millions unless noted. Price: USD per share. Shares: millions.
 
 ticker: "BKE"
 name: "The Buckle, Inc."
@@ -7,26 +7,26 @@ industry: "retail"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # fashion retail for teens and young adults, mostly in malls; no debt; profit every year 2016-2026; ~100% of profit paid out
+risk: medium               # no bank debt and a profit every year, but profit halved in 2012-2018 with no recession, and rent contracts are $434M
 tailwind: neutral
-updated: "2026-12-18"
-source: "Webull annual statements FY2017-FY2026 and quarters to Q3 FY2027 (data.sec.gov blocked for scripts); FY2026 lines checked against Buckle's 8-K earnings release 2026-03-13 (copy on boardroomalpha.com); Q3 cash cross-checked with the Q3 release as reported by Benzinga; Webull price"
-notes: "Deep dive 2026-12-18 (Duet thread). Webull year labels: FY2026 = year ended 2026-01-31 (Buckle calls it fiscal 2025). Dec 7, 2026: $2.50 special + $0.35 regular dividend, payable 2027-01-29, record 2027-01-15. Operating leases ($384m at FY2026 end) are store rent, already a cost in owner earnings, so not added as debt."
+updated: "2026-12-24"
+source: "10-Ks fiscal 2015-2025 and 10-Qs fiscal 2026 (key parts), 2020, 2022 and 2026 proxies (key parts), 2026 earnings calls, Webull statements and price"
+notes: "Full 10-year deep dive 2026-12-24 (Duet); replaces the Dec 18 look ($34.88). Year labels here: 2026 = year ended 2026-01-31 (Buckle calls it fiscal 2025). $19.1M card-fee settlement (Q1 fiscal 2026) and about $2.4M of tariff refunds are one-time and left out. Leases of $434M are rent already taken out of profit, so not added as debt. Cases and bridge: data/cases.py."
 
 market:
   price: 39.66  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 51.04  # Q3 FY2027 diluted weighted average (Webull); 51.51m shares outstanding incl. unvested restricted stock
+  diluted_shares_m: 51.51  # shares outstanding incl. unvested staff stock, which also gets dividends (diluted average is 51.04)
 
 balance_sheet:
-  period: "Q3 FY2027 (31 Oct 2026)"
+  period: "Q3 fiscal 2026 (31 Oct 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0     # operating leases treated as rent (see notes)
+  lease_liabilities: 0     # $434.2M on the balance sheet; rent is already inside operating profit, so not counted twice
   cash: 278.7
-  short_term_investments: 53.4  # $25.7m short-term + $27.8m long-term investments
-  operating_cash_needed: 60    # pre-holiday inventory build; ~5% of sales
+  short_term_investments: 25.7  # the $27.8M of long-term investments belongs to the staff deferred pay plan (equal liability), so it is left out
+  operating_cash_needed: 154.4  # counts $150M: year-end cash never went below $216M in ten years. Cash above that ($88M) in full + ~30% of the $216M that only earns interest
   minority_interest: 0
   non_operating_assets: 0
 
@@ -144,20 +144,20 @@ history:
     other_adjustments: 0
 
 assumptions:
-  normalized_owner_earnings: 195  # UNLEVERED. Operating income avg FY2024-TTM ~$262m (TTM $275m) + D&A ~$26m - maintenance capex ~$32m
-                                  # (total capex $45m includes new stores and remodels) = ~$256m pre-tax; 24% tax -> ~$195m.
+  normalized_owner_earnings: 172.7  # normal operating profit $240M (the last soft year, fiscal 2024: $241M; last 12 months without one-offs $254M and falling ~5%)
+                                    # less 24.3% tax + D&A 28 - store spending 37 (about $45M a year less ~$8M for new stores). Stock pay is already a cost.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.24
-  growth_1_5: 0.03                # [Guess] sales +2-4%/yr (8 new stores a year on 450, comps around flat to +3%)
-  growth_6_10: 0.02
-  terminal_growth: 0.02
+  tax_rate: 0.243
+  growth_1_5: 0.015               # sales grew 1.5% a year and operating profit 1.3% a year over fiscal 2015-2025
+  growth_6_10: 0.015
+  terminal_growth: 0.015
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.95              # [Fact pattern] dividends were 90-136% of net income FY2022-FY2026
+  payout_ratio: 0.95              # paid out 105% of profit over ten years; ~5% kept for new stores
   holding_years: 5
-  exit_ev_oe: 10                  # [Guess] Buckle has traded around 8-12x earnings; today ~8.8x EV/OE
+  exit_ev_oe: 9                   # price less cash was 5 to 12 times profit each spring 2017-2026, ~8 on average
   target_return: 0.20
-  margin_of_safety: 0.35          # fashion risk, mall traffic; offset by no debt and a long profit record
+  margin_of_safety: 0.35          # fashion, malls, two leaders aged 84 and 76; offset by no debt and high margins
   buy_price_override:
