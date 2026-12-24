@@ -4,3 +4,4 @@
 
 ## 2026-12-23 second look (Duet)
 - Read: newest 10-Q (Webull statements; ETD and LZB 10-Qs on sec.gov), news since Sep 23 (Webull/Benzinga, web), Webull insider list, buybacks. Result in research.md 'Second look (2026-12-23)'.
+- 2026-12-24 Claude Doc: https://claude.ai/artifact/DgG3nGWUzGZhC166nhNSBM
