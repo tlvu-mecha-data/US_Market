@@ -8,6 +8,7 @@ BLK: {kind: op, name: "BlackRock, Inc.", status: watch, risk: low, price: 1106.3
 BX: {kind: op, name: "Blackstone Inc.", status: watch, risk: high, price: 113.67, shares: 800, oe: 3700, g: 0.08, payout: 0.85, exit: 20, mos: 0.35,
   bs: {short_term_debt: 0, long_term_debt: 13522, lease_liabilities: 0, cash: 3038, short_term_investments: 0, operating_cash_needed: 1000, minority_interest: 0, non_operating_assets: 8000},
   oe_note: "[Inference] Blend of GAAP EPS $3.90 TTM and distributable earnings (~$5.3/share, company measure [Reference]) = ~$4.6 x 800m units after tax = $3.7B. Debt largely backs investments; ~$8B of net investments counted as side assets (TODO: exact from 10-Q)."}
+# TROW: superseded 2026-12-24. Its valuation.yaml is now kept by hand after a full deep dive; do not regenerate it from here.
 TROW: {kind: op, name: "T. Rowe Price Group, Inc.", status: watch, risk: medium, price: 94.13, shares: 220, oe: 1760, g: 0.01, payout: 0.95, exit: 12, mos: 0.30,
   bs: {short_term_debt: 0, long_term_debt: 0, lease_liabilities: 0, cash: 3774, short_term_investments: 0, operating_cash_needed: 1000, minority_interest: 185, non_operating_assets: 2000},
   oe_note: "[Inference] TTM Q3 2026 operating income $2.32B x 0.76 = $1.76B. Seed and investment holdings (~$2B, TODO exact) as side assets. Net outflows every year since 2021 -> growth 1%."}

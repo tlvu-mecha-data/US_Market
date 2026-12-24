@@ -1,5 +1,16 @@
 
 
+## 2026-12-24 — TROW (T. Rowe Price) — full 10-year deep dive (Duet): Watch, buy $84.74 → $69.61, wait
+
+- Price $95.12 (Dec 24 close), 37% above. Worth ~$104 at 10% a year (weak ~$67, good ~$156), MOS 30%, about 9% a year expected.
+- Why lower: the old study assumed profit grows 1% a year and sells at 12x. Clients have pulled ~$336B since 2021 (3.5% of assets in 2025, ~3.9% a year in 2026) and the fee per dollar falls 3–4% a year. With normal markets sales are flat and profit slips ~2% a year. Exit now 9x, about today's multiple.
+- Markets added $1,320B in ten years while clients removed $277B net. Five-year results: 25% of fund money beats index funds, against 79% at the end of 2020.
+- Owner earnings went up ($1.76B → $1.90B); cash and stakes counted went down ($4.8B → $3.9B, bonuses and seed money left out).
+- For it: no debt, 38% margin, 5.5% dividend, good ten-year target-date record, ETFs growing. Oak Hill ($3.3B) earns ~4–5c per dollar by our estimate; its extra payment is valued at zero.
+- Lesson: for a fund manager, split asset growth into markets, client flows and fee rate before choosing growth. Strong markets can hide ten years of shrinking. Take owed bonuses out of September cash. TODO: check FHI, BEN and IVZ this way.
+- To learn from: if flows turn positive for two quarters the good case was closer and we were too careful.
+- Review: early February 2027 (Q4 results).
+
 ## 2026-12-24 — JILL (J.Jill) — full deep dive since the 2017 listing (Duet): Watch → Too hard for now
 
 - Buy price $10.62 → reference **$5.70**; price $11.62. Value ~$15 (weak ~$3, good ~$31), MOS 40%, ~5% a year expected.

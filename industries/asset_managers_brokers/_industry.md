@@ -1,7 +1,7 @@
 # Industry: Asset managers, brokers and investment banks
 
 Wind: neutral  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
-Updated: 2026-12-19
+Updated: 2026-12-24 (TROW full deep dive; the rest 2026-12-19)
 Valuation type: Operating (EV / owner earnings) for fee businesses; Financial (P/B tied to ROE) for balance-sheet brokers and investment banks.
 
 > **Verdict in one paragraph.** Fee-based money managers are capital-light (ROE 20-30%) but their revenue follows markets,
@@ -9,8 +9,8 @@ Valuation type: Operating (EV / owner earnings) for fee businesses; Financial (P
 > depend on performance fees and, in 2026, on private-credit sentiment. Balance-sheet firms (Schwab, Interactive Brokers,
 > Morgan Stanley, Goldman) are bank-like: Schwab and IBKR earn much of their profit on client cash. The best businesses are
 > **Interactive Brokers**, **BlackRock**, **Schwab** and **SEI**, but they are priced for it. The closest to our 20% target
-> are the unloved active managers: **T. Rowe Price (~16% a year expected at $94.13, buy $85)** and **Federated Hermes
-> (~14%, buy $48)**, both cheap because of steady outflows, so we assume little or no growth. Wind **neutral**: markets and
+> are the unloved active managers. **T. Rowe Price** was redone on 2026-12-24: ~9% a year expected, buy $69.61 (was $85).
+> **Federated Hermes** is at ~14%, buy $48 (lean pass). Wind **neutral**: markets and
 > savings grow over time; fee pressure and the shift to ETFs are permanent headwinds for active managers.
 
 > Labels: **[Fact]** company filings or SEC data · **[Inference]** our own reasoning · **[Reference]** news or third party.
@@ -72,7 +72,7 @@ USD millions; FY = last fiscal year in SEC data. ROE on start-of-year equity (n/
 
 | Ticker | Type | Intrinsic | Buy price | Price 2026-12-18 | Expected return at price | Margin | Note |
 |---|---|---|---|---|---|---|---|
-| TROW | active manager | $126 | **$85** | $94.13 | 16.1% | 30% | **Closest**; ~9x OE, outflows |
+| TROW (redone 2026-12-24) | active manager | $104 | **$70** | $95.12 | 8.6% | 30% | Profit shrinks in normal markets; clients leave at 3.5% a year |
 | FHI | money funds | $84 | **$48** | $59.14 | 14.4% | 30% | Rate cuts hurt |
 | HLI | adviser | $125 | **$87** | $128.20 | 9.5% | 30% | Restructuring leader |
 | IBKR | broker | $41 | **$29** | $81.37 | 7.8% | 30% | Best business; 6x book |
@@ -91,4 +91,4 @@ Western Asset SEC probe 2024-25 [Reference]), TPG (ROE 3%), STEP (loss), JEF (lo
 ## 4. Method notes
 
 - BLK deal amortisation (~$0.5bn) and BX owner earnings (blend of GAAP and distributable earnings) are estimates (TODO).
-- TROW and BLK seed/co-investments taken as side assets only for TROW (~$2bn, TODO exact).
+- 2026-12-24 (TROW deep dive): split a fund manager's asset growth into markets, client flows and fee rate before choosing growth. Count seed money as zero, stakes at a discount, and take owed bonuses out of cash. TODO: redo FHI, BEN and IVZ this way.
