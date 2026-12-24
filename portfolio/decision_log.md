@@ -1,5 +1,12 @@
 
 
+## 2026-12-24 — MOMO — Full deep dive: Buy → Too hard, reference price $3.68 (US_Market)
+
+- Price $4.14. Intrinsic $7.33 (bear $3.83, bull $14.09), nearly all of it cash. 40% margin of safety gives $4.40; 20% a year needs $3.68 if ~$110M a year is paid out.
+- Why: fails rules 2, 4, 5, 6 and 7. China revenue guided to about -30% in Q4 2026; overseas lost money in 2025; Tantan write-off RMB 4.4B; $95M lent to an unnamed online broker; one founder has 79% of votes; insiders sold in 2025.
+- Corrects the 23 December study: 157.0M ADS, not 143.6M (options that cost $0.0002 are shares); owner earnings $51M, not $78M; cash is not received on day one.
+- Lesson: when a price is mostly cash, ask who decides whether it is paid out, and count zero-price options as shares.
+
 ## 2026-12-24 — TAL (TAL Education) — full deep dive (US_Market)
 - **Watch**, buy price $10.74 → **$8.43** (price $9.97, now 18% above). Value $14.04, MOS 40%, EV/OE 10.3x, ~19% a year expected at today's price.
 - Why lower: growth 12% → 8% and exit 14x → 12x, after sales growth halved to 15.5%, the tablet market fell ~31% in Q3 and fewer children enter school. The new facts on cash, investments and shares almost cancel out.

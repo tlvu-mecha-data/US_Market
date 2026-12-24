@@ -1,2 +1,3 @@
 # MOMO reading log
 - 2026-12-22: Webull annual statements FY2022-2025 (RMB), quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; Hello Group Q3 2026 earnings release (Dec 7 2026, via finviz news); snapshot $4.085. Buy $5.48, above 20%/yr (EV is negative, so the tool gives no figure).
+- 2026-12-24 (US_Market, full deep dive): 20-Fs FY2018, FY2020, FY2022, FY2024, FY2025; 6-Ks Q4 2025 to Q3 2026; Forms 144, 3 and 4; call transcripts. Moved from Buy to Too hard, reference price $3.68. Corrected: share count 143.6M to 157.0M ADS (free options), exchange rate 7.1 to 6.70, owner earnings $78M to $51M, cash paid out over years. Next: Q4 2026 results, about mid-March 2027.
