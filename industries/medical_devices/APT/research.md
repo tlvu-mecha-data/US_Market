@@ -1,6 +1,6 @@
 # Alpha Pro Tech (APT) — research
 
-Claude Doc: TODO (Doc limit; make after 5 PM Denver Dec 23)
+Claude Doc: https://claude.ai/artifact/28STvyYXpfdCCyuvPX7YN6
 
 ## 1. The answer
 **Watch. Buy price $5.57 vs $6.50 (Dec 23); about 12.5% a year at today's price, so the price is about 17% above the buy price.** Intrinsic about $8. A small, debt-free maker of housewrap, roof underlayment and protective apparel that has made money every year and keeps buying back stock. Sales have been flat since 2022, so the value is mostly its cash plus a modest, steady profit.

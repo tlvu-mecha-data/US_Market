@@ -1,6 +1,6 @@
 # FSBW — FS Bancorp, Inc.
 
-Claude Doc: TODO (make after the Doc limit resets)
+Claude Doc: https://claude.ai/artifact/YSESHf3XidMQpFWz4ZumcP
 
 | | |
 |---|---|

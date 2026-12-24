@@ -1,6 +1,6 @@
 # Electromed (ELMD) — research
 
-Claude Doc: TODO (Doc limit; make after 5 PM Denver Dec 23)
+Claude Doc: https://claude.ai/artifact/67s8UTCa8FJaMSsfahCztg
 
 ## 1. The answer
 **Watch (high risk). Buy price $16.60 vs $23.55 (Dec 23); about 11% a year at today's price.** Intrinsic about $27.70. A steadily growing, debt-free maker of airway-clearance vests with 80% gross margins and buybacks. The stock halved in 2026 as growth slowed and the CEO said he would retire; cash collection is the weak spot.
