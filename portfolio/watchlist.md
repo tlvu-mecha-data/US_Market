@@ -24,7 +24,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $60.64 | 2026-12-24 | $91.34 | **$56.79** | 6.8% above | 18.3% | 17.7% | 42.8% | EV/OE 10.5x | 2026-12-18 |
 |  | [CUVL](../industries/pharma_biotech/CUVL/research.md) | pharma_biotech | neutral | $5.80 | 2026-12-24 | $9.03 | **$5.42** | 7.1% above | 18.7% | — | 6.7% | EV/OE 6.1x | 2026-12-23 |
 |  | [YMM](../industries/software/YMM/research.md) | software | tailwind | $9.10 | 2026-12-24 | $14.06 | **$8.41** | 8.2% above | 16.1% | — | — | EV/OE 9.0x | 2026-12-22 |
-|  | [OPRA](../industries/software/OPRA/research.md) | software | neutral | $14.48 | 2026-12-24 | $23.65 | **$13.38** | 8.3% above | 17.3% | — | — | EV/OE 10.0x | 2026-12-22 |
 |  | [RDDT](../industries/internet_platforms/RDDT/research.md) | internet_platforms | tailwind | $115.27 | 2026-12-24 | $176.68 | **$106.01** | 8.7% above | 18.7% | -5.0% | — | EV/OE 25.5x | 2026-12-22 |
 |  | [ZUMZ](../industries/retail/ZUMZ/research.md) | retail | headwind | $11.27 | 2026-12-24 | $17.22 | **$10.33** | 9.1% above | 21.6% | 2.9% | — | EV/OE 4.9x | 2026-12-22 |
 |  | [BOSC](../industries/tech_hardware/BOSC/research.md) | tech_hardware | neutral | $3.85 | 2026-12-24 | $6.86 | **$3.53** | 9.1% above | 17.0% | — | 41.1% | EV/OE 8.4x | 2026-12-23 |
@@ -160,6 +159,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IBCP](../industries/banks/IBCP/research.md) | banks | neutral | $32.07 | 2026-12-24 | $37.34 | **$23.81** | 34.7% above | 12.6% | 16.0% | 7.5% | P/B 1.23x | 2026-12-23 |
 |  | [ABEV](../industries/beverages/ABEV/research.md) | beverages | neutral | $2.60 | 2026-12-24 | $2.98 | **$1.93** | 34.8% above | 11.3% | — | 8.1% | EV/OE 10.5x | 2026-12-22 |
 |  | [FSBW](../industries/banks/FSBW/research.md) | banks | neutral | $38.60 | 2026-12-24 | $44.44 | **$28.60** | 35.0% above | 12.6% | 13.5% | -0.9% | P/B 0.90x | 2026-12-23 |
+|  | [OPRA](../industries/software/OPRA/research.md) | software | neutral | $14.48 | 2026-12-24 | $18.42 | **$10.72** | 35.0% above | 9.7% | 7.0% | — | EV/OE 11.2x | 2026-12-24 |
 |  | [ZTO](../industries/transportation/ZTO/research.md) | transportation | neutral | $21.14 | 2026-12-24 | $27.23 | **$15.64** | 35.1% above | 10.6% | — | 14.3% | EV/OE 9.5x | 2026-12-22 |
 |  | [EFSC](../industries/banks/EFSC/research.md) | banks | neutral | $52.45 | 2026-12-24 | $58.95 | **$38.79** | 35.2% above | 12.6% | 11.6% | 14.7% | P/B 1.02x | 2026-12-22 |
 |  | [BKNG](../industries/internet_platforms/BKNG/research.md) | internet_platforms | tailwind | $153.00 | 2026-12-24 | $172.45 | **$112.77** | 35.7% above | 12.8% | 56.8% | — | EV/OE 17.6x | 2026-12-18 |

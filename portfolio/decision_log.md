@@ -1,5 +1,16 @@
 
 
+## 2026-12-24 — OPRA (Opera) — full deep dive since the 2018 listing (Duet)
+
+- **Watch, wait**, buy price $13.38 → **$10.72** (price $14.48, 35% above). Value ~$18.40 (weak ~$8, good ~$27). MOS 40%, ~10% a year expected. Close to Too hard.
+- Why: gross profit has been flat at $109-111M since Q4 2025 and Q4 2026 guidance implies about -2% on the year. The 20% revenue growth comes more and more from reselling other companies' ad space, booked in full.
+- Google is 33% of 2025 revenue but 50% after ad-resale costs. Renewed Dec 22 outside the US through 2027; US deal ends Jan 31, 2027. Appeals court hears the government's ask to ban such payments in January 2027. Losing half of it would take nearly all operating profit.
+- New fact the Dec 22 look missed: OPay's New York IPO ($4.0B) was priced Oct 29 and pulled Oct 30, reportedly after a Chinese inquiry. The $301M stake now counts at half.
+- Kunlun (68%, chairman Zhou): poor related deals in 2018-2023, fair cash dividends and same-price buybacks since. Controls clean in 2025 for the first time. Dividend covered 1.3x after stock pay; buybacks come out of cash.
+- Lesson: when a company resells ads or goods, check gross profit before trusting revenue growth, and measure customer share against it. Search the news on every large private stake.
+- To learn from: gross profit up more than 10% in 2027 would mean ~$27 and we were too careful.
+- Review: January 2027 (Google appeal), late February 2027 (Q4), by end of March 2027 (US Google renewal).
+
 ## 2026-12-24 — EDU (New Oriental) — full 10-year deep dive (Duet)
 
 - **Watch, wait**, buy price $40.99 → **$34.63** (price $44.81, 29% above). Value ~$60 (weak ~$36, good ~$80). MOS 40%, ~13% a year expected at today's price, before US tax.
