@@ -1836,7 +1836,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-46 | ~~VCTR~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-22: Watch, buy price $53.50 (~4%/yr at $109.60) | 2026-12-22 |
 | FM-47 | ~~HR~~ | real_estate | neutral | Duet | done | Done 2026-12-22: Rejected (cash flow per share falling; ~1%/yr even on generous numbers) | 2026-12-22 |
 | FM-48 | ~~WAL~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $62.59 (~19.9%/yr at $62.88; at the buy price). Doc https://claude.ai/artifact/SdLVFsFGREEGVaqmAGKA3d | 2026-12-22 |
-| FM-48-full | WAL | banks | neutral | Duet | in progress | Full 10-year deep dive for Murphy (asked 2026-12-24), from the annual reports. US_Market: please leave this one | 2026-12-24 |
+| FM-48-full | ~~WAL~~ | banks | neutral | Duet | done | Done 2026-12-24 (full 10-year deep dive for Murphy): Watch, buy price $52.36 (was $60.18; price $62.76, 20% above). Review after Q4 2026 results, second half of January 2027 | 2026-12-24 |
 | FM-49 | ~~BOKF~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $71.56 (~9.5%/yr at $110.91) | 2026-12-22 |
 | FM-50 | ~~VLY~~ | banks | neutral | Duet | done | Done 2026-12-22: Watch, buy price $7.00 (~9.3%/yr at $12.10); filing check lowered it (preferred stock / shares) | 2026-12-22 |
 | FM-51 | ~~FAF~~ | insurance | neutral | Duet | done | Done 2026-12-22: Watch, buy price $43.60 (~12.3%/yr at $58.96) | 2026-12-22 |

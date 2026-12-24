@@ -1,5 +1,13 @@
 
 
+## 2026-12-24 — WAL (Western Alliance) — full 10-year deep dive (Duet)
+
+- **Watch**, buy price $60.18 → **$52.36** (price $62.76, 20% above). Value $88.81 (bear $56, bull $112), MOS 35% → 40%, ~15.5% a year expected at today's price.
+- Why lower: book cut to $65.44 for bond losses not yet counted and a thin loan reserve; sustainable ROE 13% → 12.5%; exit 1.2x → 1.1x book.
+- Main findings: ~$23 a share kept since 2022, yet EPS went $9.71 → $9.11. 26% of loans go to other lenders, where two alleged-fraud loans cost $152.5M in Q1 2026. Investor real-estate charge-offs are separate: $85.4M in nine months.
+- Fails the retained test ($0.12-0.14) and narrowly fails the bank stress test. Close to Too hard; one more false-collateral loss moves it there.
+- To learn from: if charge-offs drop under 0.30% and ROE returns to 14%, the 20%-a-year price is ~$65 and we were too cautious.
+
 ## 2026-12-24 — LZB (La-Z-Boy) — full 10-year deep dive (Duet)
 
 - **Watch**, buy price $21.40 → **$18.22** (price $22.46, 23% above). Value $31.67 (bear $19.50, bull $41.96), MOS 30%, EV/OE 9.2x, ~13% a year expected at today's price.
