@@ -1,0 +1,79 @@
+# Input for tools/valuation.py. USD millions; price USD per share.
+ticker: RTO
+name: Rentokil Initial plc
+industry: business_services
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+type: operating
+source: 'SEC EDGAR: latest annual report, latest quarterly report or results release, XBRL data'
+notes: 'Owner earnings: 2025 cash from operations 972 + after-tax net interest ~168 - equipment and software 249 net of sales - lease payments
+  192 = ~700, less ~60 for the France Workwear business sold in 2025. Leases are deducted as a cost, so they are not in debt.'
+market:
+  price: 24.44
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 507
+balance_sheet:
+  period: 31 Dec 2025
+  short_term_debt: 0
+  long_term_debt: 5567
+  lease_liabilities: 0
+  cash: 2480
+  short_term_investments: 0
+  operating_cash_needed: 300
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2023
+  revenue: null
+  net_income: 474
+  dividends: 252
+  buybacks_net: 0
+  equity_end: null
+  d_and_a: 516
+  capex: 262
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: null
+  net_income: 392
+  dividends: 292
+  buybacks_net: 0
+  equity_end: 5293
+  d_and_a: 565
+  capex: 275
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 6908
+  net_income: 470
+  dividends: 304
+  buybacks_net: 0
+  equity_end: 5494
+  d_and_a: 528
+  capex: 269
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 640
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.55
+  holding_years: 5
+  exit_ev_oe: 16
+  target_return: 0.2
+  margin_of_safety: 0.3
+  buy_price_override: null

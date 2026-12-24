@@ -1,0 +1,30 @@
+# FBK — FB Financial Corporation
+
+| | |
+|---|---|
+| Industry | banks |
+| Updated | 2026-12-23 |
+| Status | Watch |
+| Intrinsic value (USD/share) | $41.90 |
+| Buy price (USD/share) | **$29.33** (price $44.47 on 2026-12-23) |
+| Risk / margin of safety | medium, 30% |
+| ROE on start-of-year equity | 9.5% |
+| $ earned per $1 retained | 7.3% |
+| Expected return at today's price | 10.4% a year |
+
+> Short study from SEC filings (US_Market, gap queue). **[Fact]** company filings · **[Inference]** ours. Pay, insider deals and peers were not studied in depth: do a full deep dive before buying.
+
+## 1. Business
+[Fact] Nashville, Tennessee bank. Nine-month 2026 EPS $3.43 (from $1.34, which carried merger costs).
+
+## 2. Loan quality and capital
+[Fact] Nonperforming loans rose $35.3M in nine months to $155.8M: the main warning. Core capital ratio 11.0%, down from 11.7%.
+
+## 3. Management and events
+[Fact] Bought back $156M of shares in 2025 and $135M in nine months of 2026. Controls effective.
+
+## 4. Valuation
+[Inference] Price is 1.14x book of $39.11. Normal return on equity 10.5%, sale in year 5 at 1.15x book, 30% margin of safety. TODO: need the commercial real estate mix, uninsured deposits and bond losses before any purchase.
+
+## Decision
+**Watch, buy price $29.33.** The price today is well above it.

@@ -4290,3 +4290,34 @@ Two Duet runs wrote up these five micro-cap financials the same day with differe
 
 ## 2026-12-23 — TLX (Telix) — Too hard (US_Market, gap queue)
 - Growing imaging sales, but 2026 profit came from a one-off Regeneron payment; heavy trial spending and a pending merger with ITM.
+
+## 2026-12-23 — SEC filing checks on names near their buy price (US_Market)
+- **LFS**: Watch $1.18 → Too hard (over-claimed government fees, control weaknesses).
+- **FINV**: buy $2.65 → $1.77 (profit halved in Q3).
+- **UNTY**: margin of safety 25% → 30% (sudden exit of the lending chief); buy price stays $46.77, set by the 20%-a-year rule.
+- No change: PKBK, BOSC, DSWL, CUVL, AB, NPB, PLBC, INTR, APT, RAVE. PFBC files with the FDIC, not the SEC, so it was not checked. YB and WDH moved to full deep dives.
+
+## 2026-12-23 — The 22 companies left out of the gap queue (US_Market)
+Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
+- **WSE** (Wise Group plc): Watch, buy $5.53 vs $12.43.
+- **RTO** (Rentokil Initial plc): Watch, buy $6.05 vs $24.44.
+- **SOLS** (Solstice Advanced Materials Inc.): Watch, buy $21.35 vs $71.80.
+- **VGNT** (Versigent PLC): Watch, buy $6.11 vs $48.42.
+- **BOBS** (Bob's Discount Furniture, Inc.): Watch, buy $7.38 vs $19.05.
+- **SVV** (Savers Value Village, Inc.): Watch, buy $1.63 vs $10.20.
+- **YSWY** (Yesway, Inc.): Watch, buy $6.67 vs $22.67.
+- **PRSU** (Pursuit Attractions and Hospitality, Inc.): Watch, buy $15.57 vs $48.15.
+- **HDL** (Super Hi International Holding Ltd.): Watch, buy $5.70 vs $10.15.
+- **WFCF** (Where Food Comes From, Inc.): Watch, buy $3.44 vs $13.50.
+- **FBNC** (First Bancorp): Watch, buy $33.10 vs $54.45.
+- **BANR** (Banner Corporation): Watch, buy $43.92 vs $60.91.
+- **FBK** (FB Financial Corporation): Watch, buy $29.33 vs $44.47.
+- **FRME** (First Merchants Corporation): Watch, buy $25.20 vs $33.01.
+- **MAIR**: Too hard. Madison Air: 2026 IPO built from acquisitions, goodwill and intangibles ~$6.4B, debt ~$3.1B plus more borrowed for the ZIEHL-ABEGG deal closed Dec 2026; control weaknesses led to a restatement of 2023-24 accounts.
+- **HBNB**: Too hard. Hotel101: losses in 2025, $14.7M cash, the company itself reports doubt about staying in business, covered only by a support promise from parent DoubleDragon (insiders 91.8%); control weaknesses.
+- **REF**: Too hard. Reformation: fashion brand listed Aug 2026, net loss in nine months of 2026 after $35M of share pay, control weaknesses in all three audited years.
+- **RERE**: Too hard. ATRenew: losses every year to 2024; 2025 net income RMB336M but operating cash flow minus RMB415M; JD.com holds ~34% and drives much of the business; China.
+- **RIGL**: Too hard. Rigel: over half of 2025 revenue is one drug, Tavalisse ($158.8M), with a generic allowed from Q2 2032; operating income halved in nine months of 2026; 2025 profit was mostly a tax benefit.
+- **NTWK**: Too hard. NetSol: small, lumpy licence deals; losses in FY2022 and FY2023; a large part of profit belongs to minority owners of its Pakistani arm.
+- **MLAB**: Rejected. Mesa Labs: spent ~$565M on acquisitions FY2020-24, lost $254M in FY2024 on write-downs, earned $6.7M in FY2026; fails the test that kept money must earn 20 cents per dollar; $149.55 is over 100x profit.
+- **RSVR** (Reservoir Media): signed a deal on Dec 16, 2026 to be bought for $11.75 a share in cash; price $11.74, nothing left to earn. No study.

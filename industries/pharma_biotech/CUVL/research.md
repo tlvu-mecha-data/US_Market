@@ -48,3 +48,6 @@ Main risk: management spends the cash on new trials or expansion with poor resul
 
 ## 8. What would change my mind
 A buyback or special dividend (cash is about A$5 a share), or the start of another large trial program.
+
+## SEC filing check (2026-12-23, US_Market)
+Controls effective; only a trivial share issue (21,725) [Fact, filings]. No red flag; no change.

@@ -1,0 +1,46 @@
+# Input for tools/valuation.py. USD millions; price USD per share.
+ticker: VGNT
+name: Versigent PLC
+industry: autos
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+type: operating
+source: 'SEC EDGAR: latest annual report, latest quarterly report or results release, XBRL data'
+notes: 'Owner earnings: 2026 free cash flow guidance 275-325, midpoint 300, plus ~80 of after-tax interest; matches operating income of ~600 less
+  a cut to a normal car cycle, taxed.'
+market:
+  price: 48.42
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 71.7
+balance_sheet:
+  period: Q3 2026
+  short_term_debt: 0
+  long_term_debt: 2066
+  lease_liabilities: 0
+  cash: 638
+  short_term_investments: 0
+  operating_cash_needed: 250
+  minority_interest: 0
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 380
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.02
+  growth_6_10: 0.02
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.5
+  holding_years: 5
+  exit_ev_oe: 9
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

@@ -32,3 +32,6 @@ P/B tied to ROE: sustainable ROE 15% (10-year record 13.5-22.8%, TTM ~16%), keep
 
 ## 6. Decision
 **Watch, buy price $44.15** (price $51.31 is 16% above).
+
+## SEC filing check (2026-12-23, US_Market)
+Auditor changed in Nov 2024 (TODO: need the reason). Nonperforming loans $21.1M; commercial property 68% of loans [Fact, 10-Q]. No change.

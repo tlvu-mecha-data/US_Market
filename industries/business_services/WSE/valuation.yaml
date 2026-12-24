@@ -1,0 +1,91 @@
+# Input for tools/valuation.py. USD millions; price USD per share.
+ticker: WSE
+name: Wise Group plc
+industry: business_services
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: tailwind
+updated: '2026-12-23'
+type: operating
+source: 'SEC EDGAR: latest annual report, latest quarterly report or results release, XBRL data'
+notes: 'Owner earnings: FY2026 net income 498.7 (after 95 of share pay) cut to 450, because about 609 of pre-tax income is net interest on customer
+  balances, which falls with interest rates. Cash: only 1,129 of company money counted against 329 of notes; the 27.8bn on the balance sheet is
+  mostly customer money [Inference].'
+market:
+  price: 12.43
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 1029.7
+balance_sheet:
+  period: FY Mar 2026
+  short_term_debt: 0
+  long_term_debt: 329
+  lease_liabilities: 0
+  cash: 1129
+  short_term_investments: 0
+  operating_cash_needed: 0
+  minority_interest: 0
+  non_operating_assets: 0
+history:
+- year: 2023
+  revenue: null
+  net_income: null
+  dividends: null
+  buybacks_net: null
+  equity_end: 673
+  d_and_a: null
+  capex: null
+  sbc: null
+  interest_expense: null
+  other_adjustments: 0
+- year: 2024
+  revenue: 1323.1
+  net_income: 501.5
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1165.1
+  d_and_a: 14.3
+  capex: 13.4
+  sbc: 91.1
+  interest_expense: null
+  other_adjustments: 0
+- year: 2025
+  revenue: 1546.3
+  net_income: 550.3
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1737.4
+  d_and_a: 9.7
+  capex: 44.1
+  sbc: 74.6
+  interest_expense: null
+  other_adjustments: 0
+- year: 2026
+  revenue: 1893.6
+  net_income: 498.7
+  dividends: 0
+  buybacks_net: null
+  equity_end: 1925.2
+  d_and_a: 14.4
+  capex: 19.6
+  sbc: 95.5
+  interest_expense: null
+  other_adjustments: 0
+assumptions:
+  normalized_owner_earnings: 450
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.1
+  growth_6_10: 0.07
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.3
+  holding_years: 5
+  exit_ev_oe: 15
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

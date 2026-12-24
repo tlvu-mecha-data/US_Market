@@ -1,0 +1,46 @@
+# Input for tools/valuation.py. USD millions; price USD per share.
+ticker: YSWY
+name: Yesway, Inc.
+industry: retail
+status: watch
+too_hard_reason: ''
+risk: high
+tailwind: neutral
+updated: '2026-12-23'
+type: operating
+source: 'SEC EDGAR: latest annual report, latest quarterly report or results release, XBRL data'
+notes: 'Owner earnings: Nine-month operating income 128.9 is ~160 a year, cut to 130 for a normal fuel margin (46 cents a gallon now is high)
+  and taxed at 25%. All 63.2M shares counted, including those of the pre-IPO owners.'
+market:
+  price: 22.67
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 63.2
+balance_sheet:
+  period: Q3 2026
+  short_term_debt: 0
+  long_term_debt: 380
+  lease_liabilities: 0
+  cash: 105
+  short_term_investments: 0
+  operating_cash_needed: 40
+  minority_interest: 0
+  non_operating_assets: 0
+history: []
+assumptions:
+  normalized_owner_earnings: 98
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.25
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.4
+  holding_years: 5
+  exit_ev_oe: 12
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null

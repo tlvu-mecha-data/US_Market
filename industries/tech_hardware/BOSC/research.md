@@ -68,3 +68,6 @@ See valuation.md. EV/OE 8.5x on 7.21M diluted shares × $3.91.
 Plain-English doc: TODO (Claude Doc owed; daily limit until 2026-12-24 00:00 UTC)
 
 Sources (deeper look): https://finviz.com/news/427746/bos-reports-financial-results-for-the-third-quarter-and-first-nine-months-of-2026 ; https://www.stocktitan.net/sec-filings/BOSC/20-f-bos-better-online-solutions-ltd-files-annual-report-foreign-issu-9a859013caaa.html
+
+## SEC filing check (2026-12-23, US_Market)
+Controls effective [Fact, 20-F]. Q3 2026 revenue +14%, net income $580K, record backlog $35M [Fact, 6-K]. No red flag; no change.

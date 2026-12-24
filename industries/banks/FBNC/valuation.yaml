@@ -1,0 +1,89 @@
+# Input for tools/valuation.py. History is per share; USD.
+ticker: FBNC
+name: First Bancorp
+industry: banks
+status: watch
+too_hard_reason: ''
+risk: medium
+tailwind: neutral
+updated: '2026-12-23'
+type: financial
+source: 'SEC EDGAR: 10-K FY2025, 10-Q Q3 2026, XBRL data'
+notes: History is PER SHARE (diluted EPS, dividends, book value). Nonperforming loans $44.2M; core capital ratio 14.26%, strong. Provision $5.6M
+  in nine months.
+market:
+  price: 54.45
+  price_date: '2026-12-23'
+  price_source: Webull close
+  diluted_shares_m: 41.4
+history:
+- year: 2016
+  revenue: null
+  net_income: 1.33
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 17.66
+- year: 2017
+  revenue: null
+  net_income: 1.82
+  dividends: 0.32
+  buybacks_net: null
+  equity_end: 23.38
+- year: 2018
+  revenue: null
+  net_income: 3.01
+  dividends: 0.4
+  buybacks_net: null
+  equity_end: 25.71
+- year: 2019
+  revenue: null
+  net_income: 3.1
+  dividends: 0.54
+  buybacks_net: null
+  equity_end: 28.8
+- year: 2020
+  revenue: null
+  net_income: 2.81
+  dividends: 0.72
+  buybacks_net: null
+  equity_end: 31.26
+- year: 2021
+  revenue: null
+  net_income: 3.19
+  dividends: 0.8
+  buybacks_net: null
+  equity_end: 34.54
+- year: 2022
+  revenue: null
+  net_income: 4.12
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 28.9
+- year: 2023
+  revenue: null
+  net_income: 2.53
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 33.38
+- year: 2024
+  revenue: null
+  net_income: 1.84
+  dividends: 0.88
+  buybacks_net: null
+  equity_end: 34.96
+- year: 2025
+  revenue: null
+  net_income: 2.68
+  dividends: 0.91
+  buybacks_net: null
+  equity_end: 39.89
+financial:
+  bvps: 41.38
+  sustainable_roe: 0.11
+  retention: 0.75
+  terminal_growth: 0.03
+  discount_rate: 0.1
+  exit_pb: 1.25
+  holding_years: 5
+  target_return: 0.2
+  margin_of_safety: 0.3

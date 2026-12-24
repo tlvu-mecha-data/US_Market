@@ -32,3 +32,6 @@ P/B tied to ROE: sustainable ROE 11% (below 2025's 16% because of the Q3 2026 di
 
 ## 6. Decision
 **Watch, buy price $11.80** (price $13.50 is 14% above).
+
+## SEC filing check (2026-12-23, US_Market)
+Leaving retail mortgage lending, with $6-7M of charges in Q4 2026 [Fact, 8-K]. Nonperforming assets $95.5M vs $92.7M at Dec 2025; brokered time deposits $2.97bn, a costly and less loyal source; bank core capital ratio 9.09% [Fact, 10-Q]. No change, but funding is the main question.

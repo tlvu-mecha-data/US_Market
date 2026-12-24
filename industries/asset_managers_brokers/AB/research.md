@@ -32,3 +32,6 @@ EV / owner earnings: $300m, growth 3% a year, exit 12x, 95% paid out, 25% margin
 
 ## 6. Decision
 **Watch, buy price $28.31** (price $31.05 is 10% above).
+
+## SEC filing check (2026-12-23, US_Market)
+A new incentive plan approved Dec 17, 2026 allows up to 60M units, 30M of them new: watch for dilution [Fact, 8-K]. Nine-month adjusted net income per unit $2.53 vs $2.40 [Fact, 10-Q]. No change.
