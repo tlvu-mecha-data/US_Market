@@ -73,7 +73,7 @@
 **What was decided on July 25, 2026** [Fact: 6-K of July 27; official notice]
 - It had more than half of China's online hotel bookings every year from 2020 to 2025.
 - Since 2020 it signed "special" hotels to exclusive deals, made "gold" hotels give it the lowest price, and used a tool that cut hotels' prices without their consent.
-- Cost: RMB 122M of deposits refunded, 1,658M of gains taken, and a fine of 3,521M (7.5% of 2025 sales in China). Total **RMB 5.2B**.
+- Cost: a fine of 3,521M (7.5% of 2025 sales in China) and 1,658M of gains taken, together **RMB 5.2B**, plus 122M of deposits to refund to hotels.
 
 **What must change**
 - No exclusive deals, no lowest-price demands, no price tool without consent. Hotels can choose a 10-15% commission from September 1, 2026 [Reference: press on the 19 measures].
