@@ -4404,3 +4404,11 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for any foreign bank, put the currency loss and payout tax in the model. ITUB ($5.30) and BSBR ($2.46) were valued without them and are probably too high.
 - To learn from: late loans under 4% with ROE 15%+ through 2027 would mean 13% was too low (20% price about $1.85).
 
+## 2026-12-24 — SYF (Synchrony) — full 10-year deep dive (Duet): Watch, buy $59.15 → $52.11, wait for the rate cap
+- Price $63.49 (Dec 23 close), 22% above. Value ~$112 with no cap (MOS 40%, ~14% a year expected), ~$65 with an 18% cap, $39 or less with a lasting 10-15% cap. Weighted with Kalshi odds: ~$80.
+- **The buy price counts only if no harsh cap is coming.** If the price falls to $52 because a cap is passing, it is not a buy.
+- Why lower: tangible book $42.84 → $38.93 (the company moved ~$1.2B of software out of intangibles on Jun 30, 2026); normal EPS $9.42 → $8.56 (write-offs and reserve building back to normal); growth 5%/4% → 4%/3% (pre-tax profit grew ~2% a year in ten years).
+- Cap status: not law. Warren leads a push in January; Democrats have 56 Senate seats, need 60; Kalshi 41% for some cap before 2028, 10% for one at 10% or lower.
+- Lesson: check what "tangible" book contains. Other lenders may have moved software out of intangibles too.
+- To learn from: if the cap dies in 2027 and EPS passes $10, $52 was too low (20% price ~$58-60).
+

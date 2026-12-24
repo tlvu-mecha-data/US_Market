@@ -24,7 +24,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GRVY](../industries/it_services/GRVY/research.md) | it_services | neutral | $72.99 | 2026-12-23 | $114.98 | **$68.99** | 5.8% above | 32.6% | — | -5.2% | EV/OE 2.4x | 2026-12-22 |
 |  | [TUYA](../industries/software/TUYA/research.md) | software | tailwind | $1.50 | 2026-12-23 | $2.34 | **$1.40** | 6.9% above | 82.2% | — | — | EV/OE 1.6x | 2026-12-22 |
 |  | [INVA](../industries/pharma_biotech/INVA/research.md) | pharma_biotech | headwind | $18.57 | 2026-12-23 | $26.72 | **$17.37** | 6.9% above | 32.7% | — | 5.2% | EV/OE 3.5x | 2026-12-22 |
-|  | [SYF](../industries/consumer_finance/SYF/research.md) | consumer_finance | headwind | $63.49 | 2026-12-23 | $129.28 | **$59.15** | 7.3% above | 18.0% | 24.9% | 75.7% | P/B 1.48x | 2026-12-21 |
 |  | [PKBK](../industries/banks/PKBK/research.md) | banks | neutral | $27.83 | 2026-12-23 | $43.17 | **$25.90** | 7.4% above | 18.9% | 14.0% | 7.6% | P/B 0.92x | 2026-12-23 |
 |  | [NATR](../industries/food_household/NATR/research.md) | food_household | neutral | $10.26 | 2026-12-23 | $16.09 | **$9.50** | 8.0% above | 16.6% | 9.3% | -12.3% | EV/OE 7.0x | 2026-12-22 |
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $28.88 | 2026-12-23 | $57.74 | **$26.73** | 8.0% above | 17.9% | 15.8% | 23.3% | P/B 0.77x | 2026-12-21 |
@@ -88,6 +87,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MNDY](../industries/software/MNDY/research.md) | software | neutral | $66.31 | 2026-12-23 | $91.06 | **$54.64** | 21.4% above | 17.3% | — | — | EV/OE 19.5x | 2026-12-22 |
 |  | [TIMB](../industries/telecom_cable/TIMB/research.md) | telecom_cable | neutral | $19.37 | 2026-12-23 | $29.94 | **$15.95** | 21.4% above | 14.5% | — | 39.4% | EV/OE 9.2x | 2026-12-22 |
 |  | [RBB](../industries/banks/RBB/research.md) | banks | neutral | $21.73 | 2026-12-23 | $24.94 | **$17.88** | 21.6% above | 15.2% | 9.5% | 2.1% | P/B 0.68x | 2026-12-23 |
+|  | [SYF](../industries/consumer_finance/SYF/research.md) | consumer_finance | headwind | $63.49 | 2026-12-23 | $111.86 | **$52.11** | 21.8% above | 14.3% | 24.9% | 75.7% | P/B 1.63x | 2026-12-24 |
 |  | [HRB](../industries/business_services/HRB/research.md) | business_services | neutral | $48.48 | 2026-12-23 | $77.52 | **$39.77** | 21.9% above | 15.3% | 739.0% | — | EV/OE 9.5x | 2026-12-21 |
 |  | [PXED](../industries/business_services/PXED/research.md) | business_services | neutral | $20.74 | 2026-12-23 | $29.03 | **$17.00** | 22.0% above | 12.8% | — | — | EV/OE 7.9x | 2026-12-23 |
 |  | [MRP](../industries/real_estate/MRP/research.md) | real_estate | neutral | $23.66 | 2026-12-23 | $27.69 | **$19.38** | 22.1% above | 17.2% | -0.6% | — | P/B 0.67x | 2026-12-23 |
