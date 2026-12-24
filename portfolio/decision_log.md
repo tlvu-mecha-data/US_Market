@@ -1,5 +1,13 @@
 
 
+## 2026-12-24 — INVA (Innoviva) — full 10-year deep dive (Duet)
+
+- **Watch, wait**, buy price $17.37 → **$9.76** (price $18.69, 91% above). Value ~$16.75 (weak ~$8, good ~$28). MOS 40%, ~3% a year expected at today's price. Close to Too hard.
+- Why lower: the old price let royalties shrink slowly and last forever; they end around 2031. It also counted the stakes at the full $527M (now $250M), missed $61M owed out of Giapreza sales, and listed Trelegy, which was sold in July 2022.
+- Main findings: royalties earn $221M a year and everything else loses ~$51M. Medicare's price for Breo drops to $67 a month on January 1, 2027 (list $397), Anoro to $130 on January 1, 2028. Generic Breo trial September 20, 2027. $324M of the stakes is Armata, which warns it may not last 12 months. ~4 cents earned per $1 kept.
+- Lesson: for any royalty or single-drug company, look up the patent end date, the Medicare negotiated price list and generic filings before setting a growth rate. Also check "other liabilities" for royalty debt.
+- To learn from: if Breo royalties fall less than 10% in Q1 2027 and US hospital sales head past $240M with a profit, $9.76 was too low.
+
 ## 2026-12-24 — GRVY (Gravity) — full 10-year deep dive (Duet)
 
 - **Watch, wait**, buy price $68.99 → **$43.36** (price $73.25, 69% above). Value ~$105 if owners could use all the cash, ~$76 if it is worth half to them. MOS 40%, ~7% a year expected at today's price. Close to Too hard.

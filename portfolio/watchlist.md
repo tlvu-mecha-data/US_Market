@@ -22,7 +22,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [CTSH](../industries/it_services/CTSH/research.md) | it_services | neutral | $59.72 | 2026-12-23 | $91.34 | **$56.79** | 5.2% above | 18.7% | 17.7% | 42.8% | EV/OE 10.3x | 2026-12-18 |
 |  | [TUYA](../industries/software/TUYA/research.md) | software | tailwind | $1.50 | 2026-12-23 | $2.34 | **$1.40** | 6.9% above | 82.2% | — | — | EV/OE 1.6x | 2026-12-22 |
-|  | [INVA](../industries/pharma_biotech/INVA/research.md) | pharma_biotech | headwind | $18.57 | 2026-12-23 | $26.72 | **$17.37** | 6.9% above | 32.7% | — | 5.2% | EV/OE 3.5x | 2026-12-22 |
 |  | [NATR](../industries/food_household/NATR/research.md) | food_household | neutral | $10.26 | 2026-12-23 | $16.09 | **$9.50** | 8.0% above | 16.6% | 9.3% | -12.3% | EV/OE 7.0x | 2026-12-22 |
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $28.88 | 2026-12-23 | $57.74 | **$26.73** | 8.0% above | 17.9% | 15.8% | 23.3% | P/B 0.77x | 2026-12-21 |
 |  | [YMM](../industries/software/YMM/research.md) | software | tailwind | $9.11 | 2026-12-23 | $14.06 | **$8.41** | 8.3% above | 16.0% | — | — | EV/OE 9.0x | 2026-12-22 |
@@ -711,6 +710,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MHK](../industries/building_construction/MHK/research.md) | building_construction | neutral | $135.41 | 2026-12-23 | $146.06 | **$71.24** | 90.1% above | 5.9% | — | -8.8% | EV/OE 12.8x | 2026-12-22 |
 |  | [FCBC](../industries/banks/FCBC/research.md) | banks | neutral | $36.87 | 2026-12-23 | $28.83 | **$19.39** | 90.1% above | 4.3% | 10.7% | 8.1% | P/B 1.28x | 2026-12-23 |
 |  | [FER](../industries/transportation/FER/research.md) | transportation | tailwind | $62.35 | 2026-12-23 | $46.84 | **$32.79** | 90.1% above | 5.2% | — | — | EV/OE 33.1x | 2026-12-22 |
+|  | [INVA](../industries/pharma_biotech/INVA/research.md) | pharma_biotech | headwind | $18.57 | 2026-12-23 | $16.77 | **$9.76** | 90.3% above | 3.3% | 35.1% | 11.4% | EV/OE 6.0x | 2026-12-24 |
 |  | [RY](../industries/banks/RY/research.md) | banks | neutral | $182.52 | 2026-12-23 | $144.47 | **$95.82** | 90.5% above | 4.3% | 15.0% | 8.9% | P/B 2.62x | 2026-12-22 |
 |  | [BBVA](../industries/banks/BBVA/research.md) | banks | neutral | $23.17 | 2026-12-23 | $20.12 | **$12.15** | 90.8% above | 4.2% | 15.7% | 32.4% | P/B 1.95x | 2026-12-22 |
 |  | [FIZZ](../industries/beverages/FIZZ/research.md) | beverages | neutral | $34.02 | 2026-12-23 | $25.47 | **$17.83** | 90.8% above | 6.8% | 45.2% | — | EV/OE 19.0x | 2026-12-18 |

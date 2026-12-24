@@ -2102,7 +2102,7 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-65 | ~~HRMY~~ | pharma_biotech | neutral | Duet | done | Watch: buy $30.10 vs $41.21 (~6.6%/yr); one drug, generics ~2030 | 2026-12-22 |
 | HCS-66 | ~~TPB~~ | food_household | headwind | Duet | done | Watch: buy $30.00 vs $55.27 (~6.6%/yr); pouch spending | 2026-12-22 |
 | HCS-67 | ~~ANIP~~ | pharma_biotech | neutral | Duet | done | Watch: buy $52.83 vs $76.60 (~12%/yr); Cortrophin dependence | 2026-12-22 |
-| HCS-68 | ~~INVA~~ | pharma_biotech | neutral | Duet | done | Watch: buy $17.37 vs $18.12 (~4% above); royalties fading, Armata stake | 2026-12-22 |
+| HCS-68 | ~~INVA~~ | pharma_biotech | neutral | Duet | done | (replaced Dec 24 by DD-INVA: buy $9.76) Watch: buy $17.37 vs $18.12 (~4% above); royalties fading, Armata stake | 2026-12-22 |
 | HCS-69 | ~~IMKTA~~ | retail | neutral | Duet | done | Watch: buy $35.08 vs $70.90; profit down 2/3 since 2022 | 2026-12-22 |
 | HCS-70 | ~~ANDE~~ | food_household | headwind | Duet | done | Watch: buy $13.67 vs $43.01; commodity and tax-credit driven | 2026-12-22 |
 | HCS-71 | ~~CNMD~~ | medical_devices | tailwind | Duet | done | Watch: buy $14.76 vs $43.96 (~6.7%/yr); debt, flat sales | 2026-12-22 |
@@ -2757,7 +2757,7 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 | DD-BBD | ~~BBD~~ | banks | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $1.57 (was $2.37; price $2.50). Falling real wiped out ten years of growth, late loans rising with thinner reserves, bank tax up from April 2027 | 2026-12-24 |
 | DD-PKBK | ~~PKBK~~ | banks | neutral | Duet | done | Done 2026-12-24: Too hard while the 2020 anti-money-laundering orders are open (was Watch $25.90); reference price $24.19 vs $28.16. Look again when both orders end | 2026-12-24 |
 | DD-GRVY | ~~GRVY~~ | it_services | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $43.36 (was $68.99; price $73.25). Cash is ~$66 of the price but GungHo (59.3%) decides if it is paid out; one dividend ever; game profits short-lived | 2026-12-24 |
-| DD-INVA | INVA | pharma_biotech | headwind | Duet | in progress | Full 10-year deep dive for Murphy (2026-12-24); was Watch $17.37 | 2026-12-24 |
+| DD-INVA | ~~INVA~~ | pharma_biotech | headwind | Duet | done | Done 2026-12-24: Watch, wait, buy $9.76 (was $17.37; price $18.69). All operating profit is GSK royalties that end ~2031; Medicare cuts Breo to $67 a month on Jan 1, 2027; hospital drugs not covering costs; stakes counted at about half | 2026-12-24 |
 
 ## Claude Docs owed, tech & comm large lane (updated 2026-12-24 01:50 UTC)
 16 made on Dec 24 (G, ENPH, IT, CRDO, GIB, TLK, TTD, VIV, TRMB, EXLS, DASH, ROP, TEL, ADSK, HUBS, NTAP); the shared limit of 100 new Docs a day was reached. 94 still owed, closest to buy first; restart at BIDU after 2026-12-25 00:00 UTC:

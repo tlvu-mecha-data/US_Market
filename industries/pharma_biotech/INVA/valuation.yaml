@@ -1,55 +1,61 @@
 # Input for tools/valuation.py
 # Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# The company is valued in parts (data/runoff_model.py). Growth here is set so the tool lands on the same value; buy price and return come from the parts model.
 
 ticker: "INVA"
 name: "Innoviva, Inc."
 industry: "pharma_biotech"
 type: operating
 status: watch
-risk: high
+risk: high                 # royalties end ~2031, Medicare price cuts 2027-2028, hospital drugs not yet profitable, soft stakes
 tailwind: headwind
-updated: "2026-12-22"
-source: "Webull annual 2020-2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet (data.sec.gov blocked for scripts); Webull price (pre_close = close 2026-12-21)"
-notes: "Deep dive 2026-12-22 (Duet mid/small lane). Collects royalties from GSK inhalers (Breo, Anoro, Trelegy) and since 2022 sells hospital drugs (Giapreza, Xerava, Zevtera); also holds stakes in other drug companies at fair value, so net income swings (Q2-Q3 2026 investment losses $140-159m a quarter). TTM revenue $438m, operating income $170m. Owner earnings ~$145m = operating income plus ~$15m amortization after 21% tax [Inference]. Debt $259m convertible notes; cash $590m; long-term investments $527m (counted at book, volatile). Shares fell from 85m to 72m in 2026."
+updated: "2026-12-24"
+source: "Innoviva 10-Ks FY2015-FY2025 (key parts), 10-Q Q3 2026, 2026 proxy; Armata 10-Q Q3 2026; GSK Q3 2026; CMS price fact sheets 2027 and 2028; Webull annual statements and prices"
+notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $17.37 to $9.76. All operating profit comes from GSK royalties on Breo and Anoro, which end around 2031. Medicare pays $67 a month for Breo from Jan 1, 2027 (list $397). Hospital drugs grow fast but do not cover costs. Stakes ($535M on the books, mostly Armata) counted at about half; $61M Giapreza royalty debt now included. About 3% a year expected at $18.69. Close to Too hard."
 
 market:
   price: 18.57  # USD per share
   price_date: "2026-12-23"
   price_source: "Webull close"
-  diluted_shares_m: 72.1   # Q3 2026 diluted average
+  diluted_shares_m: 72.5   # 71.08 out on Oct 31, 2026 plus stock awards; the 2028 notes add none below $26.22
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
-  long_term_debt: 259
-  lease_liabilities: 0
-  cash: 590
+  long_term_debt: 261        # notes due March 15, 2028
+  lease_liabilities: 61      # not leases: owed to HealthCare Royalty out of Giapreza sales
+  cash: 581
   short_term_investments: 0
-  operating_cash_needed: 30
+  operating_cash_needed: 95  # 10 to run the business + 85 for future deals that lose value (~15% of cash) [Guess]
   minority_interest: 0
-  non_operating_assets: 527   # stakes in other drug companies, fair value
+  non_operating_assets: 250  # stakes: Armata 130 of 324, Syndeio 63 of 126, others 27 of 54, fund 30 of 32 [Guess]
 
-history:
-  - {year: 2020, revenue: 337, net_income: 224, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2021, revenue: 392, net_income: 266, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2022, revenue: 331, net_income: 214, dividends: 0, buybacks_net: , equity_end: , d_and_a: 6, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 310, net_income: 180, dividends: 0, buybacks_net: , equity_end: , d_and_a: 22, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 359, net_income: 23, dividends: 0, buybacks_net: , equity_end: , d_and_a: 26, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 411, net_income: 271, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+history:   # net income swings with the value of stakes; other_adjustments takes out those value changes (after 21% tax), the 2018 tax credit and the 2022 Trelegy gain
+  - {year: 2016, revenue: 134, net_income: 60, equity_end: -353, dividends: 0, buybacks_net: 78, d_and_a: 14, capex: 0, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 217, net_income: 134, equity_end: -243, dividends: 0, buybacks_net: 98, d_and_a: 14, capex: 0, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 261, net_income: 395, equity_end: 154, dividends: 0, buybacks_net: 0, d_and_a: 14, capex: 0, sbc: , interest_expense: , other_adjustments: -196}
+  - {year: 2019, revenue: 261, net_income: 157, equity_end: 313, dividends: 0, buybacks_net: 0, d_and_a: 14, capex: 0, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 337, net_income: 224, equity_end: 540, dividends: 0, buybacks_net: 0, d_and_a: 14, capex: 0, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 392, net_income: 266, equity_end: 415, dividends: 0, buybacks_net: 394, d_and_a: 14, capex: 0, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 331, net_income: 214, equity_end: 566, dividends: 0, buybacks_net: 9, d_and_a: 20, capex: 0, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 310, net_income: 180, equity_end: 675, dividends: 0, buybacks_net: 77, d_and_a: 36, capex: 0, sbc: , interest_expense: , other_adjustments: -70}
+  - {year: 2024, revenue: 359, net_income: 23, equity_end: 691, dividends: 0, buybacks_net: 15, d_and_a: 40, capex: 4, sbc: , interest_expense: , other_adjustments: 98}
+  - {year: 2025, revenue: 411, net_income: 271, equity_end: 1173, dividends: 0, buybacks_net: 5, d_and_a: 40, capex: 10, sbc: , interest_expense: , other_adjustments: -128}
 
 assumptions:
-  normalized_owner_earnings: 145
+  normalized_owner_earnings: 155   # last 12 months, before the 2027 price cut and the end of the royalties
   normalize_years: 1
-  maintenance_capex_factor: 1.0
+  maintenance_capex_factor: 0      # write-offs of old fees and bought drugs are not cash; capex is near zero
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: -0.02
-  growth_6_10: -0.08
+  tax_rate: 0.22
+  growth_1_5: -0.152               # solved: gives royalties $601M + hospital drugs $200M = $801M
+  growth_6_10: 0.0
   terminal_growth: 0.0
   discount_rate: 0.10
-  reinvestment_roic: 0.08
+  payout_ratio: 1.0
   holding_years: 5
   exit_ev_oe: 6
   target_return: 0.20
-  margin_of_safety: 0.35
-  buy_price_override:
+  margin_of_safety: 0.40
+  buy_price_override: 9.76         # price for 20% a year in the parts model; 40% margin of safety gives $10.05
+  expected_return_override: 0.033  # same model, at $18.69
