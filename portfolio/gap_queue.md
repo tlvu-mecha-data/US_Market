@@ -556,7 +556,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0544 | QDEL | QuidelOrtho Corp | pharma_biotech | 564 | 2,594 | no | 26,243K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0545 | ~~CARE~~ | Carter Bankshares, Inc. | banks | 564 | 260 | yes | 6,937K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $11.93 |
 | G-0546 | MYGN | MYRIAD GENETICS INC | pharma_biotech | 561 | 805 | no | 5,081K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0547 | ~~YB~~ | Yuanbao Inc. | insurance | 560 | 743 | yes | 665K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $29.96 |
+| G-0547 | ~~YB~~ | Yuanbao Inc. | insurance | 560 | 743 | yes | 665K |  |  |  | Duet (mid/small financials lane) | done: Too hard after full deep dive 2026-12-24 (US_Market) |
 | G-0548 | ~~TCBX~~ | Third Coast Bancshares, Inc. | banks | 558 | 250 | yes | 4,350K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $24.61 |
 | G-0549 | INDP | Indaptus Therapeutics, Inc. | pharma_biotech | 555 |  | no | 3,134K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0550 | YDES | YD Bio Ltd | healthcare_services | 554 | 1 | yes | 404K |  |  |  | Duet | done (HC small lane, Too hard) |

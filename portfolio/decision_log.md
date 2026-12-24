@@ -4321,3 +4321,10 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - **NTWK**: Too hard. NetSol: small, lumpy licence deals; losses in FY2022 and FY2023; a large part of profit belongs to minority owners of its Pakistani arm.
 - **MLAB**: Rejected. Mesa Labs: spent ~$565M on acquisitions FY2020-24, lost $254M in FY2024 on write-downs, earned $6.7M in FY2026; fails the test that kept money must earn 20 cents per dollar; $149.55 is over 100x profit.
 - **RSVR** (Reservoir Media): signed a deal on Dec 16, 2026 to be bought for $11.75 a share in cash; price $11.74, nothing left to earn. No study.
+
+## 2026-12-24 — YB (Yuanbao) — full deep dive: Watch $17.21 → Too hard (US_Market)
+- Read the 20-F, prospectus, SEC letters, all quarterly reports and holder filings. Price $12.01 (Dec 23 close); reference buy price $16.64, not a signal.
+- Why: 67% of 2025 revenue is system-service fees; the regulator bans commissions disguised as technical service fees and new expense rules start Jan 1, 2027. Exposure not disclosed, no 2027 guidance. Value runs from $8 to $63 on that one unknown (rule 2).
+- Also: control weakness open since the IPO, auto-deduction complaints (allegations), 90.6% founder votes, cash mostly in China.
+- What could make this wrong: fees hold and the stock is worth several times the price. Check after H1 2027 results.
+- Lesson: "below the buy price" from a quick look rested on a fee whose legality had not been checked. Read the regulation section of the annual report before setting a buy price on a Chinese company.

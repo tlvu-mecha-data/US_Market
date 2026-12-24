@@ -2748,4 +2748,4 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 | Priority | Ticker | Industry | Wind | Owner | Status | Why it is in the queue | Added |
 |---|---|---|---|---|---|---|---|
 | DD-WDH | WDH | insurance | neutral | US_Market | in progress | Full deep dive from SEC filings (price $1.00, buy $1.04) | 2026-12-23 |
-| DD-YB | YB | insurance | neutral | US_Market | in progress | Price $12.01 below buy price $17.21; 20-F never read | 2026-12-23 |
+| DD-YB | ~~YB~~ | insurance | neutral | US_Market | done | Done 2026-12-24: Too hard (fee rules from Jan 2027 threaten 67% of revenue); reference price $16.64 vs $12.01. Research in industries/insurance/YB | 2026-12-23 |
