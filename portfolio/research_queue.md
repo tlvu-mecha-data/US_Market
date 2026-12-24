@@ -2277,7 +2277,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-88 | ~~LOCO~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $8.05 | 2026-12-22 |
 | CDS-89 | ~~MBUU~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch at $10.80 | 2026-12-22 |
 | CDS-90 | ~~OXM~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch at $10.29 | 2026-12-22 |
-| CDS-91 | ~~HVT~~ | retail | neutral | Duet | done | done 2026-12-22, Watch at $18.26 | 2026-12-22 |
+| CDS-91 | ~~HVT~~ | retail | neutral | Duet | done | (replaced Dec 24 by DD-HVT: Watch, buy $11.37) done 2026-12-22, Watch at $18.26 | 2026-12-22 |
 | CDS-92 | ~~RCKY~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch at $15.47 | 2026-12-22 |
 | CDS-93 | ~~CTRN~~ | retail | neutral | Duet | done | done 2026-12-22, Watch at $20.40 | 2026-12-22 |
 | CDS-94 | ~~GCO~~ | retail | neutral | Duet | done | done 2026-12-22, Watch at $13.26 | 2026-12-22 |
@@ -2778,3 +2778,4 @@ BIDU, WDAY, STM, Q, TSEM, PTC, SKM, SNPS, SPOT, GFS, ON, NOK, TYL, SNDK, CDNS, H
 | DD-ZUMZ | ~~ZUMZ~~ | retail | headwind | Duet | done | Done 2026-12-24: Too hard, reference $4.93 (was $10.33; price $11.27). Profit guided to about zero this year, stores abroad lost money in 11 of 12 years, ~$398M of buybacks at ~$30 a share. Look again if Europe is closed or North America grows two quarters in a row | 2026-12-24 |
 | DD-PAGS | ~~PAGS~~ | it_services | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $5.76 (was $7.24; price $7.95). Old price ignored the falling real; payments profit falling and share being lost; 32% of loans were late at the end of 2022 and it is lending again; 13% dividend yield drops to ~8% in 2027 | 2026-12-24 |
 | DD-TCOM | TCOM | internet_platforms | tailwind | Duet | in progress | Full 10-year deep dive started 2026-12-24 (row 91j was a short look, buy $38.89) | 2026-12-24 |
+| DD-HVT | ~~HVT~~ | retail | headwind | Duet | done | Done 2026-12-24: Watch, wait, buy $11.37 (was $19.49; price $21.68). $4.7M of 2026 profit is tariff refunds; normal profit $31M not $40M; $46M of the $120M cash is customers' deposits; ~38% fewer sales tickets than 2019; family elects 8 of 11 directors. Review late February 2027 (Q4 results) | 2026-12-24 |
