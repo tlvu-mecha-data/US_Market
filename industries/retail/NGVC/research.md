@@ -1,5 +1,7 @@
 # NGVC — Natural Grocers by Vitamin Cottage, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Natural Grocers (NGVC) deep dive"): https://claude.ai/artifact/QGJSbZpAQK2HgL9RoHeAsr
+
 | | |
 |---|---|
 | Industry | retail (natural and organic grocery stores, ~170 stores in 21 states) |

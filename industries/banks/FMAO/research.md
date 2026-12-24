@@ -1,5 +1,7 @@
 # FMAO — Farmers & Merchants Bancorp, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Farmers & Merchants Bancorp (FMAO) deep dive"): https://claude.ai/artifact/Fy8mwA9KngWd3WGGvLPY2J
+
 | | |
 |---|---|
 | Industry | banks |

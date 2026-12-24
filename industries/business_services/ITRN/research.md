@@ -1,5 +1,7 @@
 # ITRN — Ituran Location and Control Ltd.
 
+> Plain-English write-up for Murphy (Claude Doc "Ituran Location and Control (ITRN) deep dive"): https://claude.ai/artifact/Tw6m1mv2EZdyoAG9kpXBQU
+
 | | |
 |---|---|
 | Industry | business_services (vehicle tracking and telematics, Israel) |

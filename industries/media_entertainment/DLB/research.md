@@ -1,5 +1,7 @@
 # DLB — Dolby Laboratories, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Dolby Laboratories (DLB) deep dive"): https://claude.ai/artifact/USWvydRr69HF7tVPxSyPjU
+
 | | |
 |---|---|
 | Industry | media_entertainment (audio and video technology licensing) |
