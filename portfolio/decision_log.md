@@ -1,5 +1,17 @@
 
 
+## 2026-12-24 — MNSO (MINISO) — full deep dive since the 2020 listing (Duet): Watch, buy $8.46 → $6.74, wait
+
+- Price $9.62 (Dec 24 close), 43% above. Value ~$11.23 (weak ~$5.60, good ~$20.50), MOS 40%, about 13% a year expected.
+- Why lower: growth now needs 40% of profit kept in stores (was free at 10% a year); 2026 adjusted operating profit is guided down; $550M of 2032 securities can be called in January 2028 and were booked ~RMB 1.25B too low; RMB 2.0B of the cash is partners' deposits.
+- Since the end of 2023 ~RMB 13.5B more went into the business for only RMB 0.3-0.45B more operating profit: 2-6 cents per yuan. Loans went from almost nothing to RMB 9.2B while 100% of profit was paid out.
+- Own stores abroad (238 → 823) lost a little in the first half of 2026; partner and distributor stores earn over 30% [Reference]. China same-store sales are up six quarters in a row.
+- Yonghui: RMB 6.27B for 29.4%, worth ~7.66B on Dec 18, counted at half. It wants up to RMB 3.11B of new money; whether MINISO joins is not known.
+- For it: strong China partner model, 45% gross margin, not a PFIC by its own reading, dividend and buybacks.
+- Lesson: check what a convertible or exchangeable bond owes in full, not its booked value; check whether "free cash flow" leaves out rent; rent was counted twice in the old study (debt and cost).
+- To learn from: if the overseas margin is back above 15% in 2027 while own-store openings slow, management was right that 2026 was the low point.
+- Review: Q4 2026 results, late March 2027.
+
 ## 2026-12-24 — GHC (Graham Holdings) — full 10-year deep dive (Duet): Watch, buy $985.07 → $636.45, wait
 
 - Price $1,124.21 (Dec 24 close), 77% above. Value ~$909 (weak ~$620, good ~$1,325), MOS 30%, about 5% a year expected.

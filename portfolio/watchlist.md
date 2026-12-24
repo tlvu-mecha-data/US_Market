@@ -20,7 +20,6 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [MNSO](../industries/retail/MNSO/research.md) | retail | neutral | $9.62 | 2026-12-24 | $22.38 | **$8.46** | 13.7% above | 17.5% | — | — | EV/OE 10.7x | 2026-12-22 |
 |  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.40 | 2026-12-24 | $68.89 | **$46.77** | 14.2% above | 16.8% | 18.1% | 23.2% | P/B 1.38x | 2026-12-23 |
 |  | [BBW](../industries/retail/BBW/research.md) | retail | neutral | $19.63 | 2026-12-24 | $31.92 | **$17.15** | 14.5% above | 16.1% | 48.6% | — | EV/OE 7.5x | 2026-12-22 |
 |  | [NICE](../industries/software/NICE/research.md) | software | neutral | $89.83 | 2026-12-24 | $126.83 | **$78.20** | 14.9% above | 16.1% | — | 109.6% | EV/OE 10.8x | 2026-12-22 |
@@ -212,6 +211,7 @@ _Generated 2026-12-24 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SFBS](../industries/banks/SFBS/research.md) | banks | neutral | $35.71 | 2026-12-24 | $38.57 | **$25.07** | 42.4% above | 11.7% | 18.3% | 12.5% | P/B 1.96x | 2026-12-24 |
 |  | [GENC](../industries/industrial_machinery/GENC/research.md) | industrial_machinery | tailwind | $20.47 | 2026-12-24 | $20.53 | **$14.37** | 42.5% above | 6.8% | — | 23.1% | EV/OE 14.2x | 2026-12-22 |
 |  | [FNLC](../industries/banks/FNLC/research.md) | banks | neutral | $31.32 | 2026-12-24 | $34.65 | **$21.98** | 42.5% above | 11.0% | 13.9% | 7.9% | P/B 1.23x | 2026-12-23 |
+|  | [MNSO](../industries/retail/MNSO/research.md) | retail | neutral | $9.62 | 2026-12-24 | $14.73 | **$6.74** | 42.7% above | 13.0% | 18.1% | — | EV/OE 10.1x | 2026-12-24 |
 |  | [BLX](../industries/banks/BLX/research.md) | banks | neutral | $49.70 | 2026-12-24 | $60.57 | **$34.81** | 42.8% above | 10.9% | 12.9% | 49.3% | P/B 1.17x | 2026-12-23 |
 |  | [RDN](../industries/insurance/RDN/research.md) | insurance | neutral | $37.38 | 2026-12-24 | $46.00 | **$26.14** | 43.0% above | 10.9% | 14.8% | 15.9% | P/B 1.04x | 2026-12-22 |
 |  | [ESNT](../industries/insurance/ESNT/research.md) | insurance | neutral | $65.43 | 2026-12-24 | $80.46 | **$45.72** | 43.1% above | 10.9% | 16.1% | 11.3% | P/B 1.05x | 2026-12-22 |

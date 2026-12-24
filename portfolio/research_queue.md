@@ -467,7 +467,7 @@ below are free for whichever worker runs out first (rule 5).
 | 92f | ~~VIPS~~ | internet_platforms | see industry | Duet | done | Watch $11.10 (interest fix; was $11.87) (price $11.50, ~4% above buy; checked vs 6-K) Annual-report check 12-22: figures confirmed; buy $11.10 after the consumer lane's interest fix. | 2026-12-22 |
 | 92g | ~~ATAT~~ | restaurants_leisure | see industry | Duet | done | Watch $28.95 (interest fix; was $29.70) (price $38.02) | 2026-12-22 |
 | 92h | ~~BIRK~~ | apparel_luxury | see industry | Duet | done | Watch $18.49 (price $26.92) | 2026-12-22 |
-| 92i | ~~MNSO~~ | retail | see industry | Duet | done | Watch $8.71 (price $9.76) | 2026-12-22 |
+| 92i | ~~MNSO~~ | retail | see industry | Duet | done | (replaced Dec 24 by DD-MNSO: buy $6.74) Watch $8.71 (price $9.76) | 2026-12-22 |
 | 92j | ~~ZGN~~ | apparel_luxury | see industry | Duet | done | Watch $1.58 (price $9.91) | 2026-12-22 |
 | 92k | ~~SRAD~~ | media_entertainment | see industry | Duet | done | Too hard (short-seller claims on illegal-market revenue) | 2026-12-22 |
 | 92l | ~~GLBE~~ | internet_platforms | see industry | Duet | done | Watch $18.00 (interest fix; was $19.42) (price $38.54) | 2026-12-22 |
@@ -2786,3 +2786,4 @@ BIDU, WDAY, STM, Q, TSEM, PTC, SKM, SNPS, SPOT, GFS, ON, NOK, TYL, SNDK, CDNS, H
 | DD-TROW | ~~TROW~~ | asset_managers_brokers | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $69.61 (was $84.74; price $95.12). Clients pulled ~$336B since 2021 and it is not slowing; fee per dollar down 3–4% a year; growth +1% → −2%, exit 12x → 9x; no debt, ~9% a year expected | 2026-12-24 |
 | DD-BKE | ~~BKE~~ | retail | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $25.89 (was $34.88; price $39.66). $19.1M lawsuit payment hides that 2026 operating profit is down ~5%; fewer pieces sold since 2022; $27.8M of the cash is a staff pay plan; leases $434M; founder, 84, owns 31% with no plan published | 2026-12-24 |
 | DD-GHC | ~~GHC~~ | conglomerates | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $636.45 (was $985.07; price $1,124.21). Purdue Global ends the Kaplan contract at the end of 2029 for a ~$680M ten-year note; half the pension surplus was counted twice; $1.76B of deals since 2016 left operating profit flat; today's price is close to a full break-up nobody plans | 2026-12-24 |
+| DD-MNSO | ~~MNSO~~ | retail | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $6.74 (was $8.46; price $9.62). RMB 13.5B more put to work since 2023 for only 0.3–0.45B more operating profit; own stores abroad lose a little; 29% of shrinking Yonghui bought half on loans, counted at half; $550M can be called January 2028. Review late March 2027 (Q4 results) | 2026-12-24 |
