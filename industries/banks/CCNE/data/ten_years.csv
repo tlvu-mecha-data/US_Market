@@ -1,0 +1,12 @@
+year,eps_diluted,dividend,common_book_per_share,tangible_book_per_share,shares_end_m,net_income_common_m,charge_offs_pct,nonaccrual_loans_m,net_interest_margin_pct,yearend_price_approx,source
+2015,1.54,0.66,14.01,11.96,14.408,22.2,0.22,12.2,3.73,17.93,10-K FY2015 and year-end releases
+2016,1.42,0.66,14.64,11.76,14.468,20.5,0.27,12.5,3.78,26.69,10-K FY2019 and year-end releases
+2017,1.57,0.66,15.98,13.33,15.265,23.9,0.16,15.7,3.82,26.22,10-K FY2019 and year-end releases
+2018,2.21,0.67,17.28,14.69,15.207,33.7,0.26,14.3,3.77,22.82,10-K FY2019 and year-end releases
+2019,2.63,0.68,20.00,17.45,15.248,40.1,0.24,21.7,3.69,32.47,10-K FY2019 and year-end releases
+2020,1.97,0.68,21.29,18.66,16.83,31.6,0.21,30.4,3.34,21.33,10-K FY2020 and year-end releases
+2021,3.16,0.685,22.85,20.22,16.855,53.4,0.08,19.4,3.38,26.50,10-K FY2021 and year-end releases
+2022,3.26,0.7,22.39,20.30,21.121,58.9,0.05,21.0,3.82,23.75,10-K FY2022 and year-end releases
+2023,2.55,0.7,24.57,22.46,20.896,53.7,0.08,29.6,3.61,22.65,10-K FY2023 and year-end releases
+2024,2.39,0.71,26.34,24.24,20.988,50.3,0.17,56.3,3.39,24.95,10-K FY2024 and year-end releases
+2025,2.49,0.72,27.63,23.48,29.62,61.8,0.13,39.8,3.65,26.28,10-K FY2025 and year-end releases

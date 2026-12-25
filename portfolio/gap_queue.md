@@ -428,7 +428,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0416 | ~~QFIN~~ | Qfin Holdings, Inc. | banks | 850 | 1,119 | yes | 22,574K |  |  |  | Duet (mid/small financials lane) | done: Too hard |
 | G-0417 | CRVS | Corvus Pharmaceuticals, Inc. | pharma_biotech | 850 |  | no | 13,951K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0418 | RERE | ATRenew Inc. | retail | 840 | 3,801 | yes | 2,559K |  |  |  | US_Market | done: Too hard |
-| G-0419 | ~~CCNE~~ | CNB FINANCIAL CORP/PA | banks | 839 | 345 | yes | 5,874K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $21.66 |
+| G-0419 | ~~CCNE~~ | CNB FINANCIAL CORP/PA | banks | 839 | 345 | yes | 5,874K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $21.66 (replaced Dec 25 by DD-CCNE: Too hard, reference $19.25) |
 | G-0420 | SLGL | Sol-Gel Technologies Ltd. | pharma_biotech | 838 | 1 | no | 52,402K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0421 | MLAB | MESA LABORATORIES INC /CO/ | industrial_machinery | 838 | 252 | yes | 15,515K |  |  |  | US_Market | done: Rejected |
 | G-0422 | ~~EQBK~~ | EQUITY BANCSHARES INC | banks | 836 | 322 | yes | 6,613K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $26.66 |

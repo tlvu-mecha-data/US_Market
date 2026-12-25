@@ -5956,3 +5956,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: check whether a company that promises lower costs every few years ever delivered them.
 - To learn from: if the margin without refunds passes 9% in 2027 with US sales growing, we were too careful.
 - Review: tariff hearing Jan 25, 2027; Q4 results and 2027 plan, February 2027.
+
+## 2026-12-25 — CCNE (CNB Financial Corporation) — full 10-year deep dive (Duet): Watch at $21.66 → Too hard for now, reference price $19.25
+
+- Price $28.81 (Dec 24 close), 50% above. Value $32.15 (bear $23.37, bull $40.84), MOS 35% (was 25%; the 20%-a-year rule sets the price), about 10% a year expected in the base case, 16% in the good one, 4% in the bad one.
+- Why Too hard: a fair-lending court order came with ESSA Bank, bought in July 2025. It is the Justice Department's case of 2023 (Philadelphia), five years from June 9, 2023. The Justice Department asked to end it early; the judge refused on the day the merger closed. Same rule and same treatment as FNB.
+- No exception made: CNB did not cause it, but even the good case returns less than 20% a year.
+- Corrected: the lean study called -$15.5M of loan charge in Q4 2025 a reserve release. The company took up a new accounting rule and undid ESSA's $16.4M first-day charge. Webull's last-12-month EPS of $3.79 is too high; it is $3.38, or $3.59 without merger costs. Its book values for 2020-25 counted preferred stock.
+- Normal EPS $3.00, not $3.17: no purchase income (~$0.37 a share), losses 0.20% of loans, tax 19.5%. Book $28.37 after hidden bond losses and preferred at repayment value. Sale at 1.00x book, not 1.10x.
+- Loans that stopped paying $39.8M to $53.6M in nine months, mostly two business borrowers. Weak loans flat at 2.3%.
+- Kept money: 6 cents per dollar since 2015 as reported, 12 on the last 12 months. Shares 14.4M to 29.6M; the largest sale for cash was 4.3M at $23.50 in 2022.
+- For it: 0.17% a year written off since 2015, no loss year in 2007-12, ESSA bought at ~1.27x net assets, bonus cut when loan losses rise.
+- Lesson: a purchase can bring an open order with it. Search the bought bank's name too, in the court records as well as the regulators' lists.
+- Lesson: after a bank purchase in 2025, compare the data provider's four quarters with the company's restated ones before using last-12-month profit.
+- To learn from: if the order ends in 2027 and profit stays above $3.60 a share without purchase income, we were too careful.
+- Review: Q4 results, second half of January 2027.

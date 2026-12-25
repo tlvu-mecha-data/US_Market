@@ -1,26 +1,35 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = COMMON book value per share (preferred stock left out). USD; price USD/share.
 ticker: CCNE
 name: CNB Financial Corporation
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'Bank gate 1: a federal court order on fair lending (US Justice Department against ESSA Bank, Philadelphia area) runs five years from June 9, 2023. CNB Bank took over every duty in it when it bought ESSA in July 2025, and the judge refused in July 2025 to end it early. Our rule is to skip a bank while such an order is open'
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'TTM EPS $3.79 (7.5x), but Q4 2025 had a $15.5m reserve release (negative loan-loss provision); the three 2026 quarters earned $0.87-0.91 a share, about $3.60 a year (7.9x). Book $28.86/share common
-  (0.99x) after taking out $57.8m of preferred stock (Webull snapshot shows $30.81 including preferred). Dividend $0.76 a year at $0.19 a quarter (2.7%). ROE 8.9-14.1% 2016-25 (8.9% in 2025, with deal costs);
-  2026 quarters annualize to about 12.5% on common book. Sept 30, 2026: assets $8.39bn, deposits $7.05bn, goodwill $87.5m and intangibles $33.1m (tangible book ~$24.79/share, 1.15x). Diluted shares rose
-  from 14.4m (2016) to 24.7m (2025) and 29.5m in 2026 quarters, mostly from share-funded bank purchases. Risk screen: Webull news empty; news search shows only analyst notes (targets $34-37) and a June
-  2026 mixed shelf filing; no going-concern, delisting, auditor or regulator item found; filings list shows regular 10-K and 10-Qs; did not read the filings themselves.'
+updated: '2026-12-25'
+source: 10-K FY2015-FY2025 (key parts) and FY2011, 10-Q Q3 2026, results releases Q4 2025-Q3 2026, proxy 2026 (sec.gov); court record (Civil Rights Litigation Clearinghouse); Federal Reserve order search; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate. Reference numbers only while Too hard.
+  Book used $28.37 = equity $912.6M at 2026-09-30 less preferred at its $60.4M repayment value, less $11.9M of after-tax loss on bonds held at cost, over 29.62M shares (reported common book $28.86).
+  Normal EPS $3.00 against $3.38 reported in the last 12 months ($3.59 without merger costs): Q3 2026 at a yearly rate, no purchase income ($13.7M a year), no one-time fee, loan losses 0.20% plus reserves for 4% growth, tax 19.5%, preferred dividend $4.3M.
+  Webull shows $3.79 for the last 12 months. That is wrong by an accounting change: the company undid a $16.4M first-day reserve for ESSA in Q4 2025 and recast Q3 2025. It was not a reserve release from better loans, as the lean study said.
+  Normal ROE 10.6% (reported average 11.9% a year on start-of-year common book 2016-25). Retention 75% (dividend $0.76).
+  Exit P/B 1.00x on this book = 9.5 times normal profit; its own year-ends 2020-25 averaged about 1.0x.
+  Margin of safety 35% (was 25%): court order, stress test fails before the reserve, problem loans up in 2026. The 20%-a-year rule sets the price.
+  The lean study counted preferred stock as common book for 2020-25; corrected here.'
 market:
   price: 28.81  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 29.62
 history:
+- year: 2015
+  revenue: null
+  net_income: 1.54
+  dividends: 0.66
+  buybacks_net: null
+  equity_end: 14.01
 - year: 2016
   revenue: null
   net_income: 1.42
@@ -44,50 +53,53 @@ history:
   net_income: 2.63
   dividends: 0.68
   buybacks_net: null
-  equity_end: 20.0
+  equity_end: 20.00
 - year: 2020
   revenue: null
   net_income: 1.97
   dividends: 0.68
   buybacks_net: null
-  equity_end: 24.72
+  equity_end: 21.29
 - year: 2021
   revenue: null
   net_income: 3.16
   dividends: 0.685
   buybacks_net: null
-  equity_end: 26.27
+  equity_end: 22.85
 - year: 2022
   revenue: null
   net_income: 3.26
   dividends: 0.7
   buybacks_net: null
-  equity_end: 25.27
+  equity_end: 22.39
 - year: 2023
   revenue: null
   net_income: 2.55
   dividends: 0.7
   buybacks_net: null
-  equity_end: 27.34
+  equity_end: 24.57
 - year: 2024
   revenue: null
   net_income: 2.39
   dividends: 0.71
   buybacks_net: null
-  equity_end: 29.1
+  equity_end: 26.34
 - year: 2025
   revenue: null
   net_income: 2.49
   dividends: 0.72
   buybacks_net: null
-  equity_end: 29.59
+  equity_end: 27.63
 financial:
-  bvps: 28.86
-  sustainable_roe: 0.11
-  retention: 0.78
+  bvps: 28.37  # USD, common, preferred at face, less hidden bond losses, 2026-09-30
+  sustainable_roe: 0.1057
+  eps_normalized: 3.00
+  growth_1_5: 0.055
+  growth_6_10: 0.04
+  retention: 0.75
   terminal_growth: 0.03
-  discount_rate: 0.1
-  exit_pb: 1.1
+  discount_rate: 0.10
+  exit_pb: 1.00
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.25
+  target_return: 0.20
+  margin_of_safety: 0.35
