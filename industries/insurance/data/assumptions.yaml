@@ -9,6 +9,7 @@ CB: {name: Chubb Limited, kind: ins, status: watch, risk: low, price: 352.82, sh
   note: "TTM EPS $28.57; 10-yr avg ROE 11.8% (worst 6.4%), 2023-25 16-18%. Normal 13.5% x BVPS ~ $25.8, trimmed to $25 for softening rates. Berkshire Hathaway owns ~8% [Reference]."}
 TRV: {name: The Travelers Companies, Inc., kind: ins, status: watch, risk: medium, price: 377.51, shares: 206, bvps: 141.51, roe: 0.14, eps: 20.0, g: 0.05, keep: 0.4, exit_pb: 1.8, mos: 0.30,
   note: "TTM EPS $38.16 after a light catastrophe year; 10-yr avg ROE 13.3% (worst 8.9%). Normal 14% x BVPS = $19.8 [Inference]."}
+# ACGL: valuation.yaml edited by hand on 2026-12-25 (full deep dive, buy $63.97). The line below holds the OLD lean inputs; do not regenerate ACGL from it.
 ACGL: {name: Arch Capital Group Ltd., kind: ins, status: watch, risk: medium, price: 99.71, shares: 330, bvps: 70.44, roe: 0.15, eps: 10.5, g: 0.07, keep: 0.7, exit_pb: 1.6, mos: 0.30,
   note: "TTM EPS $12.24; 10-yr avg ROE 16.3% (worst 7.5%), 2023-25 21-34% (hard market + tax asset in 2023). Normal 15% x BVPS = $10.6. Book value per share grew 14.6%/yr for 10 years."}
 RLI: {name: RLI Corp., kind: ins, status: watch, risk: low, price: 61.02, shares: 92, bvps: 18.49, roe: 0.20, eps: 3.70, g: 0.07, keep: 0.35, exit_pb: 3.0, mos: 0.25,

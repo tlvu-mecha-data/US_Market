@@ -120,8 +120,8 @@ P/B = Webull close 2026-12-17 / book value per share Q3 2026.
 
 ## 3. Who passes our rules
 
-- **Pass (ROE ≥ 15% through the cycle and retained test ≥ 20c):** PGR, ACGL, RLI, KNSL, PLMR, SKWD, HG; brokers MRSH,
-  ERIE, CRVL; life PRI; mortgage NMIH. Near: ALL (volatile), WRB (history broken by splits), AFG, ESNT, MTG.
+- **Pass (ROE ≥ 15% through the cycle and retained test ≥ 20c):** PGR, RLI, KNSL, PLMR, SKWD, HG; brokers MRSH,
+  ERIE, CRVL; life PRI; mortgage NMIH. Near: ACGL (15.8% over ten years without the tax credit, 13% normal; 14c on normal profit), ALL (volatile), WRB (history broken by splits), AFG, ESNT, MTG.
 - **Fail retained test:** CB (15c), TRV (16c), MKL (14c), EG (8c), most life insurers (MET 0c, PRU -5c, UNM 2c, PFG 3c,
   CNO 5c, AFL 8c, GL 12c), title FAF (12c), mortgage MTG (3c, buybacks at book).
 - **Low returns:** AIG (10-yr ROE 3%), AXS (7%), EG (10%), HIG (11%), MCY, SAFT, CNO.
@@ -147,7 +147,7 @@ Big companies first to learn the industry, then the small and mid-size growers.
 | PGR | P&C auto | $223 | **$156** | $225.81 | 11.4% | 30% | Best franchise; priced for peak margins |
 | CB | P&C global | $306 | **$214** | $352.82 | 7.6% | 25% | ROE only 13-16% |
 | TRV | P&C commercial | $242 | **$170** | $377.51 | 1.3% | 30% | TTM EPS double normal |
-| ACGL | Specialty + reinsurance + mortgage | $138 | **$86** | $99.71 | 16.3% | 30% | **Closest to buy** |
+| ACGL | Specialty + reinsurance + mortgage | $93 | **$64** | $103.32 (Dec 24) | 7.8% | 30% | Full deep dive 2026-12-25 (was $86): normal ROE 13%, not 15%; preferred out of book |
 | RLI | Specialty | $54 | **$39** | $61.02 | 9.1% | 25% | 30 years of underwriting profit |
 | KNSL | E&S | $352 | **$247** | $403.56 | 15.9% | 30% | **Best grower** |
 | PLMR | Earthquake / specialty | $131 | **$79** | $167.52 | 9.5% | 40% | Quake concentration |
@@ -155,7 +155,9 @@ Big companies first to learn the industry, then the small and mid-size growers.
 | AJG | Broker | $108 | **$56** | $275.30 | -5.5% | 30% | EV/OE 36x; retained 5c |
 | BRO | Broker | $50 | **$25** | $71.37 | 3.3% | 30% | Organic growth 1.2% |
 
-All Watch. Rule: buy the one that falls furthest below its buy price; today ACGL, then KNSL.
+All Watch. Rule: buy the one that falls furthest below its buy price. ACGL is no longer the closest (buy cut to $63.97 on 2026-12-25); KNSL is next.
+
+- **2026-12-25 (ACGL deep dive):** the other rows still use the lean Dec 18 method: ROE near recent hard-market levels, plus a growth stage, plus book value from Webull that can include preferred stock. Check each for the same three faults before calling it close. For reinsurers, look at 2013-17: ACGL, one of the best, earned only 5.7-11.7% then.
 
 **Watch not now:** ALL, WRB, CINF, AFG, MKL, SKWD, HG, ERIE, CRVL, WTW, AON (negative-to-thin equity), RYAN, PRI, AFL, GL,
 FNF, FAF, ORI, AIZ. **Mortgage insurers ESNT, MTG, RDN, NMIH** trade at ~1.0x book with ROE 14-19%: cheapest group on

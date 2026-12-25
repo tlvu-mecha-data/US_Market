@@ -24,7 +24,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TAL](../industries/business_services/TAL/research.md) | business_services | headwind | $9.94 | 2026-12-24 | $14.04 | **$8.43** | 18.0% above | 19.5% | -1.8% | — | EV/OE 10.2x | 2026-12-24 |
 |  | [MHO](../industries/homebuilders/MHO/research.md) | homebuilders | neutral | $115.21 | 2026-12-24 | $185.55 | **$96.61** | 19.3% above | 15.3% | 23.3% | 7.6% | EV/OE 9.0x | 2026-12-21 |
 |  | [XP](../industries/asset_managers_brokers/XP/research.md) | asset_managers_brokers | neutral | $16.78 | 2026-12-24 | $25.80 | **$13.95** | 20.3% above | 15.2% | 25.7% | 19.0% | P/B 1.67x | 2026-12-22 |
-|  | [ACGL](../industries/insurance/ACGL/research.md) | insurance | neutral | $103.32 | 2026-12-24 | $137.66 | **$85.89** | 20.3% above | 15.4% | 21.3% | 25.2% | P/B 1.47x | 2026-12-18 |
 |  | [CG](../industries/asset_managers_brokers/CG/research.md) | asset_managers_brokers | neutral | $37.11 | 2026-12-24 | $48.08 | **$30.82** | 20.4% above | 15.1% | — | -78.7% | EV/OE 13.7x | 2026-12-22 |
 |  | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.75 | 2026-12-24 | $165.22 | **$74.35** | 20.7% above | 14.7% | 99.5% | 73.9% | P/B 2.95x | 2026-12-24 |
 |  | [MRP](../industries/real_estate/MRP/research.md) | real_estate | neutral | $23.40 | 2026-12-24 | $27.69 | **$19.38** | 20.7% above | 17.5% | -0.6% | — | P/B 0.66x | 2026-12-23 |
@@ -416,6 +415,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CBU](../industries/banks/CBU/research.md) | banks | neutral | $53.61 | 2026-12-24 | $44.31 | **$33.23** | 61.3% above | 9.9% | 9.8% | 12.3% | P/B 1.38x | 2026-12-22 |
 |  | [DOV](../industries/industrial_machinery/DOV/research.md) | industrial_machinery | neutral | $196.19 | 2026-12-24 | $187.54 | **$121.60** | 61.3% above | 8.9% | — | 8.1% | EV/OE 19.4x | 2026-12-22 |
 |  | [NKE](../industries/apparel_luxury/NKE/research.md) | apparel_luxury | neutral | $33.29 | 2026-12-24 | $34.36 | **$20.61** | 61.5% above | 13.2% | 33.4% | — | EV/OE 15.1x | 2026-12-21 |
+|  | [ACGL](../industries/insurance/ACGL/research.md) | insurance | neutral | $103.32 | 2026-12-24 | $93.34 | **$63.97** | 61.5% above | 7.8% | 22.0% | 27.5% | P/B 1.58x | 2026-12-25 |
 |  | [UBSI](../industries/banks/UBSI/research.md) | banks | neutral | $41.68 | 2026-12-24 | $34.41 | **$25.80** | 61.5% above | 8.1% | 8.3% | 13.6% | P/B 1.04x | 2026-12-22 |
 |  | [HAPN](../industries/consumer_finance/HAPN/research.md) | consumer_finance | neutral | $15.13 | 2026-12-24 | $15.78 | **$9.35** | 61.8% above | 9.0% | 10.5% | — | P/B 1.10x | 2026-12-23 |
 |  | [CFR](../industries/banks/CFR/research.md) | banks | neutral | $130.33 | 2026-12-24 | $119.63 | **$80.55** | 61.8% above | 8.1% | 15.6% | 21.4% | P/B 2.04x | 2026-12-19 |

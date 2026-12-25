@@ -5050,3 +5050,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a broker, split cost into staff share and overhead. The share can stay flat while overhead eats the whole profit. Also, a falling balance of forgivable loans to brokers lifts cash flow without being profit.
 - To learn from: if operating profit passes $60M in 2028 with overhead under $300M, this was too careful ($13.50-$15 would have been right).
 - Review: mid-February 2027 (Q4 2026 results).
+
+## 2026-12-25 — ACGL (Arch Capital Group) — full 10-year deep dive (Duet): Watch, buy $85.89 → $63.97, wait
+
+- Price $103.32 (Dec 24 close), 62% above. Value $93.34 (bear $63.90, bull $126.10), MOS 30%, about 8% a year expected. Even the bull case gives ~14%.
+- Why lower: normal ROE 13% (~$8.50 a share), not 15% growing 7%; $830M of preferred taken out of book; $2.56 a share of doubtful Bermuda tax asset taken out; sale at 1.4x book, not 1.6x.
+- Main finding: in the last low-price market (2013-17) it earned 5.7-11.7% on common equity before investment gains. Storm reinsurance fell 10-20% in January 2026 and forecasts say the same for January 2027.
+- Insurance part averaged a 98.7 combined ratio over ten years, almost no profit. Reinsurance and mortgages make ~90% of underwriting profit.
+- Reserves: $578M released in nine months of 2026, but long lawsuit-type claims needed $103M more; casualty reinsurance has needed more every year since 2022.
+- Stress: worst Florida storm $1.9B (8.6% of common equity), housing slump $1.2B, funds and shares down 25% $2.4B: together 25%, about 9% after a normal year's profit. It survives.
+- For it: book per share +15.2% a year for ten years, no loss year, cut storm cover 58% in 2013-15, bought back 44M shares near $41 in 2021-22.
+- Lesson: for insurers, average the return over the last low-price years too, not only the last five. Check that Webull's book value leaves out preferred stock.
+- To learn from: if the return before investment gains is still 15% or more in 2028, 13% was too careful (~$69 would have been right).
+- Review: after the January 1, 2027 renewals, and Q4 2026 results (February 2027).
