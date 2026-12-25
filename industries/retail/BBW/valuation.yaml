@@ -1,37 +1,42 @@
 # Input for tools/valuation.py
 # Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# "year" is the calendar year the fiscal year ENDS in (2026 = company's "fiscal 2025", ended Jan 31, 2026).
 
 ticker: "BBW"
 name: "Build-A-Bear Workshop, Inc."
 industry: "retail"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # make-your-own stuffed animal stores (~600+ locations, company-run, partner-run and franchised) plus online
-                           # and licensing [Reference]; sales now falling, tariffs on toys made in Asia
-tailwind: neutral          # [Inference]
-updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2026 (fiscal years end ~Jan 31) and quarters to Q3 2026 (Oct 31, 2026); Webull news (Benzinga) on the Dec 3, 2026 Q3 release; Webull price. 10-K and company release not read"
-notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane). Year labels follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026). Q3 2026 (to Oct 31): sales -8.3% to $112.5M, net income $2.8M vs $8.1M; company cut full-year sales guide (year to Jan 2027) to $475-490M from $500-525M and named $10-11M of tariff costs [Reference: Benzinga via Webull, Dec 3, 2026]. Stock fell ~35% that day; CEO bought 12K shares at $20.28 on Dec 9 [Reference: Benzinga]. Q1 and Q2 2026 included one-off gains of $10.4M and $2.8M (Webull unusual). No debt; operating leases (~$100M+) treated as rent, as for other lean passes."
+status: too_hard
+too_hard_reason: "Normal profit can't be told within a useful range: the same stores averaged $5M a year of pre-tax profit in fiscal 2013-2019 and $66M in fiscal 2022-2025, and this year is guided to $38-46M without a one-time tariff refund, with the holiday quarter down 40-77%. Each lost $1 of store sales has cost about 86 cents of profit. Worth about $7 to $47 a share depending on which period is normal. Reference price $12.59"
+risk: high                 # one toy idea, mall traffic, sales and profit falling, new CEO, leases of $129M, class action; MOS 40%
+tailwind: headwind
+updated: "2026-12-24"
+source: "10-Ks fiscal 2015-2019, 2021-2025 (key parts), 10-Qs May 2 and Oct 31 2026, Q1-Q3 fiscal 2026 results, Q4 2025, Q2 and Q3 2026 calls, 2026 proxy (in part); Webull statements, insider list and prices"
+notes: "Full 10-year deep dive 2026-12-24 (Duet). Watch $17.15 -> Too hard for now, reference $12.59. $7.0M of the first quarter's profit is a refund of tariffs charged in fiscal 2025. Sales guide cut three times, profit guide twice: adjusted pre-tax $65-71M (May), $53-61M (August), $38-46M (December). Cases and bridge: data/cases.py."
 
 market:
   price: 19.63  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 12.25  # Q3 2026 diluted average 12.25M
+  diluted_shares_m: 11.98  # 11,982,234 outstanding on Dec 9, 2026 (10-Q cover), unvested restricted stock included
 
 balance_sheet:
-  period: "Q3 2026 (31 Oct 2026)"
+  period: "31 Oct 2026 (10-Q)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 9
+  lease_liabilities: 0           # $129.4M on the balance sheet; rent is already inside operating profit, so not counted twice
+  cash: 9.7
   short_term_investments: 0
-  operating_cash_needed: 10   # [Inference]
+  operating_cash_needed: 9.7     # $6.0M more went on buybacks by Dec 9; what is left runs the stores. No spare cash counted
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 0        # owned Ohio warehouse not valued separately: it is needed to run the stores
 
 history:
+  - {year: 2016, revenue: 377.7, net_income: 27.3, dividends: 0, buybacks_net: , equity_end: 99.4, d_and_a: , capex: 24.4, sbc: , interest_expense: 0, other_adjustments: 0}   # $9.4M of it is a tax benefit
+  - {year: 2017, revenue: 364.2, net_income: 1.4, dividends: 0, buybacks_net: 1.9, equity_end: 99.1, d_and_a: 16.2, capex: 28.1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 357.9, net_income: 7.9, dividends: 0, buybacks_net: 4.7, equity_end: 107.3, d_and_a: 16.2, capex: 18.1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 336.6, net_income: -17.9, dividends: 0, buybacks_net: 2.4, equity_end: 94.3, d_and_a: 16.0, capex: 11.3, sbc: , interest_expense: 0, other_adjustments: 5}
+  - {year: 2020, revenue: 338.5, net_income: 0.3, dividends: 0, buybacks_net: 0.2, equity_end: 88.6, d_and_a: 13.7, capex: 12.4, sbc: , interest_expense: 0, other_adjustments: 0}
   - {year: 2021, revenue: 255, net_income: -23, dividends: 0, buybacks_net: 0, equity_end: 67, d_and_a: 13, capex: 5, sbc: , interest_expense: 0, other_adjustments: 7}
   - {year: 2022, revenue: 412, net_income: 47, dividends: 20, buybacks_net: 3, equity_end: 94, d_and_a: 12, capex: 8, sbc: , interest_expense: 0, other_adjustments: 0}
   - {year: 2023, revenue: 468, net_income: 48, dividends: 0, buybacks_net: 25, equity_end: 119, d_and_a: 12, capex: 14, sbc: , interest_expense: 0, other_adjustments: 0}
@@ -40,20 +45,21 @@ history:
   - {year: 2026, revenue: 530, net_income: 52, dividends: 12, buybacks_net: 29, equity_end: 155, d_and_a: 15, capex: 26, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 32    # UNLEVERED [Inference]. Operating profit ~$45M (FY2023-26 $62-67M; this year likely ~$40M on the cut
-                                   # guide, before $13M of one-off gains) x 0.76 = ~$34M + D&A ~$16M - upkeep capex ~$18M (SBC ~$5M already inside operating profit; was deducted twice, corrected 2026-12-22).
+  normalized_owner_earnings: 25.425  # [Inference] operating profit $35M (this year's adjusted guide ~$42M, less ~$6M for a full year of tariffs at 12.5%
+                                   # and ~$4M of bonuses that were cut this year, plus ~$3M of one-time spending) less 24.5% tax + D&A 17 - upkeep capex 18.
+                                   # Stock pay is already a cost. See data/cases.py
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.24
-  growth_1_5: 0.01                 # [Inference] sales falling now; new partner-run stores abroad
-  growth_6_10: 0.02
-  terminal_growth: 0.02
+  tax_rate: 0.245
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.01
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.90               # dividend $0.92/yr (~4.7%) plus buybacks
+  payout_ratio: 0.90               # dividend $0.92 a year plus buybacks
   holding_years: 5
-  exit_ev_oe: 9
+  exit_ev_oe: 7.5                  # price less cash was 6.2 to 8.6 times profit each spring 2022-2026
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override:              # reference only while Too hard

@@ -1,5 +1,16 @@
 
 
+## 2026-12-24 — BBW (Build-A-Bear Workshop) — full 10-year deep dive (Duet): Watch → Too hard for now
+
+- Reference price $17.15 → **$12.59**; price $19.63. Value ~$23.82 (weak ~$7, good ~$47), MOS 40%, about 7-8% a year expected.
+- Why Too hard: about the same stores averaged $5M a year of pre-tax profit in fiscal 2013-2019 and $66M in 2022-2025. This year is guided to $38-46M without a refund, the holiday quarter down 40-77%, and nothing shows where it stops.
+- $7.0M of 2026 profit is a refund of 2025 tariffs. The other $6.2M of the refund only cancels this year's cost, which makes 2026 look better than a full tariff year (~$6M more in 2027).
+- Each lost $1 of own store and online sales cost about 86 cents of profit. Since 2023 head office costs (+$14.3M) ate the partner business's growth (+$11.4M).
+- For it: no bank debt, short leases, partner sales keep 53 cents per $1, the new CEO bought at $20.28, about 7.4x this year's after-tax profit.
+- Lesson: when a retailer's margin jumped after 2020, put the years before it beside the years after before choosing a normal profit; and split a tariff refund into last year's cost (one-time) and this year's (already netted).
+- To learn from: if 2027 pre-tax profit is $50M or more, the good case was closer and we were too careful.
+- Review: mid-March 2027 (Q4 results and the 2027 forecast).
+
 ## 2026-12-24 — MNSO (MINISO) — full deep dive since the 2020 listing (Duet): Watch, buy $8.46 → $6.74, wait
 
 - Price $9.62 (Dec 24 close), 43% above. Value ~$11.23 (weak ~$5.60, good ~$20.50), MOS 40%, about 13% a year expected.
