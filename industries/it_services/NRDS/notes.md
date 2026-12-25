@@ -4,3 +4,4 @@
 - 2026-12-25 full deep dive (Duet): IPO prospectus (Nov 2021), 10-Ks FY2021-FY2025 (main parts), 10-Qs Mar, Jun and Sep 2026, Q3 2026 release and call, 2026 proxy, 8-K on the auditor (Dec 23 2026), traffic estimates (Ahrefs, Semrush, Similarweb), rivals' Q3 results. Watch $6.04 -> Too hard for now, reference $3.97.
 - Key series: revenue less performance marketing 370.5 (2022), 392.9, 390.2, 419.7 (2025), 381.8 (last 12 months). Update it first each quarter: 10-Q MD&A, sales and marketing table.
 - Correction: 2024 operating profit is $9.4M in the 10-K, not $1.3M (Webull moved the $8.1M write-off of a private stake into it).
+- 2026-12-25: Claude Doc updated to this study (Too hard for now, reference $3.97): https://claude.ai/artifact/BoQdnpszPsMV4V3mqHKHEv
