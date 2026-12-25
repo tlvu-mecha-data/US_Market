@@ -1,70 +1,84 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. Full deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+# History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share, equity_end = book value per share. USD.
 ticker: FSUN
 name: FirstSun Capital Bancorp
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
-risk: medium
+status: too_hard
+too_hard_reason: 'The loan book cannot be judged from outside: one or two large business borrowers caused big write-offs in each of 2023, 2024, 2025 and 2026; in Q2 2026 two loans of $39.6M with no reserve against them were cut by ~$34.9M, one with suspected borrower fraud; loans that stopped paying rose from 0.90% to 1.77% in nine months, only $42.0M of $202.9M reported as from First Foundation; First Foundation (about 40% of loans) had failed its own control audit twice; regulators asked FirstSun to withdraw its 2024 HomeStreet deal; bank gate 3 stress test fails by ~$87M'
+risk: high
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'TTM EPS $1.97 (16.4x) versus $3.47 in 2025: Q2 2026 was a loss of $22.9m (EPS -$0.49) with a $40.4m loan-loss provision and $169.0m of non-interest expense when it closed the First Foundation merger
-  on April 1, 2026; Q3 2026 EPS $0.82 (GAAP) or $1.03 adjusted per the call summary [Reference], which annualizes to about 8.5-10% on book. Book $39.75/share (0.81x; Webull shows preferred stock of 0),
-  goodwill $102.5m and intangibles $193.6m (tangible book ~$33.24/share, 0.97x). No dividend; buying back stock under a $150m program ($50m done by Q3 per the call summary [Reference]). ROE 7.9-12.5% 2021-25
-  (8.9% in 2025). Shares out rose from about 28.3m (Q1 2026 diluted) to 45.55m (Sept 30, 2026) because the merger was paid in shares. Sept 30, 2026: assets $15.28bn, deposits $12.97bn. Price near the 52-week
-  low ($31.80-42.34). Risk screen: news since Jan 2026 is merger approvals and analyst targets ($44-48); no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read
-  the 10-Q, so the size of First Foundation''s multifamily and office loans and remaining merger marks are not checked.'
+updated: '2026-12-25'
+source: 10-K FY2022-FY2025, Pioneer prospectus Aug 2021 (2016-2020), 10-Q Q2 and Q3 2026, First Foundation merger prospectus Jan 2026 and 10-Ks, 8-Ks and results slides 2026, proxy 2026 (SEC); FDIC data 2005-2025; OCC, Federal Reserve, FDIC and California order lists; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Reference numbers only while Too hard.
+  Book $1,810.5M / 45.553M shares (Sep 30 2026) = $39.75, less $0.09 a share of after-tax loss on bonds held at cost = $39.66. Tangible book $35.60. No preferred stock; $206M of subordinated debt.
+  Normal EPS $3.40: interest income ~$531M (Q3 2026 at a yearly rate, less ~$30M of purchase discounts that run out), fees $158M, costs $432M (Q3 without merger costs, less the savings still to come), so ~$257M before loan losses;
+  loan losses 0.45% of loans plus reserves for growth ($58M; five-year average 0.35%, 2025 0.43%, first nine months of 2026 0.75%), tax 21.5%, 45.9M diluted shares.
+  Normal ROE 8.6% = 3.40 / 39.66 (9.0% a year reported on average 2019-25 on start-of-year book per share). Retention 100% (no dividend since 2016).
+  Exit P/B 0.85x = 9.9 times normal profit (today 0.83x; peers ~10 times profit).
+  Margin of safety 35% (was 25%): repeated large single losses, stress test fails, merger half digested, uninsured deposits 33%.
+  The first yaml used wrong 2020-21 figures (EPS 1.91 and 1.74, book 19.55 and 21.09); the filings say 2.58 and 2.30, 26.51 and 28.56.'
 market:
   price: 32.88  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 45.55
+  diluted_shares_m: 45.9
 history:
+- year: 2018
+  revenue: null
+  net_income: 0.96
+  dividends: 0
+  buybacks_net: null
+  equity_end: 21.78
+- year: 2019
+  revenue: null
+  net_income: 1.03
+  dividends: 0
+  buybacks_net: null
+  equity_end: 23.41
 - year: 2020
   revenue: null
-  net_income: 1.9148
+  net_income: 2.58
   dividends: 0
   buybacks_net: null
-  equity_end: 19.548
+  equity_end: 26.51
 - year: 2021
   revenue: null
-  net_income: 1.7369
+  net_income: 2.3
   dividends: 0
   buybacks_net: null
-  equity_end: 21.0872
+  equity_end: 28.56
 - year: 2022
   revenue: null
-  net_income: 2.4826
+  net_income: 2.48
   dividends: 0
   buybacks_net: null
-  equity_end: 31.0797
+  equity_end: 31.08
 - year: 2023
   revenue: null
-  net_income: 4.0782
+  net_income: 4.08
   dividends: 0
   buybacks_net: null
-  equity_end: 35.1432
+  equity_end: 35.14
 - year: 2024
   revenue: null
-  net_income: 2.6945
+  net_income: 2.69
   dividends: 0
   buybacks_net: null
-  equity_end: 37.5813
+  equity_end: 37.58
 - year: 2025
   revenue: null
-  net_income: 3.4668
+  net_income: 3.47
   dividends: 0
   buybacks_net: null
-  equity_end: 41.3577
+  equity_end: 41.36
 financial:
-  bvps: 39.75
-  sustainable_roe: 0.095
+  bvps: 39.66
+  sustainable_roe: 0.0857
   retention: 1.0
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.0
+  exit_pb: 0.85
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.25
+  margin_of_safety: 0.35

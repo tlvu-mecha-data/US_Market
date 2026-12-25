@@ -5793,3 +5793,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: check that "book value per share" from a data provider leaves out preferred stock. Webull's does not for USB (nor for HBAN).
 - To learn from: if the margin reaches 3% in 2027 and buybacks pass $3B a year without a card cap, normal profit near $5.90 gives a buy price of about $46, and we were too careful.
 - Review: Q4 results, second half of January 2027.
+
+## 2026-12-25 — FSUN (FirstSun Capital Bancorp) — full 10-year deep dive (Duet): Watch at $25.15 → Too hard for now, reference $20.44
+
+- Price $32.88 (Dec 24 close). Value $31.56 (bear $16, bull $50), MOS 35%, risk high, about 9% a year expected in the base case, 18% in the good one.
+- Reason group: hard to understand. One or two business borrowers cost a large loss in each of 2023, 2024, 2025 and 2026. The two of Q2 2026 ($34.9M written off, fraud suspected in one) had nothing set aside three months before.
+- Loans that stopped earning went from 0.90% to 1.77% of loans in nine months. The report puts only $42.0M of the $202.9M on First Foundation; whether that counts everything is unclear.
+- First Foundation (closed Apr 1 2026) was bought cheaply, ~0.8x its tangible book, but it lost $447M in three years and failed its own control audit. FirstSun's tangible book per share fell 9%.
+- Why lower: normal profit $3.40 a share, not $3.78 (loan losses 0.45%, part of the discount income fades), and 0.85x book at the sale, not 1.0x: that is ~10 times profit, as peers cost now.
+- Correction: the data provider's 2020-21 profit and book figures in the old file were wrong; the filings are used now.
+- For it: CET1 12.0%, no open order found, buyback below book, a new bonus plan that can count credit quality. Honest second view: Watch with a wide margin.
+- Lesson: when a quarterly report describes a big loss, read the 8-K that announced it too. Only the 8-K told of the suspected fraud.
+- To learn from: if it earns $5 in 2027 with low losses, we were too careful.
+- Review: Q4 results, late January 2027; first auditor's opinion on controls around March 2027.

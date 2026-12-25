@@ -298,7 +298,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0286 | MESO | MESOBLAST LTD | pharma_biotech | 1,479 | 121 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0287 | ~~RBCAA~~ | REPUBLIC BANCORP INC /KY/ | banks | 1,477 | 420 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $41.37 |
 | G-0288 | AAPG | ASCENTAGE PHARMA GROUP INTERNATIONAL | pharma_biotech | 1,473 | 95 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0289 | ~~FSUN~~ | FIRSTSUN CAPITAL BANCORP | banks | 1,468 | 575 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $25.15 |
+| G-0289 | ~~FSUN~~ | FIRSTSUN CAPITAL BANCORP | banks | 1,468 | 575 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $25.15; replaced Dec 25 by DD-FSUN (Too hard for now) |
 | G-0290 | ANAB | ANAPTYSBIO, INC | pharma_biotech | 1,456 | 57 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0291 | ~~BY~~ | BYLINE BANCORP, INC. | banks | 1,455 | 462 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $24.17 |
 | G-0292 | GPCR | Structure Therapeutics Inc. | pharma_biotech | 1,445 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |

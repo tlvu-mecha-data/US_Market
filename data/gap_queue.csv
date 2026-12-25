@@ -287,7 +287,7 @@ G-0285,BFLY,"Butterfly Network, Inc.",medical_devices,Medical devices and suppli
 G-0286,MESO,MESOBLAST LTD,pharma_biotech,Pharma and biotech,Nasdaq,"1,479",over $1B,121,no,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0287,RBCAA,REPUBLIC BANCORP INC /KY/,banks,Banks,Nasdaq,"1,477",over $1B,420,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $41.37"
 G-0288,AAPG,ASCENTAGE PHARMA GROUP INTERNATIONAL,pharma_biotech,Pharma and biotech,Nasdaq,"1,473",over $1B,95,no,,,,,True,Duet,"done (HC small lane, Too hard)"
-G-0289,FSUN,FIRSTSUN CAPITAL BANCORP,banks,Banks,Nasdaq,"1,468",over $1B,575,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $25.15"
+G-0289,FSUN,FIRSTSUN CAPITAL BANCORP,banks,Banks,Nasdaq,"1,468",over $1B,575,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $25.15; replaced Dec 25 by DD-FSUN (Too hard for now)"
 G-0290,ANAB,"ANAPTYSBIO, INC",pharma_biotech,Pharma and biotech,Nasdaq,"1,456",over $1B,57,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0291,BY,"BYLINE BANCORP, INC.",banks,Banks,NYSE,"1,455",over $1B,462,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $24.17"
 G-0292,GPCR,Structure Therapeutics Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,445",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
