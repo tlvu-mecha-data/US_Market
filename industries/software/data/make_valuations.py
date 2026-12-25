@@ -12,6 +12,8 @@ def m(x):
     return None if pd.isna(x) else round(float(x) / 1e6, 1)
 
 for t, a in A.items():
+    if a.get("handwritten"):   # full deep dive done; do not overwrite its valuation.yaml
+        continue
     d = Y[Y.t == t].tail(12)
     hist = []
     for _, r in d.iterrows():

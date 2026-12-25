@@ -43,7 +43,7 @@ add it back) and share counts are diluted.
 - **Stock-based pay** is 8–25% of sales at most of the group (MSFT 4%, ADP 1%, PAYX 1% are the exceptions) [Fact: SEC]. GAAP
   operating margins, not "adjusted" ones, are what we use.
 - **Retained earnings test:** most software retains little (buybacks) or loses money; MSFT passes (25–28c), ADP 27c, PAYX
-  41–45c, PAYC 20c, PCTY 24c, NOW 36c, PTC 33c, CRM 33c (per share 10y). ADBE 17c and CDNS 13c fail on the per-share test
+  41–45c, PAYC 20c, PCTY 24c, NOW 36c, PTC 33c, CRM 33c (per share 10y). ADBE 16c and CDNS 13c fail on the per-share test
   because they bought stock at 40–60× earnings. [Fact: SEC data, peer table]
 
 ## 2. Key metrics
@@ -128,7 +128,7 @@ Not in the table: EA (taken private 2025-26, no longer in the SEC ticker list), 
 | Ticker | Price | Normal OE ($m) | EV/OE | Intrinsic | 20%-a-year price | **Buy price** | Expected return now |
 |---|---|---|---|---|---|---|---|
 | MSFT | $439.20 | 130000 | 25.0x | $387.70 | $269.20 | **$269.20** | 8.1% |
-| ADBE | $202.45 | 6800 | 12.0x | $264.15 | $167.98 | **$158.49** | 15.0% |
+| ADBE (full dive 2026-12-25) | $209.30 | 7638 | 10.7x | $254.72 | $159.20 | **$152.83** | 12.5% |
 | INTU | $274.02 | 5200 | 14.7x | $329.00 | $198.59 | **$197.40** | 12.1% |
 | CRM | $159.24 | 8000 | 20.3x | $131.79 | $59.95 | **$59.95** | 3.3% |
 | ADP | $306.51 | 4700 | 26.7x | $199.01 | $143.99 | **$143.99** | 2.2% |

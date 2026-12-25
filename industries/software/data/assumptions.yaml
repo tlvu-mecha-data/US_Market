@@ -17,6 +17,7 @@ MSFT:
   source: "SEC EDGAR companyfacts incl. 10-Q Q1 FY2027 (to 30 Sep 2026): op. income TTM $163.2B, capex TTM $135.9B, D&A $38.3B, cash + investments $64.5B, debt $35.5B; Webull price"
   notes: "Lean deep dive 2026-12-18. Capex now ~3.5x D&A for AI; OE depends on how much of it is maintenance."
 ADBE:
+  handwritten: true   # full deep dive 2026-12-25 (Duet): valuation.yaml in ADBE/ is edited by hand; the figures below are the old Dec 18 ones
   name: Adobe Inc.
   status: watch
   risk: high

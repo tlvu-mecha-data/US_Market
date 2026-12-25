@@ -40,7 +40,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [USB](../industries/banks/USB/research.md) | banks | neutral | $53.56 | 2026-12-24 | $68.49 | **$40.85** | 31.1% above | 12.8% | 13.0% | 16.1% | P/B 1.69x | 2026-12-25 |
 |  | [UMBF](../industries/banks/UMBF/research.md) | banks | neutral | $115.79 | 2026-12-24 | $151.62 | **$88.04** | 31.5% above | 13.3% | 13.1% | 10.8% | P/B 1.27x | 2026-12-25 |
 |  | [MNDY](../industries/software/MNDY/research.md) | software | neutral | $67.58 | 2026-12-24 | $85.40 | **$51.24** | 31.9% above | 12.5% | -1.1% | — | EV/OE 26.0x | 2026-12-25 |
-|  | [ADBE](../industries/software/ADBE/research.md) | software | tailwind | $209.30 | 2026-12-24 | $264.15 | **$158.49** | 32.1% above | 14.2% | 38.3% | — | EV/OE 12.4x | 2026-12-18 |
 |  | [GNE](../industries/energy/GNE/research.md) | energy | neutral | $18.65 | 2026-12-24 | $20.73 | **$14.11** | 32.2% above | 9.0% | — | 11.5% | EV/OE 11.7x | 2026-12-22 |
 |  | [FRME](../industries/banks/FRME/research.md) | banks | neutral | $33.32 | 2026-12-24 | $36.00 | **$25.20** | 32.2% above | 13.5% | 10.2% | 10.1% | P/B 0.79x | 2026-12-23 |
 |  | [ALLY](../industries/consumer_finance/ALLY/research.md) | consumer_finance | headwind | $38.25 | 2026-12-24 | $47.83 | **$28.93** | 32.2% above | 12.6% | 10.3% | -3.3% | P/B 0.95x | 2026-12-25 |
@@ -77,6 +76,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TROW](../industries/asset_managers_brokers/TROW/research.md) | asset_managers_brokers | neutral | $95.12 | 2026-12-24 | $103.52 | **$69.61** | 36.6% above | 8.6% | 24.0% | -23.6% | EV/OE 8.9x | 2026-12-24 |
 |  | [SBSI](../industries/banks/SBSI/research.md) | banks | neutral | $28.70 | 2026-12-24 | $30.04 | **$20.98** | 36.8% above | 12.0% | 10.9% | -9.5% | P/B 1.02x | 2026-12-23 |
 |  | [FHB](../industries/banks/FHB/research.md) | banks | neutral | $21.50 | 2026-12-24 | $23.16 | **$15.70** | 36.9% above | 11.8% | 10.0% | 19.3% | P/B 0.93x | 2026-12-22 |
+|  | [ADBE](../industries/software/ADBE/research.md) | software | neutral | $209.30 | 2026-12-24 | $254.72 | **$152.83** | 36.9% above | 12.5% | 43.5% | — | EV/OE 10.7x | 2026-12-25 |
 |  | [NFLX](../industries/media_entertainment/NFLX/research.md) | media_entertainment | tailwind | $65.59 | 2026-12-24 | $68.41 | **$47.89** | 37.0% above | 12.7% | 37.5% | 54.7% | EV/OE 23.8x | 2026-12-21 |
 |  | [HRMY](../industries/pharma_biotech/HRMY/research.md) | pharma_biotech | neutral | $41.28 | 2026-12-24 | $46.30 | **$30.10** | 37.2% above | 6.5% | — | — | EV/OE 8.1x | 2026-12-22 |
 |  | [BOSC](../industries/tech_hardware/BOSC/research.md) | tech_hardware | neutral | $3.85 | 2026-12-24 | $5.09 | **$2.80** | 37.3% above | 8.7% | 10.8% | — | EV/OE 10.5x | 2026-12-24 |

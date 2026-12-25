@@ -5888,3 +5888,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: a lean study built on yearly figures misses a jump in problem loans inside the year. Read the latest 10-Q's loan notes first.
 - To learn from: if the borrower pays in full and a successor hands out the spare capital, we were too careful.
 - Review: 10-K, late February 2027.
+
+## 2026-12-25 — ADBE (Adobe Inc.) — full 10-year deep dive (Duet): Watch, buy $158.49 → $152.83, wait
+
+- Price $209.30 (Dec 24 close), 37% above. Value ~$255 (weak ~$112, good ~$360), MOS 40%, risk high, about 12.5% a year expected in the base case, -6% in the weak one, 25% in the good one. Close to Too hard.
+- Main finding: growth is stopping in the biggest part. Creative software (46% of subscription sales) grew 9% in fiscal 2026, 6% in the last quarter, and is guided flat for 2027. Yearly subscription value grew 9.5% against a 10.2% target, two points of it from buying Semrush; the 2027 guide is about 3%.
+- Price rises ran in 2025 and 2026; none is assumed for 2027. Adobe publishes neither how many customers leave nor the split between price and customers, and is now dropping its third measuring stick in eleven years.
+- Normal profit $7.6B after stock pay, 10.7x for the whole business. Fiscal 2026 net profit +2% (tax back to 22%), pretax +8%, per share +9%: three quarters of per-share growth was buybacks.
+- Buybacks: 162M shares for ~$54B since 2016 at ~$333 on average, 59% above today; ~30% only replaced shares given to staff. Kept dollars earned ~14 cents (16 per share) since 2015, 8 and 12 since 2021.
+- Purchases ~$12B plus the $1B Figma fee; what the marketing arm earns has never been shown.
+- Management: Anil Chakravarthy chief since Dec 1; the creative head left when passed over; interim finance chief for six months. Government case on cancelling settled in March 2026 ($75M + $75M of free services).
+- Why the price barely moved: more profit and fewer shares (up), growth 2.5% not 4% and a sale at 11x not 14x (down).
+- Why not Too hard: small repeating payments, visible profit, PDF +15% and marketing +18%. It moves there if creative sales fall 3% in a year or the new lines of sales are dropped too.
+- Lesson: check the newest guide against the model before trusting a "12 times earnings" price, and count how often a company changes its own yardstick.
+- To learn from: if fiscal 2028 grows 6% or more with a steady margin, we were too careful.
+- Review: annual report mid-January 2027; Q1 fiscal 2027 in mid-March 2027. The owner holds 15 shares at $217.07.
