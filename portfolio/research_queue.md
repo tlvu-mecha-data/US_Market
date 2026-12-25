@@ -2806,3 +2806,4 @@ NOK, TYL, SNDK, MRVL, CDNS, FFIV, HPQ, GEN, KT, ZBRA, MCHP, LITE, COHR, TWLO, FT
 | DD-ALLY | ALLY | consumer_finance | headwind | Duet | in progress | Full 10-year deep dive started 2026-12-25 (Duet) | 2026-12-25 |
 | DD-STNE | STNE | it_services | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 02:55 UTC | 2026-12-25 |
 | DD-BFH | BFH | consumer_finance | headwind | Duet | in progress | Full 10-year deep dive started 2026-12-25 (Murphy asked for the next closest names); was Watch $73.87 |
+| DD-UFPI | UFPI | building_construction | neutral | Duet | in progress | Full 10-year deep dive running (replaces IMS-062 lean study, buy $60.61) | 2026-12-25 |
