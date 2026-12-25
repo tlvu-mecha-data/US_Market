@@ -4820,3 +4820,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: a ten-year average can start right after a bust. GAIN earned 17% a year on asset value in ten years and 11% in twenty.
 - To learn from: if loan income is back above $0.24 and two more large holdings sell above value, the 40% margin was too careful (~$13.31).
 - Review: early February 2027 (December quarter results, SFEG cash, special payout).
+
+## 2026-12-24 — PLBC (Plumas Bancorp) — full 10-year deep dive (Duet): Watch, buy $44.15 → $35.65, wait
+
+- Price $51.25 (Dec 24 close), 44% above. Value $57.74 (bear $39, bull $74), MOS 25% → 35%, about 11% a year expected. The 20%-a-year rule sets the buy price.
+- Why lower: normal EPS $4.90, not the $5.97 of the last 12 months, which carry only $0.8M of loan-loss cost on $1.5B of loans and $1.8M of bought tax credits; sale at 1.3x book, not 1.5x; 30% of profit paid out or used for buybacks.
+- Main findings: loans on the first warning list went from $20.1M to $50.3M in nine months (commercial property $4.1M to $30.0M) with no reason given, while the reserve stayed flat. Stopped loans 1.41%, more than half of them farm loans. Both lists are 35% of equity.
+- In its favour: 46% of deposits earn no interest, margin 5.05%, return on assets 1.57% on average over ten years, no loss year since 2009, lots of capital.
+- Gates: no order open (FDIC order of March 2011 ended February 2012, Federal Reserve agreement of July 2011 ended April 2013; the first note missed both). Stress passes: $45M loss vs $50-57M of yearly profit before loan losses. Reserve release in Q1 2026 was the closest to a fail.
+- Cornerstone (July 2025) cost $61.3M, three quarters of it in shares (+17%); pre-provision profit per share is up ~22% since, but the filings do not split it from normal growth.
+- Kept money earned 12–16 cents per dollar over ten years.
+- Lesson: ten-year ROE of 20% came on 7–10% equity to assets and, in 2022-23, on equity cut by bond losses. For a bank, set normal ROE from return on assets and today's capital, not from the ROE average.
+- To learn from: if the $30M of warning-list property loans is cleared without losses, 35% and 1.3x were too careful (~$42).
+- Review: around 20 January 2027 (Q4 2026 results).

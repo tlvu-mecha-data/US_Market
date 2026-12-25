@@ -1,26 +1,26 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share. USD; price USD/share.
 ticker: PLBC
 name: Plumas Bancorp
 industry: banks
 type: financial
 status: watch
 too_hard_reason: ''
-risk: low
+risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'Northern California and Nevada community bank. TTM EPS $5.97 (8.6x): quarterly EPS $1.57 (Q4 2025), $1.38, $1.41 and $1.61 (Q3 2026). Book $37.80/share (1.36x; no preferred stock). Goodwill $24.2m
-  and intangibles $9.4m: tangible book ~$32.96/share (1.56x). Dividend $0.33 a quarter ($1.32 a year, 2.6%), raised every year from $0.10 (2016). ROE 13.5-22.8% every year 2016-25 (13.5% in 2025 after a
-  share-funded deal); TTM about 16% [Inference]. Sept 30, 2026: assets $2.27bn, loans $1.48bn, deposits $1.87bn, short-term borrowings $78.2m, unrealized losses in equity about $31m (other equity). Diluted
-  shares were flat at 5.1-5.2m in 2016-20, rose to 5.9-6.0m by 2022-24 and to 7.07m in 2026 (bank acquisitions [Reference: Feather River Bancorp 2021, Cornerstone Community Bancorp 2025]). Price is down
-  21% from a 52-week high of $65.10. Risk screen: news showed analyst target raises ($59-69) in 2026 and a Stephens downgrade to Equal-Weight on Dec 16, 2026; filings list shows regular 10-K and 10-Qs;
-  no going-concern, delisting, reverse-split or pending-merger item seen; filing text and auditor not checked.'
+updated: '2026-12-24'
+source: 10-K FY2016-FY2025, 10-Q Q1-Q3 2026, proxy 2026 (SEC); FDIC, Federal Reserve and DFPI order pages; Webull for price
+notes: 'Full 10-year deep dive 2026-12-24 (Duet). Edited by hand; do not regenerate.
+  Book $37.80 at 2026-09-30 is after $4.50 a share of unrealised bond losses (all bonds available for sale); no preferred.
+  Normal EPS $4.90 against $5.97 reported in the last 12 months: margin 4.70% (now 5.05%), credit cost 0.25% of loans (now 0.05%), tax 26%
+  (18.9% in Q3 thanks to bought tax credits). Normal ROE 13% = $4.90 / $37.80. Retention 70% (dividend about 27% of profit, some buybacks).
+  Exit P/B 1.3x (was 1.5x). Margin of safety 35% (was 25%): special mention loans $20.1M to $50.3M in nine months.
+  2025 EPS in the history is the reported $4.54 ($5.37 without merger costs). Dividends corrected to the 10-Ks.'
 market:
   price: 51.25  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 6.94
+  diluted_shares_m: 7.07
 history:
 - year: 2016
   revenue: null
@@ -33,7 +33,7 @@ history:
   net_income: 1.58
   dividends: 0.28
   buybacks_net: null
-  equity_end: 11.0
+  equity_end: 10.99
 - year: 2018
   revenue: null
   net_income: 2.68
@@ -49,25 +49,25 @@ history:
 - year: 2020
   revenue: null
   net_income: 2.77
-  dividends: 0.5
+  dividends: 0.36
   buybacks_net: null
   equity_end: 19.33
 - year: 2021
   revenue: null
   net_income: 3.76
-  dividends: 0.58
+  dividends: 0.56
   buybacks_net: null
   equity_end: 23.05
 - year: 2022
   revenue: null
   net_income: 4.47
-  dividends: 0.73
+  dividends: 0.64
   buybacks_net: null
   equity_end: 20.34
 - year: 2023
   revenue: null
   net_income: 5.02
-  dividends: 0.75
+  dividends: 1.0
   buybacks_net: null
   equity_end: 25.09
 - year: 2024
@@ -84,11 +84,14 @@ history:
   equity_end: 37.52
 financial:
   bvps: 37.8
-  sustainable_roe: 0.15
-  retention: 0.78
+  sustainable_roe: 0.13
+  retention: 0.7
+  eps_normalized: 4.9
+  growth_1_5: 0.05
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.5
+  exit_pb: 1.3
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.25
+  margin_of_safety: 0.35

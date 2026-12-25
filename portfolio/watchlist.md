@@ -20,7 +20,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [PLBC](../industries/banks/PLBC/research.md) | banks | neutral | $51.25 | 2026-12-24 | $64.80 | **$44.15** | 16.1% above | 16.3% | 19.5% | 10.3% | P/B 1.36x | 2026-12-23 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | neutral | $50.85 | 2026-12-24 | $78.78 | **$43.69** | 16.4% above | 15.2% | 4.9% | 17.7% | EV/OE 8.2x | 2026-12-23 |
 |  | [VISN](../industries/tech_hardware/VISN/research.md) | tech_hardware | neutral | $4.59 | 2026-12-24 | $6.98 | **$3.94** | 16.4% above | 13.3% | — | — | EV/OE 7.7x | 2026-12-22 |
 |  | [OZK](../industries/banks/OZK/research.md) | banks | neutral | $44.21 | 2026-12-24 | $64.96 | **$37.97** | 16.4% above | 16.1% | 13.2% | 23.3% | P/B 0.83x | 2026-12-22 |
@@ -224,6 +223,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LFVN](../industries/food_household/LFVN/research.md) | food_household | neutral | $3.56 | 2026-12-24 | $4.17 | **$2.48** | 43.6% above | 7.2% | 17.2% | — | EV/OE 8.2x | 2026-12-22 |
 |  | [TSLX](../industries/asset_managers_brokers/TSLX/research.md) | asset_managers_brokers | neutral | $16.53 | 2026-12-24 | $17.35 | **$11.51** | 43.6% above | 10.0% | 12.5% | -50.6% | P/B 1.02x | 2026-12-22 |
 |  | [TCBK](../industries/banks/TCBK/research.md) | banks | neutral | $45.01 | 2026-12-24 | $47.50 | **$31.33** | 43.6% above | 11.0% | 11.0% | 13.5% | P/B 1.08x | 2026-12-23 |
+|  | [PLBC](../industries/banks/PLBC/research.md) | banks | neutral | $51.25 | 2026-12-24 | $57.74 | **$35.65** | 43.8% above | 11.1% | 19.5% | 10.3% | P/B 1.36x | 2026-12-24 |
 |  | [GIII](../industries/apparel_luxury/GIII/research.md) | apparel_luxury | negative | $26.23 | 2026-12-24 | $28.23 | **$18.22** | 43.9% above | 6.5% | — | 13.0% | EV/OE 11.6x | 2026-12-22 |
 |  | [AUB](../industries/banks/AUB/research.md) | banks | neutral | $32.80 | 2026-12-24 | $32.30 | **$22.78** | 44.0% above | 10.9% | 7.6% | 1.4% | P/B 0.94x | 2026-12-22 |
 |  | [FOR](../industries/homebuilders/FOR/research.md) | homebuilders | neutral | $19.79 | 2026-12-24 | $34.59 | **$13.74** | 44.0% above | 11.9% | 13.0% | 4.0% | EV/OE 8.8x | 2026-12-21 |
