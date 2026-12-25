@@ -17,3 +17,9 @@ CZR, LKQ, MGM, NCLH, WYNN, CPNG, RIVN, LI, FLUT, STLA, DKNG, XPEV, VFS, NIO, SRA
 
 Note 2026-12-24: DECK and VIPS moved to Too hard by Murphy; no Watch Docs for them.
 Note 2026-12-24: ETD moved to Too hard by Murphy too. The VIPS and ETD Claude Docs still show Watch.
+
+## 2026-12-25 run (routine 'Claude Docs for Watch names'; Watch names only, per Murphy Dec 24)
+Made 14 (links in each notes.md): CFFN, WASH, CPF, CSWC, CVSA, TRST, RELY, PRG, BBY, APTV, MHK, SEZL, GLBE, HQY.
+Stopped at MXC (refused for the daily limit, resets 2026-12-26 00:00 UTC). DASH already had a Doc, skipped.
+Still owed (Watch, closest to buy first, 22): MXC, CNXN, PAY, BWA, AS, IHG, CRCT, SAFT, MGA, BRCB, F, CCL, INIO, GPC, PAYP, KMX, MMYT, SN, PAGP, GIL, ZGN, ARMK.
+Not this lane's to make (other lanes redid them): ONON, JD. No Docs for Too hard or Rejected names.
