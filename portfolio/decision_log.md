@@ -5234,3 +5234,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read the home-loan risk paragraph in every bank's annual report. The share of loans without full income papers is one sentence there and appears in no table.
 - To learn from: if the spare capital comes back through a big buyback and ROE passes 9%, 7% and 0.75x were too careful (~$19).
 - Review: late January 2027 (Q4 2026 results).
+
+## 2026-12-25 — CBSH (Commerce Bancshares) — full 10-year deep dive (Duet): Watch, buy $36.36 → $33.82, wait
+
+- Price $45.22 (Dec 24 close), 34% above. Value $47 (bear $35, bull $57), MOS 25%, about 13% a year expected in the base case, 18% in the good one. The 20%-a-year price sets the buy price.
+- Why lower: sale at 1.75x book (12.6 times normal profit), not 2.0x (14.4 times); peers sell at 8.8-12.5. Normal EPS $3.90, not $3.95, with loan losses at 0.40% of loans.
+- Main finding: ROE of 17-19% in 2023-25 is flattered. Bond losses took a third off equity in 2022. Added back, ROE is 13.5-14%, and ~12.4% after the FineMark shares.
+- Gates: no order found (two Federal Reserve bans concern former employees). Stress test passes ($636M loss vs ~$820M). Bond losses of $847M are already in book.
+- FineMark: 9.9M shares, ~1.9x tangible book, +7% shares for +3% profit before savings.
+- Watch: substandard loans $265M to $441M in nine months; deposit share lost in Kansas City and St. Louis; debit fee cap back in court (~$0.08-0.20 a share).
+- Kept money earned 13 cents per dollar. ~$1.0B of spare capital is not counted, because it has been left to build since 2017.
+- For it: no loss year in twenty, 30% of deposits free, no long-term debt, Visa gains used to clean up the bonds and not to lift profit.
+- Lesson: for any bank, add the bond losses back to equity before reading ROE. And put every year on one share count when there are stock dividends: 2015's printed $2.56 is $1.50.
+- To learn from: if the shares go back to 15 times profit or the spare capital is paid out, 1.75x was too careful (~$35-37 would have been right).
+- Review: second half of January 2027 (Q4 2026 results).
