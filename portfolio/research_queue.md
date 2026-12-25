@@ -2805,3 +2805,4 @@ Watch names only (Murphy, Dec 24). Dec 24: 16 made; Dec 25: 11 made (BIDU, STM, 
 NOK, TYL, SNDK, MRVL, CDNS, FFIV, HPQ, GEN, KT, ZBRA, MCHP, LITE, COHR, TWLO, FTNT, FDXF, MTCH, DOCU, EBAY, DELL, HPE, MTSI, JBL, VRSN, ASX, CHT, SUNB, VSAT, SHOP, IOT, GLW, WDC, PANW, STX, OKTA, VOD, CIEN, ARM, AKAM, P
 | DD-ALLY | ALLY | consumer_finance | headwind | Duet | in progress | Full 10-year deep dive started 2026-12-25 (Duet) | 2026-12-25 |
 | DD-STNE | STNE | it_services | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 02:55 UTC | 2026-12-25 |
+| DD-BFH | BFH | consumer_finance | headwind | Duet | in progress | Full 10-year deep dive started 2026-12-25 (Murphy asked for the next closest names); was Watch $73.87 |
