@@ -12,3 +12,4 @@
 - The $74.2M fee set aside on gains is already in the $16.43. Do not take it off twice. Success fees not booked ($1.72 a share) are not in it.
 - Method: fund's sale results against its last year-end values, from the "realized" and "unrealized reversal" columns of each 10-K's gain table. 11 of 17 sales came in above.
 - Next check: December quarter results, early February 2027.
+- Claude Doc rewritten to match this study and read back (same link, no edits by Murphy found).

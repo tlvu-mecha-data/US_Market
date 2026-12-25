@@ -13,7 +13,7 @@
 | ROE (start-of-year asset value) | 17.0% average FY2017-2026; 14.9% without FY2026; 11.0% over 20 years |
 | $ earned per $1 kept | Without the one big winner, yearly profit a share did not grow at all. Fails |
 
-> Claude Doc: https://claude.ai/artifact/Kfw4gpsKxFwpDz3TWFarHD
+> Claude Doc: https://claude.ai/artifact/Kfw4gpsKxFwpDz3TWFarHD (updated Dec 24, 2026 to this study)
 >
 > Labels: **[Fact]** company filings · **[Inference]** ours · **[Reference]** third party, not verified. USD millions unless noted. Fiscal years end March 31, so FY2026 ended March 31, 2026.
 > "Asset value" is net asset value a share: what the fund says its holdings are worth, less debt.
