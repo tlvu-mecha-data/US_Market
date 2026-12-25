@@ -333,6 +333,8 @@ TXNM (Blackstone, $61.25 cash), WTRG (by American Water, in shares), D (merging 
   the networks; in power it is mostly customers (through regulated prices) and, for now, the unregulated nuclear and gas
   owners in PJM and Texas.
 - When a company raises new shares every year, test **return on all new equity**, not only on retained earnings.
+- Brazil (from CIG): a hydro licence renewed on "quota" terms keeps the plant but loses the free-market price. Network spending sits in
+  "contract assets", not in plant, and earns only after the next five-year price review. Take the real's fall and payout tax off first.
 
 ## 5. Companies in this folder
 
@@ -345,6 +347,7 @@ TXNM (Blackstone, $61.25 cash), WTRG (by American Water, in shares), D (merging 
 | CEG | Watch (deep dive 2026-12-18) | $62.86 | [CEG/research.md](CEG/research.md) |
 | NJR | Watch (deep dive 2026-12-18) | $27.10 | [NJR/research.md](NJR/research.md) |
 | IDA | Watch (deep dive 2026-12-18) | $50.25 | [IDA/research.md](IDA/research.md) |
+| CIG | Watch, wait, close to Too hard (full deep dive 2026-12-25; Brazil, state-controlled) | $0.86 | [CIG/research.md](CIG/research.md) |
 | CMS, SO, AWK | Watch, not now (compare after the deep dives) | — | this file |
 | D, TXNM, WTRG | Being acquired | — | this file |
 | ES, PPL, AVA, SWX, UGI, ORA, CWEN, POR, PNW | Rejected for now (poor returns) | — | this file |

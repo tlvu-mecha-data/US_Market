@@ -1,5 +1,17 @@
 
 
+## 2026-12-25 — CIG (Cemig) — full 10-year deep dive (Duet): Watch, buy $1.44 → $0.86, wait (close to Too hard)
+
+- Price $1.90 (Dec 24 close), 121% above. Value $1.43, MOS 40% (was 30%), risk high, about 4.5% a year in dollars after Brazilian tax at a 7x profit exit, 17% in the good case, -10% in the weak one. The 20%-a-year price is $1.00.
+- Why wait: 2025 cash from the business was R$2.4bn short of spending before R$4.0bn of dividends. Net debt doubled in two years to R$19.7bn. The spending earns nothing extra until the May 2028 price review.
+- Why close to Too hard: the state holds 51% of votes and 17% of the shares; the governor-elect wants lower bills; fourth chief executive since May; Emborcacao and Nova Ponte (a third of guaranteed power) move to a regulated price in 2027 that nobody has published.
+- Why the number is lower: half of profit paid out, not 80%; real loses 3.5% a year; 16% tax on payouts; 2026's payouts already went to earlier holders; 40% margin.
+- For it: no loss year in ten, about three quarters of profit regulated, 7.6x normal profit, the 2028 review could add ~R$0.9bn a year, controls pass since 2022, US probes closed without action.
+- Kept money 2016-24: 22 cents per real from a poor start, 6 cents since 2021, 13 cents in dollars.
+- Lesson: check who gets the payouts already declared. Cemig pays a year later, so a 9% "yield" was 5.8% after tax and none of it goes to a new buyer in 2027. Also compare cash with ALL spending: "contract assets" is where a Brazilian utility books its network spending, not the plant line the data provider calls capex.
+- To learn from: if the new dam price keeps more than R$400M of the R$900M and payouts stay above half in 2027, we were too careful.
+- Review: January 6, 2027 (new governor and chief executive); Q4 results, late March 2027; May 28, 2028 (price review).
+
 ## 2026-12-25 — GNE (Genie Energy) — full 10-year deep dive (Duet): Watch at $14.11 → Too hard for now, reference $6.98
 
 - Price $18.65 (Dec 24 close). Value $11.63 (weak $5.02, good $20.09), MOS 40%, risk high, about -6% a year expected in the middle case, 8% in the good one.

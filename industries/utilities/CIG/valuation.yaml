@@ -1,47 +1,62 @@
-# Input for tools/valuation.py (type financial: P/B-ROE two-stage for a utility). USD per ADS (1 preferred share), converted from
-# BRL at 5.73 per USD (FRED Dec 11 2026). Per-share figures use all ~2,861m common and preferred shares.
+# Input for tools/valuation.py. History in BRL millions, IFRS, as reported. Edited by hand; do not regenerate.
 ticker: CIG
 name: Companhia Energetica de Minas Gerais (Cemig)
 industry: utilities
-type: financial
+type: operating
 status: watch
 too_hard_reason: ''
-risk: medium
+risk: high
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements 2020-2025 (BRL), Sep 2026 balance sheet, Webull price; FRED USD/BRL; checked 2026-12-22 against the company 4Q25 results release (ri.cemig.com.br)
-notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, foreign list). Electricity distribution, generation (mostly hydro) and
-  transmission in Minas Gerais, Brazil; controlled by the state of Minas Gerais [Reference]. Profitable every year 2020-2025 and pays
-  out most of its profit [Fact]. Q3 2026 debt BRL 25.4B, equity 30.7B.
+updated: '2026-12-25'
+source: 20-F FY2015 to FY2025, company results Q4 2025 to Q3 2026, Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Wait, close to Too hard. History in BRL millions; profit 2024 holds about 2,400 of one-time gains, 2025 about 750. The
+  owner earnings table below is only profit (not used). The inputs are the CASH PAID TO A HOLDER, in US DOLLARS AFTER CURRENCY LOSS AND BRAZILIAN PAYOUT TAX.
+  In reais: normal profit 4,000 a year, half paid out, growth 4.5%, the real loses 3.5% a year [Guess], 16% average tax on payouts, sold at 7x profit after five
+  years. 4,000 x 0.5 x 0.84 / 5.65 = 297.3; 7 / (0.5 x 0.84) = 16.67 on that cash; 1.045 / 1.035 = 0.97% growth in dollars. Years 6-10 grow 7.3% because payout can
+  rise from 50% to about 68% once the spending plan ends. Debt is NOT added because profit is already after interest. The 146 of claims is the wait: 2026 payouts
+  already went ex, and each payout arrives a year after the profit. Net debt BRL 19,706m (Sep 30, 2026) plus BRL 3,686m of payouts declared and not yet paid.'
 market:
-  price: 1.90  # USD per share
+  price: 1.90  # USD per ADS (1 ADS = 1 preferred share)
   price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 2860.7
 balance_sheet:
-  short_term_debt: 517
-  long_term_debt: 3924
+  period: "claims = waiting time of the payouts, see notes"
+  short_term_debt: 146.0
+  long_term_debt: 0
   lease_liabilities: 0
-  cash: 950
+  cash: 0
   short_term_investments: 0
   operating_cash_needed: 0
-  minority_interest: 1
+  minority_interest: 0
   non_operating_assets: 0
 history:
-- {year: 2022, revenue: 6014, net_income: 714, dividends: 550, buybacks_net: 0, equity_end: 4100, d_and_a: 180, capex: 0, sbc: 0}
-- {year: 2023, revenue: 6431, net_income: 1006, dividends: 416, buybacks_net: 0, equity_end: 4500, d_and_a: 190, capex: 0, sbc: 0}
-- {year: 2024, revenue: 6949, net_income: 1242, dividends: 741, buybacks_net: 0, equity_end: 5000, d_and_a: 200, capex: 0, sbc: 0}
-- {year: 2025, revenue: 7461, net_income: 855, dividends: 836, buybacks_net: 0, equity_end: 5200, d_and_a: 210, capex: 0, sbc: 0}
-financial:
-  bvps: 1.874               # [Fact] equity BRL 30,718m at 30 Sep 2026 / 2,860.7m shares / 5.73
-  sustainable_roe: 0.14   # [Inference] ROE on start-of-year equity ~17-26% 2023-25 incl. gains; ~15% without them
-  retention: 0.2            # [Fact] dividends BRL ~1.68 vs EPS 1.71 in 2025; most profit paid out
-  eps_normalized: 0.253   # [Inference] EPS ~BRL 1.75 / 5.73
-  growth_1_5: 0.03
-  growth_6_10: 0.03
-  terminal_growth: 0.03
+- {year: 2014, revenue: 19540, net_income: 3137, dividends: null, buybacks_net: 0, equity_end: 11281}
+- {year: 2015, revenue: 21292, net_income: 2469, dividends: 634, buybacks_net: 0, equity_end: 12984}
+- {year: 2016, revenue: 18773, net_income: 334, dividends: 380, buybacks_net: 0, equity_end: 12930}
+- {year: 2017, revenue: 21712, net_income: 1001, dividends: 500, buybacks_net: -1215, equity_end: 14326}
+- {year: 2018, revenue: 22266, net_income: 1700, dividends: 867, buybacks_net: -110, equity_end: 14579}
+- {year: 2019, revenue: 25390, net_income: 3127, dividends: 764, buybacks_net: 0, equity_end: 15887}
+- {year: 2020, revenue: 25228, net_income: 2864, dividends: 1482, buybacks_net: 0, equity_end: 17474}
+- {year: 2021, revenue: 33646, net_income: 3751, dividends: 1967, buybacks_net: 0, equity_end: 19457}
+- {year: 2022, revenue: 34463, net_income: 4092, dividends: 2232, buybacks_net: 0, equity_end: 21778}
+- {year: 2023, revenue: 36850, net_income: 5764, dividends: 3124, buybacks_net: 0, equity_end: 24650}
+- {year: 2024, revenue: 39820, net_income: 7117, dividends: 5154, buybacks_net: 0, equity_end: 27377}
+- {year: 2025, revenue: 42751, net_income: 4897, dividends: 3513, buybacks_net: 0, equity_end: 28576}
+assumptions:
+  normalized_owner_earnings: 297.3   # USD, cash paid to holders after payout tax
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.14
+  growth_1_5: 0.00966
+  growth_6_10: 0.073
+  terminal_growth: 0.02
   discount_rate: 0.10
-  exit_pb: 0.9              # [Inference] trades at ~0.93x book now
+  reinvestment_roic:
+  payout_ratio: 1.0
   holding_years: 5
+  exit_ev_oe: 16.667
   target_return: 0.20
-  margin_of_safety: 0.3     # medium risk (state control, Brazil, currency)
+  margin_of_safety: 0.40
+  buy_price_override:
