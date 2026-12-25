@@ -5436,3 +5436,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a bank with a big rate hedge, split profit into the hedge and the rest before calling a return normal. The average lags rates by five years, so good years look steady.
 - To learn from: if UK rates stay near 4% to 2030 and the margin rises, the bull case ($14.38 buy) was right and we were too careful.
 - Review: 2026 results, mid-February 2027.
+
+## 2026-12-25 — BCS (Barclays PLC) — full 10-year deep dive (Duet): Watch $16.48 → Too hard for now, reference $14.42
+
+- Price $21.02 (Dec 24 close), 46% above the reference: 0.86x common book, 1.0x tangible book. Worth $23 (bear $10, bull $37), MOS 35%, about 10% a year expected.
+- Main reason: two UK regulator reviews of its capital numbers reported open, a section 166 review of its risk transfers (£64B) and a look at private-credit swaps booked as trading. Same rule that keeps Citigroup out.
+- £65B drawn to funds and other lenders, 1.2x tangible equity. Tricolor and MFS, both frauds, cost ~£340M.
+- ROE 5.8% over 2016-25, 9.5% over 2021-25, normal ~10%. The investment bank averaged ~8% on over half the capital.
+- Rise in interest-hedge income since 2019, £1.8B to £7.3B, is about half of today's profit.
+- Corrected: AT1 is £13.3B, not £12.0B, so common book is $24.43 per ADR, not $25.82 or Webull's $30.58. The pound is $1.28.
+- US card rate cap for 2027 is discussed, not law: ~£2B a year before tax by our sum, not in the base case.
+- Lesson: for a bank with a trading arm, search the news for the regulator's name together with "capital" and "review". The annual report's legal note named neither matter.
+- To learn from: if both reviews close quietly and Barclays earns over 14% on tangible equity in 2028, the shares could return ~19% a year from here and we were too careful.
+- Review: 2026 results and annual report, February 2027.

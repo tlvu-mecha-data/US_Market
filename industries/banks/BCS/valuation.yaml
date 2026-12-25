@@ -1,62 +1,47 @@
+# Input for tools/valuation.py. Edited by hand 2026-12-25 (full deep dive); do NOT regenerate.
+# History in GBP millions, ordinary shareholders only (AT1 notes left out). Dividends and buybacks = cash paid in the year; 2016-19 dividends not collected.
+# The financial block is in USD per ADR (1 ADR = 4 London shares, GBP/USD 1.28), after a currency loss of 0.5% a year.
 ticker: BCS
 name: Barclays PLC (ADR)
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'Two UK regulator reviews of its capital numbers are reported open: a required outside (section 166) review of how it runs its loan risk transfers (GBP 64bn) and a Bank of England look at whether private-credit swaps were booked wrongly to save capital. Outsiders cannot check either. GBP 65bn is lent to funds and other lenders, more than all its tangible equity, and two frauds there cost about GBP 340m in a year. About half of the profit comes from the rise in interest-hedge income since 2019'
 risk: high
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual financial indicators FY2020-25 (GBP), Dec 22 snapshot (USD)
-notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in GBP per ADR (1 ADR = 4 shares); valuation in USD (Webull book $30.58). ROE 3.6% (2020), 7.5-10% since. Sustainable ROE 9% [Inference];
-  management target above 12% return on tangible equity [Reference]. 2019 book set equal to 2020. Filing check 2026-12-22 (Duet): Webull book ($30.58/ADR) includes £12.0B of other equity instruments (AT1)
-  (Webull Q3 2026 balance sheet: shareholders'' equity £77.1B, other equity £12.0B, 13,379M shares). Common book £65.1B = 486p/share = ~$25.82/ADR [Inference]. Q3 2026: EPS 12.3p, RoTE 11.7% (9M 13.8%),
-  CET1 14.2%, £500M buyback [Reference: Grafa, investegate summary]. Sustainable ROE on common book 10.5%.'
+updated: '2026-12-25'
+source: 20-F accounts and notes FY2015-FY2025, February results releases, 2026 quarterly results to Q3, company slides and speeches, Bank of England letter Dec 2026; Bloomberg and FT reports (second hand); Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Reference numbers only while Too hard.
+  Common book 477p a share (30 Sep 2026: equity 77,100M less AT1 13,275M = 63,825M / 13,379M shares) = $24.43 per ADR; tangible 410p = $20.99. Earlier file left out only 12.0bn of AT1 and used $1.33 a pound.
+  Normal profit GBP 6.3bn = 47p = $2.42: income 31.0bn (2026 guide 31.5bn less a 0.2bn sale gain and 0.3bn for strong markets), costs 18.75bn with 0.35bn for conduct, loan losses 2.7bn (60bp), tax 23 percent, AT1 coupons 1.0bn.
+  Normal ROE 9.9 percent of common book (11.5 percent on tangible), less 0.5 percent a year currency loss = 9.4 percent in dollars. Ten-year average 5.8 percent, last five years 9.5 percent.
+  60 percent paid out (dividends and buybacks), 40 percent kept. Exit 0.85x common book, as now. Margin 35 percent. The 20 percent rule sets the reference price.'
 market:
   price: 21.02  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 3317.0
+  diluted_shares_m: 3344.8
 history:
-- year: 2020
-  net_income: 0.35
-  dividends: null
-  buybacks_net: 0
-  equity_end: 15.16
-- year: 2021
-  net_income: 1.42
-  dividends: null
-  buybacks_net: 0
-  equity_end: 16.49
-- year: 2022
-  net_income: 1.19
-  dividends: null
-  buybacks_net: 0
-  equity_end: 17.21
-- year: 2023
-  net_income: 1.08
-  dividends: null
-  buybacks_net: 0
-  equity_end: 18.79
-- year: 2024
-  net_income: 1.39
-  dividends: null
-  buybacks_net: 0
-  equity_end: 19.92
-- year: 2025
-  net_income: 1.69
-  dividends: null
-  buybacks_net: 0
-  equity_end: 22.44
+- {year: 2015, net_income: -394, dividends: null, buybacks_net: 0, equity_end: 54505}
+- {year: 2016, net_income: 1623, dividends: null, buybacks_net: 0, equity_end: 58424}
+- {year: 2017, net_income: -1922, dividends: null, buybacks_net: 0, equity_end: 54964}
+- {year: 2018, net_income: 1597, dividends: null, buybacks_net: 0, equity_end: 52924}
+- {year: 2019, net_income: 2461, dividends: null, buybacks_net: 0, equity_end: 53558}
+- {year: 2020, net_income: 1526, dividends: 0, buybacks_net: 0, equity_end: 54625}
+- {year: 2021, net_income: 6205, dividends: 512, buybacks_net: 1200, equity_end: 56793}
+- {year: 2022, net_income: 5023, dividends: 1028, buybacks_net: 1508, equity_end: 55008}
+- {year: 2023, net_income: 4274, dividends: 1210, buybacks_net: 1257, equity_end: 57945}
+- {year: 2024, net_income: 5316, dividends: 1221, buybacks_net: 1760, equity_end: 59746}
+- {year: 2025, net_income: 6175, dividends: 1213, buybacks_net: 2241, equity_end: 65059}
 financial:
-  bvps: 25.82
-  sustainable_roe: 0.105
-  retention: 0.5
-  eps_normalized: 2.75
-  growth_1_5: 0.03
-  terminal_growth: 0.03
+  bvps: 24.43
+  sustainable_roe: 0.094   # dollars; 9.9% in pounds less 0.5% a year currency loss
+  retention: 0.40
+  eps_normalized: 2.30     # 9.4% of $24.43 (in pounds: 47p = $2.42)
+  growth_1_5: 0.038
+  terminal_growth: 0.025
   discount_rate: 0.1
-  exit_pb: 0.9
+  exit_pb: 0.85
   holding_years: 5
   target_return: 0.2
   margin_of_safety: 0.35

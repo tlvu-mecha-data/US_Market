@@ -135,7 +135,9 @@ NPB (one program lending to mortgage companies grew ~4x in under three years on 
 OZK (large construction loans grew 13-27% a year in 2022-24, one loan at 16% of common equity, untested company loans; reference $33.48,
 see `OZK/research.md`),
 AX (property and company loans doubled in three years, 42% of the bank's loans go to other lenders and funds, first large losses in September 2026;
-reference $52.54, see `AX/research.md`).
+reference $52.54, see `AX/research.md`),
+BCS (two UK regulator reviews of its capital numbers reported open, £65B lent to funds and other lenders, investment bank over half the capital;
+reference $14.42, see `BCS/research.md`).
 
 ## 4. Method notes
 
