@@ -15,6 +15,7 @@
 | $ earned per $1 retained | ~11c per share 2016–25 (8c as reported). **Fails** |
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
+> Plain-English write-up (Claude Doc "Cognizant (CTSH) deep dive"): https://claude.ai/artifact/SK8dDBdmZX3rCGVTUqPuPj
 > Asked for by Murphy on 2026-12-24 (keep the full deep dives going, closest to buy price first). What was not read: section 12.
 
 ## 0. Thesis summary
@@ -94,6 +95,7 @@ the Samlink exit; 2025 US tax law -$390M and a $62M property gain; 2024 cash flo
 - **Belcan** (engineering, Aug 2024): $1.36B for a bit over $800M of sales. **3Cloud** ($728M, Jan 2026) and **Astreya** ($670M, June 2026) added about $114M of sales in Q3. [Fact: company releases, 10-Q]
 - So the 2026 deals cost about **3 times yearly sales**. Cognizant's own shares sell for about 1.25 times. At the company's own margin they would earn **4–5 cents a year per dollar**. [Inference]
 - The company does not say what past deals earn. No goodwill write-down was found, but goodwill is now $8.1B of $14.7B equity. DyFlex (Australia) is next, in early 2027.
+- **Two more closed after the September accounts:** illumifin (runs insurance policies for insurers, ~2,900 staff, Dec 2, 2026) and Ohpen (Dutch banking software, Dec 15, 2026, with a 10-year Rabobank contract). [Fact: company releases] Prices not given, so they are **not** in our cash and debt; the February results should show them.
 - **This is the biggest correction to our old study.** Growth of 4% needs these deals, so their cost has to come out of owner earnings.
 
 ## 4. Margins: helped by the rupee, propped by cost programmes
