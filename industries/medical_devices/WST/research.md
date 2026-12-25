@@ -1,6 +1,6 @@
 # West Pharmaceutical Services (WST) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
+Claude Doc: https://claude.ai/artifact/FjknSSMAyv1BYEYf6KnGS6
 
 ## 1. The answer
 **Watch. Buy price $154.32 vs $377.83 (Dec 21 close); about 2% a year at today's price.** Intrinsic about $220. A high-quality business, the near-only supplier of high-end rubber stoppers and plungers for injectable drugs, now growing again (organic +12%), with almost no debt. But at ~40x owner earnings the price already counts on many years of fast growth.

@@ -1,6 +1,6 @@
 # Hormel Foods (HRL) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
+Claude Doc: https://claude.ai/artifact/W7fhfT1Ww8SWrF3mHNPCDi
 
 ## 1. The answer
 **Watch. Buy price $7.40 vs $18.41 (Dec 21 close); about 4.5% a year at today's price.** Intrinsic about $15. Steady brands and low debt, but profit has fallen about a quarter since 2022, volumes keep shrinking, and it fails the retained-earnings test.

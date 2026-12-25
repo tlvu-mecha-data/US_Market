@@ -1,6 +1,6 @@
 # Kimberly-Clark (KMB) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
+Claude Doc: https://claude.ai/artifact/2fxb3sMS1kVahoLpVdYCU7
 
 ## 1. The answer
 **Watch (high risk). Buy price $41.60 vs $102.59 (Dec 21 close); about 4.5% a year at today's price.** Kimberly-Clark just became a different company: it bought Kenvue (Tylenol, Neutrogena, Listerine, Band-Aid) on Nov 2, 2026 and moved its international tissue business into a joint venture with Suzano. Shares nearly doubled and debt roughly tripled; no combined results exist yet.

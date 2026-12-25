@@ -1,6 +1,6 @@
 # Archer-Daniels-Midland (ADM) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
+Claude Doc: https://claude.ai/artifact/PGj2mYmDquYY79FguCNjED
 
 ## 1. The answer
 **Watch (high risk). Buy price $24.40 vs $61.19 (Dec 21 close); about 4.4% a year at today's price.** Intrinsic about $67 on through-cycle profit (~$5 a share). ADM is a crop processor whose profit swings with crush margins and biofuel rules: adjusted EPS ran $3 to $8 over 2018-2025, and the 20-cent test fails.
