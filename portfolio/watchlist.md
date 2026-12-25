@@ -20,7 +20,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $97.65 | **$66.01** | 15.4% above | 16.2% | 56.9% | 29.2% | EV/OE 15.3x | 2026-12-22 |
 |  | [PFBC](../industries/banks/PFBC/research.md) | banks | neutral | $89.27 | 2026-12-24 | $114.60 | **$77.09** | 15.8% above | 16.3% | 20.4% | 19.1% | P/B 1.34x | 2026-12-23 |
 |  | [PLBC](../industries/banks/PLBC/research.md) | banks | neutral | $51.25 | 2026-12-24 | $64.80 | **$44.15** | 16.1% above | 16.3% | 19.5% | 10.3% | P/B 1.36x | 2026-12-23 |
 |  | [GAIN](../industries/asset_managers_brokers/GAIN/research.md) | asset_managers_brokers | neutral | $13.86 | 2026-12-24 | $18.48 | **$11.93** | 16.2% above | 15.6% | 18.8% | 20.1% | P/B 0.84x | 2026-12-23 |
@@ -80,6 +79,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NTES](../industries/media_entertainment/NTES/research.md) | media_entertainment | neutral | $112.54 | 2026-12-24 | $148.16 | **$88.90** | 26.6% above | 15.3% | 24.1% | 56.3% | EV/OE 11.0x | 2026-12-22 |
 |  | [GDDY](../industries/software/GDDY/research.md) | software | tailwind | $105.16 | 2026-12-24 | $153.53 | **$82.97** | 26.7% above | 14.9% | 843.3% | -110.4% | EV/OE 12.9x | 2026-12-22 |
 |  | [OLED](../industries/tech_hardware/OLED/research.md) | tech_hardware | neutral | $75.89 | 2026-12-24 | $85.38 | **$59.77** | 27.0% above | 12.0% | — | 7.7% | EV/OE 14.2x | 2026-12-22 |
+|  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $103.33 | **$59.76** | 27.5% above | 12.5% | 40.6% | 28.5% | EV/OE 13.1x | 2026-12-24 |
 |  | [BCS](../industries/banks/BCS/research.md) | banks | neutral | $21.02 | 2026-12-24 | $28.90 | **$16.48** | 27.5% above | 13.6% | 7.7% | 24.7% | P/B 0.81x | 2026-12-22 |
 |  | [NWG](../industries/banks/NWG/research.md) | banks | neutral | $15.33 | 2026-12-24 | $21.78 | **$12.02** | 27.6% above | 13.6% | 12.1% | 25.2% | P/B 1.21x | 2026-12-22 |
 |  | [ONON](../industries/apparel_luxury/ONON/research.md) | apparel_luxury | neutral | $28.65 | 2026-12-24 | $39.81 | **$22.46** | 27.6% above | 13.7% | — | 38.5% | EV/OE 20.1x | 2026-12-22 |

@@ -1,5 +1,19 @@
 
 
+## 2026-12-24 — HLNE (Hamilton Lane) — full deep dive since the 2017 listing (Duet): Watch, buy $66.01 → $59.76, wait
+
+- Price $76.21 (Dec 24 close), 28% above. Value ~$103 (weak ~$53, good ~$153), MOS 35%, about 12.5% a year expected.
+- Why lower: the old price needed a jump from ~15x to 18x. Now 13x, about today's multiple, and growth 7% (open-ended funds +12%, the rest +4%). Counting its own fund stakes (at 65%) took the price up first.
+- Main finding: reported fee profit now includes fees on paper gains ($1.8M in FY2021, $102.5M in FY2026) and leaves out $51M of stock pay. The clean figure is ~$231M, not $344.5M. It still grew ~10% a year.
+- Open-ended funds for individuals ($21B, +42%) brought three quarters of the last rise in fees. Net inflows fell from $1.6B to $640-800M a quarter. Part of the gains comes from marking up second-hand stakes on day one.
+- Run test: a fifth of that money leaving costs ~$0.66 a share (13%). Withdrawals are capped near 5% a quarter; the US fund paid out ~2% in six months.
+- Control: founders' group 74% of votes; Hartley Rogers is co-CEO, chairman and head of the pay committee. New CEO line-up since October.
+- For it: steady fees up every year since listing, no client above 2%, $269M debt, ROE ~41%.
+- Not Too hard: the paper-gain part can be split out and priced low. It becomes Too hard if a fund stops paying people out or regulators end day-one mark-ups.
+- Lesson: when a manager changes how it defines "fee earnings", rebuild the old measure before using growth. Check stock awards for price marks already met: two thirds of the co-CEO award counts even with the shares at half.
+- To learn from: if inflows pass $1B a quarter again and clean fee profit passes $300M, $65-70 was fair and we were too careful.
+- Review: December-quarter results, early February 2027.
+
 ## 2026-12-24 — BBW (Build-A-Bear Workshop) — full 10-year deep dive (Duet): Watch → Too hard for now
 
 - Reference price $17.15 → **$12.59**; price $19.63. Value ~$23.82 (weak ~$7, good ~$47), MOS 40%, about 7-8% a year expected.

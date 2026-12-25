@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py (Duet, full deep dive 2026-12-24). History is PER SHARE, fiscal years end March 31:
+# net_income = diluted EPS, dividends = DPS declared for that year, equity_end = Hamilton Lane Inc. equity / Class A shares. USD; price USD/share.
 ticker: HLNE
 name: Hamilton Lane Incorporated
 industry: asset_managers_brokers
@@ -8,90 +8,79 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19; owner earnings: see notes (USD millions). History rows
-  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
-notes: 'TTM EPS $6.74 (11.4x) on ~54m diluted shares. Checked against the 10-Q for the quarter to Sept 30, 2026 (read via a stored copy of the SEC filing): management and advisory fees $164m in the quarter
-  ($325m for 6 months, up 18% a year); incentive fees (carried interest) $40m in the quarter but $154m for 6 months, well above normal. Owner earnings [Inference from those figures] ~$280m a year after
-  tax for all owners: fee profit ~$235m before tax (fees ~$656m a year at the current rate less ~$420m of non-carry costs, including ~$55m equity-based pay) = ~$185m after tax; normal carried interest ~$175m
-  a year less ~35% paid to staff = ~$85m after tax; returns on its own fund stakes ~$45m after tax; less interest and tax-receivable payments to insiders (~$32m a year). Share count fully exchanged ~57.1m:
-  44.0m Class A shares are 77.0% of the partnership, so ~13.1m partnership units are held by insiders (Class B shares, 11.8m, carry votes only). Net income attributable to holders of consolidated funds
-  ($40m in the quarter) is excluded. $1.69bn of fund investments on the balance sheet, part of it owned by consolidated funds, not separately valued. Stock fell from ~$151 to ~$77 in the past year.'
+updated: '2026-12-24'
+source: 'SEC filings: 10-K FY2017-FY2026, 10-Q Sept 2026, 2026 proxy, listing prospectus, year-end releases (read in part, see research.md section 11); Webull close 2026-12-24'
+notes: 'Full 10-year deep dive 2026-12-24. Owner earnings $279m [Inference]: fee profit without fees on paper gains, after stock pay, ~$265m + fees on paper gains in a normal year $95m less 39% to staff = $58m + ordinary performance fees $110m less 50% to staff = $55m = $378m; less $14m interest; 23.4% tax. No investment gains and no interest income in it. Stock pay is a cost, so ordinary dilution is not taken off again. Tax is the full rate, so payments under the tax agreement ($219.6m liability) are covered by the lower cash tax. Debt $269m; spare cash $200m ($336m less accrued pay, member payouts and the dividend, part offset by fees owed to it). Own fund stakes $767m at 65% = $500m because most is locked up; tech and other stakes $228m at 70% = $160m; together $658m in non_operating_assets. Unpaid fund promises $211m are met from the 30% kept. Shares 55.8m = 44.0m Class A (unvested included) + 12.2m partnership units - 0.36m of co-CEO awards that need $230 a share (the $150 and $190 parts were already met and count). 30% kept goes into its own funds, so payout is 70%. Exit 13x is today''s multiple. Growth 7% = evergreen fees (~$235m, estimate) +12% a year and all other fees (~$420m) +4%.'
 market:
   price: 76.21  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 57.1
+  diluted_shares_m: 55.8
 history:
-- year: 2019
-  revenue: null
-  net_income: 1.38
-  dividends: 1.1
-  buybacks_net: null
-  equity_end: 2.17
 - year: 2020
   revenue: null
   net_income: 2.14
-  dividends: 1.25
+  dividends: 1.10
   buybacks_net: null
-  equity_end: 2.98
+  equity_end: 5.19
 - year: 2021
   revenue: null
   net_income: 2.81
-  dividends: 1.4
+  dividends: 1.25
   buybacks_net: null
-  equity_end: 4.49
+  equity_end: 6.56
 - year: 2022
   revenue: null
   net_income: 3.98
-  dividends: 1.5
+  dividends: 1.40
   buybacks_net: null
-  equity_end: 6.51
+  equity_end: 9.30
 - year: 2023
   revenue: null
   net_income: 3.01
-  dividends: 1.6
+  dividends: 1.60
   buybacks_net: null
-  equity_end: 7.69
+  equity_end: 10.76
 - year: 2024
   revenue: null
   net_income: 3.69
   dividends: 1.78
   buybacks_net: null
-  equity_end: 9.69
+  equity_end: 12.96
 - year: 2025
   revenue: null
   net_income: 5.41
   dividends: 1.96
   buybacks_net: null
-  equity_end: 12.88
+  equity_end: 17.34
 - year: 2026
   revenue: null
   net_income: 5.92
   dividends: 2.16
   buybacks_net: null
-  equity_end: 16.48
+  equity_end: 20.94
 balance_sheet:
   short_term_debt: 0
   long_term_debt: 269
   lease_liabilities: 0
-  cash: 340
+  cash: 200
   short_term_investments: 0
   minority_interest: 0
+  non_operating_assets: 658
 assumptions:
-  normalized_owner_earnings: 280
+  normalized_owner_earnings: 279
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.21
-  growth_1_5: 0.08
-  growth_6_10: null
+  growth_1_5: 0.07
+  growth_6_10: 0.05
   terminal_growth: 0.03
   discount_rate: 0.1
   reinvestment_roic: null
   payout_ratio: 0.7
   holding_years: 5
-  exit_ev_oe: 18
+  exit_ev_oe: 13
   target_return: 0.2
-  margin_of_safety: 0.3
+  margin_of_safety: 0.35
   buy_price_override: null
