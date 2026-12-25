@@ -1,65 +1,34 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py (Duet, full deep dive 2026-12-25). History is PER SHARE, calendar years:
+# net_income = net increase in net assets from operations (profit incl. paper changes, after all fees), dividends = cash payouts, equity_end = net asset value.
 ticker: KBDC
 name: Kayne Anderson BDC, Inc.
 industry: asset_managers_brokers
 type: financial
 status: watch
 too_hard_reason: ''
-risk: medium
+risk: medium               # 92.5% first-in-line loans over ~100 borrowers, fair fees; but loans not paying 5.4% at cost and rising, SG Credit 11.4% of equity, no recession in its record
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'Business development company (externally managed by KA Credit Advisors). TTM EPS $0.84 (14.3x), NAV $15.71/share (0.77x; net assets $1,036.3m on 65.95m shares, no preferred), dividend $1.60 a year
-  at $0.40 a quarter (13.3%). Net investment income held at $0.42-0.46 a share a quarter in 2026 ($0.46 in Q3, 115% dividend cover per the Q3 call), but realized and unrealized losses were $11.3m, $16.8m
-  and $23.4m in Q1-Q3 2026 ($51.5m for nine months), so GAAP EPS fell to $0.26, $0.16 and $0.10 a quarter. NAV per share $16.70 (2024), $16.32 (2025), $15.71 (Sept 2026). ROE 8-14% 2021-25 (8.2% in 2025).
-  Webull uses a flat 71.1m shares for 2020-23 while the fund was still private and ramping, so book per share of $4.39 (2021) to $9.60 (2023) understates the true NAV and early EPS; 2020 (no operations)
-  left out. Shares cut from 68.0m (Dec 2025) to 65.95m by $28.8m of buybacks in 2026. Debt $1.21bn, 1.17x equity (target 1.0-1.25x). Risk screen: Q3 2026 call summary shows non-accruals up to 3.6% of debt
-  investments at fair value and 5.4% at cost (Centerline Communications added; American Soccer, Segal Lake, Egg and 4over also cited), new-loan spreads down to 538 bps; analysts cut targets to $12.50-14.50
-  in Nov 2026; filings are routine 10-Q and 10-K; no going-concern, merger or reverse-split items seen; I did not read the legal proceedings or fee terms.'
+updated: '2026-12-25'
+source: 'SEC filings: 10-K FY2020-FY2025 (key parts), 10-Q March, June and Sept 2026, 2026 proxy, 8-K June 2026; 2024 presentations; 2026 calls (summaries); Webull prices'
+notes: 'Full deep dive 2026-12-25 (Duet), replaces the Dec 23 look ($9.43), whose 2021-23 per-share figures were wrong (flat share count). Normal return 7.5%: Q3 2026 loan income before the profit fee, less one-time items, thinner margins and losses of 1.17% a year (2023 to Sept 2026), less a full 15% fee. Q3 loan income of $0.46 is about $0.40 at the full fee. Growth 0 because nothing is kept. Cases and checks in data/value_model.py.'
 market:
   price: 12.12  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 65.95
+  diluted_shares_m: 65.80
 history:
-- year: 2021
-  revenue: null
-  net_income: 0.31
-  dividends: 0
-  buybacks_net: null
-  equity_end: 4.39
-- year: 2022
-  revenue: null
-  net_income: 0.64
-  dividends: 0
-  buybacks_net: null
-  equity_end: 8.33
-- year: 2023
-  revenue: null
-  net_income: 1.08
-  dividends: 0
-  buybacks_net: null
-  equity_end: 9.6
-- year: 2024
-  revenue: null
-  net_income: 2.07
-  dividends: 1.3
-  buybacks_net: null
-  equity_end: 16.7
-- year: 2025
-  revenue: null
-  net_income: 1.33
-  dividends: 1.8
-  buybacks_net: null
-  equity_end: 16.32
+  - {year: 2021, net_income: 2.22, dividends: 0.86, equity_end: 16.22}
+  - {year: 2022, net_income: 1.62, dividends: 1.34, equity_end: 16.50}
+  - {year: 2023, net_income: 1.98, dividends: 2.06, equity_end: 16.42}
+  - {year: 2024, net_income: 2.09, dividends: 1.70, equity_end: 16.70}
+  - {year: 2025, net_income: 1.33, dividends: 1.80, equity_end: 16.32}
 financial:
-  bvps: 15.71
-  sustainable_roe: 0.09
-  retention: 0.1
-  terminal_growth: 0.03
-  discount_rate: 0.1
-  exit_pb: 0.9
+  bvps: 15.71              # [Fact] net asset value per share, Sept 30, 2026
+  sustainable_roe: 0.075   # [Inference] build-up in data/value_model.py; 2022-25 average 10.7% (high rates, few bad loans, waivers), 2026 pace 4.2%; was 9%
+  retention: 0.0           # [Inference] pays out more than normal profit; was 0.10
+  terminal_growth: 0.0     # nothing kept, nothing grows; was 0.03
+  discount_rate: 0.10
+  exit_pb: 0.80            # [Inference] 0.99x end 2024, 0.88x end 2025, 0.77x now; similar lenders 0.6-0.9x; was 0.90
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.3
+  target_return: 0.20
+  margin_of_safety: 0.30

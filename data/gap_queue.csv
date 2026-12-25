@@ -433,7 +433,7 @@ G-0431,TRON,Tron Inc.,banks,Specialty and consumer finance,Nasdaq,807,$300M-$1B,
 G-0432,NUAI,"New ERA Energy & Digital, Inc.",energy,Oil and gas producers,Nasdaq,806,$300M-$1B,1,no,52966990,,,,False,Duet,done: Too hard
 G-0433,ATTO,"Attovia Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,802,$300M-$1B,0,no,7368019,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0434,VMET,Versamet Royalties Corp,real_estate,REITs and investment vehicles,Nasdaq,801,$300M-$1B,87,yes,1993457,,,,True,Duet (mid/small financials lane),done: Too hard
-G-0435,KBDC,"Kayne Anderson BDC, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,801,$300M-$1B,233,yes,6458006,,,,False,Duet (mid/small financials lane),"done: Watch, buy $9.43"
+G-0435,KBDC,"Kayne Anderson BDC, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,801,$300M-$1B,233,yes,6458006,,,,False,Duet (mid/small financials lane),"done: Watch, buy $8.25 (full deep dive 2026-12-25; was $9.43)"
 G-0436,AGBK,AGI Inc,banks,Banks,NYSE,800,$300M-$1B,,yes,845126,,,,True,Duet (mid/small financials lane),done: Too hard
 G-0437,BTDR,Bitdeer Technologies Group,banks,Specialty and consumer finance,Nasdaq,798,$300M-$1B,963,no,50271588,,,,True,Duet (mid/small financials lane),done: Too hard
 G-0438,PHAR,Pharming Group N.V.,pharma_biotech,Pharma and biotech,Nasdaq,791,$300M-$1B,386,yes,500874,,,,True,Duet,"done (HC small lane, Too hard)"

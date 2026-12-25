@@ -444,7 +444,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0432 | NUAI | New ERA Energy & Digital, Inc. | energy | 806 | 1 | no | 52,967K |  |  |  | Duet | done: Too hard |
 | G-0433 | ATTO | Attovia Therapeutics, Inc. | pharma_biotech | 802 | 0 | no | 7,368K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0434 | ~~VMET~~ | Versamet Royalties Corp | real_estate | 801 | 87 | yes | 1,993K |  |  |  | Duet (mid/small financials lane) | done: Too hard |
-| G-0435 | ~~KBDC~~ | Kayne Anderson BDC, Inc. | asset_managers_brokers | 801 | 233 | yes | 6,458K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $9.43 |
+| G-0435 | ~~KBDC~~ | Kayne Anderson BDC, Inc. | asset_managers_brokers | 801 | 233 | yes | 6,458K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $8.25 (full deep dive 2026-12-25; was $9.43) |
 | G-0436 | ~~AGBK~~ | AGI Inc | banks | 800 |  | yes | 845K |  |  |  | Duet (mid/small financials lane) | done: Too hard |
 | G-0437 | ~~BTDR~~ | Bitdeer Technologies Group | banks | 798 | 963 | no | 50,272K |  |  |  | Duet (mid/small financials lane) | done: Too hard |
 | G-0438 | PHAR | Pharming Group N.V. | pharma_biotech | 791 | 386 | yes | 501K |  |  |  | Duet | done (HC small lane, Too hard) |

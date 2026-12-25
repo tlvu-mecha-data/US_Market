@@ -5639,3 +5639,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: search the latest 10-K and 10-Q for "memorandum" (nothing found here).
 - To learn from: if a full year with normal loan losses brings more than $5.50 a share, we were too careful.
 - Review: December-quarter results, about January 19-20, 2027.
+
+## 2026-12-25 — KBDC (Kayne Anderson BDC) — full deep dive of its whole life (Duet): Watch, buy $9.43 → $8.25, wait
+
+- Price $12.12 (Dec 24 close), 47% above. Value ~$11.80 (weak ~$8, good ~$15.70), MOS 30%, risk medium, about 10% a year expected before tax, about 8% after a 24% tax. Every payout so far was taxed like salary.
+- Main finding: Q3 2026 loan income of $0.46 is flattered. Loan losses had cut the manager's capped profit fee to $1.2M. At the full 15% it is about $0.40, just the payout.
+- Loans not paying went from 1.6% of loans at cost (end 2024) to 5.4%. Losses since 2023 run at 1.2% a year; the manager claims 0.2% since 2011. Profit was $0.26, $0.16 and $0.10 a share in 2026 against $0.40 paid each quarter. Asset value $16.70 to $15.71.
+- SG Credit, itself a lender, is $117.7M or 11.4% of equity, behind its own lenders. The rest is evenly spread.
+- Normal return on asset value 7.5%, not 9%; no growth, because nothing is kept; sale at 0.80x asset value, not 0.90x.
+- For it: 92.5% first-in-line loans, low fees for the group, long debt, early holders' lock-up over since mid-2025, chair bought ~$8.9M of shares in September at ~$13.05.
+- Corrected: the lean study's 2021-23 per-share figures used a flat share count.
+- Lesson: when a lending fund's profit fee has a loss cap, redo loan income at the full fee before trusting the payout cover.
+- To learn from: if loans not paying fall below 3% at cost by the end of 2027 and losses run under 0.75% a year, we were too careful.
+- Review: full-year results, late February or early March 2027.
