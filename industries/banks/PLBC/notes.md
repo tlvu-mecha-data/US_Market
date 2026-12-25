@@ -6,3 +6,4 @@
   The 389% commercial-property ratio in the 2025 10-K includes owner-occupied loans; the 242% printed in both the 2023 and 2024 10-Ks looks like old text.
   sec.gov: WebFetch stops at 120,000 characters, before the discussion section; a browser reads the rest.
   Next check: Q4 2026 results, about 20 January 2027: special mention, reserve, farm loans.
+- Claude Doc: https://claude.ai/artifact/Rd8s6wGLeetEyz7v9oc9nm, updated 2026-12-24 to this verdict. Update that one; do not make a second.
