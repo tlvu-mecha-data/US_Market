@@ -4872,3 +4872,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read the related-party note every quarter, not only once a year. A supplier that vanishes shows there first.
 - To learn from: at $3.46 the company would cost less than its current assets after all debts ($4.35 a share), and it has not traded there in five years. If clothing keeps its 27% margin through 2027, we were too careful.
 - Review: around 10 March 2027 (annual report: Harmony purchases, new auditor's opinion, refund, buyback plan).
+
+## 2026-12-25 — LOPE (Grand Canyon Education) — full 10-year deep dive (Duet): Watch, buy $96.36 → $86.37, wait
+
+- Price $112.23 (Dec 24 close), 30% above. Value ~$140 (weak ~$85, good ~$171), MOS 35%, about 12.5% a year expected. The 20%-a-year rule sets the buy price.
+- Why lower: growth 4% not 5%, exit 11x not 12x, $50M of cash kept in the business, October's buybacks matched with the share count.
+- Main findings: on a like-for-like basis operating profit went from $249M (2018) to ~$321M (2026 guide), ~3.2% a year, with a $361M purchase inside it. The rest of the EPS growth is fewer shares. New online and campus students were flat in fall 2026.
+- In its favour: the new contract of July 2026 runs to June 2041 and the university can no longer leave for convenience. The Dec 21 look missed it. FTC case, $37.7M fine and the nonprofit dispute are all closed. No debt.
+- Against: the one client (89% of revenue) paid $1,019M in fees and kept $33M, owes $1.17B and scored exactly the 1.5 minimum on the government's financial test. The CEO runs both sides. Tuition sharing rests on a 2011 letter that can be withdrawn.
+- Buybacks: $1.4B at ~$87 in 2021-22 was good; $727M at ~$160 since 2024 was not. ~10-12 cents of EPS per dollar earned.
+- Lesson: when one client is 89% of revenue, read the client's own accounts. The university publishes them for its bondholders.
+- To learn from: if starts grow 5% again in 2027 and no large program fails the earnings test, 4% growth and 11x were too careful (~$109).
+- Review: mid-February 2027 (Q4 2026 results and 2027 guide).

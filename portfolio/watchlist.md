@@ -21,7 +21,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [OZK](../industries/banks/OZK/research.md) | banks | neutral | $44.21 | 2026-12-24 | $64.96 | **$37.97** | 16.4% above | 16.1% | 13.2% | 23.3% | P/B 0.83x | 2026-12-22 |
-|  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $112.23 | 2026-12-24 | $150.88 | **$96.36** | 16.5% above | 15.5% | 25.1% | — | EV/OE 11.2x | 2026-12-21 |
 |  | [INTR](../industries/banks/INTR/research.md) | banks | neutral | $4.07 | 2026-12-24 | $6.22 | **$3.48** | 16.8% above | 16.1% | 5.5% | 145.6% | P/B 0.84x | 2026-12-23 |
 |  | [UBER](../industries/internet_platforms/UBER/research.md) | internet_platforms | tailwind | $61.67 | 2026-12-24 | $88.66 | **$52.63** | 17.2% above | 15.4% | 54.6% | — | EV/OE 19.2x | 2026-12-22 |
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.27 | 2026-12-24 | $50.01 | **$24.98** | 17.2% above | 15.5% | 16.2% | 24.2% | P/B 0.78x | 2026-12-24 |
@@ -96,6 +95,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EWBC](../industries/banks/EWBC/research.md) | banks | neutral | $114.85 | 2026-12-24 | $135.52 | **$88.70** | 29.5% above | 13.5% | 17.8% | 20.3% | P/B 1.74x | 2026-12-19 |
 |  | [VTEX](../industries/software/VTEX/research.md) | software | neutral | $3.14 | 2026-12-24 | $4.04 | **$2.43** | 29.5% above | 16.4% | — | — | EV/OE 13.7x | 2026-12-22 |
 |  | [RAVE](../industries/restaurants_leisure/RAVE/research.md) | restaurants_leisure | neutral | $2.45 | 2026-12-24 | $3.15 | **$1.89** | 29.6% above | 12.8% | 43.5% | 10.2% | EV/OE 8.7x | 2026-12-23 |
+|  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $112.23 | 2026-12-24 | $139.91 | **$86.37** | 29.9% above | 12.5% | 25.1% | — | EV/OE 11.4x | 2026-12-25 |
 |  | [SPFI](../industries/banks/SPFI/research.md) | banks | neutral | $37.16 | 2026-12-24 | $44.84 | **$28.58** | 30.0% above | 13.6% | 14.3% | 7.2% | P/B 1.12x | 2026-12-23 |
 |  | [IOSP](../industries/materials/IOSP/research.md) | materials | neutral | $75.88 | 2026-12-24 | $93.60 | **$58.32** | 30.1% above | 12.3% | 9.0% | 8.8% | EV/OE 12.5x | 2026-12-22 |
 |  | [JOUT](../industries/restaurants_leisure/JOUT/research.md) | restaurants_leisure | neutral | $25.94 | 2026-12-24 | $33.20 | **$19.92** | 30.2% above | 11.8% | 0.6% | -288.5% | EV/OE 9.0x | 2026-12-22 |
