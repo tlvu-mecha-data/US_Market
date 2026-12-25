@@ -176,7 +176,7 @@ Village says it knows of no Wakefern board vote to push it out, that the effect 
 - **Pay is high for the size.** Five top people got about $10.8M in FY2026, or 17% of operating profit. Three more relatives got $1.5M.
 - **No written goals for bonuses.** Operating profit fell 11% and bonuses fell 5%. Staff stock vests with time only, not results.
 - A new plan lets them give out 1.2M more shares, 8% of the company.
-- **Insiders only sell.** Several sold at $41–45 in March and April 2026, around stock vesting. The last open-market buy we found was a director's, at $18.75 in March 2020 [Reference: Webull list].
+- **No insider buying lately.** Several sold at $41–45 in March and April 2026, around stock vesting. The last open-market buy we found was a director's, at $18.75 in March 2020 [Reference: Webull list].
 - One store is rented from a firm the family part-owns, for $0.8M a year. That is small.
 - **For them:** accounts look clean and one-time items are explained. They have run stores for decades, and their own money is in it.
 
@@ -231,7 +231,7 @@ Village gives no profit for these shops. Operating profit fell the year after Fa
 | Pushed out | Fee and dearer supply | | | | **little or nothing** | not in the price |
 
 - **Reference price:** the lower of $29.89 less 40% (**$17.94**) and the 20%-a-year price ($18.62).
-- **What $35.32 needs:** about $67M of operating profit for 10% a year, and about $109M for 20%. The best year ever was $72M.
+- **What $35.32 needs:** about $67M of operating profit for 10% a year, and about $109M for 20%. The best year of the last ten was $72M.
 - Interest on the cash and notes is left out of owner cash, because they are counted once already.
 
 | If only this changes | Value | Reference price |
