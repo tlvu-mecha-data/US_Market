@@ -1,29 +1,27 @@
-# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull).
+# Input for tools/valuation.py. Full deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+# History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share, equity_end = book value per share. USD.
 ticker: NBHC
 name: National Bank Holdings Corporation
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
-risk: medium
+status: too_hard
+too_hard_reason: 'The loan book cannot be judged from outside: two losses with suspected borrower fraud in seven quarters ($8.9M in Q1 2025, called isolated; $46.8M in Q3 2026), much of it on loans made in 2024-26, eight weeks after a report that praised credit quality; the bankers are gone and the risk chief retires Dec 31 2026; bank gate 3 stress test fails by ~$85M; 2UniFi spending has no reported earnings; EPS growth of 7 cents per kept dollar since 2018'
+risk: high
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual income statements and indicators FY2016-FY2025 (company 10-K
-  figures; SEC EDGAR blocked from this workspace); Webull snapshot 2026-12-22
-notes: 'TTM EPS $1.26, book $36.71/share, price $30.12. Lean pass (Duet consumer mid/small
-  lane, overflow on small financials). Filing check 2026-12-23 (Duet mid/small financials lane):
-  2026 profit fell because of the Vista Bancshares purchase (closed Jan 7, 2026; $89m cash plus 7.3m
-  new shares, $40m of deal costs in the first nine months, goodwill now $459m, tangible book about
-  $24.94/share) and a $40.6m loan-loss provision in Q3 2026 (vs $1.5-9m a quarter before), which
-  made Q3 a $0.20 loss (adjusted EPS $0.06 vs $0.59 expected). The Q3 10-Q part I could read does
-  not name the loans behind the provision. Before those items Q2 2026 ran at about $0.89 a share a
-  quarter, about 9.7% on book, so sustainable ROE 9.5% and the buy price are kept. The price fell
-  from about $37 to $30 in early December 2026 with no news found.'
+updated: '2026-12-25'
+source: 10-K FY2015-FY2025, 10-Q Q2 and Q3 2026, results release Oct 27 2026, 8-K Oct 1 and Nov 19 2026, proxy 2026 (SEC); Federal Reserve enforcement list; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Reference numbers only while Too hard.
+  Book $1,625.9M / 44.29M shares (Sep 30 2026) = $36.71, less $1.41 a share of after-tax loss on bonds held at cost = $35.30. Tangible book $25.37. No preferred stock; $201.9M of subordinated notes.
+  Normal EPS $3.10: interest income ~$456M less ~$8M of purchase discounts, fees $70M, costs $306M (guided $300-308M), so ~$212M before loan losses;
+  loan losses 0.35% of loans plus reserves for growth ($39M; ten-year average 0.20%, last two years ~0.5%), tax 20%, 44.9M shares with unvested.
+  Normal ROE 8.8% = 3.10 / 35.30 (8.9% a year reported on average 2016-25 on start-of-year book per share). Retention 57% ($1.32 dividend).
+  Exit P/B 0.85x = 9.7 times normal profit (today 0.84x; the steady-state formula gives 0.83x).
+  Margin of safety 35% (was 25%): two losses with suspected borrower fraud in seven quarters, stress test fails by ~$85M, uninsured deposits 31%.'
 market:
   price: 30.84  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 44.1
+  diluted_shares_m: 44.9
 history:
 - year: 2016
   revenue: null
@@ -33,7 +31,7 @@ history:
   equity_end: 20.32
 - year: 2017
   revenue: null
-  net_income: 0.52
+  net_income: 0.53
   dividends: 0.34
   buybacks_net: null
   equity_end: 19.81
@@ -86,12 +84,15 @@ history:
   buybacks_net: null
   equity_end: 36.67
 financial:
-  bvps: 36.71
-  sustainable_roe: 0.095
-  retention: 0.6
+  bvps: 35.30
+  sustainable_roe: 0.0878
+  retention: 0.57
+  eps_normalized: 3.10
+  growth_1_5: 0.045
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.0
+  exit_pb: 0.85
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.25
+  margin_of_safety: 0.35

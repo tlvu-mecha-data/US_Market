@@ -5556,3 +5556,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read the 10-Q's paragraph on late loans next to the earnings call. The call told the better half.
 - To learn from: if watch loans fall under $100M by June 2027 with charge-offs under 0.20%, the good case ($53 buy) was nearer and we were too careful.
 - Review: December-quarter results, about January 21, 2027; 10-Q early February.
+
+## 2026-12-25 — NBHC (National Bank Holdings) — full 10-year deep dive (Duet): Watch at $24.05 → Too hard for now, reference price $19.26
+
+- Price $30.84 (Dec 24 close), 60% above. Value $29.62 (bear $19, bull $45), MOS 35% (was 25%), risk high, about 9% a year expected in the base case, 17% in the good one, 2% in the bad one.
+- Why Too hard: $65.0M of franchise and healthcare loans cut to $18.2M in Q3 2026, fraud by a borrower suspected. An $8.9M suspected fraud in Q1 2025 was called isolated. The August report said credit was getting stronger and watch loans were falling. The loan tables can't be relied on to warn us.
+- The loans were young: $10.8M of this year's business write-offs were made in 2026 itself, $5.6M in 2025, $20.2M in 2024.
+- Close call: no gate 1 failure and no serious red flag. Several minor flags, a failed stress test (short by ~$85M) and the surprise together decided it. Even the good case gives less than 20% a year at today's price, so little is lost.
+- Normal EPS $3.10, not ~$3.50: loan losses at 0.35%, no purchase discounts, tax 20%. 8.8% on book, the same as the ten-year average of 8.9%. Management aims for ~$4.
+- Growth: about 57% of new loans since 2015 were bought; own loans flat since 2023. 7 cents a year per dollar kept since 2018.
+- For it: CET1 11.7%, half the shares bought back at ~$20 by 2016, no open order found.
+- Lesson: look at write-offs by the year the loan was made. Old loans going bad is the economy; new ones going bad is the approvals.
+- Lesson: a bonus tied to loans that don't pay today rewards writing them off. It paid 113-124% of target in 2025.
+- To learn from: if it earns $4 in 2027 with low losses, the shares would probably be near $40 and we were too careful.
+- Review: Q4 2026 results, second half of January 2027.
