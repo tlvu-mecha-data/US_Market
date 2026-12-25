@@ -7,18 +7,18 @@ industry: "retail"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # mass-market apparel (Old Navy ~60% of sales [Reference], Gap, Banana Republic, Athleta); fashion misses
-                           # caused losses in FY2020 and FY2022; tariffs on Asian sourcing; founder Fisher family owns a large stake [Reference]
+risk: high                 # two loss years in ten (2020, 2022), fashion misses, five chief executives in ten years, profit by brand and card
+                           # income not disclosed, $4.3B of rent contracts; offset by more cash than debt and cash left over in eight of ten years
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2018-FY2025 (FY2025 = year to 31 Jan 2026) and quarters to Q3 FY2026 (31 Oct 2026); Gap Q3 FY2026 release (PR Newswire via morningstar.com, 19 Nov 2026): one-offs, comps by brand, outlook, buybacks; data.sec.gov not used; Webull price"
-notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Operating margin 3.8% FY2023 -> 7.4% FY2024 -> 7.3% FY2025 under CEO Richard Dickson (since 2023 [Reference]). TTM net income $1,322M includes a ~$313M pre-tax one-off gain (Q1 FY2026) and an unusual Q2 FY2026 gross margin (52.8%, likely tariff refunds [Inference]); normal net income taken at ~$850M. Note: Webull shows price $18.98 and market value ~$6.7B; P/E ~8 on normal earnings."
+updated: "2026-12-25"
+source: "10-Ks fiscal 2015-2025 (key parts), 10-Q for 31 Oct 2026, 2026 proxy (key parts), Barclays card contract (2021), Old Navy split papers (2019), Fisher 13D/As 2026, Q4 2025 and Q2-Q3 2026 calls; Webull statements and price"
+notes: "Full 10-year deep dive 2026-12-25 (Duet); replaces the Dec 22 look ($15.95). Year labels are fiscal years: 2025 = year ended 2026-01-31. One-time money in 2026 left out: $420M of tariff refunds and a $313M card-fee lawsuit gain (reported profit about double the real one). Leases of $4.28B are rent already taken out of profit, so not added as debt. Cases and bridge: data/cases.py."
 
 market:
   price: 19.15  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 356    # 352M outstanding 31 Oct 2026; Q3 diluted 360M (buybacks in 2026)
+  diluted_shares_m: 360    # 352M outstanding 17 Nov 2026 + staff stock; Q3 diluted average 360M
 
 balance_sheet:
   period: "Q3 FY2026 (31 Oct 2026)"
@@ -27,11 +27,15 @@ balance_sheet:
   lease_liabilities: 0     # operating leases treated as rent
   cash: 2972               # cash $2,578M + short-term investments $394M
   short_term_investments: 0
-  operating_cash_needed: 800   # [Inference] holiday inventory build and seasonal swings
+  operating_cash_needed: 1085  # $1,200M floor (top of management's own $1.0-1.2B target, FY2020 10-K) counted at 30% because it earns interest = 840;
+                               # + $95M of tariff refunds promised to suppliers + $150M of rent to be paid above the rent cost in profit
   minority_interest: 0
   non_operating_assets: 0
 
+# history: 10-Ks and Webull annual statements. FY2019 capex includes a $343M building.
 history:
+  - {year: 2016, revenue: 15516, net_income: 676, dividends: 367, buybacks_net: 0, equity_end: 2904, d_and_a: 593, capex: 524, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 15855, net_income: 848, dividends: 361, buybacks_net: 285, equity_end: 3144, d_and_a: 559, capex: 731, sbc: , interest_expense: 0, other_adjustments: 0}
   - {year: 2018, revenue: 16580, net_income: 1003, dividends: 373, buybacks_net: 352, equity_end: 3553, d_and_a: 578, capex: 705, sbc: , interest_expense: 0, other_adjustments: 0}
   - {year: 2019, revenue: 16383, net_income: 351, dividends: 364, buybacks_net: 175, equity_end: 3316, d_and_a: 557, capex: 1045, sbc: , interest_expense: 0, other_adjustments: 0}
   - {year: 2020, revenue: 13800, net_income: -665, dividends: 0, buybacks_net: -22, equity_end: 2614, d_and_a: 507, capex: 392, sbc: , interest_expense: 0, other_adjustments: 0}
@@ -42,20 +46,21 @@ history:
   - {year: 2025, revenue: 15366, net_income: 816, dividends: 247, buybacks_net: 130, equity_end: 3801, d_and_a: 496, capex: 470, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 840   # UNLEVERED. Normal net income ~$850M (FY2024-25 $816-844M) less after-tax net interest income (~$10M;
-                                   # cash counted in EV). Capex ($420-470M) a little below D&A (~$500M): maintenance taken at D&A.
+  normalized_owner_earnings: 628   # normal operating profit $950M (6.2% of sales; nine-year average without 2020 is $904M, last 12 months without one-offs $1,063M)
+                                   # less 26% tax + D&A 500 - store and computer spending 575 (ten-year average without the 2019 building: $577M; plan this year $650M)
+                                   # Stock pay is already a cost. Check: free cash flow averaged $574M a year over ten years, before stock pay.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.26
-  growth_1_5: 0.01                 # [Inference] mature brands; flat to small sales growth
-  growth_6_10: 0.01
-  terminal_growth: 0.01
+  growth_1_5: 0.005                # sales are lower than in fiscal 2015 ($15.8B then, $15.4B now)
+  growth_6_10: 0.005
+  terminal_growth: 0.005
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.70               # [Fact-based] dividend ~$250M + buybacks (heavier in 2026)
+  payout_ratio: 0.90               # paid out 92% of profit in dividends and buybacks, fiscal 2016-2025
   holding_years: 5
-  exit_ev_oe: 9
+  exit_ev_oe: 9                    # price to earnings was about 10-14 in good years, on margins above today's
   target_return: 0.20
-  margin_of_safety: 0.40
+  margin_of_safety: 0.40           # high risk, see above
   buy_price_override:

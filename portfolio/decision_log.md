@@ -1,5 +1,18 @@
 
 
+## 2026-12-25 — GAP (The Gap, Inc.) — full 10-year deep dive (Duet): Watch, buy $15.95 → $11.73, wait, close to Too hard
+
+- Price $19.15 (Dec 24 close), 63% above. Value ~$19.55 (weak ~$9, good ~$28), MOS 40%, about 7% a year expected in the base case, 17% in the good one, -11% in the weak one.
+- One-time money: nine-month 2026 operating profit of $1,517M holds $420M of tariff refunds and a $313M card-fee lawsuit gain, less a $50M gift. Real figure $834M, down 6%. On a screen the stock shows 5 times earnings; the real figure is about 8.
+- Why the number is lower: normal operating profit $950M, not ~$1,115M (nine-year average without 2020 is $904M); store and computer spending $575M a year, not $485M; $1.2B cash floor (management's own $1.0-1.2B target) instead of $800M.
+- Old Navy: 15% margin in 2018 against 2% for everything else, so ~85% of profit. Not shown since. Same-store sales -4% in Q2, 0% in Q3, new chief in November.
+- Recovery since 2022: cheaper freight and cotton, fewer markdowns, higher prices. Sales are lower than in 2022 and in 2015.
+- Ten years: free cash $574M a year, 92% of profit paid out, two loss years, about 0-1% a year for holders. Buybacks $3.1B since 2015, mostly above today's price.
+- Barclays card contract to about spring 2032; its income is blacked out. Fisher brothers ~35%, down from 38.7% in March as an estate is split; a trust sold 1.0M shares around Oct 1.
+- Lesson: read the split papers of a deal that never happened. They were the only place that showed which brand earns the money.
+- To learn from: if Gap stays strong and Old Navy steadies, and the shares pass $26 in 2027, we were too careful on margins.
+- Review: holiday-quarter results, early March 2027.
+
 ## 2026-12-25 — VLGEA (Village Super Market) — full 10-year deep dive (Duet): Watch at $30.08 → Too hard for now, reference price $17.94
 
 - Price $35.32 (Dec 24 close), 97% above. Value ~$30 (weak ~$18, good ~$40), MOS 40% (was 25%), about 0% a year expected in the base case, 8% in the good one.
