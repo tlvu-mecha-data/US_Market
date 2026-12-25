@@ -5,57 +5,60 @@ ticker: "CAL"
 name: "Caleres, Inc."
 industry: "retail"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # Famous Footwear (~850 family shoe stores, ~55% of sales, shrinking) plus Brand Portfolio (Sam Edelman,
-                           # Naturalizer, Allen Edmonds, Vionic, Stuart Weitzman) [Reference]; shoes made in Asia, tariffs; revolver debt
-tailwind: negative         # mall shoe retail losing share; tariffs on imported shoes [Inference]
-updated: "2026-12-22"
-source: "Webull annual statements FY2019-FY2025 (fiscal years end ~Jan 31; Webull labels them FY2020-FY2026) and quarters to Q3 2026 (Oct 31, 2026); Q2 2026 release (8-K exhibit 99.1, Sep 9, 2026); Webull price. Q3 2026 results 8-K checked 2026-12-22"
-notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane). Year labels here follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026, the company's 'fiscal 2025'). Q2 2026 included $57.4M pre-tax of IEEPA tariff refunds ($1.24 a share), a one-off; adjusted operating earnings were $22.1M (3.2%). Company guide for fiscal 2026 (year to Jan 2027): adjusted EPS $1.50-1.65, GAAP EPS $2.80-2.95, capex $50-55M (Q2 release). Bought Stuart Weitzman in 2025 (Webull FY2026 investing outflow ~$94M other than capex; price not in the release). Operating leases sit in other liabilities (~$519M) and are treated as rent, not debt, as for other lean passes."
+status: too_hard
+too_hard_reason: "No normal year can be named. Famous Footwear, half of sales, went from $124M of operating profit to $13M in under three years and is under outside review; Stuart Weitzman still loses money with no break-even date; $266M of floating debt and $625M of leases sit above $318M of market value. Value $2 to $27 a share. Reference price $3.60"
+risk: high                 # shoe retail in decline, tariffs, $793M spent on buying brands in ten years about $385M written off, borrowed buybacks
+tailwind: negative         # family shoe stores losing shoppers; closest peer Shoe Station down as much; tariffs on imported shoes
+updated: "2026-12-25"
+source: "10-Ks fiscal 2015-2025 (key parts), 10-Q for 31 Oct 2026, Q1-Q3 2026 releases, Nov 19 2026 8-K, 2026 proxy (key parts), Q3 2026 call; Webull balance sheets and price"
+notes: "Full 10-year deep dive 2026-12-25 (Duet); replaces the Dec 22 look (Watch $7.47). Year labels are the company's: 2025 = year ended 2026-01-31. The one-time tariff refund of 2026 ($55.6M in cost of goods, $57.4M with interest) is left out. Leases of $625M are rent already taken out of profit, so not added as debt. The tool charges debt at the full 20% goal; with debt at its own cost the 20% price is about $6.60. Cases and bridge: data/cases.py."
 
 market:
   price: 9.22  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 32.9   # Q3 2026 diluted average 32.9M
+  diluted_shares_m: 35.0   # 34.51M outstanding 27 Nov 2026 (includes ~1.7M unvested staff shares that the 32.9M average leaves out) + target stock awards
 
 balance_sheet:
-  period: "Q3 2026 (31 Oct 2026)"
-  short_term_debt: 266
+  period: "Q3 fiscal 2026 (31 Oct 2026)"
+  short_term_debt: 266.4   # bank line, due June 2030, floating rate; last four quarter ends averaged $300M
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 37
+  lease_liabilities: 0     # $625M of operating leases treated as rent
+  cash: 36.7
   short_term_investments: 0
-  operating_cash_needed: 30   # [Inference]
-  minority_interest: 8
-  non_operating_assets: 0
+  operating_cash_needed: 36.7  # tills and money in transit for 972 stores; no spare cash while it borrows $266M
+  minority_interest: 8.0
+  non_operating_assets: 0  # pension plan holds ~$79M more than it owes; not counted, the company can't freely take it out
 
+# history: 10-Ks and Webull annual balance sheets. buybacks_net includes tax paid on staff stock.
 history:
-  - {year: 2020, revenue: 2922, net_income: 61, dividends: 11, buybacks_net: 36, equity_end: 646, d_and_a: 66, capex: 50, sbc: , interest_expense: 33, other_adjustments: 21}
-  - {year: 2021, revenue: 2117, net_income: -439, dividends: 11, buybacks_net: 24, equity_end: 200, d_and_a: 61, capex: 22, sbc: , interest_expense: 48, other_adjustments: 477}
-  - {year: 2022, revenue: 2778, net_income: 132, dividends: 11, buybacks_net: 21, equity_end: 319, d_and_a: 52, capex: 24, sbc: , interest_expense: 31, other_adjustments: 19}
-  - {year: 2023, revenue: 2968, net_income: 174, dividends: 10, buybacks_net: 69, equity_end: 421, d_and_a: 49, capex: 64, sbc: , interest_expense: 14, other_adjustments: 5}
-  - {year: 2024, revenue: 2817, net_income: 164, dividends: 10, buybacks_net: 29, equity_end: 561, d_and_a: 53, capex: 50, sbc: , interest_expense: 19, other_adjustments: 7}
-  - {year: 2025, revenue: 2723, net_income: 103, dividends: 10, buybacks_net: 74, equity_end: 599, d_and_a: 56, capex: 52, sbc: , interest_expense: 14, other_adjustments: 9}
-  - {year: 2026, revenue: 2758, net_income: -7, dividends: 9, buybacks_net: 9, equity_end: 602, d_and_a: 65, capex: 68, sbc: , interest_expense: 18, other_adjustments: 23}
+  - {year: 2016, revenue: 2579, net_income: 65.7, dividends: 12.1, buybacks_net: 27.3, equity_end: 613.1, d_and_a: 56.1, capex: 59.6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 2786, net_income: 87.2, dividends: 12.0, buybacks_net: 9.8, equity_end: 717.5, d_and_a: 64.1, capex: 51.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 2835, net_income: -5.4, dividends: 12.0, buybacks_net: 48.1, equity_end: 634.1, d_and_a: 62.7, capex: 66.9, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 2922, net_income: 62.8, dividends: 11.4, buybacks_net: 36.1, equity_end: 646.0, d_and_a: 65.6, capex: 50.2, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 2117, net_income: -439.1, dividends: 10.8, buybacks_net: 24.5, equity_end: 200.2, d_and_a: 60.5, capex: 22.1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 2778, net_income: 137.0, dividends: 10.6, buybacks_net: 20.9, equity_end: 318.6, d_and_a: 52.3, capex: 24.1, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 2968, net_income: 181.7, dividends: 10.2, buybacks_net: 68.6, equity_end: 420.7, d_and_a: 49.0, capex: 64.0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 2817, net_income: 171.4, dividends: 10.0, buybacks_net: 28.5, equity_end: 560.6, d_and_a: 53.3, capex: 49.6, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 2723, net_income: 107.3, dividends: 9.7, buybacks_net: 74.3, equity_end: 599.0, d_and_a: 56.4, capex: 51.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2758, net_income: -6.7, dividends: 9.4, buybacks_net: 8.9, equity_end: 601.9, d_and_a: 64.6, capex: 67.9, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 80    # UNLEVERED [Inference]. Normal operating profit ~$100M (FY2023-25 $150-214M, FY2026 ~$29M before charges;
-                                   # company adjusted EPS guide $1.50-1.65 implies ~$85M) x 0.75 = $75M + D&A ~$65M - capex ~$55M
-                                   # (SBC ~$10M already inside operating profit; was deducted twice, corrected 2026-12-22) - cushion. Tariff refunds excluded.
+  normalized_owner_earnings: 67.8  # normal operating profit $95M: Famous Footwear 45, brands 125, head office -75 (3.4% of sales; last 12 months without
+                                   # one-offs $62M; seven years without 2020-2022 averaged $130M) less 26% tax + wear and tear 52.5 - spending 55.
+                                   # The $12M yearly write-down of bought brands is NOT added back: brands cost $793M in ten years. Stock pay is already a cost.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.01                 # [Inference] brands growing, Famous Footwear shrinking
-  growth_6_10: 0.01
-  terminal_growth: 0.01
+  tax_rate: 0.26
+  growth_1_5: 0.0                  # Famous sales are down 5% since 2015 and falling; brand sales are up 31%, mostly from four purchases
+  growth_6_10: 0.0
+  terminal_growth: 0.0
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.85               # small dividend ($0.28/yr); rest to debt paydown and buybacks
+  payout_ratio: 0.90               # what is left after a little growth in stock; goes to debt, dividend, buybacks
   holding_years: 5
-  exit_ev_oe: 9
+  exit_ev_oe: 8
   target_return: 0.20
-  margin_of_safety: 0.40
+  margin_of_safety: 0.40           # high risk, see above
   buy_price_override:

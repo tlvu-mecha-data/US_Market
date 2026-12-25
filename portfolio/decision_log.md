@@ -1,5 +1,17 @@
 
 
+## 2026-12-25 — CAL (Caleres) — full 10-year deep dive (Duet): Watch at $7.47 → Too hard for now, reference price $3.60
+
+- Price $9.22 (Dec 24 close), about 2.6 times the reference. Value ~$11.53 (weak ~$2, good ~$27), MOS 40%, about 9% a year expected in the base case, 25% in the good one.
+- Why Too hard: normal operating profit could be $50M or $150M. Famous Footwear, half of sales, made $124M in fiscal 2023 and $13M in the last twelve months, is under outside review and changes its president again. Stuart Weitzman (bought Aug 2025, $109M, all borrowed) has no break-even date.
+- One-time money: $55.6M of the $124.8M nine-month operating profit is a tariff refund. Without one-offs $74M. Last twelve months $62M.
+- Why the number is lower: the yearly write-down of bought brands is kept as a cost ($12M; brands really cost ~$80M a year), no spare cash, 35.0M shares not 32.9M, no growth, 8 times instead of 9. The tool charges debt at the full 20% goal; at its own cost the 20% price is ~$6.60.
+- Ten years: free cash $997M, brands $793M, dividends and buybacks $455M, so debt rose. About $385M of brand value written off. Shares really removed cost ~$35 each; $65M was spent at $33.50 in 2024 with borrowed money.
+- For it: brands earn ~$114M without the refund, no loan due before June 2030, $329M of room on the bank line, pension overfunded, Sam Edelman and Allen Edmonds growing.
+- Lesson: look at each half of a company before averaging it. The group's profit without one-offs hid a chain that had lost 90% of its profit. And check the closest rival: Shoe Station showed that it is the whole trade.
+- To learn from: if Famous gets back above a 3% margin in 2027 and the shares pass $18, we were too careful.
+- Review: fiscal 2026 results and 2027 forecast, about mid-March 2027.
+
 ## 2026-12-25 — GAP (The Gap, Inc.) — full 10-year deep dive (Duet): Watch, buy $15.95 → $11.73, wait, close to Too hard
 
 - Price $19.15 (Dec 24 close), 63% above. Value ~$19.55 (weak ~$9, good ~$28), MOS 40%, about 7% a year expected in the base case, 17% in the good one, -11% in the weak one.
