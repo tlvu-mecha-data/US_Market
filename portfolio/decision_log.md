@@ -5304,3 +5304,14 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: never value a fund manager on book. For one that buys managers, list everything owed to sellers and partners, and split client money by manager before choosing growth.
 - To learn from: if quality stocks have turned and outflows stop in 2027, Too hard was too careful and ~$106 would have been a fair price for 20% a year.
 - Review: early February 2027 (Q4 2026 results).
+
+## 2026-12-25 — CHCI (Comstock Holding) — full 10-year deep dive (Duet): Watch, buy $11.81 → Too hard for now, reference $8.84
+- Price $14.76. Worth $14.74 in a normal year ($11M before tax), $6.53 weak, $24.61 good; about 4% a year at today's price.
+- Main reason: operating profit less one-off deal fees was $1.6M (2023), $2.7M (2024), $1.1M (2025) and $0.3M (nine months 2026). Those fees come mostly from the CEO's family partnership.
+- The old price fell because of a real tax bill, cash that is all promised, and stakes counted at half.
+- New in the contract itself: if control of CHCI changes, the partnership may end it and owe nothing extra.
+- Kept money earned about 10 cents after tax per dollar since 2021. Never a dividend.
+- Corrected: the lean study used no tax forever and counted $18M of cash as spare.
+- Lesson: when the CEO also owns the main customer, take one-off fees out of profit first, and read the ending clauses in the contract, not the summary in the annual report.
+- To learn from: if operating profit stays above $16M in 2026 and 2027 with cash to match, this was too careful (~$13 would have been right).
+- Review: mid-March 2027 (full-year results).

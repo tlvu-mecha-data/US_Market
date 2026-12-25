@@ -1,57 +1,52 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share.
-
-ticker: "CHCI"
-name: "Comstock Holding Companies, Inc."
-industry: "real_estate"
+# Input for tools/valuation.py (Duet, full deep dive 2026-12-25). USD millions unless noted; price USD/share.
+ticker: CHCI
+name: Comstock Holding Companies, Inc.
+industry: real_estate
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # manages and develops mixed-use projects near Washington Metro stations (Reston Station,
-                           # Loudoun Station); most fees come from entities owned by its CEO, Christopher Clemente
+status: too_hard
+too_hard_reason: 'Almost all profit is one-off deal fees, mostly set with and paid by the CEO''s own family partnership (86-90% of revenue). That partnership can end the contract on 180 days'' notice, and the contract can end with no payoff if control of CHCI changes. Cash is now going into data-center land, a small Canadian energy stock and wider ventures with no record yet.'
+risk: high
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2022-FY2025, Q3 2026 balance sheet"
-notes: "Deep dive 2026-12-22 (Duet, small US real estate). Revenue $39M (2022), 45M, 51M, 63M (2025). Operating profit $8.0M, 9.2M, 10.3M, 11.9M (2025). Net income lifted by tax benefits from old losses. Cash from operations $8-11M (2022-2024), $4.8M in 2025 (receivables up). No debt; cash $23M; $26M of stakes in real estate ventures (non-operating). CEO controls most voting power [Reference: not checked]."
-
+updated: '2026-12-25'
+source: 'SEC filings: 10-K FY2015-FY2025 (FY2025 whole, others in part), 10-Q Q1-Q3 2026 (Q3 whole), 2022 management contract (key pages) and 2024 amendment, 2026 proxy (copy); Webull close 2026-12-24'
+notes: 'Full 10-year deep dive 2026-12-25. REFERENCE PRICE ONLY. Owner earnings $8.14m [Inference]: normal operating profit $11m x (1 - 26% tax). $11m is close to the last 12 months less one-time fees ($11.4m) and the 2023-25 average ($10.5m); stock pay is a cost in it. Reported last 12 months $17.6m. Cash $22.7m is not counted: about $6m runs the firm and $17.3m is promised to ventures. Other assets $32.7m = ventures $20.0m plus the promised $17.3m at half ($18.7m), Jericho shares at market ($3.2m, booked $6.4m), five years of tax savings from old losses worth $10.8m today. Shares 10.8m = both classes and every unvested award. Growth 6% then 3%, exit 11x, margin of safety 40%.'
 market:
   price: 14.76  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 10.5
-
+  diluted_shares_m: 10.8
+history:
+- {year: 2018, revenue: 16.4, net_income: -4.4, dividends: 0, buybacks_net: 0}
+- {year: 2019, revenue: 25.3, net_income: 0.9, dividends: 0, buybacks_net: 0, equity_end: 8.4}
+- {year: 2020, revenue: 28.7, net_income: 2.1, dividends: 0, buybacks_net: 0, equity_end: 11.2}
+- {year: 2021, revenue: 31.1, net_income: 13.6, dividends: 0, buybacks_net: 0, equity_end: 25.3}
+- {year: 2022, revenue: 39.3, net_income: 7.3, dividends: 0, buybacks_net: 0, equity_end: 28.9, sbc: 0.8}
+- {year: 2023, revenue: 44.7, net_income: 7.8, dividends: 0, buybacks_net: 0, equity_end: 37.2, sbc: 1.0}
+- {year: 2024, revenue: 51.3, net_income: 14.6, dividends: 0, buybacks_net: 0, equity_end: 52.4, sbc: 0.9}
+- {year: 2025, revenue: 62.9, net_income: 17.1, dividends: 0, buybacks_net: 0, equity_end: 70.0, sbc: 1.1, capex: 0.4}
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
+  period: "30 Sep 2026"
   short_term_debt: 0
   long_term_debt: 0
   lease_liabilities: 0
-  cash: 23
+  cash: 0   # $22.7m held, all needed or promised (see notes)
   short_term_investments: 0
-  operating_cash_needed: 5
   minority_interest: 0
-  non_operating_assets: 26  # stakes in real estate ventures
-
-history:
-  - {year: 2022, revenue: 39, net_income: 9, dividends: 0, buybacks_net: 4, d_and_a: 0, capex: 1, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 45, net_income: 8, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 51, net_income: 15, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 63, net_income: 17, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-
+  non_operating_assets: 32.7
 assumptions:
-  normalized_owner_earnings: 10  # UNLEVERED. Operating profit ~$12M, little cash tax for now thanks to old losses; use ~$10M
-                                  # to allow for tax later and lumpy fees [Inference]
+  normalized_owner_earnings: 8.14
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.0
-  growth_1_5: 0.07               # [Inference] fees grew ~17% a year 2022-2025; assume slower
-  growth_6_10: 0.04
-  terminal_growth: 0.03
-  discount_rate: 0.10
-  reinvestment_roic:
-  payout_ratio: 0.5
+  tax_rate: 0.26
+  growth_1_5: 0.06
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 0.7
   holding_years: 5
-  exit_ev_oe: 11                 # [Guess] small fee business tied to one client
-  target_return: 0.20
-  margin_of_safety: 0.40
-  buy_price_override:
+  exit_ev_oe: 11
+  target_return: 0.2
+  margin_of_safety: 0.4
+  buy_price_override: null
