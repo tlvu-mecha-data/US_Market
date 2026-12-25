@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 7.1% average 2021-2025; 8.2% over ten years without 2020 |
 | $ earned per $1 kept | ~3 to 5 cents over ten years on normal profit (hurdle 20) |
 
-> Claude Doc: https://claude.ai/artifact/28STvyYXpfdCCyuvPX7YN6 (update to this study under way, Dec 25)
+> Claude Doc: https://claude.ai/artifact/28STvyYXpfdCCyuvPX7YN6 (updated to this study on Dec 25)
 >
 > Labels: **[Fact]** company filings or official data · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]**. USD millions unless noted.
 
