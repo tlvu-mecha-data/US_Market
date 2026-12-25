@@ -15,7 +15,7 @@
 > Labels: **[Fact]** company filing · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an assumption we chose.
 > Money is in SEK billions unless noted. Today's rate: **SEK 10.51 per dollar** (ECB, Dec 24, 2026). Average of the last twelve reported months: 9.39.
 > Section 14 lists what we did not read.
-> Claude Doc: https://claude.ai/artifact/JsBAcn7ZuPhkA8eVXXM8MR
+> Claude Doc: https://claude.ai/artifact/JsBAcn7ZuPhkA8eVXXM8MR (updated Dec 25, 2026 with the full study)
 
 ## 0. The answer in short
 
