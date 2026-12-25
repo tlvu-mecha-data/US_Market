@@ -1,61 +1,40 @@
-# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+# Input for tools/valuation.py (Duet, full 10-year deep dive 2026-12-24). History is PER SHARE, fiscal years end March 31:
+# net_income = net increase in net assets from operations (profit incl. paper gains, after all fees), dividends = all cash payouts, equity_end = net asset value.
 ticker: GAIN
 name: Gladstone Investment Corporation
 industry: asset_managers_brokers
 type: financial
 status: watch
 too_hard_reason: ''
-risk: medium
+risk: high                 # own estimates set every value; debt went from ~0.7x (March 2023) to 1.1x of equity; five companies are 39% of holdings
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull financial indicators FY2022-FY2026 (years end Mar 31) and Dec 22 snapshot; Q2 FY2027 results release (Finviz copy, Nov 2026).
-notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Externally managed BDC that buys lower-middle-market companies with a mix of debt and equity,
-  so returns come partly from sale gains. Profitable every year FY2022-26; NAV per share $13.43 (FY2022) to $16.78 (FY2026), $16.43 at Sep 30, 2026; ROE 8-32% (Webull). Q2 FY2027: adjusted NII $0.18 vs
-  $0.24 regular distributions (monthly $0.08), net increase in net assets $0.43/share; borrowings ~$721M vs net assets $654M (~1.1x, our calculation); SFEG exit Oct 2026 repaid $54.6M at par. 39.8M shares.
-  Price $13.51 = 0.82x NAV.'
+updated: '2026-12-24'
+source: 'SEC filings: 10-K FY2016-FY2026 and FY2011 (parts), 10-Q Sept 30 2026, 2026 proxy; Q2 FY2027 call (Motley Fool copy); Dec 2026 releases; Webull prices'
+notes: 'Full 10-year deep dive 2026-12-24 (Duet), replaces the Dec 23 look ($11.93). Asset value $16.43 is already after the $74.2m fee set aside on paper gains, so that fee is not taken off again. The special payout expected from the SFEG sale is not in the base: it lowers asset value by the same amount ($2 a share would add ~$0.50 to the 20% price). Success fees not yet booked ($68.7m, $1.72 a share) are left out because they depend on sales. Cases and checks in data/value_model.py.'
 market:
   price: 13.86  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 39.82
 history:
-- year: 2022
-  revenue: null
-  net_income: 3.081
-  dividends: null
-  buybacks_net: null
-  equity_end: 13.43
-- year: 2023
-  revenue: null
-  net_income: 1.067
-  dividends: null
-  buybacks_net: null
-  equity_end: 13.09
-- year: 2024
-  revenue: null
-  net_income: 2.475
-  dividends: null
-  buybacks_net: null
-  equity_end: 13.43
-- year: 2025
-  revenue: null
-  net_income: 1.778
-  dividends: null
-  buybacks_net: null
-  equity_end: 13.55
-- year: 2026
-  revenue: null
-  net_income: 4.772
-  dividends: null
-  buybacks_net: null
-  equity_end: 16.78
+  - {year: 2016, net_income: 0.82, dividends: 0.75, equity_end: 9.22}
+  - {year: 2017, net_income: 1.48, dividends: 0.75, equity_end: 9.95}
+  - {year: 2018, net_income: 1.88, dividends: 0.89, equity_end: 10.85}
+  - {year: 2019, net_income: 2.49, dividends: 0.93, equity_end: 12.40}
+  - {year: 2020, net_income: -0.22, dividends: 1.03, equity_end: 11.17}
+  - {year: 2021, net_income: 1.28, dividends: 0.93, equity_end: 11.52}
+  - {year: 2022, net_income: 3.08, dividends: 1.17, equity_end: 13.43}
+  - {year: 2023, net_income: 1.07, dividends: 1.41, equity_end: 13.09}
+  - {year: 2024, net_income: 2.47, dividends: 2.20, equity_end: 13.43}
+  - {year: 2025, net_income: 1.78, dividends: 1.66, equity_end: 13.55}
+  - {year: 2026, net_income: 4.77, dividends: 1.50, equity_end: 16.78}
 financial:
-  bvps: 16.43
-  sustainable_roe: 0.11
-  retention: 0.1
+  bvps: 16.43              # [Fact] net asset value per share, Sept 30, 2026
+  sustainable_roe: 0.11    # [Inference] 20-year average 11.0%; FY2026 without SFEG ~11.8%; ~4.5-5% loan income + ~6% sale gains, after fees. The 17% ten-year average leans on SFEG
+  retention: 0.25          # [Fact/Inference] FY2017-25 paid out ~72% of profit; was 0.10
   terminal_growth: 0.02
-  discount_rate: 0.1
-  exit_pb: 1.0
+  discount_rate: 0.10
+  exit_pb: 0.90            # [Fact] average fiscal year-end price / asset value 2012-2026 is 0.92x; today 0.84x; was 1.0x
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.35
+  target_return: 0.20
+  margin_of_safety: 0.40

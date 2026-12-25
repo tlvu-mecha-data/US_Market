@@ -92,3 +92,4 @@ Western Asset SEC probe 2024-25 [Reference]), TPG (ROE 3%), STEP (loss), JEF (lo
 
 - BLK deal amortisation (~$0.5bn) and BX owner earnings (blend of GAAP and distributable earnings) are estimates (TODO).
 - 2026-12-24 (TROW deep dive): split a fund manager's asset growth into markets, client flows and fee rate before choosing growth. Count seed money as zero, stakes at a discount, and take owed bonuses out of cash. TODO: redo FHI, BEN and IVZ this way.
+- 2026-12-24 (GAIN deep dive): for a listed lending fund (BDC), check four things before the yield: loan income without one-time fees against the regular payout; sale results against the last year-end values; whether the fee set aside on paper gains is already out of asset value (it usually is); and any approval to sell shares below asset value. Use the 20-year return on asset value, since ten years can hinge on one sale.

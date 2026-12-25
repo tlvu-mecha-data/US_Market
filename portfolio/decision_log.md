@@ -4809,3 +4809,14 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a bank, pull the FDIC call report data back to 2005. It is public, free and shows the last bust, which ten years of reports do not.
 - To learn from: if the $150M of late property loans is simply renewed in January and the $56.6M sale closed at full value, 35% and 1.3x were too careful (~$74).
 - Review: late January 2027 (Q4 2026 results).
+
+## 2026-12-24 — GAIN (Gladstone Investment) — full 10-year deep dive (Duet): Watch, buy $11.93 → $11.05, wait
+
+- Price $13.86 (Dec 24 close), 25% above. Value $18.48 (weak $10, good $25), MOS 35% → 40%, about 14% a year expected before tax. The 20%-a-year rule sets the buy price.
+- Why lower: sale at 0.90x asset value (15-year average 0.92x), not 1.0x; a quarter of profit is kept, not a tenth; more debt (1.1x equity) and values the fund sets itself. Normal return stays 11%, the 20-year average.
+- Main findings: holders made 18.6% a year from March 2016 to March 2026. But one company (SFEG, sold October 2026) added about $3.17 a share in FY2026, and without it yearly profit a share did not grow in ten years. Loan income of $0.18 a quarter does not cover the $0.24 regular payout.
+- In its favour: 11 of 17 sales beat the last year-end value; new shares since 2017 were nearly all sold above asset value; nothing big is due before November 2028.
+- Against: the manager took ~26 cents of each dollar earned; holders approved share sales below asset value in September 2026; no buyback ever found; 39% of holdings in five companies.
+- Lesson: a ten-year average can start right after a bust. GAIN earned 17% a year on asset value in ten years and 11% in twenty.
+- To learn from: if loan income is back above $0.24 and two more large holdings sell above value, the 40% margin was too careful (~$13.31).
+- Review: early February 2027 (December quarter results, SFEG cash, special payout).

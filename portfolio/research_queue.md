@@ -2022,7 +2022,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-231 | ~~NAVI~~ | consumer_finance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (run-off book, regulatory history); reference buy $7.85 vs $6.27 | 2026-12-23 |
 | FM-232 | ~~ROOT~~ | insurance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (profitable only since 2024); reference buy $17.21 vs $37.87 | 2026-12-23 |
 | FM-233 | ~~CCB~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (banking-as-a-service partner losses, fails 20c); reference buy $18.77 vs $35.62 | 2026-12-23 |
-| FM-234 | ~~GAIN~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $11.93 (price $13.51, 0.82x NAV, ~16%/yr) | 2026-12-23 |
+| FM-234 | ~~GAIN~~ | asset_managers_brokers | neutral | Duet | done | Full deep dive 2026-12-24: Watch, buy price $11.05 (was $11.93; ~14%/yr at $13.86); loan income ($0.18 a quarter) no longer covers the $0.24 payout, one sale made most of the last gain. Doc https://claude.ai/artifact/Kfw4gpsKxFwpDz3TWFarHD | 2026-12-24 |
 | FM-235 | ~~TREE~~ | consumer_finance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (losses 2022-24, debt); reference buy $13.52 vs $38.29 | 2026-12-23 |
 | FM-236 | ~~ACIC~~ | insurance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (Florida hurricane risk); reference buy $6.15 vs $9.86 | 2026-12-23 |
 | FM-237 | ~~OPFI~~ | consumer_finance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (rate-cap regulation, charge-offs); reference buy $3.10 vs $5.39 | 2026-12-23 |

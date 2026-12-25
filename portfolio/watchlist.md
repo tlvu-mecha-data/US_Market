@@ -21,7 +21,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [PLBC](../industries/banks/PLBC/research.md) | banks | neutral | $51.25 | 2026-12-24 | $64.80 | **$44.15** | 16.1% above | 16.3% | 19.5% | 10.3% | P/B 1.36x | 2026-12-23 |
-|  | [GAIN](../industries/asset_managers_brokers/GAIN/research.md) | asset_managers_brokers | neutral | $13.86 | 2026-12-24 | $18.48 | **$11.93** | 16.2% above | 15.6% | 18.8% | 20.1% | P/B 0.84x | 2026-12-23 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | neutral | $50.85 | 2026-12-24 | $78.78 | **$43.69** | 16.4% above | 15.2% | 4.9% | 17.7% | EV/OE 8.2x | 2026-12-23 |
 |  | [VISN](../industries/tech_hardware/VISN/research.md) | tech_hardware | neutral | $4.59 | 2026-12-24 | $6.98 | **$3.94** | 16.4% above | 13.3% | — | — | EV/OE 7.7x | 2026-12-22 |
 |  | [OZK](../industries/banks/OZK/research.md) | banks | neutral | $44.21 | 2026-12-24 | $64.96 | **$37.97** | 16.4% above | 16.1% | 13.2% | 23.3% | P/B 0.83x | 2026-12-22 |
@@ -67,6 +66,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AX](../industries/banks/AX/research.md) | banks | neutral | $80.82 | 2026-12-24 | $99.29 | **$64.63** | 25.1% above | 14.6% | 19.2% | 18.3% | P/B 1.40x | 2026-12-22 |
 |  | [VRTS](../industries/asset_managers_brokers/VRTS/research.md) | asset_managers_brokers | headwind | $102.81 | 2026-12-24 | $126.30 | **$82.09** | 25.2% above | 15.5% | 14.7% | -7.9% | P/B 0.71x | 2026-12-23 |
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.44 | 2026-12-24 | $64.69 | **$41.02** | 25.4% above | 14.3% | 12.5% | — | P/B 0.97x | 2026-12-22 |
+|  | [GAIN](../industries/asset_managers_brokers/GAIN/research.md) | asset_managers_brokers | neutral | $13.86 | 2026-12-24 | $18.48 | **$11.05** | 25.5% above | 13.6% | 20.4% | 151.1% | P/B 0.84x | 2026-12-24 |
 |  | [HBAN](../industries/banks/HBAN/research.md) | banks | neutral | $13.59 | 2026-12-24 | $18.12 | **$10.81** | 25.8% above | 13.9% | 10.8% | 33.4% | P/B 1.44x | 2026-12-22 |
 |  | [LULU](../industries/apparel_luxury/LULU/research.md) | apparel_luxury | neutral | $96.18 | 2026-12-24 | $127.30 | **$76.38** | 25.9% above | 13.8% | 39.6% | 43.7% | EV/OE 11.6x | 2026-12-21 |
 |  | [AGO](../industries/insurance/AGO/research.md) | insurance | neutral | $65.98 | 2026-12-24 | $87.80 | **$52.27** | 26.2% above | 14.4% | 7.8% | 23.6% | P/B 0.54x | 2026-12-22 |
