@@ -5423,3 +5423,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read news on the largest weak names after the last report. The Thames offer came four weeks after the Q3 filing.
 - To learn from: if Thames settles with insured bonds made whole and AGO passes $100 by the end of 2028, we were too careful.
 - Review: after the Jan 13 2027 court hearing on Thames, and Q4 results in late February 2027.
+
+## 2026-12-25 — NWG (NatWest Group, ADR) — full 10-year deep dive (Duet): Watch, buy $12.02 → $11.08, wait
+
+- Price $15.33 (Dec 24 close) = 598p a London share, 38% above. Value $19.99 (bear $13.04, bull $28.67), MOS 35% (was 30%), about 11.5% a year in dollars expected in the base case.
+- Main finding: about half of the profit is the rise in UK rates. The five-year hedge on ~£205B of deposits earned £1.4B in 2021, £4.7B in 2025 and heads for ~£6.2B in 2026 and over £7B in 2027. At 2018-22 rates it would earn ~£4B less, 38p of the 74.7p earned in the last twelve months.
+- The gain no longer reaches owners: the 2027 margin is guided flat even with £1B more from the hedge. The shares fell 8.8% on Oct 30.
+- Normal profit 67.3p ($1.73 per ADR) at a Bank of England rate near 3%, loan losses 0.25%. ROE ~14%. The ten-year average is 5.6%, with £11B of fines and redress; the last three years 13.5-16%.
+- Lean study corrected: took today's pace at 4% rates as normal ($1.85), ignored the currency, estimated book ($12.70; measured $12.46 without £5.1B of AT1).
+- For it: shares down 30% since 2020, bought from the government at 220-381p; ~9% of market value a year to pay out; smallest capital fall in the 2025 stress test. Against: Evelyn at 15 times earnings; stress test 10% x 30% fails by ~£1.0B after reserves; 6% bank surcharge for 15 months from January 2027.
+- Gates: no open UK order. NatWest Markets' US probation (Treasury spoofing) runs to December 2026; its end is not confirmed.
+- Lesson: for a bank with a big rate hedge, split profit into the hedge and the rest before calling a return normal. The average lags rates by five years, so good years look steady.
+- To learn from: if UK rates stay near 4% to 2030 and the margin rises, the bull case ($14.38 buy) was right and we were too careful.
+- Review: 2026 results, mid-February 2027.

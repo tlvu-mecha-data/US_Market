@@ -1,3 +1,5 @@
+# Input for tools/valuation.py. History in GBP millions, ordinary shareholders only (AT1 notes left out).
+# The financial block is in USD per ADR (1 ADR = 2 London shares, GBP/USD 1.2818), after a currency loss of 0.5% a year.
 ticker: NWG
 name: NatWest Group plc (ADR)
 industry: banks
@@ -6,53 +8,39 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual financial indicators FY2020-25 (GBP), Dec 22 snapshot (USD)
-notes: 'Lean deep dive 2026-12-22 (Duet third group). History in GBP per ADR (1 ADR = 2 shares); valuation in USD (Webull book $14.58, TTM EPS $1.96). ROE 7.6% (2021) -> 14.2% (2025). UK government sold
-  its last shares in 2025 [Reference]. Sustainable ROE 13% [Inference]. 2020 book set equal to 2021 (no data). Filing check 2026-12-22 (Duet): Webull book ($14.58/ADR) includes paid-in equity (AT1). NatWest
-  financial review 2025: TNAV 384p, owners'' equity £42,599M, 7,995M shares, profit to ordinary holders £5,479M (68.5p/share), RoTE 19.2%; paid-in equity coupons £352M imply roughly £5B of AT1 [Inference].
-  Common book ~470p/share (Dec 2025) grown ~2-3% to Q3 = ~$12.70/ADR [Inference]. Q3 2026: attributable profit £1,532M, EPS 19.3p, RoTE 21.6% (9M 20.2%), CET1 13.5%, impairment 21bp [Reference: kalkine].
-  Sustainable ROE on common book 15%.'
+updated: '2026-12-25'
+source: NatWest / RBS annual reports and results 2015 to 2025, 2026 quarterly results to Q3, call transcripts, Bank of England Dec 2026; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+  Common book 486p a share (30 Sep 2026, GBP 38,569M / 7,931M shares, AT1 of GBP 5,070M left out) = $12.46 per ADR; tangible 359p = $9.20.
+  Normal profit GBP 5.34bn = 67.3p = $1.73: income 17.9bn (GBP 0.45bn under the Q3 2026 pace, for rates near 3 percent), costs 9.05bn with conduct and bank levy,
+  loan losses 0.25 percent of loans, tax 26.5 percent, AT1 coupons 340M. Normal ROE 13.8 percent of common book; less 0.5 percent a year currency loss = 13.4 percent in dollars.
+  Kept: 7.6 percent of book paid as dividends, the rest kept or used for buybacks. Exit 1.2x book = 9 times normal profit, same as today.
+  Margin of safety 35 percent (was 30): fails the 10 x 30 stress, half of profit comes from higher rates. The 20 percent rule sets the price.'
 market:
   price: 15.33  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 3950.0
+  diluted_shares_m: 3965.5
 history:
-- year: 2021
-  net_income: 0.54
-  dividends: null
-  buybacks_net: 0
-  equity_end: 7.85
-- year: 2022
-  net_income: 0.67
-  dividends: null
-  buybacks_net: 0
-  equity_end: 7.46
-- year: 2023
-  net_income: 0.95
-  dividends: null
-  buybacks_net: 0
-  equity_end: 8.26
-- year: 2024
-  net_income: 1.06
-  dividends: null
-  buybacks_net: 0
-  equity_end: 9.45
-- year: 2025
-  net_income: 1.35
-  dividends: null
-  buybacks_net: 0
-  equity_end: 10.36
+- {year: 2016, net_income: -6955, dividends: 0, buybacks_net: 0, equity_end: 41462}   # equity 2016-17 = tangible equity + about 6.5bn intangibles [Inference]
+- {year: 2017, net_income: 752, dividends: 0, buybacks_net: 0, equity_end: 41707}
+- {year: 2018, net_income: 1622, dividends: 241, buybacks_net: 0, equity_end: 41182}
+- {year: 2019, net_income: 3133, dividends: 3018, buybacks_net: 0, equity_end: 38993}
+- {year: 2020, net_income: -753, dividends: 0, buybacks_net: 0, equity_end: 38367}
+- {year: 2021, net_income: 2950, dividends: 693, buybacks_net: 1423, equity_end: 37412}
+- {year: 2022, net_income: 3340, dividends: 2951, buybacks_net: 2054, equity_end: 32598}
+- {year: 2023, net_income: 4394, dividends: 1456, buybacks_net: 2057, equity_end: 33267}
+- {year: 2024, net_income: 4519, dividends: 1505, buybacks_net: 2176, equity_end: 34070}
+- {year: 2025, net_income: 5479, dividends: 2018, buybacks_net: 577, equity_end: 38028}
 financial:
-  bvps: 12.7
-  sustainable_roe: 0.15
-  retention: 0.5
-  eps_normalized: 1.85
-  growth_1_5: 0.03
-  terminal_growth: 0.03
+  bvps: 12.46
+  sustainable_roe: 0.134   # dollars; 13.8% in pounds less 0.5% a year currency loss
+  retention: 0.433
+  eps_normalized: 1.725
+  growth_1_5: 0.045
+  terminal_growth: 0.025
   discount_rate: 0.1
   exit_pb: 1.2
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.3
+  margin_of_safety: 0.35

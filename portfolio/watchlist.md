@@ -36,7 +36,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.44 | 2026-12-24 | $71.03 | **$40.37** | 27.4% above | 13.9% | 12.5% | — | P/B 1.01x | 2026-12-25 |
 |  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $103.33 | **$59.76** | 27.5% above | 12.5% | 40.6% | 28.5% | EV/OE 13.1x | 2026-12-24 |
 |  | [BCS](../industries/banks/BCS/research.md) | banks | neutral | $21.02 | 2026-12-24 | $28.90 | **$16.48** | 27.5% above | 13.6% | 7.7% | 24.7% | P/B 0.81x | 2026-12-22 |
-|  | [NWG](../industries/banks/NWG/research.md) | banks | neutral | $15.33 | 2026-12-24 | $21.78 | **$12.02** | 27.6% above | 13.6% | 12.1% | 25.2% | P/B 1.21x | 2026-12-22 |
 |  | [ONON](../industries/apparel_luxury/ONON/research.md) | apparel_luxury | neutral | $28.65 | 2026-12-24 | $39.81 | **$22.46** | 27.6% above | 13.7% | — | 38.5% | EV/OE 20.1x | 2026-12-22 |
 |  | [SMBC](../industries/banks/SMBC/research.md) | banks | neutral | $59.14 | 2026-12-24 | $70.30 | **$46.33** | 27.6% above | 14.1% | 12.8% | 6.1% | P/B 1.08x | 2026-12-23 |
 |  | [MBIN](../industries/banks/MBIN/research.md) | banks | neutral | $43.80 | 2026-12-24 | $60.07 | **$34.31** | 27.7% above | 14.1% | 16.5% | -0.3% | P/B 1.04x | 2026-12-23 |
@@ -126,6 +125,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [APAM](../industries/asset_managers_brokers/APAM/research.md) | asset_managers_brokers | neutral | $31.74 | 2026-12-24 | $37.42 | **$22.98** | 38.1% above | 10.9% | 115.3% | — | EV/OE 9.7x | 2026-12-24 |
 |  | [FMNB](../industries/banks/FMNB/research.md) | banks | neutral | $12.66 | 2026-12-24 | $13.82 | **$9.16** | 38.2% above | 11.7% | 13.5% | -0.5% | P/B 1.05x | 2026-12-23 |
 |  | [ORRF](../industries/banks/ORRF/research.md) | banks | neutral | $36.75 | 2026-12-24 | $41.76 | **$26.57** | 38.3% above | 12.0% | 11.9% | 21.0% | P/B 1.19x | 2026-12-23 |
+|  | [NWG](../industries/banks/NWG/research.md) | banks | neutral | $15.33 | 2026-12-24 | $19.99 | **$11.08** | 38.3% above | 11.5% | 12.0% | — | P/B 1.23x | 2026-12-25 |
 |  | [USNA](../industries/food_household/USNA/research.md) | food_household | neutral | $18.25 | 2026-12-24 | $21.98 | **$13.19** | 38.4% above | 10.3% | 10.7% | -156.6% | EV/OE 7.3x | 2026-12-22 |
 |  | [MCB](../industries/banks/MCB/research.md) | banks | neutral | $82.32 | 2026-12-24 | $90.67 | **$59.47** | 38.4% above | 12.2% | 11.9% | 6.7% | P/B 1.04x | 2026-12-23 |
 |  | [XPEL](../industries/autos/XPEL/research.md) | autos | positive | $35.46 | 2026-12-24 | $49.20 | **$25.59** | 38.6% above | 12.3% | 39.9% | 17.5% | EV/OE 16.3x | 2026-12-22 |
