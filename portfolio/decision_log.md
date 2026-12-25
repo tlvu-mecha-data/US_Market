@@ -5344,3 +5344,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: check the 8-K list after the last quarterly report before valuing anything. The biggest fact here came six weeks after quarter-end and is in no annual or quarterly report.
 - To learn from: if savings show by mid-2027 with book down no more than 7%, ~$46 was the right price and we were too careful. If property loans follow oil, Watch was too kind.
 - Review: Jan 15 2027 votes, then Q4 2026 results in the second half of January.
+
+## 2026-12-25 — HBAN (Huntington Bancshares) — full 10-year deep dive (Duet): Watch, buy $10.81 → $10.69, wait
+
+- Price $13.59 (Dec 24 close), 27% above. Value $16.54 (bear $11.63, bull $22.53), MOS 35% (was 30%), about 14% a year expected in the base case.
+- Main finding: it grows with new shares. 795M shares in 2015, 2,015M now, 1,313M of them handed out for four banks. Company profit 3.2 times, profit per share +5.6% a year, tangible book per share +3.7%. Kept money earned 11 cents per dollar.
+- Expected and not found: profit propped up by written-down loans. Discount income is $11M a quarter against $49M of purchase write-offs. New accounting puts most of the discount into reserves.
+- Normal EPS $1.50 (twelve months $1.22 with merger costs). The 2027 promise is $1.75-1.83, down from ~$2.00 fourteen months ago. If it is met and lasts, the same rule gives ~$13.46.
+- Lean study corrected: preferred stock counted as common in its return figures, tangible book allowed kept money to earn 16%, $2.3B of bond losses outside book were missed. Moved to common book less those losses ($13.65) at 11%.
+- Gates: no open order. Stress test fails by ~$1.0B ($5.7B against $4.8B a year); the $3.4B reserve covers it. Uninsured deposits 32%. Loans that stopped paying nearly doubled in nine months.
+- 2007-09: $3.1B lost in 2009, 347M shares issued, most at ~$3.71. A repeat of those losses should not need a rescue today, but the worst year would take all profit.
+- Hacking claim of Dec 10 2026: nothing confirmed about client data. Not in the numbers.
+- Lesson: for a bank that buys with shares, use common book with goodwill in it. Tangible book makes every purchase look free.
+- To learn from: if 2027 comes in at ~$1.80 with low losses, $13.59 was already the 20% price and we were too careful.
+- Review: Q4 2026 results, second half of January 2027.

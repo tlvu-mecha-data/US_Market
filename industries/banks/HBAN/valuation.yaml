@@ -1,87 +1,104 @@
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = COMMON book value per share (preferred stock left out). USD; price USD/share.
 ticker: HBAN
-name: Huntington Bancshares Incorporated
+name: Huntington Bancshares Inc
 industry: banks
 type: financial
 status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: SEC companyfacts FY2015-FY2025 (cached banks yearly CSV, peer metrics); Webull Q3 2026 balance sheet and Dec 22 snapshot (TTM EPS $1.22, price)
-notes: 'Lean deep dive 2026-12-22 (Duet S&P 500 lane). Midwest regional bank that bought Veritex and Cadence (Texas/South) with stock in 2025-26; shares ~1.50B -> 2.02B. Valued on TANGIBLE common book:
-  equity $32.18B less preferred $2.88B, goodwill $9.53B, intangibles $1.73B = $18.04B / 2,015m = $8.95. 10-yr ROE avg 12.1%, worst 7.7%; per-share retained test 5.5c (fails). Normal ROTCE 16% [Inference].
-  Filing check 2026-12-22 (Duet): Q3 2026 release (PR Newswire via Morningstar): tangible book per common share $9.47 ($9.65 in Q2), diluted EPS $0.33 ($0.38 adjusted), ROTCE 14.6% (16.6% adjusted), net
-  charge-offs 0.31%, NPA 0.90%, CET1 10.1% (8.9% including bond losses). Model now uses the reported TBV.'
+updated: '2026-12-25'
+source: 10-K FY2009, FY2015-FY2025, 10-Q Q3 2026 (Q1 and Q2 in part), Q3 2026 deck, proxy 2026 (SEC and company site); OCC order search; Federal Reserve order of Oct 3 2025; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+  Common book $14.54 at 2026-09-30 less $0.89 a share of after-tax loss on bonds held at cost = $13.65. The $2.9B preferred is not counted. Book includes $9.5B of goodwill.
+  Normal EPS $1.50: Q3 2026 at a yearly rate without merger costs, purchase discounts and intangible write-offs, half of the $150M savings still promised,
+  loan losses 0.30% of loans plus reserves for 5% growth, tax 19.5%, $164M preferred dividends, 2,047M shares.
+  Normal ROE 11.0% = 1.50 / 13.65 (10.8% average on start-of-year book 2016-25). Retention 59% (dividend $0.62); buybacks near book value count as kept.
+  Exit P/B 1.15x on this book = 10.5 times normal profit (today 9.1; peers about 10 to 11).
+  Margin of safety 35% (was 30%): stress test fails, loans to other lenders grew fast, 39% more shares for two purchases in under a year, problem loans rising.'
 market:
   price: 13.59  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 2030
+  diluted_shares_m: 2047
 history:
 - year: 2015
-  net_income: 693.0
-  dividends: 193.0
-  buybacks_net: 0
-  equity_end: 6595.0
+  revenue: null
+  net_income: 0.81
+  dividends: 0.25
+  buybacks_net: null
+  equity_end: 7.81
 - year: 2016
-  net_income: 712.0
-  dividends: 245.0
-  buybacks_net: 0
-  equity_end: 10308.0
+  revenue: null
+  net_income: 0.7
+  dividends: 0.29
+  buybacks_net: null
+  equity_end: 8.51
 - year: 2017
-  net_income: 1186.0
-  dividends: 349.0
-  buybacks_net: 0
-  equity_end: 10814.0
+  revenue: null
+  net_income: 1.0
+  dividends: 0.35
+  buybacks_net: null
+  equity_end: 9.09
 - year: 2018
-  net_income: 1393.0
-  dividends: 514.0
-  buybacks_net: 0
-  equity_end: 11102.0
+  revenue: null
+  net_income: 1.2
+  dividends: 0.5
+  buybacks_net: null
+  equity_end: 9.46
 - year: 2019
-  net_income: 1411.0
-  dividends: 597.0
-  buybacks_net: 0
-  equity_end: 11795.0
+  revenue: null
+  net_income: 1.27
+  dividends: 0.58
+  buybacks_net: null
+  equity_end: 10.38
 - year: 2020
-  net_income: 817.0
-  dividends: 614.0
-  buybacks_net: 0
-  equity_end: 12993.0
+  revenue: null
+  net_income: 0.69
+  dividends: 0.6
+  buybacks_net: null
+  equity_end: 10.62
 - year: 2021
-  net_income: 1295.0
-  dividends: 750.0
-  buybacks_net: 0
-  equity_end: 19297.0
+  revenue: null
+  net_income: 0.9
+  dividends: 0.605
+  buybacks_net: null
+  equity_end: 11.91
 - year: 2022
-  net_income: 2238.0
-  dividends: 897.0
-  buybacks_net: 0
-  equity_end: 17731.0
+  revenue: null
+  net_income: 1.45
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 10.79
 - year: 2023
-  net_income: 1951.0
-  dividends: 900.0
-  buybacks_net: 0
-  equity_end: 19353.0
+  revenue: null
+  net_income: 1.24
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 11.71
 - year: 2024
-  net_income: 1940.0
-  dividends: 903.0
-  buybacks_net: 0
-  equity_end: 19740.0
+  revenue: null
+  net_income: 1.22
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 12.21
 - year: 2025
-  net_income: 2211.0
-  dividends: 908.0
-  buybacks_net: 0
-  equity_end: 24342.0
+  revenue: null
+  net_income: 1.39
+  dividends: 0.62
+  buybacks_net: null
+  equity_end: 13.79
 financial:
-  bvps: 9.47
-  sustainable_roe: 0.16
-  retention: 0.4
-  eps_normalized: 1.43
-  growth_1_5: 0.05
+  bvps: 13.65
+  sustainable_roe: 0.11
+  retention: 0.59
+  eps_normalized: 1.50
+  growth_1_5: 0.06
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.5
+  exit_pb: 1.15
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.3
+  margin_of_safety: 0.35
