@@ -208,6 +208,8 @@ normalise earnings and apply the 30% margin of safety; BKE is the most likely to
 Watch only, no deep dive planned: GAP, AEO, SIG (fashion and jewellery cyclicals with loss years); AN, PAG, LAD, KMX (car
 dealers: 2–4% margins, floor-plan and car-loan debt, 2021-23 peak earnings).
 
+Where dealers earn their gross profit, how service held up in 2008-09, and a check of the Pabrai dealership video: `car_dealers_pabrai_video.md`.
+
 ## 5. Companies in this folder
 
 | Ticker | Status | Buy price | Research |
