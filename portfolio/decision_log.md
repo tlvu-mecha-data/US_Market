@@ -5409,3 +5409,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a company stops publishing a number, look for what it pays to hold that number up. Here it is the loans to advisers.
 - To learn from: if profit holds above $4.2B through 2027 with adviser loans flat, we were too careful and ~$400 was the right price.
 - Review: Q4 2026 results, late January 2027.
+
+## 2026-12-25 — AGO (Assured Guaranty Ltd.) — full 10-year deep dive (Duet): Watch $52.27 → Too hard for now, reference $31.96
+
+- Price $65.98 (Dec 24 close), about twice the reference. Value $49.16 (weak $25.68, good $71.16), MOS 35%, about 8% a year expected.
+- Main finding: creditors of Thames Water offered on Dec 1 2026 to write off 40% of the senior debt class AGO insures $2.4B of. Up to ~$960M, ~$16 a share after tax. Its books expect $132M on all non-US public debt. No source says how insured bonds are treated.
+- Buybacks went from $500M a year to $10M in Q3 2026 and none in October. The old file's "keep 90%" stood for buybacks below book.
+- Total adjusted book value was flat for ten years (8,396 to 8,424) while the share count fell 67% and 5,140 was paid out, 102% of profit.
+- Normal profit ~$4.90 a share, 4% on book. Ten-year ROE of 8.5% holds takeover gains, a business sale, a tax credit and a court win.
+- Old mortgage bonds gave back 1,102 in 2015-24 and hid what everything else cost: 176 a year.
+- In 2008-12 the share count rose 143%, with shares sold at $11.
+- Lesson: for an insurer of debt, look at gross payouts and assumed recoveries, not the net loss figure. AGO's net $93M is $3,147M out less $3,054M back.
+- Lesson: read news on the largest weak names after the last report. The Thames offer came four weeks after the Q3 filing.
+- To learn from: if Thames settles with insured bonds made whole and AGO passes $100 by the end of 2028, we were too careful.
+- Review: after the Jan 13 2027 court hearing on Thames, and Q4 results in late February 2027.

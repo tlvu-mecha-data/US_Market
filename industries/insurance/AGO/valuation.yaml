@@ -1,91 +1,44 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. Edited by hand 2026-12-25 (full deep dive); do NOT regenerate.
+# History is PER SHARE: net_income = diluted EPS, dividends = DPS, equity_end = book value per share, all from the 10-Ks. USD.
 ticker: AGO
 name: Assured Guaranty Ltd.
 industry: insurance
 type: financial
-status: watch
-too_hard_reason: ''
-risk: medium
+status: too_hard
+too_hard_reason: 'Guarantees $450B of other people''s debt payments on ~$5.9B of statutory money. The December 2026 rescue plan for Thames Water writes off 40% of the debt class AGO insures ($2.4B), up to ~$960M, against $132M expected on all its non-US public debt and $113M net on everything; how insured bonds are treated is not told. Total expected loss assumes 97% of payouts on weak deals come back, and its own ratings lagged (Thames BBB at end 2023, B a year later)'
+risk: high
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: 'TTM EPS $7.06 (9.2x), book $122.92/share (0.53x), dividend $1.52 (2.3%). ROE on start-of-year book 2-14% 2016-25 (~8% average) on a very conservative balance sheet. The main lever is buybacks well
-  below book: diluted shares fell from 134m (2016) to ~44m (2026), so book per share rose from $50.76 to $125.33 (~10% a year) even with modest ROE. Company''s ''adjusted book value'' adds unearned premiums
-  [Reference, not checked], which would make the discount larger. ''keep'' set high (0.9) because buybacks below book add more to book per share than retaining the money would. Normal ROE 8%.'
+updated: '2026-12-25'
+source: 10-K FY2015-FY2025 (key parts), 10-Q Q1-Q3 2026, proxy 2026 (sec.gov); company release Dec 23 2026; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Reference numbers only while Too hard.
+  Normal EPS ~$4.92 = 4% of book: premiums earned $385M, bond income $390M, funds $65M, other $25M, losses $115M a year (ten-year average booked $103M, $176M without mortgage-bond gains that are over), costs $385M, commissions $20M, interest $88M, tax 17%, 44.0M shares = $4.85, rounded.
+  Reported EPS holds one-offs: 2023 Sound Point sale $262M and Bermuda tax credit $189M, 2025 Lehman win $103M, 2016-17 takeover gains and refundings.
+  Retention 0 and growth 0: all normal profit (~$213M) is about what regulators let up after interest and head office (~$236M). Buybacks fell from $500M a year to $10M in Q3 2026. Exit P/B 0.55 (now 0.54, ten-year average 0.65). Margin 35%.
+  A 40% Thames loss would cost ~$16 a share after tax and is NOT in the base case. Earlier file: ROE 8%, 90% kept, growth 3%, exit 0.7.'
 market:
   price: 65.98  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 44.0
 history:
-- year: 2016
-  revenue: null
-  net_income: 6.56
-  dividends: 0.52
-  buybacks_net: null
-  equity_end: 50.76
-- year: 2017
-  revenue: null
-  net_income: 5.96
-  dividends: 0.57
-  buybacks_net: null
-  equity_end: 58.88
-- year: 2018
-  revenue: null
-  net_income: 4.67
-  dividends: 0.64
-  buybacks_net: null
-  equity_end: 63.15
-- year: 2019
-  revenue: null
-  net_income: 4.01
-  dividends: 0.72
-  buybacks_net: null
-  equity_end: 71.1
-- year: 2020
-  revenue: null
-  net_income: 4.19
-  dividends: 0.8
-  buybacks_net: null
-  equity_end: 85.57
-- year: 2021
-  revenue: null
-  net_income: 5.24
-  dividends: 0.88
-  buybacks_net: null
-  equity_end: 93.1
-- year: 2022
-  revenue: null
-  net_income: 1.97
-  dividends: 1.0
-  buybacks_net: null
-  equity_end: 85.81
-- year: 2023
-  revenue: null
-  net_income: 12.4
-  dividends: 1.12
-  buybacks_net: null
-  equity_end: 101.62
-- year: 2024
-  revenue: null
-  net_income: 6.92
-  dividends: 1.24
-  buybacks_net: null
-  equity_end: 108.8
-- year: 2025
-  revenue: null
-  net_income: 10.25
-  dividends: 1.36
-  buybacks_net: null
-  equity_end: 125.33
+  - {year: 2015, net_income: 7.08, dividends: 0.48, buybacks_net: null, equity_end: 43.96}
+  - {year: 2016, net_income: 6.56, dividends: 0.52, buybacks_net: null, equity_end: 50.82}
+  - {year: 2017, net_income: 5.96, dividends: 0.57, buybacks_net: null, equity_end: 58.95}
+  - {year: 2018, net_income: 4.68, dividends: 0.64, buybacks_net: null, equity_end: 63.23}
+  - {year: 2019, net_income: 4.00, dividends: 0.72, buybacks_net: null, equity_end: 71.18}
+  - {year: 2020, net_income: 4.19, dividends: 0.80, buybacks_net: null, equity_end: 85.66}
+  - {year: 2021, net_income: 5.23, dividends: 0.88, buybacks_net: null, equity_end: 93.19}
+  - {year: 2022, net_income: 1.92, dividends: 1.00, buybacks_net: null, equity_end: 85.80}
+  - {year: 2023, net_income: 12.30, dividends: 1.12, buybacks_net: null, equity_end: 101.63}
+  - {year: 2024, net_income: 6.87, dividends: 1.24, buybacks_net: null, equity_end: 108.80}
+  - {year: 2025, net_income: 10.26, dividends: 1.36, buybacks_net: null, equity_end: 125.32}
 financial:
-  bvps: 122.92
-  sustainable_roe: 0.08
-  retention: 0.9
-  terminal_growth: 0.03
-  discount_rate: 0.1
-  exit_pb: 0.7
+  bvps: 122.91
+  sustainable_roe: 0.04
+  retention: 0.0
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  exit_pb: 0.55
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.3
+  target_return: 0.20
+  margin_of_safety: 0.35

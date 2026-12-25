@@ -165,8 +165,9 @@ paper; next candidates for a deep dive (risk: US house prices, credit cycle).
 
 **Too hard:** life insurers with opaque, long-dated balance sheets and failed retained tests (MET, PRU, CRBG, LNC, BHF, JXN,
 GNW, EQH, FG, VOYA, CNO, UNM); AIG (decade of restructuring, ROE 3%); Florida/California homeowner cat writers (HCI, UVE,
-HRTG, SLDE, AII, ACIC, MCY); loss-making insurtechs (LMND, ROOT, HIPO, GSHD negative equity); MBIA (MBI); AGO (insures
-municipal and Puerto Rico debt, hard to judge).
+HRTG, SLDE, AII, ACIC, MCY); loss-making insurtechs (LMND, ROOT, HIPO, GSHD negative equity); MBIA (MBI); AGO (guarantees
+bonds; a 40% write-off proposed at Thames Water could cost ~3 years of normal profit, buybacks nearly stopped; reference $31.96,
+see `AGO/research.md`).
 
 ## 5. Method notes
 
