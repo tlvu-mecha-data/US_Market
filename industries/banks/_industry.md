@@ -130,7 +130,9 @@ BPOP, FBP, CASH (fintech partnerships, high provisions), FCNCA (SVB purchase gai
 year, bond-book losses), ZION and WAL (2023 deposit runs; WAL heavy uninsured/mortgage-warehouse deposits; WAL has since moved
 to Watch, $52.36, see `WAL/research.md`), FLG (former NYCB,
 losses), small banks with big office-property books,
-NPB (one program lending to mortgage companies grew ~4x in under three years on thin capital; reference $12.31, see `NPB/research.md`).
+NPB (one program lending to mortgage companies grew ~4x in under three years on thin capital; reference $12.31, see `NPB/research.md`),
+OZK (large construction loans grew 13-27% a year in 2022-24, one loan at 16% of common equity, untested company loans; reference $33.48,
+see `OZK/research.md`).
 
 ## 4. Method notes
 

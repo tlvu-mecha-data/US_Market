@@ -1,5 +1,18 @@
 
 
+## 2026-12-25 — OZK (Bank OZK) — full 10-year deep dive (Duet): Watch at $37.97 → Too hard for now, reference price $33.48
+
+- Price $44.21 (Dec 24 close), 32% above. Value ~$57 (weak ~$32, good ~$77), MOS 40%, about 13% a year expected in the base case.
+- Why Too hard: bank gate 1. Loans grew 13.5%, 27.3% and 13.3% in 2022-24, led by large construction loans, and those loans are now the ones going wrong. A second book, loans to companies, went from $2.6B to $8.6B in 21 months and is too new to judge.
+- Main finding: stopped loans fell to $89M only because the bank took the buildings. Together they went from $229M to $510M in a year. The reserve fell $58.5M in the same year.
+- One life science loan in San Diego, up to $915M, is 16% of common equity. Offices and life science were 82% of common equity at the end of 2025.
+- 29% of 2025 net interest income was interest that borrowers paid out of the bank's own loans; 711 loans were changed or extended in 17 quarters. "Not late" says little here.
+- Why the number is lower: normal EPS $5.60 (0.60% loan losses, the 25-year average is 0.30%), 0.9x book when we sell, MOS 30% → 40%. The old file also counted the preferred stock as common book in 2021-25, and its 23 cents per kept dollar started from the 2020 provision year; ten years give 13 cents.
+- For it: no regulator order ever, no loss year since at least 2000, tangible equity 12% of assets, watch-list loans down by half last quarter, 23.2M shares bought back at ~$42.
+- Lesson: for a construction lender, add stopped loans and buildings taken back before calling loan quality better, and ask how much interest income the bank paid to itself.
+- To learn from: if losses drop to 0.3% in 2027 and the shares pass $60, the careful loan design was the real story and the gate cost us ~20% a year.
+- Review: Q4 2026 results, about January 20-21, 2027.
+
 ## 2026-12-25 — STRA (Strategic Education) — full 10-year deep dive (Duet): Watch, buy $43.69 → $40.16, wait
 
 - Price $50.85 (Dec 24 close), 27% above. Value ~$77 (weak ~$42, good ~$110), MOS 40% (was 35%), about 13% a year expected in the base case, about -3% in the weak one.
