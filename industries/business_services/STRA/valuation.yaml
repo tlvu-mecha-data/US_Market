@@ -1,60 +1,62 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
-
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full 10-year deep dive 2026-12-25. Segment build-up and cases: data/cases_2026-12-25.py.
 ticker: "STRA"
 name: "Strategic Education, Inc."
 industry: "business_services"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # no debt, steady cash, but US enrollment slipping, federal aid rules, Australia visa caps (Torrens write-down), Feb 2026 data breach; MOS 35%
-tailwind: neutral
-updated: "2026-12-23"
-source: "Webull annual statements FY2019-FY2025 and quarters Q4 2025-Q3 2026; Q3 2026 results from STRA's 8-K ex. 99.1 (Nov 5, 2026, sec.gov stored copy). SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $325.1M (+1.6%); USHE $213.7M (+0.3%), op. margin 10.3%; ANZ (Torrens) $68.6M (-7.2% constant currency), 15.8%; Education Technology Services $42.8M (+11.9%), 42.5%. $134.1M non-cash impairment of Torrens goodwill/intangibles (international student limits). GAAP net loss $98.3M; adj. EPS $1.72. Enrollment USHE 84,725 (-1.1%; employer-affiliated 34.7%, healthcare 54%), ANZ 17,101 (-9.1%). 9M 2026: CFO $173.5M, capex $36.8M ($44.8M incl. cloud), FCF $136.7M, SBC $16.0M, buybacks $101.3M (1.26M shares). Dividend $0.60/qtr. Cash $138.6M, no debt (30 Sep 2026). No 2027 guidance."
+risk: high                 # one payer (federal aid) behind 88% of Strayer's and 68% of Capella's cash revenue; earnings test from 2028-29; ~15,000 loan-forgiveness claims; no debt. MOS 40%
+tailwind: headwind
+updated: "2026-12-25"
+source: "10-Ks FY2015-FY2025 (all opened, key parts read), 10-Q Q3 2026, 10-Q Q2 2026 (balance sheet), 2026 proxy (parts), Q3 2026 call; Webull price. See research.md section 12."
+notes: "Full deep dive 2026-12-25 (Duet): buy price cut from $43.69. Strayer lost 42% of its students since 2019; Capella stopped growing in 2025; Strayer at 87.98% against the 90% federal-money limit (89.64% in 2024). Torrens cost $658M, earned ~4% a year after tax, $134.1M written off. Profit split and program risk in research.md."
 
 market:
   price: 50.85  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 21.0   # Q3 2026 diluted average 21.03M (Webull); 21.9M shares listed incl. unvested restricted stock
+  diluted_shares_m: 21.461   # Q3 2026 adjusted diluted average (10-Q). The old 21.0 was the basic count of a loss quarter
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0     # campus/office leases left out: rent is inside owner earnings. TODO: amount from the 10-K
-  cash: 134
-  short_term_investments: 5
-  operating_cash_needed: 60    # tuition received ahead; ~$143M other current liabilities [Inference]
+  lease_liabilities: 0     # leases 102.9: rent is already a cost inside owner earnings, so not counted again
+  cash: 126.6
+  short_term_investments: 12.0
+  operating_cash_needed: 69.9  # 60 for tuition received ahead (contract liabilities 143) + 9.9 Torrens back pay booked but not paid, after tax [Inference]
   minority_interest: 0
   non_operating_assets: 0
 
-history:
-  - {year: 2019, revenue: 997, net_income: 81, dividends: 47, buybacks_net: 0, equity_end: 1463, d_and_a: 105, capex: 39, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2020, revenue: 1028, net_income: 86, dividends: 56, buybacks_net: -220, equity_end: 1748, d_and_a: 109, capex: 47, sbc: , interest_expense: 1, other_adjustments: 0}
-  - {year: 2021, revenue: 1132, net_income: 55, dividends: 59, buybacks_net: 6, equity_end: 1714, d_and_a: 103, capex: 49, sbc: , interest_expense: 4, other_adjustments: 0}
-  - {year: 2022, revenue: 1065, net_income: 47, dividends: 59, buybacks_net: 40, equity_end: 1636, d_and_a: 63, capex: 43, sbc: , interest_expense: 6, other_adjustments: 0}
-  - {year: 2023, revenue: 1133, net_income: 70, dividends: 59, buybacks_net: 10, equity_end: 1653, d_and_a: 57, capex: 37, sbc: , interest_expense: 7, other_adjustments: 0}
-  - {year: 2024, revenue: 1220, net_income: 113, dividends: 59, buybacks_net: 12, equity_end: 1662, d_and_a: 44, capex: 41, sbc: , interest_expense: 4, other_adjustments: 0}
-  - {year: 2025, revenue: 1268, net_income: 127, dividends: 58, buybacks_net: 139, equity_end: 1646, d_and_a: 48, capex: 44, sbc: , interest_expense: 1, other_adjustments: 0}
+history:   # 10-Ks. sbc is shown only; it is already inside net income. Capex 2016-18 was 13.2, 18.1, 27.5; left blank because D&A was not taken down
+  - {year: 2016, revenue: 441.1, net_income: 34.8, dividends: 0, buybacks_net: 0, equity_end: 188.4, d_and_a: , capex: , sbc: 10.8, interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 454.9, net_income: 20.6, dividends: 11.4, buybacks_net: 0, equity_end: 209.2, d_and_a: , capex: , sbc: 11.6, interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 634.2, net_income: -15.7, dividends: 27.8, buybacks_net: 0, equity_end: 1425.2, d_and_a: , capex: , sbc: 15.5, interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 997.1, net_income: 81.1, dividends: 46.6, buybacks_net: 0, equity_end: 1462.7, d_and_a: 104.9, capex: 38.7, sbc: 12.2, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 1027.7, net_income: 86.3, dividends: 56.0, buybacks_net: -220.0, equity_end: 1748.3, d_and_a: 109.2, capex: 46.8, sbc: 14.6, interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 1131.7, net_income: 55.1, dividends: 59.0, buybacks_net: 5.9, equity_end: 1714.0, d_and_a: 103.4, capex: 49.4, sbc: 18.1, interest_expense: 4, other_adjustments: 0}
+  - {year: 2022, revenue: 1065.5, net_income: 46.7, dividends: 59.2, buybacks_net: 40.1, equity_end: 1635.8, d_and_a: 63.1, capex: 43.2, sbc: 21.8, interest_expense: 6, other_adjustments: 0}
+  - {year: 2023, revenue: 1132.9, net_income: 69.8, dividends: 58.8, buybacks_net: 10.0, equity_end: 1652.5, d_and_a: 57.3, capex: 36.9, sbc: 19.8, interest_expense: 7, other_adjustments: 0}
+  - {year: 2024, revenue: 1219.9, net_income: 112.7, dividends: 59.0, buybacks_net: 11.5, equity_end: 1662.5, d_and_a: 44.4, capex: 40.6, sbc: 25.6, interest_expense: 4, other_adjustments: 0}
+  - {year: 2025, revenue: 1268.2, net_income: 126.6, dividends: 57.5, buybacks_net: 138.9, equity_end: 1646.4, d_and_a: 48.4, capex: 44.3, sbc: 23.0, interest_expense: 1, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 120   # DEEPEST LOOK Dec 23 [Inference]: 2027 guided flat revenue with opex up ~2% (about $23M less operating profit, ~$17M after tax) and lower margins; last-4-quarter FCF less stock pay ~$141M is the high end. Was 135.   # UNLEVERED (no debt), after SBC. 2025: CFO $198M - capex $44M = $154M, less SBC ~$23M and capitalized cloud
-                                   # spending ~$8M = ~$123M; 9M 2026 FCF $136.7M less SBC $16M = ~$121M (full year ~$150-160M less SBC ~$21M).
-                                   # Net income ex-impairment 2025-26 ~$127-135M. Use $135M. [Inference]
+  normalized_owner_earnings: 125   # [Inference] UNLEVERED, after tax and stock pay, no interest income. 2027: US schools 86 + education technology 75 + Australia 29
+                                   # - yearly restructuring 12 = 178 before tax; x 71% = 126.4 in year 1. 2026 runs at ~216 before restructuring; management guides
+                                   # flat revenue and costs +2% for 2027. Cash check: last 4 quarters 212.7 - capex 49.0 - stock pay ~22 = ~141, less ~20 for 2027.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.27
-  growth_1_5: 0.02                 # [Inference] USHE enrollment -1%, ANZ -9%, ETS +12%; management says growth resumes ~2028
-  growth_6_10: 0.03
+  tax_rate: 0.29
+  growth_1_5: 0.012                # [Inference] matches data/cases: US -9% and -7% in 2029-30 as some Capella graduate programs lose loans; education technology +5%; Australia +3%
+  growth_6_10: 0.028
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.95               # [Fact-based] dividend ~$50M/yr + buybacks ~$100-140M/yr, about all free cash flow
+  payout_ratio: 0.95               # dividend ~$53M + buybacks have been at or above all free cash flow in 2025-26
   holding_years: 5
-  exit_ev_oe: 9                    # [Inference] shrinking-enrollment for-profit school; ~7.5x today
+  exit_ev_oe: 8                    # [Inference] same multiple as today: no re-rating counted. Was 9
   target_return: 0.20
-  margin_of_safety: 0.35
+  margin_of_safety: 0.40
   buy_price_override:
