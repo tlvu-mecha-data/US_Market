@@ -5971,3 +5971,19 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: after a bank purchase in 2025, compare the data provider's four quarters with the company's restated ones before using last-12-month profit.
 - To learn from: if the order ends in 2027 and profit stays above $3.60 a share without purchase income, we were too careful.
 - Review: Q4 results, second half of January 2027.
+
+## 2026-12-25 — ZTS (Zoetis) — full 10-year deep dive (Duet): Watch, buy $63.42 → $36.76, wait
+
+- Price $84.35 (Dec 24 close), 129% above. Value $62 (weak $25, good $93), MOS 40% (the 20%-a-year rule sets the price), risk high. ~4% a year in the base case (9% if today's multiple holds), 15% in the good one, -10% in the weak one.
+- Main finding: it is losing share in its two best products, not only seeing fewer vet visits. US pet sales -10% in nine months of 2026, itch drugs -16% in Q3. Elanco grew pet sales 14% with prices +5% in the same quarter; Zoetis's prices fell 1%, the first fall in ten years.
+- Adjusted profit guide for 2026: about $3.0B in February, $2.6B in November. The second half runs at about $2.4B a year. We use $2.5B.
+- Main US patents (FDA list): Apoquel 2030, 2031, 2033; Simparica 2032, 2033. Draxxin lost 66% of US sales in five years after copies.
+- Why lower: growth 2.5%/1.5%/2.5% instead of 6%/4.5%/3%, sale at 13x instead of 18x. Profit and debt changed little.
+- Buybacks $12.8B since 2015 at ~$120, $1.8B of it from a convertible note at ~$124. Kept dollar ~13 cents per share since 2015.
+- For it: farm animals +11%, pets abroad +8%, no loss year, stock pay under 1% of sales and left in as a cost, 2023 stock award paid zero.
+- Open: US tax claim ~$450M plus interest, European charges expected early 2027 (press; not in the 10-Q's legal note), shareholders' suit.
+- Why not Too hard: products, rivals and patent dates are clear. It moves there if US pet sales fall 8% or more again in 2027.
+- Lesson: when price makes more than half of a company's growth for three years, check the volume before calling the growth normal.
+- Lesson: read a rival's quarter beside the company's. "Weak market" and "lost share" look the same from inside.
+- To learn from: if adjusted profit passes $2.9B in 2028, we were too careful.
+- Review: Q4 results and 2027 guide, mid-February 2027.

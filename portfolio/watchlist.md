@@ -44,7 +44,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BCSF](../industries/asset_managers_brokers/BCSF/research.md) | asset_managers_brokers | neutral | $10.13 | 2026-12-24 | $11.78 | **$7.66** | 32.3% above | 19.1% | 10.2% | — | P/B 0.61x | 2026-12-23 |
 |  | [CIG](../industries/utilities/CIG/research.md) | utilities | neutral | $1.90 | 2026-12-24 | $2.92 | **$1.44** | 32.4% above | 11.9% | 23.1% | 11.2% | P/B 1.01x | 2026-12-22 |
 |  | [PFBC](../industries/banks/PFBC/research.md) | banks | neutral | $89.27 | 2026-12-24 | $121.47 | **$67.16** | 32.9% above | 12.9% | 20.4% | 19.1% | P/B 1.34x | 2026-12-25 |
-|  | [ZTS](../industries/pharma_biotech/ZTS/research.md) | pharma_biotech | neutral | $84.35 | 2026-12-24 | $93.85 | **$63.42** | 33.0% above | 14.2% | 51.9% | 47.5% | EV/OE 16.1x | 2026-12-21 |
 |  | [BBDC](../industries/asset_managers_brokers/BBDC/research.md) | asset_managers_brokers | neutral | $8.27 | 2026-12-24 | $9.55 | **$6.21** | 33.2% above | 14.5% | 7.3% | -6.3% | P/B 0.76x | 2026-12-23 |
 |  | [CARG](../industries/internet_platforms/CARG/research.md) | internet_platforms | tailwind | $33.19 | 2026-12-24 | $39.99 | **$24.91** | 33.2% above | 12.2% | 16.6% | — | EV/OE 15.3x | 2026-12-18 |
 |  | [ACN](../industries/it_services/ACN/research.md) | it_services | neutral | $225.76 | 2026-12-24 | $250.28 | **$169.43** | 33.2% above | 12.6% | 29.7% | — | EV/OE 14.9x | 2026-12-18 |
@@ -985,6 +984,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CASS](../industries/business_services/CASS/research.md) | business_services | neutral | $47.48 | 2026-12-24 | $29.59 | **$20.72** | 129.2% above | 3.8% | — | — | P/B 2.69x | 2026-12-23 |
 |  | [GFS](../industries/semiconductors/GFS/research.md) | semiconductors | tailwind | $37.66 | 2026-12-24 | $25.60 | **$16.43** | 129.3% above | -2.3% | 8.5% | — | EV/OE 23.3x | 2026-12-22 |
 |  | [ELV](../industries/healthcare_services/ELV/research.md) | healthcare_services | neutral | $387.53 | 2026-12-24 | $455.06 | **$168.95** | 129.4% above | 6.7% | 16.0% | 10.1% | EV/OE 16.5x | 2026-12-22 |
+|  | [ZTS](../industries/pharma_biotech/ZTS/research.md) | pharma_biotech | neutral | $84.35 | 2026-12-24 | $62.33 | **$36.76** | 129.4% above | 4.0% | 51.9% | 47.5% | EV/OE 16.8x | 2026-12-25 |
 |  | [SNPS](../industries/software/SNPS/research.md) | software | tailwind | $425.73 | 2026-12-24 | $253.38 | **$185.55** | 129.4% above | 2.5% | 8.8% | -35.9% | EV/OE 36.9x | 2026-12-22 |
 |  | [CLS](../industries/tech_hardware/CLS/research.md) | tech_hardware | tailwind | $228.99 | 2026-12-24 | $173.72 | **$99.70** | 129.7% above | -2.0% | — | 79.0% | EV/OE 28.5x | 2026-12-22 |
 |  | [MGEE](../industries/utilities/MGEE/research.md) | utilities | tailwind | $75.98 | 2026-12-24 | $44.03 | **$33.02** | 130.1% above | 4.4% | 10.7% | 13.7% | P/B 1.94x | 2026-12-22 |

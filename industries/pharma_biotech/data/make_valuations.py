@@ -11,7 +11,11 @@ A = yaml.safe_load(open(Path(__file__).parent / "assumptions.yaml"))
 def m(x):
     return None if pd.isna(x) else round(float(x) / 1e6, 1)
 
+SKIP = {"ZTS"}  # full 10-year deep dives: valuation.yaml there is hand-made, do not overwrite
+
 for t, a in A.items():
+    if t in SKIP:
+        continue
     d = Y[Y.t == t].tail(12)
     hist = []
     for _, r in d.iterrows():

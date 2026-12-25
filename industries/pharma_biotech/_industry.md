@@ -91,7 +91,8 @@ Biotechs with few profit years show odd ratios (n/m). Foreign filers (NVO, AZN, 
 - [Fact] Retained earnings test: JNJ 25c, LLY 55c, MRK 44c per share pass; AMGN 14c, VRTX 10c, ZTS 15c, IDXX 13c fail - the
   last three mostly because of buybacks at high prices or idle cash, not bad businesses.
 - [Inference] Animal health is the best corner for our rules: no Medicare law, loyal vets, ROE 50-60%. ZTS fell ~38% in 2026
-  on weaker vet visits and is the only big name near a buy price.
+  on weaker vet visits and is the only big name near a buy price. **Corrected 2026-12-25 (full study):** rivals took share too, the buy price is
+  now $36.76, and it is no longer near.
 - [Inference] Small/mid profitable biotechs (NBIX, EXEL, HALO, CORT, TGTX, ADMA, KRYS, ACAD) mostly have 1-2 drugs and few profit
   years: Watch not now at best.
 
@@ -99,7 +100,7 @@ Biotechs with few profit years show odd ratios (n/m). Foreign filers (NVO, AZN, 
 
 | Ticker | Price | Buy price | Intrinsic | EV/OE | Exp. return/yr | Note |
 |---|---|---|---|---|---|---|
-| ZTS | 80.33 | **64** | 95 | 15x | ~15% | closest; animal health, guidance cut 2026 |
+| ZTS | 84.35 (Dec 24) | **36.76** | 62 | 16.8x | ~4% | Full deep dive Dec 25: US pet sales -10% in 2026, rivals taking share, main patents end 2030-33 |
 | UTHR | 561.23 | **334** | 514 | 19x | ~5% | PAH niche, Yutrepia competition |
 | VRTX | 524.96 | **233** | 333 | 33x | ~2% | CF monopoly |
 | ABBV | 285.17 | **113** | 216 | 22x | ~1.5% | Humira replaced |
