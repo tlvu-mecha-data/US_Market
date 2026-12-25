@@ -37,7 +37,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EDU](../industries/business_services/EDU/research.md) | business_services | headwind | $44.81 | 2026-12-24 | $59.83 | **$34.63** | 29.4% above | 13.0% | 2.4% | — | EV/OE 10.8x | 2026-12-24 |
 |  | [EWBC](../industries/banks/EWBC/research.md) | banks | neutral | $114.85 | 2026-12-24 | $135.52 | **$88.70** | 29.5% above | 13.5% | 17.8% | 20.3% | P/B 1.74x | 2026-12-19 |
 |  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $112.23 | 2026-12-24 | $139.91 | **$86.37** | 29.9% above | 12.5% | 25.1% | — | EV/OE 11.4x | 2026-12-25 |
-|  | [SPFI](../industries/banks/SPFI/research.md) | banks | neutral | $37.16 | 2026-12-24 | $44.84 | **$28.58** | 30.0% above | 13.6% | 14.3% | 7.2% | P/B 1.12x | 2026-12-23 |
 |  | [JOUT](../industries/restaurants_leisure/JOUT/research.md) | restaurants_leisure | neutral | $25.94 | 2026-12-24 | $33.20 | **$19.92** | 30.2% above | 11.8% | 0.6% | -288.5% | EV/OE 9.0x | 2026-12-22 |
 |  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.40 | 2026-12-24 | $71.07 | **$40.88** | 30.6% above | 13.5% | 17.7% | 19.2% | P/B 1.41x | 2026-12-24 |
 |  | [USB](../industries/banks/USB/research.md) | banks | neutral | $53.56 | 2026-12-24 | $59.21 | **$40.99** | 30.7% above | 13.0% | 12.1% | 15.8% | P/B 1.26x | 2026-12-19 |
@@ -270,6 +269,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CODA](../industries/aerospace_defense/CODA/research.md) | aerospace_defense | neutral | $9.13 | 2026-12-24 | $8.58 | **$6.00** | 52.1% above | 8.3% | — | 6.7% | EV/OE 16.5x | 2026-12-22 |
 |  | [STC](../industries/insurance/STC/research.md) | insurance | neutral | $46.47 | 2026-12-24 | $47.00 | **$30.55** | 52.1% above | 13.0% | 11.9% | -11.0% | P/B 0.85x | 2026-12-23 |
 |  | [CROX](../industries/apparel_luxury/CROX/research.md) | apparel_luxury | neutral | $142.12 | 2026-12-24 | $179.58 | **$93.37** | 52.2% above | 10.6% | 852.9% | -28.8% | EV/OE 10.9x | 2026-12-22 |
+|  | [SPFI](../industries/banks/SPFI/research.md) | banks | neutral | $37.16 | 2026-12-24 | $37.79 | **$24.40** | 52.3% above | 9.9% | 14.3% | 7.2% | P/B 1.12x | 2026-12-25 |
 |  | [CNA](../industries/insurance/CNA/research.md) | insurance | neutral | $46.65 | 2026-12-24 | $44.95 | **$30.63** | 52.3% above | 9.4% | 10.1% | 12.5% | P/B 1.23x | 2026-12-22 |
 |  | [BFAM](../industries/business_services/BFAM/research.md) | business_services | neutral | $47.36 | 2026-12-24 | $72.34 | **$31.08** | 52.4% above | 13.2% | 9.2% | 64.8% | EV/OE 11.4x | 2026-12-21 |
 |  | [CTBI](../industries/banks/CTBI/research.md) | banks | neutral | $60.91 | 2026-12-24 | $58.64 | **$39.95** | 52.5% above | 9.6% | 12.5% | 15.5% | P/B 1.26x | 2026-12-23 |

@@ -492,7 +492,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0480 | ~~SWRD~~ | Stewards, Inc. | banks | 695 | 24 | no | 3,599K |  |  |  | Duet (mid/small financials lane) | done: Too hard |
 | G-0481 | ~~BUR~~ | Burford Capital Ltd | asset_managers_brokers | 693 | 415 | yes | 7,217K |  |  |  | Duet (mid/small financials lane) | done: Too hard |
 | G-0482 | OMDA | Omada Health, Inc. | healthcare_services | 692 | 333 | yes | 17,418K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0483 | ~~SPFI~~ | SOUTH PLAINS FINANCIAL, INC. | banks | 690 | 238 | yes | 5,245K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $28.58 |
+| G-0483 | ~~SPFI~~ | SOUTH PLAINS FINANCIAL, INC. | banks | 690 | 238 | yes | 5,245K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $24.40 (full 10-year study 2026-12-25, was $28.58) |
 | G-0484 | ~~FISI~~ | FINANCIAL INSTITUTIONS INC | banks | 687 | 257 | yes | 5,453K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $23.71 |
 | G-0485 | FLGT | Fulgent Genetics, Inc. | healthcare_services | 686 | 332 | no | 6,007K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0486 | AEVA | Aeva Technologies, Inc. | autos | 672 | 25 | no | 15,143K |  |  |  | Duet | left out (safety check) |

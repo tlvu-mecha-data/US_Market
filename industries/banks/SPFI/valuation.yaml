@@ -1,87 +1,111 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS (2014-2018 as if taxed, the company was an S corporation
+# until May 31, 2018), dividends = declared per share, equity_end = book value per share as reported. No preferred stock.
 ticker: SPFI
 name: South Plains Financial, Inc.
 industry: banks
 type: financial
 status: watch
 too_hard_reason: ''
-risk: low
+risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'TTM EPS $3.77 (9.7x), Q3 2026 EPS $1.06; book $33.04/share (1.11x; no preferred stock), dividend $0.72 a year at the current $0.18 a quarter (2.0%), raised twice in 2026. ROE 11.3-16.4% every year
-  2018-25 (12.5% in 2025); Q3 2026 net income $20.8m is about 13.3% a year on book. Sept 30, 2026: assets $5.41bn, loans $3.78bn, deposits $4.66bn, goodwill and intangibles $99.5m (tangible book ~$27.76/share),
-  unrealized losses and other equity items -$70.5m. Shares out 18.85m vs 16.98m diluted in 2025: it issued stock to buy BOH Holdings (Bank of Houston, ~$632m of loans) in spring 2026; a $10m buyback runs
-  to Feb 2027. 2016 left out (Webull shows no EPS or book). Price down 21% from a 52-week high of $46.55. Risk screen: Webull news shows the Bank of Houston deal closing after approvals, CEO Curtis Griffith
-  retiring Dec 31, 2026 with President Cory Newsom succeeding him, and analyst targets of $44-50; no going-concern, delisting, auditor, lawsuit or regulator items found; did not read the 10-Q.'
+updated: '2026-12-25'
+source: Prospectus 2019, 10-K FY2019-FY2025, 10-Q Sep 2026, earnings releases, Oct 22 2026 call, 2026 proxy (SEC); FDIC call reports 1997-2026; FDIC, Federal Reserve and Texas order lists; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+  Book $33.04 at 2026-09-30 ($622.8M over 18.85M shares, all bond losses already in it). Tangible book $29.23.
+  Normal EPS $3.52 (last 12 months $3.77): lending income $206M (Q3 2026 x4), other income $49M without servicing-right gains, costs $155M,
+  loan losses 0.25% of loans plus reserves for 5% growth ($12.2M), tax 21.3%, 19.6M diluted shares.
+  Normal ROE 10.7% = 3.52 / 33.04. Retention 80% ($0.72 dividend).
+  Exit P/B 1.1x = 10.3 times normal profit (peers about 10; own year-ends 8 to 12).
+  Margin of safety 35% (was 25%): City Bank lost $12.6M in 2010 and wrote off 5.6% of its 2008 loans in six years, stress test fails on one year of profit,
+  39% of deposits uninsured, building loans 75% of capital. The 20% rule sets the buy price; the margin gives $24.57.'
 market:
   price: 37.16  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 18.85
+  diluted_shares_m: 19.6
 history:
+- year: 2014
+  revenue: null
+  net_income: 0.97
+  dividends: 0.27
+  buybacks_net: null
+  equity_end: 11.38
+- year: 2015
+  revenue: null
+  net_income: 1.13
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 12.33
+- year: 2016
+  revenue: null
+  net_income: 1.31
+  dividends: 0.43
+  buybacks_net: null
+  equity_end: 13.58
 - year: 2017
   revenue: null
-  net_income: 1.3528
-  dividends: 0
+  net_income: 1.19
+  dividends: 0.53
   buybacks_net: null
-  equity_end: 12.3245
+  equity_end: 14.58
 - year: 2018
   revenue: null
-  net_income: 1.6764
-  dividends: 0
+  net_income: 1.41
+  dividends: 2.03
   buybacks_net: null
-  equity_end: 12.1784
+  equity_end: 14.4
 - year: 2019
   revenue: null
-  net_income: 1.7147
-  dividends: 0
+  net_income: 1.71
+  dividends: 0.06
   buybacks_net: null
-  equity_end: 16.976
+  equity_end: 16.98
 - year: 2020
   revenue: null
-  net_income: 2.473
+  net_income: 2.47
   dividends: 0.14
   buybacks_net: null
-  equity_end: 20.4714
+  equity_end: 20.47
 - year: 2021
   revenue: null
-  net_income: 3.1697
+  net_income: 3.17
   dividends: 0.3
   buybacks_net: null
-  equity_end: 22.9404
+  equity_end: 22.94
 - year: 2022
   revenue: null
-  net_income: 3.232
+  net_income: 3.23
   dividends: 0.46
   buybacks_net: null
-  equity_end: 20.9673
+  equity_end: 20.97
 - year: 2023
   revenue: null
-  net_income: 3.6199
+  net_income: 3.62
   dividends: 0.52
   buybacks_net: null
-  equity_end: 24.7982
+  equity_end: 24.8
 - year: 2024
   revenue: null
-  net_income: 2.9191
+  net_income: 2.92
   dividends: 0.56
   buybacks_net: null
-  equity_end: 26.6744
+  equity_end: 26.67
 - year: 2025
   revenue: null
-  net_income: 3.4429
+  net_income: 3.44
   dividends: 0.62
   buybacks_net: null
-  equity_end: 30.3087
+  equity_end: 30.31
 financial:
   bvps: 33.04
-  sustainable_roe: 0.125
+  sustainable_roe: 0.1065
   retention: 0.8
+  eps_normalized: 3.52
+  growth_1_5: 0.05
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.2
+  exit_pb: 1.1
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.25
+  margin_of_safety: 0.35

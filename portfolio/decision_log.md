@@ -5731,3 +5731,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a franchisor, set supplier rebates against restaurant sales each year. A jump there is not growth until it is explained.
 - To learn from: if the cash is paid out or the ten-buffet deal opens on time, a quarter off the cash and zero growth were too careful.
 - Review: early February 2027 (October-December results); any new CEO or cash plan.
+
+## 2026-12-25 — SPFI (South Plains Financial) — full 10-year deep dive (Duet): Watch, buy $28.58 → $24.40, wait
+
+- Price $37.16 (Dec 24 close), 52% above. Value $38 (bear $21, bull $48), MOS 35% (was 25%, doesn't set the price), risk medium (was low), about 10% a year expected in the base case, 15% in the good one, 2% in the bad one.
+- Main finding: City Bank lost $12.6M in 2010 and made nothing in 2011. $93M written off in 2008-13, 5.6% of its 2008 loans, after building loans reached 246% of its equity. The company's own reports don't mention it; the FDIC's data does.
+- Normal EPS $3.52 (last 12 months $3.77): loan losses 0.25% (0.15% since 2014, 0.44% since 1997), no servicing-right gains, all shares counted.
+- For it: #1 in Lubbock with 19.3% of deposits, deposit cost 2.07%, margin 4.0%, CET1 14.2%, no hidden bond losses, insiders 24%.
+- Against it: Bank of Houston (Apr 2026) bought at 1.79x tangible net assets with 14% weak loans; kept dollar earned 12 cents; 39% of deposits uninsured; building loans 75% of capital; stress test fails by ~$15M; CEO retires Dec 31 and sold 690,000 shares to the company since 2023; insider loans $10.7M to $48.9M.
+- Permian: 8% of deposits; oil and gas loans ~4% (our estimate, not published since 2021). The 2015-16 oil bust cost 0.3% of loans a year.
+- No open order (FDIC, Fed, Texas searched). Six old FDIC orders on three former employees, 2007-13.
+- Lesson: for a bank listed after the 2008 crisis, pull the regulator's data for 2007-13 first. The prospectus starts after the bad years.
+- To learn from: if losses stay under 0.15% through 2028 and the shares pass $48, we weighed 2010 too heavily.
+- Review: Q4 results, late January 2027; 10-K early March.
