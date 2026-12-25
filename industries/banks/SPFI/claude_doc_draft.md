@@ -83,7 +83,7 @@ It closed on Apr 1, 2026, for 2.8M new shares worth $117.5M.
 
 ## Regulators
 
-We found no open order. Three former employees were banned or fined between 2007 and 2013, among them a former vice chairman, over loans made in 2008.
+We found no open order. Three people tied to the bank were banned or fined between 2007 and 2013. One was a former vice chairman, over loans made in 2008.
 
 ## Safety checks
 

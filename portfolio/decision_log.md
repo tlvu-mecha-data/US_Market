@@ -5740,7 +5740,7 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - For it: #1 in Lubbock with 19.3% of deposits, deposit cost 2.07%, margin 4.0%, CET1 14.2%, no hidden bond losses, insiders 24%.
 - Against it: Bank of Houston (Apr 2026) bought at 1.79x tangible net assets with 14% weak loans; kept dollar earned 12 cents; 39% of deposits uninsured; building loans 75% of capital; stress test fails by ~$15M; CEO retires Dec 31 and sold 690,000 shares to the company since 2023; insider loans $10.7M to $48.9M.
 - Permian: 8% of deposits; oil and gas loans ~4% (our estimate, not published since 2021). The 2015-16 oil bust cost 0.3% of loans a year.
-- No open order (FDIC, Fed, Texas searched). Six old FDIC orders on three former employees, 2007-13.
+- No open order (FDIC, Fed, Texas searched). Six old FDIC orders on three people tied to the bank, 2007-13.
 - Lesson: for a bank listed after the 2008 crisis, pull the regulator's data for 2007-13 first. The prospectus starts after the bad years.
 - To learn from: if losses stay under 0.15% through 2028 and the shares pass $48, we weighed 2010 too heavily.
 - Review: Q4 results, late January 2027; 10-K early March.
