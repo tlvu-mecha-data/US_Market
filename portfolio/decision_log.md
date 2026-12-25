@@ -5396,3 +5396,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: check what the pay sums leave out. The proxy showed what the annual report did not.
 - To learn from: if the Americas turn by early 2028 and margin gets back to 17%, $96 already returned about 25% a year and we were too careful.
 - Review: Section 301 hearing Jan 25, 2027; Q4 results and three-year plan, March 2027.
+
+## 2026-12-25 — AMP (Ameriprise Financial) — full 10-year deep dive (Duet): Watch, buy $383.45 → $298.28, wait
+
+- Price $484.98 (Dec 24 close), 63% above. Value ~$578 (weak ~$361, good ~$828), MOS 30%, about 8% a year expected in the base case, ~15% if today's profit lasts. The 20%-a-year price sets the buy price. With debt at its own cost it is ~$324.
+- Normal owner earnings ~$3.5B ($38.70 a share) against $4.16B in the last four quarters: share prices 10% lower, bank cash earning half a point less, $150M more to keep advisers, and $230M a year for annuity guarantees and yearly reviews that adjusted profit leaves out.
+- Why lower: share count, earnings, $3.3B of debt left out before, sale at 11x (not 12x), growth 4% (not 5%). Step table in research.md section 12.
+- Main finding: advisers. Numbers and retention not published since April 2025, loans to advisers $1,335M to $1,986M in 21 months, at least five teams with $12.75B gone May-September 2026 [Reference: BofA via AdvisorHub]. Managed-account money coming in 3.5% a year in 2026, from 5-10% before.
+- Checked and good: cash reaches the parent (103% of adjusted profit in 2023-25); buybacks at a median 11 times earnings; annuity guarantees 46% of the book, from 64% in 2019.
+- ROE 68% on start-of-year equity is ~15% with the bought-back shares put back. Kept money: 22 cents per dollar on the latest profit, 18 on a normal one. On the line.
+- 2008 again: owner earnings ~$2.0-2.4B, no forced share sale expected. It did sell 36M shares at $25 in June 2009.
+- Lesson: when a company stops publishing a number, look for what it pays to hold that number up. Here it is the loans to advisers.
+- To learn from: if profit holds above $4.2B through 2027 with adviser loans flat, we were too careful and ~$400 was the right price.
+- Review: Q4 2026 results, late January 2027.

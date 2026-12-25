@@ -1,30 +1,29 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
-# Duet S&P 500 financials/real estate lane, 2026-12-22.
-# OE basis: [Inference] TTM EPS $44.47 x ~89M diluted shares = ~$4.0B in strong markets; normalized $3.7B (2024-25 avg $3.5B plus growth).
+# Full 10-year deep dive 2026-12-25 (Duet). Kept by hand from now on.
 ticker: AMP
 name: Ameriprise Financial, Inc.
 industry: asset_managers_brokers
 type: operating
 status: watch
 too_hard_reason: ''
-risk: medium
+risk: medium   # advice business is steady and capital-light; against it: profit tied to share prices and rates, ~17% from insurance, advisers leaving in 2026
 tailwind: neutral
-updated: '2026-12-22'
-source: SEC companyfacts FY2015-FY2025 (cached yearly CSV); Webull Dec 22 snapshot (TTM EPS $44.47, shares, price)
-notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Financial advice (~10,000 advisers), Columbia Threadneedle asset management, RiverSource annuities/insurance, Ameriprise Bank. Valued on net income
-  as owner earnings (no capex need); insurance and bank balance sheets mean corporate debt is netted against excess cash (net claims 0) [Inference]. Diluted shares 184M (2015) -> 98M (2025).
+updated: '2026-12-25'
+source: "10-K FY2014-FY2025 and FY2008-09 (key parts), 10-Q Q3 2026, Q3 2026 release, 2026 proxy (SEC); Q2 and Q3 2026 calls; Webull price. See research.md section 13."
+notes: "Full deep dive 2026-12-25 (Duet): buy price cut from $383.45. Profit is at a high set by share prices and interest rates; normal owner earnings ~$3.5B vs $4.16B in the last four quarters. Debt of $3.3B was left out before. Wrap money coming in slowed to ~3.5% a year (5.4% in 2025, 10.6% in 2021) and big adviser teams left in 2026; loans to advisers $1.3B (2024) to $2.0B."
 market:
   price: 484.98  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 89
+  diluted_shares_m: 90.4   # 87.0M outstanding Sep 30 2026 + 2.4M staff units + 1.0M options
 balance_sheet:
-  short_term_debt: 0
-  long_term_debt: 0
-  lease_liabilities: 0
-  cash: 0
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 0        # $200M home-loan-bank advance belongs to the insurer's funding
+  long_term_debt: 3324      # company's own notes; $2,468M of fund debt is not Ameriprise's to repay
+  lease_liabilities: 0      # rent is already a cost
+  cash: 1000                # parent company cash and liquid securities only; $9.2B on the balance sheet backs clients' deposits and policies
   short_term_investments: 0
-  operating_cash_needed: 0
+  operating_cash_needed: 0  # company says ~$2.0B is spare capital; we count only the $1.0B already at the parent
   minority_interest: 0
   non_operating_assets: 0
 history:
@@ -128,18 +127,20 @@ history:
   capex: 162.0
   sbc: 206.0
 assumptions:
-  normalized_owner_earnings: 3700
+  normalized_owner_earnings: 3500  # Adjusted pretax, four quarters to Sep 2026, before the yearly review: $5,399M. -28 one-time Comerica payment;
+                                   # -150 more adviser retention and recruiting loans; -230 annuity guarantees and yearly reviews (2014-25 average, left out of "adjusted");
+                                   # -400 share prices 10% lower; -130 lower rates = $4,461M x (1 - 21% tax) = ~$3.5B. Stock pay is a cost in it. Capex ~= depreciation.
   normalize_years: 2
-  maintenance_capex_factor: 1.1
+  maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.22
-  growth_1_5: 0.05
+  tax_rate: 0.21
+  growth_1_5: 0.04                 # [Inference] advice ~6%, fund arm ~0-1%, insurance ~2%. Was 5%
   terminal_growth: 0.03
-  discount_rate: 0.1
+  discount_rate: 0.10
   reinvestment_roic: null
-  payout_ratio: 0.9
+  payout_ratio: 0.90               # it returns 85-90%; the rest goes into adviser loans and the bank
   holding_years: 5
-  exit_ev_oe: 12
+  exit_ev_oe: 11                   # its own buybacks cost a median 11.4x adjusted earnings over 2015-26. Was 12x
   target_return: 0.2
   margin_of_safety: 0.3
   buy_price_override: null

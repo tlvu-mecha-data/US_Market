@@ -29,7 +29,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GAIN](../industries/asset_managers_brokers/GAIN/research.md) | asset_managers_brokers | neutral | $13.86 | 2026-12-24 | $18.48 | **$11.05** | 25.5% above | 13.6% | 20.4% | 151.1% | P/B 0.84x | 2026-12-24 |
 |  | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.52 | 2026-12-24 | $25.86 | **$12.37** | 25.5% above | 13.6% | 39.6% | 11.0% | P/B 1.46x | 2026-12-25 |
 |  | [AGO](../industries/insurance/AGO/research.md) | insurance | neutral | $65.98 | 2026-12-24 | $87.80 | **$52.27** | 26.2% above | 14.4% | 7.8% | 23.6% | P/B 0.54x | 2026-12-22 |
-|  | [AMP](../industries/asset_managers_brokers/AMP/research.md) | asset_managers_brokers | neutral | $484.98 | 2026-12-24 | $687.05 | **$383.45** | 26.5% above | 13.6% | 65.6% | — | EV/OE 11.7x | 2026-12-22 |
 |  | [NTES](../industries/media_entertainment/NTES/research.md) | media_entertainment | neutral | $112.54 | 2026-12-24 | $148.16 | **$88.90** | 26.6% above | 15.3% | 24.1% | 56.3% | EV/OE 11.0x | 2026-12-22 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | headwind | $50.85 | 2026-12-24 | $76.67 | **$40.16** | 26.6% above | 12.6% | 4.9% | 17.4% | EV/OE 8.2x | 2026-12-25 |
 |  | [GDDY](../industries/software/GDDY/research.md) | software | tailwind | $105.16 | 2026-12-24 | $153.53 | **$82.97** | 26.7% above | 14.9% | 843.3% | -110.4% | EV/OE 12.9x | 2026-12-22 |
@@ -407,6 +406,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ERIE](../industries/insurance/ERIE/research.md) | insurance | neutral | $254.04 | 2026-12-24 | $208.80 | **$156.60** | 62.2% above | 8.5% | 28.5% | 33.1% | EV/OE 22.9x | 2026-12-22 |
 |  | [AUPH](../industries/pharma_biotech/AUPH/research.md) | pharma_biotech | neutral | $14.77 | 2026-12-24 | $14.00 | **$9.10** | 62.3% above | 6.1% | — | — | EV/OE 13.1x | 2026-12-23 |
 |  | [SPSC](../industries/software/SPSC/research.md) | software | neutral | $76.15 | 2026-12-24 | $75.43 | **$46.88** | 62.4% above | 7.2% | 11.5% | 27.2% | EV/OE 20.2x | 2026-12-22 |
+|  | [AMP](../industries/asset_managers_brokers/AMP/research.md) | asset_managers_brokers | neutral | $484.98 | 2026-12-24 | $578.06 | **$298.28** | 62.6% above | 7.9% | 65.6% | — | EV/OE 13.2x | 2026-12-25 |
 |  | [PNR](../industries/industrial_machinery/PNR/research.md) | industrial_machinery | neutral | $66.57 | 2026-12-24 | $70.95 | **$40.92** | 62.7% above | 10.7% | — | 11.2% | EV/OE 15.7x | 2026-12-22 |
 |  | [QNBC](../industries/banks/QNBC/research.md) | banks | neutral | $40.65 | 2026-12-24 | $45.40 | **$24.97** | 62.8% above | 8.1% | 12.6% | 2.0% | P/B 1.20x | 2026-12-23 |
 |  | [ONTO](../industries/semiconductors/ONTO/research.md) | semiconductors | tailwind | $168.72 | 2026-12-24 | $169.73 | **$103.61** | 62.8% above | 7.9% | — | -15.8% | EV/OE 23.4x | 2026-12-22 |

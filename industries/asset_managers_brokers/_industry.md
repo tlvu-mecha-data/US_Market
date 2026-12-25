@@ -74,6 +74,7 @@ USD millions; FY = last fiscal year in SEC data. ROE on start-of-year equity (n/
 |---|---|---|---|---|---|---|---|
 | TROW (redone 2026-12-24) | active manager | $104 | **$70** | $95.12 | 8.6% | 30% | Profit shrinks in normal markets; clients leave at 3.5% a year |
 | FHI (redone 2026-12-25) | money funds | $60 | **$36** | $59.71 | 7.6% | 30% | Half of sales from money funds; near-zero rates would cost ~40-50% of operating profit |
+| AMP (redone 2026-12-25) | advisers + funds + insurer | $578 | **$298** | $484.98 | 7.9% | 30% | Profit at a market high; big adviser teams leaving |
 | HLI | adviser | $125 | **$87** | $128.20 | 9.5% | 30% | Restructuring leader |
 | IBKR | broker | $41 | **$29** | $81.37 | 7.8% | 30% | Best business; 6x book |
 | BX | alternatives | $87 | **$56** | $113.67 | 6.8% | 35% | OE an estimate |
@@ -83,7 +84,7 @@ USD millions; FY = last fiscal year in SEC data. ROE on start-of-year equity (n/
 | MS | investment bank + wealth | $120 | **$84** | $168.21 | 4.4% | 30% | Peak year TTM |
 | BLK | asset manager | $641 | **$442** | $1,106.31 | -0.9% | 25% | EV/OE 32x |
 
-All Watch. **Watch not now:** KKR, ARES, CG, AMG, AB, APAM, VCTR, WT, EVR, PJT, LPLA, RJF, SF, AMP.
+All Watch. **Watch not now:** KKR, ARES, CG, AMG, AB, APAM, VCTR, WT, EVR, PJT, LPLA, RJF, SF.
 **Too hard:** VRTS (full deep dive 2026-12-25: client money down 26% in 23 months, owes almost its market value; reference $43 vs $102.81), APO (GAAP loss TTM, Athene insurance balance sheet), IVZ (loss year, impairments), BEN (falling margins,
 Western Asset SEC probe 2024-25 [Reference]), TPG (ROE 3%), STEP (loss), JEF (low ROE, First Brands exposure 2025
 [Reference]), LAZ, VIRT, GLXY (crypto).
@@ -99,3 +100,4 @@ Western Asset SEC probe 2024-25 [Reference]), TPG (ROE 3%), STEP (loss), JEF (lo
 - 2026-12-25 (CG deep dive): fee profit of private-fund managers leaves out stock pay, and firms can lift it by paying staff in stock or in a bigger share of gains. Show fee profit after stock pay for every year, restate old gains at today's split with staff, and count either the yearly gains or the paper balance, never both. TODO: redo KKR, ARES, BX and TPG this way. Carlyle: buy $30.82 to $23.43.
 - 2026-12-25 (FHI deep dive): for a manager of money-market funds, find the fees it gave back in 2009-15 and 2020-22, take only the part it carried itself (sellers carry about two thirds), and scale it per $100 to today's funds. Then take off a yearly charge for how often rates sit near zero. A good-rate year is not a normal year. FHI: buy $47.94 to $36.07.
 - 2026-12-25 (VRTS deep dive): never value a fund manager on book when book is goodwill. For a holding company of managers, show client money by manager, list everything owed to sellers and partners it must buy out, and check what each purchase brings in now against what it brought at the start. Virtus: Watch $82.09 to Too hard (reference $42.99).
+- 2026-12-25 (AMP deep dive): for an adviser network, show each year the number of advisers, how many stay, loans to advisers and managed money coming in as a share of the opening balance. Split profit into fees and interest on idle cash, and charge the average yearly cost of annuity guarantees that adjusted profit leaves out. Judge return on equity again with bought-back shares put back. TODO: redo LPLA, RJF and SF this way. Ameriprise: buy $383.45 to $298.28.
