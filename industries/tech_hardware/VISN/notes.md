@@ -7,3 +7,4 @@
 - Missed before, in favour: $160M tax refund ($60M in 2026, $100M in 2027).
 - Watch $3.94 -> Too hard, reference $3.24 (value $5.40; weak $2.71, good $10.29).
 - Open: 2027 guide (late February 2027), new CEO, the unlisted liabilities kept from the two sales.
+- Claude Doc updated to match, 2026-12-25: https://claude.ai/artifact/EoM8Wh9ffQRgBdsTVkmcu2
