@@ -2796,6 +2796,7 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 | DD-VISN | ~~VISN~~ | tech_hardware | neutral | Duet | done | Done 2026-12-25: Too hard, reference $3.24 (was Watch $3.94; price $4.59). RUCKUS is sold too, only Aurora (cable-TV gear) is left; Comcast is 60% of sales, profit guide cut twice, Charter's upgrade ends ~2027 and Comcast's 2029-30, CEO leaves Feb 1. ~$95M of dividends owed on staff shares were missed before | 2026-12-25 |
 | DD-LOPE | ~~LOPE~~ | business_services | neutral | Duet | done | Done 2026-12-25: Watch, wait, buy $86.37 (was $96.36; price $112.23, ~12.5%/yr). New university contract runs to 2041 with no walking away; profit from the work up only ~3% a year since the 2018 split; new students flat this fall; the university kept $33M after paying $1,019M in fees and has $1.17B of debt | 2026-12-25 |
 | DD-SLM | SLM | consumer_finance | headwind | Duet | in progress | Full 10-year deep dive claimed 2026-12-25 (lean study done 2026-12-21, row 79h: Watch $13.17) | 2026-12-25 |
+| DD-INTR | INTR | banks | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 (was Watch $3.48; price $4.07) | 2026-12-25 |
 
 ## Claude Docs owed, tech & comm large lane (updated 2026-12-25 00:30 UTC)
 Watch names only (Murphy, Dec 24). Dec 24: 16 made; Dec 25: 11 made (BIDU, STM, WDAY, TSEM, Q, PTC, GFS, SNPS, SKM, ON, SPOT), then the shared limit of 100 a day was reached. 43 owed names are now Too hard and get no Doc. 40 Watch Docs still owed, closest to buy first; restart at NOK after 2026-12-26 00:00 UTC:
