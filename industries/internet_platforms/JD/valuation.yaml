@@ -1,59 +1,65 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted (converted from RMB at ~7.10 per USD [Inference; TODO exact rate]). Price: USD per ADS. Shares: millions of ADS (1 ADS = 2 Class A ordinary shares).
+# Units: USD millions, converted from yuan (balance sheet and owner earnings at 6.704 per USD, Dec 24, 2026; history at each year's approximate average rate, equity at year-end rate).
+# Price: USD per ADS. Shares: millions of ADS (1 ADS = 2 Class A ordinary shares).
+# The value comes from data/value_model.py, because the losses of the new businesses change year by year. Owner earnings and growth here are set so the tool lands near the same value.
 
 ticker: "JD"
 name: "JD.com, Inc. (ADS)"
 industry: "internet_platforms"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # China/VIE, food-delivery price war since 2025, thin retail margins; MOS 40%
+status: too_hard
+too_hard_reason: "The new businesses (food delivery, abroad, low-price shop) lost RMB 46.6B in 2025, more than the whole company ever earned in a year, and still lose about RMB 39B a year. JD does not publish the food delivery loss or a date for its end, and the founder has 73% of the votes. This one line moves the value from about $21 to $52. Reference price $20.23"
+risk: high                 # price war set by the founder, thin margin, China, may be a PFIC; MOS 40%
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2025 (RMB), quarterly to Q3 2026 (30 Sep 2026), balance sheet 30 Sep 2026, cash flow FY2022-25. No 20-F or results release read in this lean pass (TODO: segment results - JD Retail, Logistics, New Businesses incl. food delivery; non-GAAP net income; SBC). SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). FY2025: revenue RMB1,309.1B (+13%), op. income RMB2.0B (FY2024 RMB36.1B) as food-delivery (JD Takeaway) losses hit; net income RMB19.6B. Q4 2025 net loss RMB2.7B. 2026 Q1-Q3 net income RMB5.1B / 7.1B / 6.5B; Q3 2026 revenue RMB309.6B. Cash + short-term investments RMB204.5B, LT investments RMB97.1B, debt RMB73.7B, accounts payable RMB199.3B (supplier float), minority interest RMB64.4B (listed JD Logistics, JD Health etc.). Buybacks RMB21.4B and dividends RMB10.4B in FY2025; diluted shares 3,107M (2021) -> 2,816M (Q3 2026)."
+updated: "2026-12-25"
+source: "20-Fs FY2015-FY2025 (key parts), Q3 2026 release (whole), 2026 interim reports of the three listed units; Webull price; press as reference only"
+notes: "Full 10-year deep dive 2026-12-25 (Duet): Watch at $20.66 -> Too hard for now, REFERENCE PRICE ONLY. The shop's profit rose every year, RMB 0.5B (2015) to 51.4B (2025), margin 0.3% to 4.6%. New businesses lost 46.6B in 2025, ~10.4B, 9.9B and 9.6B in Q1-Q3 2026. RMB 252B of cash and deposits, half of it inside three listed units; we count about $6.50 an ADS. ~12% a year at $27.32 if losses shrink to 15B by 2031, -3% if they stay at 38B."
 
 market:
-  price: 27.32  # USD per share
+  price: 27.32  # USD per ADS
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 1408   # 2,816M diluted ordinary shares (Q3 2026) / 2
+  diluted_shares_m: 1371.5   # 1,345.5M outstanding Sep 30, 2026 plus ~26M share awards; the convertible is counted as debt, not as shares
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026), RMB converted at ~7.10"
-  short_term_debt: 2908
-  long_term_debt: 7467
-  lease_liabilities: 0
-  cash: 28802              # cash + short-term investments RMB204.5B
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 3080
+  long_term_debt: 7909      # with the $2.0B convertible, holders can ask for cash June 1, 2027
+  lease_liabilities: 0      # rent is already a cost
+  cash: 37554               # cash, restricted cash and short-term investments RMB 214.7B, long deposits and other investments 37.1B
   short_term_investments: 0
-  operating_cash_needed: 8451    # [Inference] RMB60B kept back: much of the cash is supplier money (payables RMB199B)
-  minority_interest: 9077        # book; listed subsidiaries' outside holders
-  non_operating_assets: 6840     # LT investments RMB97.1B (~$13.7B) at 50% [Inference]
+  operating_cash_needed: 16468    # suppliers net 43.9B, customers' prepayments 44.4B, 40% of the Ceconomy price, and a 22% cut on the 76.7B of spare cash [Guess]
+  minority_interest: 11903  # outside owners of JD Health, JD Logistics, JD Industrials at market value, others at book
+  non_operating_assets: 4475      # part-owned companies RMB 60B at half
 
-history:
-  - {year: 2020, revenue: 105042, net_income: 6958, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2021, revenue: 134027, net_income: -501, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 147357, net_income: 1462, dividends: 1843, buybacks_net: 110, equity_end: , d_and_a: 1019, capex: 1513, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 152769, net_income: 3404, dividends: 949, buybacks_net: 347, equity_end: , d_and_a: 1168, capex: 1269, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 163214, net_income: 5825, dividends: 1164, buybacks_net: 3646, equity_end: , d_and_a: 1254, capex: 841, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 184378, net_income: 2765, dividends: 1462, buybacks_net: 3014, equity_end: , d_and_a: 1373, capex: 1158, sbc: , interest_expense: 0, other_adjustments: 0}
-# RMB / 7.10 [Inference]. FY2020 net income includes large investment gains.
+history:   # equity_end = attributable to holders. 2016 buybacks $800M; 2020 is after RMB 31.3B raised in the Hong Kong listing; 2020 net income holds RMB 29.5B of paper gains
+  - {year: 2015, revenue: 29099, net_income: -1505, dividends: 0, buybacks_net: 0, equity_end: 4713, d_and_a: , capex: 851, sbc: 192, interest_expense: 0, other_adjustments: 0}
+  - {year: 2016, revenue: 39175, net_income: -573, dividends: 0, buybacks_net: 798, equity_end: 4884, d_and_a: , capex: 672, sbc: 353, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 53599, net_income: -23, dividends: 0, buybacks_net: 0, equity_end: 7994, d_and_a: , capex: 1680, sbc: 411, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 69792, net_income: -376, dividends: 0, buybacks_net: 30, equity_end: 8688, d_and_a: , capex: 3228, sbc: 553, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 83607, net_income: 1766, dividends: 0, buybacks_net: 19, equity_end: 11761, d_and_a: , capex: 1304, sbc: 536, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 108087, net_income: 7160, dividends: 0, buybacks_net: -4493, equity_end: 28764, d_and_a: , capex: 1805, sbc: 602, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 147534, net_income: -552, dividends: 0, buybacks_net: 813, equity_end: 32796, d_and_a: , capex: 3429, sbc: 1416, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 155459, net_income: 1542, dividends: 1945, buybacks_net: 271, equity_end: 30923, d_and_a: , capex: 3522, sbc: 1122, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 153201, net_income: 3413, dividends: 952, buybacks_net: 353, equity_end: 32656, d_and_a: 1172, capex: 3588, sbc: 679, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 161171, net_income: 5752, dividends: 1149, buybacks_net: 3604, equity_end: 32787, d_and_a: 1238, capex: 2503, sbc: 417, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 182072, net_income: 2726, dividends: 1446, buybacks_net: 2976, equity_end: 32189, d_and_a: 1349, capex: 2448, sbc: 654, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 3380  # ~RMB24B unlevered (annual-report check 2026-12-22): midway between the 2026 run-rate (op. income RMB3.8B/4.5B/5.1B in Q1-Q3, ~RMB20B a year x 0.8 = ~RMB16B) and FY2024 (op. income RMB38.7B x 0.8 = ~RMB31B). Was RMB32B, which took net income (includes interest income on cash the model already counts) and assumed a full recovery.
-                                   # GAAP net income already deducts SBC; capex (RMB6-11B) ~ D&A (RMB8-10B). [Inference]
+  normalized_owner_earnings: 4033  # RMB 27.0B after tax: solved so the tool lands on the value of data/value_model.py (2027: 16B, 2031: 33B). Share pay is already a cost; interest and gains left out [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.2
+  tax_rate: 0.23                   # 24% in 9M 2026 without part-owned companies; tax on moving profit out of China is inside
   growth_1_5: 0.03
   growth_6_10: 0.03
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.8                # [Fact-based] FY2025 dividends + buybacks RMB31.8B, more than net income
+  payout_ratio: 0.8
   holding_years: 5
   exit_ev_oe: 8
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 20.23        # 20% a year in data/value_model.py, base case. Reference only
+  expected_return_override: 0.119  # base case of the same model

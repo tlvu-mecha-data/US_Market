@@ -5930,3 +5930,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: check whether a jump in free deposits is new money or a change of product. Here $1.6B was only relabeled.
 - To learn from: if two years pass with write-offs under 0.20% and profit above $4.20 a share, we were too careful.
 - Review: December-quarter results, late January 2027.
+
+## 2026-12-25 — JD (JD.com) — full 10-year deep dive (Duet): Watch at $20.66 → Too hard for now, reference $20.23
+
+- Price $27.32 (Dec 24 close). Value $42 (weak $8, good $73), MOS 40%, risk high. ~12% a year if the new businesses' loss shrinks from ~39B a year to 15B by 2031, about -3% if it stays at 38B.
+- Reason group: unpredictable cash flow. The shop's profit rose every year (RMB 0.5B in 2015, 51.4B in 2025), but new businesses lost 46.6B in 2025 and the fall has nearly stopped (~10.4B, 9.9B, 9.6B in Q1-Q3 2026). The food delivery part is not published. One founder has 73.1% of the votes.
+- Not a buy in any of the single changes we tried: with the loss at 4B at once the most to pay for 20% a year is $25.56.
+- Cash: RMB 252B with long deposits, ~124.5B of it in JD Health, JD Logistics and JD Industrials. We count $6.51 an ADS after debt, suppliers, customers, Ceconomy and a cut.
+- Kept money: ~17 cents a year per $1 to 2024, ~6 cents to the last 12 months.
+- Honest second view: Watch at about $20, because the shop is easy to understand.
+- Lesson: the annual report of April 2025 did not mention food delivery, which then cost more than a year's profit. Look at what the founder starts, not only at the results.
+- To learn from: if the new businesses lose under 20B in 2027, we were too careful.
+- Review: Q4 2026 results, early March 2027; annual report, April 2027.
