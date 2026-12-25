@@ -6,4 +6,4 @@
   retained-earnings figure of 23.2% was too high (15-18 cents).
   The Unity Bank fined for flood insurance in Nov 2022 is a different one (Augusta, Wisconsin).
   Next check: Q4 2026 results, second half of January 2027: potential problem loans ($23.2M), the $12.2M loan passed to a new owner, who becomes credit chief.
-- Claude Doc: https://claude.ai/artifact/Az74Kqfu2s3FxNoiKLJ3pj. Update that one; do not make a second.
+- Claude Doc: https://claude.ai/artifact/Az74Kqfu2s3FxNoiKLJ3pj, updated 2026-12-24 to this verdict. Update that one; do not make a second.
