@@ -5652,3 +5652,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a lending fund's profit fee has a loss cap, redo loan income at the full fee before trusting the payout cover.
 - To learn from: if loans not paying fall below 3% at cost by the end of 2027 and losses run under 0.75% a year, we were too careful.
 - Review: full-year results, late February or early March 2027.
+
+## 2026-12-25 — NCDL (Nuveen Churchill Direct Lending) — full deep dive of its whole life (Duet): Watch, buy $8.75 → $7.24, wait
+
+- Price $11.26 (Dec 24 close), 56% above. Value ~$11.10 (weak ~$7, good ~$14.60), MOS 35%, about 12% a year expected before tax, ~9.5% after a 24% tax. Nearly all payouts are taxed like salary.
+- Why lower: normal return on asset value 6.5%, not 8.5%; no growth, because nothing is kept; sale at 0.75x asset value, not 0.90x (now 0.66x).
+- Main finding: since 2020 it paid $11.73 a share and earned $9.58. Asset value $20.00 to $17.13, about 7% a year with payouts. Buyers at the January 2024 listing ($18.05) are down ~9% in all.
+- Weak-rated loans went from 4.2% (end 2023) to 11.6% of the book; nine borrowers have stopped paying (2.6% at cost). Losses 1.3% a year since 2022, 1.8% in the last seven quarters.
+- Payout cut twice, to $0.36 plus $0.02 a quarter. Q3 loan income $0.38, about $0.37 at the full profit fee. Waived fees had added $0.32 a share to 2024.
+- $99.3M of buybacks at $16.70 average; debt 1.23x equity, nothing due before October 2029.
+- For it: 258 borrowers, top ten ~12%, 87% first-in-line, low fees for the group, TIAA has kept its 13.8%, insiders buying small lots.
+- Lesson: for a fund that listed lately, restate the old years at today's fees before averaging them (8.1% became 6.4%).
+- To learn from: if weak-rated loans fall below 8% by the end of 2027 and losses run under 0.75% a year, we were too careful (~$9.46 would have been right).
+- Review: late February 2027 (full-year results, 10-K).

@@ -560,7 +560,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0548 | ~~TCBX~~ | Third Coast Bancshares, Inc. | banks | 558 | 250 | yes | 4,350K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $24.61 |
 | G-0549 | INDP | Indaptus Therapeutics, Inc. | pharma_biotech | 555 |  | no | 3,134K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0550 | YDES | YD Bio Ltd | healthcare_services | 554 | 1 | yes | 404K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0551 | ~~NCDL~~ | Nuveen Churchill Direct Lending Corp. | asset_managers_brokers | 550 | 183 | yes | 3,873K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $8.75 |
+| G-0551 | ~~NCDL~~ | Nuveen Churchill Direct Lending Corp. | asset_managers_brokers | 550 | 183 | yes | 3,873K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $7.24 (full deep dive 2026-12-25; was $8.75) |
 | G-0552 | IRD | Opus Genetics, Inc. | pharma_biotech | 549 | 8 | no | 11,998K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0553 | DBVT | DBV Technologies S.A. | pharma_biotech | 545 | 5 | no | 4,714K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0554 | AVBP | ArriVent BioPharma, Inc. | pharma_biotech | 544 | 5 | no | 12,829K |  |  |  | Duet | done (HC small lane, Too hard) |
