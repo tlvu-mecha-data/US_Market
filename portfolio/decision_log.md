@@ -5679,3 +5679,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a fund that listed lately, restate the old years at today's fees before averaging them (8.1% became 6.4%).
 - To learn from: if weak-rated loans fall below 8% by the end of 2027 and losses run under 0.75% a year, we were too careful (~$9.46 would have been right).
 - Review: late February 2027 (full-year results, 10-K).
+
+## 2026-12-25 — PNFP (Pinnacle Financial, with Synovus) — full 10-year deep dive (Duet): Watch, buy $67.71 → $68.41, wait
+
+- Price $87.26 (Dec 24 close), 28% above. Value $113 (bear $66, bull $138), MOS 35% (was 30%, doesn't set the price), risk medium, about 14% a year expected in the base case, 18% in the good one, 3% in the bad one.
+- Merged Jan 1, 2026: 0.5237 new share per Synovus share, $7.6B, shares 78M to 151M. On track, but the 2027 savings were cut from 75% to 60% of $250M on Dec 7-8 and the system move is only in March 2027.
+- Normal EPS $10.20, not $9.62: two real quarters of the merged bank, half of the savings still to come, BHG at $115M, loan losses 0.40% (0.23% now), no merger costs, one-time gains or marked-loan income. Book $89.83 after $331M of bond losses held outside it.
+- The weak points: 51% of deposits above the insured limit, deposits cost 2.18%, stress test fails by ~$245M, CET1 only 10.0%, no buybacks until 10.25%.
+- Synovus wrote off 15.7% of its 2008 loans in five years and lost $3.0B. Kept dollar earned 12 cents (Pinnacle) and 16 cents (Synovus) a year in 2016-25.
+- BHG (49%): ~6% of normal profit; $483M equity under $5.2B of assets; $709M promise to replace sold loans; state orders in North Dakota and Connecticut; the other owners can sell without Pinnacle.
+- For it: problem loans flat for two years, watch list shrinking, 94-95% of bankers stayed, no open order on either bank.
+- Merger pay: all performance shares at maximum, chairman's table $39.6M with severance although he stayed; he sold ~$19M of shares at ~$108 in August.
+- Lesson: in a merger of equals read both banks' ten years. The weaker crisis record was in the half that the old study didn't look at.
+- Lesson: read the pay part of the last annual report of a bank that merges. The payments are only there.
+- To learn from: if the shares pass $113 by the end of 2028 without a fall to our price, we asked too much of a fair bank.
+- Review: Q4 results, second half of January 2027; system move in March 2027.

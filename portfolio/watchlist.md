@@ -32,8 +32,8 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HBAN](../industries/banks/HBAN/research.md) | banks | neutral | $13.59 | 2026-12-24 | $16.54 | **$10.69** | 27.2% above | 13.9% | 10.8% | 28.7% | P/B 1.00x | 2026-12-25 |
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.44 | 2026-12-24 | $71.03 | **$40.37** | 27.4% above | 13.9% | 12.5% | — | P/B 1.01x | 2026-12-25 |
 |  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $103.33 | **$59.76** | 27.5% above | 12.5% | 40.6% | 28.5% | EV/OE 13.1x | 2026-12-24 |
+|  | [PNFP](../industries/banks/PNFP/research.md) | banks | neutral | $87.26 | 2026-12-24 | $113.16 | **$68.41** | 27.6% above | 14.1% | 10.0% | 14.9% | P/B 0.97x | 2026-12-25 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.29 | 2026-12-24 | $44.07 | **$24.34** | 28.6% above | 13.6% | 17.9% | — | EV/OE 10.4x | 2026-12-24 |
-|  | [PNFP](../industries/banks/PNFP/research.md) | banks | neutral | $87.26 | 2026-12-24 | $98.12 | **$67.71** | 28.9% above | 13.6% | 9.6% | 14.9% | P/B 0.95x | 2026-12-22 |
 |  | [EDU](../industries/business_services/EDU/research.md) | business_services | headwind | $44.81 | 2026-12-24 | $59.83 | **$34.63** | 29.4% above | 13.0% | 2.4% | — | EV/OE 10.8x | 2026-12-24 |
 |  | [EWBC](../industries/banks/EWBC/research.md) | banks | neutral | $114.85 | 2026-12-24 | $135.52 | **$88.70** | 29.5% above | 13.5% | 17.8% | 20.3% | P/B 1.74x | 2026-12-19 |
 |  | [VTEX](../industries/software/VTEX/research.md) | software | neutral | $3.14 | 2026-12-24 | $4.04 | **$2.43** | 29.5% above | 16.4% | — | — | EV/OE 13.7x | 2026-12-22 |

@@ -1,3 +1,6 @@
+# Input for tools/valuation.py. Full deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+# History is OLD PINNACLE ONLY, PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = COMMON book value per share (preferred stock left out). From the merger on Jan 1 2026 the company is Pinnacle + Synovus. USD.
 ticker: PNFP
 name: Pinnacle Financial Partners, Inc.
 industry: banks
@@ -6,85 +9,42 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: 'TTM EPS $7.46 (P/E 11.4), held down by merger costs; book $96.76/share (P/B 0.88x). Old Pinnacle ROE on start-of-year book 6.7-10.4% a year 2016-25 (goodwill-heavy; higher on tangible book). Merged
-  with Synovus in 2026 [Reference: deal announced July 2025]; share count and book are the combined bank''s. Normal ROE 10.5%. Filing check 2026-12-22 (Duet): Q3 2026 release (via finviz): total equity
-  $14,610M incl. $781M preferred, 151M shares, so common book ~$91.58 (Webull $96.76 included preferred). Q3 adjusted EPS $2.69, adjusted ROE 11.5% (reported 10.3% after $56M merger costs), ROTCE 16.5-18.3%,
-  net charge-offs 0.23%, NPA 0.50%, CET1 10.0%.'
+updated: '2026-12-25'
+source: Pinnacle 10-K FY2015-FY2025, Synovus 10-K FY2015-FY2025 (and FY2012), 10-Q Q3 2026, proxy 2026 (SEC); FDIC call reports 2023-2026; Federal Reserve and FDIC order lists; 2026 call and conference transcripts; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet) of Pinnacle and Synovus, merged Jan 1 2026.
+  Common book $91.52 at 2026-09-30 less $1.69 a share of after-tax loss on bonds held at cost = $89.83. The $781M preferred is not counted. Book includes $4.5B of goodwill and customer value (tangible $61.86).
+  Normal EPS $10.20 (last 12 months $7.46 with merger costs, Q3 2026 adjusted $2.69): Q3 2026 at a yearly rate without merger costs, one-time gains, income from marked-down loans and write-offs of customer value,
+  BHG at $115M (its 2021-26 average), a quarter of the $250M savings still to come through, loan losses 0.40% of loans (now 0.23%) plus reserves for 5% growth, tax 21%, $60M preferred dividends, 151.7M shares.
+  Normal ROE 11.4% = 10.20 / 89.83 (old Pinnacle averaged 9.6% on start-of-year book 2016-25). Retention 80% (dividend $2.00).
+  Exit P/B 1.1x on this book = 9.7 times normal profit (today 0.97x and 8.6).
+  Margin of safety 35% (was 30%): stress test fails narrowly, 51% of deposits above the insured limit, integration not finished, BHG. The 20%-a-year rule sets the price, not the margin.'
 market:
   price: 87.26  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 152
+  diluted_shares_m: 151.7
 history:
-- year: 2016
-  revenue: null
-  net_income: 2.91
-  dividends: 0.56
-  buybacks_net: null
-  equity_end: 32.28
-- year: 2017
-  revenue: null
-  net_income: 2.7
-  dividends: 0.56
-  buybacks_net: null
-  equity_end: 47.7
-- year: 2018
-  revenue: null
-  net_income: 4.64
-  dividends: 0.58
-  buybacks_net: null
-  equity_end: 51.17
-- year: 2019
-  revenue: null
-  net_income: 5.22
-  dividends: 0.64
-  buybacks_net: null
-  equity_end: 56.94
-- year: 2020
-  revenue: null
-  net_income: 4.03
-  dividends: 0.64
-  buybacks_net: null
-  equity_end: 64.62
-- year: 2021
-  revenue: null
-  net_income: 6.75
-  dividends: 0.72
-  buybacks_net: null
-  equity_end: 69.78
-- year: 2022
-  revenue: null
-  net_income: 7.17
-  dividends: 0.88
-  buybacks_net: null
-  equity_end: 72.15
-- year: 2023
-  revenue: null
-  net_income: 7.14
-  dividends: 0.88
-  buybacks_net: null
-  equity_end: 78.59
-- year: 2024
-  revenue: null
-  net_income: 5.96
-  dividends: 0.88
-  buybacks_net: null
-  equity_end: 83.31
-- year: 2025
-  revenue: null
-  net_income: 8.07
-  dividends: 0.96
-  buybacks_net: null
-  equity_end: 90.65
+- {year: 2015, revenue: null, net_income: 2.52, dividends: 0.48, buybacks_net: null, equity_end: 28.25}
+- {year: 2016, revenue: null, net_income: 2.91, dividends: 0.56, buybacks_net: null, equity_end: 32.28}
+- {year: 2017, revenue: null, net_income: 2.70, dividends: 0.56, buybacks_net: null, equity_end: 47.70}
+- {year: 2018, revenue: null, net_income: 4.64, dividends: 0.58, buybacks_net: null, equity_end: 51.18}
+- {year: 2019, revenue: null, net_income: 5.22, dividends: 0.64, buybacks_net: null, equity_end: 56.89}
+- {year: 2020, revenue: null, net_income: 4.03, dividends: 0.64, buybacks_net: null, equity_end: 61.80}
+- {year: 2021, revenue: null, net_income: 6.75, dividends: 0.72, buybacks_net: null, equity_end: 66.89}
+- {year: 2022, revenue: null, net_income: 7.17, dividends: 0.88, buybacks_net: null, equity_end: 69.35}
+- {year: 2023, revenue: null, net_income: 7.14, dividends: 0.88, buybacks_net: null, equity_end: 75.80}
+- {year: 2024, revenue: null, net_income: 5.96, dividends: 0.88, buybacks_net: null, equity_end: 80.46}
+- {year: 2025, revenue: null, net_income: 8.07, dividends: 0.96, buybacks_net: null, equity_end: 87.90}
 financial:
-  bvps: 91.58
-  sustainable_roe: 0.105
-  retention: 0.6
+  bvps: 89.83
+  sustainable_roe: 0.1135
+  retention: 0.80
+  eps_normalized: 10.20
+  growth_1_5: 0.05
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
   exit_pb: 1.1
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.3
+  margin_of_safety: 0.35
