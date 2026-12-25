@@ -1,5 +1,17 @@
 
 
+## 2026-12-25 — NRDS (NerdWallet) — full deep dive since the 2021 listing (Duet): Watch at $6.04 → Too hard for now, reference $3.97
+
+- Price $7.95 (Dec 24 close). Value $6.61 (weak $2.20, good $13.65), MOS 40%, risk high, about 2% a year expected in the middle case, 21% in the good one.
+- Reason group: hard to understand. Three facts decide the value and none is published: profit from free Google visitors, margin on bought visitors, and the customer behind 26% of 2025 revenue.
+- Revenue less paid ads: $371M (2022), $393M, $390M, $420M (2025), $382M in the last 12 months, and about $361M implied by 2026 guidance. Reported revenue hid this.
+- Why lower: owner earnings $40M, not $50M, since the last 12 months include two quarters that guidance says won't repeat; no growth; $40M of the cash is needed to run it.
+- Corrections: 2024 operating profit is $9.4M, not $1.3M (the data provider's figure included a write-off). Reported free cash flow of $129M is about $59M after stock pay, delayed taxes and purchases.
+- For it: no bank debt, shares down 11% in 2026, loans and deposits growing. Honest second view: Watch at about $4.
+- Lesson: for a company that buys its visitors, take paid ads off revenue first and look at that line over the years.
+- To learn from: if owner earnings pass $60M in 2027, we were too careful.
+- Review: full-year results, late February 2027. Leave out the $50-60M of extra cash flow from longer supplier terms through March 2027.
+
 ## 2026-12-25 — ITUB (Itaú Unibanco) — full 10-year deep dive (Duet): Watch, buy $5.30 → $3.49, wait
 
 - Price $6.97 (Dec 24 close), 100% above. Value ~$5.36 (weak ~$2.76, good ~$12.26), MOS 35%, about 5% a year in dollars after Brazilian tax at a 1.6x book exit, 8% if today's 1.9x holds, 14% in the good case, -6% in the weak one.
