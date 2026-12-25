@@ -15,6 +15,7 @@
 | $ earned per $1 retained | ~12c per share 2016–25. **Fails.** Company basis since 2020: negative |
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
+> Plain-English Claude Doc: https://claude.ai/artifact/VtU4ei7g5y7evENp5VvVAX
 > Asked for by Murphy on 2026-12-24 (keep the full deep dives going, closest to buy price first). What was not read: section 12.
 
 ## 0. Thesis summary
@@ -215,7 +216,7 @@ The shares traded as low as about $71 in April 2025 (dividends counted). [Fact: 
 | Victory (VCTR) | 18.0x | 4.3% | $53.50 vs $108.39 |
 | BlackRock (BLK) | 32.5x | -1.6% | $442.08 vs $1,142.03 |
 
-[From each file; FHI, VCTR and BLK are lean passes. Artisan (APAM) was also redone today: buy $22.98 vs $31.74, ~11% a year. AllianceBernstein is being redone.]
+[From each file; FHI, VCTR and BLK are lean passes. Artisan (APAM) was also redone today: buy $22.98 vs $31.74, ~11% a year. So was AllianceBernstein (AB): buy $24.34 vs $31.29, ~14% a year.]
 
 - **Too careful:** two quarters of net inflows, or share funds losing under 5% a year; fee per $100 steady near 38c; five-year results against index funds back above 50%. Then $80–90 is fair.
 - **Not careful enough:** target-date funds losing money for a full year; fee falling 4% or more; another Oak Hill-sized deal; a market fall of 20%.

@@ -10,4 +10,4 @@
 - Oak Hill extra payment valued at zero; the measuring period ends 2026-12-31. A payment to staff for growth in Oak Hill's value was due from Dec 29, 2026, expected immaterial.
 - Corrected from the old study: "operating income TTM $2.32B" does not match the filings; GAAP TTM is $2,462M, company-adjusted $2,916M.
 - Next: December assets ~Jan 12, 2027; Q4 results early Feb 2027.
-- Claude Doc: none existed on 2026-12-24. New Docs were at the daily limit (resets 00:00 UTC Dec 25). Ready text in `claude_doc_draft.md`.
+- Claude Doc made 2026-12-25 00:05 UTC (none existed before): https://claude.ai/artifact/VtU4ei7g5y7evENp5VvVAX
