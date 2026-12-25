@@ -1,54 +1,63 @@
-# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Input for tools/valuation.py
+# Units: USD millions, converted from yuan (balance sheet and owner earnings at 6.704 per USD, Dec 24, 2026; history at each year's approximate average rate, equity at year-end rate).
+# Price: USD per ADS. Shares: millions of ADS (1 ADS = 5 ordinary shares), full count with share awards.
+
 ticker: "NTES"
 name: "NetEase, Inc."
 industry: "media_entertainment"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high
+risk: high                 # Chinese game approvals and rules; 85% of revenue in contract-held companies; founder holds 45.5%; new games mostly fail; near the PFIC line at our buy price; MOS 40%
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements 2018-2025 and Q3 2026 balance sheet (reported in CNY, converted at ~7.0 CNY per USD, the rate implied by Webull's USD EPS); ADR close 2026-12-21 (figures per ADS; 1 ADS = 5 ordinary shares)"
-notes: "EPS per ADS (CNY) 2018-25: 9.45, 32.67 (gain), 18.01, 25.03, 30.85, 45.23, 45.96, 52.45; TTM ~$7.47 (USD). Net margin ~28-30% since 2023. 2025 (CNY): operating cash 50,740, capex 2,052, dividends 13,826. Q3 2026 (CNY): cash and short-term investments 182,639, debt 11,877, minority 4,589, equity 178,187; ~640m ADS equivalent."
+updated: "2026-12-25"
+source: "20-Fs FY2015-FY2025 (key parts), Q4 2025 to Q3 2026 releases, Dec 2026 Hong Kong share return; Webull statements and price; press as reference only"
+notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $88.90 to $71.24: the old look counted almost all cash in full and as received on day one, left out money players paid ahead ($3.0B) and the December dividend, and used 5%/3%/3% growth. Normal operating profit RMB 40B, between the last 12 months (42.5B) and Q3 2026 x4 (37.7B). ~9% a year expected at $112.54. Five games are 35% of revenue. Q3 2026 revenue fell 1.8%."
 
 market:
-  price: 112.54  # USD per share
+  price: 112.54  # USD per ADS
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 640
+  diluted_shares_m: 649.1   # 640.1M outstanding Dec 23, 2026 plus ~9M share awards
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026), converted from CNY at 7.0"
-  short_term_debt: 1697
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 1772     # RMB 11,877M bank loans
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 2048
-  short_term_investments: 24044
-  operating_cash_needed: 1000
-  minority_interest: 656
-  non_operating_assets: 0
+  lease_liabilities: 0      # rent is already a cost
+  cash: 27282               # RMB 182,898M: cash 14,333, time deposits 101,167, short-term investments 67,398. Without 4,198 that belongs to NetEase Pay users
+  short_term_investments: 0
+  operating_cash_needed: 7825    # December dividend 374, paid ahead by players 3,015, and a 20% cut on the 22,121 of spare cash (4,436): dollars at 90%, yuan at 70% [Guess]
+  minority_interest: 1017   # outside owners' profit RMB 620M a year at 11x
+  non_operating_assets: 1388     # stakes ~RMB 15.5B counted at 60% [Inference]
 
-history:
-  - {year: 2021, revenue: 12605, net_income: 2425, dividends: 501, buybacks_net: 1846, equity_end: 13935, d_and_a: 468, capex: 444, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2022, revenue: 13447, net_income: 2835, dividends: 961, buybacks_net: 1194, equity_end: 15316, d_and_a: 408, capex: 378, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 14752, net_income: 4194, dividends: 1145, buybacks_net: 748, equity_end: 17972, d_and_a: 436, capex: 611, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 15327, net_income: 4322, dividends: 1595, buybacks_net: 1261, equity_end: 20075, d_and_a: 345, capex: 315, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 16581, net_income: 4971, dividends: 1975, buybacks_net: 91, equity_end: 22956, d_and_a: 321, capex: 293, sbc: , interest_expense: , other_adjustments: 0}
+history:   # equity_end = attributable to holders. 2018 includes Kaola; 2019 net income includes the ~$1.26B Kaola gain. buybacks_net 2020 is after RMB 21.9B raised in the Hong Kong listing
+  - {year: 2016, revenue: 5750, net_income: 1748, dividends: 383, buybacks_net: 181, equity_end: 5503, d_and_a: 49, capex: 172, sbc: 149, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 8003, net_income: 1584, dividends: 482, buybacks_net: 305, equity_end: 7025, d_and_a: 119, capex: 373, sbc: 296, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 10160, net_income: 931, dividends: 218, buybacks_net: 1137, equity_end: 6574, d_and_a: 315, capex: 1042, sbc: 383, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 8573, net_income: 3074, dividends: 1279, buybacks_net: 0, equity_end: 8830, d_and_a: 378, capex: 482, sbc: 348, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 10676, net_income: 1748, dividends: 620, buybacks_net: -1510, equity_end: 12596, d_and_a: 501, capex: 477, sbc: 386, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 13582, net_income: 2613, dividends: 657, buybacks_net: 2002, equity_end: 14965, d_and_a: 508, capex: 482, sbc: 472, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 14338, net_income: 3022, dividends: 999, buybacks_net: 1237, equity_end: 15178, d_and_a: 425, capex: 393, sbc: 472, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 14614, net_income: 4155, dividends: 1132, buybacks_net: 739, equity_end: 17505, d_and_a: 431, capex: 604, sbc: 458, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 14645, net_income: 4130, dividends: 1553, buybacks_net: 1228, equity_end: 18998, d_and_a: 336, capex: 307, sbc: 540, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 15664, net_income: 4695, dividends: 1923, buybacks_net: 89, equity_end: 22932, d_and_a: 313, capex: 285, sbc: 507, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 4500  # UNLEVERED (annual-report check 2026-12-22). Operating profit RMB35.8B in FY2025 and RMB34.2B in 9M 2026 (Q3 RMB9.4B, down from ~RMB12B); use ~RMB38B a year x (1 - 17% tax) = ~RMB31.5B (~$4.5B at 7.0). GAAP operating profit already counts stock pay (RMB3.6B in 2025). Was $4.9B from net income, which includes interest on the cash the model already counts.
+  normalized_owner_earnings: 4833  # normal operating profit RMB 40,000M x 81% after tax / 6.704. Stock pay (~3B a year) is already a cost; interest and gains left out because cash and stakes are counted [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.05
+  tax_rate: 0.19                   # 14.8% in 2025, 20.5% in 9M 2026 (~19% without the stake losses); tax on moving profit out of China is already inside
+  growth_1_5: 0.04                 # [Guess] revenue +7% (2025), +4% (9M 2026), -2% (Q3 2026)
   growth_6_10: 0.03
-  terminal_growth: 0.03
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 1.0
   holding_years: 5
-  exit_ev_oe: 12
+  exit_ev_oe: 11                   # same as TME, about today's own multiple; a step under TCOM, EDU and YMM (12x)
   target_return: 0.20
-  margin_of_safety: 0.4
-  buy_price_override:
+  margin_of_safety: 0.40
+  buy_price_override: 71.24        # data/value_model.py: 20% a year with $2.4B a year paid out and the rest staying inside; value less 40% would be $80.51
+  expected_return_override: 0.088  # same model at $112.54; the tool counts spare cash as received on day one

@@ -83,3 +83,7 @@ Best business [Inference]: **NFLX** (scale, 30%+ margins, growing, buybacks); th
   SPHR (Sphere losses), GTN/SSP/SBGI/IHRT/AMC (broadcast/radio/cinema debt and losses), DJT.
 - **Watch, not now:** VSNT (Versant, 2026 spin-off, ~8x earnings but shrinking cable networks; wait for 2 years of
   history), NXST (TEGNA deal, debt), CNK (cinemas, cyclical), WLY, SCHL, CRTO, STGW.
+
+## Lessons from full deep dives
+
+- 2026-12-25 (NTES deep dive): Chinese games. Old online games carry the profit (NetEase's five biggest are 35% of revenue) and most new ones fail. App store fees are falling (Apple took 25% in China from March 2026 [Reference]), which lifted margins without lifting sales. The market grew ~5% in Q3 2026, after 12% in the first half [Reference]. NTES: buy $71.24 (was $88.90).

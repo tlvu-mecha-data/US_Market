@@ -1,5 +1,16 @@
 
 
+## 2026-12-25 — NTES (NetEase) — full 10-year deep dive (Duet): Watch, buy $88.90 → $71.24, wait
+
+- Price $112.54 (Dec 24 close), 58% above. Value ~$134 (weak ~$84, good ~$184), MOS 40%, about 9% a year expected in the base case, 18% in the good one, -3% in the weak one.
+- Why wait: operating profit rose 24% in nine months of 2026 but revenue only 4%, and Q3 revenue fell 1.8%. The gain came from lower store fees and light spending. Normal operating profit set at RMB 40B, between Q3 times four (37.7B) and the last 12 months (42.5B).
+- Why the number is lower: the 20% test now lets the cash arrive over years and sells at 11 times, not 12 (-$9.30); growth 4%, 3%, 2% (-$7.70); RMB 20.2B paid ahead by players and the December dividend off, cash at 80% (-$7.20). A stronger yuan and higher normal profit gave back ~$6.50.
+- For it: profitable in each of ten years through two approval stops; 64% of ten years of profit paid out; Chinese units really send RMB 26-31B a year upward; founder has 45.5% with plain votes.
+- Against: five games are 35% of revenue; most new games fail; a 2023 draft to limit player spending is still open; nine people dismissed and held in a 2024 bribery case [Reference]; at least nine studios closed or cut off since 2024 [Reference]; over the PFIC line below about $82 by our sum.
+- Lesson: check whether tax on moving profit out of China is already in the tax rate before adding it. Here it is. And check "net cash": it held users' money and ignored what players had paid ahead.
+- To learn from: if operating profit stays above RMB 45B in 2027, the 2026 margin was lasting and we were too careful.
+- Review: Q4 2026 results, mid-February 2027, with Ananta's first weeks (launch January 15).
+
 ## 2026-12-25 — APP (AppLovin) — full deep dive since the 2021 listing (Duet): Watch at $400.35 → Too hard for now, reference price $255.44
 
 - Price $505.65 (Dec 24 close), 98% above. Value $426 (weak ~$151, good ~$752), MOS 40%, about 4% a year expected in the base case, 19% in the good one, -20% in the weak one.
