@@ -1,94 +1,106 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = paid per share including the
+# special dividends of 2016 ($0.50) and 2018 ($0.75), equity_end = book value per share. No preferred stock since 2012. Fiscal years end Dec 31.
 ticker: MBWM
 name: Mercantile Bank Corporation
 industry: banks
 type: financial
 status: watch
 too_hard_reason: ''
-risk: low
+risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'TTM EPS $5.61 (9.2x; Q4 2025 to Q3 2026: $1.40, $1.32, $1.50, $1.39), 2025 EPS $5.47; book $43.03/share (1.20x; preferred stock 0 per Webull; Sept 30, 2026 equity $743.8m on 17.29m shares), dividend
-  $0.40 a quarter now ($1.60 a year, 3.1%). ROE 8.9-9.5% (2016-17), 10.3-12.5% (2018-20), 13.1-17.1% (2021-25), 13.6% in 2025; TTM ~13.5%. The 2025 tax rate was only 14% ($14.7m on $103.5m), well below
-  18-19% in 2023-24, so 2025 EPS is a little flattered. Goodwill $73.7m and intangibles $16.4m (tangible book ~$37.81/share), unrealized losses in equity $61.8m. Diluted shares 16.3m (2016), 16.0-16.6m
-  through 2025, then 17.29m in 2026 after the Eastern Michigan acquisition (named in the Q2 2026 call summary). Assets $7.16bn, loans $4.90bn, deposits $5.61bn; nonperforming assets 0.14% of assets (Q3
-  call summary). Price down from a 52-week high of $62.96. Risk screen: Webull news (call summaries, a dividend raise, a Hovde downgrade in July 2026, analyst moves) and filings (10-K, 10-Qs through Sept
-  2026) show regular results only; no going-concern, delisting, auditor change, reverse split or pending merger seen; lawsuits and related-party loans not checked.'
+updated: '2026-12-25'
+source: 10-K FY2015-FY2025, 10-Q Sep 2026, earnings releases, October 2026 slides, 2026 proxy (SEC); FDIC call reports 2005-2026; FDIC and Federal Reserve order lists; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+  Book $43.03 at 2026-09-30 ($743.8M over 17.29M shares, all bond losses already in it). Tangible book $37.81.
+  Normal EPS $4.60 (last 12 months $5.61, 2025 $5.47): interest income $239.4M a year (margin 3.60%, the eleven-year average, on $6.65B of earning assets),
+  other income $44M, costs $172M (company guides $42-43M a quarter), loan losses 0.20% of loans plus reserves for growth ($12.5M), tax 19.5%, 17.29M shares.
+  In the last nine months $2.9M was released from reserves and tax was about 17% because of energy credits; neither is treated as normal.
+  Normal ROE 10.7% = 4.60 / 43.03. Retention 65% (dividends incl. specials took 35% of profit over ten years; $1.60 now is 35% of $4.60).
+  Exit P/B 1.1x = 10.3 times normal profit (own year-end middle about 9.8 times; peers about 10).
+  Margin of safety 35% (was 25%): 60% of deposits above the insured limit, 105 customers hold a third of deposits, stress test fails on one year of profit,
+  half of business loans in the middle risk grades, one state, 5.8% of loans written off in 2008-11.'
 market:
   price: 52.13  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 17.29
 history:
+- year: 2015
+  revenue: null
+  net_income: 1.62
+  dividends: 0.58
+  buybacks_net: null
+  equity_end: 20.41
 - year: 2016
   revenue: null
-  net_income: 1.9566
-  dividends: 0.66
+  net_income: 1.96
+  dividends: 1.16
   buybacks_net: null
   equity_end: 20.76
 - year: 2017
   revenue: null
-  net_income: 1.8967
+  net_income: 1.9
   dividends: 0.74
   buybacks_net: null
-  equity_end: 22.0508
+  equity_end: 22.05
 - year: 2018
   revenue: null
-  net_income: 2.5306
-  dividends: 0.93
+  net_income: 2.53
+  dividends: 1.68
   buybacks_net: null
-  equity_end: 22.6952
+  equity_end: 22.7
 - year: 2019
   revenue: null
-  net_income: 3.0147
+  net_income: 3.01
   dividends: 1.06
   buybacks_net: null
-  equity_end: 25.3612
+  equity_end: 25.36
 - year: 2020
   revenue: null
-  net_income: 2.713
+  net_income: 2.71
   dividends: 1.12
   buybacks_net: null
-  equity_end: 27.0386
+  equity_end: 27.04
 - year: 2021
   revenue: null
-  net_income: 3.6918
+  net_income: 3.69
   dividends: 1.18
   buybacks_net: null
-  equity_end: 28.8233
+  equity_end: 28.82
 - year: 2022
   revenue: null
-  net_income: 3.8502
+  net_income: 3.85
   dividends: 1.26
   buybacks_net: null
-  equity_end: 27.5968
+  equity_end: 27.6
 - year: 2023
   revenue: null
-  net_income: 5.1335
+  net_income: 5.13
   dividends: 1.34
   buybacks_net: null
-  equity_end: 32.3798
+  equity_end: 32.38
 - year: 2024
   revenue: null
-  net_income: 4.9343
+  net_income: 4.93
   dividends: 1.42
   buybacks_net: null
-  equity_end: 36.2017
+  equity_end: 36.2
 - year: 2025
   revenue: null
-  net_income: 5.4658
+  net_income: 5.47
   dividends: 1.5
   buybacks_net: null
-  equity_end: 42.1908
+  equity_end: 42.19
 financial:
   bvps: 43.03
-  sustainable_roe: 0.13
-  retention: 0.72
+  sustainable_roe: 0.1069
+  retention: 0.65
+  eps_normalized: 4.60
+  growth_1_5: 0.055
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.3
+  exit_pb: 1.1
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.25
+  margin_of_safety: 0.35
