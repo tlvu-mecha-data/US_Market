@@ -41,7 +41,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UMBF](../industries/banks/UMBF/research.md) | banks | neutral | $115.79 | 2026-12-24 | $151.62 | **$88.04** | 31.5% above | 13.3% | 13.1% | 10.8% | P/B 1.27x | 2026-12-25 |
 |  | [MNDY](../industries/software/MNDY/research.md) | software | neutral | $67.58 | 2026-12-24 | $85.40 | **$51.24** | 31.9% above | 12.5% | -1.1% | — | EV/OE 26.0x | 2026-12-25 |
 |  | [ALLY](../industries/consumer_finance/ALLY/research.md) | consumer_finance | headwind | $38.25 | 2026-12-24 | $47.83 | **$28.93** | 32.2% above | 12.6% | 10.3% | -3.3% | P/B 0.95x | 2026-12-25 |
-|  | [BCSF](../industries/asset_managers_brokers/BCSF/research.md) | asset_managers_brokers | neutral | $10.13 | 2026-12-24 | $11.78 | **$7.66** | 32.3% above | 19.1% | 10.2% | — | P/B 0.61x | 2026-12-23 |
 |  | [CIG](../industries/utilities/CIG/research.md) | utilities | neutral | $1.90 | 2026-12-24 | $2.92 | **$1.44** | 32.4% above | 11.9% | 23.1% | 11.2% | P/B 1.01x | 2026-12-22 |
 |  | [PFBC](../industries/banks/PFBC/research.md) | banks | neutral | $89.27 | 2026-12-24 | $121.47 | **$67.16** | 32.9% above | 12.9% | 20.4% | 19.1% | P/B 1.34x | 2026-12-25 |
 |  | [BBDC](../industries/asset_managers_brokers/BBDC/research.md) | asset_managers_brokers | neutral | $8.27 | 2026-12-24 | $9.55 | **$6.21** | 33.2% above | 14.5% | 7.3% | -6.3% | P/B 0.76x | 2026-12-23 |
@@ -211,6 +210,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [COLB](../industries/banks/COLB/research.md) | banks | neutral | $25.84 | 2026-12-24 | $25.62 | **$17.37** | 48.8% above | 9.8% | 8.9% | 2.1% | P/B 1.01x | 2026-12-22 |
 |  | [LARK](../industries/banks/LARK/research.md) | banks | neutral | $27.69 | 2026-12-24 | $33.37 | **$18.61** | 48.8% above | 10.3% | 11.3% | -1.2% | P/B 1.34x | 2026-12-23 |
 |  | [SLRC](../industries/asset_managers_brokers/SLRC/research.md) | asset_managers_brokers | neutral | $11.22 | 2026-12-24 | $11.59 | **$7.53** | 48.9% above | 13.3% | 7.1% | — | P/B 0.63x | 2026-12-25 |
+|  | [BCSF](../industries/asset_managers_brokers/BCSF/research.md) | asset_managers_brokers | neutral | $10.13 | 2026-12-24 | $10.46 | **$6.80** | 49.0% above | 13.3% | 10.2% | — | P/B 0.63x | 2026-12-25 |
 |  | [NRIM](../industries/banks/NRIM/research.md) | banks | neutral | $21.04 | 2026-12-24 | $22.87 | **$14.11** | 49.1% above | 10.3% | 16.3% | 35.4% | P/B 1.31x | 2026-12-23 |
 |  | [ACLS](../industries/industrial_machinery/ACLS/research.md) | industrial_machinery | tailwind | $96.24 | 2026-12-24 | $99.25 | **$64.51** | 49.2% above | 9.8% | 25.4% | 2.9% | EV/OE 15.9x | 2026-12-22 |
 |  | [USLM](../industries/materials/USLM/research.md) | materials | tailwind | $102.53 | 2026-12-24 | $101.32 | **$68.73** | 49.2% above | 8.3% | 21.9% | 39.9% | EV/OE 20.3x | 2026-12-22 |

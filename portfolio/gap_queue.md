@@ -506,7 +506,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0494 | SRZN | Surrozen, Inc./DE | pharma_biotech | 655 | 18 | no | 12,109K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0495 | CLYM | Climb Bio, Inc. | pharma_biotech | 654 |  | no | 9,116K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0496 | ~~PGC~~ | PEAPACK GLADSTONE FINANCIAL CORP | banks | 654 | 334 | yes | 6,623K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $21.74 |
-| G-0497 | ~~BCSF~~ | Bain Capital Specialty Finance, Inc. | asset_managers_brokers | 652 | 257 | yes | 9,197K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $9.19 |
+| G-0497 | ~~BCSF~~ | Bain Capital Specialty Finance, Inc. | asset_managers_brokers | 652 | 257 | yes | 9,197K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $6.80 (full deep dive 2026-12-25; was $7.66) |
 | G-0498 | ~~PICS~~ | PicS N.V. | banks | 652 | 382 | yes | 2,681K |  |  |  | Duet (mid/small financials lane) | done: Too hard |
 | G-0499 | SBC | SBC Medical Group Holdings Inc | healthcare_services | 650 | 191 | yes | 2,076K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0500 | LIS | LIS Technologies Inc | materials | 648 |  | no | 2,644K | yes |  |  | Duet tech large | done: Too hard |

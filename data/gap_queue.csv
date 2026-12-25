@@ -495,7 +495,7 @@ G-0493,OLMA,"Olema Oncology, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,655,
 G-0494,SRZN,"Surrozen, Inc./DE",pharma_biotech,Pharma and biotech,Nasdaq,655,$300M-$1B,18,no,12109197,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0495,CLYM,"Climb Bio, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,654,$300M-$1B,,no,9115755,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0496,PGC,PEAPACK GLADSTONE FINANCIAL CORP,banks,Banks,Nasdaq,654,$300M-$1B,334,yes,6622538,,,,False,Duet (mid/small financials lane),"done: Watch, buy $21.74"
-G-0497,BCSF,"Bain Capital Specialty Finance, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,652,$300M-$1B,257,yes,9196665,,,,False,Duet (mid/small financials lane),"done: Watch, buy $9.19"
+G-0497,BCSF,"Bain Capital Specialty Finance, Inc.",asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,652,$300M-$1B,257,yes,9196665,,,,False,Duet (mid/small financials lane),"done: Watch, buy $6.80 (full deep dive 2026-12-25; was $7.66)"
 G-0498,PICS,PicS N.V.,banks,Consumer and commercial lenders,Nasdaq,652,$300M-$1B,382,yes,2681146,,,,True,Duet (mid/small financials lane),done: Too hard
 G-0499,SBC,SBC Medical Group Holdings Inc,healthcare_services,Physician and outpatient services,Nasdaq,650,$300M-$1B,191,yes,2076004,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0500,LIS,LIS Technologies Inc,materials,Chemicals,Nasdaq,648,$300M-$1B,,no,2644033,yes,,,False,Duet tech large,done: Too hard

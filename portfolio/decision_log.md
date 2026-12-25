@@ -5987,3 +5987,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read a rival's quarter beside the company's. "Weak market" and "lost share" look the same from inside.
 - To learn from: if adjusted profit passes $2.9B in 2028, we were too careful.
 - Review: Q4 results and 2027 guide, mid-February 2027.
+
+## 2026-12-25 — BCSF (Bain Capital Specialty Finance) — full deep dive of its whole life (Duet): Watch, buy $7.66 → $6.80, wait
+
+- Price $10.13 (Dec 24 close), 49% above. Value ~$10.46 (weak ~$6.50, good ~$13.70), MOS 35%, about 14% a year expected before tax counting the $0.40 special payout, ~11% after a 24% tax. Close to Too hard.
+- Why lower: normal return on asset value 6.5%, not 8%; no growth, because nothing is kept; sale at 0.75x asset value, not 0.90x; the special payout of January 26, 2027 takes asset value from $16.49 to $16.09.
+- Main finding: since 2016 it paid $14.66 a share and earned $13.54. Asset value $20.00 to $16.49. Buyers at the 2018 listing ($20.25) made about 2.5% a year.
+- Payout cut likely: Q3 loan income $0.43 had no profit fee and $300M of 2.55% debt behind it. Without both it is ~$0.32 against $0.42.
+- Weak-rated loans 3.5% (end 2024) to 7.4%; 3.3% at cost have stopped paying, mostly Service Master and Applitools. Losses 0.9% of the book a year since 2022, 1.75% in the last seven quarters.
+- Two joint ventures are 36% of equity and their bottom layer is nearly used up; shares and preferred are 34%. Debt with the ventures ~2.1x equity, 1.25x shown.
+- June 2020: a lender's term forced a share sale at 59% of asset value, $1.47 a share lost. A $50M buyback from 2019 was never used. The manager took ~35% of profit before its fees.
+- For it: nothing due before March 2030, 94% floating loans, the profit-fee cap works, insiders have not sold.
+- Lesson: look through a fund's joint ventures, and take a declared special payout out of asset value before valuing it.
+- Corrected: 2025 payouts were $1.95, not $1.80.
+- To learn from: if losses run under 0.75% a year through 2027 and asset value stays above $16, we were too careful.
+- Review: late February 2027 (full-year results and the payout decision).
