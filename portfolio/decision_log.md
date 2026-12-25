@@ -5542,3 +5542,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a bank that sells loans to trusts, look at the bonds it buys back. The worst loans can sit behind a bond and leave the problem-loan total.
 - To learn from: if the agreement ends in 2027 and profit without rate gains passes $6 a share, we were too careful.
 - Review: Q4 results, late January 2027, and the 10-K in late February (MOU, Pedcor, changed loans).
+
+## 2026-12-25 — SMBC (Southern Missouri Bancorp, Inc.) — full 10-year deep dive (Duet): Watch, buy $46.33 → $41.09, wait
+
+- Price $59.14 (Dec 24 close), 44% above. Value $67 (weak $35, good $87), MOS 35% (was 25%), risk medium (was low), about 11% a year expected.
+- Main finding: loans on watch went $48M, $77M, $106M in June 2024-26 and $147M in September 2026. Farm loans, then business loans. One ~$21M business borrower got a rate cut last quarter; the October call said it is paying, the 10-Q two weeks later says one borrower's business loans are late waiting for grant money. Probably the same one.
+- 2005: one borrower with allegedly false accounts cost $4.6M and nearly the whole year's profit. The ten largest now owe $26M-$76M each.
+- For it: tangible book per share $14.00 to $48.52 since 2015, charge-offs 0.07% a year 2006-25, only 13% of deposits uninsured and unbacked, no hidden bond losses, no order, modest pay, insiders 14.6%.
+- Normal EPS $6.05, not $6.78: charge-offs 0.25%, tax 20% (17.5% in FY2026 from tax credits), costs up as guided. Sale at 1.1x book, not 1.2x.
+- Kept dollar earned 15 cents (11 on normal profit). About a third of loan growth since 2016 was bought; shares up 48%.
+- The fall from ~$71 in mid-November is the whole sector (Fed rise on Dec 9); no company news found.
+- Lesson: don't call a bank low risk before reading its watch-loan table; the lean study had 25% margin and hadn't read it.
+- Lesson: read the 10-Q's paragraph on late loans next to the earnings call. The call told the better half.
+- To learn from: if watch loans fall under $100M by June 2027 with charge-offs under 0.20%, the good case ($53 buy) was nearer and we were too careful.
+- Review: December-quarter results, about January 21, 2027; 10-Q early February.

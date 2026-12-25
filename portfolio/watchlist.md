@@ -32,7 +32,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HBAN](../industries/banks/HBAN/research.md) | banks | neutral | $13.59 | 2026-12-24 | $16.54 | **$10.69** | 27.2% above | 13.9% | 10.8% | 28.7% | P/B 1.00x | 2026-12-25 |
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.44 | 2026-12-24 | $71.03 | **$40.37** | 27.4% above | 13.9% | 12.5% | — | P/B 1.01x | 2026-12-25 |
 |  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $103.33 | **$59.76** | 27.5% above | 12.5% | 40.6% | 28.5% | EV/OE 13.1x | 2026-12-24 |
-|  | [SMBC](../industries/banks/SMBC/research.md) | banks | neutral | $59.14 | 2026-12-24 | $70.30 | **$46.33** | 27.6% above | 14.1% | 12.8% | 6.1% | P/B 1.08x | 2026-12-23 |
 |  | [SSB](../industries/banks/SSB/research.md) | banks | neutral | $88.30 | 2026-12-24 | $100.19 | **$68.88** | 28.2% above | 13.8% | 9.8% | 30.0% | P/B 0.94x | 2026-12-22 |
 |  | [NBHC](../industries/banks/NBHC/research.md) | banks | neutral | $30.84 | 2026-12-24 | $34.09 | **$24.05** | 28.2% above | 13.7% | 9.9% | 0.0% | P/B 0.84x | 2026-12-23 |
 |  | [MBWM](../industries/banks/MBWM/research.md) | banks | neutral | $52.13 | 2026-12-24 | $61.47 | **$40.63** | 28.3% above | 13.8% | 15.2% | 19.7% | P/B 1.21x | 2026-12-23 |
@@ -180,6 +179,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TSLX](../industries/asset_managers_brokers/TSLX/research.md) | asset_managers_brokers | neutral | $16.53 | 2026-12-24 | $17.35 | **$11.51** | 43.6% above | 10.0% | 12.5% | -50.6% | P/B 1.02x | 2026-12-22 |
 |  | [TCBK](../industries/banks/TCBK/research.md) | banks | neutral | $45.01 | 2026-12-24 | $47.50 | **$31.33** | 43.6% above | 11.0% | 11.0% | 13.5% | P/B 1.08x | 2026-12-23 |
 |  | [PLBC](../industries/banks/PLBC/research.md) | banks | neutral | $51.25 | 2026-12-24 | $57.74 | **$35.65** | 43.8% above | 11.1% | 19.5% | 10.3% | P/B 1.36x | 2026-12-24 |
+|  | [SMBC](../industries/banks/SMBC/research.md) | banks | neutral | $59.14 | 2026-12-24 | $66.93 | **$41.09** | 43.9% above | 11.3% | 12.7% | 6.1% | P/B 1.08x | 2026-12-25 |
 |  | [GIII](../industries/apparel_luxury/GIII/research.md) | apparel_luxury | negative | $26.23 | 2026-12-24 | $28.23 | **$18.22** | 43.9% above | 6.5% | — | 13.0% | EV/OE 11.6x | 2026-12-22 |
 |  | [AUB](../industries/banks/AUB/research.md) | banks | neutral | $32.80 | 2026-12-24 | $32.30 | **$22.78** | 44.0% above | 10.9% | 7.6% | 1.4% | P/B 0.94x | 2026-12-22 |
 |  | [FOR](../industries/homebuilders/FOR/research.md) | homebuilders | neutral | $19.79 | 2026-12-24 | $34.59 | **$13.74** | 44.0% above | 11.9% | 13.0% | 4.0% | EV/OE 8.8x | 2026-12-21 |

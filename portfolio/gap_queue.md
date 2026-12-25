@@ -515,7 +515,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0503 | KURA | Kura Oncology, Inc. | pharma_biotech | 639 | 79 | no | 13,344K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0504 | ~~SHBI~~ | SHORE BANCSHARES INC | banks | 639 | 243 | yes | 4,456K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $12.61 |
 | G-0505 | KRNT | Kornit Digital Ltd. | industrial_machinery | 634 | 211 | no | 5,803K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0506 | ~~SMBC~~ | SOUTHERN MISSOURI BANCORP, INC. | banks | 634 | 203 | yes | 4,679K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $46.33 |
+| G-0506 | ~~SMBC~~ | SOUTHERN MISSOURI BANCORP, INC. | banks | 634 | 203 | yes | 4,679K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $41.09 (full deep dive 2026-12-25; was $46.33) |
 | G-0507 | FENC | FENNEC PHARMACEUTICALS INC. | pharma_biotech | 631 | 67 | yes | 7,763K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0508 | ~~HTB~~ | HomeTrust Bancshares, Inc. | banks | 629 | 218 | yes | 5,633K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $23.65 |
 | G-0509 | ~~VRSA~~ | Versa Bancorp | banks | 624 | 107 | yes | 2,603K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $5.78 |
