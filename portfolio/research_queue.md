@@ -2810,3 +2810,4 @@ NOK, TYL, SNDK, MRVL, CDNS, FFIV, HPQ, GEN, KT, ZBRA, MCHP, LITE, COHR, TWLO, FT
 | DD-ACGL | ACGL | insurance | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 | 2026-12-25 |
 | DD-MHO | MHO | homebuilders | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 (Duet, for Murphy) | 2026-12-25 |
 | DD-GAP | GAP | retail | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 03:35 UTC (old lean look: Watch $15.95) | 2026-12-25 |
+| DD-XP | XP | asset_managers_brokers | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 (batch 11); existing lean study says Watch $13.95 | 2026-12-25 |
