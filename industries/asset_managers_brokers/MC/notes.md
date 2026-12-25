@@ -5,3 +5,4 @@
   Corrections to the lean pass: Mahmoodzadegan is CEO since Oct 2025, not Ken Moelis; the founder has 36% of votes, not a majority, but keeps consent rights; dividends now include $12.05 of specials (2016-21).
   Lesson: for an advisory bank, use operating margin across the whole cycle and profit per fully diluted share; revenue growth went to staff.
   Check: December-quarter results early Feb 2027 (pay ratio, share count, bonus cash); EVR, HLI, PJT, LAZ are lean passes and may use good years as normal.
+- Claude Doc https://claude.ai/artifact/BnCZW4UcxJw2uvdJQ2utKt rewritten 2026-12-25 to match (no edits by Murphy were in it), renamed and read back.
