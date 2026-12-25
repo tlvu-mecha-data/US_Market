@@ -1,6 +1,6 @@
 # Solventum (SOLV) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 26)
 
 ## 1. The answer
 **Watch. Buy price $26.07 vs $87.78 (Dec 21 close); about 2.4% a year at today's price.** Intrinsic about $81. The former 3M health care business has steady products, but sales have been flat at ~$8.2B for five years, it carries $5.3B of debt from the spin-off, and 2026 free cash flow is only $200-300M because of separation costs.

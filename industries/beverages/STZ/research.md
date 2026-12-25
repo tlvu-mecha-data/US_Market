@@ -1,6 +1,6 @@
 # Constellation Brands (STZ) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 26)
 
 ## 1. The answer
 **Watch. Buy price $45.20 vs $132.95 (Dec 21 close); about 4.7% a year at today's price.** Intrinsic about $113. The beer business (Modelo, Corona, Pacifico in the US) earns a 39% operating margin, but sales have stalled (depletions -0.6%, FY27 beer sales guide -1% to +1%), and years of losses on cannabis and wine bets pulled reported ROE down to ~9%.

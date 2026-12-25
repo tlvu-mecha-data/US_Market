@@ -1,6 +1,6 @@
 # CPBI — Central Plains Bancshares, Inc.
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 26)
 
 | | |
 |---|---|

@@ -1,6 +1,6 @@
 # The Estee Lauder Companies (EL) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 26)
 
 ## 1. The answer
 **Watch. Buy price $25.57 vs $104.33 (Dec 21 close); about -3% a year at today's price.** Intrinsic about $50. Sales are growing again and margins are recovering, but the price already assumes a full return to the old profit level (about 35x this year's owner earnings).
