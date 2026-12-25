@@ -5,3 +5,4 @@
   $31.32 -> $25.07, still Watch. Corrected: Tom Broughton is still Chairman, President and CEO (the first note said he handed over in 2025).
   All per-share figures are after the 2-for-1 split of August 2026. No order found at the FDIC or the Federal Reserve.
   Next check: Q4 2026 results, second half of January 2027: watch list for investor property, sale of the large borrower's buildings.
+- 2026-12-24 (Duet): Claude Doc made (none existed before): https://claude.ai/artifact/R4Nw3L3ruZGNeNqCBjKM1c. Update that one; do not make a second.
