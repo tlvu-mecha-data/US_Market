@@ -6,54 +6,37 @@ status: watch
 too_hard_reason: ''
 risk: high
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual financial indicators FY2020-25 (BRL), Dec 22 snapshot (USD)
-notes: 'Lean deep dive 2026-12-22 (Duet large non-S&P 500 lane). History in BRL per share (1 ADR = 1 preferred share); valuation in USD (Webull book $3.82, TTM EPS $0.82). ROE 12.4% (2020) -> 20.6% (2025).
-  Sustainable ROE 20%, dollar growth 6% (real-terms growth less Brazilian real weakness) [Inference]. 2019 book set equal to 2020. Filing check 2026-12-22 (Duet): 3Q26 recurring net income R$12.6B (+6.7%
-  y/y), ROAE 23.6%, NPL 90 days 2.0%, cost of credit R$10.4B; 2026 guidance kept, tax rate guide cut to 28-29% [Reference: Money Times]. Model ROE 20% stays conservative; buy price held.'
+updated: '2026-12-25'
+source: Itau 20-F FY2015 to FY2025, 6-K quarterly report Q3 2026, Webull price, Fed average exchange rates
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). History in BRL millions, IFRS, net income and equity of the controlling
+  shareholders. Dividends = cash paid in the year. The financial inputs below are in US DOLLARS AFTER CURRENCY LOSS AND BRAZILIAN PAYOUT
+  TAX, so the ROE is not the reported one. In reais: ROE 19%, payout 67%, book growth 6.3% a year; real loses 3.5% a year [Guess];
+  13.2% average tax on payouts (17.5% on interest on capital, 10% on ordinary dividends abroad). That becomes 13.35% a year in
+  dollars, of which 20% is book growth (2.7%) and 80% is cash received (10.7%). Book $3.68 = R$229.3bn IFRS equity (Sep 2026) /
+  11,022M shares / R$5.65. 1 ADR = 1 preferred share. Webull book $3.82 uses an older exchange rate, do not use it.'
 market:
   price: 6.97  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 5404.0
+  diluted_shares_m: 11022.0
 history:
-- year: 2020
-  net_income: 1.55
-  dividends: null
-  buybacks_net: 0
-  equity_end: 12.93
-- year: 2021
-  net_income: 2.18
-  dividends: null
-  buybacks_net: 0
-  equity_end: 13.8
-- year: 2022
-  net_income: 2.38
-  dividends: null
-  buybacks_net: 0
-  equity_end: 13.73
-- year: 2023
-  net_income: 2.96
-  dividends: null
-  buybacks_net: 0
-  equity_end: 15.56
-- year: 2024
-  net_income: 3.67
-  dividends: null
-  buybacks_net: 0
-  equity_end: 17.33
-- year: 2025
-  net_income: 4.01
-  dividends: null
-  buybacks_net: 0
-  equity_end: 18.55
+- {year: 2014, net_income: 21555, dividends: null, buybacks_net: 0, equity_end: 99260}
+- {year: 2015, net_income: 25740, dividends: null, buybacks_net: 0, equity_end: 112252}
+- {year: 2016, net_income: 21627, dividends: 10769, buybacks_net: 274, equity_end: 120095}
+- {year: 2017, net_income: 23193, dividends: 10800, buybacks_net: 2109, equity_end: 131378}
+- {year: 2018, net_income: 24907, dividends: 20093, buybacks_net: 0, equity_end: 136782}
+- {year: 2019, net_income: 27113, dividends: 25915, buybacks_net: 0, equity_end: 136925}
+- {year: 2020, net_income: 18896, dividends: 11552, buybacks_net: 0, equity_end: 142993}
+- {year: 2021, net_income: 26760, dividends: 6267, buybacks_net: 0, equity_end: 152864}
+- {year: 2022, net_income: 29207, dividends: 6706, buybacks_net: 0, equity_end: 167717}
+- {year: 2023, net_income: 33105, dividends: 10348, buybacks_net: 0, equity_end: 190177}
+- {year: 2024, net_income: 41085, dividends: 21314, buybacks_net: 1003, equity_end: 211090}
+- {year: 2025, net_income: 44857, dividends: 48299, buybacks_net: 2138, equity_end: 204501}
 financial:
-  bvps: 3.82
-  sustainable_roe: 0.2
-  retention: 0.5
-  eps_normalized: 0.78
-  growth_1_5: 0.06
-  terminal_growth: 0.03
+  bvps: 3.68
+  sustainable_roe: 0.1335   # dollars, after currency loss and payout tax (19% in reais)
+  retention: 0.2004
+  terminal_growth: 0.0268
   discount_rate: 0.1
   exit_pb: 1.6
   holding_years: 5

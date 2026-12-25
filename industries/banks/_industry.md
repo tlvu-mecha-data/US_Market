@@ -118,6 +118,7 @@ Big banks first (JPM, BAC, WFC, USB, PNC), then the best regional and small/mid 
 | UMBF | $152 | **$88.04** | $115.79 (Dec 24) | 1.16x | 13.3% | 35% | Full study 2026-12-25 (was $92.79); low loan losses for 20 years, fast-growing fund fees, but 65% uninsured and $8 a share of bond losses outside book |
 | EWBC | $136 | **$79.44** | $114.85 (Dec 24) | 1.74x | 10.8% | 30% | Full study 2026-12-25 (was $88.70); ROE 11-19% for ten years, strong capital, but 55% uninsured, 9.4% of 2007 loans lost in 2008-10, China risk through customers |
 | IBOC | $71 | **$40.65** | $58.72 (Dec 24) | 1.09x | 11.5% | 30% | Full study 2026-12-25 (was $44.71); no loss year since 2005, deposits at 1.4%, 25% capital, but loans that stopped paying $140M to $337M in nine months (one unnamed affordable-housing borrower group), profit flat since 2023, chief is 83 |
+| ITUB | $5.36 | **$3.49** | $6.97 (Dec 24) | 1.89x | 20.1% (in reais) | 35% | Full study 2026-12-25 (was $5.30); best large bank in Brazil, late loans 2.0%, 19-22% on equity every year but 2020, but the falling real kept dollar profit flat for ten years; bank tax up from April 2027 |
 | USB | $68 | **$40.85** | $53.56 (Dec 24) | 1.69x (1.40x before the bond loss) | 12.8% | 30% | Full study 2026-12-25 (was $40.99); no loss in 2008-09, problem loans falling, but EPS +3.9% a year, 52% uninsured, $6.49 a share of bond losses outside book, card cap risk |
 | FFIN | $24 | **$18** | $25.23 | 1.97x | 12.3% | 25% | ROA 1.8% |
 | WFC | $85 | **$56** | $78.40 | 1.34x | 11.3% | 30% | Asset cap lifted 2025 |

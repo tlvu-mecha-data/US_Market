@@ -1,5 +1,17 @@
 
 
+## 2026-12-25 — ITUB (Itaú Unibanco) — full 10-year deep dive (Duet): Watch, buy $5.30 → $3.49, wait
+
+- Price $6.97 (Dec 24 close), 100% above. Value ~$5.36 (weak ~$2.76, good ~$12.26), MOS 35%, about 5% a year in dollars after Brazilian tax at a 1.6x book exit, 8% if today's 1.9x holds, 14% in the good case, -6% in the weak one.
+- Why wait: it earned 19-22% on start-of-year equity every year but 2020, but profit in dollars went from $7.7B (2015) to $8.0B (2025). At $6.97 a holder gets ~5.6% in cash and ~2.7% growth.
+- Why the number is lower: the old model let dollars grow 10% a year. Now: real loses 3.5% a year, 13.2% average tax on payouts, 67% paid out instead of half, book $3.68 at R$5.65 instead of $3.82.
+- For it: late loans 2.0% (Bradesco 4.6%), costs 37.5% of income, ROE held at 19-20% in 2017-19 when the policy rate fell to 4.5%, share count flat for ten years, spare capital ~R$11B.
+- Against: bank tax 20% to 25% from April 2027 takes 4-7% of its profit, most among the big banks; small-company late loans 1.6% to 2.1% in six quarters; cards share down 1.9 points, Nubank now earns as much as its retail arm; government bonds 2.8x equity; ADR holders have no vote.
+- Kept money: 21 cents per real 2015-25. Chile (CorpBanca) cost R$10.5B, R$5.9B written off, still earns 6%.
+- Lesson: check how a foreign bank pays out. Itaú's mix of interest on capital and ordinary dividends is taxed at ~13%, Bradesco's at 17.5%.
+- To learn from: if ROE stays above 21% through 2027 with the real near R$5.65, we were too careful by about $0.70 a share.
+- Review: Q4 results and the 2027 forecast, early February 2027.
+
 ## 2026-12-25 — PRI (Primerica) — full 10-year deep dive (Duet): Watch, buy $198.80 → $179.26, wait
 
 - Price $261.79 (Dec 24 close), 46% above. Value ~$310 (weak ~$221, good ~$397), MOS 30% (was 25%), about 10% a year expected at 10.5x earnings, 14% if today's profit level lasts, 18% in the good case, about -0.5% in the weak one.

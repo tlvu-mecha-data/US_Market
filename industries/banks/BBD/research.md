@@ -162,15 +162,15 @@ worked, so price matters, but in the ten years since the end of 2016 holding did
 | Loans over 90 days late | 4.6% | 2.0% | 3.4% | not compared |
 | Price / book (Dec 23-24) | 0.81x | 1.8x | about 1.5x | 4.5x |
 | Price / last-12-month profit | 5.7x | 8.5x | 14.7x | 16.7x |
-| Our buy price | $1.57 | $5.30 | $2.46 | $6.88 |
+| Our buy price | $1.57 | $3.49 (Dec 25; was $5.30) | $2.46 | $6.88 |
 
 [Fact/Reference: Webull statements, Money Times Dec 2026] *Nubank from its repo note's per-share figures, rounded. Nubank passed Bradesco in customers in 2025 (114.7M in Q1 2026
 [Reference: Latinometrics]).
 
 - Bradesco's moat is its branch reach and the insurer that sells through it. The numbers say the bank side is weak: lower returns than
   Itaú in every year since 2017 and more than twice its late loans now, while Nubank takes the younger customers [Inference].
-- **Warning for the other Brazilian files:** ITUB ($5.30) and BSBR ($2.46) were also valued with no yearly currency loss, so their
-  buy prices are probably too high too. Not changed here. TODO: redo them the same way.
+- **Warning for the other Brazilian files:** BSBR ($2.46) was also valued with no yearly currency loss, so its buy price is probably too
+  high too. TODO: redo it the same way. ITUB was redone on Dec 25: $5.30 → $3.49.
 
 ## 7. Brazil
 
