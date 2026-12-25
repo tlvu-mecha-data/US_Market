@@ -21,7 +21,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [INTR](../industries/banks/INTR/research.md) | banks | neutral | $4.07 | 2026-12-24 | $6.22 | **$3.48** | 16.8% above | 16.1% | 5.5% | 145.6% | P/B 0.84x | 2026-12-23 |
-|  | [UBER](../industries/internet_platforms/UBER/research.md) | internet_platforms | tailwind | $61.67 | 2026-12-24 | $88.66 | **$52.63** | 17.2% above | 15.4% | 54.6% | — | EV/OE 19.2x | 2026-12-22 |
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.27 | 2026-12-24 | $50.01 | **$24.98** | 17.2% above | 15.5% | 16.2% | 24.2% | P/B 0.78x | 2026-12-24 |
 |  | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.52 | 2026-12-24 | $30.01 | **$13.17** | 17.9% above | 15.5% | 31.5% | — | P/B 1.46x | 2026-12-21 |
 |  | [TAL](../industries/business_services/TAL/research.md) | business_services | headwind | $9.94 | 2026-12-24 | $14.04 | **$8.43** | 18.0% above | 19.5% | -1.8% | — | EV/OE 10.2x | 2026-12-24 |
@@ -370,6 +369,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CWBC](../industries/banks/CWBC/research.md) | banks | neutral | $21.94 | 2026-12-24 | $22.19 | **$13.99** | 56.8% above | 9.2% | 10.1% | 5.9% | P/B 0.99x | 2026-12-23 |
 |  | [DLO](../industries/business_services/DLO/research.md) | business_services | neutral | $12.94 | 2026-12-24 | $18.01 | **$8.25** | 56.9% above | 9.0% | — | 23.3% | EV/OE 19.7x | 2026-12-23 |
 |  | [CF](../industries/materials/CF/research.md) | materials | neutral | $110.72 | 2026-12-24 | $142.75 | **$70.54** | 57.0% above | 10.9% | 41.7% | 59.0% | EV/OE 10.8x | 2026-12-22 |
+|  | [UBER](../industries/internet_platforms/UBER/research.md) | internet_platforms | tailwind | $61.67 | 2026-12-24 | $69.05 | **$39.29** | 57.0% above | 9.0% | 18.5% | — | EV/OE 23.7x | 2026-12-24 |
 |  | [CMI](../industries/industrial_machinery/CMI/research.md) | industrial_machinery | tailwind | $456.52 | 2026-12-24 | $475.64 | **$290.80** | 57.0% above | 9.7% | — | 25.4% | EV/OE 17.9x | 2026-12-22 |
 |  | [AXS](../industries/insurance/AXS/research.md) | insurance | neutral | $102.08 | 2026-12-24 | $102.55 | **$65.02** | 57.0% above | 9.1% | 11.7% | — | P/B 1.28x | 2026-12-22 |
 |  | [RLI](../industries/insurance/RLI/research.md) | insurance | neutral | $61.79 | 2026-12-24 | $53.55 | **$39.33** | 57.1% above | 8.8% | 29.8% | 34.8% | P/B 3.34x | 2026-12-18 |

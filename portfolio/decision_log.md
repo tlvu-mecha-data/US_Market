@@ -12,6 +12,20 @@
 - To learn from: if the suits settle and the shares pass $45 in 2027, Too hard cost us a cheap, dull store chain.
 - Review: second-quarter results, about early March 2027, or any settlement.
 
+## 2026-12-25 — UBER (Uber Technologies) — full 10-year deep dive (Duet): Watch, buy $52.63 → $39.29, wait, close to Too hard
+
+- Price $61.67 (Dec 24 close), 57% above. Value ~$68 (weak ~$24, good ~$105), MOS 40% (was 35%), about 9% a year expected in the base case, about -13% in the weak one.
+- Main error found: the "$20.2B of stakes" held $8.8B set aside to pay insurance claims. True stakes are $11.5B, and $3.4B of that is Delivery Hero, which it is buying whole.
+- Left out before: Delivery Hero ($14.8B, closes second half of 2027), ezCater ($2.3B, closed Dec 16), $1.5B more of UK VAT due this quarter, more than $10B promised for driverless cars, and $2.3B of insurance claims with no money set aside.
+- Owner earnings ~$5.6B: operating profit after stock pay and legal charges, taxed at 23%. The $10.4B of free cash flow includes $2.1B of stock pay, $1.8B of insurance money still to be paid out and about $1.2B of tax saved for now.
+- Driverless cars: ~700 on Uber at the end of 2026, against 7,000+ at Waymo and 2,295 Tesla robotaxi cars registered in Texas [Reference]. Waymo ends Uber-only service in Austin and Atlanta in January 2028. The top 20 US cities are ~25% of profits (company).
+- Buybacks: 154.4M shares for ~$12.1B at ~$78 since 2024; 79% only replaced new shares.
+- Why not Too hard: most profit comes from delivery, rides abroad and smaller US cities. Too hard if US ride bookings fall for two quarters, or a Waymo-sized partner leaves with no replacement.
+- For it: bookings +20%, delivery profit +30%, nothing due on debt before May 2028, old insurance claims moved less than 4% a year.
+- Lesson: before counting "long-term investments" as spare, split off what is restricted. For an insurer of its own risk, set the money put aside against the claims owed.
+- To learn from: if US rides still grow 10%+ in 2027-28 with Waymo and Tesla in 30 cities, we were too careful and $52 was a fair price.
+- Review: Q4 2026 results, expected February 3, 2027.
+
 ## 2026-12-25 — MC (Moelis & Company) — full 10-year deep dive (Duet): Watch, buy $38.55 → $26.03, wait
 
 - Price $45.38 (Dec 24 close), 74% above. Value ~$40 (weak ~$22, good ~$59), MOS 35% (was 30%), about 7% a year expected in the base case, about -10% in the weak one, ~19% in the good one.
@@ -4857,6 +4871,7 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 ## 2026-12-25 — Claude Docs, Duet industrials mid/small lane (Watch names only, nightly routine)
 - Made 13: UGI, LEGH, CSW, EPAC, MBC, HAYW, GNE, FC, HLIO, DKL, DAKT, CODA, NFG (links in each research.md). Stopped when the shared daily limit (100) refused ECG; it resets 2026-12-26 00:00 UTC.
 - Watch Docs still owed: 187, closest to buy price first. Next: ECG, ARTNA, AVA, OMAB, CPA, AZZ, MPLX, GENC, WES, POR ... Full order: ECG ARTNA AVA OMAB CPA AZZ MPLX GENC WES POR DY VMI ATS VVX TNC TILE TKR KAI HESM CXT ACLS WLFC MLKN ENS DINO WOR MRTN ENIC ABM TTEK TTAM SARO OVV GIC AXTA APOG ST PR NX HTO FELE ERII AVNT WMS CAAP VNT GLP SGU LSTR WLKP AAON TFII SPXC CBT ZWS KNF GRC WTRG CHRD RCMT ESAB CMC VSEC INVX OGE MDU FLS WTS SSD NWN MGEE TFPM PAA ITRI CWT UTL UGP SR CSTM CQP NPO CPK AIR SKYW ESI WHD OGS SWX TTC NWPX RBA AROC YORW TREX RGCO DMLP CWCO REX OR MYE KGS BAH PRIM HZN CPAC NVT HXL DRS PLPC BCO TGLS SNDR MTDR KMT FTI BMI CLB ROAD PLOW MSEX OFLX BSM MGY ASR NOV ALNT WLDN LOAR TRN CW APG WFRD NPK CGNX R ALH HLMN VTOL ASTE PKE GXO WDFC EMBJ CR MOG-A ITT CIX EVI SXT KALU INTT RLGT AM CWST ORA MIR CVLG RBC RNGR III CMT FA SHLS PRLB MYRG PCYO KEX TAYD AGX ESOA DTM TWIN XPO MTRN EML TRNS DCO CTRI RELL ACU RGLD GHM CRS TDW SCCO MDA ATI.
+
 ## 2026-12-25 — Claude Docs, Watch names only, HC large lane
 - Made 11 Docs (WST, KMB, HRL, ADM, CL, HUM, MO, BF-B, BDX, CVS, ELAN); links in each research.md. The shared daily limit was reached at about 00:35 UTC Dec 25.
 - 25 Watch Docs still owed, in this order: STZ, RVTY, MDLZ, TGT, INCY, JAZZ, SOLV, KR, ZBH, CNC, CRL, CLX, BMY, EL, TSN, MOH, SJM, SYY, CPBI, FTLF, BIIB, KHC, GIS, HSIC, LW. Next one: STZ. Too hard names get no Doc (Murphy, Dec 24: "Watch names only").
