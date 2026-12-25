@@ -1,42 +1,55 @@
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full deep dive 2026-12-25. Cases: data/cases_2026-12-25.py. The buy price is a REFERENCE only while the name is Too hard.
 ticker: "PXED"
 name: "Phoenix Education Partners, Inc."
 industry: "business_services"
 type: operating
-status: watch
+status: too_hard
+too_hard_reason: "Profit in 5-10 years can't be put in a reasonable range: one university, 88.6% of cash from the federal government against a 90% limit, new consumer sign-ups falling and not disclosed, no figure for programs that would fail the federal earnings test (first numbers by July 2027) or for new loan-forgiveness claims, a veterans' aid review opened Oct 2026, and public numbers only since FY2022. Reference price $17.55."
 risk: high
-tailwind: neutral
-updated: "2026-12-23"
-source: "Webull annual FY2023-FY2026 (Aug year end), 31 Aug 2026 balance sheet, cash flow FY2025-FY2026; snapshot. TODO: need 10-K for federal student aid share of revenue, regulatory cases and the sponsors stake. Risk screen of filings not done (SEC site blocked)."
-notes: "University of Phoenix, online degrees for working adults; listed in 2025. Owner earnings about 85m: FY2026 operating income 123m (about 92m after 25% tax) cut about 8% for the FY2027 guide (adjusted EBITDA 225-240m vs 249m) (after about 46m of yearly charges we treat as recurring) after 25% tax; capex about D&A. About 100m of cash held back for student deposits [Inference]. Second look 2026-12-23: 60m more held back for possible claims (Department of Education may seek about 37m back for discharged student loans; a 22.5m tax item) [Fact: FY2025 10-K; Reference: Panabee for the tax item]; risk kept high because federal aid was 88.6% of cash revenue in FY2025, close to the 90% limit [Fact: FY2025 10-K]."
+tailwind: headwind
+updated: "2026-12-25"
+source: "10-K FY2026 (read in large part), 10-K FY2025 and 10-Qs Q1-Q3 FY2026 (parts), prospectus Oct 2025 (by topic), proxy Dec 2026, Apollo 10-Ks FY2010, FY2012, FY2014, FY2016 (key parts); call summaries Q3-Q4 FY2026; Webull price. See research.md section 13."
+notes: "Full deep dive 2026-12-25 (Duet): Watch $17.00 -> Too hard for now, reference $17.55. Owner earnings raised from $85M to ~$120M (the old figure took one-time stock pay from the listing as a yearly cost); exit multiple cut from 8 to 6 (today's is 5.8). $190.5M of the $331.7M cash is spoken for."
+
 market:
   price: 20.96  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 38.9
+  diluted_shares_m: 39.7   # 36.57 out (Dec 18, 2026) + ~0.8 RSUs + ~0.3 PSUs + 3.408 options at $8.49, net 2.03 [Inference]
+
 balance_sheet:
-  period: "31 Aug 2026 (Webull)"
+  period: "31 Aug 2026 (10-K FY2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 296
-  short_term_investments: 0
-  operating_cash_needed: 160
-  minority_interest: 2
+  lease_liabilities: 0       # 63.0; rent is a cost inside owner earnings; 11.6 for empty offices is held back below
+  cash: 163.9                # 159.4 + 4.5 restricted
+  short_term_investments: 167.8   # 137.1 current + 30.8 longer securities
+  operating_cash_needed: 190.5    # Fuel50 40.0, severance 11.0, data theft 7.0, tax dispute 23.9, loan claim 37.0, empty offices 11.6, tuition paid ahead and working money 60.0 [Inference]
+  minority_interest: 1.9
   non_operating_assets: 0
-history: []
+
+history:   # prospectus and 10-Ks, net income and equity attributable to holders. FY2017-FY2021: no public numbers. FY2022 total net income (holders' share not found)
+  - {year: 2022, revenue: 801, net_income: 52, dividends: , buybacks_net: 0, equity_end: 227.0, d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 835.2, net_income: 64.9, dividends: 0, buybacks_net: 0, equity_end: 283.9, d_and_a: 23.9, capex: 15.7, sbc: 5.6, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 950.0, net_income: 113.1, dividends: 75.3, buybacks_net: 0, equity_end: 327.3, d_and_a: 21.1, capex: 22.6, sbc: 5.8, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1007.2, net_income: 133.9, dividends: 249.8, buybacks_net: 0, equity_end: 246.8, d_and_a: 22.0, capex: 22.5, sbc: 2.6, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 1017.0, net_income: 88.9, dividends: 25.6, buybacks_net: 7.1, equity_end: 344.4, d_and_a: 23.5, capex: 20.5, sbc: 57.2, interest_expense: 0, other_adjustments: 0}
+
 assumptions:
-  normalized_owner_earnings: 85
+  normalized_owner_earnings: 122.6   # [Inference] gives ~120 in FY2027: adjusted EBITDA 232.5 (guide middle) - D&A 24 - stock pay 28 - yearly charges 18 = 162.5, less 26% tax
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.0
-  growth_6_10: 0.02
-  terminal_growth: 0.02
+  tax_rate: 0.26
+  growth_1_5: -0.0225                # same path as data/cases: +2% in FY2028, -6% in FY2029 and FY2030 (programs losing loans), then +1%
+  growth_6_10: 0.01
+  terminal_growth: 0.01
   discount_rate: 0.10
-  reinvestment_roic: 0.12
+  reinvestment_roic:
+  payout_ratio: 0.85                 # dividend ~28% of owner earnings; the rest builds up, is bought back or goes into deals like Fuel50
   holding_years: 5
-  exit_ev_oe: 8
+  exit_ev_oe: 6                      # about today's 5.8. Was 8
   target_return: 0.20
-  margin_of_safety: 0.4
+  margin_of_safety: 0.40
   buy_price_override:

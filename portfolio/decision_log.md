@@ -5154,3 +5154,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read the tax-payable lines too. A bill that a court lets a company hold back is debt, and not paying it flatters cash flow every year.
 - To learn from: if the fee is wiped out and monthly bills beat inflation in 2027, R$4,700M and the full fee were too careful (~$13-15 would have been right).
 - Review: early February 2027 (Q4 results and 2027 payout plan); Poste's plan in Q1 2027.
+
+## 2026-12-25 — PXED (Phoenix Education Partners) — full deep dive (Duet): Watch, buy $17.00 → Too hard for now, reference $17.55
+
+- Price $20.96 (Dec 24 close), 19% above the reference. Value $33.70 (weak ~$19, good ~$50, near zero if federal aid stops), MOS 40%, about 13% a year expected in the base case.
+- Why Too hard: one school with one payer (88.6% of cash from the federal government, limit 90%), and the company gives no number for programs that would fail the earnings test, for new sign-ups, or for new loan-forgiveness requests. A veterans' aid review opened in October 2026. Only four full public years; FY2017-21 are missing.
+- Different from STRA (Watch): STRA has three businesses, ten public years with a bad stretch in them, and one of two US schools near the limit.
+- What the old study missed: owner cash is ~$120M a year, not $85M (it took $35M of one-time listing stock pay as yearly). Against that: sale at 6x (today's multiple), not 8x; programs losing loans in FY2029-30; $190M of the $332M cash is spoken for; 39.7M shares, not 38.9M. The changes nearly cancel out.
+- Main finding: nearly all growth since FY2022 came from employer students (13,300 to ~29,500). Sales without the Fuel50 purchase are guided ~4% lower in FY2027.
+- Owners: bought at $10 a share in 2017 (~$1.1B), took $325M out in FY2024-25, tried to sell for ~$550M in 2023 (Arkansas said no 5-4, Idaho's lawmakers would not back it), listed at $32.
+- Management: bonus paid at 70% when the formula gave 37%; finance chief left three weeks before the results; CEO sold at $28.74 in August.
+- Lesson: after a listing, split stock pay into the one-time part and the yearly part before setting owner earnings.
+- To learn from: if the first earnings-test numbers show little damage and sign-ups recover in 2027, Too hard was too careful (~$19-24 would have been right).
+- Review: mid-January 2027 (Q1 FY2027 results), July 2027 (first earnings-test numbers).
