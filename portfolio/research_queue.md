@@ -1456,7 +1456,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M167 | ~~DDI~~ | it_services | see industry | Duet | done | Too hard (being bought out at $16.25), buy $17.97 vs $16.22 (~0.2% to the deal price) | 2026-12-22 |
 | M168 | ~~CGNT~~ | software | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
 | M169 | ~~MOMO~~ | software | headwind | US_Market | done | Full deep dive from the SEC filings 2026-12-24: Too hard, reference price $3.68 vs $4.14 (was Buy at $5.04) | 2026-12-24 |
-| M170 | ~~NEXN~~ | internet_platforms | see industry | Duet | done | Watch, buy $8.28 vs $10.17 (~14%/yr) Annual-report check 12-22: buy $8.28 held. | 2026-12-22 |
+| M170 | ~~NEXN~~ | internet_platforms | see industry | Duet | done | Full deep dive 2026-12-25: Too hard for now, reference $6.73 (was Watch $8.28; price $10.66, ~4%/yr; value ~$11.23, weak $5, good $21). Earlier: Watch, buy $8.28 vs $10.17 (12-22) | 2026-12-25 |
 | M171 | ~~VTEX~~ | software | see industry | Duet | done | Watch, buy $2.43 vs $3.135 (~16%/yr) Annual-report check 12-22: buy $2.43 held. | 2026-12-22 |
 | M172 | ~~GRVY~~ | it_services | see industry | Duet | done | Watch (close to buy price), buy $68.99 vs $72.98 (~33%/yr) Annual-report check 12-22: buy $68.99 held. | 2026-12-22 |
 | M173 | ~~ALLT~~ | tech_hardware | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |

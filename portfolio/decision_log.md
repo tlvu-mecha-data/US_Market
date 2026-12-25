@@ -1,5 +1,16 @@
 
 
+## 2026-12-25 — NEXN (Nexxen) — full 10-year deep dive (Duet): Watch at $8.28 → Too hard for now, reference price $6.73
+
+- Price $10.66 (Dec 24 close), 58% above. Value ~$11.23 (weak ~$5, good ~$21), MOS 40%, about 4% a year expected in the base case, 27% in the good one, -19% in the weak one.
+- Why Too hard: it doesn't publish how much of each ad dollar it keeps; two buyers were 23% of 2025 revenue, can leave on 30 days' notice, and one cutting back made Q4 2025 fall 7%; The Trade Desk and Google are customers and rivals at once; it changed its main business four times since 2014.
+- Why the number is lower: owner earnings $40M, not $48M (stock pay, data-center rent and software spending taken out); $55M of the cash is owed to publishers and suppliers; growth 4%, sold at 9 times.
+- Purchases: ~$480M since 2019 for ~4 cents of yearly profit per dollar. Profit per share is about where it was in 2018 (~$0.80).
+- For it: streaming-TV ads +39% in Q3 2026, no bank debt, 30.9M shares bought at ~$8.58, sole ad rights to V (Hisense TVs) until at least 2029. Against: largest holder Mithaq went from 31.3% to 21.9% in 2026; operating profit only $12.0M in nine months; 2027 has no big ad events.
+- Lesson: for a middleman, take what it owes publishers off the cash. And the kept-money test passes here only because its first year was almost zero.
+- To learn from: if 2027 operating profit passes $50M, we were too careful.
+- Review: Q4 2026 results, early March 2027; pay vote January 14.
+
 ## 2026-12-25 — CASH (Pathward Financial) — full 10-year deep dive (Duet): Watch at $50.36 → Too hard for now, reference price $47.77
 
 - Price $64.39 (Dec 24 close), 35% above. Value $91.44 (bear ~$50, bull ~$116), MOS 40%, about 12% a year expected in the base case, 18% in the good one, -3% in the bad one.
