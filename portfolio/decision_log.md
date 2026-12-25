@@ -10,6 +10,7 @@
 - Lesson: when a retailer's margin jumped after 2020, put the years before it beside the years after before choosing a normal profit; and split a tariff refund into last year's cost (one-time) and this year's (already netted).
 - To learn from: if 2027 pre-tax profit is $50M or more, the good case was closer and we were too careful.
 - Review: mid-March 2027 (Q4 results and the 2027 forecast).
+
 ## 2026-12-24 — NICE (NICE Ltd.) — full 10-year deep dive (Duet): Watch, buy $78.20 → $56.97, wait
 
 - Price $89.83 (Dec 24 close), 58% above. Value ~$81 (weak ~$61, good ~$111), MOS 30%, about 12% a year expected.
