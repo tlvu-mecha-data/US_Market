@@ -6,3 +6,4 @@
   Corrections to the first note: book values for 2021-25 included the preferred stock; the 23 cents per kept dollar started from the 2020 provision year (13 cents over ten years); the RESG share of loans is 45%, not half.
   OZK files with the FDIC, not the SEC. Not read: 10-Qs Q1 and Q2 2026, most notes to the accounts, the Arkansas regulator's page.
   Next check: Q4 2026 results, about January 20-21, 2027: $420M of buildings taken back, the $422M San Diego loan coming due, the $621M reserve, new weak loans.
+- Claude Doc https://claude.ai/artifact/JAnQSLnVHdmLzbWYte6zdS rewritten 2026-12-25 to match (no edits or comments by Murphy were in it) and read back.
