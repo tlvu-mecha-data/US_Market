@@ -230,7 +230,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0218 | CNXN | PC CONNECTION INC | business_services | 2,081 | 3,153 | yes |  |  |  |  | Duet | done: Watch, buy $38.62 |
 | G-0219 | TRAX | First Tracks Biotherapeutics, Inc. | pharma_biotech | 2,068 |  | no |  | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0220 | AZTA | Azenta, Inc. | industrial_machinery | 2,063 | 625 | no |  |  |  |  | Duet | done: Too hard |
-| G-0221 | ~~FRME~~ | FIRST MERCHANTS CORP | banks | 2,055 | 730 | yes |  |  |  |  | US_Market | done: Watch, buy $25.20 |
+| G-0221 | ~~FRME~~ | FIRST MERCHANTS CORP | banks | 2,055 | 730 | yes |  |  |  |  | US_Market, then Duet | done: Watch, buy $24.85 (full deep dive 2026-12-25; was $25.20) |
 | G-0222 | RLX | RLX Technology Inc. | food_household | 2,029 | 844 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0223 | ~~DHC~~ | DIVERSIFIED HEALTHCARE TRUST | real_estate | 2,018 | 1,479 | no |  |  |  |  | Duet (mid/small financials lane) | done: Too hard |
 | G-0224 | NYAX | Nayax Ltd. | software | 2,016 | 487 | yes |  |  |  |  | Duet tech large | done: Too hard |

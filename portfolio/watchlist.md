@@ -41,7 +41,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UMBF](../industries/banks/UMBF/research.md) | banks | neutral | $115.79 | 2026-12-24 | $151.62 | **$88.04** | 31.5% above | 13.3% | 13.1% | 10.8% | P/B 1.27x | 2026-12-25 |
 |  | [MNDY](../industries/software/MNDY/research.md) | software | neutral | $67.58 | 2026-12-24 | $85.40 | **$51.24** | 31.9% above | 12.5% | -1.1% | — | EV/OE 26.0x | 2026-12-25 |
 |  | [GNE](../industries/energy/GNE/research.md) | energy | neutral | $18.65 | 2026-12-24 | $20.73 | **$14.11** | 32.2% above | 9.0% | — | 11.5% | EV/OE 11.7x | 2026-12-22 |
-|  | [FRME](../industries/banks/FRME/research.md) | banks | neutral | $33.32 | 2026-12-24 | $36.00 | **$25.20** | 32.2% above | 13.5% | 10.2% | 10.1% | P/B 0.79x | 2026-12-23 |
 |  | [ALLY](../industries/consumer_finance/ALLY/research.md) | consumer_finance | headwind | $38.25 | 2026-12-24 | $47.83 | **$28.93** | 32.2% above | 12.6% | 10.3% | -3.3% | P/B 0.95x | 2026-12-25 |
 |  | [JD](../industries/internet_platforms/JD/research.md) | internet_platforms | neutral | $27.32 | 2026-12-24 | $38.38 | **$20.66** | 32.2% above | 9.9% | — | -46.1% | EV/OE 9.1x | 2026-12-22 |
 |  | [BCSF](../industries/asset_managers_brokers/BCSF/research.md) | asset_managers_brokers | neutral | $10.13 | 2026-12-24 | $11.78 | **$7.66** | 32.3% above | 19.1% | 10.2% | — | P/B 0.61x | 2026-12-23 |
@@ -56,6 +55,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $20.10 | 2026-12-24 | $25.45 | **$15.08** | 33.3% above | 11.4% | 17.7% | 10.3% | EV/OE 9.9x | 2026-12-24 |
 |  | [CIVB](../industries/banks/CIVB/research.md) | banks | neutral | $24.69 | 2026-12-24 | $30.50 | **$18.47** | 33.7% above | 12.8% | 10.9% | 7.0% | P/B 0.93x | 2026-12-23 |
 |  | [CBSH](../industries/banks/CBSH/research.md) | banks | neutral | $45.22 | 2026-12-24 | $47.15 | **$33.82** | 33.7% above | 12.6% | 17.2% | 15.0% | P/B 1.61x | 2026-12-25 |
+|  | [FRME](../industries/banks/FRME/research.md) | banks | neutral | $33.32 | 2026-12-24 | $38.18 | **$24.85** | 34.1% above | 12.6% | 10.3% | 10.0% | P/B 0.90x | 2026-12-25 |
 |  | [GRBK](../industries/homebuilders/GRBK/research.md) | homebuilders | neutral | $49.00 | 2026-12-24 | $74.86 | **$36.48** | 34.3% above | 13.0% | 27.3% | 15.9% | EV/OE 9.7x | 2026-12-21 |
 |  | [FFBC](../industries/banks/FFBC/research.md) | banks | neutral | $26.65 | 2026-12-24 | $27.39 | **$19.82** | 34.5% above | 12.6% | 10.4% | 16.4% | P/B 0.97x | 2026-12-22 |
 |  | [ZION](../industries/banks/ZION/research.md) | banks | neutral | $56.46 | 2026-12-24 | $70.52 | **$41.96** | 34.6% above | 12.3% | 13.3% | 12.0% | P/B 1.30x | 2026-12-22 |

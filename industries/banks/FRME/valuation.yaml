@@ -1,26 +1,56 @@
-# Input for tools/valuation.py. History is per share; USD.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = COMMON book value per share (preferred stock left out). USD; price USD/share. Fiscal years end Dec 31.
 ticker: FRME
 name: First Merchants Corporation
 industry: banks
+type: financial
 status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-type: financial
-source: 'SEC EDGAR: 10-K FY2025, 10-Q Q3 2026, XBRL data'
-notes: History is PER SHARE (diluted EPS, dividends, book value). Nonperforming assets rose to 0.57% of assets from 0.36% a year earlier; provisions
-  $41M in nine months from $14M.
+updated: '2026-12-25'
+source: 10-K FY2015-FY2025, 10-Q Sep 2026, yearly earnings releases and slides 2015-2026, 2026 proxy (SEC); FDIC call reports 2004-2026; Federal Reserve order list; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+  Common book $41.97 at 2026-09-30 ($2,611.3M over 62.21M shares, $25.1M preferred left out) less $4.79 a share of after-tax loss on bonds held at cost ($377.5M before tax, not in book) = $37.18.
+  Normal EPS $3.70 (last 12 months $3.23 reported, 2025 $3.88, Q3 2026 at a yearly rate $4.40 with almost no loan losses set aside):
+  lending income $638M (margin 3.40% on $19.5B less $25M tax adjustment), other income $150M, costs $467M, loan losses 0.28% of loans (average of 2023-26) plus reserves for growth ($51M), tax 14%, $1.9M preferred dividends, 62.21M shares.
+  Normal ROE 9.95% = 3.70 / 37.18; 8.8% on reported common book; 10.2% average on start-of-year book 2016-25.
+  Retention 60% (dividend $1.48 is 40% of $3.70). Exit P/B 1.0x on this book = 10 times normal profit, like peers (about 9-11 times).
+  History is reported figures only: no estimated dividends.'
 market:
   price: 33.32  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 62.21
 history:
+- year: 2015
+  revenue: null
+  net_income: 1.72
+  dividends: 0.41
+  buybacks_net: null
+  equity_end: 20.91
+- year: 2016
+  revenue: null
+  net_income: 1.98
+  dividends: 0.54
+  buybacks_net: null
+  equity_end: 22.04
+- year: 2017
+  revenue: null
+  net_income: 2.12
+  dividends: 0.69
+  buybacks_net: null
+  equity_end: 26.51
+- year: 2018
+  revenue: null
+  net_income: 3.22
+  dividends: 0.84
+  buybacks_net: null
+  equity_end: 28.53
 - year: 2019
   revenue: null
   net_income: 3.19
-  dividends: 0.99
+  dividends: 1.0
   buybacks_net: null
   equity_end: 32.26
 - year: 2020
@@ -40,32 +70,35 @@ history:
   net_income: 3.81
   dividends: 1.25
   buybacks_net: null
-  equity_end: 34.39
+  equity_end: 33.96
 - year: 2023
   revenue: null
   net_income: 3.73
-  dividends: 1.35
+  dividends: 1.34
   buybacks_net: null
-  equity_end: 37.83
+  equity_end: 37.4
 - year: 2024
   revenue: null
   net_income: 3.41
   dividends: 1.39
   buybacks_net: null
-  equity_end: 39.76
+  equity_end: 39.33
 - year: 2025
   revenue: null
   net_income: 3.88
-  dividends: 1.44
+  dividends: 1.43
   buybacks_net: null
-  equity_end: 43.31
+  equity_end: 42.87
 financial:
-  bvps: 42.0
-  sustainable_roe: 0.09
+  bvps: 37.18
+  sustainable_roe: 0.0995
   retention: 0.6
+  eps_normalized: 3.70
+  growth_1_5: 0.045
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 0.95
+  exit_pb: 1.0
   holding_years: 5
   target_return: 0.2
   margin_of_safety: 0.3

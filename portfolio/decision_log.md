@@ -5903,3 +5903,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: check the newest guide against the model before trusting a "12 times earnings" price, and count how often a company changes its own yardstick.
 - To learn from: if fiscal 2028 grows 6% or more with a steady margin, we were too careful.
 - Review: annual report mid-January 2027; Q1 fiscal 2027 in mid-March 2027. The owner holds 15 shares at $217.07.
+
+## 2026-12-25 — FRME (First Merchants Corporation) — full 10-year deep dive (Duet): Watch, buy $25.20 → $24.85, wait
+
+- Price $33.32 (Dec 24 close), 34% above. Value $38 (bear $22, bull $50), MOS 30% (the 20%-a-year rule sets the price), risk medium. About 12.5% a year expected in the base case, 18% in the good one, 4% in the bad one.
+- Main finding: company loans fail one or two at a time. 2023: $13.7M (apparent fraud) and $5.4M. 2024: $42.7M on two. 2026: a wireless retailer and a roofer, $29.0M written off in one quarter. Loans that stopped paying went from $67M to $117M in fifteen months.
+- Missed before: $377.5M of losses on bonds held at cost, $4.79 a share after tax, 11% of book.
+- Growth was bought: six banks, ~$1.2B and 29M new shares since 2015. Profit per share $3.22 in 2018, $3.88 in 2025. Kept dollar earned 10 cents.
+- Normal EPS $3.70, not the September quarter's $4.40 pace, which set aside almost nothing for losses. If that pace lasted, the buy price would be ~$31.
+- For it: 0.79x book, profit every year since 2010, low costs, 2019 fair-lending order ended early in 2022, no open order found (the FDIC list would not open), reserve covers the stress test.
+- Against it: 47% of deposits above the federal limit, bonus only on profit per share, chief retires Jan 1, 2027 after three months' notice.
+- Why the price barely moved: the hidden bond loss (down) and a fairer selling multiple on the smaller book (up) nearly cancel.
+- Why not Too hard: problem loans are named and small one by one; all of them together are under half a year's profit before losses. It moves there with an open order, a second fraud or more than $200M of loans that stopped paying.
+- Lesson: check whether a jump in free deposits is new money or a change of product. Here $1.6B was only relabeled.
+- To learn from: if two years pass with write-offs under 0.20% and profit above $4.20 a share, we were too careful.
+- Review: December-quarter results, late January 2027.

@@ -219,7 +219,7 @@ G-0217,MRVI,"MARAVAI LIFESCIENCES HOLDINGS, INC.",pharma_biotech,Pharma and biot
 G-0218,CNXN,PC CONNECTION INC,business_services,Industrial and other distribution,Nasdaq,"2,081",over $1B,"3,153",yes,,,,,False,Duet,"done: Watch, buy $38.62"
 G-0219,TRAX,"First Tracks Biotherapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"2,068",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0220,AZTA,"Azenta, Inc.",industrial_machinery,Industrial machinery,Nasdaq,"2,063",over $1B,625,no,,,,,False,Duet,done: Too hard
-G-0221,FRME,FIRST MERCHANTS CORP,banks,Banks,Nasdaq,"2,055",over $1B,730,yes,,,,,False,US_Market,"done: Watch, buy $25.20"
+G-0221,FRME,FIRST MERCHANTS CORP,banks,Banks,Nasdaq,"2,055",over $1B,730,yes,,,,,False,"US_Market, then Duet","done: Watch, buy $24.85 (full deep dive 2026-12-25; was $25.20)"
 G-0222,RLX,RLX Technology Inc.,food_household,Tobacco,NYSE,"2,029",over $1B,844,yes,,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0223,DHC,DIVERSIFIED HEALTHCARE TRUST,real_estate,REITs and investment vehicles,Nasdaq,"2,018",over $1B,"1,479",no,,,,,False,Duet (mid/small financials lane),done: Too hard
 G-0224,NYAX,Nayax Ltd.,software,Software,Nasdaq,"2,016",over $1B,487,yes,,,,,True,Duet tech large,done: Too hard
