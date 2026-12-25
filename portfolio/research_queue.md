@@ -2357,7 +2357,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-168 | ~~HAIN~~ | food_household | neutral | Duet | done | done 2026-12-22, Too hard (debt, distress) | 2026-12-22 |
 | CDS-169 | ~~MICC~~ | food_household | neutral | Duet | done | done 2026-12-22, Watch $6.07 | 2026-12-22 |
 | CDS-170 | ~~TBBB~~ | retail | neutral | Duet | done | done 2026-12-22, Watch $7.24 (second look 2026-12-23; was Too hard) | 2026-12-22 |
-| CDS-171 | ~~CHA~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $10.63 | 2026-12-22 |
+| CDS-171 | ~~CHA~~ | restaurants_leisure | neutral | Duet | done | (replaced Dec 25 by DD-CHA: buy $8.43) done 2026-12-22, Watch $10.63 | 2026-12-22 |
 | CDS-172 | ~~MSGE~~ | media_entertainment | neutral | Duet | done | done 2026-12-22, Watch $10.82 | 2026-12-22 |
 | CDS-173 | ~~IMAX~~ | media_entertainment | neutral | Duet | done | done 2026-12-22, Watch $9.98 | 2026-12-22 |
 | CDS-174 | ~~FIGS~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $4.42 | 2026-12-22 |
@@ -2871,3 +2871,4 @@ NOK, TYL, SNDK, MRVL, CDNS, FFIV, HPQ, GEN, KT, ZBRA, MCHP, LITE, COHR, TWLO, FT
 | DD-FRME | FRME | banks | neutral | Duet | in progress | Full 10-year deep dive, replaces the lean study | 2026-12-25 |
 | DD-ADBE | ADBE | software | neutral | US_Market | done | Finished before we saw DD-ADBE-D. Kept only as a second opinion (`industries/software/ADBE/research_us_market.md`): value $253.81, buy $152.29, 40% MOS, hold what is owned. Duet's study is the main one and sets the watchlist price. Useful for it: Form 4s show the old chief sold 300,000 shares in 2026 | 2026-12-25 |
 | DD-ADBE-D | ADBE | software | neutral | Duet | in progress | Same study as DD-ADBE: Duet started it 2026-12-25 19:11 UTC and has read all eleven annual reports FY2015-25, FY2026 results, the call and the 2026 proxy; writing it up now, due in the repo within the hour. US_Market: please take the next name instead of repeating it | 2026-12-25 |
+| DD-CHA | ~~CHA~~ | restaurants_leisure | neutral | Duet | done | Done 2026-12-25: Watch, wait, close to Too hard, buy $8.43 (was $10.63; price $14.01, ~9%/yr; value $14.05, weak $8.13, good $19.88). Prospectus 2025, 20-F FY2025 and the last four quarter releases: key parts read. Same-shop sales fell seven quarters (to -28%) before +1.9% in Q3 2026; average China shop sells a third less than at the Q4 2023 peak; franchised shops shrinking, growth from own shops; owners reportedly need ~2 years to earn back a shop (press, not published); 17%-of-sales fee started January, reportedly suspended August; three drinks 54% of sales; founder 88% of votes; PFIC view withheld for 2026. $3.18 a share truly spare. Review late March 2027 (Q4 results) | 2026-12-25 |

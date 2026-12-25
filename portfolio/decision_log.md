@@ -1,5 +1,17 @@
 
 
+## 2026-12-25 — CHA (Chagee Holdings) — full deep dive since the 2025 listing (Duet): Watch, buy $10.63 → $8.43, wait (close to Too hard)
+
+- Price $14.01 (Dec 24 close), 66% above. Value $14.05 (weak $8.13, good $19.88), MOS 40%, risk high, about 9% a year expected, 21% in the good case, -7% in the weak one.
+- Why wait: a China shop sells RMB 383,000 a month against 574,000 at the Q4 2023 peak. Same-shop sales fell seven quarters in a row before +1.9% in Q3 2026, on a base of -28%.
+- Why close to Too hard: what shop owners earn is not published. Press says ~2 years to earn back a shop, from 6-12 months. Terms changed in January and reportedly changed back in August; the Q3 call did not mention it. Only three profitable years, three drinks 54% of sales.
+- Why the number is lower: spare cash is $606M after the December dividend and money owed, counted at 70% (the old study used ~$800M in full); 10% tax on money leaving China added (RMB 623M not set aside by the company).
+- For it: little debt, profitable every year since 2023, $2.87 a share of special dividends in 13 months, delivery subsidies fading, Chagee's share of owners' sales steady at 37-39%.
+- Lesson: one quarter's same-shop rise means little without the two years before it. The Dec 22 look quoted +2.1% and left out the falls.
+- PFIC: the company gives no view for 2026. We estimate ~42% cash against a 50% limit, ~47% at $8.
+- To learn from: if same-shop sales still rise in Q3 2027 against a normal base, we were too careful.
+- Review: Q4 2026 results, late March 2027.
+
 ## 2026-12-25 — NRDS (NerdWallet) — full deep dive since the 2021 listing (Duet): Watch at $6.04 → Too hard for now, reference $3.97
 
 - Price $7.95 (Dec 24 close). Value $6.61 (weak $2.20, good $13.65), MOS 40%, risk high, about 2% a year expected in the middle case, 21% in the good one.
