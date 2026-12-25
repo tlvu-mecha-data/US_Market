@@ -5115,3 +5115,14 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a high payout, read the bank limits in the credit agreement, not only the payout cover. The room before the payout can stop was the tighter number.
 - To learn from: if by the end of 2027 no contract has ended, leverage is under 33% and the payout is still $0.80, Too hard was too careful.
 - Review: late February 2027 (Q4 2026 results).
+
+## 2026-12-25 — OWL (Blue Owl Capital) — full deep dive (Duet): Watch, buy $7.90 → Too hard for now, reference $5.03
+
+- Price $9.60 (Dec 24 close), 91% above the reference. Worth $8.45 in the normal case, $3.59 weak, $12.69 good; 40% margin; about 7% a year expected.
+- Why Too hard: ~45% of fees come from four lending funds. What the loans are worth and how many savers stay decides the value, and neither can be checked from outside. A price near $5 would most likely come with bad news on the loans.
+- Why lower: all shares counted (1,697M, was 1,600M), profit $948M before interest (was $1,000M), growth 7% then 5% (was 10% then 7%), sale at 16x (was 20x), 40% margin (was 35%).
+- Other findings: withdrawal requests 16.8% and 39.0% in Q3 against a 5% limit; direct-lending fees -5%; dividend $0.92 against ~$0.47 of real profit, with $466M paid out beyond cash in 2025; ~8c a dollar after tax on new shares and debt since 2022; three founders each paid 1.33% of management fees.
+- For it: total fees +5%, long fixed debt, small loan losses so far, $36bn raised that does not pay fees yet.
+- Lesson: for a fund manager with partners' units, start from the full share count and take ordinary stock pay off the fee profit. "Permanent" money is not permanent when savers can ask for it back each quarter.
+- To learn from: if by the end of 2027 requests are under the limit and our profit is above $0.60 a share, Too hard was too careful.
+- Review: early January 2027 (December withdrawal results), early February 2027 (Q4 results).
