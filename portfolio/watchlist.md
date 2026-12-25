@@ -32,7 +32,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HBAN](../industries/banks/HBAN/research.md) | banks | neutral | $13.59 | 2026-12-24 | $16.54 | **$10.69** | 27.2% above | 13.9% | 10.8% | 28.7% | P/B 1.00x | 2026-12-25 |
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.44 | 2026-12-24 | $71.03 | **$40.37** | 27.4% above | 13.9% | 12.5% | — | P/B 1.01x | 2026-12-25 |
 |  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $103.33 | **$59.76** | 27.5% above | 12.5% | 40.6% | 28.5% | EV/OE 13.1x | 2026-12-24 |
-|  | [ONON](../industries/apparel_luxury/ONON/research.md) | apparel_luxury | neutral | $28.65 | 2026-12-24 | $39.81 | **$22.46** | 27.6% above | 13.7% | — | 38.5% | EV/OE 20.1x | 2026-12-22 |
 |  | [SMBC](../industries/banks/SMBC/research.md) | banks | neutral | $59.14 | 2026-12-24 | $70.30 | **$46.33** | 27.6% above | 14.1% | 12.8% | 6.1% | P/B 1.08x | 2026-12-23 |
 |  | [MBIN](../industries/banks/MBIN/research.md) | banks | neutral | $43.80 | 2026-12-24 | $60.07 | **$34.31** | 27.7% above | 14.1% | 16.5% | -0.3% | P/B 1.04x | 2026-12-23 |
 |  | [CASH](../industries/banks/CASH/research.md) | banks | neutral | $64.39 | 2026-12-24 | $84.71 | **$50.36** | 27.9% above | 13.5% | 23.4% | 13.0% | P/B 1.63x | 2026-12-22 |
@@ -448,6 +447,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CINT](../industries/it_services/CINT/research.md) | it_services | neutral | $3.06 | 2026-12-24 | $5.01 | **$1.84** | 65.9% above | 10.0% | — | 29.6% | EV/OE 10.5x | 2026-12-22 |
 |  | [EZPW](../industries/consumer_finance/EZPW/research.md) | consumer_finance | headwind | $22.72 | 2026-12-24 | $34.90 | **$13.69** | 66.0% above | 9.5% | — | 62.3% | EV/OE 12.1x | 2026-12-21 |
 |  | [SEB](../industries/conglomerates/SEB/research.md) | conglomerates | neutral | $3,620.89 | 2026-12-24 | $3,700.29 | **$2,179.76** | 66.1% above | 8.3% | 9.0% | 19.4% | P/B 0.63x | 2026-12-21 |
+|  | [ONON](../industries/apparel_luxury/ONON/research.md) | apparel_luxury | neutral | $28.65 | 2026-12-24 | $26.51 | **$17.23** | 66.2% above | 8.6% | -3.4% | — | EV/OE 36.4x | 2026-12-25 |
 |  | [WCCB](../industries/banks/WCCB/research.md) | banks | neutral | $56.13 | 2026-12-24 | $54.64 | **$33.77** | 66.2% above | 7.9% | 14.8% | 19.8% | P/B 1.47x | 2026-12-23 |
 |  | [YOU](../industries/software/YOU/research.md) | software | neutral | $54.55 | 2026-12-24 | $47.96 | **$32.80** | 66.3% above | 6.7% | — | — | EV/OE 27.9x | 2026-12-22 |
 |  | [SPOK](../industries/telecom_cable/SPOK/research.md) | telecom_cable | headwind | $10.90 | 2026-12-24 | $9.36 | **$6.55** | 66.3% above | 3.8% | 6.0% | — | EV/OE 8.7x | 2026-12-21 |

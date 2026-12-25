@@ -5487,3 +5487,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a subscription company, put customers and revenue per customer side by side before choosing growth, and read investor talks given after the last quarterly report. The 2027 guide came five weeks after the Q3 results.
 - To learn from: if 2028 revenue grows 6% or more with more customers and a steady margin, the good case ($92 buy) was right and we were too careful.
 - Review: Q4 2026 results and 2027 guide, late February 2027.
+
+## 2026-12-25 — ONON (On Holding AG) — full deep dive since the 2021 listing (Duet): Watch, buy $22.46 → $17.23, wait
+
+- Price $28.65 (Dec 24 close), 66% above. Value $26.51 (weak $11.64, good $38.27), MOS 35% (was 30%), about 9% a year expected.
+- Growth before currency fell from 30.6% to 26.4%, 21.6% and 17.8% in four quarters; Americas from 21.3% to 12.4%. The company holds back shipments to US shops, and its own website ran a Black Friday sale of 265 results at 20-50% off, current models included.
+- Normal profit CHF 346M: 2026 sales 3,515 at 13.4% (CHF 52.6M tariff refund left out), less lease interest, 21% tax. Currency swings and interest on cash left out. Cash left after growth spending only about CHF 211M.
+- Why the number is lower: franc at $1.16, not $1.25; growth 13%, not 15%; 15x, not 18x; cash CHF 841M, not 1,221M; share count +1.8% a year. Working the other way: leases were taken off twice.
+- Tariffs: 12.5% on Vietnam now, up to 35% proposed (20% with a deal), hearing Jan 25. Our estimate CHF 65M, 105M or 183M a year.
+- Two chief executives left in a year; founders run it with ~53% of votes on ~13% of the money, and bought shares at $36.75 and $30.67.
+- For it: no debt, CHF 1.34B cash, 53 cents earned per franc kept, return on start equity about 21% in 2025 without currency.
+- Close to Too hard: a young shoe brand, the same kind of business as Deckers, which Murphy moved to Too hard on Dec 24. It moves there if Americas growth is under 5% for two quarters or gross margin without refunds falls below 62%.
+- Lesson: for a foreign filer, look up the exchange rate on the day; it moved 8% in a year and cost $1.62 of the buy price. If rent is already in profit, don't take leases off as debt as well.
+- Lesson: check the company's own shop for discounts. The reports say premium, the sale page says otherwise.
+- To learn from: if 2029 sales reach CHF 5.6B with a 15% or higher operating margin, we were too careful.
+- Review: tariff hearing Jan 25, 2027; Q4 results, about early March 2027.

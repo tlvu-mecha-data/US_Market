@@ -1,59 +1,112 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted (converted from CHF at ~1.25 USD per CHF [Inference; TODO exact rate]). Price: USD per share. Shares: millions, diluted.
-
-ticker: "ONON"
-name: "On Holding AG"
-industry: "apparel_luxury"
+# Input for tools/valuation.py. Hand-made at the full deep dive of 2026-12-25.
+# Units: USD millions unless noted. The company reports in Swiss francs (CHF); all turned into dollars at $1.16 per franc
+# (Dec 24, 2026), history included, so growth is not mixed with currency. Price: USD per share. Shares: millions, diluted.
+ticker: ONON
+name: On Holding AG
+industry: apparel_luxury
 type: operating
 status: watch
-too_hard_reason: ""
-risk: medium               # young brand in a fashion-driven category; founders and early holders keep extra votes through voting-right shares [Reference]; MOS 30%
+too_hard_reason: ''
+risk: high                 # one brand, 93% shoes, US growth cut from 27% to 12% in two years, two chief executives gone in a year,
+                           # founders hold the votes, new US tariffs proposed on Vietnam; offset by no debt and cash of CHF 1.34B
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2025 (CHF), quarterly to Q3 2026 (30 Sep 2026), balance sheet 30 Sep 2026, cash flow FY2023-25. Q3 2026 results release checked 2026-12-22; 20-F not read (TODO: SBC, channel mix DTC vs wholesale, region growth). SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). Revenue CHF0.72B (2021) -> 1.22B (2022) -> 1.79B (2023) -> 2.32B (2024) -> 3.01B (2025), TTM CHF3.36B. Gross margin ~63% FY2025, 72.6% Q3 2026. Net income CHF203.7M in 2025 after a CHF171M FX loss; TTM CHF440M. Cash CHF1.43B, lease liabilities CHF0.73B, almost no other debt (30 Sep 2026). Diluted shares ~336M. Price fell from $51 to $28.50 in the past year [Webull 52-week range]."
-
+updated: '2026-12-25'
+source: "IPO prospectus Sep 2021; 20-Fs fiscal 2021-2025 (key parts); Q1, Q2, Q3 2026 MD&A; investor day Sep 22 2026; AGM and CEO 6-Ks 2026; US Trade Representative notice Dec 3 2026; Webull price"
+notes: "Full deep dive 2026-12-25 (Duet); replaces the Dec 22 look ($22.46). Close to Too hard. The base case is a year-by-year model in data/cases.py; the inputs here are a fit of it (cash left after growth spending), so EV/OE looks high. Tariff refund of CHF 52.6M, currency gains and losses, and interest on cash are left out of normal profit. Leases of CHF 733M are rent already taken out of profit, so not added as debt."
 market:
   price: 28.65  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 336.4
-
+  diluted_shares_m: 345.0  # Sep 30 2026: 302.03M Class A + 324.99M Class B / 10 + 2.05M staff awards = 336.6M; +8.4M because new shares run ahead of the stock pay charge
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026), CHF converted at ~1.25"
+  period: "Q3 2026 (30 Sep 2026), CHF 1,339.0M x 1.16"
   short_term_debt: 0
-  long_term_debt: 10
-  lease_liabilities: 916
-  cash: 1786
+  long_term_debt: 0
+  lease_liabilities: 0     # CHF 732.6M of store, office and warehouse leases treated as rent
+  cash: 1553.2
   short_term_investments: 0
-  operating_cash_needed: 250
+  operating_cash_needed: 578.1  # CHF 350M kept for the business, and 15% off the rest because it comes back over about three years
   minority_interest: 0
   non_operating_assets: 0
-
 history:
-  - {year: 2022, revenue: 1528, net_income: 72, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 50, capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 2240, net_income: 100, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 81, capex: 59, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 2898, net_income: 303, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 131, capex: 81, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 3768, net_income: 255, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 159, capex: 98, sbc: , interest_expense: 0, other_adjustments: 0}
-# CHF x 1.25 [Inference]. 2025 net income after a CHF171M FX/finance loss.
-
+- year: 2019
+  revenue: 309.8
+  net_income: -1.7
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 74.7
+  d_and_a: 6.1
+  capex: 10.7
+  sbc: 21.8
+- year: 2020
+  revenue: 493.3
+  net_income: -31.9
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 284.3
+  d_and_a: 14.0
+  capex: 21.6
+  sbc: 63.6
+- year: 2021
+  revenue: 840.5
+  net_income: -197.4
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 984.1
+  d_and_a: 36.4
+  capex: 42.0
+  sbc: 230.3
+- year: 2022
+  revenue: 1417.6
+  net_income: 66.9
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 1124.6
+  d_and_a: 53.8
+  capex: 96.2
+  sbc: 39.2
+- year: 2023
+  revenue: 2078.8
+  net_income: 92.3
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 1246.4
+  d_and_a: 75.3
+  capex: 54.6
+  sbc: 36.9
+- year: 2024
+  revenue: 2689.2
+  net_income: 281.1
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 1614.5
+  d_and_a: 121.3
+  capex: 75.4
+  sbc: 82.9
+- year: 2025
+  revenue: 3496.2
+  net_income: 236.3
+  dividends: 0
+  buybacks_net: 0
+  equity_end: 1893.6
+  d_and_a: 147.8
+  capex: 91.2
+  sbc: 72.6
 assumptions:
-  normalized_owner_earnings: 450   # ~CHF360M [Inference]. TTM net income CHF440M less one-offs found in the Q3 2026 release: CHF52.6M of US tariff refunds
-                                   # and CHF17M of FX gains (9M 2026), plus back the Q4 2025 FX loss (~CHF10M), = ~CHF390M underlying; less ~CHF32M after-tax
-                                   # interest income on cash (cash is counted in EV) = ~CHF360M x 1.25 USD/CHF. Stock pay (CHF50.6M in 9M 2026) is inside net income.
-                                   # Was 525 before the filing check on 2026-12-22.
+  normalized_owner_earnings: 244.8  # CHF 211M: 2026 sales 3,515 x 13.4% without the refund, less 0.95% lease interest, less 21% tax = 346;
+                                    # less 90 tied up in stock and unpaid bills as it grows, less 45 of spending above wear and tear
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.15
-  growth_1_5: 0.15
-  growth_6_10: 0.08
+  tax_rate: 0.21
+  growth_1_5: 0.1752                # cash; sales grow 14, 12, 11, 10, 9% and the operating margin goes from 13.0% to 14.5%
+  growth_6_10: 0.0984               # cash; sales grow 6%, and growth takes less cash
   terminal_growth: 0.03
-  discount_rate: 0.10
-  reinvestment_roic:
-  payout_ratio: 0.2
+  discount_rate: 0.1
+  reinvestment_roic: null
+  payout_ratio: 1.0                 # growth spending is already taken out
   holding_years: 5
-  exit_ev_oe: 18
-  target_return: 0.20
-  margin_of_safety: 0.30
-  buy_price_override:
+  exit_ev_oe: 20.28                 # = 15 times after-tax profit in 2031
+  target_return: 0.2
+  margin_of_safety: 0.35
+  buy_price_override: null
