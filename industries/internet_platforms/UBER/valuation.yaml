@@ -5,49 +5,53 @@ industry: "internet_platforms"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium
-tailwind: tailwind
-updated: "2026-12-22"
-source: "Webull annual statements 2021-2025, quarterly Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull close 2026-12-21"
-notes: "TTM to Q3 2026: revenue 56,526, operating income 7,034; net income swings with marks on equity stakes (Q2 2026 +1,709 non-operating, Q1 -1,428). 2025 net income 10,093 included a large deferred tax benefit (-4,779 deferred tax). Long-term investments 20,241 (stakes in other companies) counted as non-operating. Debt 15,664, cash 10,068."
+risk: high                 # who owns the rider when cars drive themselves; $14.8B Delivery Hero purchase; UK VAT and driver-status claims; MOS 40%
+tailwind: tailwind         # rides and delivery keep growing 15%+; driverless rivals with their own apps cut into US rides
+updated: "2026-12-24"
+source: "IPO prospectus 2019, 10-Ks FY2019-FY2025 (key parts), 10-Qs Q1-Q3 2026, 2026 proxy, Q2 and Q3 2026 calls, S-8 Dec 22, 2026; Webull price; press and brokers as reference only"
+notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $52.63 to $39.29: the old study counted $8.8B set aside for insurance claims as if it were stakes, left out the $14.8B Delivery Hero purchase, ezCater ($2.3B), the UK VAT bill and over $10B promised for driverless cars. Close to Too hard: weak case ~$24, good case ~$105."
 
 market:
   price: 61.67  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 2050
+  diluted_shares_m: 2050.3   # Q3 2026 diluted
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
-  long_term_debt: 15664
-  lease_liabilities: 0
+  long_term_debt: 15787     # face value, incl. $1,200M exchangeable into Aurora shares and $1,725M convertible at $72.54
+  lease_liabilities: 0      # rent is already a cost
   cash: 9558
   short_term_investments: 510
-  operating_cash_needed: 2000
+  operating_cash_needed: 9835    # drivers' and merchants' money 2,000; insurance claims owed above money set aside 2,337; legal claims booked, after tax 1,698; UK VAT still to pay 1,500; ezCater paid Dec 16, 2,300
   minority_interest: 1304
-  non_operating_assets: 20241
+  non_operating_assets: 10370    # stakes 8,846 at 60% = 5,308; Delivery Hero stake and swaps 4,849 (buying the rest neither adds nor takes value); UK VAT won back at half 1,700; ezCater at 60% 1,380; tax savings that run out +4,343; driverless spending -4,029; other companies bought at 800 a year -3,033; rounding -148 [Guess on every cut]
 
-history:
-  - {year: 2022, revenue: 31877, net_income: -9141, dividends: 0, buybacks_net: 0, equity_end: 7280, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 42609, net_income: 2156, dividends: 0, buybacks_net: -130, equity_end: 11250, d_and_a: 823, capex: 223, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 43931, net_income: 9845, dividends: 0, buybacks_net: 1096, equity_end: 21560, d_and_a: 737, capex: 242, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 52214, net_income: 10093, dividends: 0, buybacks_net: 6340, equity_end: 27200, d_and_a: 747, capex: 336, sbc: , interest_expense: , other_adjustments: 0}
+history:   # 2024 and 2025 net income include one-time tax gains of 6.4B and 5.0B
+  - {year: 2019, revenue: 13000, net_income: -8506, dividends: 0, buybacks_net: -8473, equity_end: 14190, d_and_a: 472, capex: 588, sbc: 4596, interest_expense: 559, other_adjustments: 0}
+  - {year: 2020, revenue: 11139, net_income: -6768, dividends: 0, buybacks_net: 0, equity_end: 12266, d_and_a: 575, capex: 616, sbc: 827, interest_expense: 458, other_adjustments: 0}
+  - {year: 2021, revenue: 17455, net_income: -496, dividends: 0, buybacks_net: 0, equity_end: 14458, d_and_a: 902, capex: 298, sbc: 1168, interest_expense: 483, other_adjustments: 0}
+  - {year: 2022, revenue: 31877, net_income: -9141, dividends: 0, buybacks_net: 0, equity_end: 7340, d_and_a: 947, capex: 252, sbc: 1793, interest_expense: 565, other_adjustments: 0}
+  - {year: 2023, revenue: 37281, net_income: 1887, dividends: 0, buybacks_net: 0, equity_end: 11249, d_and_a: 823, capex: 223, sbc: 1935, interest_expense: 633, other_adjustments: 0}
+  - {year: 2024, revenue: 43978, net_income: 9856, dividends: 0, buybacks_net: 1252, equity_end: 21558, d_and_a: 737, capex: 242, sbc: 1796, interest_expense: 523, other_adjustments: 0}
+  - {year: 2025, revenue: 52017, net_income: 10053, dividends: 0, buybacks_net: 6500, equity_end: 27041, d_and_a: 747, capex: 336, sbc: 1826, interest_expense: 440, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 6000
+  normalized_owner_earnings: 5609  # operating profit of the last 12 months 7,034 + 250 of one-time restructuring and deal costs, x 77% after tax. Stock pay and legal reserves are already costs; tax gains, stakes, insurance float and interest left out [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.15
-  growth_6_10: 0.08
+  tax_rate: 0.23
+  growth_1_5: 0.14
+  growth_6_10: 0.07
   terminal_growth: 0.03
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 0.5
   holding_years: 5
   exit_ev_oe: 15
   target_return: 0.20
-  margin_of_safety: 0.35
-  buy_price_override:
+  margin_of_safety: 0.40
+  buy_price_override: 39.29        # data/value_model.py: 20% a year with Delivery Hero, ezCater, UK VAT, driverless spending and $800M a year of other purchases paid year by year
+  expected_return_override: 0.09   # same model at $61.67
