@@ -26,7 +26,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $63.94 | 2026-12-24 | $88.81 | **$52.36** | 22.1% above | 15.1% | 18.1% | 12.1% | P/B 0.98x | 2026-12-24 |
 |  | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.33 | 2026-12-24 | $31.67 | **$18.22** | 22.6% above | 13.1% | 14.2% | -1.6% | EV/OE 9.1x | 2026-12-24 |
 |  | [SYF](../industries/consumer_finance/SYF/research.md) | consumer_finance | headwind | $64.11 | 2026-12-24 | $111.86 | **$52.11** | 23.0% above | 14.1% | 24.9% | 75.7% | P/B 1.65x | 2026-12-24 |
-|  | [FHI](../industries/asset_managers_brokers/FHI/research.md) | asset_managers_brokers | neutral | $59.71 | 2026-12-24 | $84.25 | **$47.94** | 24.5% above | 14.2% | 26.9% | — | EV/OE 10.5x | 2026-12-19 |
 |  | [UMBF](../industries/banks/UMBF/research.md) | banks | neutral | $115.79 | 2026-12-24 | $135.06 | **$92.79** | 24.8% above | 14.7% | 13.1% | 10.8% | P/B 1.16x | 2026-12-22 |
 |  | [CHCI](../industries/real_estate/CHCI/research.md) | real_estate | neutral | $14.76 | 2026-12-24 | $21.31 | **$11.81** | 25.0% above | 11.6% | — | 28.6% | EV/OE 11.1x | 2026-12-22 |
 |  | [AX](../industries/banks/AX/research.md) | banks | neutral | $80.82 | 2026-12-24 | $99.29 | **$64.63** | 25.1% above | 14.6% | 19.2% | 18.3% | P/B 1.40x | 2026-12-22 |
@@ -450,6 +449,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BCAL](../industries/banks/BCAL/research.md) | banks | neutral | $19.93 | 2026-12-24 | $18.19 | **$12.05** | 65.3% above | 7.9% | 7.4% | 43.0% | P/B 1.10x | 2026-12-23 |
 |  | [KNSL](../industries/insurance/KNSL/research.md) | insurance | neutral | $407.71 | 2026-12-24 | $352.23 | **$246.56** | 65.4% above | 15.7% | 32.5% | 38.9% | P/B 4.78x | 2026-12-18 |
 |  | [GBX](../industries/industrial_machinery/GBX/research.md) | industrial_machinery | headwind | $33.16 | 2026-12-24 | $30.83 | **$20.04** | 65.5% above | 13.7% | 9.2% | 10.7% | P/B 0.65x | 2026-12-22 |
+|  | [FHI](../industries/asset_managers_brokers/FHI/research.md) | asset_managers_brokers | neutral | $59.71 | 2026-12-24 | $60.00 | **$36.07** | 65.5% above | 7.6% | 26.9% | — | EV/OE 12.7x | 2026-12-25 |
 |  | [GIC](../industries/business_services/GIC/research.md) | business_services | neutral | $45.61 | 2026-12-24 | $41.05 | **$27.54** | 65.6% above | 6.3% | 26.4% | 1.5% | EV/OE 18.5x | 2026-12-22 |
 |  | [HBNC](../industries/banks/HBNC/research.md) | banks | neutral | $17.66 | 2026-12-24 | $15.32 | **$10.66** | 65.6% above | 7.6% | 0.8% | -93.8% | P/B 1.30x | 2026-12-23 |
 |  | [FBNC](../industries/banks/FBNC/research.md) | banks | neutral | $54.90 | 2026-12-24 | $47.29 | **$33.10** | 65.8% above | 9.1% | 8.8% | -1.3% | P/B 1.33x | 2026-12-23 |

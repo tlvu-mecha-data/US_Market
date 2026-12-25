@@ -5261,3 +5261,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: search the Justice Department's site for every company before giving it Watch. The first study used only Webull numbers and could not see this.
 - To learn from: if probation stays clean and Hardie fills the gap by 2028, Too hard was too careful, but the price rule alone would still have said wait.
 - Review: second half of February 2027 (Q4 2026 results and annual report).
+
+## 2026-12-25 — FHI (Federated Hermes) — full 10-year deep dive (Duet): Watch, buy $47.94 → $36.07, wait
+
+- Price $59.71 (Dec 24 close), 66% above. Value $60.00 (weak $30.95, good $90.88), MOS 30%, about 7.6% a year expected. The 20%-a-year price sets the buy price.
+- Why lower: owner earnings $375M, not $415M (a yearly charge for near-zero rates and money spent on purchases); 73.9M shares, not 71M; $347M of net claims, not ~$125M; growth 2%, not 3%; sale at 11x, not 12x.
+- Main finding: money funds are half of sales. When rates sat near zero (about 9 of the last 18 years) it gave back fees. At today's size that would cost ~$225-310M a year before tax, 40-50% of operating profit. It still made money in every such year.
+- Growth: outside money funds, clients took out $25B from the end of 2017 to September 2026. Markets added $72B and purchases $57B. Stock funds turned to +$7.6B since 2025, mostly one computer-driven team.
+- UK Hermes cost ~$548M; $98M is written off and business outside the US still loses money. ~200 London jobs may go, saving ~$30M a year by end-2027.
+- Kept money: 28 cents per dollar per share (passes), helped by rates. 92% of profit handed back; 32M shares bought at $34 on average in 2020-25.
+- Control: a Donahue family trust holds every vote. The CEO is 76 with no named successor.
+- Not in the numbers: a ~$115M claim over Swedish wind farms (denied).
+- Lesson: for a business that lives on interest rates, look back through a full cycle of rates before choosing a normal year. The last four quarters were a good year.
+- To learn from: if rates stay above 3% through 2029 and stock funds keep growing, a charge for one year in four was too careful (~$41-52 would have been right).
+- Review: late January 2027 (Q4 2026 results).

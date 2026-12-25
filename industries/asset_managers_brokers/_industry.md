@@ -73,7 +73,7 @@ USD millions; FY = last fiscal year in SEC data. ROE on start-of-year equity (n/
 | Ticker | Type | Intrinsic | Buy price | Price 2026-12-18 | Expected return at price | Margin | Note |
 |---|---|---|---|---|---|---|---|
 | TROW (redone 2026-12-24) | active manager | $104 | **$70** | $95.12 | 8.6% | 30% | Profit shrinks in normal markets; clients leave at 3.5% a year |
-| FHI | money funds | $84 | **$48** | $59.14 | 14.4% | 30% | Rate cuts hurt |
+| FHI (redone 2026-12-25) | money funds | $60 | **$36** | $59.71 | 7.6% | 30% | Half of sales from money funds; near-zero rates would cost ~40-50% of operating profit |
 | HLI | adviser | $125 | **$87** | $128.20 | 9.5% | 30% | Restructuring leader |
 | IBKR | broker | $41 | **$29** | $81.37 | 7.8% | 30% | Best business; 6x book |
 | BX | alternatives | $87 | **$56** | $113.67 | 6.8% | 35% | OE an estimate |
@@ -91,9 +91,10 @@ Western Asset SEC probe 2024-25 [Reference]), TPG (ROE 3%), STEP (loss), JEF (lo
 ## 4. Method notes
 
 - BLK deal amortisation (~$0.5bn) and BX owner earnings (blend of GAAP and distributable earnings) are estimates (TODO).
-- 2026-12-24 (TROW deep dive): split a fund manager's asset growth into markets, client flows and fee rate before choosing growth. Count seed money as zero, stakes at a discount, and take owed bonuses out of cash. TODO: redo FHI, BEN and IVZ this way.
+- 2026-12-24 (TROW deep dive): split a fund manager's asset growth into markets, client flows and fee rate before choosing growth. Count seed money as zero, stakes at a discount, and take owed bonuses out of cash. TODO: redo BEN and IVZ this way (FHI done 2026-12-25).
 - 2026-12-24 (GAIN deep dive): for a listed lending fund (BDC), check four things before the yield: loan income without one-time fees against the regular payout; sale results against the last year-end values; whether the fee set aside on paper gains is already out of asset value (it usually is); and any approval to sell shares below asset value. Use the 20-year return on asset value, since ten years can hinge on one sale.
 - 2026-12-25 (SLRC deep dive): when a lending fund owns whole lenders, its asset value rests on them. Read their own accounts (exhibits 99 of the 10-K): value carried against their book, against their average profit, and what they paid the fund against what they earned. Also check loan income against total profit, because loan income leaves out losses (SLRC: $2.07 a share in ten years). A payout set near 1.75% of asset value a quarter is held up first by the manager's profit fee, so it is safer than its cover ratio looks, but not safe from bad loans.
 - 2026-12-25 (XP deep dive): when a broker with its own bank shows a tax rate far below the law, value it on a normal tax and say where the gap comes from. Split its revenue into fees and income from financial instruments; if the second part is large and not broken down, raise the margin of safety. A dividend paid after the balance sheet date must come out of book.
 - 2026-12-25 (OWL deep dive): for a manager of private loans, find the fees that come from funds savers can leave each quarter, and read those funds' own reports for requests, new sales and non-paying loans. Reported fee profit leaves out stock pay; count partners' units, unvested shares and shares promised to sellers. Owl moved from Watch $7.90 to Too hard (reference $5.03).
 - 2026-12-25 (CG deep dive): fee profit of private-fund managers leaves out stock pay, and firms can lift it by paying staff in stock or in a bigger share of gains. Show fee profit after stock pay for every year, restate old gains at today's split with staff, and count either the yearly gains or the paper balance, never both. TODO: redo KKR, ARES, BX and TPG this way. Carlyle: buy $30.82 to $23.43.
+- 2026-12-25 (FHI deep dive): for a manager of money-market funds, find the fees it gave back in 2009-15 and 2020-22, take only the part it carried itself (sellers carry about two thirds), and scale it per $100 to today's funds. Then take off a yearly charge for how often rates sit near zero. A good-rate year is not a normal year. FHI: buy $47.94 to $36.07.
