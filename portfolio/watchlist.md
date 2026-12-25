@@ -23,7 +23,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.27 | 2026-12-24 | $50.01 | **$24.98** | 17.2% above | 15.5% | 16.2% | 24.2% | P/B 0.78x | 2026-12-24 |
 |  | [TAL](../industries/business_services/TAL/research.md) | business_services | headwind | $9.94 | 2026-12-24 | $14.04 | **$8.43** | 18.0% above | 19.5% | -1.8% | — | EV/OE 10.2x | 2026-12-24 |
 |  | [MHO](../industries/homebuilders/MHO/research.md) | homebuilders | neutral | $115.21 | 2026-12-24 | $185.55 | **$96.61** | 19.3% above | 15.3% | 23.3% | 7.6% | EV/OE 9.0x | 2026-12-21 |
-|  | [MMI](../industries/real_estate/MMI/research.md) | real_estate | neutral | $21.74 | 2026-12-24 | $30.19 | **$18.12** | 20.0% above | 16.2% | — | -423.5% | EV/OE 11.5x | 2026-12-22 |
 |  | [XP](../industries/asset_managers_brokers/XP/research.md) | asset_managers_brokers | neutral | $16.78 | 2026-12-24 | $25.80 | **$13.95** | 20.3% above | 15.2% | 25.7% | 19.0% | P/B 1.67x | 2026-12-22 |
 |  | [ACGL](../industries/insurance/ACGL/research.md) | insurance | neutral | $103.32 | 2026-12-24 | $137.66 | **$85.89** | 20.3% above | 15.4% | 21.3% | 25.2% | P/B 1.47x | 2026-12-18 |
 |  | [CG](../industries/asset_managers_brokers/CG/research.md) | asset_managers_brokers | neutral | $37.11 | 2026-12-24 | $48.08 | **$30.82** | 20.4% above | 15.1% | — | -78.7% | EV/OE 13.7x | 2026-12-22 |
@@ -778,6 +777,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WSO](../industries/building_construction/WSO/research.md) | building_construction | tailwind | $281.39 | 2026-12-24 | $198.42 | **$139.42** | 101.8% above | 2.7% | 27.1% | 31.4% | EV/OE 24.9x | 2026-12-18 |
 |  | [MRX](../industries/asset_managers_brokers/MRX/research.md) | asset_managers_brokers | neutral | $61.75 | 2026-12-24 | $49.30 | **$30.58** | 101.9% above | 3.7% | 23.3% | 46.5% | P/B 3.04x | 2026-12-23 |
 |  | [SSNC](../industries/software/SSNC/research.md) | software | tailwind | $82.20 | 2026-12-24 | $82.76 | **$40.68** | 102.1% above | 8.0% | 11.8% | 17.0% | EV/OE 17.7x | 2026-12-22 |
+|  | [MMI](../industries/real_estate/MMI/research.md) | real_estate | neutral | $21.74 | 2026-12-24 | $17.93 | **$10.76** | 102.1% above | 1.4% | 6.8% | -61.1% | EV/OE 21.1x | 2026-12-25 |
 |  | [ARTNA](../industries/utilities/ARTNA/research.md) | utilities | tailwind | $31.79 | 2026-12-24 | $20.94 | **$15.71** | 102.4% above | 8.3% | 8.9% | 9.2% | P/B 1.26x | 2026-12-22 |
 |  | [CRVL](../industries/healthcare_services/CRVL/research.md) | healthcare_services | tailwind | $84.45 | 2026-12-24 | $73.11 | **$41.71** | 102.5% above | 2.3% | — | 18.3% | EV/OE 38.1x | 2026-12-22 |
 |  | [NDSN](../industries/industrial_machinery/NDSN/research.md) | industrial_machinery | neutral | $326.45 | 2026-12-24 | $230.27 | **$161.19** | 102.5% above | 5.7% | — | 5.4% | EV/OE 25.4x | 2026-12-22 |

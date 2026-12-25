@@ -5037,3 +5037,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a fund that owns lenders, compare the value it gives them with their own books and their own profit (exhibits 99 of the 10-K).
 - To learn from: if loan income is $0.40 a quarter by the end of 2027 and the lenders keep earning ~$54M, 6.5% was too careful (~$9.85 would have been right).
 - Review: late February 2027 (full-year results, 10-K).
+
+## 2026-12-25 — MMI (Marcus & Millichap) — full 10-year deep dive (Duet): Watch, buy $18.12 → $10.76, wait
+
+- Price $21.74 (Dec 24 close), 102% above. Value $17.93 (weak ~$9, good ~$30), MOS 40%, about 1% a year expected in the base case, ~18% in the good one. Close to Too hard.
+- Why lower: normal profit after tax $33M (was $45M), free cash $169M (was $313M; $111M is owed, mostly to brokers and staff), growth 5% (was 8%).
+- Main finding: 2016 to 2025 revenue +5%, overhead +77% ($162M to $286M). A $107M operating profit became a $14M loss. Break-even now needs ~$805M of revenue.
+- Brokers' share of fees is not the leak: 62.0% in 2016, 62.3% in 2025, 65% only in the boom.
+- Kept ~$400M after dividends in ten years; it earned nothing. $120M of buybacks at ~$30.10 against $110M of share pay: share count -4.4%.
+- Ground lost in 2025 (market deals +17%, own +11%); no market share figure printed since 2017.
+- For it: no debt, $371M of cash and securities, losses shrinking every year since 2023, founder holds 39% with one vote a share.
+- Lesson: for a broker, split cost into staff share and overhead. The share can stay flat while overhead eats the whole profit. Also, a falling balance of forgivable loans to brokers lifts cash flow without being profit.
+- To learn from: if operating profit passes $60M in 2028 with overhead under $300M, this was too careful ($13.50-$15 would have been right).
+- Review: mid-February 2027 (Q4 2026 results).

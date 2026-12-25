@@ -1556,7 +1556,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M264 | ~~DEA~~ | real_estate | see industry | Duet | done | Watch, buy $4.95 vs $20.71 (~1%/yr) | 2026-12-22 |
 | M265 | ~~IRS~~ | real_estate | see industry | Duet | done | Too hard: Argentina, inflation-adjusted accounts | 2026-12-22 |
 | M266 | ~~ORC~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage-rate bet | 2026-12-22 |
-| M267 | ~~MMI~~ | real_estate | see industry | Duet | done | Watch, buy $18.12 vs $21.82 (~16%/yr) Annual-report check 12-22: buy $18.12 held. | 2026-12-22 |
+| M267 | ~~MMI~~ | real_estate | neutral | Duet | done | Full deep dive 2026-12-25: Watch, buy price $10.76 (was $18.12; ~1%/yr at $21.74), close to Too hard. Overhead +77% on revenue +5% since 2016 turned a $107M operating profit into a $14M loss; brokers' share flat at ~62%; normal profit $33M after tax, not $45M; $169M of cash counted, not $313M; kept money earned nothing. Doc https://claude.ai/artifact/9wTcw6TpxCN5JLG8SqE9tJ | 2026-12-25 |
 | M268 | ~~PSTL~~ | real_estate | see industry | Duet | done | Watch, buy $8.40 vs $22.68 (~5%/yr) | 2026-12-22 |
 | M269 | ~~CTO~~ | real_estate | see industry | Duet | done | Watch, buy $6.86 vs $18.92 (~3%/yr) | 2026-12-22 |
 | M270 | ~~PMT~~ | real_estate | see industry | Duet | done | Too hard: levered mortgage and servicing-rights bet | 2026-12-22 |

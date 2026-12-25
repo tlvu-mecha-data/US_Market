@@ -73,3 +73,4 @@ TTM details `data/ttm_2026-12-21.txt`). AVB and EQR are not found by the SEC tic
 
 - **Too hard:** offices (BXP, VNO, SLG, KRC, DEI, CUZ, HPP), mortgage REITs (AGNC, NLY, STWD, BXMT), MPT, SVC, DHC, COLD, ARE (life-science office glut, losses), LINE.
 - **Watch not now:** SBAC, CCI, VICI, GLPI, WELL, VTR, DLR, SUI, CUBE, REXR, TRNO, FR, NNN, ADC, FRT, REG, KIM, MAA, CPT, INVH, ESS, UDR.
+- 2026-12-25 (MMI deep dive): for a property broker, look at overhead before the brokers' share. At MMI the share stayed near 62% for ten years while overhead rose 77% on 5% more revenue. Work out the revenue it needs to break even today, take what is owed to brokers and staff off the cash, and do not take a fall in forgivable loans to brokers for profit.
