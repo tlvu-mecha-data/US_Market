@@ -1,5 +1,7 @@
 # GMAB — Genmab A/S (ADS)
 
+> Plain-English write-up for Murphy (Claude Doc "Genmab (GMAB) deep dive"): https://claude.ai/artifact/5DgvGT3vQcYYs6a4yn3XTH
+
 | | |
 |---|---|
 | Industry | pharma_biotech (antibody drugs; royalties from J&J's Darzalex plus its own cancer drugs) |

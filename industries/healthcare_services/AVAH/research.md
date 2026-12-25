@@ -1,5 +1,7 @@
 # AVAH — Aveanna Healthcare Holdings Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Aveanna Healthcare (AVAH) deep dive"): https://claude.ai/artifact/EGBPNMd3eCq7xesVvghwtZ
+
 | | |
 |---|---|
 | Industry | healthcare_services (home nursing for medically fragile children and adults, home health, hospice) |

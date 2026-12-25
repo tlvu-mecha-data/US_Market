@@ -1,5 +1,7 @@
 # HCKT — The Hackett Group, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Hackett Group (HCKT) deep dive"): https://claude.ai/artifact/8bXvZKcx7X9pSGLGAwcV9V
+
 | | |
 |---|---|
 | Industry | business_services (consulting and benchmarking) |

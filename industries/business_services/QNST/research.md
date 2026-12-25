@@ -1,5 +1,7 @@
 # QNST — QuinStreet, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "QuinStreet (QNST) deep dive"): https://claude.ai/artifact/MqXQAzucru6wfNHsoLy5zp
+
 | | |
 |---|---|
 | Industry | business_services (online lead generation for insurers and lenders) |
