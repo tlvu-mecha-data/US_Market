@@ -1,5 +1,20 @@
 
 
+## 2026-12-25 — STRA (Strategic Education) — full 10-year deep dive (Duet): Watch, buy $43.69 → $40.16, wait
+
+- Price $50.85 (Dec 24 close), 27% above. Value ~$77 (weak ~$42, good ~$110), MOS 40% (was 35%), about 13% a year expected in the base case, about -3% in the weak one.
+- Why lower: sold at today's 8 times owner earnings instead of 9; slower growth because some Capella graduate programs may lose federal loans in 2028-30; the right share count (21.46M, not 21.0M); unpaid Australian back pay taken off cash. Yearly owner earnings went up a little, $120M to $125M.
+- Main finding: one payer. Federal money was 89.64% of Strayer's 2024 cash revenue against a limit of 90%, and 87.98% in 2025. Strayer has lost 42% of its students since 2019 (57,538 to 33,553).
+- Earnings test: 51% of federally aided master's students in mental and social health nationwide are in programs that would fail (PEER Center); Capella is named. The company gives no figure. This is a guess in our numbers.
+- Deals: Capella ($1,237M in shares, 2018) and Torrens ($658M cash, 2020) together earn ~6c per dollar; $134.1M of Torrens written off in 2026. Adjusted operating profit $194M in 2019, $196M in 2025.
+- Education technology is not a separate leg: a significant part of its revenue comes from employer students at Strayer and Capella (10-Q). The old study treated it as one.
+- Industry call changed from neutral to headwind for this name: loan caps, earnings test, 90% rule, foreign-student limits.
+- For it: no debt, ~$140M a year of cash after stock pay, shares down 11% since 2021, Sophia +20%.
+- Too hard if Strayer passes 90% in any year, more than about a third of Capella's graduate students are in failing programs, or the government asks for cancelled loans.
+- Lesson: for a school paid by the state, put the share of federal money and the distance to the legal limit on the first page, before the multiple.
+- To learn from: if Capella's programs mostly pass and new students grow in 2027, $43-50 was a fair buy price and we were too careful.
+- Review: Q4 2026 results, about late February 2027.
+
 ## 2026-12-25 — VISN (Vistance Networks, once CommScope) — full 10-year deep dive (Duet): Watch, buy $3.94 → Too hard, reference price $3.24
 
 - Price $4.59 (Dec 24 close), 42% above. Value $5.40 (weak $2.71, good $10.29), MOS 40%, about 10% a year in the base case.

@@ -20,7 +20,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [STRA](../industries/business_services/STRA/research.md) | business_services | neutral | $50.85 | 2026-12-24 | $78.78 | **$43.69** | 16.4% above | 15.2% | 4.9% | 17.7% | EV/OE 8.2x | 2026-12-23 |
 |  | [OZK](../industries/banks/OZK/research.md) | banks | neutral | $44.21 | 2026-12-24 | $64.96 | **$37.97** | 16.4% above | 16.1% | 13.2% | 23.3% | P/B 0.83x | 2026-12-22 |
 |  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $112.23 | 2026-12-24 | $150.88 | **$96.36** | 16.5% above | 15.5% | 25.1% | — | EV/OE 11.2x | 2026-12-21 |
 |  | [INTR](../industries/banks/INTR/research.md) | banks | neutral | $4.07 | 2026-12-24 | $6.22 | **$3.48** | 16.8% above | 16.1% | 5.5% | 145.6% | P/B 0.84x | 2026-12-23 |
@@ -71,6 +70,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BZ](../industries/internet_platforms/BZ/research.md) | internet_platforms | neutral | $15.45 | 2026-12-24 | $20.37 | **$12.22** | 26.4% above | 14.6% | — | — | EV/OE 11.4x | 2026-12-22 |
 |  | [AMP](../industries/asset_managers_brokers/AMP/research.md) | asset_managers_brokers | neutral | $484.98 | 2026-12-24 | $687.05 | **$383.45** | 26.5% above | 13.6% | 65.6% | — | EV/OE 11.7x | 2026-12-22 |
 |  | [NTES](../industries/media_entertainment/NTES/research.md) | media_entertainment | neutral | $112.54 | 2026-12-24 | $148.16 | **$88.90** | 26.6% above | 15.3% | 24.1% | 56.3% | EV/OE 11.0x | 2026-12-22 |
+|  | [STRA](../industries/business_services/STRA/research.md) | business_services | headwind | $50.85 | 2026-12-24 | $76.67 | **$40.16** | 26.6% above | 12.6% | 4.9% | 17.4% | EV/OE 8.2x | 2026-12-25 |
 |  | [GDDY](../industries/software/GDDY/research.md) | software | tailwind | $105.16 | 2026-12-24 | $153.53 | **$82.97** | 26.7% above | 14.9% | 843.3% | -110.4% | EV/OE 12.9x | 2026-12-22 |
 |  | [OLED](../industries/tech_hardware/OLED/research.md) | tech_hardware | neutral | $75.89 | 2026-12-24 | $85.38 | **$59.77** | 27.0% above | 12.0% | — | 7.7% | EV/OE 14.2x | 2026-12-22 |
 |  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $103.33 | **$59.76** | 27.5% above | 12.5% | 40.6% | 28.5% | EV/OE 13.1x | 2026-12-24 |
