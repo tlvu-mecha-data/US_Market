@@ -1,94 +1,48 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. Edited by hand 2026-12-25 (full deep dive); do NOT regenerate.
+# History is PER SHARE: net_income = diluted EPS, dividends = DPS, equity_end = book value per share, all from the 10-Ks. USD.
+# 2021 and 2022 are the restated figures (new insurance accounting, adopted 2023).
 ticker: PRI
 name: Primerica, Inc.
 industry: insurance
 type: financial
 status: watch
 too_hard_reason: ''
-risk: low
+risk: medium   # steady and cash-generating; against it: a shrinking sales force, 41% of profit moves with share prices, recruiting-based selling
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: 'TTM EPS $25.32 (10.2x), book $92.67/share (2.78x). ROE on start-of-year book 18.5-32% every year 2016-25 (~24% average). EPS $4.59 (2016) to $22.91 (2025), 19% a year; shares cut steadily. Normal
-  EPS $21 (2025 GAAP includes one-offs [Inference]). Checked against the Sept 2026 10-Q: book $92.67/share on 30.5m shares; 9-month EPS $19.18 (up 14%); $392m of buybacks in 2026. Book includes a ~$550m
-  (~$18 a share) accounting gain from discount rates on policy reserves, so book excluding it is ~$83; the valuation leans on normal EPS, so this does not change the buy price.'
+updated: '2026-12-25'
+source: 10-K FY2015-FY2025 (key parts), 10-Q Q3 2026, 2026 proxy (sec.gov); Q3 2026 call transcript; FTC and Labor Department releases; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet): buy price cut from $198.80.
+  Normal EPS $23 against $26.18 for the last four quarters on today''s 30.5M shares: pretax $1,027M less $29M of reserve gains, $63M for share prices 10% lower and weaker investment sales, $10M more costs = $925M; 22.5% tax; $23.49 a share, rounded down.
+  Growth 4% (was 7%, then 5%): term life has stopped growing (reps about -3% and policies -8% to -10% in 2026, lapses built into reserves); investment products grow with markets. Payout 84%; subsidiaries sent up 79% of profit in 2023-25.
+  Exit P/B 2.6 = 10.5x earnings (its own buybacks cost 10.7-11.7x in 2022-25; now 10.3x reported). Margin 30%.
+  $600M of notes is matched by $600M of cash and bonds at the parent, so neither is added. Book holds a ~$550M reserve gain from interest rates and ~$220M of bond losses; the value rests on profit, not book.
+  Earlier file had 2024 and 2025 dividends wrong ($3.00 and $3.60; they were $3.30 and $4.16).'
 market:
   price: 261.79  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 30.5
 history:
-- year: 2016
-  revenue: null
-  net_income: 4.59
-  dividends: 0.7
-  buybacks_net: null
-  equity_end: 26.71
-- year: 2017
-  revenue: null
-  net_income: 7.63
-  dividends: 0.78
-  buybacks_net: null
-  equity_end: 32.07
-- year: 2018
-  revenue: null
-  net_income: 7.33
-  dividends: 1.0
-  buybacks_net: null
-  equity_end: 34.23
-- year: 2019
-  revenue: null
-  net_income: 8.62
-  dividends: 1.36
-  buybacks_net: null
-  equity_end: 40.1
-- year: 2020
-  revenue: null
-  net_income: 9.57
-  dividends: 1.6
-  buybacks_net: null
-  equity_end: 46.71
-- year: 2021
-  revenue: null
-  net_income: 11.99
-  dividends: 1.88
-  buybacks_net: null
-  equity_end: 52.9
-- year: 2022
-  revenue: null
-  net_income: 12.33
-  dividends: 2.2
-  buybacks_net: null
-  equity_end: 55.16
-- year: 2023
-  revenue: null
-  net_income: 15.94
-  dividends: 2.6
-  buybacks_net: null
-  equity_end: 59.03
-- year: 2024
-  revenue: null
-  net_income: 13.71
-  dividends: 3.0
-  buybacks_net: null
-  equity_end: 67.7
-- year: 2025
-  revenue: null
-  net_income: 22.91
-  dividends: 3.6
-  buybacks_net: null
-  equity_end: 76.89
+  - {year: 2016, net_income: 4.59, dividends: 0.70, buybacks_net: null, equity_end: 26.71}
+  - {year: 2017, net_income: 7.61, dividends: 0.78, buybacks_net: null, equity_end: 32.07}
+  - {year: 2018, net_income: 7.33, dividends: 1.00, buybacks_net: null, equity_end: 34.23}
+  - {year: 2019, net_income: 8.62, dividends: 1.36, buybacks_net: null, equity_end: 40.10}
+  - {year: 2020, net_income: 9.57, dividends: 1.60, buybacks_net: null, equity_end: 46.71}
+  - {year: 2021, net_income: 11.99, dividends: 1.88, buybacks_net: null, equity_end: 52.90}
+  - {year: 2022, net_income: 12.33, dividends: 2.20, buybacks_net: null, equity_end: 55.16}
+  - {year: 2023, net_income: 15.94, dividends: 2.60, buybacks_net: null, equity_end: 59.03}
+  - {year: 2024, net_income: 13.71, dividends: 3.30, buybacks_net: null, equity_end: 67.70}
+  - {year: 2025, net_income: 22.91, dividends: 4.16, buybacks_net: null, equity_end: 76.89}
 financial:
   bvps: 92.67
-  sustainable_roe: 0.25
-  retention: 0.25
-  eps_normalized: 21.0
-  growth_1_5: 0.07
+  sustainable_roe: 0.248
+  retention: 0.16
+  eps_normalized: 23.0
+  growth_1_5: 0.04
   growth_6_10: null
   terminal_growth: 0.03
-  discount_rate: 0.1
-  exit_pb: 2.8
+  discount_rate: 0.10
+  exit_pb: 2.6
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.25
+  target_return: 0.20
+  margin_of_safety: 0.30
