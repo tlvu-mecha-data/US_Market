@@ -1,6 +1,7 @@
 # Qnity Electronics (Q) — research
 
 Updated: 2026-12-22 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $50.04** (price $114.50, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/A69YiXzQoYvLrHGYw6VNny
 
 ## 1. The answer
 Qnity is DuPont's former electronics business, now its own company. It sells materials used to make chips and circuit boards, which are bought again with every wafer made. Sales are growing fast with AI chip demand (TTM revenue ~$5.5B vs ~$4.7B in 2025). On owner earnings of about $850M it costs about 32.3x, and the expected return is about 3.6% a year. Buy price $50.04.

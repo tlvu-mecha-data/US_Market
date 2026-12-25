@@ -1,6 +1,7 @@
 # STMicroelectronics (STM) — research
 
 Updated: 2026-12-22 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $21.95** (price $47.11, NYSE close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/XESPdzmcMjxwuPFMCKeUgZ
 
 ## 1. The answer
 ST makes microcontrollers, analog, power (including silicon carbide) and sensor chips, mostly for cars and factories. Profit went from $4.2B in 2023 to $0.18B in 2025 as auto and industrial customers cut orders, while ST had just spent heavily on new fabs. The stock has recovered from $26 to $47 on hopes of a cycle turn. On mid-cycle owner earnings of about $1.6B it costs about 25.6x, so the expected return is about 0.5% a year. Buy price $21.95.

@@ -1,6 +1,7 @@
 # PTC (PTC) — research
 
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $87.13** (price $196.57, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/Nki69jEd67VSdvANbwui3e
 
 ## 1. The answer
 PTC sells software that manufacturers use to design products (Creo) and manage them through their life (Windchill, Codebeamer, ServiceMax). Customers rarely switch, and the business is now almost all subscriptions. Free cash flow is ~$870-900M a year, but about a quarter of that is stock pay. On owner earnings of about $720M it costs about 31.7x, and the expected return is about 3.1% a year. Buy price $87.13.

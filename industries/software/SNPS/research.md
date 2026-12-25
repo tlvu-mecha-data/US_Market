@@ -1,6 +1,7 @@
 # Synopsys, Inc. (SNPS) — research
 
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $185.55** (price $472.57, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/HaGaDtCxY1kQfZGf6AWmD1
 
 ## 1. The answer
 Synopsys is the larger half of the chip-design software duopoly (with Cadence) and in 2025 bought Ansys (engineering simulation) for about $35B in cash and shares. The business is excellent and sticky, but the deal added $10B of debt and heavy amortization, and at about 40.7x owner earnings the expected return is about 0.4% a year. Buy price $185.55.

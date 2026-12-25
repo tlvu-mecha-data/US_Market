@@ -1,6 +1,7 @@
 # SK Telecom (SKM) — research
 
 Updated: 2026-12-22 · Industry: telecom and cable (neutral) · Outcome: **Watch, buy price $13.50** (ADR price $30.47, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/BcMbZftiEKKJsp19nyzc6S
 
 ## 1. The answer
 SK Telecom is South Korea's largest mobile carrier (about 40% share [Reference]) and is pushing into AI data centers. Profit fell to KRW 0.39T in 2025 after a large customer SIM data breach in April 2025 led to compensation, fee waivers and lost subscribers [Reference], and the dividend was cut by more than half. 2026 quarters show recovery (KRW 0.32-0.47T a quarter). On owner earnings of about $1.05B it costs about 13.9x, and the expected return is about 4.5% a year. Buy price $13.50.

@@ -1,6 +1,7 @@
 # GlobalFoundries (GFS) — research
 
 Updated: 2026-12-22 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $16.43** (price $39.38, Nasdaq close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/PSgxvcYSDwXobXLNZ7NzLr
 
 ## 1. The answer
 GlobalFoundries is a contract chipmaker on mature and specialty nodes (no leading edge), with fabs in New York, Vermont, Germany and Singapore. Revenue peaked at $8.1B in 2022 and has sat near $6.8B since; profit swings from losses to $1.4B. Its US and European fabs give it a place in "made outside Asia" supply chains, which helps with US government support. The stock fell from $92 to $39 this year. On owner earnings of about $0.85B it costs about 24.4x, so the expected return is only about -3.3% a year. Buy price $16.43.

@@ -1,6 +1,7 @@
 # onsemi (ON) — research
 
 Updated: 2026-12-22 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $29.88** (price $71.07, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/WCknhiySnosc14Xg8iuhwy
 
 ## 1. The answer
 onsemi makes power chips (including silicon carbide for electric cars) and image sensors for cars and factories. It boomed in 2022-23 (EPS ~$4-5), then the electric-car slowdown and write-downs cut 2025 EPS to $0.29; it is recovering (TTM $1.72). On mid-cycle owner earnings (~$1.1B) it costs about 26.4x, and the expected return is about -0.1% a year. Buy price $29.88.

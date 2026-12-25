@@ -1,6 +1,7 @@
 # Workday, Inc. (WDAY) — research
 
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $79.52** (price $165.43, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/4D7DHH8NCPnqa2WVMsiKxe
 
 ## 1. The answer
 Workday runs HR, payroll and finance software for large companies; revenue grows ~12-15% a year and customers rarely leave. But stock pay (~$1.8B a year) eats most of its $2.8B free cash flow, and AI may reduce the number of paid HR seats. At about 33.8x owner earnings the expected return is about 2.6% a year. Buy price $79.52.

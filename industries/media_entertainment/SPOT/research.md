@@ -1,6 +1,7 @@
 # Spotify (SPOT) — research
 
 Updated: 2026-12-22 · Industry: media & entertainment (tailwind) · Outcome: **Watch, buy price $266.40** (price $611.14, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/17y7jALrUyG8esLEwphxpW
 
 ## 1. The answer
 Spotify is the largest audio streaming service, with paying subscribers and a free, ad-funded tier. After years of losses it turned solidly profitable through price rises and cost cuts (2025 net income ~EUR 2.2B, TTM EPS ~$16). It needs almost no capital and holds ~$11.6B of cash and investments with no borrowings beyond leases. On owner earnings of about $2.6B it costs about 45.2x, and the expected return is about 2.7% a year. Buy price $266.40.

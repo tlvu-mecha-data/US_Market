@@ -1,6 +1,7 @@
 # Baidu (BIDU) — research
 
 Updated: 2026-12-22 · Industry: internet platforms (neutral) · Outcome: **Watch, buy price $52.97** (ADR price $63.15, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/Rsv4M4Rndmmt94gsXkmZun
 
 ## 1. The answer
 Baidu is China's main search engine, now pushing AI (Ernie models, AI cloud, Apollo robotaxis). Search advertising is shrinking as users move to apps and AI chat, so revenue has been flat at about CNY 125-135B for five years, and 2025 profit fell after CNY 16.2B of write-downs. The balance sheet is the story: cash, short-term and long-term investments of about $39.5B against $15B of debt, versus a market value of about $21.5B. On cautious owner earnings of $2.0B, and after cutting the cash and investments (30% off cash held in China, half off long-term investments), the business costs about 8.3x. Expected return about 14.0% a year; buy price $52.97.

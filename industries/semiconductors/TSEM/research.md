@@ -1,6 +1,7 @@
 # Tower Semiconductor (TSEM) — research
 
 Updated: 2026-12-22 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $62.33** (price $146.41, Nasdaq close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/R6hZhAp4EMbDKJ6497eSBt
 
 ## 1. The answer
 Tower is an Israeli specialty foundry (analog, power, image sensors, RF, and silicon photonics used in AI data-center optical links). Revenue was flat at $1.4-1.7B from 2021 to 2025, but 2026 quarterly revenue rose from $414M to $526M and profit nearly doubled on photonics demand. It has $1.5B of cash and almost no debt. The stock ran to $320 and has fallen back to $146. On owner earnings of about $400M (2026 run rate, interest on cash left out) growing 15% a year, it costs about 39.4x, so the expected return is about -0.1% a year. Buy price $62.33.
