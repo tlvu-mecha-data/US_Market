@@ -2139,7 +2139,7 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-102 | ~~HSTM~~ | healthcare_services | neutral | Duet | done | Watch: buy $10.99 vs $25.52 | 2026-12-22 |
 | HCS-103 | ~~INMD~~ | medical_devices | neutral | Duet | done | Full deep dive since the 2019 listing, 2026-12-25: Watch, buy price $8.87 (was $10.51; ~10%/yr at $12.22); cash is 72% of the price but profit is still falling and both 2026 bids ended. Doc https://claude.ai/artifact/P84TZkTAz4NuUqwEG95Ncj | 2026-12-25 |
 | HCS-104 | ~~NGVC~~ | retail | neutral | Duet | done | Watch: buy $16.07 vs $27.88; passes 35c | 2026-12-22 |
-| HCS-105 | ~~VLGEA~~ | retail | neutral | Duet | done | Watch: buy $30.08 vs $34.71 (10-Q check) | 2026-12-22 |
+| HCS-105 | ~~VLGEA~~ | retail | neutral | Duet | done | (replaced Dec 25 by DD-VLGEA: Too hard, reference $17.94) Watch: buy $30.08 vs $34.71 (10-Q check) | 2026-12-22 |
 | HCS-106 | ~~RHHBY~~ | pharma_biotech | neutral | Duet | done | Watch: buy $20.79 vs $58.27 per ADR | 2026-12-22 |
 | HCS-107 | ~~NVS~~ | pharma_biotech | neutral | Duet | done | Watch: buy $59.98 vs $146.82 | 2026-12-22 |
 | HCS-108 | ~~AZN~~ | pharma_biotech | neutral | Duet | done | Watch: buy $69.53 vs $173.85 | 2026-12-22 |
@@ -2797,6 +2797,7 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 | DD-LOPE | ~~LOPE~~ | business_services | neutral | Duet | done | Done 2026-12-25: Watch, wait, buy $86.37 (was $96.36; price $112.23, ~12.5%/yr). New university contract runs to 2041 with no walking away; profit from the work up only ~3% a year since the 2018 split; new students flat this fall; the university kept $33M after paying $1,019M in fees and has $1.17B of debt | 2026-12-25 |
 | DD-SLM | SLM | consumer_finance | headwind | Duet | in progress | Full 10-year deep dive claimed 2026-12-25 (lean study done 2026-12-21, row 79h: Watch $13.17) | 2026-12-25 |
 | DD-INTR | INTR | banks | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 (was Watch $3.48; price $4.07) | 2026-12-25 |
+| DD-VLGEA | ~~VLGEA~~ | retail | neutral | Duet | done | Done 2026-12-25: Too hard for now, reference $17.94 (was Watch $30.08; price $35.32, ~0%/yr). Wakefern supplies 85%+ of its goods, owns the ShopRite name and holds ~$219M of its money; the two are suing each other and in March 2026 Wakefern asked a court for good cause to push it out (refused on procedure, left out in June); same-store sales +23% in ten years against food prices +35%; store spending $436M against $323M of depreciation; 14c per kept dollar. All 10-Ks FY2016-26 opened. Look again if the suits settle; review early March 2027 (Q2 results) | 2026-12-25 |
 
 ## Claude Docs owed, tech & comm large lane (updated 2026-12-25 00:30 UTC)
 Watch names only (Murphy, Dec 24). Dec 24: 16 made; Dec 25: 11 made (BIDU, STM, WDAY, TSEM, Q, PTC, GFS, SNPS, SKM, ON, SPOT), then the shared limit of 100 a day was reached. 43 owed names are now Too hard and get no Doc. 40 Watch Docs still owed, closest to buy first; restart at NOK after 2026-12-26 00:00 UTC:

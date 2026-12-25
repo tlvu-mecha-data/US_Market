@@ -1,5 +1,17 @@
 
 
+## 2026-12-25 — VLGEA (Village Super Market) — full 10-year deep dive (Duet): Watch at $30.08 → Too hard for now, reference price $17.94
+
+- Price $35.32 (Dec 24 close), 97% above. Value ~$30 (weak ~$18, good ~$40), MOS 40% (was 25%), about 0% a year expected in the base case, 8% in the good one.
+- Why Too hard: Wakefern, the co-op that must supply 85% of its goods, owns the ShopRite name and holds ~$219M of its cash and loans (42% of market value), is in court against it. On Mar 19, 2026 Wakefern asked a court to declare good cause to push Village out; refused on procedure, left out of the June filing, never refused on its merits.
+- A forced exit: a fee and dearer supply. Big V (2001) faced $200M or more and lost; scaled to Village ~$430M [Inference]. The shares could be worth little or nothing, and we can't judge the odds.
+- Why the number is lower: tax 32% not 28%; store spending $47M against $37M of depreciation (ten years: $436M against $323M); cash and notes at 75% because owners have not been paid any of it; growth 2%; MOS 40%.
+- Facts: same-store sales +23% in ten years, food prices +35%, so ~9% less sold per store. Operating margin 1.4-3.1%, now 2.5% and falling (last quarter's operating profit -30%). Wakefern rebates are 65% of operating profit. 14 cents earned per kept dollar, 7 from running stores.
+- For it: no loss year in ten, little bank debt, $237M of cash and notes, P/E 10.6, busy stores.
+- Lesson: when one supplier is also the bank and the owner of the brand, read its by-laws and the lawsuit before pricing the cash.
+- To learn from: if the suits settle and the shares pass $45 in 2027, Too hard cost us a cheap, dull store chain.
+- Review: second-quarter results, about early March 2027, or any settlement.
+
 ## 2026-12-25 — MC (Moelis & Company) — full 10-year deep dive (Duet): Watch, buy $38.55 → $26.03, wait
 
 - Price $45.38 (Dec 24 close), 74% above. Value ~$40 (weak ~$22, good ~$59), MOS 35% (was 30%), about 7% a year expected in the base case, about -10% in the weak one, ~19% in the good one.
