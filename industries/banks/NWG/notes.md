@@ -6,4 +6,4 @@
   Reading: shell can't reach the company site or sec.gov. WebFetch reads company PDFs (first 120,000 characters; use the section PDFs). The big US filing pages don't open in the browser.
   Not found: uninsured deposit share, office share, whether the US probation (NatWest Markets, December 2026) has ended, equity for 2015-17 (tangible equity + ~6.5B intangibles used).
   Next check: 2026 results mid-February 2027: buyback, 2027 margin, all-in cost goal, probation, loan losses (Q3 0.24%).
-- Claude Doc: https://claude.ai/artifact/ChAEyqBsieL74Yp6QY7qRC still shows the old lean text. New text ready in `claude_doc_draft.md`; changing the Doc waits for Murphy's yes.
+- Claude Doc: https://claude.ai/artifact/ChAEyqBsieL74Yp6QY7qRC updated Dec 25, 2026 with the full study.

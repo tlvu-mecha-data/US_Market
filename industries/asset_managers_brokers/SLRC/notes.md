@@ -12,4 +12,4 @@
 - The $0.31 payout sits at the point where the manager's profit fee goes to zero (1.75% x $17.83 = $0.312). So the fee is the first cushion.
 - The 10-year profit of the lenders includes a $16.9M goodwill loss at Business Credit in 2023.
 - Next check: full-year results and 10-K, late February 2027.
-- Claude Doc not changed yet: it waits for the owner's yes. Text ready in `claude_doc_draft.md`. No edits by Murphy were in the Doc on Dec 25.
+- Claude Doc updated Dec 25, 2026 with the full study.

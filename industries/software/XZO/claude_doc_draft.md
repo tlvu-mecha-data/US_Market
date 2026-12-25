@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc 4Wg8HpztMf5AKJTKcaaQ6C (rev 1 on 2026-12-25). Not in the Doc yet: changing it needs the owner's own yes. Replace the whole body and rename the Doc. New title: Exzeo Group (XZO): too hard for now -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Exzeo Group (XZO): too hard for now
 
 December 25, 2026 · Duet research, software list · full deep dive

@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc 8nF8cYNQR7kfNzgUoNJseK (rev 1 on 2026-12-25, no edits by Murphy). Waits for Murphy's yes to change it. Replace the whole body; keep the title. -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Ally Financial (ALLY) deep dive
 
 **Verdict: wait.** Buy price **$28.93**, against $38.25 on December 24, 2026. At today's price we expect about **13% a year**. We think a share is worth about $48. The buy price is the one that should earn 20% a year.

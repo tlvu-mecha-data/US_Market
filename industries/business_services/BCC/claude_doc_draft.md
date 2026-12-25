@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc 2KFXJhR1V9yQGw3DZy9DNc (rev 1 on 2026-12-25, no edits by Murphy). Waits for Murphy's yes to change it. Replace the whole body; keep the title. -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Boise Cascade (BCC): plain-English summary
 
 **Verdict: too hard for now.** In April 2026 the company pleaded guilty to a federal felony. Our rule is to stay away from a serious red flag, however cheap the stock is.

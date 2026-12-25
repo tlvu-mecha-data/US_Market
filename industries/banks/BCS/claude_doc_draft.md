@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc 5aVugdK2vND2thW3FW8EaS (still the old lean text on 2026-12-25, no hand edits seen, rev 1). Waits for Murphy's yes. Read the Doc first and keep any edits made by hand. New title: Barclays (BCS) deep dive: Too hard for now, reference $14.42 -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Barclays (BCS): 10-year deep dive
 
 Dec 25, 2026

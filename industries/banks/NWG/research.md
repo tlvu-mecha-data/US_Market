@@ -16,7 +16,7 @@
 > Labels: **[Fact]** company or regulator document · **[Inference]** our reasoning · **[Reference]** third party, not verified ·
 > **[Guess]** an assumption we chose. £ millions unless stated. "p" = pence per London share. Exchange rate $1.2818 per pound (Dec 24, 2026 [Reference: FXStreet]).
 > Shares were joined together 14 into 13 in August 2022. Older per-share numbers here are put on today's count.
-> Claude Doc: https://claude.ai/artifact/ChAEyqBsieL74Yp6QY7qRC (still the old lean text; the new text is ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/ChAEyqBsieL74Yp6QY7qRC (updated Dec 25, 2026 with the full study)
 
 ## 0. Thesis summary
 

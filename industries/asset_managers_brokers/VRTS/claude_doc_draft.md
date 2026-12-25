@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc Vfaui1dWcvtx73VCjpUox7 (rev 1 on 2026-12-25, no edits by Murphy). Waits for Murphy's yes to change it. Replace the whole body and rename the Doc, because its title still says "Watch, buy price $82.09". New title: Virtus Investment Partners (VRTS): too hard for now -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Virtus Investment Partners (VRTS): too hard for now
 
 December 25, 2026 · Duet research, asset managers list · full 10-year deep dive

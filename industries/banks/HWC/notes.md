@@ -10,4 +10,4 @@
   SEC pages open in a browser, not from the shell. Slide 22 of the Nov 12 deck (picture) holds the book and 2028 profit working.
   Next check: votes Jan 15 2027; Fed comment period ends the same day; Q4 2026 results in the second half of January; closing expected late March 2027.
 - TRMK: our lean study does not mention the merger. After closing its shares become 0.7463 HWC share each.
-- Claude Doc: https://claude.ai/artifact/LWKZUb8nvXDC6BiZH3naB8 still shows the old lean text. New text ready in `claude_doc_draft.md`; changing the Doc waits for Murphy's yes.
+- Claude Doc: https://claude.ai/artifact/LWKZUb8nvXDC6BiZH3naB8 updated Dec 25, 2026 with the full study.

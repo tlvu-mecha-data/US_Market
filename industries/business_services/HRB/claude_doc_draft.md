@@ -1,6 +1,6 @@
 # Text for the existing Claude Doc (https://claude.ai/artifact/RxSLD9R2RDxbEiF5bPC3x2)
 
-> Not in the Doc yet: the Doc still shows the Dec 21 look ($39.77). It needs the owner's own yes before this text replaces it. New Doc name: "H&R Block (HRB): Watch, buy price $31.51".
+> This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md.
 
 # H&R Block (HRB) deep dive
 

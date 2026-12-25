@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc WkyU4EiUF5C1rzthB8B51C (on 2026-12-25 it still showed the Dec 22 text and $8.28). Waits for Murphy's yes to change it. Read the Doc again first and keep any edits by Murphy. Replace the whole body and rename the Doc. New title: Nexxen (NEXN): too hard for now -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Nexxen (NEXN): too hard for now
 
 December 25, 2026 · Duet research, internet platforms list · full 10-year deep dive

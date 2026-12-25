@@ -11,4 +11,4 @@
   SEC pages open in a browser, not from the shell. The bank's FDIC certificate is 33555.
   Not found: the reason for the apartment-loan downgrades. Look for it in the Q4 2025 call and in the FY2026 10-K.
   Next check: Q4 2026 results, second half of January 2027; 10-K in February.
-- Claude Doc: https://claude.ai/artifact/CEQqnVhMHVyCHWzQGqXUW9 still shows the old lean text. New text ready in `claude_doc_draft.md`; changing the Doc waits for Murphy's yes.
+- Claude Doc: https://claude.ai/artifact/CEQqnVhMHVyCHWzQGqXUW9 updated Dec 25, 2026 with the full study.

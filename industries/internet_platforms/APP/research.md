@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 126% in 2024, 306% in 2025. Means little: buybacks shrank equity to $1.1B |
 | $ earned per $1 kept | Can't be tested: 2021-25 it paid out more than it earned |
 
-> Claude Doc: https://claude.ai/artifact/TasbDz4jwBQBv73BgqrjKs (still shows the 22 December text and $400.35; new text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/TasbDz4jwBQBv73BgqrjKs (updated Dec 25, 2026 with the full study)
 >
 > Labels: **[Fact]** company filings · **[Inference]** ours · **[Reference]** third party, or our reading of a press summary of a call, not verified · **[Guess]** an assumption we chose. USD millions unless noted.
 

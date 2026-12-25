@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 6.2% in FY2025, 5.6% on the last 12 months; 12.9% average FY2017–25 without 2021–23 |
 | $ earned per $1 retained | **$0.06** FY2016–25 ❌ (kept $1,392M, yearly profit rose from $52M to $133M); $0.09 if a normal year comes back |
 
-> Plain-English Claude Doc: https://claude.ai/artifact/2KFXJhR1V9yQGw3DZy9DNc (still shows the 22 December text and $45.06; new text ready in `claude_doc_draft.md`)
+> Plain-English Claude Doc: https://claude.ai/artifact/2KFXJhR1V9yQGw3DZy9DNc (updated Dec 25, 2026 with the full study)
 
 > Labels: **[Fact]** company filing, release or Justice Department · **[Inference]** our reasoning · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. Money in USD millions. "TTM" = 12 months to 30 Sep 2026. The sums are in `data/ten_year.py`, the cases in `data/cases.py`.

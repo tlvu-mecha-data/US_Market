@@ -1,6 +1,6 @@
 # Text for the existing Claude Doc (https://claude.ai/artifact/R86r4CBVC4zKreFLmXqmge)
 
-> Not in the Doc yet: the Doc still shows the Dec 22 look ($30.82). It needs the owner's own yes before this text replaces it. New Doc name: "Carlyle (CG): Watch, buy price $23.43".
+> This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md.
 
 # Carlyle (CG) deep dive
 

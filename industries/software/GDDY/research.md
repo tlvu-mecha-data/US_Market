@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | Not usable (112% in 2025, 935% in 2024): buybacks wiped out the equity. With buybacks put back, ~14% |
 | $ earned per $1 kept | ~8 cents in total, ~11 cents per share. Fails 20 cents |
 
-> Claude Doc: https://claude.ai/artifact/9dma9bGx2kq2xBj3KZoaGL (still shows the Dec 22 look and $82.97; the new text is in `claude_doc_draft.md` and waits for the owner's yes)
+> Claude Doc: https://claude.ai/artifact/9dma9bGx2kq2xBj3KZoaGL (updated Dec 25, 2026 with the full study)
 >
 > Labels: **[Fact]** company or government filings · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an assumption we chose.
 > USD millions unless noted.

@@ -8,4 +8,4 @@
   The company's book per share leaves out unvested staff shares ($0.23 higher than equity over all shares).
   The $21M business borrower: the October call says paying and expanding, the November 10-Q says one borrower's business loans are late waiting for grant money. Probably the same one; not stated.
   Next check: December-quarter results around Jan 21, 2027, 10-Q early February: watch loans ($146.8M), loans 30-59 days late, the $21M borrower, margin (3.70%).
-- Claude Doc: https://claude.ai/artifact/KmTTj4n9YA85h8XvzXbjg3 still shows the old lean text. New text ready in `claude_doc_draft.md`; changing the Doc waits for Murphy's yes.
+- Claude Doc: https://claude.ai/artifact/KmTTj4n9YA85h8XvzXbjg3 updated Dec 25, 2026 with the full study.

@@ -10,4 +10,4 @@
 - Trap: the balance of loans to brokers is falling and adds $15-30M a year to cash flow now. That is old spending coming back, not profit.
 - Trap: interest ($15M a year) hides the operating loss in net profit.
 - Next check: full-year results, mid-February 2027.
-- Claude Doc https://claude.ai/artifact/9wTcw6TpxCN5JLG8SqE9tJ not changed yet: it waits for the owner's yes. Text ready in `claude_doc_draft.md`. No edits by Murphy were in the Doc on Dec 25.
+- Claude Doc https://claude.ai/artifact/9wTcw6TpxCN5JLG8SqE9tJ updated Dec 25, 2026 with the full study.

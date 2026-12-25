@@ -1,6 +1,6 @@
 # New text for the Claude Doc "Phoenix Education Partners (PXED) deep dive"
 
-> Ready 2026-12-25. Not yet put into the Doc (https://claude.ai/artifact/VGpb6SXEoFS1nerWYUFXnR), which still shows the December 23 text ($17.00, Watch). The Doc was at its first version when read on December 25, with no edits by Murphy. Read it again before changing it.
+> This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md.
 
 # Phoenix Education Partners (PXED) deep dive
 

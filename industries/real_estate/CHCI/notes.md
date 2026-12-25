@@ -10,4 +10,4 @@
 - Trap: Woodland Pointe fees ($4.1M) come from a venture CHCI owns 85% of.
 - Trap: net profit holds one-time tax gains (2021, 2024, 2025) and a paper gain on Jericho (2026).
 - Next check: full-year results, mid-March 2027.
-- Claude Doc https://claude.ai/artifact/U37ASC1SYhZwDyyjVXULBA not changed yet: it waits for the owner's yes. Text ready in `claude_doc_draft.md`. No edits by Murphy were in the Doc on Dec 25.
+- Claude Doc https://claude.ai/artifact/U37ASC1SYhZwDyyjVXULBA updated Dec 25, 2026 with the full study.

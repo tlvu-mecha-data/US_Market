@@ -1,6 +1,6 @@
 # Text for the existing Claude Doc (https://claude.ai/artifact/9dma9bGx2kq2xBj3KZoaGL)
 
-> Not in the Doc yet: the Doc still shows the Dec 22 look ($82.97). It needs the owner's own yes before this text replaces it. New Doc name: "GoDaddy (GDDY): Watch, buy price $60.58".
+> This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md.
 
 # GoDaddy (GDDY) deep dive
 

@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc GSh4XpY4znuyC2wvkim8mo (still the old lean text on 2026-12-25). Waits for Murphy's yes. Read the Doc first and keep any edits made by hand. New Doc name: "AGO — Assured Guaranty Ltd.: Too hard for now, reference $31.96" -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Assured Guaranty (AGO): 10-year deep dive
 
 Dec 25, 2026

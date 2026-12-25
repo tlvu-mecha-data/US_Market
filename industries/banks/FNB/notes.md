@@ -7,4 +7,4 @@
   Useful tricks: read the "subsequent events" note at the very end of a 10-Q (the tower deal is only there); compare the wording on orders from one 10-Q to the next; undo Webull's dividend adjustment before computing old P/Bs (`data/ten_years.csv`, prices are approximate).
   Not found: size of the tower loss, whether that deal closed, who owes the ~$35M late "other" loan, largest borrowers, total uninsured deposits.
   Next check: Q4 2026 results, second half of January 2027: tower charge, late loan, property on watch ($979M).
-- Claude Doc: https://claude.ai/artifact/RFm4y7Soy6mXX1WkNmQ7EY still shows the old lean text. New text ready in `claude_doc_draft.md`; changing the Doc waits for Murphy's yes.
+- Claude Doc: https://claude.ai/artifact/RFm4y7Soy6mXX1WkNmQ7EY updated Dec 25, 2026 with the full study.

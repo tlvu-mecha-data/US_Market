@@ -9,4 +9,4 @@
 - Trap: the $0.46 dividend (paid Dec 17, 2026) is still inside the September 30 book.
 - Open claims: Master suit in Rio (Abradecont), CVM case 19957.000687/2023-15 on share lending, structured-note suits, federal prosecutors on an options product, Grizzly suit in New York (1:25-cv-05564, docket not opened).
 - Next check: Q4 2026 results, mid-February 2027; retail money in against R$20bn a quarter; tax rate; any ruling on Master.
-- Claude Doc https://claude.ai/artifact/3wDCEVnJ5TH7UqTVbPqh3b not changed yet: it waits for the owner's yes. Text ready in `claude_doc_draft.md`. No edits by Murphy were in the Doc on Dec 25.
+- Claude Doc https://claude.ai/artifact/3wDCEVnJ5TH7UqTVbPqh3b updated Dec 25, 2026 with the full study.

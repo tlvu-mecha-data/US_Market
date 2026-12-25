@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc LWKZUb8nvXDC6BiZH3naB8 (still the old lean text on 2026-12-25). Waits for Murphy's yes. Read the Doc first and keep any edits made by hand. -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Hancock Whitney (HWC): 10-year deep dive
 
 Dec 25, 2026

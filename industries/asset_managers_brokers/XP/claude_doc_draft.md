@@ -1,6 +1,6 @@
 # Text for the existing Claude Doc (https://claude.ai/artifact/3wDCEVnJ5TH7UqTVbPqh3b)
 
-> Not in the Doc yet: the Doc still shows the Dec 22 look ($13.95). It needs the owner's own yes before this text replaces it. New Doc name: "XP Inc. (XP): Watch, buy price $9.42".
+> This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md.
 
 # XP Inc. (XP): 10-year deep dive
 

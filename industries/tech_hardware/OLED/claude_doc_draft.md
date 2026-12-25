@@ -1,6 +1,6 @@
 # Text for the existing Claude Doc (https://claude.ai/artifact/22Qij85X1FKD7oWNZLSmN1)
 
-> Not in the Doc yet: the Doc still shows the Dec 22 look ($59.77). It needs the owner's own yes before this text replaces it. New Doc name: "Universal Display (OLED): Watch, buy price $41.53".
+> This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md.
 
 # Universal Display (OLED): 10-year deep dive
 

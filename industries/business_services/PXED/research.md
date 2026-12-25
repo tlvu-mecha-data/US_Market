@@ -16,7 +16,7 @@
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified. Fiscal years end August 31.
 > Asked for by Murphy on 2026-12-24 (keep the full deep dives going, closest to buy price first). What was not read: section 13.
-> Plain-English Doc: https://claude.ai/artifact/VGpb6SXEoFS1nerWYUFXnR (still the December 23 text; new text ready in `claude_doc_draft.md`).
+> Plain-English Doc: https://claude.ai/artifact/VGpb6SXEoFS1nerWYUFXnR (updated Dec 25, 2026 with the full study).
 
 ## 0. Thesis summary
 

@@ -14,7 +14,7 @@
 
 > Labels: **[Fact]** company filing · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an assumption we chose.
 > Money is in $ millions unless noted. Section 15 lists what we did not read.
-> Claude Doc: https://claude.ai/artifact/22Qij85X1FKD7oWNZLSmN1 (still shows the Dec 22 look; new text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/22Qij85X1FKD7oWNZLSmN1 (updated Dec 25, 2026 with the full study)
 
 ## 0. The answer in short
 

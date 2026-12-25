@@ -11,4 +11,4 @@
 - Corrections to the lean pass: price to book does not work here (book is all goodwill and purchased contracts); debt was listed but not weighed, and the unpaid purchase price and partners to buy out were not mentioned.
 - `valuation.yaml` changed from type financial to operating.
 - Check next: December client money (~Jan 12, 2027), Q4 results (early February), the $65M Keystone payment in March, KAR's money and three-year record.
-- Claude Doc https://claude.ai/artifact/Vfaui1dWcvtx73VCjpUox7 still shows the old text; new text in `claude_doc_draft.md`, waiting for Murphy's yes.
+- Claude Doc https://claude.ai/artifact/Vfaui1dWcvtx73VCjpUox7 updated Dec 25, 2026 with the full study.

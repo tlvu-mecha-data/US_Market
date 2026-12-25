@@ -16,7 +16,7 @@
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an assumption we chose.
 > Asked for by Murphy on 2026-12-24 (keep the full deep dives going, closest to buy price first). What was not read: section 11.
-> Claude Doc: https://claude.ai/artifact/Vfaui1dWcvtx73VCjpUox7 (still shows the 23 December text and $82.09; new text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/Vfaui1dWcvtx73VCjpUox7 (updated Dec 25, 2026 with the full study)
 
 ## 0. Thesis summary
 

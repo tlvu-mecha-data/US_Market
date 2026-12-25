@@ -13,7 +13,7 @@
 | ROE (start-of-year asset value) | 7.0% average 2016-2025; 2026 pace ~4.4% |
 | $ earned per $1 kept | Nothing was kept: ten years paid out $16.32 a share and earned $14.07. Fails |
 
-> Claude Doc: https://claude.ai/artifact/UYL54oFBwHGo4wPN5VQkW2 (still the Dec 23 look; the new text is ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/UYL54oFBwHGo4wPN5VQkW2 (updated Dec 25, 2026 with the full study)
 >
 > Labels: **[Fact]** company filings · **[Inference]** ours · **[Reference]** third party, not verified. USD millions unless noted. Calendar years.
 > "Asset value" is net asset value a share: what the fund says its holdings are worth, less debt.

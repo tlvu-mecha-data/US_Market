@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 18% (2025), 12% (2024), 9% (2023), 1% (2022) |
 | $ earned per $1 kept | ~50 cents since 2022. Passes, but the growth came from the app, not from the money |
 
-> Claude Doc: https://claude.ai/artifact/RmzWPqYJgrLKRjijroLZkP (still the old Dec 22 text; new text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/RmzWPqYJgrLKRjijroLZkP (updated Dec 25, 2026 with the full study)
 >
 > Labels: **[Fact]** company filings · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an assumption we chose.
 > RMB millions unless noted. 6.704 yuan per dollar (Dec 24, 2026). "Last 12 months" = to Sep 30, 2026.

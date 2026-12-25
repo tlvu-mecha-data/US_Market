@@ -7,4 +7,4 @@
   Useful trick: compare the bank's FDIC filing with the group's 10-Q. The two big losses of the September quarter sat outside the bank, and the bank's own stopped loans rose 37%.
   Not read or not found: older 10-Ks from start to end, how the Brinker case ended, order archive under "Bank of Internet", any count of extended loans.
   Next check: December 2026 quarter, late January 2027: stopped loans inside the bank, reserve, $459M of shared cash-flow loans, arbitration award.
-- Claude Doc https://claude.ai/artifact/HLG6s5VNbAeaWDCoDov2bg still shows the old text ($64.63). The new text is in `claude_doc_draft.md`; changing the Doc waits for Murphy's yes.
+- Claude Doc https://claude.ai/artifact/HLG6s5VNbAeaWDCoDov2bg updated Dec 25, 2026 with the full study.

@@ -1,5 +1,4 @@
-<!-- New text for RBB's existing Claude Doc: https://claude.ai/artifact/QTMTY4AVABe37nAMGNMKnc . Still shows the old $17.88 on 2026-12-25.
-     Doc updates wait for the owner's yes. On a yes: read the Doc first, keep any edits made by hand, replace the old text, read back for old numbers. -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # RBB Bancorp (RBB): 10-year deep dive
 
 Dec 25, 2026

@@ -14,7 +14,7 @@
 | ROE on start-of-year equity | -19.5% (2022), -0.3%, 4.0%, 11.5% (2025; 5.6% without a one-time tax gain). **Below our 15% line** |
 | $ earned per $1 retained | **Fails.** The business itself, without interest, had not earned a yearly profit through 2025 |
 
-Claude Doc: https://claude.ai/artifact/Gpfbfcp3z5egJKCoUm9dRK (still shows $54.64; new text is in `claude_doc_draft.md`)
+Claude Doc: https://claude.ai/artifact/Gpfbfcp3z5egJKCoUm9dRK (updated Dec 25, 2026 with the full study)
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** a forecast.
 > USD millions unless noted. Asked for by Murphy on 2026-12-24 (keep the full deep dives going, closest to buy price first).

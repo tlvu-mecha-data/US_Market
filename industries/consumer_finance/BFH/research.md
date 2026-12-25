@@ -13,7 +13,7 @@
 | Return on tangible equity | 13-49% a year 2022-2025 on start-of-year equity; ~19% average without the 2023 one-off gains |
 | $ earned per $1 kept | ~3 cents, 2016 to now (fails) |
 
-> Claude Doc: https://claude.ai/artifact/NbzrK7798Ht66Du3qyAdEu (still the Dec 21 look; new text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/NbzrK7798Ht66Du3qyAdEu (updated Dec 25, 2026 with the full study)
 >
 > Labels: **[Fact]** company filings or official data · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** a number we had to pick. USD millions unless noted.
 

@@ -1,5 +1,4 @@
-<!-- Ready text for the Claude Doc "monday.com (MNDY) research" (https://claude.ai/artifact/Gpfbfcp3z5egJKCoUm9dRK).
-     Not put in yet: it waits for Murphy's yes. Read 2026-12-25: the Doc was still at its first version, with no edits by Murphy. -->
+<!-- A shorter version of this text went into the Claude Doc on Dec 25, 2026. The full study is in research.md. -->
 
 # monday.com Ltd. (MNDY): wait, buy price $51.24
 

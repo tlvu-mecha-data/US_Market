@@ -1,6 +1,6 @@
 # Text for the existing Claude Doc (https://claude.ai/artifact/BByjR16JqgoQ1w6tcYW9ew)
 
-> Not in the Doc yet: the Doc still shows the Dec 22 look ($15.95). It needs the owner's own yes before this text replaces it. New Doc name: "TIM S.A. (TIMB): Watch, buy price $11.80".
+> This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md.
 
 # TIM S.A. (TIMB): 10-year deep dive
 

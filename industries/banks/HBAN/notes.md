@@ -10,4 +10,4 @@
   SEC pages open in a browser, not from the shell. The FY2025 10-K is one flat page: read it by position.
   Not read: weights of the bonus measures (pictures), most notes of the 2015-2024 reports, full order lists of the Federal Reserve and consumer bureau.
   Next check: Q4 2026 results, second half of January 2027: hacking claim of Dec 10 2026, nonaccruals ($1,697M), criticised loans ($7,149M), deposit cost (1.90%), 2027 promise ($1.75-1.83).
-- Claude Doc: https://claude.ai/artifact/9nUPUu7sdYhyidWkRKrgA5 still shows the old lean text. New text ready in `claude_doc_draft.md`; changing the Doc waits for Murphy's yes.
+- Claude Doc: https://claude.ai/artifact/9nUPUu7sdYhyidWkRKrgA5 updated Dec 25, 2026 with the full study.

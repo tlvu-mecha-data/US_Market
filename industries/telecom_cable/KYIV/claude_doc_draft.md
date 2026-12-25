@@ -1,6 +1,6 @@
 # Text for the existing Claude Doc (https://claude.ai/artifact/2KLKdnsqgQvE4KFC23ftkR)
 
-> Not in the Doc yet: the Doc still shows the Dec 23 look (Watch, $10.24). It needs the owner's own yes before this text replaces it. New Doc name: "Kyivstar (KYIV): Too hard for now, reference price $7.05".
+> This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md.
 
 # Kyivstar (KYIV): full deep dive
 

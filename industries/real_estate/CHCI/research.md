@@ -239,7 +239,7 @@ Normal: growth 6% for five years, 3% for five, then 2%; sold at 11 times after f
 - Company releases of Q4 2025 and Q3 2026 and the Q4 2025 call; rebusinessonline.com on The Ascher; Bisnow on the family tie [Reference]
 - Webull: prices, volume, insider filings, year-end equity [Reference]; Bank of Canada exchange rate 1.4339, December 24, 2026
 
-Plain-English doc (Claude Doc "Comstock Holding Companies (CHCI) research"): https://claude.ai/artifact/U37ASC1SYhZwDyyjVXULBA (still shows the Dec 22 look; new text in `claude_doc_draft.md`)
+Plain-English doc (Claude Doc "Comstock Holding Companies (CHCI) research"): https://claude.ai/artifact/U37ASC1SYhZwDyyjVXULBA (updated Dec 25, 2026 with the full study)
 
 ## Earlier passes
 

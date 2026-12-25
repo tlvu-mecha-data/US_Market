@@ -1,6 +1,6 @@
 # Text for the existing Claude Doc (https://claude.ai/artifact/9wTcw6TpxCN5JLG8SqE9tJ)
 
-> Not in the Doc yet: the Doc still shows the Dec 22 look ($18.12). It needs the owner's own yes before this text replaces it. New Doc name: "Marcus & Millichap (MMI): Watch, buy price $10.76".
+> This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md.
 
 # Marcus & Millichap (MMI) deep dive
 

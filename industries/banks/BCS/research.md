@@ -15,7 +15,7 @@
 
 > Labels: **[Fact]** company or regulator document · **[Inference]** our reasoning · **[Reference]** third party, not verified ·
 > **[Guess]** an assumption we chose. £ millions unless stated. "p" = pence per London share. Exchange rate $1.28 per pound (Dec 24, 2026 [Reference]).
-> Claude Doc: https://claude.ai/artifact/5aVugdK2vND2thW3FW8EaS (still the old lean text; the new text is ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/5aVugdK2vND2thW3FW8EaS (updated Dec 25, 2026 with the full study)
 
 ## 0. Thesis summary
 

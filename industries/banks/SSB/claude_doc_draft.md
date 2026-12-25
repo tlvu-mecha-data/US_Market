@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc CEQqnVhMHVyCHWzQGqXUW9 (still the old lean text on 2026-12-25). Waits for Murphy's yes. Read the Doc first and keep any edits made by hand. -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # SouthState (SSB): 10-year deep dive
 
 Dec 25, 2026

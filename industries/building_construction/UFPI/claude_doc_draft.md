@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc 8yWmNJXjZPguzeisdndxxy (rev 1 on 2026-12-25, no edits by Murphy). Waits for Murphy's yes to change it. Replace the whole body; keep the title. -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # UFP Industries (UFPI): plain-English summary
 
 **Verdict: wait.** Buy price **$43.09**, against $71.84 on December 24, 2026. At today's price we expect about **5% a year**. We think a share is worth about $73. The buy price is the one that should earn 20% a year.

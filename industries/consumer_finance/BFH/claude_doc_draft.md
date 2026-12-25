@@ -1,6 +1,6 @@
 # Text for the existing Claude Doc (https://claude.ai/artifact/NbzrK7798Ht66Du3qyAdEu)
 
-> Not in the Doc yet: the Doc still shows the Dec 21 look ($73.87, Watch). It needs the owner's own yes before this text replaces it.
+> This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md.
 
 # Bread Financial (BFH) deep dive
 

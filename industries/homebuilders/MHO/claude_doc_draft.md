@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc BTCro18qo6m9YdFAZM2ZxY (rev 7 on 2026-12-25, edits by our own Dec 22 session only). Waits for Murphy's yes to change it. Replace the whole body; keep the title. -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # M/I Homes (MHO): plain-English summary
 
 **Verdict: wait.** Buy price **$72.28**, against $115.21 on December 24, 2026. At today's price we expect about **9% a year**. We think a share is worth about $113. The buy price is the one that should earn 20% a year.

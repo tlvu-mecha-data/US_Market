@@ -8,4 +8,4 @@
   (2) partner payments that move with rates sit in card costs, so the rate table in the filing overstates the harm of lower rates; (3) fees on deposits kept at other banks are already in income.
   Not read or not found: 10-Ks from start to end, how many projects hold a guarantee promise, name of the one developer, partner contract ends, H&R Block's share of profit.
   Next check: December 2026 quarter, late January 2027: problem loans, repayments from the one developer, reserve.
-- Claude Doc https://claude.ai/artifact/4RSuLaQze6LnTjNV53xjJa still shows the old text ($50.36). The new text is in `claude_doc_draft.md`; changing the Doc waits for Murphy's yes.
+- Claude Doc https://claude.ai/artifact/4RSuLaQze6LnTjNV53xjJa updated Dec 25, 2026 with the full study.

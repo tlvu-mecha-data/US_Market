@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 2022 4%, 2023 −4%, 2024 7%, 2025 5% |
 | $ earned per $1 kept | ~4 cents a year on ~$480M spent on purchases since 2019 [Inference]; the rule is 20 |
 
-> Claude Doc: https://claude.ai/artifact/WkyU4EiUF5C1rzthB8B51C (still shows the 22 December text and $8.28; new text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/WkyU4EiUF5C1rzthB8B51C (updated Dec 25, 2026 with the full study)
 >
 > Labels: **[Fact]** company filings · **[Inference]** ours · **[Reference]** third party, or our reading of a press copy of a call, not verified · **[Guess]** an assumption we chose. USD millions unless noted. Share numbers are in today's shares (one new for two old, February 2025).
 

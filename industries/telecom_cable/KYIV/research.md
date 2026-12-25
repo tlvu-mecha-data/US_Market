@@ -15,7 +15,7 @@
 > Labels: **[Fact]** company filing or official page · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. Dollars in millions unless noted. UAH = Ukrainian hryvnia, 44.95 per dollar on Dec 25, 2026 [Reference].
 > Section 14 lists what we could not read.
-> Claude Doc: https://claude.ai/artifact/2KLKdnsqgQvE4KFC23ftkR (still shows the Dec 23 look; new text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/2KLKdnsqgQvE4KFC23ftkR (updated Dec 25, 2026 with the full study)
 
 ## 0. The answer in short
 

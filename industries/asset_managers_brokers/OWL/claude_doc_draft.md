@@ -1,6 +1,6 @@
 # Text for the Claude Doc on Blue Owl
 
-> The Doc https://claude.ai/artifact/EbRM3VmD7fXFURu6WEyhwH still says "Watch, buy $7.90". It had no edits by Murphy when read on 2026-12-25. This text waits on Murphy's yes. New Doc name: "Blue Owl Capital (OWL) research: Too hard, reference $5.03".
+> This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md.
 
 # Blue Owl Capital (OWL) deep dive
 

@@ -15,7 +15,7 @@
 > Labels: **[Fact]** company filing or official page · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. Money is in $ millions unless noted. Fiscal years end around October 31. "Holders" means owners of PLAB shares, after partners.
 > Section 14 lists what we could not read.
-> Claude Doc: https://claude.ai/artifact/LnVwegKgp6dwEtb5Yoyu1e (still shows the Dec 22 look; new text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/LnVwegKgp6dwEtb5Yoyu1e (updated Dec 25, 2026 with the full study)
 
 ## 0. The answer in short
 

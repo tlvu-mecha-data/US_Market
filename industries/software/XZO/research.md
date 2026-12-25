@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | ~35% in 2026 [Inference]. 2025 means nothing: equity was $15.5M before the listing |
 | $ earned per $1 kept | About zero so far: ~$240M kept or raised since the start of 2025, operating profit flat over the last year |
 
-> Claude Doc: https://claude.ai/artifact/4Wg8HpztMf5AKJTKcaaQ6C (still shows the 22 December text and $10.84; new text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/4Wg8HpztMf5AKJTKcaaQ6C (updated Dec 25, 2026 with the full study)
 >
 > Labels: **[Fact]** company filings · **[Inference]** ours · **[Reference]** third party, or our reading of a summary, not verified · **[Guess]** an assumption we chose. USD millions unless noted.
 

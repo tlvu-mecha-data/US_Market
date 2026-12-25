@@ -15,7 +15,7 @@
 > Labels: **[Fact]** company filing or official page · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. R$ = Brazilian reais. Exchange rate used: **R$5.65 per dollar** (Dec 23, 2026 close R$5.6492 [Reference]).
 > Section 13 lists what we could not read.
-> Claude Doc: https://claude.ai/artifact/3wDCEVnJ5TH7UqTVbPqh3b (still shows the Dec 22 look; new text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/3wDCEVnJ5TH7UqTVbPqh3b (updated Dec 25, 2026 with the full study)
 
 ## 0. The answer in short
 

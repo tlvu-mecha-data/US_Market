@@ -213,7 +213,7 @@ Base: growth 5% for five years, 4% for five, then 3%; sold at 14 times after fiv
 - Calls of Feb 13 and Nov 6, 2026 (Motley Fool transcripts) [Reference]
 - Webull: prices, volume, insider filings [Reference]
 
-Plain-English doc (Claude Doc "Marcus & Millichap (MMI) research"): https://claude.ai/artifact/9wTcw6TpxCN5JLG8SqE9tJ (still shows the Dec 22 look; new text in `claude_doc_draft.md`)
+Plain-English doc (Claude Doc "Marcus & Millichap (MMI) research"): https://claude.ai/artifact/9wTcw6TpxCN5JLG8SqE9tJ (updated Dec 25, 2026 with the full study)
 
 ## Earlier passes
 

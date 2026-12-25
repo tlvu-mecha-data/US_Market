@@ -1,4 +1,4 @@
-<!-- Text for the existing Claude Doc ChAEyqBsieL74Yp6QY7qRC (still the old lean text on 2026-12-25, no edits by Murphy seen in it). Waits for Murphy's yes. Read the Doc first and keep any edits made by hand. -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # NatWest Group (NWG): 10-year deep dive
 
 Dec 25, 2026

@@ -1,5 +1,4 @@
-<!-- Replacement text for the Claude Doc https://claude.ai/artifact/Ss1bKqeSNxwSZAMKZFaVf3 (now titled "Ameriprise (AMP) research: Watch, buy $383.45").
-     Another session made that Doc, so it waits for Murphy's yes. New title: "Ameriprise (AMP) deep dive: Watch, buy $298.28". Delete this file once the Doc is updated. -->
+<!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Ameriprise (AMP) deep dive
 
 December 25, 2026 · Duet research, asset managers and brokers list · full 10-year deep dive

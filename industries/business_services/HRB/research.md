@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | Not usable (734% in FY2026): buybacks wiped out the equity. After-tax return on debt plus equity ~46%. With every buyback since 2015 added back, ~13% |
 | $ earned per $1 kept | ~17 cents per share, nearly all from buying back shares and a tax cut. Just fails 20 cents |
 
-> Claude Doc: https://claude.ai/artifact/RxSLD9R2RDxbEiF5bPC3x2 (still shows the Dec 21 look and $39.77; the new text is in `claude_doc_draft.md` and waits for the owner's yes)
+> Claude Doc: https://claude.ai/artifact/RxSLD9R2RDxbEiF5bPC3x2 (updated Dec 25, 2026 with the full study)
 >
 > Labels: **[Fact]** company or government filings · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an assumption we chose.
 > USD millions unless noted. **Years:** fiscal years ended April 30 up to FY2021 and June 30 from FY2022. One tax season falls in each, except that COVID pushed part of the 2020 season into FY2021.

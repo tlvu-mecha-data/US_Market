@@ -8,4 +8,4 @@
 - Corrections to the lean pass: $3.3B debt left out, 89.0M shares (90.4M), peak profit, 12x sale and 5% growth too kind, ROE taken at face value, teams leaving not mentioned. Its two TODOs are answered (LTC: research.md section 6; adjusted EPS: section 2).
 - Check next: Q4 2026 results (late January 2027): flows without Comerica, Huntington's 258 advisers, adviser loans, RiverSource capital; sweep case rulings; 10-K in February.
 - Method: sec.gov pages open in the browser; the MD&A sits past where a page reader stops. A price step table is in research.md section 12; cases in `data/cases_2026-12-25.py`.
-- Claude Doc https://claude.ai/artifact/Ss1bKqeSNxwSZAMKZFaVf3 still shows the old text; new text in `claude_doc_draft.md`, waiting for Murphy's yes.
+- Claude Doc https://claude.ai/artifact/Ss1bKqeSNxwSZAMKZFaVf3 updated Dec 25, 2026 with the full study.
