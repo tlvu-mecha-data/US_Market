@@ -112,6 +112,7 @@ Big banks first (JPM, BAC, WFC, USB, PNC), then the best regional and small/mid 
 | Ticker | Intrinsic | Buy price | Price 2026-12-18 | P/B | Expected return at price | Margin | Note |
 |---|---|---|---|---|---|---|---|
 | SFBS | $39 | **$25.07** | $35.71 (Dec 24) | 1.92x | 11.7% | 35% | Full study 2026-12-24 (was $31.32); 65% uninsured, watch list doubled |
+| UNTY | $71 | **$40.88** | $53.40 (Dec 24) | 1.41x | 13.5% | 35% | Full study 2026-12-24 (was $46.77); orders of 2000 and 2020 ended, watch loans doubled, new CEO April 2027 |
 | CBSH | $48 | **$36** | $45.15 | 1.61x | 16.2% | 25% | Most conservative |
 | EWBC | $136 | **$89** | $113.71 | 1.72x | 13.8% | 30% | US-China niche |
 | USB | $59 | **$41** | $52.40 | 1.23x | 13.6% | 30% | Payments arm |

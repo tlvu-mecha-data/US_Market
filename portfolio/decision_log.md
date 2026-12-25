@@ -4715,3 +4715,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Old price was too high because it counted $61.7M of the pile as received on day one.
 - Lesson: read Item 15 in the last three annual reports, not only the newest. One year looks minor; three in a row is a rule breach.
 - To learn from: a payout of $1 a share or more, or a clean control report in July 2027, would mean Too hard was too strict (about $3.30 with a $2 special).
+
+## 2026-12-24 — UNTY (Unity Bancorp) — full 10-year deep dive (Duet): Watch, buy $46.77 → $40.88, wait
+
+- Price $53.40 (Dec 24 close), 31% above. Value $71.07 (bear $45, bull $91), MOS 30% → 35%, about 13% a year expected. The 20%-a-year rule sets the buy price.
+- Why lower: normal EPS $5.50, not the $6.04 of the last 12 months (one-time gains, 13% tax rate, best margin in ten years, no net charge-offs); normal ROE 15.5% → 14.5%; sale at 1.4x book, not 1.5x; bond losses taken off book.
+- Main findings: ROE of about 15–21% every year since 2018 and 42 cents of cost per dollar of revenue. But 95% of loans rest on property, mostly in New Jersey; potential problem loans went from $11.5M to $23.2M in nine months; and more than half of the stopped loans is one $12.2M loan that Unity refinanced itself for a new owner.
+- Gates: no order open. The FDIC ended its 2020 money-laundering order in November 2022; an older order ran from 2000 to 2002. Stress test comes out about even ($83M loss vs ~$81M profit).
+- Kept money earned 15–18 cents per dollar over ten years without the one-time gains.
+- Corrects our older notes: they said no regulator items, and 23.2 cents per kept dollar. Our Parke study also says Unity had no such orders; it had the same kind, now ended.
+- Lesson: search the FDIC orders site by bank name and city. News and annual reports did not show the ended orders, and a bank with the same name elsewhere can mislead.
+- To learn from: if the watch lists shrink under the new team and ROE stays above 16% at a normal tax rate, the price was ~$46 and this was too careful.
+- Review: late January 2027 (Q4 2026 results).

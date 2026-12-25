@@ -20,7 +20,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.40 | 2026-12-24 | $68.89 | **$46.77** | 14.2% above | 16.8% | 18.1% | 23.2% | P/B 1.38x | 2026-12-23 |
 |  | [BBW](../industries/retail/BBW/research.md) | retail | neutral | $19.63 | 2026-12-24 | $31.92 | **$17.15** | 14.5% above | 16.1% | 48.6% | — | EV/OE 7.5x | 2026-12-22 |
 |  | [NICE](../industries/software/NICE/research.md) | software | neutral | $89.83 | 2026-12-24 | $126.83 | **$78.20** | 14.9% above | 16.1% | — | 109.6% | EV/OE 10.8x | 2026-12-22 |
 |  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $97.65 | **$66.01** | 15.4% above | 16.2% | 56.9% | 29.2% | EV/OE 15.3x | 2026-12-22 |
@@ -108,6 +107,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SPFI](../industries/banks/SPFI/research.md) | banks | neutral | $37.16 | 2026-12-24 | $44.84 | **$28.58** | 30.0% above | 13.6% | 14.3% | 7.2% | P/B 1.12x | 2026-12-23 |
 |  | [IOSP](../industries/materials/IOSP/research.md) | materials | neutral | $75.88 | 2026-12-24 | $93.60 | **$58.32** | 30.1% above | 12.3% | 9.0% | 8.8% | EV/OE 12.5x | 2026-12-22 |
 |  | [JOUT](../industries/restaurants_leisure/JOUT/research.md) | restaurants_leisure | neutral | $25.94 | 2026-12-24 | $33.20 | **$19.92** | 30.2% above | 11.8% | 0.6% | -288.5% | EV/OE 9.0x | 2026-12-22 |
+|  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.40 | 2026-12-24 | $71.07 | **$40.88** | 30.6% above | 13.5% | 17.7% | 19.2% | P/B 1.41x | 2026-12-24 |
 |  | [USB](../industries/banks/USB/research.md) | banks | neutral | $53.56 | 2026-12-24 | $59.21 | **$40.99** | 30.7% above | 13.0% | 12.1% | 15.8% | P/B 1.26x | 2026-12-19 |
 |  | [FSUN](../industries/banks/FSUN/research.md) | banks | neutral | $32.88 | 2026-12-24 | $36.91 | **$25.15** | 30.7% above | 13.7% | 10.1% | 12.0% | P/B 0.83x | 2026-12-23 |
 |  | [COFS](../industries/banks/COFS/research.md) | banks | neutral | $31.01 | 2026-12-24 | $35.99 | **$23.72** | 30.8% above | 13.3% | 10.5% | -0.7% | P/B 0.98x | 2026-12-23 |

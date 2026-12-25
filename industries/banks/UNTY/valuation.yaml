@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share. USD; price USD/share.
 ticker: UNTY
 name: Unity Bancorp, Inc.
 industry: banks
@@ -8,12 +8,14 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'TTM EPS $6.03 (8.8x), book $38.58/share (1.37x; equity $388.5m on 10.07m shares, no preferred; goodwill $1.5m), dividend $0.17 a quarter (1.3%). ROE 14.1-19.0% every year 2018-25 (18.1% in 2025),
-  11-14% in 2016-17. 2026 quarters EPS $1.40, $1.42, $1.70; Q3 includes about $2.5m of one-time tax benefit from buying $27.6m of federal tax credits for $25.1m (company, Benzinga), so underlying Q3 was
-  about $1.45 [Inference]. Diluted shares 10.2m in 2025 vs 11.0m in 2019. Risk screen: CEO James Hughes retires March 31, 2027, President George Boyan succeeds him (planned); the tax-credit deal has a five-year
-  recapture risk with contract protections; no going-concern, merger, auditor or regulator items found in news; I did not read the 10-Q.'
+updated: '2026-12-24'
+source: 10-Q Q3 2026, 10-K FY2025, parts of older 10-Ks and proxy 2026 (SEC); FDIC orders search; Webull for yearly totals and price
+notes: 'Full 10-year deep dive 2026-12-24 (Duet). Edited by hand; do not regenerate.
+  Book used = $38.57 at 2026-09-30 less $0.68 unrealised loss on held-to-maturity bonds after tax = $37.89.
+  Normal EPS $5.50 against $6.04 reported in the last 12 months (about $5.74 without one-time items): margin 4.35% (now 4.67%), credit cost
+  0.25% of loans, tax 23.5% (13.1% in Q3 thanks to bought tax credits). Normal ROE 14.5% = $5.50 / $37.89. Retention 80% (dividend about 12% of
+  profit, buybacks the rest). Exit P/B 1.4x (was 1.5x). Margin of safety 35% (was 30%).
+  2025 EPS in the history is the company-adjusted $5.07; it reported $5.67 with one-time gains on Patriot National securities.'
 market:
   price: 53.40  # USD per share
   price_date: "2026-12-24"
@@ -76,17 +78,20 @@ history:
   equity_end: 29.48
 - year: 2025
   revenue: null
-  net_income: 5.67
+  net_income: 5.07  # reported 5.67; company-adjusted without one-time Patriot gains
   dividends: 0.58
   buybacks_net: null
   equity_end: 34.63
 financial:
-  bvps: 38.58
-  sustainable_roe: 0.155
-  retention: 0.88
+  bvps: 37.89
+  sustainable_roe: 0.145
+  retention: 0.8
+  eps_normalized: 5.5
+  growth_1_5: 0.07
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.5
+  exit_pb: 1.4
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.3
+  margin_of_safety: 0.35
