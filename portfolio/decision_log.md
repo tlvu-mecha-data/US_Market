@@ -1,5 +1,18 @@
 
 
+## 2026-12-25 — INMD (InMode) — full deep dive since the 2019 listing (Duet): Watch, buy $10.51 → $8.87, wait
+
+- Price $12.22 (Dec 24 close), 38% above. Value ~$15.81 (weak ~$8.39, good ~$25.86), MOS 40%, about 10% a year expected before US tax.
+- Why lower: the old price counted $473M of cash as received on day one. Now ~$90M a year comes out and the rest is worth 85 cents on the dollar after five years. Profit base cut from the last 12 months' $66M to $57M, the likely 2026 figure.
+- Main finding: machines are sold once (77% of sales). Tips and service have been flat near $80M since 2023 although ~8,000 more machines were sold; the CEO says only 16,000-17,000 of 32,000 work.
+- Operating profit after stock pay: $196M (2023), $85M (2025), ~$57M likely in 2026. Sales flat near $370M; gross margin 85% to 76%.
+- Cash $8.81 a share, no debt. It does move: $596M of buybacks since listing, at ~$18.70 on average. No dividend ever.
+- 2026 bids: CEO's group $16.20 (lapsed Sep 15), Steel Partners $16.75 (end date Oct 30). No deal; the board's committee is closed. No value given to a deal.
+- Against it: the CEO went from 12M shares to 2M by early 2022, then tried to buy the company cheaply; bid $1.3B for Hugel and $800M for Prollenium; investor lawsuit open with nothing set aside; FDA warning on its main device type; PFIC risk by our arithmetic (cash ~59% of market-value assets in 2026).
+- Lesson: for a machine seller, put tip sales beside machines sold. If tips stay flat while machines rise, old machines are going quiet and there is no steady income to pay up for.
+- To learn from: if a buyer pays $16 or more in 2027, or profit goes back above $80M, we were too careful.
+- Review: full-year results, about February 9-10, 2027.
+
 ## 2026-12-24 — HLNE (Hamilton Lane) — full deep dive since the 2017 listing (Duet): Watch, buy $66.01 → $59.76, wait
 
 - Price $76.21 (Dec 24 close), 28% above. Value ~$103 (weak ~$53, good ~$153), MOS 35%, about 12.5% a year expected.

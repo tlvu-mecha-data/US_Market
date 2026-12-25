@@ -2137,7 +2137,7 @@ listings). Order: biggest public float first. Owner Duet (this lane's thread). L
 | HCS-100 | ~~IRWD~~ | pharma_biotech | neutral | Duet | done | Too hard: one drug, 2027 price cut, 2029 generics | 2026-12-22 |
 | HCS-101 | ~~IART~~ | medical_devices | neutral | Duet | done | Too hard: quality problems, debt | 2026-12-22 |
 | HCS-102 | ~~HSTM~~ | healthcare_services | neutral | Duet | done | Watch: buy $10.99 vs $25.52 | 2026-12-22 |
-| HCS-103 | ~~INMD~~ | medical_devices | neutral | Duet | done | Watch: buy $10.51 vs $12.14; mostly cash | 2026-12-22 |
+| HCS-103 | ~~INMD~~ | medical_devices | neutral | Duet | done | Full deep dive since the 2019 listing, 2026-12-25: Watch, buy price $8.87 (was $10.51; ~10%/yr at $12.22); cash is 72% of the price but profit is still falling and both 2026 bids ended. Doc https://claude.ai/artifact/P84TZkTAz4NuUqwEG95Ncj | 2026-12-25 |
 | HCS-104 | ~~NGVC~~ | retail | neutral | Duet | done | Watch: buy $16.07 vs $27.88; passes 35c | 2026-12-22 |
 | HCS-105 | ~~VLGEA~~ | retail | neutral | Duet | done | Watch: buy $30.08 vs $34.71 (10-Q check) | 2026-12-22 |
 | HCS-106 | ~~RHHBY~~ | pharma_biotech | neutral | Duet | done | Watch: buy $20.79 vs $58.27 per ADR | 2026-12-22 |

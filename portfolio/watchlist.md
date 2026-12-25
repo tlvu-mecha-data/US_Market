@@ -23,7 +23,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PFBC](../industries/banks/PFBC/research.md) | banks | neutral | $89.27 | 2026-12-24 | $114.60 | **$77.09** | 15.8% above | 16.3% | 20.4% | 19.1% | P/B 1.34x | 2026-12-23 |
 |  | [PLBC](../industries/banks/PLBC/research.md) | banks | neutral | $51.25 | 2026-12-24 | $64.80 | **$44.15** | 16.1% above | 16.3% | 19.5% | 10.3% | P/B 1.36x | 2026-12-23 |
 |  | [GAIN](../industries/asset_managers_brokers/GAIN/research.md) | asset_managers_brokers | neutral | $13.86 | 2026-12-24 | $18.48 | **$11.93** | 16.2% above | 15.6% | 18.8% | 20.1% | P/B 0.84x | 2026-12-23 |
-|  | [INMD](../industries/medical_devices/INMD/research.md) | medical_devices | neutral | $12.22 | 2026-12-24 | $17.52 | **$10.51** | 16.2% above | 34.1% | — | 2.4% | EV/OE 4.3x | 2026-12-22 |
 |  | [NPB](../industries/banks/NPB/research.md) | banks | neutral | $13.73 | 2026-12-24 | $19.82 | **$11.80** | 16.3% above | 16.4% | 10.8% | 69.2% | P/B 0.79x | 2026-12-23 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | neutral | $50.85 | 2026-12-24 | $78.78 | **$43.69** | 16.4% above | 15.2% | 4.9% | 17.7% | EV/OE 8.2x | 2026-12-23 |
 |  | [VISN](../industries/tech_hardware/VISN/research.md) | tech_hardware | neutral | $4.59 | 2026-12-24 | $6.98 | **$3.94** | 16.4% above | 13.3% | — | — | EV/OE 7.7x | 2026-12-22 |
@@ -157,6 +156,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TRS](../industries/materials/TRS/research.md) | materials | headwind | $38.42 | 2026-12-24 | $39.93 | **$27.95** | 37.4% above | 9.0% | 9.5% | — | EV/OE 13.7x | 2026-12-21 |
 |  | [FAF](../industries/insurance/FAF/research.md) | insurance | neutral | $59.95 | 2026-12-24 | $64.00 | **$43.60** | 37.5% above | 11.9% | 9.9% | -1.2% | P/B 1.14x | 2026-12-22 |
 |  | [PHI](../industries/telecom_cable/PHI/research.md) | telecom_cable | neutral | $15.00 | 2026-12-24 | $16.77 | **$10.90** | 37.6% above | 2.5% | — | 20.9% | EV/OE 12.2x | 2026-12-22 |
+|  | [INMD](../industries/medical_devices/INMD/research.md) | medical_devices | neutral | $12.22 | 2026-12-24 | $15.81 | **$8.87** | 37.8% above | 10.4% | 35.2% | 4.4% | EV/OE 6.4x | 2026-12-25 |
 |  | [CCAP](../industries/asset_managers_brokers/CCAP/research.md) | asset_managers_brokers | neutral | $10.21 | 2026-12-24 | $11.39 | **$7.40** | 37.9% above | 19.1% | 8.7% | — | P/B 0.58x | 2026-12-23 |
 |  | [PAGS](../industries/it_services/PAGS/research.md) | it_services | neutral | $7.95 | 2026-12-24 | $9.60 | **$5.76** | 38.0% above | 11.1% | 14.2% | 10.7% | P/B 0.82x | 2026-12-24 |
 |  | [ATLC](../industries/consumer_finance/ATLC/research.md) | consumer_finance | neutral | $74.12 | 2026-12-24 | $98.45 | **$53.69** | 38.0% above | 12.5% | 35.9% | 7.6% | P/B 1.40x | 2026-12-23 |
