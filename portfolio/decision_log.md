@@ -10,6 +10,17 @@
 - Lesson: when a retailer's margin jumped after 2020, put the years before it beside the years after before choosing a normal profit; and split a tariff refund into last year's cost (one-time) and this year's (already netted).
 - To learn from: if 2027 pre-tax profit is $50M or more, the good case was closer and we were too careful.
 - Review: mid-March 2027 (Q4 results and the 2027 forecast).
+## 2026-12-24 — NICE (NICE Ltd.) — full 10-year deep dive (Duet): Watch, buy $78.20 → $56.97, wait
+
+- Price $89.83 (Dec 24 close), 58% above. Value ~$81 (weak ~$61, good ~$111), MOS 30%, about 12% a year expected.
+- Why lower: ~$200M a year spent buying companies was left out; sale at 11x (today's 10.8x) instead of 13x; owner earnings $460M before deals (was $480M). Growth was raised from 4% to 6%, half of it bought.
+- 2026 so far: cloud growth 14.6% → 10.6%, renewals 109% → 106%, free cash flow goal cut from 18–19% of sales to 10–12%, operating profit −25%, customers pay in ~102 days (was ~80).
+- Ten years: $3.0B of deals against $2.7B of net income, about 9 cents a year per dollar. Cognigy cost over 10 times its target yearly sales. ~$1.8B of buybacks since 2019 at far higher prices.
+- Genesys Cloud is bigger, grows 25%+ and keeps over 120% of last year's customer spending.
+- For it: no debt, 25,000+ customers, 66% cloud gross margin, signed cloud work +15%, the share count now really falling, financial-crime unit maybe worth ~$2B.
+- Lesson: a rising company-measured EPS can hide falling cloud growth, renewals and cash in the same release. Check what customers owe against sales every time.
+- To learn from: if cloud growth without deals is back above 12% in 2027, the good case (~$98 for 20% a year) was right and we were too careful.
+- Review: Q4 2026 results and the new plan, February 2027.
 
 ## 2026-12-24 — MNSO (MINISO) — full deep dive since the 2020 listing (Duet): Watch, buy $8.46 → $6.74, wait
 

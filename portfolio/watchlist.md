@@ -20,7 +20,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [NICE](../industries/software/NICE/research.md) | software | neutral | $89.83 | 2026-12-24 | $126.83 | **$78.20** | 14.9% above | 16.1% | — | 109.6% | EV/OE 10.8x | 2026-12-22 |
 |  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $97.65 | **$66.01** | 15.4% above | 16.2% | 56.9% | 29.2% | EV/OE 15.3x | 2026-12-22 |
 |  | [PFBC](../industries/banks/PFBC/research.md) | banks | neutral | $89.27 | 2026-12-24 | $114.60 | **$77.09** | 15.8% above | 16.3% | 20.4% | 19.1% | P/B 1.34x | 2026-12-23 |
 |  | [PLBC](../industries/banks/PLBC/research.md) | banks | neutral | $51.25 | 2026-12-24 | $64.80 | **$44.15** | 16.1% above | 16.3% | 19.5% | 10.3% | P/B 1.36x | 2026-12-23 |
@@ -387,6 +386,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NOW](../industries/software/NOW/research.md) | software | tailwind | $80.26 | 2026-12-24 | $83.62 | **$50.91** | 57.6% above | 8.8% | 18.4% | 0.7% | EV/OE 32.8x | 2026-12-22 |
 |  | [MLR](../industries/autos/MLR/research.md) | autos | neutral | $42.49 | 2026-12-24 | $47.24 | **$26.95** | 57.7% above | 7.0% | 11.3% | -4.9% | EV/OE 12.2x | 2026-12-22 |
 |  | [INFY](../industries/it_services/INFY/research.md) | it_services | neutral | $11.93 | 2026-12-24 | $11.87 | **$7.57** | 57.7% above | 7.0% | 31.9% | 47.5% | EV/OE 15.4x | 2026-12-22 |
+|  | [NICE](../industries/software/NICE/research.md) | software | neutral | $89.83 | 2026-12-24 | $81.38 | **$56.97** | 57.7% above | 11.9% | 11.7% | 77.9% | EV/OE 19.1x | 2026-12-24 |
 |  | [TBBK](../industries/banks/TBBK/research.md) | banks | neutral | $45.94 | 2026-12-24 | $45.68 | **$29.12** | 57.7% above | 8.2% | 24.9% | 26.7% | P/B 2.73x | 2026-12-22 |
 |  | [OVLY](../industries/banks/OVLY/research.md) | banks | neutral | $30.21 | 2026-12-24 | $34.76 | **$19.15** | 57.7% above | 9.0% | 16.3% | 9.1% | P/B 1.33x | 2026-12-23 |
 |  | [HTH](../industries/banks/HTH/research.md) | banks | neutral | $31.26 | 2026-12-24 | $26.42 | **$19.82** | 57.8% above | 10.8% | 8.0% | -19.9% | P/B 0.85x | 2026-12-22 |
