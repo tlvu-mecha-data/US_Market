@@ -139,8 +139,8 @@ Claude Doc: https://claude.ai/artifact/AkTau2orUyUpoSVtBuZqwz
 
 ## 7. Management and the use of cash
 
-- **CEO Scott Russell** (ex-SAP) since January 2025. He brought in a new product head from Microsoft, a new operating chief, a new head of the Americas and a new legal head. CFO Beth Gaspich has been there since 2016. [Fact]
-- **What he changed:** bought Cognigy, spends more on AI and sales, put the financial-crime unit up for sale, is reviewing the public-safety unit, and announced a 5% staff cut in November 2026 ($15–20M charge). [Fact: releases, calls; Reference for the sales]
+- **CEO Scott Russell** (ex-SAP) since January 2025, who brought in a new product head from Microsoft, a new operating chief, a new head of the Americas and a new legal head. CFO Beth Gaspich has been there since 2016. [Fact]
+- **What changed under Russell:** bought Cognigy, spends more on AI and sales, put the financial-crime unit up for sale, is reviewing the public-safety unit, and announced a 5% staff cut in November 2026 ($15–20M charge). [Fact: releases, calls; Reference for the sales]
 - **Pay 2025:** ~$12.7M, of which $10.5M in shares. Directors and officers together own ~0.7%, options included. No controlling holder. The chairman and two other directors have sat since 2001; two are 81. [Fact: 20-F FY2025]
 
 ### Did the 2026 forecast hold up?
