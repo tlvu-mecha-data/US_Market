@@ -5942,3 +5942,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: the annual report of April 2025 did not mention food delivery, which then cost more than a year's profit. Look at what the founder starts, not only at the results.
 - To learn from: if the new businesses lose under 20B in 2027, we were too careful.
 - Review: Q4 2026 results, early March 2027; annual report, April 2027.
+
+## 2026-12-25 — COLM (Columbia Sportswear) — full 10-year deep dive (Duet): Watch, buy $50.23 → $35.50, wait
+
+- Price $66.76 (Dec 24 close), 88% above. Value $56 (weak $26, good $87), MOS 30% (the 20%-a-year rule sets the price), risk high. ~3% a year in the base case (8% if today's multiple holds), 17% in the good one, -15% in the weak one.
+- Main finding: US operating profit went from $536M (2021) to $297M (2025) while gross margin rose. Running costs went from 37% to 44% of sales. The same cost promise stands in the 2018, 2020 and 2024 annual reports.
+- 2026 plan of $300-320M operating profit holds ~$62M of tariff refunds; without them about 7.1% of sales. We use 8% of $3.45B, not the 10% of Dec 21.
+- Total profit $174M (2015), $177M (2025). Per share +2.8% a year, all from buybacks: $1.85B at ~$79. Kept dollar earned ~1 cent.
+- For it: no debt, no loss year, all profit turned into cash, profit abroad +54% since 2019.
+- Against it: small-brand profits not published, prAna ~$95M written off of $193M, proposed tariffs of up to 35% on Vietnam, Boyle family over half the votes, no heir named.
+- Cash swings from $791M (December) to $230M (September); $146M counted.
+- Why not Too hard (against Deckers): simple goods, long record, one open question. It moves there if US profit falls below $200M a year or the cost cuts miss again while sales fall.
+- Lesson: check whether a company that promises lower costs every few years ever delivered them.
+- To learn from: if the margin without refunds passes 9% in 2027 with US sales growing, we were too careful.
+- Review: tariff hearing Jan 25, 2027; Q4 results and 2027 plan, February 2027.

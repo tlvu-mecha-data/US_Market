@@ -64,13 +64,13 @@ Foreign filers (On ONON, Birkenstock BIRK, Gildan GIL, Amer Sports AS) are not i
 | LULU | 96.18 (Dec 24) | **59.37** | 99 | 13.3x | ~8% | Full deep dive Dec 25: Americas same-store -19%, $220M one-time refunds, 2027 reset year, close to Too hard |
 | DECK | 75.70 | ref 73 | 112 | 11.5x | ~19% | Too hard (Murphy, 2026-12-24: outside what he understands) |
 | NKE | 31.75 | **21** | 34 | 14x | ~14% | turnaround, China -29% |
-| COLM | 67.15 | **50** | 83 | 12.6x | ~12% | no debt |
+| COLM | 66.76 (Dec 24) | **35.50** | 56 | 16.3x | ~3% | Full deep dive Dec 25: US profit $536M to $297M since 2021, ~$62M one-time refunds in 2026, no debt |
 | KTB | 72.56 | **27** | 64 | 17x | ~3% | debt after Helly Hansen |
 | TPR | 121.13 | **55** | 92 | 22x | ~3% | Coach at peak margin |
 | LEVI | 21.65 | **9** | 18 | 19x | ~2% | |
 | RL | 391.35 | **165** | 246 | 28x | ~-1% | best brand discipline, peak margin |
 
-Normal margins used: NKE 10% (on $42B), LULU 12.5% (on $9.6B, full study of Dec 25), DECK 19%, RL 13%, TPR 18%, LEVI 10%, COLM 10%.
+Normal margins used: NKE 10% (on $42B), LULU 12.5% (on $9.6B, full study of Dec 25), DECK 19%, RL 13%, TPR 18%, LEVI 10%, COLM 8% (on $3.45B, full study of Dec 25).
 
 - **Too hard:** UAA (losses, brand decline since 2016), VFC (debt, Vans decline, losses), PVH (losses 2026, China unreliable-entity
   listing 2025 [Reference]), CPRI (Versace sold, losses), WWW (losses, debt), GIII (lost PVH licences), OXM, FIGS.
