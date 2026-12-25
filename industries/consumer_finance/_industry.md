@@ -104,7 +104,7 @@ Backups: EZCORP (EZPW), World Acceptance (WRLD).
 | Regional Management (RM) (full study Dec 24) | $24.98 (was $26.73) | $29.27 (Dec 24) | 17% above | ~16% | 0.77x tangible book; loans tripled in ten years, pre-tax profit +58%; losses ~12%, debt 4.6x equity; 2026 profit helped by partnership fees booked early |
 | Sallie Mae (SLM) | $12.37 (full deep dive Dec 25; was $13.17) | $15.52 | 25% above | ~14% | 2026 guidance raised in April, cut by a third in October; 37% of 2025 profit was loan-sale gains; study's rough price counted preferred as book |
 | Bread Financial (BFH) (full study Dec 25) | **Too hard**, reference $66.09 (was $73.87) | $87.59 (Dec 24) | 33% above | ~12% (no cap) | Even an 18% cap that counts late fees loses money; open $750M lawsuit over the 2021 spin-off, ~$20 a share |
-| Ally (ALLY) | $32.29 | $36.96 | 14% above | ~16.5% | Needs 12% ROTCE to hold (5-7% in 2023-25) |
+| Ally (ALLY) | $28.93 (full deep dive Dec 25; was $32.29) | $38.25 | 32% above | ~13% | ROE 9.6% over ten years, 8.7% without the used-car boom; ~15% of car loans extended or changed; GM and Ford got conditional approval for their own banks |
 | OneMain (OMF) | $40.37 | $53.35 | 32% above | ~12% | Pays out almost all profit; EPS flat since 2019 |
 | Enova (ENVA) | $118.28 | $169.45 | 43% above | ~11% | Fast growth, record profit, ~8% of loans written off a quarter |
 | Capital One (COF) | $116.35 | $170.37 | 46% above | ~10% | Most exposed big bank to the card cap |

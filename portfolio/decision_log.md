@@ -4998,3 +4998,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a company spun something off and took cash for it, search the courts for the spun-off company's name, not only the parent's.
 - To learn from: if the cap dies in 2027 and the suit settles under $250M, Too hard was too careful (~$80-88 would have been right).
 - Review: late January 2027 (Q4 2026 results, 2027 forecast, any cap bill); March 8, 2027 (Ontario pause ends).
+
+## 2026-12-25 — ALLY (Ally Financial) — full 10-year deep dive (Duet): Watch, buy $32.29 → $28.93, wait
+
+- Price $38.25 (Dec 24 close), 32% above. Value $47.83 (bear $22.07, bull $69.15), MOS 35%, about 13% a year expected. The 20%-a-year rule sets the buy price.
+- Why lower: sale at 1.0x book, not 1.1x (year-end average 0.87x common book, 1.1x only in 2021); normal ROE 11.3% not 12%; $0.66 a share of bond losses outside the books.
+- Main finding: ROE averaged 9.6% over ten years, 8.7% without the 2021-22 used-car boom. 1 to 10 cents per kept dollar.
+- Car loans: losses ~2% a year, 4.96% are 30+ days late, ~15% had payments pushed back or terms changed (9% in 2016, 11% in 2019). The 2024 loans are the best since the boom; late 2025 and early 2026 are weaker.
+- Buybacks: ~$7.4B since 2016 at ~$33.50; $3.6B of it in 2021-22 at ~$44.55 out of boom profit, then almost none until late 2025.
+- New team closed cards, personal loans and new mortgages; $572M of goodwill written off in 2023-25.
+- For it: 92% of retail deposits insured, no open order, margin 3.27% to 3.62% in two years, capital 10.2% (8.8% with bond losses counted).
+- Lesson: a low book after bond losses makes ROE look better. On book without those losses, normal ROE is ~8.5%, the old average.
+- To learn from: if core return is 15% by the end of 2027, 11.3% was too careful (about $38 would have been right).
+- Review: January 22, 2027 (Q4 2026 results).

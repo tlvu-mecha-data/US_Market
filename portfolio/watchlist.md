@@ -22,7 +22,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.27 | 2026-12-24 | $50.01 | **$24.98** | 17.2% above | 15.5% | 16.2% | 24.2% | P/B 0.78x | 2026-12-24 |
 |  | [TAL](../industries/business_services/TAL/research.md) | business_services | headwind | $9.94 | 2026-12-24 | $14.04 | **$8.43** | 18.0% above | 19.5% | -1.8% | — | EV/OE 10.2x | 2026-12-24 |
-|  | [ALLY](../industries/consumer_finance/ALLY/research.md) | consumer_finance | headwind | $38.25 | 2026-12-24 | $54.92 | **$32.29** | 18.5% above | 15.6% | 10.1% | -44.8% | P/B 0.93x | 2026-12-21 |
 |  | [SLRC](../industries/asset_managers_brokers/SLRC/research.md) | asset_managers_brokers | neutral | $11.22 | 2026-12-24 | $14.49 | **$9.42** | 19.2% above | 18.0% | 7.1% | 5.8% | P/B 0.63x | 2026-12-23 |
 |  | [MHO](../industries/homebuilders/MHO/research.md) | homebuilders | neutral | $115.21 | 2026-12-24 | $185.55 | **$96.61** | 19.3% above | 15.3% | 23.3% | 7.6% | EV/OE 9.0x | 2026-12-21 |
 |  | [MMI](../industries/real_estate/MMI/research.md) | real_estate | neutral | $21.74 | 2026-12-24 | $30.19 | **$18.12** | 20.0% above | 16.2% | — | -423.5% | EV/OE 11.5x | 2026-12-22 |
@@ -105,6 +104,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ADBE](../industries/software/ADBE/research.md) | software | tailwind | $209.30 | 2026-12-24 | $264.15 | **$158.49** | 32.1% above | 14.2% | 38.3% | — | EV/OE 12.4x | 2026-12-18 |
 |  | [GNE](../industries/energy/GNE/research.md) | energy | neutral | $18.65 | 2026-12-24 | $20.73 | **$14.11** | 32.2% above | 9.0% | — | 11.5% | EV/OE 11.7x | 2026-12-22 |
 |  | [FRME](../industries/banks/FRME/research.md) | banks | neutral | $33.32 | 2026-12-24 | $36.00 | **$25.20** | 32.2% above | 13.5% | 10.2% | 10.1% | P/B 0.79x | 2026-12-23 |
+|  | [ALLY](../industries/consumer_finance/ALLY/research.md) | consumer_finance | headwind | $38.25 | 2026-12-24 | $47.83 | **$28.93** | 32.2% above | 12.6% | 10.3% | -3.3% | P/B 0.95x | 2026-12-25 |
 |  | [JD](../industries/internet_platforms/JD/research.md) | internet_platforms | neutral | $27.32 | 2026-12-24 | $38.38 | **$20.66** | 32.2% above | 9.9% | — | -46.1% | EV/OE 9.1x | 2026-12-22 |
 |  | [BCSF](../industries/asset_managers_brokers/BCSF/research.md) | asset_managers_brokers | neutral | $10.13 | 2026-12-24 | $11.78 | **$7.66** | 32.3% above | 19.1% | 10.2% | — | P/B 0.61x | 2026-12-23 |
 |  | [CIG](../industries/utilities/CIG/research.md) | utilities | neutral | $1.90 | 2026-12-24 | $2.92 | **$1.44** | 32.4% above | 11.9% | 23.1% | 11.2% | P/B 1.01x | 2026-12-22 |
