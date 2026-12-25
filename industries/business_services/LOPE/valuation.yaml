@@ -7,53 +7,56 @@ industry: "business_services"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # very profitable and debt-free, but one main client (GCU), federal student-aid rules and past regulatory fights; MOS 35%
+risk: medium               # one client (GCU, 89% of revenue), federal aid rules, open student cases; new contract to 2041 and no debt; MOS 35%
 tailwind: neutral
-updated: "2026-12-21"
-source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 results and FY2026 guidance from GCE's release (4 Nov 2026, via Morningstar/PR Newswire). SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-21 (Duet). 9M 2026: revenue $840.2M (+5.3%), operating margin 24.4%, net income $164.2M, EPS $6.25 (adj. $6.47). Partner enrolments 145,270 (+5.2%): GCU online 115,520 (+7.1%), ground 23,650 (-4.1%), off-campus sites 7,780 (+12.6%). FY2026 guide: service revenue ~$1,161M, op. margin 27.6-27.7%, EPS $9.81-9.85 (adj. $10.09-10.13) on 26.0M shares. Buybacks $278.3M 9M 2026; $394.5M authorization left; 25.5M shares (2 Nov 2026). Cash + investments $162.1M; no debt. Q3 2025 had a $35.0M litigation settlement."
+updated: "2026-12-25"
+source: "10-Ks FY2015-FY2025, 10-Qs Q1-Q3 2026, proxy April 2026 (key parts); GCU audited accounts June 2026; Webull prices"
+notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $96.36 to $86.37: growth 4% not 5%, exit 11x, $50M of cash kept in the business. New GCU contract (July 2026) runs to June 2041 and GCU can no longer leave for convenience. Operating profit up only ~3% a year since the 2018 split; new students flat in fall 2026. GCU paid $1,019M in fees and kept $33M (FY June 2026), $1.17B debt. FTC case and $37.7M fine dropped in 2025; two student cases against GCE open. $727M of buybacks since 2024 at ~$160. ~12.5% a year expected at $112.23."
 
 market:
   price: 112.23  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 26.0   # company guide for FY2026 diluted shares; 25.5M outstanding 2 Nov 2026
+  diluted_shares_m: 25.5   # 25,510,517 outstanding on Nov 2, 2026 (10-Q Q3 2026)
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
+  period: "Q3 2026 (30 Sep 2026), less October buybacks"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0     # TODO: operating lease liabilities from the 10-K
-  cash: 162
+  lease_liabilities: 0     # operating leases 114.0; rent is already a cost inside owner earnings
+  cash: 126.5              # 162.1 cash and investments less 35.6 of buybacks after Sep 30 that got the count to 25.5m
   short_term_investments: 0
-  operating_cash_needed: 0
+  operating_cash_needed: 50   # about three weeks of costs [Guess]
   minority_interest: 0
   non_operating_assets: 0
 
-history:
-  - {year: 2019, revenue: 779, net_income: 259, dividends: 0, buybacks_net: 40, equity_end: 1443, d_and_a: 27, capex: 192, sbc: , interest_expense: 12, other_adjustments: 0}
-  - {year: 2020, revenue: 844, net_income: 257, dividends: 0, buybacks_net: 133, equity_end: 1574, d_and_a: 30, capex: 105, sbc: , interest_expense: 4, other_adjustments: 0}
-  - {year: 2021, revenue: 897, net_income: 260, dividends: 0, buybacks_net: 801, equity_end: 1045, d_and_a: 30, capex: 219, sbc: , interest_expense: 4, other_adjustments: 0}
-  - {year: 2022, revenue: 911, net_income: 185, dividends: 0, buybacks_net: 604, equity_end: 638, d_and_a: 31, capex: 36, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 961, net_income: 205, dividends: 0, buybacks_net: 137, equity_end: 718, d_and_a: 32, capex: 45, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 1033, net_income: 226, dividends: 0, buybacks_net: 173, equity_end: 784, d_and_a: 37, capex: 38, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 1106, net_income: 216, dividends: 0, buybacks_net: 265, equity_end: 747, d_and_a: 40, capex: 35, sbc: , interest_expense: 0, other_adjustments: 0}
+history:   # capex = own capex, without loans to GCU; buybacks_net = under the plan, without shares withheld for tax
+  - {year: 2015, revenue: 778.2, net_income: 131.4, dividends: 0, buybacks_net: 11.3, equity_end: 610.3, d_and_a: 35.7, capex: 218.3, sbc: 11.3, interest_expense: 0, other_adjustments: 0}
+  - {year: 2016, revenue: 873.3, net_income: 148.5, dividends: 0, buybacks_net: 15.4, equity_end: 773.7, d_and_a: 45.7, capex: 239.0, sbc: 12.3, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 974.1, net_income: 203.3, dividends: 0, buybacks_net: 1.5, equity_end: 986.0, d_and_a: 54.2, capex: 124.0, sbc: 12.7, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 845.5, net_income: 229.0, dividends: 0, buybacks_net: 9.6, equity_end: 1213.6, d_and_a: 35.7, capex: 94.9, sbc: 19.5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 778.6, net_income: 259.2, dividends: 0, buybacks_net: 35.8, equity_end: 1443.4, d_and_a: 26.9, capex: 22.4, sbc: 10.3, interest_expense: 11.3, other_adjustments: 0}
+  - {year: 2020, revenue: 844.1, net_income: 257.2, dividends: 0, buybacks_net: 129.0, equity_end: 1574.3, d_and_a: 29.6, capex: 29.4, sbc: 10.7, interest_expense: 4.4, other_adjustments: 0}
+  - {year: 2021, revenue: 896.6, net_income: 260.3, dividends: 0, buybacks_net: 797.8, equity_end: 1045, d_and_a: 30.4, capex: 28.9, sbc: 11.5, interest_expense: 3.6, other_adjustments: 0}
+  - {year: 2022, revenue: 911.3, net_income: 185, dividends: 0, buybacks_net: 599.6, equity_end: 638, d_and_a: 31, capex: 35.2, sbc: 12.6, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 960.9, net_income: 205.0, dividends: 0, buybacks_net: 130.8, equity_end: 718, d_and_a: 32.0, capex: 44.5, sbc: 13.2, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1033.0, net_income: 226.2, dividends: 0, buybacks_net: 165.4, equity_end: 784, d_and_a: 36.5, capex: 37.2, sbc: 14.2, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1106, net_income: 216.2, dividends: 0, buybacks_net: 255.3, equity_end: 746.9, d_and_a: 39.9, capex: 34.8, sbc: 13.6, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 245   # No debt. FY2026E net income ~$256M (EPS ~$9.83 x 26.0M) less after-tax interest income on cash (~$8M);
-                                   # capex ~= D&A (~$35-40M); SBC inside GAAP. 2019-21 profit included interest on the ~$1B GCU note. [Inference]
+  normalized_owner_earnings: 244.36  # 2026 guide operating profit 321 x (1 - 24%) = 244; + 8.4 Orbis amortization, - 3 capex above depreciation, - 5 a year for legal cases. Interest left out because cash is counted [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.23
-  growth_1_5: 0.05                 # [Inference] online enrolment +7%, ground -4%; revenue +5%; buybacks add per share
-  growth_6_10: 0.04
+  tax_rate: 0.24
+  growth_1_5: 0.04        # 3.2% a year since the 2018 split; new students flat in fall 2026; management aims for 7%
+  growth_6_10: 0.03
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 1.0                # [Fact-based] all free cash goes to buybacks (no dividend, no debt)
+  payout_ratio: 1.0       # all free cash goes to buybacks
   holding_years: 5
-  exit_ev_oe: 12                   # [Inference] ~11.3x today; regulatory risk caps the multiple
+  exit_ev_oe: 11          # about today's 11.4x; a new administration in January 2029 falls inside the five years
   target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:
