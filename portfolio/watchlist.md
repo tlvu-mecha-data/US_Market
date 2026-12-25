@@ -22,7 +22,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.27 | 2026-12-24 | $50.01 | **$24.98** | 17.2% above | 15.5% | 16.2% | 24.2% | P/B 0.78x | 2026-12-24 |
 |  | [TAL](../industries/business_services/TAL/research.md) | business_services | headwind | $9.94 | 2026-12-24 | $14.04 | **$8.43** | 18.0% above | 19.5% | -1.8% | — | EV/OE 10.2x | 2026-12-24 |
-|  | [SLRC](../industries/asset_managers_brokers/SLRC/research.md) | asset_managers_brokers | neutral | $11.22 | 2026-12-24 | $14.49 | **$9.42** | 19.2% above | 18.0% | 7.1% | 5.8% | P/B 0.63x | 2026-12-23 |
 |  | [MHO](../industries/homebuilders/MHO/research.md) | homebuilders | neutral | $115.21 | 2026-12-24 | $185.55 | **$96.61** | 19.3% above | 15.3% | 23.3% | 7.6% | EV/OE 9.0x | 2026-12-21 |
 |  | [MMI](../industries/real_estate/MMI/research.md) | real_estate | neutral | $21.74 | 2026-12-24 | $30.19 | **$18.12** | 20.0% above | 16.2% | — | -423.5% | EV/OE 11.5x | 2026-12-22 |
 |  | [GAP](../industries/retail/GAP/research.md) | retail | neutral | $19.15 | 2026-12-24 | $28.39 | **$15.95** | 20.1% above | 14.3% | 16.5% | — | EV/OE 7.3x | 2026-12-22 |
@@ -269,6 +268,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ANIP](../industries/pharma_biotech/ANIP/research.md) | pharma_biotech | neutral | $78.58 | 2026-12-24 | $135.58 | **$52.83** | 48.7% above | 11.8% | — | — | EV/OE 11.9x | 2026-12-22 |
 |  | [COLB](../industries/banks/COLB/research.md) | banks | neutral | $25.84 | 2026-12-24 | $25.62 | **$17.37** | 48.8% above | 9.8% | 8.9% | 2.1% | P/B 1.01x | 2026-12-22 |
 |  | [LARK](../industries/banks/LARK/research.md) | banks | neutral | $27.69 | 2026-12-24 | $33.37 | **$18.61** | 48.8% above | 10.3% | 11.3% | -1.2% | P/B 1.34x | 2026-12-23 |
+|  | [SLRC](../industries/asset_managers_brokers/SLRC/research.md) | asset_managers_brokers | neutral | $11.22 | 2026-12-24 | $11.59 | **$7.53** | 48.9% above | 13.3% | 7.1% | — | P/B 0.63x | 2026-12-25 |
 |  | [NRIM](../industries/banks/NRIM/research.md) | banks | neutral | $21.04 | 2026-12-24 | $22.87 | **$14.11** | 49.1% above | 10.3% | 16.3% | 35.4% | P/B 1.31x | 2026-12-23 |
 |  | [ACLS](../industries/industrial_machinery/ACLS/research.md) | industrial_machinery | tailwind | $96.24 | 2026-12-24 | $99.25 | **$64.51** | 49.2% above | 9.8% | 25.4% | 2.9% | EV/OE 15.9x | 2026-12-22 |
 |  | [USLM](../industries/materials/USLM/research.md) | materials | tailwind | $102.53 | 2026-12-24 | $101.32 | **$68.73** | 49.2% above | 8.3% | 21.9% | 39.9% | EV/OE 20.3x | 2026-12-22 |

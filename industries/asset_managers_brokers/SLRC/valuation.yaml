@@ -1,60 +1,40 @@
-# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+# Input for tools/valuation.py (Duet, full 10-year deep dive 2026-12-25). History is PER SHARE, calendar years:
+# net_income = net increase in net assets from operations (profit incl. paper changes, after all fees), dividends = cash payouts, equity_end = net asset value.
 ticker: SLRC
 name: SLR Investment Corp.
 industry: asset_managers_brokers
 type: financial
 status: watch
 too_hard_reason: ''
-risk: medium
+risk: high                 # 76% of equity is five lenders it owns and values itself, carried ~$3.41 a share above their own books; debt 1.1x equity; two new bad loans
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
-notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Externally managed BDC (SLR Capital Partners) focused on asset-based and specialty-finance loans
-  (equipment, life sciences) plus sponsor cash-flow loans. Profitable every year; NAV per share $19.93 (2021) to $18.26 (2025), $17.83 now; ROE 7-10% since 2023 (Webull). Debt about 61% of assets. Price
-  $11.08 = 0.62x NAV, dividend yield ~11%. TODO: Q3 2026 release (non-accruals, NII vs dividend).'
+updated: '2026-12-25'
+source: 'SEC filings: 10-K FY2015-FY2025 (key parts), 10-Q March, June and Sept 2026, 2026 proxy; 2026 calls (summaries); December 2026 8-K; Webull prices'
+notes: 'Full 10-year deep dive 2026-12-25 (Duet), replaces the Dec 23 look ($9.42). Growth is 0, not 2%, because nothing is kept: ten years paid out $16.32 a share against $14.07 of profit. Normal return 6.5% sits between the ten-year average (7.0%) and today''s loan income less dearer notes and usual losses (5.8%). Cases and checks in data/value_model.py.'
 market:
   price: 11.22  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 53.7
+  diluted_shares_m: 53.67
 history:
-- year: 2021
-  revenue: null
-  net_income: 1.41
-  dividends: null
-  buybacks_net: null
-  equity_end: 19.93
-- year: 2022
-  revenue: null
-  net_income: 0.355
-  dividends: null
-  buybacks_net: null
-  equity_end: 18.33
-- year: 2023
-  revenue: null
-  net_income: 1.4
-  dividends: null
-  buybacks_net: null
-  equity_end: 18.09
-- year: 2024
-  revenue: null
-  net_income: 1.755
-  dividends: null
-  buybacks_net: null
-  equity_end: 18.2
-- year: 2025
-  revenue: null
-  net_income: 1.696
-  dividends: null
-  buybacks_net: null
-  equity_end: 18.26
+  - {year: 2015, net_income: 0.34, dividends: 1.60, equity_end: 20.79}
+  - {year: 2016, net_income: 2.52, dividends: 1.60, equity_end: 21.74}
+  - {year: 2017, net_income: 1.67, dividends: 1.60, equity_end: 21.81}
+  - {year: 2018, net_income: 1.58, dividends: 1.64, equity_end: 21.75}
+  - {year: 2019, net_income: 1.33, dividends: 1.64, equity_end: 21.44}
+  - {year: 2020, net_income: 0.36, dividends: 1.64, equity_end: 20.16}
+  - {year: 2021, net_income: 1.41, dividends: 1.64, equity_end: 19.93}
+  - {year: 2022, net_income: 0.35, dividends: 1.64, equity_end: 18.33}
+  - {year: 2023, net_income: 1.40, dividends: 1.64, equity_end: 18.09}
+  - {year: 2024, net_income: 1.75, dividends: 1.64, equity_end: 18.20}
+  - {year: 2025, net_income: 1.70, dividends: 1.64, equity_end: 18.26}
 financial:
-  bvps: 17.83
-  sustainable_roe: 0.085
-  retention: 0.1
-  terminal_growth: 0.02
-  discount_rate: 0.1
-  exit_pb: 0.85
+  bvps: 17.83              # [Fact] net asset value per share, Sept 30, 2026
+  sustainable_roe: 0.065   # [Inference] ten-year average 7.0%, 2026 pace 4.4%, build-up from today 5.8%; was 8.5%
+  retention: 0.0           # [Fact] paid out more than it earned over ten years; was 0.10
+  terminal_growth: 0.0     # nothing kept, nothing grows; was 0.02
+  discount_rate: 0.10
+  exit_pb: 0.75            # [Inference] year-end average 0.88x (11 years), 0.83x (last four), 0.63x now; lenders with outside managers mostly 0.6-0.85x; was 0.85
   holding_years: 5
-  target_return: 0.2
+  target_return: 0.20
   margin_of_safety: 0.35

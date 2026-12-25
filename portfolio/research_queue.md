@@ -2016,7 +2016,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-225 | ~~VRTS~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $82.09 (price $100.33, ~16%/yr; AUM outflows) | 2026-12-23 |
 | FM-226 | ~~PFLT~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (NAV and earnings falling); reference buy $3.81 vs $6.53 | 2026-12-23 |
 | FM-227 | ~~WASH~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $19.47 (price $32.29, ~8%/yr) | 2026-12-23 |
-| FM-228 | ~~SLRC~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Watch $9.42 (price $11.08, 0.62x NAV, ~18%/yr) | 2026-12-23 |
+| FM-228 | ~~SLRC~~ | asset_managers_brokers | neutral | Duet | done | Full deep dive 2026-12-25: Watch, buy price $7.53 (was $9.42; ~13%/yr at $11.22), close to Too hard; ten years paid out $16.32 a share and earned $14.07, and 76% of equity is five owned lenders carried $3.41 a share above their own books. Doc https://claude.ai/artifact/UYL54oFBwHGo4wPN5VQkW2 | 2026-12-25 |
 | FM-229 | ~~NMFC~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (NAV falling, TTM loss); reference buy $4.00 vs $6.26 | 2026-12-23 |
 | FM-230 | ~~GDOT~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (losses, Fed enforcement, sale pending); reference buy $3.57 vs $10.36 | 2026-12-23 |
 | FM-231 | ~~NAVI~~ | consumer_finance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (run-off book, regulatory history); reference buy $7.85 vs $6.27 | 2026-12-23 |

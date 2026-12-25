@@ -5011,3 +5011,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: a low book after bond losses makes ROE look better. On book without those losses, normal ROE is ~8.5%, the old average.
 - To learn from: if core return is 15% by the end of 2027, 11.3% was too careful (about $38 would have been right).
 - Review: January 22, 2027 (Q4 2026 results).
+
+## 2026-12-25 — SLRC (SLR Investment Corp.) — full 10-year deep dive (Duet): Watch, buy $9.42 → $7.53, wait
+
+- Price $11.22 (Dec 24 close), 49% above. Value ~$11.60 (weak ~$8, good ~$15), MOS 35%, about 13% a year expected before tax, 10% if the gap to asset value stays. Close to Too hard.
+- Why lower: normal return 6.5% (was 8.5%, the best three years of ten); no growth, since nothing is kept; sale at 0.75x asset value, not 0.85x (now 0.63x).
+- Main finding: 2016-2025 it paid out $16.32 a share and earned $14.07. Asset value fell from $20.79 to $17.83. Return on it averaged 7.0%; the manager took ~41 cents of each dollar before its fees.
+- Payout cut from $0.41 to $0.31 in June 2026. Loan income is $0.33 and the manager's profit fee cushions it, but total profit was only $0.60 in nine months against $1.03 paid.
+- Five owned lenders are 76% of equity, carried at $718.5M against $532.7M on their own books (Dec 2025). Average profit ~$31M a year in 2022-2025; ~$54M in the last twelve months.
+- Two loans stopped paying in Q2 2026 (1.2% of holdings at value, 2.9% at cost). $260M of ~3.6% notes run out by March 2027; the first new one costs 6.76%.
+- For it: no loss year in eleven, asset-backed loans have held up, no approval to sell shares below asset value, fees cut three times, first real buyback in years ($10M at $11.31).
+- Lesson: for a fund that owns lenders, compare the value it gives them with their own books and their own profit (exhibits 99 of the 10-K).
+- To learn from: if loan income is $0.40 a quarter by the end of 2027 and the lenders keep earning ~$54M, 6.5% was too careful (~$9.85 would have been right).
+- Review: late February 2027 (full-year results, 10-K).
