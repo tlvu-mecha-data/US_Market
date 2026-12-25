@@ -5291,3 +5291,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: after a bank purchase, find the discount income and its schedule, and set it against the intangible write-offs. One without the other gives the wrong normal year.
 - To learn from: if the shares go back to 12 times profit, 1.3x was too careful (~$106 would have been right). If a large depositor leaves, Watch was too kind.
 - Review: late January 2027 (Q4 2026 results).
+
+## 2026-12-25 — VRTS (Virtus Investment Partners) — full 10-year deep dive (Duet): Watch, buy $82.09 → Too hard for now, reference $42.99
+
+- Price $102.81 (Dec 24 close), 139% above the reference. Value ~$103 (weak ~$23, good ~$211), MOS 40%, about 5% a year expected in the base case. With debt at its own cost the 20% price is ~$60.
+- Why Too hard: rule 2. Client money fell 26% in 23 months, almost all from two quality-stock managers, and $646M owed stands ahead of $696M of market value. We cannot put profit five years out in a reasonable range.
+- Why the price is lower: the lean study used 0.9 times book, but book is all goodwill and purchased contracts. Now EV to owner earnings: $104M a year on $130.3B of client money (last four quarters' operating profit $205M, normal ~$150M), growth -2%, sale at 8x.
+- Main finding: since the end of 2015 clients took out $71B, markets added $76B and purchases ~$111B. The company spent ~$1.35B on managers; it earned about 8-12 cents a dollar by 2025.
+- Keystone (56% for $308M in March 2026): 13 times 2025 operating profit, and sales have dropped from $60.9M a year to a $45M pace.
+- Kept money: 19 cents per dollar per share 2016-25, 12 cents to the last four quarters. Buybacks since 2017 at ~$167 on average. Shareholders earned ~1.8% a year over ten years.
+- Dividend $9.80 (9.5%) is covered in the base case, but not together with ~$73M of purchase payments due in 2027.
+- Lesson: never value a fund manager on book. For one that buys managers, list everything owed to sellers and partners, and split client money by manager before choosing growth.
+- To learn from: if quality stocks have turned and outflows stop in 2027, Too hard was too careful and ~$106 would have been a fair price for 20% a year.
+- Review: early February 2027 (Q4 2026 results).

@@ -1,62 +1,58 @@
-# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+# Input for tools/valuation.py (Duet, full 10-year deep dive 2026-12-25). USD millions; price USD/share.
+# Reasons for every number: research.md section 9. Sums and cases: data/cases_2026-12-25.py
 ticker: VRTS
 name: Virtus Investment Partners, Inc.
 industry: asset_managers_brokers
-type: financial
-status: watch
-too_hard_reason: ''
-risk: medium
+type: operating
+status: too_hard
+too_hard_reason: 'Profit five years out cannot be put in a reasonable range. Client money fell from $175.0B (end 2024) to $130.3B (Nov 30, 2026), almost all from its two quality-stock managers, and nobody can say where it stops. About $646M is owed ahead of shareholders (debt, unpaid purchase price, partners it must buy out) against a market value of $696M, so small changes in client money move the value from about $23 to $211 a share. $42.99 is a reference price only.'
+risk: high
 tailwind: headwind
-updated: '2026-12-23'
-source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot. Q3 2026 earnings release 8-K (SEC, Oct 2026).
-notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Multi-boutique asset manager (Kayne Anderson Rudnick, Duff & Phelps, NFJ, Stone Harbor and others),
-  mostly active equity and fixed income. Book includes consolidated CLO funds, so debt looks high (76% of assets) [Inference]. ROE 23% (2021), then 12-14% a year; EPS $26.01 (2021) to $19.97 (2025), TTM
-  $16.17. Book per share $110 (2021) to $144 now; shares down to 6.6M. Price $100.33 = 0.70x book, ~6x earnings, dividend yield ~9.8%. TODO: 10-K (assets under management trend, fund outflows). Q3 2026
-  [Fact, 8-K]: AUM $141.4B (-16% y/y), net outflows $6.1B in Q3 and $20.2B in 9M; revenue as adjusted $180.8M (-8%); adjusted operating margin 28.7% (33.0%); EPS GAAP $3.26, adjusted $5.86; gross debt $411M,
-  net debt $223.8M (0.9x EBITDA); dividend $2.45 a quarter; 6.77M diluted shares. Sustainable ROE cut to 9% because assets keep flowing out [Inference].'
+updated: '2026-12-25'
+source: 'SEC filings: 10-K FY2014-FY2025, 10-Q Q2 and Q3 2026, 8-K/A on Keystone, releases, 2026 calls and proxy summary (read in part, see research.md section 11); Webull close 2026-12-24'
+notes: 'Full 10-year deep dive 2026-12-25: Watch $82.09 -> Too hard for now, reference $42.99. Owner earnings $104m [Inference]: $130.3B of client money x 0.44% + $70m other = $643m of sales; operating profit $150m after stock pay (last four quarters $204.6m on higher client money);
+  less $7m for the quarter of Keystone that stays with its staff; 25.3% tax; less $3m restructuring. Claims $306m = debt $411m + unpaid purchase price $116m (short_term_debt) + partners to be bought out $119m - spare cash $50m (of $187m) - 60% of fund holdings $180m - tax savings from past purchases $110m.
+  $140m booked for Keystone staff units is not counted as debt because their share is taken from earnings. The old study used price to book; book is all goodwill and purchased contracts.'
 market:
   price: 102.81  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 6.56
+  diluted_shares_m: 6.774
+balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 116        # unpaid purchase price, mostly Keystone: $65M due March 2027, $30M March 2028
+  long_term_debt: 411         # $396M term loan to Sept 2032 + $15M credit line
+  lease_liabilities: 0        # rent is already a cost
+  cash: 187
+  short_term_investments: 0
+  operating_cash_needed: 137  # mostly staff bonuses owed ($132M accrued)
+  minority_interest: 119      # partners Virtus is bound to buy out
+  non_operating_assets: 290   # $180M of ~$298M fund and loan-pool holdings + $110M tax savings
 history:
-- year: 2021
-  revenue: null
-  net_income: 26.007
-  dividends: null
-  buybacks_net: null
-  equity_end: 110.35
-- year: 2022
-  revenue: null
-  net_income: 15.503
-  dividends: null
-  buybacks_net: null
-  equity_end: 113.77
-- year: 2023
-  revenue: null
-  net_income: 17.711
-  dividends: null
-  buybacks_net: null
-  equity_end: 121.89
-- year: 2024
-  revenue: null
-  net_income: 16.886
-  dividends: null
-  buybacks_net: null
-  equity_end: 128.82
-- year: 2025
-  revenue: null
-  net_income: 19.973
-  dividends: null
-  buybacks_net: null
-  equity_end: 139.51
-financial:
-  bvps: 144.34
-  sustainable_roe: 0.09
-  retention: 0.4
-  terminal_growth: 0.02
+- {year: 2016, revenue: 322.6, net_income: 48.5, dividends: 13.8, buybacks_net: 233.8, equity_end: 321.7, d_and_a: 5.8, capex: 2.0, sbc: 11.9}
+- {year: 2017, revenue: 425.6, net_income: 37.0, dividends: 18.8, buybacks_net: 7.5, equity_end: 588.6, d_and_a: 18.3, capex: 1.5, sbc: 20.3}
+- {year: 2018, revenue: 552.2, net_income: 75.5, dividends: 22.4, buybacks_net: 27.5, equity_end: 629.9, d_and_a: 33.4, capex: 11.7, sbc: 23.1}
+- {year: 2019, revenue: 563.2, net_income: 95.6, dividends: 25.3, buybacks_net: 40.0, equity_end: 675.7, d_and_a: 39.6, capex: 7.6, sbc: 22.2}
+- {year: 2020, revenue: 603.9, net_income: 80.0, dividends: 24.9, buybacks_net: 32.5, equity_end: 711.1, d_and_a: 38.9, capex: 1.0, sbc: 21.5}
+- {year: 2021, revenue: 979.2, net_income: 208.1, dividends: 31.4, buybacks_net: 57.5, equity_end: 828.3, d_and_a: 50.8, capex: 5.8, sbc: 26.2}
+- {year: 2022, revenue: 886.4, net_income: 117.5, dividends: 47.3, buybacks_net: 90.0, equity_end: 817.0, d_and_a: 64.2, capex: 6.6, sbc: 24.0}
+- {year: 2023, revenue: 845.3, net_income: 130.6, dividends: 52.0, buybacks_net: 45.0, equity_end: 863.9, d_and_a: 70.0, capex: 8.8, sbc: 26.8}
+- {year: 2024, revenue: 906.9, net_income: 121.7, dividends: 58.1, buybacks_net: 44.9, equity_end: 897.5, d_and_a: 69.0, capex: 5.6, sbc: 32.8}
+- {year: 2025, revenue: 852.9, net_income: 138.4, dividends: 64.6, buybacks_net: 60.0, equity_end: 934.0, d_and_a: 63.6, capex: 6.9, sbc: 24.0}
+assumptions:
+  normalized_owner_earnings: 104
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
+  add_back_interest: false
+  tax_rate: 0.253
+  growth_1_5: -0.02
+  growth_6_10: 0.0
+  terminal_growth: 0.01
   discount_rate: 0.1
-  exit_pb: 0.9
+  reinvestment_roic: null
+  payout_ratio: 1.0
   holding_years: 5
+  exit_ev_oe: 8
   target_return: 0.2
-  margin_of_safety: 0.35
+  margin_of_safety: 0.4
+  buy_price_override: null

@@ -84,7 +84,7 @@ USD millions; FY = last fiscal year in SEC data. ROE on start-of-year equity (n/
 | BLK | asset manager | $641 | **$442** | $1,106.31 | -0.9% | 25% | EV/OE 32x |
 
 All Watch. **Watch not now:** KKR, ARES, CG, AMG, AB, APAM, VCTR, WT, EVR, PJT, LPLA, RJF, SF, AMP.
-**Too hard:** APO (GAAP loss TTM, Athene insurance balance sheet), IVZ (loss year, impairments), BEN (falling margins,
+**Too hard:** VRTS (full deep dive 2026-12-25: client money down 26% in 23 months, owes almost its market value; reference $43 vs $102.81), APO (GAAP loss TTM, Athene insurance balance sheet), IVZ (loss year, impairments), BEN (falling margins,
 Western Asset SEC probe 2024-25 [Reference]), TPG (ROE 3%), STEP (loss), JEF (low ROE, First Brands exposure 2025
 [Reference]), LAZ, VIRT, GLXY (crypto).
 
@@ -98,3 +98,4 @@ Western Asset SEC probe 2024-25 [Reference]), TPG (ROE 3%), STEP (loss), JEF (lo
 - 2026-12-25 (OWL deep dive): for a manager of private loans, find the fees that come from funds savers can leave each quarter, and read those funds' own reports for requests, new sales and non-paying loans. Reported fee profit leaves out stock pay; count partners' units, unvested shares and shares promised to sellers. Owl moved from Watch $7.90 to Too hard (reference $5.03).
 - 2026-12-25 (CG deep dive): fee profit of private-fund managers leaves out stock pay, and firms can lift it by paying staff in stock or in a bigger share of gains. Show fee profit after stock pay for every year, restate old gains at today's split with staff, and count either the yearly gains or the paper balance, never both. TODO: redo KKR, ARES, BX and TPG this way. Carlyle: buy $30.82 to $23.43.
 - 2026-12-25 (FHI deep dive): for a manager of money-market funds, find the fees it gave back in 2009-15 and 2020-22, take only the part it carried itself (sellers carry about two thirds), and scale it per $100 to today's funds. Then take off a yearly charge for how often rates sit near zero. A good-rate year is not a normal year. FHI: buy $47.94 to $36.07.
+- 2026-12-25 (VRTS deep dive): never value a fund manager on book when book is goodwill. For a holding company of managers, show client money by manager, list everything owed to sellers and partners it must buy out, and check what each purchase brings in now against what it brought at the start. Virtus: Watch $82.09 to Too hard (reference $42.99).
