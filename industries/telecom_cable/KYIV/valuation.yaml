@@ -1,51 +1,48 @@
-# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
-ticker: "KYIV"
-name: "Kyivstar Group Ltd."
-industry: "telecom_cable"
+# Input for tools/valuation.py. USD millions unless noted. Edited by hand; do not regenerate.
+ticker: KYIV
+name: Kyivstar Group Ltd.
+industry: telecom_cable
 type: operating
-status: watch
-too_hard_reason: ""
+status: too_hard
+too_hard_reason: "Two outside decisions set the value and we can judge neither: when Ukraine lets profits leave (today about $14M a year, 4% of profit) and what the state does about the ~43% look-through interest of three sanctioned Russians. The auditor flags going-concern doubt for the same reasons, and the biggest running contract is with the parent's own tower company"
 risk: high
 tailwind: neutral
-updated: "2026-12-23"
-source: "Deeper look 2026-12-23: Kyivstar 3Q26 release (Nov 6 2026, via stockanalysis.com), 2025 20-F (Mar 16 2026, read in part), VEON release on the Feb 2026 secondary offering, dev.ua on blocked dividends; plus Webull annual statements, latest quarters and Sep 2026 balance sheet (company filings via Webull; SEC site blocked from this workspace); Webull close 2026-12-22"
-notes: "Revenue 2023-25: 915, 919, 1,157; quarters to Sep 2026 321, 323, 339, 349 (TTM ~1,332). Operating profit 363, 348, 274 (2025 after 170 of listing costs); TTM ~475. Operating cash 413, 430, 558; capex 143, 248, 333 (TTM ~316); D&A 166-213. Sep 2026: cash 436 + short-term investments 135, debt 543, equity 1,482; ~232M diluted shares; parent VEON holds most of the shares [Reference]. Normalized OE [Inference]: operating profit ~$470M x 0.82 (Ukraine 18% tax) = 385 + D&A 213 - capex ~310 = ~$288M. Deeper look Dec 23: TTM operating profit 475 (114, 113, 127, 121) x 0.82 = 390 + TTM D&A 244 - capex ~316 = ~$318M. Company says net debt including leases $66M (Sep 30 2026), so leases of ~94 added on top of Webull debt to match. VEON owns 83.6% after the Feb 2026 secondary at $10.50."
-
+updated: '2026-12-25'
+source: 'Kyivstar 20-F FY2025 (part), accounts to September 30, 2026 (part), 2025 listing prospectus and Jan and Sep 2026 prospectuses (part); VEON/VimpelCom 20-Fs FY2014-FY2023 (Ukraine parts); Webull price'
+notes: 'REFERENCE PRICE ONLY while Too hard. Full deep dive 2026-12-25 (Duet), replaces the Dec 23 look (Watch $10.24). Owner cash 240 = EBITDA 722 less rents 100, network 282, licences 25, tax 78 (rounded up from 237). Nothing is paid out for five years: the money stays in Ukraine and counts at 70 cents in year 5 [Guess]; payout_ratio 0.477 is that amount in today''s terms, not a real payout.
+  Growth 4% in dollars = about 10% in hryvnia less 5.5% [Guess]. Rents are NOT in debt because owner cash already pays them (the old look counted them twice in debt and left them out of owner cash). Cash 319 = 389 in Ukraine at 70% plus 47 outside; 41 of funds at 70%; the 96 roaming deposit is not counted.
+  Debts 150 = VEON loan note 53, other loans and Uklon put 13, GigaCloud price 50 (October 2026), warrants 34. Old bonds 27 are covered by VEON. The tool''s own intrinsic value assumes the cash can be used freely, so read the cases in data/cases_2026-12-25.py instead.'
 market:
   price: 12.51  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 232
-
+  diluted_shares_m: 231.7
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 175
-  long_term_debt: 368
-  lease_liabilities: 94
-  cash: 436
-  short_term_investments: 135
-  operating_cash_needed: 100
+  period: "Q3 2026 (30 Sep 2026), adjusted as in the notes"
+  short_term_debt: 50     # GigaCloud price
+  long_term_debt: 100     # loan note 53, other 13, warrants 34
+  lease_liabilities: 0
+  cash: 319.3
+  short_term_investments: 28.7
+  operating_cash_needed: 0
   minority_interest: 0
   non_operating_assets: 0
-
 history:
-  - {year: 2022, revenue: 0, net_income: 0, dividends: 0, buybacks_net: 0, equity_end: 0, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 915, net_income: 281, dividends: 0, buybacks_net: 0, equity_end: 887, d_and_a: 177, capex: 143, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 919, net_income: 283, dividends: 0, buybacks_net: 0, equity_end: 1080, d_and_a: 166, capex: 248, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 1157, net_income: 124, dividends: 0, buybacks_net: 0, equity_end: 1299, d_and_a: 213, capex: 333, sbc: , interest_expense: , other_adjustments: 0}
-
+- {year: 2023, revenue: 915, net_income: 281, dividends: 0, buybacks_net: 0, equity_end: 887, d_and_a: 176, capex: 143, interest_expense: 82}
+- {year: 2024, revenue: 919, net_income: 283, dividends: 0, buybacks_net: 0, equity_end: 1080, d_and_a: 163, capex: 248, interest_expense: 82}
+- {year: 2025, revenue: 1157, net_income: 124, dividends: 0, buybacks_net: 0, equity_end: 1299, d_and_a: 205, capex: 333, interest_expense: 75}
 assumptions:
-  normalized_owner_earnings: 318
+  normalized_owner_earnings: 240
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.06
-  growth_6_10: 0.04
-  terminal_growth: 0.03
+  tax_rate: 0.19
+  growth_1_5: 0.04
+  growth_6_10: 0.03
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 0.477
   holding_years: 5
   exit_ev_oe: 9
   target_return: 0.20

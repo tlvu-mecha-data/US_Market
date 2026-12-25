@@ -147,7 +147,8 @@ Optimum Communications (OPTU, former Altice USA, $0.45), Cable One (CABO, $3.15)
 (UNIT), Liberty Global (LBTYA) and Liberty Latin America (LILA): heavy debt, losses or shrinking customers. Shentel (SHEN) and
 ATN International (ATNI): losing money while building fiber. Globalstar (GSAT), AST SpaceMobile (ASTS), EchoStar (SATS), Gogo
 (GOGO), Viasat (VSAT): satellite bets with losses or one big partner. Small foreign carriers (VEON, TEO, TKC, KYIV): currency and
-country risk.
+country risk. Kyivstar (KYIV) had a full deep dive on December 25, 2026: reference $7.05 against $12.51, because almost no
+money may leave Ukraine and sanctioned Russians still hold ~43% of it indirectly.
 
 ## Data and sources
 
