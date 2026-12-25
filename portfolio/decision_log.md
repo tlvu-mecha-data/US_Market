@@ -5063,3 +5063,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for insurers, average the return over the last low-price years too, not only the last five. Check that Webull's book value leaves out preferred stock.
 - To learn from: if the return before investment gains is still 15% or more in 2028, 13% was too careful (~$69 would have been right).
 - Review: after the January 1, 2027 renewals, and Q4 2026 results (February 2027).
+
+## 2026-12-25 — MHO (M/I Homes) — full 10-year deep dive (Duet): Watch, buy $96.61 → $72.28, wait
+
+- Price $115.21 (Dec 24 close), 59% above. Value $113.39 (weak $62, good $193), MOS 30%, about 9% a year expected in the base case, 23% in the good one. The 20%-a-year rule sets the buy price.
+- Why lower: normal net income $302M with 2021-24 left out (profit before debt interest $325M, was $345M); 32% of profit goes back into land for 3% growth (was 10%); sale at 9x, not 10x; $87M of land joint ventures no longer counted as spare.
+- Main finding: pre-tax profit per home $81,000 (2024) to $39,000 (Q3 2026). Buyer help went from $14,500 to $32,700 a home. Lots under contract cost $68,000 against $37,000 in 2019, so dearer land is still coming.
+- Cash: ten-year net income $2.9B, cash left after land, joint ventures and one purchase $0.86B (30%). Kept money earned 10 cents per dollar.
+- 2006-11: $542M written off, 44% of land and houses; book per share $44.33 to $9.45; 32% more shares sold at ~$12. The same share today would leave $65-80 of $130 book.
+- For it: net debt 2% of capital (50% in 2006), half the lots only optioned, 96% of buyers use its mortgage arm, $734M of buybacks since 2018 at ~$91.
+- Pay rests on pre-tax profit alone; no measure of return on the money used.
+- Lesson: for a builder, the boom year to leave out is also the last one (2024), because homes on old cheap land were still being sold at boom prices.
+- To learn from: if the home-building margin is back at 22%+ by the end of 2027, 19.5% was too careful (~$95-125 would have been right).
+- Review: late January 2027 (Q4 2026 results).

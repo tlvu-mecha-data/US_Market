@@ -67,7 +67,7 @@ listings (ONEG, BXBL, FBGL, SPHL, LRE, LGPS). Not homebuilders here: IBP (buildi
 
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
-| MHO | Watch | $101 | [research](MHO/research.md) (2026-12-21: price $112.44, ~17%/yr on normal earnings; net debt ~2% of capital; closest builder to a buy) |
+| MHO | Watch | $72.28 | [research](MHO/research.md) (full deep dive 2026-12-25: price $115.21, ~9%/yr; net debt ~2% of capital; profit per home halved since 2024; replaces $101 / $96.61) |
 | GRBK | Watch | $36.48 | [research](GRBK/research.md) (2026-12-21: price $47.52, ~14%/yr; gross margin 28%, 80% of lots owned) |
 | FOR | Watch | $14.77 | [research](FOR/research.md) (2026-12-21: price $19.08, 0.51x book, ~14%/yr; controlled by DHI, which buys ~86% of lots) |
 | MTH | Watch | $38 | [research](MTH/research.md) (2026-12-21: price $54.76, ~13%/yr if margins recover, ~6% if not; 20c fails badly) |
@@ -88,3 +88,5 @@ listings (ONEG, BXBL, FBGL, SPHL, LRE, LGPS). Not homebuilders here: IBP (buildi
 All ten picks done, all Watch, none at its buy price yet. Closest: **MHO** (buy $101 vs $112.44, ~17%/yr), then GRBK and FOR (~14%/yr). Best businesses: NVR and CVCO, but neither is cheap. Every builder fails the 20-cent test on this cycle (GRBK and CVCO borderline).
 
 Extra names from section 4 done 2026-12-22 (Duet): CCS Watch $8.72 (~8%/yr), SKY Watch $53.73 (~4.4%), LGIH Too hard, SDHC Watch $4.56 (~11.5%). The study has no unpicked names left (HOV, DFH stay too hard).
+
+- 2026-12-25 (MHO full deep dive): MHO is no longer the closest builder to a buy ($72.28 against $115.21). Checks for the other builders here, whose studies were not redone: leave 2024 out of normal margins as well as 2021–23; take the land money that growth needs out of profit; compare the price per lot under contract over the years; put buyer help in dollars per home; add back note interest that sits inside building costs before adding the debt; and don't count land joint ventures as spare.

@@ -22,7 +22,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.27 | 2026-12-24 | $50.01 | **$24.98** | 17.2% above | 15.5% | 16.2% | 24.2% | P/B 0.78x | 2026-12-24 |
 |  | [TAL](../industries/business_services/TAL/research.md) | business_services | headwind | $9.94 | 2026-12-24 | $14.04 | **$8.43** | 18.0% above | 19.5% | -1.8% | — | EV/OE 10.2x | 2026-12-24 |
-|  | [MHO](../industries/homebuilders/MHO/research.md) | homebuilders | neutral | $115.21 | 2026-12-24 | $185.55 | **$96.61** | 19.3% above | 15.3% | 23.3% | 7.6% | EV/OE 9.0x | 2026-12-21 |
 |  | [XP](../industries/asset_managers_brokers/XP/research.md) | asset_managers_brokers | neutral | $16.78 | 2026-12-24 | $25.80 | **$13.95** | 20.3% above | 15.2% | 25.7% | 19.0% | P/B 1.67x | 2026-12-22 |
 |  | [CG](../industries/asset_managers_brokers/CG/research.md) | asset_managers_brokers | neutral | $37.11 | 2026-12-24 | $48.08 | **$30.82** | 20.4% above | 15.1% | — | -78.7% | EV/OE 13.7x | 2026-12-22 |
 |  | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.75 | 2026-12-24 | $165.22 | **$74.35** | 20.7% above | 14.7% | 99.5% | 73.9% | P/B 2.95x | 2026-12-24 |
@@ -395,6 +394,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FMBH](../industries/banks/FMBH/research.md) | banks | neutral | $42.67 | 2026-12-24 | $38.28 | **$26.78** | 59.3% above | 8.7% | 9.9% | 10.5% | P/B 1.03x | 2026-12-23 |
 |  | [LDOS](../industries/it_services/LDOS/research.md) | it_services | neutral | $139.63 | 2026-12-24 | $159.90 | **$87.62** | 59.4% above | 10.9% | 20.6% | 72.2% | EV/OE 14.8x | 2026-12-18 |
 |  | [PB](../industries/banks/PB/research.md) | banks | neutral | $62.64 | 2026-12-24 | $52.41 | **$39.30** | 59.4% above | 10.5% | 7.4% | 0.2% | P/B 0.77x | 2026-12-22 |
+|  | [MHO](../industries/homebuilders/MHO/research.md) | homebuilders | neutral | $115.21 | 2026-12-24 | $113.39 | **$72.28** | 59.4% above | 8.7% | 24.1% | 9.0% | EV/OE 14.4x | 2026-12-25 |
 |  | [LZ](../industries/it_services/LZ/research.md) | it_services | neutral | $4.11 | 2026-12-24 | $3.97 | **$2.58** | 59.4% above | 5.6% | — | — | EV/OE 14.9x | 2026-12-22 |
 |  | [PRK](../industries/banks/PRK/research.md) | banks | neutral | $157.08 | 2026-12-24 | $135.47 | **$98.29** | 59.8% above | 8.3% | 13.5% | 14.7% | P/B 1.66x | 2026-12-22 |
 |  | [SYBT](../industries/banks/SYBT/research.md) | banks | neutral | $65.67 | 2026-12-24 | $58.27 | **$41.08** | 59.9% above | 8.7% | 14.0% | 20.9% | P/B 1.61x | 2026-12-22 |
