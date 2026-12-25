@@ -5248,3 +5248,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for any bank, add the bond losses back to equity before reading ROE. And put every year on one share count when there are stock dividends: 2015's printed $2.56 is $1.50.
 - To learn from: if the shares go back to 15 times profit or the spare capital is paid out, 1.75x was too careful (~$35-37 would have been right).
 - Review: second half of January 2027 (Q4 2026 results).
+
+## 2026-12-25 — BCC (Boise Cascade) — full 10-year deep dive (Duet): Watch, buy $45.06 → Too hard for now, reference $33.74
+
+- Price $55.60 (Dec 24 close), 65% above the reference. Value $74.38 (weak ~$45, good ~$109), MOS 40%, about 9% a year expected in the base case.
+- Why Too hard: the company pleaded guilty on April 27, 2026 to a federal felony (Lacey Act). Its Pompano branch bought more than $30M of illegally imported plywood in 2018-21 and kept ordering after it knew of a search at the supplier. $6.4M fine, five years of probation. Rule 7, applied as for TD, PCG and FE. Our red-flag list speaks of charges against managers; here it is the company itself, so this is a reading of the rule.
+- How it told shareholders: notice in May 2024, nothing in the February 2025 report, $6M set aside in the February 2026 report. No person named. The new chief executive ran the eastern half of distribution in 2019-21; no source says he knew.
+- Second reason: the main composite decking supplier (~9% of sales) left in August 2026. A ten-year deal with James Hardie replaces it, not one for one.
+- Why the price is lower: normal operating profit $260M, not $360M (the 2021-23 shortage was in the old average); 70% left for owners, not 90%, because purchases and extra stock cost ~$63M a year.
+- Main finding: distribution is the better half (2-3% margin before the boom, 3.2% in a slump, while BlueLinx earns 1.2%). The mills earn 2-5% in normal years and sell about the same volumes as in 2019.
+- Kept money: 6 cents per dollar in ten years; $943M spent since 2019 earns ~7 cents before tax. Buybacks since 2024 at $96. Special dividends were the good use of the boom.
+- Lesson: search the Justice Department's site for every company before giving it Watch. The first study used only Webull numbers and could not see this.
+- To learn from: if probation stays clean and Hardie fills the gap by 2028, Too hard was too careful, but the price rule alone would still have said wait.
+- Review: second half of February 2027 (Q4 2026 results and annual report).

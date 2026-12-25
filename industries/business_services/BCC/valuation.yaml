@@ -1,55 +1,63 @@
-# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
-# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
-# OE basis: [Inference] mid-cycle operating profit ~360 (2020-2025 ranged 183-1,158; TTM to Q3 2026 184 at a housing low)
-# x (1-0.25) = ~270 - stock pay ~15 (est.) = ~255. Capex (~240) runs above D&A (~160) for new engineered-wood capacity; treated
-# as growth. On TTM profit OE would be ~125.
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full deep dive 2026-12-25 (Duet, for Murphy). Reasons for every number: research.md section 6. Sums: data/ten_year.py, cases: data/cases.py.
+
 ticker: BCC
 name: Boise Cascade Company
 industry: business_services
 type: operating
-status: watch
-too_hard_reason: ''
-risk: high
+status: too_hard
+too_hard_reason: "The company pleaded guilty on 27 April 2026 to a federal felony (Lacey Act): its Pompano, Florida branch bought more than $30M of illegally imported plywood in 2018-21, knowingly or by looking away, and kept ordering after it knew of a search warrant at the supplier. $6.4M fine, five years of probation. Rule 7. At the same time its main decking supplier (about 9% of sales) left in August 2026 and one manufacturer now carries much of the replacement plan."
+risk: high                 # profit fell 84% from 2022 to the last 12 months; lost money in 2008-2011
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements FY2020-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate; checked 2026-12-22 against the Q3 2026 results release (8-K Ex. 99.1)
-notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Makes plywood and engineered wood (beams, I-joists) and distributes building
-  materials to dealers and lumberyards [Reference]. Profit swings with housing starts and wood prices. Debt 495 vs cash 385; trades below
-  book (~0.92x).
+updated: '2026-12-25'
+source: "10-Ks FY2012 and FY2015-FY2025 (sec.gov), 10-Q Q3 2026 (30 Sep 2026), 2026 proxy, Justice Department release 27 Apr 2026; Webull price"
+notes: "Full 10-year deep dive 2026-12-25: Watch $45.06 -> Too hard for now. Guilty plea to a federal felony, missed by the first study; $33.74 is a reference price only. Normal operating profit is about $260M, not $360M, because the old middle year leaned on the 2021-23 boom; about $43M a year goes to buying companies and $20M to stock on the shelf."
+
 market:
   price: 55.60  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 35.0
+  diluted_shares_m: 35.0   # Q3 2026 diluted; 34.80M outstanding on 30 Oct 2026
+
 balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 2
-  long_term_debt: 493
-  lease_liabilities: 57
+  long_term_debt: 450           # $400M of 4.875% notes due 2030 + $50M credit line
+  lease_liabilities: 46         # finance leases only; $68M of operating leases left out because their rent is already a cost in operating profit
   cash: 385
   short_term_investments: 0
-  operating_cash_needed: 100
+  operating_cash_needed: 160    # 2% of sales ($132M) + ~$28M [Guess] for the two Taiga branches bought in November 2026, price not published
   minority_interest: 0
   non_operating_assets: 0
+
 history:
-- {year: 2021, revenue: 7926, net_income: 712, dividends: 214, buybacks_net: 0, equity_end: 1380, d_and_a: 82, capex: 107, sbc: 0}
-- {year: 2022, revenue: 8387, net_income: 858, dividends: 160, buybacks_net: 0, equity_end: 2050, d_and_a: 104, capex: 114, sbc: 0}
-- {year: 2023, revenue: 6838, net_income: 484, dividends: 346, buybacks_net: 6, equity_end: 2180, d_and_a: 135, capex: 215, sbc: 0}
-- {year: 2024, revenue: 6724, net_income: 376, dividends: 229, buybacks_net: 195, equity_end: 2140, d_and_a: 147, capex: 230, sbc: 0}
-- {year: 2025, revenue: 6405, net_income: 133, dividends: 35, buybacks_net: 183, equity_end: 2060, d_and_a: 162, capex: 241, sbc: 0}
+  - {year: 2015, revenue: 3633, net_income: 52, dividends: 0, buybacks_net: 24, equity_end: null, d_and_a: 57, capex: 88, sbc: 6}
+  - {year: 2016, revenue: 3911, net_income: 38, dividends: 0, buybacks_net: 10, equity_end: 580, d_and_a: 75, capex: 84, sbc: 8}
+  - {year: 2017, revenue: 4432, net_income: 83, dividends: 3, buybacks_net: 0, equity_end: 675, d_and_a: 82, capex: 76, sbc: 10}
+  - {year: 2018, revenue: 4995, net_income: 21, dividends: 51, buybacks_net: 5, equity_end: 673, d_and_a: 149, capex: 80, sbc: 9}
+  - {year: 2019, revenue: 4643, net_income: 81, dividends: 54, buybacks_net: 0, equity_end: 701, d_and_a: 82, capex: 83, sbc: 8}
+  - {year: 2020, revenue: 5475, net_income: 175, dividends: 79, buybacks_net: 0, equity_end: 851, d_and_a: 97, capex: 79, sbc: 8}
+  - {year: 2021, revenue: 7926, net_income: 713, dividends: 214, buybacks_net: 0, equity_end: 1353, d_and_a: 83, capex: 107, sbc: 8}
+  - {year: 2022, revenue: 8387, net_income: 858, dividends: 160, buybacks_net: 0, equity_end: 2058, d_and_a: 104, capex: 114, sbc: 12}
+  - {year: 2023, revenue: 6838, net_income: 484, dividends: 347, buybacks_net: 6, equity_end: 2196, d_and_a: 135, capex: 215, sbc: 15}
+  - {year: 2024, revenue: 6724, net_income: 376, dividends: 229, buybacks_net: 195, equity_end: 2151, d_and_a: 147, capex: 230, sbc: 16}
+  - {year: 2025, revenue: 6405, net_income: 133, dividends: 35, buybacks_net: 183, equity_end: 2075, d_and_a: 162, capex: 241, sbc: 12}
+
 assumptions:
-  normalized_owner_earnings: 270
+  normalized_owner_earnings: 210    # UNLEVERED [Inference]: $260M x (1 - 0.25) = $195M + D&A $165M - capex $150M
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.25
-  growth_1_5: 0.02
-  growth_6_10: null
+  growth_1_5: 0.03                  # [Inference] inflation and small purchases; mill volumes are about flat since 2019
+  growth_6_10: 0.03
   terminal_growth: 0.02
-  discount_rate: 0.1
+  discount_rate: 0.10
   reinvestment_roic: null
-  payout_ratio: 0.9
+  payout_ratio: 0.70                # the other 30% (~$63M a year): $43M of purchases (ten-year average without 2021-23) + ~$20M of stock and customer bills
   holding_years: 5
-  exit_ev_oe: 9
-  target_return: 0.2
-  margin_of_safety: 0.4
+  exit_ev_oe: 10                    # fair for 3% growth with 70% paid out at a 10% cost of capital: 0.70 x 1.03 / 0.07 = 10.3
+  target_return: 0.20
+  margin_of_safety: 0.40
   buy_price_override: null
