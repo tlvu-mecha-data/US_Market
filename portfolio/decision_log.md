@@ -4706,3 +4706,12 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: do not carry a ten-year average ROE forward when the bank now holds a third more equity per dollar of assets.
 - To learn from: if the watch list shrinks through 2027 and ROE stays above 17%, the buy price was ~$29 and this was too careful.
 - Review: late January 2027 (Q4 2026 results).
+
+## 2026-12-24 — DSWL (Deswell Industries) — full 10-year deep dive (Duet): Watch → Too hard, reference $2.10 (was buy $2.57)
+- Price $2.97 (Dec 24 close), about 41% above the reference. Value $4.44 (weak $2.02, good $6.07) if holders get the money, MOS 45%, about 10% a year expected before US tax, ~8% after it.
+- Trigger: the same weakness in system access and program changes is in the fiscal 2024, 2025 and 2026 annual reports. Our rule: not fixed within a year = Too hard.
+- Main finding: the factories averaged $2.0M a year before tax over ten years and earned $0.35M in the last 12 months. The rest is share gains, interest and rent.
+- The pile is $77.1M, $4.85 a share. $36.5M of it is in listed shares the company does not name, and that part grew $8.6M in six months. Mainland units have never paid a dividend up. The chair owns 62%.
+- Old price was too high because it counted $61.7M of the pile as received on day one.
+- Lesson: read Item 15 in the last three annual reports, not only the newest. One year looks minor; three in a row is a rule breach.
+- To learn from: a payout of $1 a share or more, or a clean control report in July 2027, would mean Too hard was too strict (about $3.30 with a $2 special).

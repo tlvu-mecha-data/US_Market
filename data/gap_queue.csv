@@ -1493,7 +1493,7 @@ G-1491,FBDT,"First Breach, Inc.",industrial_machinery,Fabricated metal products,
 G-1492,SER,"Serina Therapeutics, Inc.",pharma_biotech,Pharma and biotech,NYSE,46,under $300M,0,no,1847699,yes,,,False,Duet tech large,done: Too hard
 G-1493,OWLS,OBOOK HOLDINGS INC.,software,Software,Nasdaq,46,under $300M,4,no,55324,,,losing money,True,Duet,"done: Too hard (loss-making, price collapse, under $1)"
 G-1494,USGO,U.S. GoldMining Inc.,materials,Metals mining,Nasdaq,46,under $300M,,no,660202,yes,,,False,Duet tech large,done: Too hard
-G-1495,DSWL,DESWELL INDUSTRIES INC,materials,Rubber and plastics,Nasdaq,46,under $300M,61,yes,9859,,pass,insiders 71%; thin trading ~$10K/day,True,Duet,"done: Watch, buy $2.57"
+G-1495,DSWL,DESWELL INDUSTRIES INC,materials,Rubber and plastics,Nasdaq,46,under $300M,61,yes,9859,,pass,insiders 71%; thin trading ~$10K/day,True,Duet,"done: Watch, buy $2.57; replaced 2026-12-24 by full deep dive: Too hard, reference $2.10"
 G-1496,CTM,"Castellum, Inc.",business_services,Management consulting and services,NYSE,46,under $300M,55,no,245118,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1497,RTB,"RTB Digital, Inc.",business_services,Management consulting and services,Nasdaq,45,under $300M,11,no,102342,,,losing money,False,Duet,"done (HC small lane, Too hard)"
 G-1498,MBBC,"Marathon Bancorp, Inc. /MD/",banks,Banks,Nasdaq,45,under $300M,9,yes,33482,,fail,dilution 21%/yr; insiders 12%; thin trading ~$33K/day,False,Duet,"done: Too hard, thin, uneven profit (Duet HC large lane)"

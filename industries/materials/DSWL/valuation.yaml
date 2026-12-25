@@ -1,107 +1,64 @@
-# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: operating business only, FY2025-FY2026 operating income $3.3M and $2.0M, H1 FY2027 $0.9M -> ~$1.5M after tax; investment income excluded because the $77.1M of cash and securities is counted separately [Inference].
-# Second look 2026-12-23: cash = reachable cash after haircuts (see notes); operating cash needed $5M on top.
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# "year" = fiscal year ended March 31 of that year.
+
 ticker: DSWL
 name: Deswell Industries, Inc.
 industry: materials
 type: operating
-status: watch
-too_hard_reason: ''
-risk: high
+status: too_hard
+too_hard_reason: "The same weakness in its computer controls is in three annual reports running (March 2024, 2025 and 2026), which our rules send here. The factories earned $0.35M before tax in the last 12 months; the rest of the profit is gains on shares it does not name, and one family with 62% of the votes decides when holders see the money. Reference price $2.10"
+risk: high                     # mainland cash never paid up, unnamed shares, 62% holder, PFIC, ~$15K a day traded; MOS 45%
 tailwind: neutral
-updated: '2026-12-23'
-source: 6-K half-year results filed Nov 12, 2026 (stored copy of the sec.gov file), Webull financial indicators FY2022-FY2026 and income statements FY2025-FY2026, Dec 23 snapshot.
-notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Macau-based plastic injection molding and electronics contract manufacturer with plants in China.
-  Diluted EPS $0.51 (FY2022), $0.13, $0.48, $0.70, $0.67 (FY2026); TTM $0.51. ROE 9%, 2%, 8%, 11%, 10%. [Fact: 6-K Nov 12, 2026] At 30 Sep 2026: cash $22.4M, time deposits $14.5M, marketable securities $36.5M (cost $31.4M),
-  held-to-maturity $3.7M = $77.1M (~$4.85 a share); no borrowings; 15,885,239 shares. H1 FY2027 sales $33.0M (flat), operating income only $0.9M (prior year $2.5M), non-operating income $4.3M, net income $5.0M ($0.31). Most
-  profit comes from the investment pile, not the factories [Inference]. Price $2.83 is ~58% of cash and investments. Pays ~7% dividend. Founders control ~71%. Thin trading: ~7,000 shares a day (~$20K), below the ~$50K a day
-  line [Fact: Webull Dec 23 volume]. Dividend $0.10 for H1 paid Dec 23, 2026. SECOND LOOK 2026-12-23: cash counted at ~$61.7M of the $77.1M after haircuts: PRC-held cash (~54% of cash and deposits, per the FY2026 20-F) at
-  50% because PRC subsidiaries paid no dividends in FY2024-FY2026 and face foreign-exchange and statutory-reserve limits; Hong Kong and New York listed shares at 85% of market value; Macau/Hong Kong cash and held-to-maturity
-  at 100%.'
+updated: '2026-12-24'
+source: "20-F FY2026 (key items and notes), 20-F FY2023, FY2020, FY2017, FY2014, FY2024 and FY2025 (key parts), 6-Ks June 17 and Nov 12, 2026, Schedule 13D filings 2018, 2020 and 2024; Webull prices"
+notes: "Full 10-year deep dive 2026-12-24 (Duet). Watch $2.57 -> Too hard, reference $2.10. The old price counted $61.7M of cash and shares as received on day one. $77.1M ($4.85 a share) was on hand on Sep 30, 2026, but mainland units have never paid a dividend up and $36.5M is in listed shares that are not named. Regular payout is $0.20 a share a year, $0.40 for FY2026 with a special. About 10% a year expected at $2.97 before US tax, ~8% after it."
+
 market:
   price: 2.97  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 15.9
+  diluted_shares_m: 15.885  # 15,885,239 outstanding, no options outstanding (20-F FY2026)
+
 balance_sheet:
-  period: H1 FY2027 (30 Sep 2026), reachable-cash view (second look 2026-12-23)
+  period: "30 Sep 2026 (6-K), what an outside holder might get, see data/value_model.py"
   short_term_debt: 0
   long_term_debt: 0
   lease_liabilities: 0
-  cash: 61.7
+  cash: 55.5                   # [Inference] $77.1M less the $1.6M dividend paid Dec 23: mainland cash 40%, Hong Kong and Macau cash and T-bills 90%, listed shares 75%, plus the 5.0 below
   short_term_investments: 0
-  operating_cash_needed: 5
+  operating_cash_needed: 5.0
   minority_interest: 0
   non_operating_assets: 0
+
 history:
-- year: 2022
-  revenue: null
-  net_income: 8.1
-  dividends: null
-  buybacks_net: null
-  equity_end: 90.6
-  d_and_a: null
-  capex: null
-  sbc: null
-  interest_expense: null
-  other_adjustments: 0
-- year: 2023
-  revenue: null
-  net_income: 2.0
-  dividends: null
-  buybacks_net: null
-  equity_end: 89.4
-  d_and_a: null
-  capex: null
-  sbc: null
-  interest_expense: null
-  other_adjustments: 0
-- year: 2024
-  revenue: null
-  net_income: 7.7
-  dividends: null
-  buybacks_net: null
-  equity_end: 94.0
-  d_and_a: null
-  capex: null
-  sbc: null
-  interest_expense: null
-  other_adjustments: 0
-- year: 2025
-  revenue: null
-  net_income: 11.1
-  dividends: null
-  buybacks_net: null
-  equity_end: 101.9
-  d_and_a: null
-  capex: null
-  sbc: null
-  interest_expense: null
-  other_adjustments: 0
-- year: 2026
-  revenue: null
-  net_income: 10.6
-  dividends: null
-  buybacks_net: null
-  equity_end: 109.4
-  d_and_a: null
-  capex: null
-  sbc: null
-  interest_expense: null
-  other_adjustments: 0
+- {year: 2016, revenue: 44.6, net_income: -4.9, dividends: 1.7, buybacks_net: 0, equity_end: 76.8, d_and_a: null, capex: 0.6, sbc: null, interest_expense: 0, other_adjustments: 0}
+- {year: 2017, revenue: 44.5, net_income: 1.4, dividends: 2.2, buybacks_net: 0.3, equity_end: 76.2, d_and_a: 2.1, capex: 2.2, sbc: null, interest_expense: 0, other_adjustments: 0}
+- {year: 2018, revenue: 60.7, net_income: 6.2, dividends: 1.1, buybacks_net: 0, equity_end: 81.3, d_and_a: 2.1, capex: 1.7, sbc: null, interest_expense: 0, other_adjustments: 0}
+- {year: 2019, revenue: 66.6, net_income: 4.3, dividends: 1.6, buybacks_net: 0, equity_end: 84.0, d_and_a: 2.1, capex: 0.9, sbc: null, interest_expense: 0, other_adjustments: 0}
+- {year: 2020, revenue: 65.4, net_income: -1.3, dividends: 2.4, buybacks_net: -0.1, equity_end: 80.3, d_and_a: 2.0, capex: 0.5, sbc: null, interest_expense: 0, other_adjustments: 0}
+- {year: 2021, revenue: 64.9, net_income: 8.2, dividends: 2.9, buybacks_net: 0, equity_end: 85.7, d_and_a: 1.8, capex: 0.6, sbc: null, interest_expense: 0, other_adjustments: 0}
+- {year: 2022, revenue: 86.0, net_income: 8.2, dividends: 3.2, buybacks_net: 0, equity_end: 90.8, d_and_a: 1.7, capex: 1.5, sbc: null, interest_expense: 0, other_adjustments: 0}
+- {year: 2023, revenue: 77.3, net_income: 2.1, dividends: 3.2, buybacks_net: 0, equity_end: 89.6, d_and_a: 1.7, capex: 0.8, sbc: null, interest_expense: 0, other_adjustments: 0}
+- {year: 2024, revenue: 69.4, net_income: 7.7, dividends: 3.2, buybacks_net: 0, equity_end: 94.2, d_and_a: 1.5, capex: 0.4, sbc: null, interest_expense: 0, other_adjustments: 0}
+- {year: 2025, revenue: 67.6, net_income: 11.1, dividends: 3.2, buybacks_net: 0, equity_end: 102.1, d_and_a: 1.5, capex: 0.3, sbc: null, interest_expense: 0, other_adjustments: 0}
+- {year: 2026, revenue: 61.3, net_income: 10.6, dividends: 3.2, buybacks_net: 0.2, equity_end: 109.4, d_and_a: 1.5, capex: 0.5, sbc: null, interest_expense: 0, other_adjustments: 0}
+
 assumptions:
-  normalized_owner_earnings: 1.5
+  normalized_owner_earnings: 2.0   # [Inference] factories only: operating profit 2.0 (ten-year average FY2017-26; 0.35 in the last 12 months) + net rent 0.35 - tax. No interest, dividends or share gains: the pile earns those
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.15
-  growth_1_5: 0.0
+  growth_1_5: 0.0                  # sales lower than in fiscal 2010
   growth_6_10: 0.0
-  terminal_growth: 0.03
-  discount_rate: 0.1
-  reinvestment_roic: null
+  terminal_growth: 0.0
+  discount_rate: 0.10
+  reinvestment_roic:
   payout_ratio: 0.9
   holding_years: 5
-  exit_ev_oe: 8
-  target_return: 0.2
+  exit_ev_oe: 6
+  target_return: 0.20
   margin_of_safety: 0.45
-  buy_price_override: null
+  buy_price_override: 2.10         # reference only while Too hard. The tool treats the pile as received on day one; the model pays it out at $0.30 a share a year and lets the market pay 50 cents per $1 of what is left. See data/value_model.py
+  expected_return_override: 0.10   # same model, at $2.97, before US tax
