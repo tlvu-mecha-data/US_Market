@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = COMMON book value per share (preferred stock left out). USD; price USD/share.
 ticker: UMBF
 name: UMB Financial Corporation
 industry: banks
@@ -8,27 +8,32 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: 'TTM EPS $13.20 (8.7x), common book $99.52/share (1.15x) after $294m preferred stock (Webull''s $103.39 included it; checked against the Sept 2026 10-Q: 9-month EPS $10.46, ROE ~14% annualized; held-to-maturity
-  bonds sit ~$0.8bn (~$10.60 a share) below cost, not in book). ROE on start-of-year book 8.2-14.9% 2016-25, rising (12.1-14.9% 2022-25). Bought Heartland Financial in 2025 with new shares (book per share
-  jumped to $101). Normal ROE 12.5%.'
+updated: '2026-12-25'
+source: 10-K FY2016-FY2025, 10-Q Q3 2026, Q3 2026 results deck, proxies 2024-2026 (SEC); FDIC call reports 2005-2026; OCC and Federal Reserve order lists; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+  Common book $99.52 at 2026-09-30 less $8.02 a share of after-tax loss on bonds held at cost = $91.50. The $294M preferred is not counted.
+  Normal EPS $12.20 (last 12 months $13.20, 9-month pace $14.05 without merger costs): Q3 2026 interest income without purchase discounts at a yearly rate,
+  $218M of fees a quarter plus $10M a year of securities gains, $402.5M of costs a quarter, loan losses 0.30% of loans plus reserves for growth, tax 21.5%.
+  Purchase-discount income ($75M in 2027) and Heartland intangible write-offs (about $76M in 2027) are both left out: they fade together.
+  Normal ROE 13.3% = 12.20 / 91.50 (about 11% with all bond losses added back). Retention 80% (2016-25: 80% kept after dividends, buybacks tiny).
+  Exit P/B 1.3x on this lower book = 9.8 times normal profit (today 9.5; peers about 10; own year-end average about 12).
+  Margin of safety 35% (was 30%): 65% of deposits uninsured, stress test passes only narrowly, business loans up 18% in nine months. El Dorado deal (Jan 2027) not in the numbers.'
 market:
   price: 115.79  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 76
+  diluted_shares_m: 76.5
 history:
 - year: 2016
   revenue: null
   net_income: 3.22
-  dividends: 0.97
+  dividends: 0.99
   buybacks_net: null
   equity_end: 39.51
 - year: 2017
   revenue: null
   net_income: 4.96
-  dividends: 1.01
+  dividends: 1.04
   buybacks_net: null
   equity_end: 43.72
 - year: 2018
@@ -52,13 +57,13 @@ history:
 - year: 2021
   revenue: null
   net_income: 7.24
-  dividends: 1.31
+  dividends: 1.38
   buybacks_net: null
   equity_end: 64.95
 - year: 2022
   revenue: null
   net_income: 8.86
-  dividends: 1.45
+  dividends: 1.49
   buybacks_net: null
   equity_end: 55.2
 - year: 2023
@@ -76,16 +81,19 @@ history:
 - year: 2025
   revenue: null
   net_income: 9.29
-  dividends: 1.62
+  dividends: 1.63
   buybacks_net: null
-  equity_end: 101.28
+  equity_end: 97.41
 financial:
-  bvps: 99.52
-  sustainable_roe: 0.125
-  retention: 0.85
+  bvps: 91.50
+  sustainable_roe: 0.1333
+  retention: 0.80
+  eps_normalized: 12.20
+  growth_1_5: 0.07
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
   exit_pb: 1.3
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.3
+  margin_of_safety: 0.35

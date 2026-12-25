@@ -115,6 +115,7 @@ Big banks first (JPM, BAC, WFC, USB, PNC), then the best regional and small/mid 
 | UNTY | $71 | **$40.88** | $53.40 (Dec 24) | 1.41x | 13.5% | 35% | Full study 2026-12-24 (was $46.77); orders of 2000 and 2020 ended, watch loans doubled, new CEO April 2027 |
 | PFBC | $121 | **$67.16** | $89.27 (Dec 24) | 1.34x | 12.9% | 35% | Full study 2026-12-25 (was $77.09); 32 cents of cost per dollar, but $213M of late loans, one borrower at 21% of equity, CEO 85 |
 | CBSH | $47 | **$33.82** | $45.22 (Dec 24) | 1.61x | 12.6% | 25% | Full study 2026-12-25 (was $36.36); no loss in 2008-10, ROE flattered by bond losses, FineMark paid in shares at a full price |
+| UMBF | $152 | **$88.04** | $115.79 (Dec 24) | 1.16x | 13.3% | 35% | Full study 2026-12-25 (was $92.79); low loan losses for 20 years, fast-growing fund fees, but 65% uninsured and $8 a share of bond losses outside book |
 | EWBC | $136 | **$89** | $113.71 | 1.72x | 13.8% | 30% | US-China niche |
 | USB | $59 | **$41** | $52.40 | 1.23x | 13.6% | 30% | Payments arm |
 | FFIN | $24 | **$18** | $25.23 | 1.97x | 12.3% | 25% | ROA 1.8% |
@@ -124,7 +125,7 @@ Big banks first (JPM, BAC, WFC, USB, PNC), then the best regional and small/mid 
 | CFR | $120 | **$81** | $129.90 | 2.03x | 8.1% | 25% | Rate-sensitive |
 | JPM | $261 | **$185** | $304.23 | 2.17x | 7.6% | 25% | Best big bank |
 
-**Watch not now:** MTB, FITB, HBAN, RF, CFG, BNY, STT, NTRS, WTFC, BOKF, UMBF, BANF, WABC, CVBF, HOMB, CBU, PB, SSB, ONB,
+**Watch not now:** MTB, FITB, HBAN, RF, CFG, BNY, STT, NTRS, WTFC, BOKF, BANF, WABC, CVBF, HOMB, CBU, PB, SSB, ONB,
 BPOP, FBP, CASH (fintech partnerships, high provisions), FCNCA (SVB purchase gain inflates history).
 **Too hard:** C (open 2020 consent orders on risk controls, 10-yr ROE 7%), KEY and TFC (losses or near-zero ROE in a bad
 year, bond-book losses), ZION and WAL (2023 deposit runs; WAL heavy uninsured/mortgage-warehouse deposits; WAL has since moved

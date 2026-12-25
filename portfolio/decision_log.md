@@ -5275,3 +5275,19 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a business that lives on interest rates, look back through a full cycle of rates before choosing a normal year. The last four quarters were a good year.
 - To learn from: if rates stay above 3% through 2029 and stock funds keep growing, a charge for one year in four was too careful (~$41-52 would have been right).
 - Review: late January 2027 (Q4 2026 results).
+
+## 2026-12-25 — UMBF (UMB Financial) — full 10-year deep dive (Duet): Watch, buy $92.79 → $88.04, wait
+
+- Price $115.79 (Dec 24 close), 32% above. Value $152 (bear $101, bull $192), MOS 35% (was 30%), about 13% a year expected in the base case, 20% in the good one. The 20%-a-year price sets the buy price.
+- Why lower: $8 a share of losses on bonds held at cost comes off book ($99.52 to $91.50). Normal EPS $12.20, not $12.44, and the last 12 months' $13.20 is flattered.
+- Main finding: ~11% of 2026 profit is Heartland's written-down loans and bonds earning back their discount ($119M in nine months). It falls to $75M in 2027. Heartland's intangible write-offs fade at the same pace, so both are left out.
+- Gates: no open order (the OCC order of 2017 ended April 2019). Two warnings: 65% of deposits uninsured (50% by the stricter count) with $1.76B of bond losses; business loans +18% and loans to funds and lenders +35% in nine months. Stress test passes narrowly ($1,276M loss vs ~$1,300M).
+- For it: charge-offs of 0.27% a year over 21 years, never above 0.58%, money made every year since 2005. Fund and trust fees +8.4% a year for nine years, +18% in 2026.
+- Heartland: 23.6M shares at $117.90 plus 3.2M sold at ~$73, 55% more shares, yet normal EPS is ~36% above 2024. A good deal so far, paid with dear shares.
+- Management: Kemper family leads with 4.8% of votes. The bonus follows profit before loan losses and charge-offs, not return on equity.
+- Kept money earned 12 cents per dollar (~15 on normal profit).
+- The buy price assumes profit per share grows ~11% a year, as in 2016-25. At 7% it would be ~$74.
+- Corrected: the lean study counted preferred stock in 2025 book and named the wrong family.
+- Lesson: after a bank purchase, find the discount income and its schedule, and set it against the intangible write-offs. One without the other gives the wrong normal year.
+- To learn from: if the shares go back to 12 times profit, 1.3x was too careful (~$106 would have been right). If a large depositor leaves, Watch was too kind.
+- Review: late January 2027 (Q4 2026 results).
