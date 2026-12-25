@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py (Duet, full deep dive 2026-12-24). History is PER SHARE:
+# net_income = diluted EPS, dividends = regular + special dividends declared that year, equity_end = book value per share. USD; price USD/share.
 ticker: MC
 name: Moelis & Company
 industry: asset_managers_brokers
@@ -8,26 +8,21 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: 'Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22; owner earnings: see notes (USD millions). History rows
-  are PER SHARE (EPS, DPS, BVPS) for the ROE/20c tests only'
-notes: 'TTM EPS $2.94 (15x), dividend $2.60 plus specials in good years (5.8%). Owner earnings ~$250m for all holders [Inference]: profit after tax including the founders'' partnership units averaged ~$192m
-  2018-25 ($423m in 2021, -$28m in 2023, $260m in 2025) while revenue grew from $0.89bn to $1.52bn, so the mid-cycle figure is set a bit above the average. Shares ~84m including partnership units (minority
-  interest not added again). Sept 2026: no debt; cash and treasury bills ~$0.69bn, of which ~$0.3bn counted after ~$0.56bn of accrued bonuses. Price down from a 52-week high of $75. Filing check (Q3 2026
-  10-Q, Dec 22): nine-month revenue $1.15bn, up 12%; pay 66% of revenue vs 70% a year earlier; TTM profit after tax including partnership units ~$263m, so ~$250m owner earnings holds near mid-cycle. Stock
-  pay ~$160m in nine months, already in costs; 2.95m shares issued for pay and 2.55m bought back ($159m). Sept 30: cash $170m plus investments $518m, pay owed $302m, no borrowings. Buy price unchanged.'
+updated: '2026-12-24'
+source: 'SEC filings: 10-K FY2015-FY2025, 10-Q Sept 2026, 2026 proxy (read in part, see research.md section 11); company calls; Webull close 2026-12-24'
+notes: 'Full 10-year deep dive 2026-12-24. Owner earnings $193m [Inference]: normal revenue $1,550m x 18% operating margin x (1 - 31% tax). Margin was 20.6% over 2016-25 as a whole, 18.5% without 2021, 13.7% in 2022-25 and 16.9% in 9M 2026. Tax is 29% now and management expects a few points more from 2027. All stock pay is a cost in it, so ordinary dilution is not taken off again; no interest income and no one-time gains are in it. Profit is taxed in full, so the $270m tax agreement is covered by lower cash tax and is not taken off again. No debt. Spare cash $230m of $659m: the rest is staff pay owed ($302m), tax savings owed to insiders and money the business needs. MA Financial shares ~$40m at market in non_operating_assets. Shares 86.4m = average fully diluted count for 9M 2026 with all partnership units exchanged, so no minority interest is taken off. Growth 5% then 4%. Exit 16x. Margin of safety 35%: earnings swing from a 32% margin to a loss, and the assets can walk out.'
 market:
   price: 45.38  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 84
+  diluted_shares_m: 86.4
 history:
 - year: 2016
   revenue: null
   net_income: 1.58
-  dividends: 1.24
+  dividends: 3.29
   buybacks_net: null
-  equity_end: 4.1
+  equity_end: 4.10
 - year: 2017
   revenue: null
   net_income: 0.78
@@ -37,37 +32,37 @@ history:
 - year: 2018
   revenue: null
   net_income: 2.78
-  dividends: 1.88
+  dividends: 3.38
   buybacks_net: null
   equity_end: 7.21
 - year: 2019
   revenue: null
   net_income: 1.89
-  dividends: 2.0
+  dividends: 3.25
   buybacks_net: null
   equity_end: 7.33
 - year: 2020
   revenue: null
   net_income: 2.95
-  dividends: 1.95
+  dividends: 4.70
   buybacks_net: null
-  equity_end: 7.5
+  equity_end: 7.50
 - year: 2021
   revenue: null
   net_income: 5.34
-  dividends: 2.35
+  dividends: 6.85
   buybacks_net: null
   equity_end: 7.26
 - year: 2022
   revenue: null
   net_income: 2.14
-  dividends: 2.4
+  dividends: 2.40
   buybacks_net: null
   equity_end: 6.48
 - year: 2023
   revenue: null
   net_income: -0.36
-  dividends: 2.4
+  dividends: 2.40
   buybacks_net: null
   equity_end: 4.95
 - year: 2024
@@ -79,30 +74,31 @@ history:
 - year: 2025
   revenue: null
   net_income: 2.94
-  dividends: 2.6
+  dividends: 2.60
   buybacks_net: null
   equity_end: 7.32
 balance_sheet:
   short_term_debt: 0
   long_term_debt: 0
   lease_liabilities: 0
-  cash: 300
+  cash: 230
   short_term_investments: 0
   minority_interest: 0
+  non_operating_assets: 40
 assumptions:
-  normalized_owner_earnings: 250
+  normalized_owner_earnings: 193
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.21
-  growth_1_5: 0.06
-  growth_6_10: null
+  growth_1_5: 0.05
+  growth_6_10: 0.04
   terminal_growth: 0.03
   discount_rate: 0.1
   reinvestment_roic: null
-  payout_ratio: 0.9
+  payout_ratio: 0.95
   holding_years: 5
   exit_ev_oe: 16
   target_return: 0.2
-  margin_of_safety: 0.3
+  margin_of_safety: 0.35
   buy_price_override: null
