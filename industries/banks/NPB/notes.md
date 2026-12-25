@@ -7,4 +7,4 @@
   The first note missed three old regulator orders (2008, 2009, 2011); all ended by July 2016.
   How to read the bank's old numbers: api.fdic.gov answers a plain fetch with short addresses; the company itself has no annual report before FY2024.
   Next check: Q4 2026 results, second half of January 2027: did the CMG sale close, the spread on the purchase program (2.11% in Q3), the bank's total capital (11.11%), any figure for the biggest clients.
-- Claude Doc: https://claude.ai/artifact/LBN9gUGEBUAcxx49EvDiBp. Update that one; do not make a second.
+- Claude Doc: https://claude.ai/artifact/LBN9gUGEBUAcxx49EvDiBp, updated 2026-12-24 to this verdict. Update that one; do not make a second.
