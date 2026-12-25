@@ -1,54 +1,58 @@
-# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Input for tools/valuation.py. USD millions unless noted. Edited by hand; do not regenerate.
 ticker: "ERIC"
 name: "Telefonaktiebolaget LM Ericsson"
 industry: "tech_hardware"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high
+risk: high                 # losses in 2017, 2018 and 2023, open US criminal inquiry into Iraq, flat market
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual income statements and cash flows 2021-2025 and Sep 2026 balance sheet (reported in SEK, converted at ~9.22 SEK per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the annual report); ADR close 2026-12-21 (1 ADS = 1 B share)"
-notes: "Revenue (SEK bn) 2021-25: 232.3, 271.5, 263.4, 247.9, 236.7. Net income: 22.7, 18.7, -26.4 (impairments, mostly Vonage), 0.02, 28.4 (incl. SEK 5.3bn unusual gains). Normalised EPS (Webull) SEK 7.07, 6.65, -0.28, 3.67, 7.39. 2025: operating cash 33.0, capex 3.8, dividends 9.5. Sep 2026 (SEK bn): cash 51.1, short investments 7.7, long-term investments 50.1, debt 45.3 incl leases, equity 111.3. ADR 52-week range $8.94-13.55."
-
+updated: "2026-12-25"
+source: "Annual reports FY2015 to FY2025 (20-F, SEC), Q1 to Q3 2026 reports, Webull price, ECB and Federal Reserve exchange rates; market sizes and contract lengths from third parties"
+notes: "Full 10-year deep dive 2026-12-25 (Duet). Owner cash 1,930 = SEK 18.1bn at 9.39 (average rate of the last 12 reported months): EBITA before job-cut costs 31.0 (13.4% of 230.8 sales) less job cuts 3.5, interest on rents and pensions 0.6, tax 27%, small purchases 1.2, minorities 0.3.
+  Balance sheet at 10.508 (ECB, Dec 24, 2026). operating_cash_needed = running cash and stock 15.0 + pension after tax 11.4 + October dividend 4.9 + Q4 buybacks 2.5 + booked job cuts after tax 2.8 (SEK bn). Leases (8.1) are paid through costs and not added as debt.
+  History is turned into dollars at ONE rate (9.39) so that ROE is right; these are not the dollars of each year (see research.md). 2016-17 revenue restated for IFRS 15."
 market:
   price: 10.77  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 3330
-
+  diluted_shares_m: 3243   # 3,371.4 issued less 138.2 own shares on Dec 18, 2026, plus about 10 for unvested stock
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026), converted from SEK at 9.22"
-  short_term_debt: 1220
-  long_term_debt: 3017
-  lease_liabilities: 680
-  cash: 5541
-  short_term_investments: 835
-  operating_cash_needed: 1500
-  minority_interest: 84
-  non_operating_assets: 5430
-
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 900
+  long_term_debt: 2647
+  lease_liabilities: 0     # see notes
+  cash: 4862
+  short_term_investments: 4460   # 732 short-term plus 3728 long-term interest-bearing securities
+  operating_cash_needed: 3481    # see notes
+  minority_interest: 76
+  non_operating_assets: 162     # [Guess] half of small stakes
 history:
-  - {year: 2021, revenue: 25197, net_income: 2461, dividends: 722, buybacks_net: 0, equity_end: 11797, d_and_a: 939, capex: 502, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2022, revenue: 29452, net_income: 2031, dividends: 903, buybacks_net: 0, equity_end: 14620, d_and_a: 1137, capex: 672, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 28563, net_income: -2868, dividends: 975, buybacks_net: 0, equity_end: 10702, d_and_a: 1299, capex: 593, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 26885, net_income: 2, dividends: 976, buybacks_net: 0, equity_end: 10219, d_and_a: 1087, capex: 395, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 25670, net_income: 3083, dividends: 1030, buybacks_net: 0, equity_end: 11866, d_and_a: 966, capex: 409, sbc: , interest_expense: , other_adjustments: 0}
-
+  - {year: 2015, revenue: 26294, net_income: 1438, dividends: 1203, buybacks_net: 0, equity_end: 15602, sbc: 92}
+  - {year: 2016, revenue: 23461, net_income: 181, dividends: 1310, buybacks_net: 0, equity_end: 14888, sbc: 102}
+  - {year: 2017, revenue: 21874, net_income: -3749, dividends: 362, buybacks_net: 0, equity_end: 10319, sbc: 111}
+  - {year: 2018, revenue: 22449, net_income: -692, dividends: 362, buybacks_net: 0, equity_end: 9265, sbc: 68}
+  - {year: 2019, revenue: 24196, net_income: 234, dividends: 479, buybacks_net: 0, equity_end: 8797, sbc: 106}
+  - {year: 2020, revenue: 24750, net_income: 1864, dividends: 639, buybacks_net: 0, equity_end: 9233, sbc: 167}
+  - {year: 2021, revenue: 24739, net_income: 2417, dividends: 735, buybacks_net: 0, equity_end: 11587, sbc: 144}
+  - {year: 2022, revenue: 28914, net_income: 1991, dividends: 895, buybacks_net: 0, equity_end: 14356, sbc: 48}
+  - {year: 2023, revenue: 28051, net_income: -2812, dividends: 969, buybacks_net: 0, equity_end: 10511, sbc: 146}
+  - {year: 2024, revenue: 26400, net_income: 0, dividends: 980, buybacks_net: 0, equity_end: 10043, sbc: 220}
+  - {year: 2025, revenue: 25208, net_income: 3024, dividends: 1012, buybacks_net: 0, equity_end: 11661, sbc: 191}
 assumptions:
-  normalized_owner_earnings: 2600
+  normalized_owner_earnings: 1932
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.03
+  tax_rate: 0.27
+  growth_1_5: 0.025        # [Inference] Dell'Oro sees the market growing 1% a year to 2030; a little more for software
   growth_6_10: 0.02
-  terminal_growth: 0.03
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 0.9        # [Guess]
   holding_years: 5
-  exit_ev_oe: 12
+  exit_ev_oe: 12           # [Guess]
   target_return: 0.20
-  margin_of_safety: 0.35
+  margin_of_safety: 0.35   # 40% is the rule for high risk; 35% because of net cash and because job cuts are already taken off every year
   buy_price_override:

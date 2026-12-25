@@ -120,4 +120,4 @@ loss $6.9bn); COHR, CIEN (cyclical optics, poor 10-yr returns); VSH, TTMI, BHE, 
 ## 5. Lessons from full deep dives
 
 - 2026-12-25 (OLED deep dive): OLED light emitters. Phones are about two thirds converted, so growth needs laptops, tablets and cars. Chinese emitter makers (Summer Sprout first) now sell to all five big Chinese panel makers and earn a 76% gross margin. Profit under licence-plus-material contracts holds catch-up gains that rise when customers are expected to buy less; take them out. OLED: buy $41.53 (was $59.77).
-
+- 2026-12-25 (ERIC deep dive): mobile network gear. Five makers hold 95% of a ~$35B market that fell a fifth in 2022-24 and is seen growing 1% a year to 2030. Patents are about a third of Ericsson's profit; catch-up payments come often and are never sized. Job-cut costs came in all eleven years, so they are a normal cost. Dear memory chips (AI demand) squeeze equipment makers with multi-year prices in 2027: check this for NOK, CIEN, CSCO and others too. ERIC: buy $5.52 (was $8.23). NOK's old study turned euros at ~1.17 dollars; the ECB rate on Dec 24, 2026 was 1.0695, so its numbers need the same check.

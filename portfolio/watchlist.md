@@ -37,7 +37,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EDU](../industries/business_services/EDU/research.md) | business_services | headwind | $44.81 | 2026-12-24 | $59.83 | **$34.63** | 29.4% above | 13.0% | 2.4% | — | EV/OE 10.8x | 2026-12-24 |
 |  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $112.23 | 2026-12-24 | $139.91 | **$86.37** | 29.9% above | 12.5% | 25.1% | — | EV/OE 11.4x | 2026-12-25 |
 |  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.40 | 2026-12-24 | $71.07 | **$40.88** | 30.6% above | 13.5% | 17.7% | 19.2% | P/B 1.41x | 2026-12-24 |
-|  | [ERIC](../industries/tech_hardware/ERIC/research.md) | tech_hardware | neutral | $10.77 | 2026-12-24 | $12.73 | **$8.23** | 30.8% above | 11.3% | 6.9% | — | EV/OE 11.8x | 2026-12-22 |
 |  | [USB](../industries/banks/USB/research.md) | banks | neutral | $53.56 | 2026-12-24 | $68.49 | **$40.85** | 31.1% above | 12.8% | 13.0% | 16.1% | P/B 1.69x | 2026-12-25 |
 |  | [IBOC](../industries/banks/IBOC/research.md) | banks | neutral | $58.72 | 2026-12-24 | $72.88 | **$44.71** | 31.3% above | 13.3% | 15.3% | 21.6% | P/B 1.09x | 2026-12-22 |
 |  | [ITUB](../industries/banks/ITUB/research.md) | banks | neutral | $6.97 | 2026-12-24 | $10.88 | **$5.30** | 31.4% above | 12.9% | 20.5% | 19.3% | P/B 1.82x | 2026-12-22 |
@@ -705,6 +704,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DASH](../industries/internet_platforms/DASH/research.md) | internet_platforms | tailwind | $177.34 | 2026-12-24 | $151.62 | **$90.97** | 94.9% above | 7.1% | — | — | EV/OE 50.3x | 2026-12-22 |
 |  | [TKR](../industries/industrial_machinery/TKR/research.md) | industrial_machinery | neutral | $110.19 | 2026-12-24 | $105.05 | **$56.51** | 95.0% above | 7.1% | 13.6% | 0.4% | EV/OE 16.2x | 2026-12-22 |
 |  | [NU](../industries/consumer_finance/NU/research.md) | consumer_finance | neutral | $13.41 | 2026-12-24 | $17.30 | **$6.88** | 95.0% above | 3.5% | 19.8% | — | P/B 4.53x | 2026-12-22 |
+|  | [ERIC](../industries/tech_hardware/ERIC/research.md) | tech_hardware | neutral | $10.77 | 2026-12-24 | $8.49 | **$5.52** | 95.1% above | 2.0% | 10.8% | — | EV/OE 16.8x | 2026-12-25 |
 |  | [BMO](../industries/banks/BMO/research.md) | banks | neutral | $148.85 | 2026-12-24 | $105.38 | **$76.24** | 95.2% above | 3.8% | 11.4% | 1.9% | P/B 1.86x | 2026-12-22 |
 |  | [CTS](../industries/tech_hardware/CTS/research.md) | tech_hardware | neutral | $60.22 | 2026-12-24 | $52.01 | **$30.82** | 95.4% above | 2.9% | 11.9% | — | EV/OE 19.2x | 2026-12-22 |
 |  | [MAIN](../industries/asset_managers_brokers/MAIN/research.md) | asset_managers_brokers | neutral | $59.56 | 2026-12-24 | $45.25 | **$30.46** | 95.6% above | 3.1% | 17.4% | 3.8% | P/B 1.74x | 2026-12-22 |

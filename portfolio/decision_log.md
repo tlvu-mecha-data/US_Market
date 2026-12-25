@@ -1,5 +1,17 @@
 
 
+## 2026-12-25 — ERIC (Ericsson) — full 10-year deep dive (Duet): Watch, buy $8.23 → $5.52, wait, close to Too hard
+
+- Price $10.77 (Dec 24 close), 95% above. Value ~$8.49 (weak ~$4.39, good ~$13.34), MOS 35%, about 2% a year expected in the base case at a 12x exit, 8% if today's 17x holds, 17% in the good case, -15% in the weak one.
+- Why wait: Networks earned SEK 281bn in 2015-25 and the group only 113bn; net income of eleven years (SEK 37bn) is a tenth of today's market value. The market is flat and AI has made memory chips dear for 2027.
+- Why the number is lower: owner earnings $1.93B, not $2.6B (job-cut costs come every year, 2025 was taken as normal, krona at 9.22 instead of 9.39 earned and 10.51 today); free cash $2.4B, not $5.3B (pension, October dividend and buybacks, running money, SEK 11bn that was not cash).
+- Purchases: SEK 63bn for Vonage and Cradlepoint, about three quarters written off by 2024. The unit still loses money.
+- For it: SEK 60.7bn net cash, first outside China (~37%), software profitable since 2025, margin 15.3% in the last twelve months, first real buyback.
+- Against: Justice Department inquiry into Iraq still open after $1.27B of penalties; five terror-victim suits; patents ~SEK 13.5bn a year with catch-ups whose size is never given.
+- Lesson: check the exchange rate against a central bank, not a data provider's per-share figure; use the period's average rate for profit and today's for cash.
+- To learn from: if gross margin stays at 47% or more through 2027, we were too careful by about $1 a share.
+- Review: Q4 2026 results, second half of January 2027. New charges in the Iraq case = Too hard.
+
 ## 2026-12-25 — IOSP (Innospec) — full 10-year deep dive (Duet): Watch, buy $58.32 → $39.32, wait
 
 - Price $75.88 (Dec 24 close), 93% above. Value ~$64.55 (weak ~$43, good ~$86), MOS 30%, about 1% a year expected in the base case at an 11x exit, 8% if today's 16x holds, 10% in the good case, -12% in the weak one.
