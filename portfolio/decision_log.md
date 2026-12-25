@@ -4987,3 +4987,14 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: check what "adjusted" leaves out each quarter. In 2026 it left out the card-issuer loss, while a changed estimate made staff shares almost free.
 - To learn from: if loans over 90 days late are under 6% by the end of 2027 and EPS is above R$10, Too hard was too careful.
 - Review: early March 2027 (Q4 2026 results and new targets).
+
+## 2026-12-25 — BFH (Bread Financial) — full 10-year deep dive (Duet): Watch, buy $73.87 → Too hard for now, reference $66.09
+
+- Price $87.59 (Dec 24 close), 33% above the reference. Value ~$140 with no cap and a $250M lawsuit cost; ~$100 with the suit lost; ~$55 with a mild 18% cap; MOS 40%, about 12% a year expected with no cap.
+- Why Too hard: a card rate cap (26.8% loan yield; an 18% cap that counts late fees already loses money) and an open $750M lawsuit over the 2021 LoyaltyOne spin-off (~$20 a share, 30% of tangible common equity). Neither can be judged, and a 40% margin does not cover them.
+- Why lower: normal EPS is unchanged (~$12.30 against $12), but $6.59 a share comes off as a guess for the lawsuit, which the Dec 21 look missed.
+- Other findings: running costs twice Synchrony's per $100 of loans; interest and fees written off are another 4.7 per $100 outside the loss rate; payment-protection fees +46%; preferred dividends now ~$30M a year after a third issue at 9.375%; $2.78B of 2016-19 buybacks at ~$189 a share; 3 cents per kept dollar.
+- For it: no loss year in ten, no open order (the last FDIC one ended March 31, 2026), losses 8.2% (2024) to 6.7% (Nov 2026), stress gate passes, buybacks since 2022 at ~$66.
+- Lesson: when a company spun something off and took cash for it, search the courts for the spun-off company's name, not only the parent's.
+- To learn from: if the cap dies in 2027 and the suit settles under $250M, Too hard was too careful (~$80-88 would have been right).
+- Review: late January 2027 (Q4 2026 results, 2027 forecast, any cap bill); March 8, 2027 (Ontario pause ends).

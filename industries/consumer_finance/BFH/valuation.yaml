@@ -5,44 +5,42 @@ ticker: "BFH"
 name: "Bread Financial Holdings, Inc."
 industry: "consumer_finance"
 type: financial
-status: watch
-too_hard_reason: ""
-risk: high                 # Store and co-brand cards for non-prime-leaning shoppers; card yield ~27% (Q3 2026, study) = most exposed
-                           # to the proposed 10% rate cap; partner concentration (top 10 partners); deposits only 53% of funding.
+status: too_hard
+too_hard_reason: "Two yes-or-no events decide the value and we can judge neither: a card rate cap (26.8% loan yield; even an 18% cap that counts late fees turns today's loans into a loss) and an open $750M lawsuit over the 2021 spin-off, equal to 30% of tangible common equity before interest"
+risk: high                 # Store and co-brand cards, 36% of borrowers score 650 or less, ~27% yield, 6-8% losses a year, five partners = 49% of revenue
 tailwind: headwind
-updated: "2026-12-21"
-source: "Webull annual statements FY2016-FY2025 (income, cash flow), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet, indicators; Q3 2026 results release (SEC 8-K exhibit 99.1, Oct 22, 2026); stockstory call summary; Webull price"
-notes: "Deep dive 2026-12-21 (Duet thread). Tangible book per common share $66.95 (release; TCE $2,542m; preferred $201m). Before Nov 2021 the company was Alliance Data (incl. LoyaltyOne, spun off 2021; Epsilon sold 2019), so 2016-2021 history is a different business. equity_end = Webull book per share x diluted shares [Inference]."
+updated: "2026-12-25"
+source: "SEC 10-Ks FY2016-FY2025 (parts), 10-Qs Q1-Q3 2026, 2026 proxy, preferred and monthly credit 8-Ks, FDIC bulletin; court papers (Ontario, Sixth Circuit); Goldman Sachs conference Dec 9, 2026; Kalshi odds via SYF study; Webull price"
+notes: "REFERENCE PRICE ONLY while Too hard, and only if no harsh card rate cap is coming. Full 10-year deep dive 2026-12-25 (Duet). Tangible common book $66.95 (equity 3,437 less preferred 201, goodwill and intangibles 694; 37.96m shares) less $6.59 = our $250M guess for the spin-off lawsuit = $60.36. Normal EPS $12.30 before the lawsuit, $11.09 after. History: net income to common as first reported, 2016-2020 include Epsilon (sold Jul 2019) and LoyaltyOne (spun off Nov 2021). 2023 includes ~$350m after tax from the BJ's loan sale. equity_end 2025 excludes $71m preferred."
 
 market:
   price: 87.59  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 39.3   # Q3 2026 diluted average (release); 37.96m outstanding (Webull)
+  diluted_shares_m: 39.3   # Q3 2026 diluted average (10-Q); 37.96m outstanding
 
 history:
-  - {year: 2016, net_income: 432, dividends: 30, buybacks_net: 780, equity_end: 1702}
-  - {year: 2017, net_income: 789, dividends: 116, buybacks_net: 535, equity_end: 1872}
-  - {year: 2018, net_income: 963, dividends: 125, buybacks_net: 426, equity_end: 2406}
-  - {year: 2019, net_income: 278, dividends: 127, buybacks_net: 964, equity_end: 1698}
-  - {year: 2020, net_income: 214, dividends: 61, buybacks_net: -3, equity_end: 1467}
-  - {year: 2021, net_income: 801, dividends: 42, buybacks_net: -4, equity_end: 2090}
-  - {year: 2022, net_income: 223, dividends: 43, buybacks_net: 0, equity_end: 2270}
-  - {year: 2023, net_income: 718, dividends: 42, buybacks_net: 35, equity_end: 2960}
-  - {year: 2024, net_income: 277, dividends: 43, buybacks_net: 55, equity_end: 3132}
-  - {year: 2025, net_income: 518, dividends: 42, buybacks_net: 242, equity_end: 3591}
+  - {year: 2016, net_income: 516, dividends: 30, buybacks_net: 806, equity_end: 1658}
+  - {year: 2017, net_income: 789, dividends: 116, buybacks_net: 554, equity_end: 1855}
+  - {year: 2018, net_income: 963, dividends: 126, buybacks_net: 443, equity_end: 2332}
+  - {year: 2019, net_income: 278, dividends: 127, buybacks_net: 976, equity_end: 1588}
+  - {year: 2020, net_income: 214, dividends: 60, buybacks_net: 0, equity_end: 1522}
+  - {year: 2021, net_income: 801, dividends: 42, buybacks_net: 0, equity_end: 2086}
+  - {year: 2022, net_income: 223, dividends: 43, buybacks_net: 12, equity_end: 2265}
+  - {year: 2023, net_income: 718, dividends: 44, buybacks_net: 35, equity_end: 2918}
+  - {year: 2024, net_income: 277, dividends: 44, buybacks_net: 55, equity_end: 3051}
+  - {year: 2025, net_income: 518, dividends: 42, buybacks_net: 313, equity_end: 3256}
 
 financial:
-  bvps: 66.95              # tangible book per common share, Q3 2026 (release)
-  sustainable_roe: 0.18    # [Inference] normalized EPS ~$12 / $66.95: TTM EPS $12.67 (ROTCE ~21% with a 6.4% loss rate, improving);
-                           # GAAP ROE 9-28% in 2022-2025 (avg ~16%); assumes no 10% rate cap
-  retention: 0.40          # [Fact] dividend $1.00/yr (~8% of EPS); big buybacks (diluted shares 46.1m Q4 2025 -> 39.3m Q3 2026)
-  eps_normalized: 12.0
-  growth_1_5: 0.04         # [Fact] 2026 outlook: average loans up ~4%, revenue ~5%
-  growth_6_10: 0.04
+  bvps: 60.36              # [Inference] $66.95 tangible book [Fact] less $6.59 lawsuit guess [Guess]
+  sustainable_roe: 0.1837  # [Inference] $12.30 / $66.95: losses 7.0%, one recession in ten years, 26% tax, all three preferreds. NO rate cap assumed
+  retention: 0.22          # [Inference] what 4% loan growth needs (4% / 18.4%)
+  eps_normalized: 11.09    # 18.4% x $60.36
+  growth_1_5: 0.04         # [Inference] 2026: loans about +4% on average; ten-year profit growth was about zero
+  growth_6_10: 0.03
   terminal_growth: 0.03
   discount_rate: 0.10
-  exit_pb: 1.3             # ~7x normalized earnings [Guess]; today 1.27x tangible book, 6.7x TTM EPS
+  exit_pb: 1.3             # 7x normal profit [Guess]; year-end P/E 2022-2025 was 2-11x
   holding_years: 5
   target_return: 0.20
-  margin_of_safety: 0.40
+  margin_of_safety: 0.40   # high risk

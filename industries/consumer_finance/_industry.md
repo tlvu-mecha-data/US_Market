@@ -103,7 +103,7 @@ Backups: EZCORP (EZPW), World Acceptance (WRLD).
 | Synchrony (SYF) (full study Dec 24) | $52.11 (was $59.15) | $63.49 (Dec 23) | 22% above | ~14% (no cap) | Buy price counts only if no harsh cap; $39 or less with a lasting 10-15% cap |
 | Regional Management (RM) (full study Dec 24) | $24.98 (was $26.73) | $29.27 (Dec 24) | 17% above | ~16% | 0.77x tangible book; loans tripled in ten years, pre-tax profit +58%; losses ~12%, debt 4.6x equity; 2026 profit helped by partnership fees booked early |
 | Sallie Mae (SLM) | $12.37 (full deep dive Dec 25; was $13.17) | $15.52 | 25% above | ~14% | 2026 guidance raised in April, cut by a third in October; 37% of 2025 profit was loan-sale gains; study's rough price counted preferred as book |
-| Bread Financial (BFH) | $73.87 | $85.14 | 15% above | ~16% (no cap) | Highest card yield, most exposed to a cap |
+| Bread Financial (BFH) (full study Dec 25) | **Too hard**, reference $66.09 (was $73.87) | $87.59 (Dec 24) | 33% above | ~12% (no cap) | Even an 18% cap that counts late fees loses money; open $750M lawsuit over the 2021 spin-off, ~$20 a share |
 | Ally (ALLY) | $32.29 | $36.96 | 14% above | ~16.5% | Needs 12% ROTCE to hold (5-7% in 2023-25) |
 | OneMain (OMF) | $40.37 | $53.35 | 32% above | ~12% | Pays out almost all profit; EPS flat since 2019 |
 | Enova (ENVA) | $118.28 | $169.45 | 43% above | ~11% | Fast growth, record profit, ~8% of loans written off a quarter |
