@@ -5126,3 +5126,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a fund manager with partners' units, start from the full share count and take ordinary stock pay off the fee profit. "Permanent" money is not permanent when savers can ask for it back each quarter.
 - To learn from: if by the end of 2027 requests are under the limit and our profit is above $0.60 a share, Too hard was too careful.
 - Review: early January 2027 (December withdrawal results), early February 2027 (Q4 results).
+
+## 2026-12-25 — CG (The Carlyle Group) — full 10-year deep dive (Duet): Watch, buy $30.82 → $23.43, wait
+
+- Price $37.11 (Dec 24 close), 58% above. Value $38.95 (weak $19.67, good $62.34), MOS 35%, about 8% a year expected in the base case, 23% in the good one. The 20%-a-year rule sets the buy price. Close to Too hard.
+- Why lower: a normal year is $782M ($2.16 a share), not $1,000M: stock pay is ~$420M, not $240M, and interest was left out. $2,649M of notes was missing; own investments $3,348M count at 65%. Sale at 14x, not 16x.
+- Main finding: at the end of 2023 staff got 60-70% of gains (was about half) and less cash pay. Reported fee profit rose $246M the next year; after stock pay it rose $27M. After stock pay it has grown about 5% a year since 2022.
+- Big funds: the $18.5bn fund of 2018 earns 8% a year after fees against Blackstone's 12%; the next raised $14.8bn against a $22bn goal.
+- $1.86bn of buybacks since 2020 at ~$43 left the count at 354M. Kept money earned ~11 cents per dollar.
+- For it: fees are ~78% of fees plus gains (about half over ten years), money locked in for years, no notes due before 2029, $28bn promised that does not pay fees yet, only ~4% of money in open-ended funds for individuals.
+- Watch: Fortitude is close to a quarter of fee-paying money; withdrawal requests of 15.7% and 11.8% at its loan fund for individuals; guarantees for its own funds are growing; half the CEO's bonus rests on numbers before stock pay.
+- Lesson: for a private-fund manager, take stock pay off fee profit in every year of the table. A jump in fee profit may be pay moved elsewhere, not growth.
+- To learn from: if fee profit passes $1.5bn in 2027 with stock pay still near $420M, this was too careful (~$30 would have been right).
+- Review: early February 2027 (Q4 2026 results).

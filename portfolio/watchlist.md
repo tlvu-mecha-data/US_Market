@@ -22,7 +22,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.27 | 2026-12-24 | $50.01 | **$24.98** | 17.2% above | 15.5% | 16.2% | 24.2% | P/B 0.78x | 2026-12-24 |
 |  | [TAL](../industries/business_services/TAL/research.md) | business_services | headwind | $9.94 | 2026-12-24 | $14.04 | **$8.43** | 18.0% above | 19.5% | -1.8% | — | EV/OE 10.2x | 2026-12-24 |
-|  | [CG](../industries/asset_managers_brokers/CG/research.md) | asset_managers_brokers | neutral | $37.11 | 2026-12-24 | $48.08 | **$30.82** | 20.4% above | 15.1% | — | -78.7% | EV/OE 13.7x | 2026-12-22 |
 |  | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.75 | 2026-12-24 | $165.22 | **$74.35** | 20.7% above | 14.7% | 99.5% | 73.9% | P/B 2.95x | 2026-12-24 |
 |  | [TIMB](../industries/telecom_cable/TIMB/research.md) | telecom_cable | neutral | $19.44 | 2026-12-24 | $29.94 | **$15.95** | 21.8% above | 14.4% | — | 39.4% | EV/OE 9.2x | 2026-12-22 |
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $63.94 | 2026-12-24 | $88.81 | **$52.36** | 22.1% above | 15.1% | 18.1% | 12.1% | P/B 0.98x | 2026-12-24 |
@@ -378,6 +377,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FSBC](../industries/banks/FSBC/research.md) | banks | neutral | $37.45 | 2026-12-24 | $35.93 | **$23.72** | 57.9% above | 8.9% | 20.3% | 6.8% | P/B 1.49x | 2026-12-23 |
 |  | [AVBH](../industries/banks/AVBH/research.md) | banks | neutral | $32.04 | 2026-12-24 | $31.13 | **$20.29** | 57.9% above | 9.5% | 0.0% | -106.9% | P/B 1.18x | 2026-12-23 |
 |  | [BSET](../industries/building_construction/BSET/research.md) | building_construction | neutral | $18.52 | 2026-12-24 | $16.99 | **$11.73** | 57.9% above | 3.1% | 9.6% | — | EV/OE 14.3x | 2026-12-22 |
+|  | [CG](../industries/asset_managers_brokers/CG/research.md) | asset_managers_brokers | neutral | $37.11 | 2026-12-24 | $38.95 | **$23.43** | 58.4% above | 7.8% | 31.6% | 25.1% | EV/OE 16.7x | 2026-12-25 |
 |  | [FLXS](../industries/building_construction/FLXS/research.md) | building_construction | neutral | $58.04 | 2026-12-24 | $67.11 | **$36.63** | 58.5% above | 7.7% | 10.7% | — | EV/OE 11.0x | 2026-12-22 |
 |  | [BOKF](../industries/banks/BOKF/research.md) | banks | neutral | $113.42 | 2026-12-24 | $104.29 | **$71.56** | 58.5% above | 8.9% | 10.8% | 10.5% | P/B 1.17x | 2026-12-22 |
 |  | [MCHB](../industries/banks/MCHB/research.md) | banks | neutral | $12.60 | 2026-12-24 | $11.59 | **$7.95** | 58.5% above | 7.9% | 0.2% | — | P/B 1.09x | 2026-12-23 |
