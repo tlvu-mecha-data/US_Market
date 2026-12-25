@@ -1,52 +1,56 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
-
+# Input for tools/valuation.py. Units: USD millions unless noted; price USD per share; shares millions, diluted.
+# Full 10-year deep dive 2026-12-25. Kept by hand: do NOT regenerate from ../data/assumptions.yaml.
 ticker: "VISN"
 name: "Vistance Networks, Inc."
 industry: "tech_hardware"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high               # what is left of CommScope after selling its cable and connectivity arm to Amphenol and the RUCKUS unit: now almost entirely Aurora (cable-TV broadband access equipment); short record in this shape; a few big cable customers
+status: too_hard
+too_hard_reason: "What Aurora earns after the cable upgrade can't be forecast within a useful range: Comcast is 60% of sales, the company's own profit measure ran $106M to $391M in 2021-25, the 2026 guide was cut twice to $180-200M, Charter's work ends about 2027 and Comcast's 2029-30, the CEO leaves Feb 1, 2027. Worth about $2.71 to $10.29 a share. Reference price $3.24"
+risk: high               # one business, one customer at 60%, upgrade work with an end date; MOS 40%
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and snapshot; CommScope closing release (Jan 12, 2026, via Nasdaq) (data.sec.gov blocked from Duet); Webull price"
-notes: "Second look 2026-12-22 (Duet, mid/small tech lane; marked Too hard earlier for having just sold most of the business). CommScope sold Connectivity and Cable Solutions to Amphenol (Jan 2026), repaid all debt and the Carlyle preferred, renamed itself Vistance Networks, and later sold RUCKUS too; Aurora Networks is now substantially all sales [Reference: company releases]. Q3 2026 (release Nov 5): net sales $319.7M (-5.4% y/y), Aurora operating profit $23.0M, adjusted EBITDA $56.6M, net income from continuing operations $54.7M, operating cash flow -$57.5M, backlog $410M, orders +41%. FY2026 adjusted EBITDA guided $180-200M (lowered: demand pushed into 2027). Cash $683.1M at Sep 30, no debt; a $1.50 special distribution was paid Nov 6 ($16.50 a share returned in 2026). 28.9M shares bought back through Oct 30 ($225M); $350M of authorizations left [Reference]. Share count unclear on Webull (173.3M balance sheet, 194.5M outstanding, 226.9M Q3 diluted average)."
-
+updated: "2026-12-25"
+source: "10-Ks FY2015-FY2025 (key parts), 10-Qs Q1-Q3 2026, results releases, sale 8-Ks, 2026 proxy (in part), calls; Webull prices. See research.md section 12"
+notes: "Full 10-year deep dive 2026-12-25 (Duet). Watch $3.94 -> Too hard, reference $3.24. Only Aurora Networks is left; RUCKUS went to Belden on Jul 1, 2026. $16.50 a share paid out in 2026, all before today's price; no further payout announced. Old look missed ~$95M of dividends owed on staff shares, ~8M shares, and that the upgrade work ends; it also missed a $160M tax refund."
 market:
   price: 4.59  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 200   # ~194.5M outstanding (Webull snapshot) plus ~5M for options and units; balance sheet shows 173.3M, Q3 diluted average 226.9M
-
+  diluted_shares_m: 208   # 203,584,542 on Oct 22 (10-Q cover), ~202M after buybacks to Oct 30, plus ~6M unvested staff shares (dividends owed / payouts per share)
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026), cash cut for the $1.50 special distribution paid Nov 6, 2026"
+  period: "Company guide for 31 Dec 2026, adjusted (30 Sep 2026 cash was 683.1 before the $1.50 payout)"
   short_term_debt: 0
-  long_term_debt: 0
+  long_term_debt: 105        # not a loan: ~80 dividends owed on unvested staff shares after tax relief (86.6 on the books + ~9) + ~25 CEO package and closing costs [Inference/Guess]
   lease_liabilities: 0
-  cash: 423
+  cash: 377.5                # 287.5 middle of the $275-300M year-end guide + 90 (the $100M tax refund due 2027, less 10%)
   short_term_investments: 0
-  operating_cash_needed: 120
+  operating_cash_needed: 75  # ~6% of sales [Guess]
   minority_interest: 0
-  non_operating_assets: 0
-
-history:
-  - {year: 2026, revenue: , net_income: 299, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-
+  non_operating_assets: 0    # net tax assets 241 and Vantiva stake ~12 NOT counted: treated as offsetting unsure tax positions (130 at end-2025) and promises to the buyers
+history:                     # whole CommScope, most of it sold since; does not describe what is left. 2021-23 sales as first reported
+  - {year: 2016, revenue: 4924, net_income: 223, dividends: 0, equity_end: 1394, capex: 68}
+  - {year: 2017, revenue: 4561, net_income: 194, dividends: 0, equity_end: 1648, capex: 69}
+  - {year: 2018, revenue: 4569, net_income: 140, dividends: 0, equity_end: 1757, capex: 82}
+  - {year: 2019, revenue: 8345, net_income: -930, dividends: 0, equity_end: 1836, capex: 104}
+  - {year: 2020, revenue: 8436, net_income: -573, dividends: 0, equity_end: 1397, capex: 121}
+  - {year: 2021, revenue: 8587, net_income: -463, dividends: 0, equity_end: 900, capex: 131}
+  - {year: 2022, revenue: 9228, net_income: -1287, dividends: 0, equity_end: -446, capex: 101}
+  - {year: 2023, revenue: 5789, net_income: -1507, dividends: 0, equity_end: -1863, capex: 53}
+  - {year: 2024, revenue: 1383, net_income: -316, dividends: 0, equity_end: -2229, capex: 25}
+  - {year: 2025, revenue: 1932, net_income: 2284, dividends: 0, equity_end: -1004, capex: 70}
 assumptions:
-  normalized_owner_earnings: 80  # UNLEVERED. Company guides FY2026 adjusted EBITDA $180-200M; less stock pay (~$25M [Guess]) and capex (~$20M) = ~$145M x (1 - 21% tax) = ~$115M; operating profit is far lower ($23M in Q3 after ~$19M amortization), so use ~$80M [Inference]
+  normalized_owner_earnings: 100  # [Inference] guide 190 - stock pay 21 - capex 13 - recurring restructuring 15 = 141, less 24% tax = 107, rounded down
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.02               # [Inference] Wi-Fi 7 upgrades vs cable-TV spending cycles
-  growth_6_10: 0.02
-  terminal_growth: 0.03
+  tax_rate: 0.24
+  growth_1_5: 0.0            # Comcast to 2029-30 offsets Charter ending ~2027 [Inference]
+  growth_6_10: -0.03
+  terminal_growth: 0.0
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.8
+  payout_ratio: 1.0          # needs no growth money
   holding_years: 5
-  exit_ev_oe: 8                 # [Guess]
+  exit_ev_oe: 6              # [Guess] sold near the end of the Comcast work
   target_return: 0.20
-  margin_of_safety: 0.4
-  buy_price_override: 
+  margin_of_safety: 0.40
+  buy_price_override:        # reference only while Too hard

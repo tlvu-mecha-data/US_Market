@@ -1358,7 +1358,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M72 | ~~EVER~~ | internet_platforms | see industry | Duet | done | Watch, buy $19.39 vs $28.67 (~7%/yr) | 2026-12-22 |
 | M73 | ~~OSPN~~ | it_services | see industry | Duet | done | Watch, buy $8.70 vs $26.76 (~-7.5%/yr) | 2026-12-22 |
 | M74 | ~~TASK~~ | it_services | see industry | Duet | done | Watch, buy $4.81 vs $10.08 (~7.5%/yr) | 2026-12-22 |
-| M75 | ~~VISN~~ | tech_hardware | see industry | Duet | done | Second look 2026-12-22: Watch, buy $3.94 vs $4.65 (~13%/yr), checked against the Q3 2026 release (RUCKUS also sold; $1.50 paid Nov 6). Was Too hard for now: just sold most of the business. | 2026-12-22 |
+| M75 | ~~VISN~~ | tech_hardware | see industry | Duet | done | (replaced Dec 25 by DD-VISN: Too hard, reference $3.24) Second look 2026-12-22: Watch, buy $3.94 vs $4.65 (~13%/yr), checked against the Q3 2026 release (RUCKUS also sold; $1.50 paid Nov 6). Was Too hard for now: just sold most of the business. | 2026-12-22 |
 | M76 | ~~UPWK~~ | internet_platforms | see industry | Duet | done | Watch, buy $5.11 vs $7.19 (~11%/yr) Annual-report check 12-22: buy $5.11 held. | 2026-12-22 |
 | M77 | ~~MITK~~ | tech_hardware | see industry | Duet | done | Watch, buy $7.41 vs $17.57 (~-3%/yr) | 2026-12-22 |
 | M78 | ~~YEXT~~ | it_services | see industry | Duet | done | Second look 2026-12-22: Watch, buy $2.30 vs $7.27 (~-3%/yr). Was Too hard: flat revenue, GAAP-profitable only since FY2026. | 2026-12-22 |
@@ -2793,6 +2793,7 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 | DD-OZK | OZK | banks | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 (was Watch, buy $37.97 in FM-65) | 2026-12-25 |
 | DD-STRA | STRA | business_services | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 (was Watch, buy $43.69) | 2026-12-25 |
 | DD-APT | ~~APT~~ | medical_devices | neutral | Duet | done | Done 2026-12-25: Watch, wait, buy $3.46 (was $5.57; price $6.49). Normal operating profit $4.6M, not the $7.3M pace of the last two quarters, which rests on prices raised for an India tariff since cut; goods bought from its Indian venture fell from $5.7M to $0.09M in Q3 with no reason given; one customer 24% of sales; cash counted at 80%; buyback plan ended Dec 15 | 2026-12-25 |
+| DD-VISN | ~~VISN~~ | tech_hardware | neutral | Duet | done | Done 2026-12-25: Too hard, reference $3.24 (was Watch $3.94; price $4.59). RUCKUS is sold too, only Aurora (cable-TV gear) is left; Comcast is 60% of sales, profit guide cut twice, Charter's upgrade ends ~2027 and Comcast's 2029-30, CEO leaves Feb 1. ~$95M of dividends owed on staff shares were missed before | 2026-12-25 |
 
 ## Claude Docs owed, tech & comm large lane (updated 2026-12-25 00:30 UTC)
 Watch names only (Murphy, Dec 24). Dec 24: 16 made; Dec 25: 11 made (BIDU, STM, WDAY, TSEM, Q, PTC, GFS, SNPS, SKM, ON, SPOT), then the shared limit of 100 a day was reached. 43 owed names are now Too hard and get no Doc. 40 Watch Docs still owed, closest to buy first; restart at NOK after 2026-12-26 00:00 UTC:

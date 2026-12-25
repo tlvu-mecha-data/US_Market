@@ -1,5 +1,15 @@
 
 
+## 2026-12-25 — VISN (Vistance Networks, once CommScope) — full 10-year deep dive (Duet): Watch, buy $3.94 → Too hard, reference price $3.24
+
+- Price $4.59 (Dec 24 close), 42% above. Value $5.40 (weak $2.71, good $10.29), MOS 40%, about 10% a year in the base case.
+- What is left: only Aurora, cable-TV network gear. RUCKUS went to Belden on July 1, 2026. All debt and the preferred are repaid.
+- Paid out in 2026: $16.50 a share. Both $4.59 and the old $3.94 are after all of it. Nothing more announced.
+- Why Too hard: Comcast is 60% of sales. Aurora's profit measure ran $106M to $391M in five years, and the 2026 guide was cut twice to $180–200M. Charter's upgrade is mostly done by 2027, Comcast's by 2029–30. The CEO leaves February 1.
+- Changed from the lean pass: 208M shares (was 200M), spare cash $198M (was $303M; ~$95M of dividends are owed on staff shares, partly offset by a $160M tax refund), owner earnings $100M (was $80M), but fading instead of growing.
+- Past purchases: the TE business (2015, $3.0B) was sold inside a $10.5B sale; ARRIS (2019, $7.7B) lost about two thirds.
+- Lesson: after a break-up, use the company's year-end cash guide and look for payouts owed on unvested staff shares. Quarter-end cash less the last payout overstates what holders have.
+
 ## 2026-12-24 — NPB (Northpointe Bancshares) — full deep dive (Duet): Watch at $11.80 → Too hard for now, reference price $12.31
 
 - Price $13.73 (Dec 24 close), 12% above. Value ~$22 (weak ~$10, good ~$28), MOS 40%, about 17% a year expected in the base case, which holds no large fraud.
