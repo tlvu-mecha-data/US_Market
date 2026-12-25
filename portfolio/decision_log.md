@@ -1,5 +1,16 @@
 
 
+## 2026-12-25 — ATAT (Atour Lifestyle) — full deep dive since the 2022 listing (Duet): Watch, buy $28.95 → $22.42, wait
+
+- Price $38.13 (Dec 24 close), 70% above. Value ~$39 (weak ~$20, good ~$58), MOS 40%, about 7% a year expected at a 12x exit, 13% if today's ~18x holds, 17% in the good case, -9% in the weak one.
+- Why wait: older hotels earn less each year (room revenue -4.4% in 2025, -4.2% in Q3 2026) while China's chain hotels added 10.7% more rooms in 2025. All growth comes from new hotels and from bedding.
+- Why the number is lower: RMB 290M of subsidies and tax relief taken out of profit, growth 10%/5% instead of 12%/7%, exit 12x instead of 14x, 32.5% tax counting the 10% on money leaving China, spare cash at 70%.
+- For it: hardly any capital needed, 55% return on start-of-year equity in 2025, almost no debt, about all profit paid out in 2026, no new shares sold since the listing.
+- Against: bedding profit is not published (we estimate ~14% after selling costs); stock pay jumped to RMB 167M in Q3 2026 with no reason given; founder holds 69% of votes; pipeline flat at ~780.
+- Lesson: an average that includes new hotels hides the fall at old ones. Always look for the same-store table.
+- To learn from: if bedding turns out to earn 20% or more after selling costs, we were too careful.
+- Review: Q4 results, mid-March 2027.
+
 ## 2026-12-25 — ERIC (Ericsson) — full 10-year deep dive (Duet): Watch, buy $8.23 → $5.52, wait, close to Too hard
 
 - Price $10.77 (Dec 24 close), 95% above. Value ~$8.49 (weak ~$4.39, good ~$13.34), MOS 35%, about 2% a year expected in the base case at a 12x exit, 8% if today's 17x holds, 17% in the good case, -15% in the weak one.

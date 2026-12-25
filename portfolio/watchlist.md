@@ -43,7 +43,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UMBF](../industries/banks/UMBF/research.md) | banks | neutral | $115.79 | 2026-12-24 | $151.62 | **$88.04** | 31.5% above | 13.3% | 13.1% | 10.8% | P/B 1.27x | 2026-12-25 |
 |  | [NRDS](../industries/it_services/NRDS/research.md) | it_services | headwind | $7.95 | 2026-12-24 | $10.07 | **$6.04** | 31.6% above | 11.3% | — | — | EV/OE 9.3x | 2026-12-22 |
 |  | [PRI](../industries/insurance/PRI/research.md) | insurance | neutral | $261.79 | 2026-12-24 | $321.06 | **$198.80** | 31.7% above | 12.7% | 27.0% | 25.5% | P/B 2.82x | 2026-12-22 |
-|  | [ATAT](../industries/restaurants_leisure/ATAT/research.md) | restaurants_leisure | neutral | $38.13 | 2026-12-24 | $51.40 | **$28.95** | 31.7% above | 12.0% | — | 83.3% | EV/OE 17.5x | 2026-12-22 |
 |  | [CHA](../industries/restaurants_leisure/CHA/research.md) | restaurants_leisure | neutral | $14.01 | 2026-12-24 | $17.71 | **$10.63** | 31.9% above | 11.6% | 666.9% | — | EV/OE 9.4x | 2026-12-22 |
 |  | [MNDY](../industries/software/MNDY/research.md) | software | neutral | $67.58 | 2026-12-24 | $85.40 | **$51.24** | 31.9% above | 12.5% | -1.1% | — | EV/OE 26.0x | 2026-12-25 |
 |  | [ADBE](../industries/software/ADBE/research.md) | software | tailwind | $209.30 | 2026-12-24 | $264.15 | **$158.49** | 32.1% above | 14.2% | 38.3% | — | EV/OE 12.4x | 2026-12-18 |
@@ -478,6 +477,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BRC](../industries/industrial_machinery/BRC/research.md) | industrial_machinery | neutral | $78.22 | 2026-12-24 | $77.72 | **$46.08** | 69.7% above | 10.4% | 16.6% | 22.8% | EV/OE 13.6x | 2026-12-22 |
 |  | [CB](../industries/insurance/CB/research.md) | insurance | neutral | $362.98 | 2026-12-24 | $305.71 | **$213.83** | 69.8% above | 7.0% | 14.6% | 23.7% | P/B 1.90x | 2026-12-18 |
 |  | [GRVY](../industries/it_services/GRVY/research.md) | it_services | neutral | $73.61 | 2026-12-24 | $105.14 | **$43.36** | 69.8% above | 7.1% | 28.3% | 1.1% | EV/OE 2.8x | 2026-12-24 |
+|  | [ATAT](../industries/restaurants_leisure/ATAT/research.md) | restaurants_leisure | neutral | $38.13 | 2026-12-24 | $38.81 | **$22.42** | 70.1% above | 7.0% | 48.2% | 73.5% | EV/OE 19.1x | 2026-12-25 |
 |  | [FMAO](../industries/banks/FMAO/research.md) | banks | neutral | $31.14 | 2026-12-24 | $26.15 | **$18.30** | 70.1% above | 7.1% | — | — | P/B 1.11x | 2026-12-23 |
 |  | [CPF](../industries/banks/CPF/research.md) | banks | neutral | $32.75 | 2026-12-24 | $28.49 | **$19.24** | 70.2% above | 7.0% | 12.8% | 0.4% | P/B 1.44x | 2026-12-23 |
 |  | [UNH](../industries/healthcare_services/UNH/research.md) | healthcare_services | neutral | $350.35 | 2026-12-24 | $418.70 | **$205.67** | 70.3% above | 9.9% | 22.5% | -10.0% | EV/OE 17.3x | 2026-12-19 |

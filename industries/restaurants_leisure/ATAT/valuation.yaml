@@ -1,5 +1,6 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted (converted from RMB at ~7.10 per USD [Inference; TODO exact rate]). Price: USD per ADS. Shares: millions of ADS (1 ADS = 3 ordinary shares [Reference; TODO confirm]).
+# Units: USD millions, converted from yuan (balance sheet and owner earnings at 6.704 per USD, Dec 24, 2026; history at each year's average rate, equity at the year-end rate).
+# Price: USD per ADS. Shares: millions of ADS (1 ADS = 3 Class A shares), full count with options.
 
 ticker: "ATAT"
 name: "Atour Lifestyle Holdings Limited (ADS)"
@@ -7,51 +8,54 @@ industry: "restaurants_leisure"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # China travel cycle and hotel oversupply, Cayman/China structure; MOS 40%
+risk: high                 # room revenue at older hotels falling, bedding profit not published, cash and profit in China; MOS 40%
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2025 (RMB), quarterly to Q3 2026, balance sheet 30 Sep 2026, cash flow FY2023-25. No 20-F or results release read in this lean pass (TODO: ADS ratio, hotel count, retail (sleep products) share of profit, SBC, lease liabilities). SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). Revenue RMB2.15B (2021) -> 2.26B -> 4.67B -> 7.25B -> 9.79B (2025); TTM RMB12.5B. Op. income RMB0.20B (2021) -> 2.31B (2025); TTM RMB2.80B. Net income RMB1.62B (2025), TTM RMB1.94B. Cash + ST investments RMB6.26B, debt RMB0.24B (30 Sep 2026). Dividends RMB0.77B + buybacks RMB0.31B in 2025. ~409M diluted ordinary shares = ~136.5M ADS."
+updated: "2026-12-25"
+source: "Prospectus Nov 2022, 20-Fs FY2022-FY2025 (key parts), Q4 2025 to Q3 2026 releases, Q3 2026 call (summaries); H World and Jinjiang Q3 2026 and trade press as reference only"
+notes: "Full deep dive since the 2022 listing, 2026-12-25 (Duet). Buy price cut from $28.95 to $22.42: RMB 290M of subsidies and tax relief taken out of profit, growth 10%/5% was 12%/7%, exit 12x was 14x, tax 32.5% with the 10% on money leaving China, cash counted at 70% and as it is paid out. ~7% a year expected at $38.13. Same-hotel room revenue -4.2% in Q3 2026; bedding is 41% of sales but keeps ~14% after selling costs."
 
 market:
-  price: 38.13  # USD per share
+  price: 38.13  # USD per ADS
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 136.5
+  diluted_shares_m: 136.5   # 404M basic (Q3 2026 average) + ~6M for options in the money, / 3
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026), RMB converted at ~7.10"
-  short_term_debt: 33
+  period: "Q3 2026 (30 Sep 2026)"
+  short_term_debt: 35       # RMB 237M
   long_term_debt: 0
-  lease_liabilities: 0           # operating leases treated as rent already in costs
-  cash: 881
+  lease_liabilities: 0      # rent is already a cost
+  cash: 937                 # RMB 6,279M: cash 2,747, short-term investments 3,510, restricted 22
   short_term_investments: 0
-  operating_cash_needed: 282     # [Inference] RMB2B for franchisee deposits, member prepayments
-  minority_interest: 0
+  operating_cash_needed: 529     # money owed to suppliers, staff, tax, owners and members net of what it is owed RMB 2,007M (299) + December dividend (69) + 30% cut on the 533 of spare cash (160) [Guess]
+  minority_interest: 0      # RMB -12M
   non_operating_assets: 0
 
-history:
-  - {year: 2021, revenue: 302, net_income: 18, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 319, net_income: 14, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 657, net_income: 104, dividends: 21, buybacks_net: -15, equity_end: , d_and_a: 12, capex: 6, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 1021, net_income: 180, dividends: 61, buybacks_net: -3, equity_end: , d_and_a: 9, capex: 8, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 1379, net_income: 228, dividends: 109, buybacks_net: 44, equity_end: , d_and_a: 8, capex: 12, sbc: , interest_expense: 0, other_adjustments: 0}
-# RMB / 7.10 [Inference]
+history:   # equity_end = attributable to holders. buybacks_net: negative = shares sold for cash (2022 listing)
+  - {year: 2019, revenue: 227, net_income: 9, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 227, net_income: 6, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: , sbc: 0, interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 333, net_income: 22, dividends: 0, buybacks_net: 0, equity_end: 91, d_and_a: 15, capex: 10, sbc: 0, interest_expense: 1, other_adjustments: 0}
+  - {year: 2022, revenue: 336, net_income: 15, dividends: 0, buybacks_net: -56, equity_end: 174, d_and_a: 13, capex: 5, sbc: 24, interest_expense: 1, other_adjustments: 0}
+  - {year: 2023, revenue: 659, net_income: 104, dividends: 21, buybacks_net: 0, equity_end: 291, d_and_a: 12, capex: 6, sbc: 23, interest_expense: 1, other_adjustments: 0}
+  - {year: 2024, revenue: 1008, net_income: 177, dividends: 61, buybacks_net: 0, equity_end: 405, d_and_a: 9, capex: 8, sbc: 5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1362, net_income: 225, dividends: 107, buybacks_net: 46, equity_end: 514, d_and_a: 8, capex: 12, sbc: 18, interest_expense: 1, other_adjustments: 0}
+# D&A 2025 from Webull. 2023 dividends = change in retained earnings.
 
 assumptions:
-  normalized_owner_earnings: 265   # (2026-12-22 fix: interest on cash (~RMB81M pre-tax TTM) taken out, since cash is added separately: ~RMB1.88B; was 273) ~RMB1.94B TTM net income; capex ~ D&A (both tiny); GAAP deducts SBC. [Inference]
+  normalized_owner_earnings: 253   # last-12-months operating profit RMB 2,804M less 290 of subsidies and tax relief = 2,514; x 67.5% after tax; / 6.704. Stock pay (218) is already a cost; interest and gains left out [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.3
-  growth_1_5: 0.12
-  growth_6_10: 0.07
-  terminal_growth: 0.03
+  tax_rate: 0.325                  # 25% in China plus 10% on profit moved out; 32.5% actually paid in the first nine months of 2026
+  growth_1_5: 0.10
+  growth_6_10: 0.05
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.7
+  payout_ratio: 1.0
   holding_years: 5
-  exit_ev_oe: 14
+  exit_ev_oe: 12                   # same as TCOM, EDU, TAL and YMM
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 22.42        # data/value_model.py: 20% a year with each year's profit paid out and the spare cash staying inside
+  expected_return_override: 0.07   # same model at $38.13; the tool counts spare cash as received on day one
