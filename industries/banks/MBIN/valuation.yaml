@@ -1,97 +1,93 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE, after the 3-for-2 split of January 2022:
+# net_income = DILUTED EPS to common, dividends = DPS, equity_end = COMMON book value per share (preferred stock taken out). USD; price USD/share.
 ticker: MBIN
 name: Merchants Bancorp
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'Bank gate 1: apartment loans grew 15-28% a year for five years and 14% more in nine months of 2026; $124M written off in 2025, partly fraud by borrowers; private agreement (MOU) with the FDIC and Indiana on capital and loan concentration since June 2025 with no end told; loans to the developer Pedcor, whose own bank failed on Nov 27, 2026, of unknown size; $145M of loans given more time in one quarter'
 risk: high
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'TTM EPS $6.07 (7.1x), 2025 EPS $3.78; common book about $42.05/share (1.03x) after taking out $551.3m of preferred stock (Webull''s $54.05 includes it), dividend $0.11 a quarter or $0.44 a year
-  (1.0%). 2025 was hit by a $117.8m loan loss provision (vs $24.3m in 2024), mostly in Q4 2025 ($27.8m) and earlier quarters. Q3 2026 EPS $2.06 was helped by non-interest income of $80.8m, against $45.7-47.2m
-  in the three quarters before (I do not know the source; I treat it as partly one-off [Inference]); the other three quarters ran $1.25-1.48. Preferred dividends take about $10.3m a quarter. ROE on total
-  equity 9.7-24.7% 2016-25 (Webull), and about 12-15% on common book in the quarters without the extra fees. Diluted shares rose from 27.1m (2016) to 28.7m (2019), then 43.2m (2020) and 46.0m now; the 2019-20
-  jump is not explained in the data I saw (a stock split restated in only some years is possible), and book per share drops from $22.77 to $18.80 the same year; a $100m buyback runs through 2027. Sept 30,
-  2026: assets $20.9bn, loans $12.2bn, deposits $15.0bn, goodwill $19m and other intangibles $268m (likely mortgage servicing rights [Inference]; tangible common book ~$35.81/share, 1.21x). Operating cash
-  flow swings widely because loans held for sale run through it. Risk screen: Webull''s own news list was empty; news search since Jan 2026 shows earnings beats, analyst target changes (Piper Sandler $68,
-  Morgan Stanley $65) and a Raymond James downgrade (July 1); filings are the usual 10-Qs and 10-K; no going-concern, delisting, reverse split or auditor change seen; I did not read the filings, so the
-  cause of the 2025 losses and the Q3 2026 fee jump are not checked.'
+updated: '2026-12-25'
+source: IPO prospectus 2017, 10-K FY2017-FY2025, 10-Q Mar-Sep 2026, proxies 2018, 2020, 2026 (sec.gov); FDIC call report data and order search; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate. Reference numbers only while Too hard.
+  Book used $42.05 = common equity $1,932.0M at 2026-09-30 (total $2,483M less $551.3M preferred) / 45.94M shares.
+  Normal EPS $4.75 against $6.07 in the last 12 months (about $4.86 without rate-driven gains on servicing rights and rate floors): net interest income $555M, fees $147M, costs $312M,
+  0.45% of $12.3B of loans for losses, tax 22.5%, preferred dividends $41M. Normal ROE 11.3%.
+  Exit P/B 1.0x (was 1.1x) = 8.9 times normal profit. Margin of safety 40% (was 30%). The lean study used Webull book values that included preferred stock and mixed split bases; corrected here.'
 market:
   price: 43.80  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 45.94
+  diluted_shares_m: 45.95
 history:
 - year: 2016
   revenue: null
-  net_income: 1.15
-  dividends: 0
+  net_income: 0.98
+  dividends: 0.13
   buybacks_net: null
-  equity_end: 7.63
+  equity_end: 5.2
 - year: 2017
   revenue: null
-  net_income: 2.28
-  dividends: 0.2
+  net_income: 1.52
+  dividends: 0.13
   buybacks_net: null
-  equity_end: 12.81
+  equity_end: 7.57
 - year: 2018
   revenue: null
-  net_income: 2.07
-  dividends: 0.24
+  net_income: 1.38
+  dividends: 0.16
   buybacks_net: null
-  equity_end: 14.68
+  equity_end: 8.82
 - year: 2019
   revenue: null
-  net_income: 2.37
-  dividends: 0.28
+  net_income: 1.58
+  dividends: 0.19
   buybacks_net: null
-  equity_end: 22.77
+  equity_end: 10.25
 - year: 2020
   revenue: null
   net_income: 3.85
   dividends: 0.21
   buybacks_net: null
-  equity_end: 18.8
+  equity_end: 13.87
 - year: 2021
   revenue: null
   net_income: 4.76
   dividends: 0.24
   buybacks_net: null
-  equity_end: 26.76
+  equity_end: 18.37
 - year: 2022
   revenue: null
   net_income: 4.47
   dividends: 0.28
   buybacks_net: null
-  equity_end: 33.86
+  equity_end: 22.27
 - year: 2023
   revenue: null
   net_income: 5.64
   dividends: 0.32
   buybacks_net: null
-  equity_end: 39.34
+  equity_end: 27.78
 - year: 2024
   revenue: null
   net_income: 6.3
   dividends: 0.36
   buybacks_net: null
-  equity_end: 49.02
+  equity_end: 34.33
 - year: 2025
   revenue: null
   net_income: 3.78
   dividends: 0.4
   buybacks_net: null
-  equity_end: 49.7
+  equity_end: 37.65
 financial:
-  bvps: 42.05
-  sustainable_roe: 0.13
-  retention: 0.9
+  bvps: 42.05  # USD, common only, 2026-09-30
+  sustainable_roe: 0.113
+  retention: 0.90
   terminal_growth: 0.03
-  discount_rate: 0.1
-  exit_pb: 1.1
+  discount_rate: 0.10
+  exit_pb: 1.0
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.3
+  target_return: 0.20
+  margin_of_safety: 0.40

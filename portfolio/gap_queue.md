@@ -237,7 +237,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0225 | ~~NTB~~ | Bank of N.T. Butterfield & Son Ltd | banks | 2,011 | 637 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $32.89 |
 | G-0226 | RDWR | RADWARE LTD | business_services | 2,001 | 327 | yes |  |  |  |  | Duet | done: Too hard |
 | G-0227 | SNDA | SONIDA SENIOR LIVING, INC. | healthcare_services | 1,990 | 648 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0228 | ~~MBIN~~ | Merchants Bancorp | banks | 1,989 | 768 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $34.31 |
+| G-0228 | ~~MBIN~~ | Merchants Bancorp | banks | 1,989 | 768 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $34.31 (replaced Dec 25 by DD-MBIN: Too hard, reference $29.11) |
 | G-0229 | ETON | Eton Pharmaceuticals, Inc. | pharma_biotech | 1,987 | 141 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0230 | FORTY | FORMULA SYSTEMS (1985) LTD | it_services | 1,984 | 2,926 | yes |  |  |  |  | Duet tech large | done: Too hard |
 | G-0231 | ESTA | ESTABLISHMENT LABS HOLDINGS INC. | medical_devices | 1,971 | 264 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |

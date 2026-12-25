@@ -5527,3 +5527,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a company carved out of its main customer, look up the date and terms of each contract with the owner before calling any year normal, and compare the fee with what less friendly customers pay.
 - To learn from: if outside sales pass $40M in 2028 with HCI's fees unchanged, the good case was right and we were too careful.
 - Review: Q4 results and 2027 goals, late February 2027.
+
+## 2026-12-25 — MBIN (Merchants Bancorp) — full 10-year deep dive (Duet): Watch at $34.31 → Too hard for now, reference price $29.11
+
+- Price $43.80 (Dec 24 close), 50% above. Value $49.86 (bear ~$21, bull ~$69), MOS 40%, about 10% a year expected in the base case, 19% in the good one, -3% in the bad one.
+- Why Too hard: the bank has had a private agreement (Memorandum of Understanding) with the FDIC and Indiana since June 30, 2025 on capital and too many loans of one kind. The 2026 quarterly reports do not say that it ended. No public order.
+- $124.1M written off in 2025 against $10.6M in 2024. The company names lower apartment values, second-place loans and fraud by borrowers. Five groups made about 70% of it.
+- New: the developer Pedcor's own bank failed on November 27. Merchants lends to Pedcor's business and has not said how much. The shares fell 12% since.
+- Better on the surface: stopped loans $298M to $180M in a year. But buildings taken over went to $92M, weak loans rose $49M in the last quarter, and $145M of loans were given more time in Q3 alone.
+- Normal EPS $4.75, not $6.07: about $1.20 of the last twelve months came from rate-driven marks (servicing rights, rate floors). ROE 11.3%, not 13%. Exit 1.0x book, not 1.1x.
+- Corrected: the lean study's yearly book values from Webull counted preferred stock and mixed split bases. The book used for the price ($42.05) was right.
+- Kept money: 12 cents a year per dollar since 2016, 4 cents since 2020.
+- Lesson: search every bank's annual report for "Memorandum". A private agreement is never on a regulator's public list. It stood only in the risk factors, and the letters "MOU" in the word list were the only trace later.
+- Lesson: for a bank that sells loans to trusts, look at the bonds it buys back. The worst loans can sit behind a bond and leave the problem-loan total.
+- To learn from: if the agreement ends in 2027 and profit without rate gains passes $6 a share, we were too careful.
+- Review: Q4 results, late January 2027, and the 10-K in late February (MOU, Pedcor, changed loans).

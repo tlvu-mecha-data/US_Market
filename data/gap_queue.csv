@@ -226,7 +226,7 @@ G-0224,NYAX,Nayax Ltd.,software,Software,Nasdaq,"2,016",over $1B,487,yes,,,,,Tru
 G-0225,NTB,Bank of N.T. Butterfield & Son Ltd,banks,Banks,NYSE,"2,011",over $1B,637,yes,,,,,True,Duet (mid/small financials lane),"done: Watch, buy $32.89"
 G-0226,RDWR,RADWARE LTD,business_services,"Business services (payments, security, other)",Nasdaq,"2,001",over $1B,327,yes,,,,,True,Duet,done: Too hard
 G-0227,SNDA,"SONIDA SENIOR LIVING, INC.",healthcare_services,Hospitals and care facilities,NYSE,"1,990",over $1B,648,no,,,,,False,Duet,"done (HC small lane, Too hard)"
-G-0228,MBIN,Merchants Bancorp,banks,Banks,Nasdaq,"1,989",over $1B,768,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $34.31"
+G-0228,MBIN,Merchants Bancorp,banks,Banks,Nasdaq,"1,989",over $1B,768,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $34.31 (replaced Dec 25 by DD-MBIN: Too hard, reference $29.11)"
 G-0229,ETON,"Eton Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,987",over $1B,141,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0230,FORTY,FORMULA SYSTEMS (1985) LTD,it_services,IT services,Nasdaq,"1,984",over $1B,"2,926",yes,,,,,True,Duet tech large,done: Too hard
 G-0231,ESTA,ESTABLISHMENT LABS HOLDINGS INC.,medical_devices,Medical devices and supplies,Nasdaq,"1,971",over $1B,264,no,,,,,False,Duet,"done (HC small lane, Too hard)"
