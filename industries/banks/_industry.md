@@ -128,7 +128,8 @@ BPOP, FBP, CASH (fintech partnerships, high provisions), FCNCA (SVB purchase gai
 **Too hard:** C (open 2020 consent orders on risk controls, 10-yr ROE 7%), KEY and TFC (losses or near-zero ROE in a bad
 year, bond-book losses), ZION and WAL (2023 deposit runs; WAL heavy uninsured/mortgage-warehouse deposits; WAL has since moved
 to Watch, $52.36, see `WAL/research.md`), FLG (former NYCB,
-losses), small banks with big office-property books.
+losses), small banks with big office-property books,
+NPB (one program lending to mortgage companies grew ~4x in under three years on thin capital; reference $12.31, see `NPB/research.md`).
 
 ## 4. Method notes
 

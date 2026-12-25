@@ -1,5 +1,18 @@
 
 
+## 2026-12-24 — NPB (Northpointe Bancshares) — full deep dive (Duet): Watch at $11.80 → Too hard for now, reference price $12.31
+
+- Price $13.73 (Dec 24 close), 12% above. Value ~$22 (weak ~$10, good ~$28), MOS 40%, about 17% a year expected in the base case, which holds no large fraud.
+- Why Too hard: bank gate 1. The program that buys other lenders' home loans went from $1.1B to $4.2B in under three years, and is paid less for each dollar every year (2.79% in 2023, 2.11% in Q3 2026).
+- One loss of ~$96M before tax takes the bank below the capital grade that lets it use $3.0B of brokered deposits, $2.9B of which comes due within three months. The biggest client was up to 12.5% of the program in Feb 2025; no newer figure.
+- The retail arm made about half of 2022-25 profit and is going to CMG for 0.15% of future loans. No past year shows what is left.
+- Regulators: orders of 2008, 2009 and 2011 all ended by July 2016. None open found. The first note missed them.
+- The price number went up a little: normal ROE 12% (was 11%) without the retail arm. Management's 2027 targets would give ~$2.70 a share; we use $2.05.
+- For it: no loss in the program since 2010, loans last ~30 days, 0.79x book, insiders bought a little in October and December.
+- Lesson: for a bank that funds other lenders, ask first how large the biggest client is and how big a loss breaks the "well capitalized" line. Low past losses do not answer that.
+- To learn from: if it earns $2.70 in 2027 with no fraud loss, we were too careful and $12-14 was a fine price.
+- Review: Q4 2026 results, second half of January 2027.
+
 ## 2026-12-25 — INMD (InMode) — full deep dive since the 2019 listing (Duet): Watch, buy $10.51 → $8.87, wait
 
 - Price $12.22 (Dec 24 close), 38% above. Value ~$15.81 (weak ~$8.39, good ~$25.86), MOS 40%, about 10% a year expected before US tax.
