@@ -4833,3 +4833,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: ten-year ROE of 20% came on 7–10% equity to assets and, in 2022-23, on equity cut by bond losses. For a bank, set normal ROE from return on assets and today's capital, not from the ROE average.
 - To learn from: if the $30M of warning-list property loans is cleared without losses, 35% and 1.3x were too careful (~$42).
 - Review: around 20 January 2027 (Q4 2026 results).
+
+## 2026-12-25 — APT (Alpha Pro Tech) — full 10-year deep dive (Duet): Watch, buy $5.57 → $3.46, wait
+
+- Price $6.49 (Dec 24 close), 88% above. Value ~$5.33 (weak ~$2.98, good ~$8.06), MOS 30% → 35%, about 3% a year expected.
+- Why lower: the old price counted all $25.5M of cash and the whole $5.8M Indian stake; growth ties up about 50 cents of stock and bills per new sales dollar, which was left out. Owner earnings $2.7M, not $4.0M.
+- Normal operating profit $4.6M: between the 2022-25 average ($4.0M) and the last 12 months without tariff refunds ($5.2M). The Q2-Q3 2026 pace ($7.3M) rests on clothing prices raised for a 50% India tariff that is now 10%.
+- Main finding: goods bought from Harmony (41.7% owned, about half of all goods until 2025) fell from $5.7M to $0.09M in Q3 2026. Not explained. The same venture was behind the 2022 control weakness; the auditor was changed in September 2026.
+- The venture's profit share adds up to $7.7M since 2005; dividends received $77K.
+- Tariff refund $3.5M: $0.46M in profit so far, ~$2.3M parked in accrued liabilities.
+- One customer: 24% of sales, 53% of unpaid bills. New homes: starts lowest since May 2020 (November 2026); housewrap is ~31% of sales.
+- For it: no debt, profit every year since 2015, shares down 43% in ten years at ~$4.24 on average. But buybacks were only $0.5M in nine months of 2026 and the plan ended Dec 15.
+- Lesson: read the related-party note every quarter, not only once a year. A supplier that vanishes shows there first.
+- To learn from: at $3.46 the company would cost less than its current assets after all debts ($4.35 a share), and it has not traded there in five years. If clothing keeps its 27% margin through 2027, we were too careful.
+- Review: around 10 March 2027 (annual report: Harmony purchases, new auditor's opinion, refund, buyback plan).
