@@ -14,6 +14,7 @@
 | $ earned per $1 kept | not meaningful: it pays out slightly more than its reported profit |
 
 > Labels: **[Fact]** company filings · **[Inference]** ours · **[Reference]** third party, not verified. USD millions unless noted.
+> Claude Doc: https://claude.ai/artifact/AFy1VwSMCMN1iKpoh6kVra (made 2026-12-25 UTC from this study)
 > "Holding" = the listed AB. "The operating partnership" = AllianceBernstein L.P., which runs the business.
 
 ## 0. Summary
