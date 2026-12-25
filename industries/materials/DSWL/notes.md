@@ -11,3 +11,4 @@
 - Factories: $2.0M a year before tax on average FY2017-26, $0.35M in the last 12 months. Plastics loses money every year since FY2022.
 - Correction: the Dec 23 note said plastics lost $1.97M in FY2026 (from the 6-K); the 20-F segment note says $1.75M.
 - sec.gov: the browser and stored copies work; curl is refused. Stored 20-F copies stop at 120,000 characters, inside Item 3 for FY2024-26.
+- 2026-12-24 Claude Doc rewritten to match (same link): Too hard, reference $2.10.
