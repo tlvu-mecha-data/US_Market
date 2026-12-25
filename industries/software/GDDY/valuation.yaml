@@ -5,48 +5,52 @@ industry: "software"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium
-tailwind: tailwind
-updated: "2026-12-22"
-source: "Webull annual statements 2019-2025, Q3 2026 balance sheet, snapshot TTM EPS $7.31; Webull close 2026-12-21"
-notes: "2025: net income 875, operating cash 1,599, capex 24, non-cash items (mostly stock pay) 347, buybacks 1,571. 2023 net income included a ~993 deferred tax benefit. TTM EPS 7.31. Q3 2026: cash 1,120, debt 3,771, goodwill 3,602, equity -139, 122.3m shares."
+risk: medium-high               # renewals are steady, but AI site builders sell names and hosting themselves, .com names are being lost, $3.8B debt with no equity, $170M patent verdict; MOS 35%
+tailwind: neutral
+updated: "2026-12-25"
+source: "10-Ks FY2015-FY2025 (all eleven opened, key parts), 10-Q Sept 2026, proxy Apr 2026, Q3 2026 call, UBS conference Dec 2, 2026 (recap of the Dec 1 investor night), Domain Name Wire (ICANN data); Webull prices"
+notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $82.97 to $60.58: growth 3.5% not 6% (company guides 2027 to low to mid single digits with no price rises), tax at the full 24% (it pays ~2% in cash), sale at 12x not 14x, patent verdict counted, saved tax losses counted once at ~$600M. Customers 20.7M (2021) to 20.5M (Sep 2026) while revenue per customer rose 35%. It lost ~1.0M .com names in 2025 while rivals gained. About 8.5% a year expected at $105.16 on the whole business, ~10% on the shares. With the debt at its own cost the 20% price is ~$76."
 
 market:
   price: 105.16  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 126
+  diluted_shares_m: 123.0  # company's "fully diluted" count on Oct 26, 2026 (Q3 call); 121,274,701 basic on Oct 23
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 15
-  long_term_debt: 3756
+  period: "Q3 2026 (30 Sep 2026), after ~$89M of October buybacks"
+  short_term_debt: 14.9
+  long_term_debt: 3795.8     # principal 3,810.7 in all: 600 at 5.25% Dec 2027, 800 at 3.5% Mar 2029, 1,433.2 loan Nov 2029, 977.5 loan May 2031
   lease_liabilities: 0
-  cash: 1120
+  cash: 1030.8               # 1,119.8 on Sep 30 less ~89 of buybacks to Oct 26
   short_term_investments: 0
-  operating_cash_needed: 300
+  operating_cash_needed: 400
   minority_interest: 0
-  non_operating_assets: 57
+  non_operating_assets: 417.6   # saved tax losses and credits worth ~600 today (845.7 on the books), less the Express Mobile patent verdict ~182 after tax [Inference]
 
 history:
-  - {year: 2023, revenue: 4256, net_income: 1376, dividends: 0, buybacks_net: 1221, equity_end: 60, d_and_a: 171, capex: 77, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 4573, net_income: 937, dividends: 0, buybacks_net: 638, equity_end: 700, d_and_a: 135, capex: 27, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 4952, net_income: 875, dividends: 0, buybacks_net: 1571, equity_end: 210, d_and_a: 117, capex: 24, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 2988.1, net_income: 138.4, dividends: 0, buybacks_net: 458.6, equity_end: 782.1, d_and_a: 209.7, capex: 87.6, sbc: 147.0, interest_expense: 92.1, other_adjustments: 0}
+  - {year: 2020, revenue: 3316.7, net_income: -494.1, dividends: 0, buybacks_net: 541.7, equity_end: -11.8, d_and_a: 202.7, capex: 66.5, sbc: 191.5, interest_expense: 91.3, other_adjustments: 674.7}   # charge for buying out the old owners' tax deal
+  - {year: 2021, revenue: 3815.7, net_income: 242.8, dividends: 0, buybacks_net: 526.0, equity_end: 83.2, d_and_a: 199.6, capex: 51.1, sbc: 207.9, interest_expense: 126.0, other_adjustments: 0}
+  - {year: 2022, revenue: 4091.3, net_income: 352.9, dividends: 0, buybacks_net: 1300.1, equity_end: -329.3, d_and_a: 194.6, capex: 60.1, sbc: 264.4, interest_expense: 146.3, other_adjustments: 0}
+  - {year: 2023, revenue: 4254.1, net_income: 1375.6, dividends: 0, buybacks_net: 1264.4, equity_end: 62.2, d_and_a: 171.3, capex: 77.4, sbc: 296.3, interest_expense: 179.0, other_adjustments: -971.8}   # one-time tax gain
+  - {year: 2024, revenue: 4573.2, net_income: 936.9, dividends: 0, buybacks_net: 668.1, equity_end: 692.1, d_and_a: 135.3, capex: 26.6, sbc: 299.9, interest_expense: 158.3, other_adjustments: -267.4}   # one-time tax gain
+  - {year: 2025, revenue: 4951.1, net_income: 875.0, dividends: 0, buybacks_net: 1601.9, equity_end: 215.1, d_and_a: 116.6, capex: 23.9, sbc: 317.8, interest_expense: 151.0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 1250
+  normalized_owner_earnings: 1134  # before interest: last four quarters' operating income 1,332.5 + write-down of bought businesses 37.7 = 1,370.2, less 24% tax = 1,041; + ~93 of extra customer prepayments at 3.5% growth. Stock pay (290) is already a cost; capex about equals depreciation (~40) [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.06
-  growth_6_10: 0.05
-  terminal_growth: 0.03
+  tax_rate: 0.24
+  growth_1_5: 0.035
+  growth_6_10: 0.025
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 1.0
   holding_years: 5
-  exit_ev_oe: 14
+  exit_ev_oe: 12
   target_return: 0.20
-  margin_of_safety: 0.3
+  margin_of_safety: 0.35
   buy_price_override:

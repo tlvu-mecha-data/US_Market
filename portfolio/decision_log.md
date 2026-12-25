@@ -5464,3 +5464,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - To learn from: if Samsung signs past 2029 on similar terms and operating profit passes $280M by 2028, we were too careful.
 - Review: Q4 results and 2027 guidance, about Feb 18-20, 2027.
 
+## 2026-12-25 — GDDY (GoDaddy Inc.) — full 10-year deep dive (Duet): Watch, buy $82.97 → $60.58, wait
+
+- Price $105.16 (Dec 24 close), 74% above. Value ~$105 (weak $48, good $142), MOS 35% (was 30%), about 8.5% a year on the business, 10% on the shares.
+- Main finding: price did all the growing since 2021. Customers 20.7M to 20.5M, revenue per customer $187 to $253. On December 1-2, 2026 the company guided 2027 to low to mid single digit growth with no price rises built in.
+- .com names fell by ~1.0M in 2025 while cheaper sellers gained. AI brings more names (new .com and .net +23%), but a rival sells them inside the AI site makers.
+- Owner cash ~$1.0B after interest, against ~$1.8B of "free cash flow" shown. The gap: stock pay $290M, ~$260M of tax it does not pay until ~2029, and unusually large customer prepayments.
+- Lean study corrected: 6% growth, a 14x sale and near-zero tax were taken as lasting; the $170M patent verdict was left out.
+- Buybacks: 88M shares at $87 since 2019, but ~40% only replaced shares given to staff; $157 average in 2025. Return on equity with buybacks put back ~14%. About 8 cents a year per dollar kept or spent.
+- Called neutral, not tailwind: AI helps names and hurts websites, and we cannot tell which wins. Close to Too hard.
+- Lesson: for a subscription company, put customers and revenue per customer side by side before choosing growth, and read investor talks given after the last quarterly report. The 2027 guide came five weeks after the Q3 results.
+- To learn from: if 2028 revenue grows 6% or more with more customers and a steady margin, the good case ($92 buy) was right and we were too careful.
+- Review: Q4 2026 results and 2027 guide, late February 2027.
