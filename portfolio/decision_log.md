@@ -5516,3 +5516,14 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: check the company's own shop for discounts. The reports say premium, the sale page says otherwise.
 - To learn from: if 2029 sales reach CHF 5.6B with a 15% or higher operating margin, we were too careful.
 - Review: tariff hearing Jan 25, 2027; Q4 results, about early March 2027.
+
+## 2026-12-25 — XZO (Exzeo Group, Inc.) — full deep dive since the 2025 listing, with HCI's reports back to 2015 (Duet): Watch $10.84 → Too hard for now, reference $6.26
+
+- Price $13.86 (Dec 24 close), 121% above the reference. Value $11.38 (weak $5.42, good $17.67), MOS 40%, about 2% a year expected, 7% if today's fees last.
+- Main reason: buyer and seller are the same people. 95% of sales come from insurers run by HCI, which owns 84% and shares the CEO. Two of them, 87% of sales, can leave on 120-180 days' notice; $44M of fees were waived after Hurricane Ian.
+- Most of 2025's profit jump came from one contract that began ten months before the listing. Operating profit is flat since. The year-end premium goal was cut from $1.55B to about $1.34B in November.
+- Why the number is lower: TypTap's fee taken at 11% of premium, what HCI's reciprocals pay, not ~16% (-$24M a year); spare cash $280M received in year five, not $320M today; growth 3%, not 6%; sold at 10x, not 12x.
+- HCI is the cheaper way to own it (7x earnings, 5.9 Exzeo shares in each HCI share), but stays Too hard for storm risk.
+- Lesson: for a company carved out of its main customer, look up the date and terms of each contract with the owner before calling any year normal, and compare the fee with what less friendly customers pay.
+- To learn from: if outside sales pass $40M in 2028 with HCI's fees unchanged, the good case was right and we were too careful.
+- Review: Q4 results and 2027 goals, late February 2027.

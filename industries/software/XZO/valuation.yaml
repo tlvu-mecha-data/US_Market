@@ -1,53 +1,56 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share.
-
+# Input for tools/valuation.py (Duet, full deep dive 2026-12-25). USD millions; price USD/share.
+# Reasons for every number: research.md section 10. Cases: data/value_model.py
 ticker: "XZO"
 name: "Exzeo Group, Inc."
 industry: "software"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # insurance software (policy, claims, underwriting) spun out of HCI Group, which still owns most of
-                           # it and supplies most of its revenue [Reference]; Florida property insurance exposure
+status: too_hard
+too_hard_reason: "95% of sales come from insurers run by HCI Group, which also owns 84% of Exzeo and shares its CEO. The two insurers behind 87% of sales can leave on 120 to 180 days' notice, $44M of fees were waived after the 2022 hurricane, and most of the 2025 profit jump came from a contract signed ten months before the listing. What Exzeo earns is what HCI decides to pay it, and those insurers carry the storm risk that already put HCI in Too hard. Value runs from about $5 to $18 a share. $6.26 is a reference price only."
+risk: high
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet; data/company_industries.csv (FY2025 revenue $217M, net income $83M)"
-notes: "Deep dive 2026-12-22 (Duet thread, mid caps missed by earlier lists). Revenue ~$222M TTM, GAAP operating profit ~$106.5M TTM (~48%). No debt; cash $116M and long-term investments $234M. Listed in 2026 [Inference: IPO; diluted shares jumped from 48.6M to ~87.5M]. Public float small (~11M shares)."
+updated: "2026-12-25"
+source: "Prospectus (Nov 2025), 10-K FY2025, 10-Qs FY2026, 2026 proxy, HCI Group 10-Ks FY2015-FY2025, read by section (see research.md, Not opened or checked); calls in extracts; Webull close 2026-12-24"
+notes: "Full deep dive 2026-12-25: Watch $10.84 -> Too hard for now, reference $6.26. Owner earnings $61.5M [Inference]: last four quarters' operating profit $106.5M, less $24M if TypTap paid 11% of premium after agents (what HCI's own reciprocals pay) and not ~16%, less 25.5% tax. As reported it is $79M. Listed Nov 5-6, 2025 at $21, not in 2026. Spare cash $280M, not $320M, and counted as received in year five, because no dividend has ever been paid and HCI decides."
 
 market:
   price: 13.86  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 89.5
+  diluted_shares_m: 89.5   # 89.52M out on Oct 30, 2026; 6.35M options at $23 are out of the money
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
+  lease_liabilities: 0            # $6.3M of office leases, left out: rent is already in profit
   cash: 116.4
-  short_term_investments: 233.8   # long-term investments [Inference: securities]
-  operating_cash_needed: 30
+  short_term_investments: 233.8   # US Treasuries at market, $9.4M below cost; $91.5M run 5 to 10 years
+  operating_cash_needed: 70.4     # $30M to run it + $37M of services already paid for + $3.4M October buyback
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: -78.9     # the $280M of spare cash is worth ~$201M if it is only handed out in year five [Inference]
 
-history:
-  - {year: 2025, revenue: 217.0, net_income: 82.7, dividends: 0, buybacks_net: 0, d_and_a: 0.6, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+history:                          # continuing business only (the TypTap insurer went to HCI in July 2024)
+                                  # equity was only 15.5 at the end of 2024, before the listing; left out because it makes return on equity meaningless
+  - {year: 2022, revenue: 45.6, net_income: -42.0, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: 21.4, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 88.3, net_income: 12.9, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: 3.2, sbc: 2.9, interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 133.9, net_income: 26.1, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: 3.3, sbc: 3.3, interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 217.0, net_income: 82.7, dividends: 0, buybacks_net: 0, equity_end: 254.2, d_and_a: , capex: 2.8, sbc: 2.6, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 81  # UNLEVERED. TTM operating profit ~$106.5M × (1 − 24% tax) [Inference]
+  normalized_owner_earnings: 61.5 # (106.5 - 24.0) x (1 - 25.5% tax) [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.24
-  growth_1_5: 0.06               # [Inference] growth depends on outside insurers adopting the software
-  growth_6_10: 0.04
+  tax_rate: 0.255
+  growth_1_5: 0.03                # [Guess] premium handled fell in Q3 2026, HCI expects lower rates, outside sales are ~5%
+  growth_6_10: 0.02
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.5
+  payout_ratio: 0.7               # needs little money to grow, but pays nothing out until late
   holding_years: 5
-  exit_ev_oe: 12                 # [Guess] one dominant related-party customer
+  exit_ev_oe: 10                  # [Guess] one controlling customer
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 6.26        # data/value_model.py: spare cash and yearly profit received only in year five
+  expected_return_override: 0.023 # same script
