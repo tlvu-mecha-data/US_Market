@@ -8,3 +8,4 @@
 - Limits for Too hard: bad loans above 1.5% of loans, reserve under 75% of them, or the property reserve cut again while they rise.
 - To look up next time: call transcripts for the cause of the bad loans; first rate test without the hedges (10-K FY2026); purchase income schedule ($1.8M in Q4 2026, $6.0M in 2027).
 - SEC pages open in a browser, not from the shell. A web fetch stops after 120,000 characters of a 10-K.
+- Claude Doc: none yet (tried 2026-12-25, daily limit on new Docs until 00:00 UTC Dec 26). Text ready in `claude_doc_draft.md`.
