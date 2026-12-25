@@ -7,50 +7,51 @@ industry: "software"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # Brazil-born cloud e-commerce platform for brands and retailers, mostly Latin America;
-                           # dual-class founder control; BRL currency swings
+risk: high                 # growth without currency has stopped; 89% Latin America; founders hold 77% of votes; passive-company tax risk near the buy price
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
-notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue $158M (2022) -> $241M (2025), ~$256M TTM (growth slowed to mid-single digits). GAAP operating profit from -$50M (2022) to ~$34M TTM (~13%). $185M cash and short-term investments, no debt. Shares 191M -> 163M from buybacks."
+updated: "2026-12-25"
+source: "Prospectus (Jul 2021), 20-Fs FY2021-FY2025 by section, Q4 2025-Q3 2026 releases, Q3 2026 accounts, Q2-Q3 2026 calls (summaries), Dec 2, 2026 6-K, SoftBank 13D/A; Webull price; FRED exchange rates"
+notes: "Full deep dive 2026-12-25 (Duet), since the 2021 listing. Buy price $2.43 -> $1.69. Wait, close to Too hard. Subscription growth without currency 15% (Q1 2025) to 0.2% (Q3 2026), Q4 guided to shrink; 2026 goal cut three times. The strong real made 2026's dollar growth and has reversed (5.13 in October, 5.65 on Dec 23). Old customers pay 99.5% of a year ago; customers 2,600 to 2,200 in two years. Operating profit after stock pay $33.9M (12 months), ~$28-29M at today's real. $54.5M of $185M cash is customers' money. Shares 191M to ~162M. Near the buy price it may become a PFIC."
 
 market:
   price: 3.14  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 170.1  # Q3 2026 diluted average
+  diluted_shares_m: 168.5   # 162.9M on Sep 30, 2026, less 1.1M bought in October, plus 6.7M stock grants; options at $4.54 are out of the money
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
+  period: "Q3 2026 (30 Sep 2026), after the October buyback"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 185.1
-  short_term_investments: 0
-  operating_cash_needed: 20
+  lease_liabilities: 10.2
+  cash: 180.4                     # 185.1 less $4.7M of October buybacks
+  short_term_investments: 0       # inside cash above
+  operating_cash_needed: 58.1     # $54.5M customers paid ahead + $3.6M owed for companies bought and claims
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 4.8       # stakes in private companies, $9.6M at half
 
 history:
-  - {year: 2022, revenue: 157.6, net_income: -52.4, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 201.5, net_income: -13.7, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 226.7, net_income: 12.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 240.5, net_income: 20.0, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 125.8, net_income: -60.5, dividends: 0, buybacks_net: 0, equity_end: 327.2, sbc: 18.9, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 157.6, net_income: -52.4, dividends: 0, buybacks_net: 12.2, equity_end: 274.7, sbc: 12.4, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 201.5, net_income: -13.7, dividends: 0, buybacks_net: 35.2, equity_end: 240.3, sbc: 15.6, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 226.7, net_income: 12.0, dividends: 0, buybacks_net: 11.2, equity_end: 255.7, sbc: 16.9, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 240.5, net_income: 20.0, dividends: 0, buybacks_net: 59.1, equity_end: 233.5, sbc: 17.2, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 27  # UNLEVERED. TTM GAAP operating profit ~$34M (stock pay already a cost) × (1 − 20% tax) [Inference]
+  normalized_owner_earnings: 19.4  # No interest in it. 12-month operating profit after stock pay $33.9M, less ~$5M for the weaker real, x (1 - 25% tax),
+                                   # less $3M a year for buying companies [Inference]. See data/model_2026-12-25.py
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.20
-  growth_1_5: 0.08               # [Inference] revenue +6% with margins still rising
-  growth_6_10: 0.05
-  terminal_growth: 0.03
+  tax_rate: 0.25
+  growth_1_5: 0.0804             # [Guess] sales grow only 1% to 4% a year; operating margin goes from 13% (2027) to ~15% (2031)
+  growth_6_10: 0.0692            # [Guess] sales 4% to 3%; margin to 17% (2036)
+  terminal_growth: 0.0154        # = sold at 12x in year ten
   discount_rate: 0.10
   reinvestment_roic:
   payout_ratio: 1.0              # buybacks
   holding_years: 5
-  exit_ev_oe: 14                 # [Guess]
+  exit_ev_oe: 12                 # [Guess] was 14x
   target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

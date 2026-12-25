@@ -5706,3 +5706,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read the pay part of the last annual report of a bank that merges. The payments are only there.
 - To learn from: if the shares pass $113 by the end of 2028 without a fall to our price, we asked too much of a fair bank.
 - Review: Q4 results, second half of January 2027; system move in March 2027.
+
+## 2026-12-25 — VTEX (VTEX) — full deep dive since the 2021 listing (Duet): Watch, buy $2.43 → $1.69, wait
+
+- Price $3.14 (Dec 24 close), 86% above. Value $2.82 (weak ~$1.40, strong ~$4.76), MOS 40%, about 3% a year expected in the middle case, 17% in the strong one, -19% in the weak one. Close to Too hard.
+- Why lower: subscription sales growth without currency went from 15% to 0.2% in seven quarters and Q4 2026 is guided to shrink. The old study used 8% a year.
+- Currency: the strong real gave 2026 its dollar growth. It was 5.13 in October and is 5.65 now. The last twelve months' operating profit of $33.9M would be about $28-29M at today's rate.
+- Cash: $117M is free, not $165M. Customers paid $54.5M of it ahead.
+- For it: no bank debt, no customer above 3% of sales, gross margin 61% to 78% since 2021, shares 191M to ~162M.
+- Against: customers 2,600 to 2,200 in two years with losses not published; founders hold 77% of votes; SoftBank (23%) has begun to sell; each dollar put into growth since 2021 earns ~16 cents.
+- Lesson: for a foreign company read growth without currency, quarter by quarter, before using any growth rate. And look up today's exchange rate, because the last reported quarter can be out of date.
+- Lesson: for a foreign company with much cash, run the PFIC sum at the buy price and not only at today's price. Here it goes from 32% to about 50%.
+- To learn from: if the shares pass $5 by the end of 2028 without a fall to our price, we took a weak Brazilian year for a lasting one.
+- Review: Q4 2026 results and the annual report, late February 2027.

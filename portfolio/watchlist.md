@@ -36,7 +36,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.29 | 2026-12-24 | $44.07 | **$24.34** | 28.6% above | 13.6% | 17.9% | — | EV/OE 10.4x | 2026-12-24 |
 |  | [EDU](../industries/business_services/EDU/research.md) | business_services | headwind | $44.81 | 2026-12-24 | $59.83 | **$34.63** | 29.4% above | 13.0% | 2.4% | — | EV/OE 10.8x | 2026-12-24 |
 |  | [EWBC](../industries/banks/EWBC/research.md) | banks | neutral | $114.85 | 2026-12-24 | $135.52 | **$88.70** | 29.5% above | 13.5% | 17.8% | 20.3% | P/B 1.74x | 2026-12-19 |
-|  | [VTEX](../industries/software/VTEX/research.md) | software | neutral | $3.14 | 2026-12-24 | $4.04 | **$2.43** | 29.5% above | 16.4% | — | — | EV/OE 13.7x | 2026-12-22 |
 |  | [RAVE](../industries/restaurants_leisure/RAVE/research.md) | restaurants_leisure | neutral | $2.45 | 2026-12-24 | $3.15 | **$1.89** | 29.6% above | 12.8% | 43.5% | 10.2% | EV/OE 8.7x | 2026-12-23 |
 |  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $112.23 | 2026-12-24 | $139.91 | **$86.37** | 29.9% above | 12.5% | 25.1% | — | EV/OE 11.4x | 2026-12-25 |
 |  | [SPFI](../industries/banks/SPFI/research.md) | banks | neutral | $37.16 | 2026-12-24 | $44.84 | **$28.58** | 30.0% above | 13.6% | 14.3% | 7.2% | P/B 1.12x | 2026-12-23 |
@@ -627,6 +626,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FNRN](../industries/banks/FNRN/research.md) | banks | neutral | $14.80 | 2026-12-24 | $15.29 | **$7.98** | 85.6% above | 5.7% | 12.5% | 11.5% | P/B 1.16x | 2026-12-23 |
 |  | [OLLI](../industries/retail/OLLI/research.md) | retail | positive | $98.73 | 2026-12-24 | $95.75 | **$53.20** | 85.6% above | 4.4% | 12.1% | -0.3% | EV/OE 23.2x | 2026-12-22 |
 |  | [BSAC](../industries/banks/BSAC/research.md) | banks | neutral | $31.11 | 2026-12-24 | $26.29 | **$16.76** | 85.6% above | 5.0% | 20.1% | 15.5% | P/B 2.97x | 2026-12-22 |
+|  | [VTEX](../industries/software/VTEX/research.md) | software | neutral | $3.14 | 2026-12-24 | $2.82 | **$1.69** | 85.7% above | 2.8% | -2.0% | — | EV/OE 21.2x | 2026-12-25 |
 |  | [SKWD](../industries/insurance/SKWD/research.md) | insurance | neutral | $64.10 | 2026-12-24 | $49.27 | **$34.49** | 85.9% above | 10.2% | 14.4% | — | P/B 2.23x | 2026-12-22 |
 |  | [SNY](../industries/pharma_biotech/SNY/research.md) | pharma_biotech | tailwind | $54.19 | 2026-12-24 | $54.42 | **$29.08** | 86.4% above | 5.8% | — | -15.9% | EV/OE 15.3x | 2026-12-22 |
 |  | [HNI](../industries/building_construction/HNI/research.md) | building_construction | neutral | $50.63 | 2026-12-24 | $53.27 | **$27.17** | 86.4% above | 9.7% | 13.1% | -4.2% | EV/OE 13.8x | 2026-12-22 |
