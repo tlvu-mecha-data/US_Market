@@ -1,55 +1,63 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, both classes together.
+# "year" is the company's fiscal year, which ends in late July (2026 = year to July 25, 2026). FY2021 had 53 weeks.
 
 ticker: "VLGEA"
 name: "Village Super Market, Inc. (Class A)"
 industry: "retail"
 type: operating
-status: watch
-risk: low
+status: too_hard
+too_hard_reason: "The co-op Wakefern must supply at least 85% of what Village sells, owns the ShopRite name, holds about $219M of Village's money and is in court against it. In March 2026 Wakefern asked a court to say it has good cause to push Village out; that demand was dropped in June but was never refused on its merits. A forced exit would bring a large fee and dearer supply, and could wipe out the shares. We can't judge the odds. Reference price $17.94"
+risk: high                 # one supplier that is also lender, bank and opponent in court; ~2.5% operating margin; family control; MOS 40%
 tailwind: neutral
-updated: "2026-12-22"   # filing check 19:40 UTC
-source: "Webull annual FY2021-FY2026 (late July year end) income and balance sheet, cash flow FY2024-FY2026; price Webull pre_close = close 2026-12-21"
-notes: "Deep dive 2026-12-22 (Duet small cap lane). ShopRite member of the Wakefern co-op. Owner earnings ~$46m = FY2026 operating income $64m after 28% tax (D&A ~ maintenance capex); interest on Wakefern notes and cash left out because they are counted separately [Inference]. Class A 10.68m and Class B 4.13m shares counted together (14.81m, matches the 10-Q diluted Class A count 14.56m plus conversions) [Fact: 10-Q]; Sumas family holds the 10-vote Class B. Store leases left out of debt; finance leases counted."
+updated: "2026-12-25"
+source: "10-Ks FY2016-FY2026 (key parts), 10-Q Oct 24 2026, 2026 proxy, Wakefern by-laws and Stockholders' Agreement (exhibits), Big V v. Wakefern (Bankr. D. Del. 2001), BLS food-at-home prices; Webull prices and peers"
+notes: "Full 10-year deep dive 2026-12-25 (Duet). Watch $30.08 -> Too hard for now, reference $17.94. Normal operating profit $58M (ten-year margin 2.4%, last 12 months $59.8M), tax 32% as guided, store spending $47M a year against $37M of depreciation. Cash of $45M runs the stores; the rest and the Wakefern notes count at 75%. Interest on them is left out of owner earnings. Wakefern stock ($32.2M, pledged to Wakefern) counts for nothing. Cases: data/cases.py."
 
 market:
   price: 35.32  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 14.8
+  diluted_shares_m: 14.81   # 10,680,721 Class A + 4,125,045 Class B on Nov 27, 2026 (10-Q cover)
 
 balance_sheet:
-  period: "Q1 FY2027 (24 Oct 2026), checked against the 10-Q"
+  period: "24 Oct 2026 (10-Q)"
   short_term_debt: 0
-  long_term_debt: 51.8      # total debt incl. current $7.9m [Fact: 10-Q Oct 2026]
-  lease_liabilities: 17.7   # finance leases [Fact: 10-Q]
-  cash: 115.6
+  long_term_debt: 54.9           # loans 51.8, notes to Wakefern and a related party 0.5, pension 2.6
+  lease_liabilities: 17.7        # finance leases only. Store leases of $262.7M: the rent is already inside operating profit
+  cash: 115.6                    # of which 97.9 on deposit at Wakefern
   short_term_investments: 0
-  operating_cash_needed: 40
+  operating_cash_needed: 69.175  # 45 to run the stores [Guess] + 8.7 building work done but not paid + 25% off the rest, because owners may not get it
   minority_interest: 0
-  non_operating_assets: 121.3   # Wakefern notes: $81.7m current (due Aug-Sep 2027) + $39.7m (due Feb 2029) [Fact: 10-Q]
+  non_operating_assets: 90.975   # 75% of the 121.3 of Wakefern notes (81.7 due Aug-Sep 2027, 39.7 due Feb 2029)
 
 history:
-  - {year: 2021, revenue: 2030, net_income: 20.0, dividends: 14.4, buybacks_net: , equity_end: 341.5, d_and_a: 34.2, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2022, revenue: 2061, net_income: 26.8, dividends: 13.0, buybacks_net: , equity_end: 372.1, d_and_a: 33.1, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 2167, net_income: 49.7, dividends: 13.2, buybacks_net: , equity_end: 410.2, d_and_a: 34.0, capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 2237, net_income: 50.5, dividends: 13.3, buybacks_net: 2.2, equity_end: 447.6, d_and_a: 35.5, capex: 63.1, sbc: , interest_expense: 4.1, other_adjustments: 0}
-  - {year: 2025, revenue: 2321, net_income: 56.4, dividends: 13.3, buybacks_net: 0, equity_end: 492.0, d_and_a: 36.7, capex: 66.9, sbc: , interest_expense: 3.8, other_adjustments: 0}
-  - {year: 2026, revenue: 2406, net_income: 52.5, dividends: 13.3, buybacks_net: 8.2, equity_end: 527.2, d_and_a: 36.6, capex: 58.2, sbc: , interest_expense: 3.4, other_adjustments: 0}
+  - {year: 2016, revenue: 1634.9, net_income: 25.0, dividends: 12.6, buybacks_net: 1.0, equity_end: 271.7, d_and_a: 24.1, capex: 20.0, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2017, revenue: 1604.6, net_income: 22.9, dividends: 12.8, buybacks_net: 4.1, equity_end: 286.8, d_and_a: 24.5, capex: 27.7, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 1615.0, net_income: 25.1, dividends: 12.9, buybacks_net: 0.6, equity_end: 303.1, d_and_a: 25.0, capex: 35.5, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 1643.5, net_income: 25.5, dividends: 12.9, buybacks_net: 1.1, equity_end: 318.7, d_and_a: 27.3, capex: 28.0, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 1804.6, net_income: 24.9, dividends: 13.0, buybacks_net: 4.4, equity_end: 332.3, d_and_a: 31.7, capex: 54.5, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 2030.3, net_income: 20.0, dividends: 13.1, buybacks_net: 0, equity_end: 341.5, d_and_a: 35.7, capex: 25.2, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 2061.1, net_income: 26.8, dividends: 13.0, buybacks_net: 0.6, equity_end: 372.1, d_and_a: 34.7, capex: 43.3, sbc: , interest_expense: , other_adjustments: 0}   # after a $12.3M pension charge
+  - {year: 2023, revenue: 2166.7, net_income: 49.7, dividends: 13.2, buybacks_net: 3.7, equity_end: 410.2, d_and_a: 35.7, capex: 46.4, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 2236.6, net_income: 50.5, dividends: 13.3, buybacks_net: 2.2, equity_end: 447.6, d_and_a: 35.5, capex: 63.1, sbc: , interest_expense: 4.1, other_adjustments: 0}
+  - {year: 2025, revenue: 2320.7, net_income: 56.4, dividends: 13.3, buybacks_net: 0, equity_end: 492.0, d_and_a: 36.7, capex: 58.8, sbc: , interest_expense: 3.8, other_adjustments: 0}
+  - {year: 2026, revenue: 2405.7, net_income: 52.5, dividends: 13.3, buybacks_net: 8.2, equity_end: 527.2, d_and_a: 36.6, capex: 53.7, sbc: , interest_expense: 3.4, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 43   # TTM operating income $59.8m (Q1 FY2027 down 30%) x (1 - 28%); interest income left out [Fact: 10-Q; Inference]
+  normalized_owner_earnings: 29.64  # [Inference] 58 less 32% tax + 37.2 depreciation - 47 store spending. See data/cases.py
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.28
-  growth_1_5: 0.03
-  growth_6_10: 0.03
+  tax_rate: 0.32
+  growth_1_5: 0.02
+  growth_6_10: 0.02
   terminal_growth: 0.02
   discount_rate: 0.10
-  reinvestment_roic: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.85
   holding_years: 5
-  exit_ev_oe: 11
+  exit_ev_oe: 10
   target_return: 0.20
-  margin_of_safety: 0.25
-  buy_price_override:
+  margin_of_safety: 0.40
+  buy_price_override:              # reference only while Too hard
