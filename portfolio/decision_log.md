@@ -5358,3 +5358,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a bank that buys with shares, use common book with goodwill in it. Tangible book makes every purchase look free.
 - To learn from: if 2027 comes in at ~$1.80 with low losses, $13.59 was already the 20% price and we were too careful.
 - Review: Q4 2026 results, second half of January 2027.
+
+## 2026-12-25 — BZ (Kanzhun, BOSS Zhipin) — full deep dive since 2019 (Duet): Watch, buy $12.22 → $9.45, wait
+
+- Price $15.45 (Dec 24 close), 63% above. Value $15.75 (weak $9.64, good $22.22), MOS 40%, about 7% a year expected.
+- Best margin of the Chinese platforms studied (34% after stock pay), but growth is fading: 32%, 24%, 12%, ~10%, with 5-7% guided for Q4 2026.
+- Main finding, missed before: $495M of interest-free convertible notes priced Dec 8 2026, due Dec 14 2027, with $180M of shares bought back at HK$56.25. The parent got no dividend from China in 2023-25, so payouts have come from money raised abroad.
+- Cash RMB 22.9B, but $2.48B spare after the dividend, prepaid service and the notes; counted at 70%.
+- Q3 2026 operating profit rose 23%, only ~5% without last year's write-down.
+- Net profit swings with a stake in a company listed in January 2026: +614, +1,466, −1,444 (RMB M). Left out.
+- $0.9B of buybacks since 2022 did not lower the share count. Founder got 49.5M free shares (RMB 2.04B) and sold ~$110M in September 2026.
+- PFIC: cash was 49.5% of value on average in 2026 by our sum, and would be ~67% at $10. Any Chinese company bought cheaply enough for our rule is likely to cross that line.
+- Lesson: read the filings after the last quarterly report. The notes came two weeks after the Q3 release and are in no quarterly table.
+- To learn from: if price rises for posts stick and profit grows 10% or more in 2027, 6% growth was too careful (~$10-11 would have been right).
+- Review: mid-March 2027 (Q4 2026 results).

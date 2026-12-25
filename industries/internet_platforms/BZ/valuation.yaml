@@ -1,6 +1,6 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted (converted from Chinese yuan at ~7.1 per USD [Assumption]). Price: USD per ADS.
-# Shares: millions of ADS (1 ADS = 2 ordinary shares), diluted.
+# Units: USD millions, converted from yuan (balance sheet and owner earnings at 6.704 per USD, Dec 24, 2026; history at each year's approximate average rate, equity at year-end rate).
+# Price: USD per ADS. Shares: millions of ADS (1 ADS = 2 ordinary shares), full count with options and share awards.
 
 ticker: "BZ"
 name: "KANZHUN LIMITED"
@@ -8,51 +8,53 @@ industry: "internet_platforms"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # runs BOSS Zhipin, China's largest online recruiting app [Reference]; Chinese company held through an
-                           # offshore (VIE) structure; regulators reviewed it in 2021-2022; hiring swings with China's economy
-tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet, in CNY (data.sec.gov blocked from Duet); Webull price"
-notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue CNY 4.26B (2021) -> 8.27B (2025), ~8.96B TTM. GAAP operating profit TTM ~CNY 3.02B (~34%) with stock pay kept as a cost. Non-operating results swing a lot (investment gains of ~CNY 1.6B in Q2 2026, losses of ~CNY 1.3B in Q3 2026), so they are left out. CNY 20.3B cash and short-term investments plus CNY 3.5B long-term investments; no debt. Employers prepay (~CNY 5.0B other current liabilities, mostly deferred revenue), so CNY 1.0B of cash is held back as needed for operations."
+risk: high                 # revenue growth fading to 5-7%; past stop on new sign-ups; 93% of revenue in contract-held company; founder has ~59% of votes; at the edge of PFIC; MOS 40%
+tailwind: neutral          # hiring keeps moving online, but China's labor force is shrinking and AI may cut office jobs
+updated: "2026-12-25"
+source: "424B4 June 2021, 20-Fs FY2021-FY2025 (key parts), Hong Kong listing document Dec 2022, 424B5 July 2025, Hong Kong annual report 2025, Q1-Q3 2026 releases, Dec 2026 6-Ks (convertible notes, share returns); Webull statements and price; press as reference only"
+notes: "Full deep dive since 2019 (listed 2021), 2026-12-25 (Duet). Buy price cut from $12.22 to $9.45: growth 6%/3% was 8%/5% as Q4 2026 guidance is +5-7%; cash counted at 70% after the dividend, money employers paid ahead and the new $495M convertible notes due Dec 2027, which the earlier look missed; tax 22% was 18%. ~7% a year expected at $15.45. Close to the PFIC line in 2026, and over it at our buy price."
 
 market:
   price: 15.45  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 460    # ~920M diluted ordinary shares / 2
+  diluted_shares_m: 461.9    # 445.8M outstanding Dec 16, 2026 plus options and share awards at $15.45
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 0
+  period: "Q3 2026 (30 Sep 2026), plus the December notes and buyback"
+  short_term_debt: 504     # $495M zero-coupon notes, repaid at 101.76% on Dec 14, 2027; swap price ~$17.33 an ADS
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 2859               # CNY 20,296M / 7.1
+  lease_liabilities: 0      # rent is already a cost
+  cash: 3728               # RMB 22,912M of cash, deposits, notes and bank products, plus $310M left from the notes after the $180M buyback and costs
   short_term_investments: 0
-  operating_cash_needed: 141  # CNY 1,000M / 7.1
+  operating_cash_needed: 1480    # October dividend 231, paid ahead by employers 514, and a 30% cut on the 2,478 of spare cash: dollars at 90%, yuan at 60% [Guess]
   minority_interest: 0
-  non_operating_assets: 395   # CNY 3,502M long-term investments / 7.1 x 80%
+  non_operating_assets: 76  # listed stake RMB 694M at 60%, unlisted stakes RMB 192M at half
 
-history:
-  - {year: 2021, revenue: 600, net_income: -151, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 635, net_income: 15, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 838, net_income: 155, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 1036, net_income: 223, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 1164, net_income: 385, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+history:   # equity_end = attributable to holders. buybacks_net: negative = shares sold for cash (2021 listing, 2025 Hong Kong offer)
+  - {year: 2019, revenue: 145, net_income: -73, dividends: 0, buybacks_net: -144, equity_end: , d_and_a: 3, capex: 9, sbc: 5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 282, net_income: -137, dividends: 0, buybacks_net: -418, equity_end: 504, d_and_a: 6, capex: 20, sbc: 95, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 660, net_income: -166, dividends: 0, buybacks_net: -997, equity_end: 1675, d_and_a: 12, capex: 40, sbc: 298, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 670, net_income: 16, dividends: 0, buybacks_net: 99, equity_end: 1688, d_and_a: 21, capex: 51, sbc: 103, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 841, net_income: 155, dividends: 80, buybacks_net: -21, equity_end: 1891, d_and_a: 37, capex: 135, sbc: 149, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1022, net_income: 220, dividends: 0, buybacks_net: 203, equity_end: 2037, d_and_a: 70, capex: 119, sbc: 159, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1151, net_income: 381, dividends: 77, buybacks_net: -308, equity_end: 2864, d_and_a: 93, capex: 17, sbc: 127, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 349 # UNLEVERED. TTM operating profit ~CNY 3.02B x (1 - 18% tax) = ~CNY 2.48B ≈ $349M [Inference]
+  normalized_owner_earnings: 351   # last-12-months operating profit RMB 3,018M x 78% after tax / 6.704. Stock pay (823) is already a cost; interest and gains left out because cash and stakes are counted [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.18
-  growth_1_5: 0.08               # [Inference] revenue +18% a year 2021-2025; ~+15% TTM; hiring tied to China's economy
-  growth_6_10: 0.05
+  tax_rate: 0.22                   # ~18-19% in 2026 without investment gains, plus ~4% on profit moved out of China
+  growth_1_5: 0.06                 # [Guess] revenue +12% (2025), ~+10% (2026), Q4 guidance +5-7%
+  growth_6_10: 0.03
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.6              # dividends (~3.3% yield) and buybacks
+  payout_ratio: 1.0
   holding_years: 5
-  exit_ev_oe: 12                 # [Guess] China discount
+  exit_ev_oe: 12                   # same as EDU, TAL, YMM and TCOM
   target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override:
+  buy_price_override: 9.45         # data/value_model.py: value $15.75 less 40%; the 20%-a-year test gives $9.46
+  expected_return_override: 0.072  # same model at $15.45, $450M a year paid out; the tool counts spare cash as received on day one
