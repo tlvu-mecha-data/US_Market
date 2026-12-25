@@ -1,5 +1,7 @@
 # Deep dive order: Watch names by distance to buy price
 
+Owner of the full deep dives on this list: **Duet** (Murphy, Dec 24: one list, no double work). Claimed in the research queue as DD- rows on 2026-12-25 for ranks up to 160 (BCSF, CIG, COLM, ZTS, CCNE, ranks 121-160, and GNE, FRME, JD in progress). US_Market: skip these.
+
 Updated: 2026-12-24 (Webull close 2026-12-24 for all 1,895 Watch names; CUVL in AUD). Smallest gap first; below the buy price first of all.
 Left out: names with a full 10-year deep dive already (GNTX, BBD, KSPI, PKBK, WAL, LZB, TAL, SYF, VIPS, GRVY, INVA, MOMO), names done or running now (OPRA, EDU, NATR, PDD, RM), Too hard (DECK, VIPS, ETD), Rejected, left out by the safety check, Mesa Labs and Rigel.
 
