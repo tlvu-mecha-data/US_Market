@@ -31,7 +31,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NTES](../industries/media_entertainment/NTES/research.md) | media_entertainment | neutral | $112.54 | 2026-12-24 | $148.16 | **$88.90** | 26.6% above | 15.3% | 24.1% | 56.3% | EV/OE 11.0x | 2026-12-22 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | headwind | $50.85 | 2026-12-24 | $76.67 | **$40.16** | 26.6% above | 12.6% | 4.9% | 17.4% | EV/OE 8.2x | 2026-12-25 |
 |  | [GDDY](../industries/software/GDDY/research.md) | software | tailwind | $105.16 | 2026-12-24 | $153.53 | **$82.97** | 26.7% above | 14.9% | 843.3% | -110.4% | EV/OE 12.9x | 2026-12-22 |
-|  | [OLED](../industries/tech_hardware/OLED/research.md) | tech_hardware | neutral | $75.89 | 2026-12-24 | $85.38 | **$59.77** | 27.0% above | 12.0% | — | 7.7% | EV/OE 14.2x | 2026-12-22 |
 |  | [HBAN](../industries/banks/HBAN/research.md) | banks | neutral | $13.59 | 2026-12-24 | $16.54 | **$10.69** | 27.2% above | 13.9% | 10.8% | 28.7% | P/B 1.00x | 2026-12-25 |
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.44 | 2026-12-24 | $71.03 | **$40.37** | 27.4% above | 13.9% | 12.5% | — | P/B 1.01x | 2026-12-25 |
 |  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $103.33 | **$59.76** | 27.5% above | 12.5% | 40.6% | 28.5% | EV/OE 13.1x | 2026-12-24 |
@@ -610,6 +609,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RBCAA](../industries/banks/RBCAA/research.md) | banks | neutral | $75.29 | 2026-12-24 | $65.34 | **$41.37** | 82.0% above | 5.7% | 11.2% | 17.2% | P/B 1.40x | 2026-12-23 |
 |  | [BCH](../industries/banks/BCH/research.md) | banks | neutral | $37.40 | 2026-12-24 | $31.11 | **$20.49** | 82.6% above | 5.4% | 24.9% | 14.3% | P/B 3.24x | 2026-12-22 |
 |  | [CTRE](../industries/real_estate/CTRE/research.md) | real_estate | neutral | $39.86 | 2026-12-24 | $33.84 | **$21.82** | 82.6% above | 7.7% | — | — | EV/OE 21.3x | 2026-12-22 |
+|  | [OLED](../industries/tech_hardware/OLED/research.md) | tech_hardware | neutral | $75.89 | 2026-12-24 | $63.89 | **$41.53** | 82.7% above | 1.8% | 17.1% | 15.8% | EV/OE 17.5x | 2026-12-25 |
 |  | [AMTM](../industries/business_services/AMTM/research.md) | business_services | neutral | $24.93 | 2026-12-24 | $31.90 | **$13.63** | 82.9% above | 10.5% | 4.4% | — | EV/OE 11.4x | 2026-12-22 |
 |  | [GFF](../industries/conglomerates/GFF/research.md) | conglomerates | neutral | $95.44 | 2026-12-24 | $83.86 | **$52.16** | 83.0% above | 7.2% | — | — | EV/OE 16.5x | 2026-12-21 |
 |  | [LSTR](../industries/transportation/LSTR/research.md) | transportation | neutral | $149.49 | 2026-12-24 | $125.68 | **$81.69** | 83.0% above | 5.4% | 28.8% | -33.3% | EV/OE 18.6x | 2026-12-22 |

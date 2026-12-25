@@ -116,3 +116,8 @@ loss $6.9bn); COHR, CIEN (cyclical optics, poor 10-yr returns); VSH, TTMI, BHE, 
   (46%); CSCO trimmed ~5%. Apple, Motorola, Garmin, Fabrinet, Napco taken at TTM.
 - TODOs: Apple non-current marketable securities (~$70bn used), Amphenol Q3 2026 debt, Arista Q3 2026 securities,
   Garmin long-term securities. None changes the decision (all far above buy prices).
+
+## 5. Lessons from full deep dives
+
+- 2026-12-25 (OLED deep dive): OLED light emitters. Phones are about two thirds converted, so growth needs laptops, tablets and cars. Chinese emitter makers (Summer Sprout first) now sell to all five big Chinese panel makers and earn a 76% gross margin. Profit under licence-plus-material contracts holds catch-up gains that rise when customers are expected to buy less; take them out. OLED: buy $41.53 (was $59.77).
+

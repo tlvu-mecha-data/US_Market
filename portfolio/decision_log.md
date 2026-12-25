@@ -5449,3 +5449,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a bank with a trading arm, search the news for the regulator's name together with "capital" and "review". The annual report's legal note named neither matter.
 - To learn from: if both reviews close quietly and Barclays earns over 14% on tangible equity in 2028, the shares could return ~19% a year from here and we were too careful.
 - Review: 2026 results and annual report, February 2027.
+
+## 2026-12-25 — OLED (Universal Display) — full 10-year deep dive (Duet): Watch, buy $59.77 → $41.53, wait
+
+- Price $75.89 (Dec 24 close), 83% above. Value $63.89 (weak ~$39, good ~$96), MOS 35%, about 2% a year expected in the base case, 17% in the good one, -16% in the weak one.
+- Growth stopped in 2021: sales +2.7% a year since, operating profit $227.6M to $217.4M. Net income rose because interest went from $0.5M to $39.7M. Without interest each kept dollar earned about 3 cents.
+- Why the number is lower: normal operating profit $205M, not $225M (catch-up gains of $16.7M taken out, material margin falling); $10M a year still tied up in stock and unbilled sales; growth 3.5%, 3% and 2%, not 5%, 4% and 3%; free cash $739M, not $853M (start-up stakes, pension); margin 35%, not 30%.
+- Main risk: the largest customer, taken to be Samsung, is 46% of sales and its deal ends December 2027. Summer Sprout, founded by former scientists of the company, sells the same kinds of material to all five big Chinese panel makers. China sales -13% in nine months of 2026.
+- Blue was promised for 2024 and is not sold in volume. Counted at nothing.
+- For it: no debt, 35% margins, every large customer signed again after the basic patents ended in 2017-20; LG Display to the end of 2030.
+- Not Too hard, because income has already lasted six years past the basic patents. It becomes Too hard if Samsung does not renew or takes a second maker.
+- Lesson: with contracts that mix licence and product, look for "cumulative catch-up". Here bad news on demand lifts sales. Check unbilled sales against prepayments too: $162M prepaid in 2020 became $104M unbilled in 2026.
+- Lesson: "investments" on a balance sheet can hold private stakes. Read the fair value note before calling it cash.
+- To learn from: if Samsung signs past 2029 on similar terms and operating profit passes $280M by 2028, we were too careful.
+- Review: Q4 results and 2027 guidance, about Feb 18-20, 2027.
+

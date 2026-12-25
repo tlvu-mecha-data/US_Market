@@ -1,57 +1,59 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share.
-
+# Input for tools/valuation.py. USD millions unless noted. Edited by hand; do not regenerate.
 ticker: "OLED"
 name: "Universal Display Corporation"
 industry: "tech_hardware"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # phosphorescent OLED materials and patent licenses for phone, TV and laptop screens; a few big
-                           # customers (Samsung, LG, BOE); key patents age over time
+risk: medium-high          # was medium: one customer brings about 45% of sales and its deal ends Dec 2027; Chinese makers now sell the same kinds of material; margin on materials falling
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
-notes: "Deep dive 2026-12-22 (Duet thread, mid caps missed by earlier lists). Revenue $617M (2022), $576M (2023), $648M (2024), $651M (2025), ~$628M TTM. Operating profit $267M, $217M, $239M, $249M, ~$217M TTM (~35%). No debt; cash and investments $903M ($433M short-term + $470M long-term). Dividend $2.00 a year; buybacks cut shares to 45.3M. Q3 2026 included ~$30M other income [one-off]."
-
+updated: "2026-12-25"
+source: "10-K FY2015 to FY2025 (SEC), Q3 2026 10-Q, 2026 proxy, Webull price; 2026 calls and Chinese rivals from third parties"
+notes: "Full 10-year deep dive 2026-12-25 (Duet). Owner cash 155.0 = normal operating profit 205 (last 12 months 217.4 less 16.7 of catch-up gains = 201, plus a little recovery) less 19.5% tax, less 10
+  for money tied up in stock and unbilled sales. No interest in it. Stock pay (~28) is already a cost. Patent buying (~20 a year over ten years) is about the amortisation already in profit.
+  operating_cash_needed 125.9 = running cash 60 + pension owed 57.4 less tax (45.9) + October 2026 buyback 20. non_operating_assets 36.5 = half of 73.0 of stakes in nine private start-ups.
+  Not counted: Korean tax claim (57.5 receivable, 15.7 owed to the US if it is won)."
 market:
   price: 75.89  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 45.8
-
+  diluted_shares_m: 45.5   # 45.02M on Oct 23, 2026 plus about 0.5M for unvested stock
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 433.5
-  short_term_investments: 469.6   # long-term investments (marketable securities) [Inference]
-  operating_cash_needed: 50
+  lease_liabilities: 0     # about 18, paid through costs
+  cash: 93.4
+  short_term_investments: 734.6   # 340.0 short-term plus 394.6 long-term US government bonds; the other 75.0 of "investments" is start-up stakes and notes
+  operating_cash_needed: 125.9    # see notes
   minority_interest: 0
-  non_operating_assets: 0
-
+  non_operating_assets: 36.5      # [Guess] half of the start-up stakes
 history:
-  - {year: 2022, revenue: 616.6, net_income: 208.8, dividends: 57, buybacks_net: 0, d_and_a: 17.5, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 576.4, net_income: 202.0, dividends: 67, buybacks_net: 0, d_and_a: 16.0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 647.7, net_income: 221.6, dividends: 76, buybacks_net: 0, d_and_a: 18.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 650.6, net_income: 241.9, dividends: 86, buybacks_net: 0, d_and_a: 18.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-
+  - {year: 2015, revenue: 191.0, net_income: 14.7, dividends: 0, buybacks_net: 0, equity_end: 466.8, capex: 5.1, sbc: 10.5}
+  - {year: 2016, revenue: 198.9, net_income: 48.1, dividends: 0, buybacks_net: 0, equity_end: 528.5, capex: 7.3, sbc: 13.1}
+  - {year: 2017, revenue: 335.6, net_income: 103.9, dividends: 5.7, buybacks_net: 0, equity_end: 659.1, capex: 29.8, sbc: 14.9}
+  - {year: 2018, revenue: 247.4, net_income: 58.8, dividends: 11.3, buybacks_net: 0.5, equity_end: 690.5, capex: 25.4, sbc: 16.8}
+  - {year: 2019, revenue: 405.2, net_income: 138.3, dividends: 18.9, buybacks_net: 0.6, equity_end: 811.4, capex: 30.1, sbc: 17.7}
+  - {year: 2020, revenue: 428.9, net_income: 133.4, dividends: 28.4, buybacks_net: 0, equity_end: 912.7, capex: 28.0, sbc: 28.3}
+  - {year: 2021, revenue: 553.5, net_income: 184.2, dividends: 37.9, buybacks_net: 0, equity_end: 1099.9, capex: 43.2, sbc: 36.3}
+  - {year: 2022, revenue: 616.6, net_income: 210.1, dividends: 57.0, buybacks_net: 0, equity_end: 1275.4, capex: 42.5, sbc: 29.9}
+  - {year: 2023, revenue: 576.4, net_income: 203.0, dividends: 66.7, buybacks_net: 0, equity_end: 1447.2, capex: 59.8, sbc: 24.1}
+  - {year: 2024, revenue: 647.7, net_income: 222.1, dividends: 76.2, buybacks_net: 0, equity_end: 1616.5, capex: 42.6, sbc: 30.0}
+  - {year: 2025, revenue: 650.6, net_income: 242.1, dividends: 85.5, buybacks_net: 34.1, equity_end: 1761.0, capex: 56.5, sbc: 28.2}
 assumptions:
-  normalized_owner_earnings: 185 # UNLEVERED. Operating profit ~$225M (average of 2023-2025 and TTM) × (1 − 18% tax) ≈ $185M;
-                                 # interest income left out because the cash is counted separately [Inference]
+  normalized_owner_earnings: 155.0
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.18
-  growth_1_5: 0.05               # [Inference] OLED moving into laptops, tablets and cars
-  growth_6_10: 0.04
-  terminal_growth: 0.03
+  tax_rate: 0.195
+  growth_1_5: 0.035        # [Inference] sales grew 2.7% a year from 2021 to Sep 2026; new laptop and tablet lines help, cheaper prices and Chinese makers hurt
+  growth_6_10: 0.03
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.8
+  payout_ratio: 0.85       # [Guess]
   holding_years: 5
-  exit_ev_oe: 15                 # [Guess]
+  exit_ev_oe: 12           # [Guess]
   target_return: 0.20
-  margin_of_safety: 0.30
+  margin_of_safety: 0.35
   buy_price_override:
