@@ -4975,3 +4975,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a boom sits inside the averaging window, leave it out and check profit per unit, not margin.
 - To learn from: if the operating margin is back above 7% by 2028 without a lumber spike, $350M was too careful (about $59 would have been right).
 - Review: second half of February 2027 (Q4 2026 results).
+
+## 2026-12-25 — STNE (StoneCo) — full deep dive back to 2016 (Duet): Watch, buy $6.40 → Too hard for now, reference $5.39
+
+- Price $7.61 (Dec 24 close), 41% above the reference. Value ~$9.40 (weak ~$2.60), MOS 40%, about 10% a year expected in dollars.
+- Why lower: exchange rate R$5.65 not R$5.17, diluted shares, a real that loses 3.5% a year, and the tax on payouts. 18% in reais is 12.9% in dollars.
+- Gate 1 fails: loans R$0.3bn to R$4.1bn in under three years, over 90 days late 5.0% to 9.9% in a year. Against the loans of a year earlier, a quarter are seriously bad. The same kind of lending failed in 2021.
+- The company cut its 2026 targets in November (EPS R$9.1-9.5, was R$10.8-11.4) and withdrew 2027, already cut 29% in March. Gross profit fell 8% in Q3 although funding got cheaper.
+- Other findings: owners put in ~R$12bn, ten years of profit add up to ~R$2.3bn; ~R$5.6bn lost on Linx (paid R$6.7bn, sold for R$3.3bn) and Banco Inter shares; 65M shares bought back at ~R$69 against ~R$43 now; card issuers owe it 4.5x its equity; own net cash only $0.32 a share; PFIC risk has gone up, says the company.
+- In its favour: ~6x normal profit, capital 27% against a 17% minimum, 27% fewer shares since 2021, R$200-250M a year for each point off the policy rate.
+- Lesson: check what "adjusted" leaves out each quarter. In 2026 it left out the card-issuer loss, while a changed estimate made staff shares almost free.
+- To learn from: if loans over 90 days late are under 6% by the end of 2027 and EPS is above R$10, Too hard was too careful.
+- Review: early March 2027 (Q4 2026 results and new targets).

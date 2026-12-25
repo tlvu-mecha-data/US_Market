@@ -1,33 +1,42 @@
-# Input for tools/valuation.py (Duet tech lane, foreign listings). Valued as a financial: StoneCo funds early payout of card sales
-# to merchants and runs a digital bank, so its balance sheet is mostly card receivables funded by payables to merchants and debt.
-# History is PER SHARE in USD (BRL converted at ~5.4 per USD [Assumption]): net_income = diluted EPS before discontinued items.
+# Input for tools/valuation.py. History in BRL millions, IFRS. Edited by hand; do not regenerate.
 ticker: STNE
 name: StoneCo Ltd.
 industry: it_services
 type: financial
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'Bank gate 1: loans went from R$0.3bn to R$4.1bn in under three years while loans over 90 days late doubled to 9.9%, after the first lending try failed in 2021; payments profit is falling; the company cut its 2026 targets and withdrew its 2027 targets in November 2026'
 risk: high
 tailwind: neutral
-updated: '2026-12-22'
-source: StoneCo 3Q26 earnings release (Form 6-K, SEC, retrieved 2026-11-13 copy) and Webull annual statements FY2021-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet in BRL (data.sec.gov blocked from Duet); Webull price and book value per share
-notes: Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Brazilian card-payment and banking company for small and mid-sized merchants. Profit from continuing operations BRL 1.55B (2023) to 2.36B (2025); 2024 had a BRL 3.5B write-down on the software unit it sold. TTM profit ~BRL 2.1B excluding a ~BRL 1.2B tax benefit in Q1 2026, on ~BRL 9.1B equity (ROE ~23%). Heavy buybacks (diluted shares 313M in 2023 to 234M in Q3 2026). Checked 2026-12-22 against the 3Q26 6-K - equity R$9,107.6M of which R$2,035.3M intangibles (22%); 227.9M weighted shares; adjusted ROE 23.5% (3Q26), 21.1% (9M26); credit portfolio R$4.1B (+78% y/y), NPL over 90 days 9.92% (up from 8.60%), cost of risk 20.1%; R$3.08B dividend paid in 2Q26 after the July 2025 Linx software sale and ~R$2.8B of buybacks in the last twelve months, so equity is shrinking and adjusted net cash fell to R$421M. Valued on tangible book.
+updated: '2026-12-25'
+source: 20-F FY2018 to FY2025, IPO prospectus of October 2018, 6-K results Q2 and Q3 2026 (SEC), Webull price
+notes: 'Full deep dive back to 2016, 2026-12-25 (Duet). Reference numbers only while Too hard. History in BRL millions; net_income is total
+  net profit (2016-2023 attributable to owners), including the software write-down of 2024; buybacks_net is NEGATIVE where shares were sold (2018 4,229; 2020 7,833 less 76 bought).
+  The financial inputs below are in US DOLLARS AFTER CURRENCY LOSS AND BRAZILIAN PAYOUT TAX, so the ROE is not the reported one. In reais: ROE 18% on
+  start-of-year total book, payout 70%, book growth 5.4% a year; the real loses 3.5% a year [Guess]; 9% average tax on payouts leaving Brazil.
+  That becomes 12.92% a year in dollars, of which 14% is book growth (1.8%) and 86% is cash (11.1%). Book $6.89 = R$9,107.6M owners equity (Sep 30, 2026, with
+  R$2,035M intangibles and R$2,802M deferred tax) / 234.0M diluted shares / R$5.65. Exit 1.0x book is about 5.6 times profit, the same multiple as PAGS.
+  Webull book per share uses another exchange rate, do not use it.'
 market:
   price: 7.61  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 228
+  diluted_shares_m: 234.0
 history:
-- {year: 2021, revenue: null, net_income: -0.81, dividends: 0.0, buybacks_net: null, equity_end: null}
-- {year: 2022, revenue: null, net_income: -0.31, dividends: 0.0, buybacks_net: null, equity_end: null}
-- {year: 2023, revenue: null, net_income: 0.92, dividends: 0.0, buybacks_net: null, equity_end: null}
-- {year: 2024, revenue: null, net_income: 1.24, dividends: 0.0, buybacks_net: null, equity_end: null}
-- {year: 2025, revenue: null, net_income: 1.60, dividends: 0.0, buybacks_net: null, equity_end: 7.10}
+- {year: 2016, revenue: 440, net_income: -119.8, dividends: 0, buybacks_net: null, equity_end: 587}
+- {year: 2017, revenue: 767, net_income: -108.7, dividends: 0, buybacks_net: null, equity_end: 483}
+- {year: 2018, revenue: 1579, net_income: 301.2, dividends: 0, buybacks_net: -4229, equity_end: 5093}
+- {year: 2019, revenue: 2576, net_income: 803.2, dividends: 0, buybacks_net: 0, equity_end: 5973}
+- {year: 2020, revenue: 3320, net_income: 854.1, dividends: 0, buybacks_net: -7757, equity_end: 14992}
+- {year: 2021, revenue: 4824, net_income: -1358.8, dividends: 0, buybacks_net: 989, equity_end: 13594}
+- {year: 2022, revenue: 9589, net_income: -519.4, dividends: 0, buybacks_net: 0, equity_end: 12950}
+- {year: 2023, revenue: 12055, net_income: 1592.1, dividends: 0, buybacks_net: 293, equity_end: 14676}
+- {year: 2024, revenue: 13258, net_income: -1515.2, dividends: 0, buybacks_net: 1587, equity_end: 11827}
+- {year: 2025, revenue: 14154, net_income: 2339, dividends: 0, buybacks_net: 2987, equity_end: 10995}
 financial:
-  bvps: 6.00                  # TANGIBLE book: R$9,107.6M equity - R$2,035.3M intangibles = R$7,072M / 227.9M shares / ~5.17 BRL per USD (rate implied by Webull's book per share)
-  sustainable_roe: 0.22       # on tangible book; adjusted ROE 21-23.5% on total book (~28% on tangible), cut for rising credit losses
-  retention: 0.3
-  terminal_growth: 0.03
+  bvps: 6.89
+  sustainable_roe: 0.1292   # dollars, after currency loss and payout tax (18% in reais)
+  retention: 0.142
+  terminal_growth: 0.0184
   discount_rate: 0.1
   exit_pb: 1.0
   holding_years: 5

@@ -92,7 +92,7 @@ PagBank gives small shops card machines and pays them early for card sales. The 
 | Payment volume, Q3 2026 | +1.2% | +5.1% (cards −2.7%) | not compared |
 | Profit, Q3 2026 on a year | +5.3% | −15.5% (adjusted) | not compared |
 
-**Warning:** the Stone file (STNE, buy $6.40) uses the same old exchange rate and no yearly currency loss, so its buy price is probably too high too. Not changed here. TODO: redo it the same way.
+**Update 2026-12-25:** the Stone file (STNE) was redone the same way: Too hard for now, reference price $5.39 (was $6.40).
 
 ## 4. Brazil's interest rate
 
