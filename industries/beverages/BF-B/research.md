@@ -1,6 +1,6 @@
 # Brown-Forman (BF-B) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
+Claude Doc: https://claude.ai/artifact/SVAfwFxyoG3nLffBKWNueE
 
 ## 1. The answer
 **Watch. Buy price $10.47 vs $27.28 (Dec 21 close); about 2% a year at today's price.** Intrinsic about $18. Jack Daniel's is a great brand with high returns on capital, but sales and profit have shrunk for three years and the company itself expects lower profit this year.

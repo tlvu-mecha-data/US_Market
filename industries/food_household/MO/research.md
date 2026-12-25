@@ -1,7 +1,7 @@
 # Altria Group, Inc. (MO) — research
 
 Updated: 2026-12-22 · Industry: food_household (tobacco; headwind) · Outcome: **Watch, buy price $29.94** (price $75.80, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 25)
+Claude Doc: https://claude.ai/artifact/CF2Hg2CUZLmaVcamKwP54K
 
 ## 1. The answer
 A cash machine that pays out everything (dividend $4.44, 5.9% yield, plus buybacks), but US cigarette volume falls ~5% a year
