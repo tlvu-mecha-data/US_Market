@@ -5614,3 +5614,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read the "subsequent events" note. The company said nothing of the tower on its call eight days before it signed.
 - To learn from: if the orders end in 2027 and profit passes $1.85 a share without tax credits, we were too careful.
 - Review: Q4 results, second half of January 2027.
+
+## 2026-12-25 — MBWM (Mercantile Bank Corporation) — full 10-year deep dive (Duet): Watch, buy $40.63 → $32.01, wait
+
+- Price $52.13 (Dec 24 close), 63% above. Value $50 (weak $28, good $68), MOS 35% (was 25%), risk medium (was low), about 8% a year expected.
+- Main finding: 60% of deposits are above the insured limit, and 105 customers hold about $2.0B, a third of the money (77 customers and $1.3B in mid-2024).
+- 2008-11: about $108M written off, 5.8% of loans, three losing years, no dividend for more than two years. Bought money was 71.5% of funding then and is 5% now.
+- For it: almost no loan losses since 2013, tangible book per share $16.61 to $37.81 since 2015, shares up only 6%, no order, bond losses already in book.
+- Normal EPS $4.60, not $5.61: $3.6M of reserves given back in twelve months, a ~17% tax rate from energy credits, costs up 25% in a year. If everything stayed as good as today ($5.86), the buy price would still be only ~$36.
+- Kept dollar earned 17 cents (13 on normal profit). Eastern Michigan Bank (Dec 2025, $95.8M) hasn't lifted profit per share yet.
+- Corrected: the lean study named the wrong CEO, left out two special dividends and did not mention the large depositors or 2008-11.
+- Lesson: read a bank's own slides for the number of large depositors. The uninsured share alone hides how few people hold it.
+- Lesson: search the latest 10-K and 10-Q for "memorandum" (nothing found here).
+- To learn from: if a full year with normal loan losses brings more than $5.50 a share, we were too careful.
+- Review: December-quarter results, about January 19-20, 2027.

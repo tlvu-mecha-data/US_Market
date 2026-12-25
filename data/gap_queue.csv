@@ -399,7 +399,7 @@ G-0397,ORIC,"Oric Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasda
 G-0398,CAC,CAMDEN NATIONAL CORP,banks,Banks,Nasdaq,900,$300M-$1B,268,yes,5808596,,,,False,Duet (mid/small financials lane),"done: Watch, buy $32.81"
 G-0399,FBYD,"Falcon's Beyond Global, Inc.",restaurants_leisure,"Leisure, gaming and fitness",Nasdaq,895,$300M-$1B,31,no,2192021,,,,False,Duet,left out (safety check)
 G-0400,BFST,"Business First Bancshares, Inc.",banks,Banks,Nasdaq,891,$300M-$1B,356,yes,5155629,,,,False,Duet (mid/small financials lane),"done: Watch, buy $19.03"
-G-0401,MBWM,MERCANTILE BANK CORP,banks,Banks,Nasdaq,887,$300M-$1B,272,yes,7929094,,,,False,Duet (mid/small financials lane),"done: Watch, buy $40.63"
+G-0401,MBWM,MERCANTILE BANK CORP,banks,Banks,Nasdaq,887,$300M-$1B,272,yes,7929094,,,,False,Duet (mid/small financials lane),"done: Watch, buy $32.01 (full deep dive 2026-12-25; was $40.63)"
 G-0402,PRME,"Prime Medicine, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,885,$300M-$1B,9,no,16457036,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0403,REF,Reformation Inc.,apparel_luxury,Apparel and textiles,NYSE,881,$300M-$1B,591,yes,15419765,,,,False,US_Market,done: Too hard
 G-0404,CTKB,"Cytek Biosciences, Inc.",industrial_machinery,Measurement and test instruments,Nasdaq,878,$300M-$1B,208,no,8323708,,,,False,Duet,"done (HC small lane, Too hard)"

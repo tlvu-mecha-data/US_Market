@@ -32,7 +32,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HBAN](../industries/banks/HBAN/research.md) | banks | neutral | $13.59 | 2026-12-24 | $16.54 | **$10.69** | 27.2% above | 13.9% | 10.8% | 28.7% | P/B 1.00x | 2026-12-25 |
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.44 | 2026-12-24 | $71.03 | **$40.37** | 27.4% above | 13.9% | 12.5% | — | P/B 1.01x | 2026-12-25 |
 |  | [HLNE](../industries/asset_managers_brokers/HLNE/research.md) | asset_managers_brokers | neutral | $76.21 | 2026-12-24 | $103.33 | **$59.76** | 27.5% above | 12.5% | 40.6% | 28.5% | EV/OE 13.1x | 2026-12-24 |
-|  | [MBWM](../industries/banks/MBWM/research.md) | banks | neutral | $52.13 | 2026-12-24 | $61.47 | **$40.63** | 28.3% above | 13.8% | 15.2% | 19.7% | P/B 1.21x | 2026-12-23 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.29 | 2026-12-24 | $44.07 | **$24.34** | 28.6% above | 13.6% | 17.9% | — | EV/OE 10.4x | 2026-12-24 |
 |  | [KBDC](../industries/asset_managers_brokers/KBDC/research.md) | asset_managers_brokers | neutral | $12.12 | 2026-12-24 | $13.47 | **$9.43** | 28.6% above | 14.0% | 14.3% | 36.4% | P/B 0.77x | 2026-12-23 |
 |  | [NCDL](../industries/asset_managers_brokers/NCDL/research.md) | asset_managers_brokers | neutral | $11.26 | 2026-12-24 | $13.46 | **$8.75** | 28.7% above | 17.8% | 7.2% | — | P/B 0.66x | 2026-12-23 |
@@ -397,6 +396,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AMP](../industries/asset_managers_brokers/AMP/research.md) | asset_managers_brokers | neutral | $484.98 | 2026-12-24 | $578.06 | **$298.28** | 62.6% above | 7.9% | 65.6% | — | EV/OE 13.2x | 2026-12-25 |
 |  | [PNR](../industries/industrial_machinery/PNR/research.md) | industrial_machinery | neutral | $66.57 | 2026-12-24 | $70.95 | **$40.92** | 62.7% above | 10.7% | — | 11.2% | EV/OE 15.7x | 2026-12-22 |
 |  | [QNBC](../industries/banks/QNBC/research.md) | banks | neutral | $40.65 | 2026-12-24 | $45.40 | **$24.97** | 62.8% above | 8.1% | 12.6% | 2.0% | P/B 1.20x | 2026-12-23 |
+|  | [MBWM](../industries/banks/MBWM/research.md) | banks | neutral | $52.13 | 2026-12-24 | $49.68 | **$32.01** | 62.8% above | 8.1% | 15.2% | 19.7% | P/B 1.21x | 2026-12-25 |
 |  | [ONTO](../industries/semiconductors/ONTO/research.md) | semiconductors | tailwind | $168.72 | 2026-12-24 | $169.73 | **$103.61** | 62.8% above | 7.9% | — | -15.8% | EV/OE 23.4x | 2026-12-22 |
 |  | [CRUS](../industries/semiconductors/CRUS/research.md) | semiconductors | tailwind | $109.31 | 2026-12-24 | $111.83 | **$67.10** | 62.9% above | 8.4% | 18.1% | 63.1% | EV/OE 12.9x | 2026-12-18 |
 |  | [YETI](../industries/apparel_luxury/YETI/research.md) | apparel_luxury | neutral | $32.31 | 2026-12-24 | $31.28 | **$19.83** | 62.9% above | 7.8% | 34.1% | 1.8% | EV/OE 16.4x | 2026-12-22 |

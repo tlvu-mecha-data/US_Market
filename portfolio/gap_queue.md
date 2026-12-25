@@ -410,7 +410,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0398 | ~~CAC~~ | CAMDEN NATIONAL CORP | banks | 900 | 268 | yes | 5,809K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $32.81 |
 | G-0399 | FBYD | Falcon's Beyond Global, Inc. | restaurants_leisure | 895 | 31 | no | 2,192K |  |  |  | Duet | left out (safety check) |
 | G-0400 | ~~BFST~~ | Business First Bancshares, Inc. | banks | 891 | 356 | yes | 5,156K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $19.03 |
-| G-0401 | ~~MBWM~~ | MERCANTILE BANK CORP | banks | 887 | 272 | yes | 7,929K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $40.63 |
+| G-0401 | ~~MBWM~~ | MERCANTILE BANK CORP | banks | 887 | 272 | yes | 7,929K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $32.01 (full deep dive 2026-12-25; was $40.63) |
 | G-0402 | PRME | Prime Medicine, Inc. | pharma_biotech | 885 | 9 | no | 16,457K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0403 | REF | Reformation Inc. | apparel_luxury | 881 | 591 | yes | 15,420K |  |  |  | US_Market | done: Too hard |
 | G-0404 | CTKB | Cytek Biosciences, Inc. | industrial_machinery | 878 | 208 | no | 8,324K |  |  |  | Duet | done (HC small lane, Too hard) |
