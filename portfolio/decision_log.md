@@ -1,5 +1,17 @@
 
 
+## 2026-12-25 — IOSP (Innospec) — full 10-year deep dive (Duet): Watch, buy $58.32 → $39.32, wait
+
+- Price $75.88 (Dec 24 close), 93% above. Value ~$64.55 (weak ~$43, good ~$86), MOS 30%, about 1% a year expected in the base case at an 11x exit, 8% if today's 16x holds, 10% in the good case, -12% in the weak one.
+- Why wait: fuel additives earn ~60% of the profit and grow ~3% a year; the rest swings. Operating profit before one-offs is $159M, about 2019's $150M, with $327M kept since then.
+- Why the number is lower: owner earnings $108M, not $140M (the provider's "normalized" EPS of $6.13 for 2025 against the company's own $5.27); growth 3%, exit 11x, 20% of cash for growth and purchases, 15% off spare cash.
+- The 2022-23 oilfield boom was one Mexican customer ($265M of sales in 2023) that stopped in 2024. Counted at zero.
+- Purchases: $280M in ten years. Huntsman's soap ingredients ~13 cents per dollar after tax; Independence and QGP weak.
+- For it: no debt, $252M cash, profit every year, UK pension gone. Against: lead additive for planes ends by 2030-32; managers own 1.45%; $40.2M bribery settlement in 2010.
+- Lesson: never take a data provider's normalized profit without the company's own reconciliation beside it. And look at interest income against the cash shown: $2.0M in nine months on ~$250M is low.
+- To learn from: if personal care is back at its 2022 profit in 2028 ($95M), we were too careful by about $6 a share.
+- Review: Q4 2026 results, mid-February 2027.
+
 ## 2026-12-25 — NEXN (Nexxen) — full 10-year deep dive (Duet): Watch at $8.28 → Too hard for now, reference price $6.73
 
 - Price $10.66 (Dec 24 close), 58% above. Value ~$11.23 (weak ~$5, good ~$21), MOS 40%, about 4% a year expected in the base case, 27% in the good one, -19% in the weak one.

@@ -1,54 +1,63 @@
-# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
-# OE basis: [Inference] normal net income ~150 (adjusted EPS ~$6.0-6.2 in 2023-25 x 25M shares; 2024 GAAP had a $155M
-# one-off charge, 2025 $43M) + depreciation ~44 - upkeep capex ~55 (capex 62-77 in 2023-25 includes plant expansion)
-# = ~140, close to TTM EPS $5.66 x 25M. No debt, so firm and shareholder earnings are about the same.
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full deep dive 2026-12-25 (Duet, for Murphy). Reasons for every number: research.md section 6. Sums: data/ten_year.py, cases: data/cases.py.
+
 ticker: IOSP
 name: Innospec Inc.
 industry: materials
 type: operating
 status: watch
 too_hard_reason: ''
-risk: low
+risk: medium               # no debt and a profit every year, but operating profit before one-offs halved in 2020 and one oilfield customer worth $265M of sales vanished in 2024
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price; checked 2026-12-22 against the Q3 2026 results release (8-K Ex. 99.1)
-notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Specialty chemicals in three parts, fuel
-  additives, personal care and home care ingredients, and oilfield chemicals [Reference]. No debt and $252M cash (Sep 2026)
-  [Fact]. Oilfield sales are the swing part.
+updated: '2026-12-25'
+source: "10-Ks FY2015-FY2025 and 10-Q Q3 2026 (sec.gov), Q3 2026 release and calls, 2026 proxy; Webull price"
+notes: "Full 10-year deep dive 2026-12-25: buy price cut from $58.32 to $39.32. Fuel additives earn about 60% of the profit before head office costs. The 2023 oilfield boom was one Mexican customer ($265M of sales) that stopped buying in 2024. Normal operating profit ~$163M, the same as 2019 before inflation, although $327M was kept since then. No debt, $252M cash, over half of it abroad at the last count. Lead additive for piston planes ends by 2030-32."
+
 market:
   price: 75.88  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 24.8
+  diluted_shares_m: 24.75   # Q3 2026 diluted average 24.743M; 24.632M outstanding on 31 Oct 2026
+
 balance_sheet:
+  period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
-  long_term_debt: 0
-  lease_liabilities: 47
+  long_term_debt: 16           # German and other European pensions $12.5M + money still owed for bought companies $3.0M
+  lease_liabilities: 0         # $47M of operating leases; the rent is already a cost in operating profit
   cash: 252
   short_term_investments: 0
-  operating_cash_needed: 60
+  operating_cash_needed: 89    # $60M to run plants in 22 countries, plus 15% off the other $192M because it comes back over years and about half sits abroad
   minority_interest: 7
-  non_operating_assets: 0
+  non_operating_assets: 0      # plant clean-up provision ($63.7M) not deducted: its yearly cost (~$5M) is already in head office costs
+
 history:
-- {year: 2021, revenue: 1483, net_income: 93, dividends: 29, buybacks_net: -9, equity_end: 1080, d_and_a: 43, capex: 39, sbc: 0}
-- {year: 2022, revenue: 1964, net_income: 133, dividends: 32, buybacks_net: 4, equity_end: 1180, d_and_a: 40, capex: 42, sbc: 0}
-- {year: 2023, revenue: 1949, net_income: 139, dividends: 35, buybacks_net: 0, equity_end: 1290, d_and_a: 39, capex: 77, sbc: 0}
-- {year: 2024, revenue: 1845, net_income: 36, dividends: 39, buybacks_net: -1, equity_end: 1290, d_and_a: 44, capex: 62, sbc: 0}
-- {year: 2025, revenue: 1778, net_income: 117, dividends: 42, buybacks_net: 23, equity_end: 1340, d_and_a: 44, capex: 76, sbc: 0}
+  - {year: 2015, revenue: 1012, net_income: 120, dividends: 15, buybacks_net: 14, equity_end: 605, d_and_a: 35, capex: 26, sbc: 4}
+  - {year: 2016, revenue: 883, net_income: 81, dividends: 16, buybacks_net: 6, equity_end: 654, d_and_a: 38, capex: 17, sbc: 3}
+  - {year: 2017, revenue: 1307, net_income: 62, dividends: 19, buybacks_net: -6, equity_end: 794, d_and_a: 50, capex: 28, sbc: 4}
+  - {year: 2018, revenue: 1477, net_income: 85, dividends: 22, buybacks_net: 0, equity_end: 826, d_and_a: 50, capex: 30, sbc: 5}
+  - {year: 2019, revenue: 1513, net_income: 112, dividends: 25, buybacks_net: 1, equity_end: 919, d_and_a: 48, capex: 31, sbc: 7}
+  - {year: 2020, revenue: 1193, net_income: 29, dividends: 26, buybacks_net: 0, equity_end: 945, d_and_a: 46, capex: 30, sbc: 6}
+  - {year: 2021, revenue: 1483, net_income: 93, dividends: 29, buybacks_net: -9, equity_end: 1033, d_and_a: 43, capex: 39, sbc: 4}
+  - {year: 2022, revenue: 1964, net_income: 133, dividends: 32, buybacks_net: 4, equity_end: 1040, d_and_a: 40, capex: 42, sbc: 7}
+  - {year: 2023, revenue: 1949, net_income: 139, dividends: 35, buybacks_net: 0, equity_end: 1150, d_and_a: 39, capex: 77, sbc: 8}
+  - {year: 2024, revenue: 1845, net_income: 36, dividends: 39, buybacks_net: -1, equity_end: 1216, d_and_a: 44, capex: 62, sbc: 9}
+  - {year: 2025, revenue: 1778, net_income: 117, dividends: 42, buybacks_net: 23, equity_end: 1333, d_and_a: 44, capex: 76, sbc: 8}
+
 assumptions:
-  normalized_owner_earnings: 140
+  normalized_owner_earnings: 108    # UNLEVERED [Inference]: $163M x (1 - 0.255) = $121M + D&A $39M - capex and software $52M = $108M
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.04
-  growth_6_10: null
-  terminal_growth: 0.03
-  discount_rate: 0.1
+  tax_rate: 0.255
+  growth_1_5: 0.03                  # [Inference] fuel additives' profit grew 3% a year since 2016; management calls it a 2-3% business
+  growth_6_10: 0.025                # lead additive for piston planes ends in the US by the end of 2030
+  terminal_growth: 0.02
+  discount_rate: 0.10
   reinvestment_roic: null
-  payout_ratio: 0.9
+  payout_ratio: 0.80                # about $12M a year of extra stock and unpaid bills at 3% growth, and about $10M for purchases (ten-year average $28M, last five years $7M)
   holding_years: 5
-  exit_ev_oe: 13
-  target_return: 0.2
-  margin_of_safety: 0.25
+  exit_ev_oe: 11                    # [Inference] a little under the 11.8x that 3% growth with 80% paid out is worth at a 10% cost of capital, because the lead additive ends around then
+  target_return: 0.20
+  margin_of_safety: 0.30
   buy_price_override: null
