@@ -5384,3 +5384,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read the filings after the last quarterly report. The notes came two weeks after the Q3 release and are in no quarterly table.
 - To learn from: if price rises for posts stick and profit grows 10% or more in 2027, 6% growth was too careful (~$10-11 would have been right).
 - Review: mid-March 2027 (Q4 2026 results).
+
+## 2026-12-25 — LULU (lululemon athletica inc.) — full 10-year deep dive (Duet): Watch, buy $76.38 → $59.37, wait, close to Too hard
+
+- Price $96.18 (Dec 24 close), 62% above. Value $98.95 (weak $45, good $165), MOS 40%, about 8% a year expected.
+- Nine-month 2026 operating profit $997M holds $220M of tariff refunds. Without them $777M, down 44%.
+- Americas same-store sales −5%, −12%, −19% in the three quarters of 2026; a data firm has US share down 10 points in a year, to Alo and Vuori [Reference]. The company itself now names "brand sentiment". Both brand and product, and the split can't be shown.
+- Normal: $9.6B × 12.5% = $1,200M, owner cash $754M after $650M of stores, computers and cloud software. The 16-24% margins of the past are not used.
+- Growth 2.5% (was 4%): China slowed to 0% without currency help in Q3. Usable cash $481M of $1,160M.
+- Management: founder settled in May 2026; O'Neill (ex-Nike) since Sep 8. Bonuses for 2025 left tariffs out, so three-year stock paid 134% instead of 72.5%. $4.35B of buybacks since 2023 at about $227.
+- Lesson: check what the pay sums leave out. The proxy showed what the annual report did not.
+- To learn from: if the Americas turn by early 2028 and margin gets back to 17%, $96 already returned about 25% a year and we were too careful.
+- Review: Section 301 hearing Jan 25, 2027; Q4 results and three-year plan, March 2027.

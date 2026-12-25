@@ -28,7 +28,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SYF](../industries/consumer_finance/SYF/research.md) | consumer_finance | headwind | $64.11 | 2026-12-24 | $111.86 | **$52.11** | 23.0% above | 14.1% | 24.9% | 75.7% | P/B 1.65x | 2026-12-24 |
 |  | [GAIN](../industries/asset_managers_brokers/GAIN/research.md) | asset_managers_brokers | neutral | $13.86 | 2026-12-24 | $18.48 | **$11.05** | 25.5% above | 13.6% | 20.4% | 151.1% | P/B 0.84x | 2026-12-24 |
 |  | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.52 | 2026-12-24 | $25.86 | **$12.37** | 25.5% above | 13.6% | 39.6% | 11.0% | P/B 1.46x | 2026-12-25 |
-|  | [LULU](../industries/apparel_luxury/LULU/research.md) | apparel_luxury | neutral | $96.18 | 2026-12-24 | $127.30 | **$76.38** | 25.9% above | 13.8% | 39.6% | 43.7% | EV/OE 11.6x | 2026-12-21 |
 |  | [AGO](../industries/insurance/AGO/research.md) | insurance | neutral | $65.98 | 2026-12-24 | $87.80 | **$52.27** | 26.2% above | 14.4% | 7.8% | 23.6% | P/B 0.54x | 2026-12-22 |
 |  | [AMP](../industries/asset_managers_brokers/AMP/research.md) | asset_managers_brokers | neutral | $484.98 | 2026-12-24 | $687.05 | **$383.45** | 26.5% above | 13.6% | 65.6% | — | EV/OE 11.7x | 2026-12-22 |
 |  | [NTES](../industries/media_entertainment/NTES/research.md) | media_entertainment | neutral | $112.54 | 2026-12-24 | $148.16 | **$88.90** | 26.6% above | 15.3% | 24.1% | 56.3% | EV/OE 11.0x | 2026-12-22 |
@@ -404,6 +403,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UBSI](../industries/banks/UBSI/research.md) | banks | neutral | $41.68 | 2026-12-24 | $34.41 | **$25.80** | 61.5% above | 8.1% | 8.3% | 13.6% | P/B 1.04x | 2026-12-22 |
 |  | [HAPN](../industries/consumer_finance/HAPN/research.md) | consumer_finance | neutral | $15.13 | 2026-12-24 | $15.78 | **$9.35** | 61.8% above | 9.0% | 10.5% | — | P/B 1.10x | 2026-12-23 |
 |  | [CFR](../industries/banks/CFR/research.md) | banks | neutral | $130.33 | 2026-12-24 | $119.63 | **$80.55** | 61.8% above | 8.1% | 15.6% | 21.4% | P/B 2.04x | 2026-12-19 |
+|  | [LULU](../industries/apparel_luxury/LULU/research.md) | apparel_luxury | neutral | $96.18 | 2026-12-24 | $98.95 | **$59.37** | 62.0% above | 7.7% | 39.6% | 43.7% | EV/OE 13.3x | 2026-12-25 |
 |  | [ERIE](../industries/insurance/ERIE/research.md) | insurance | neutral | $254.04 | 2026-12-24 | $208.80 | **$156.60** | 62.2% above | 8.5% | 28.5% | 33.1% | EV/OE 22.9x | 2026-12-22 |
 |  | [AUPH](../industries/pharma_biotech/AUPH/research.md) | pharma_biotech | neutral | $14.77 | 2026-12-24 | $14.00 | **$9.10** | 62.3% above | 6.1% | — | — | EV/OE 13.1x | 2026-12-23 |
 |  | [SPSC](../industries/software/SPSC/research.md) | software | neutral | $76.15 | 2026-12-24 | $75.43 | **$46.88** | 62.4% above | 7.2% | 11.5% | 27.2% | EV/OE 20.2x | 2026-12-22 |
