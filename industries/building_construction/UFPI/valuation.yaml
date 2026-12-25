@@ -1,56 +1,63 @@
-# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
-# 2026-12-22: stock pay was subtracted twice below (GAAP operating profit already counts it); the second subtraction is removed in normalized_owner_earnings.
-# OE basis: [Inference] cyclical (lumber prices and housing): operating margin 5.5% (2019) to 9.9% (2022), 5.9% in 2025 and ~4.9%
-# TTM. Mid-cycle ~7% x ~6.4B revenue = ~450 x (1-0.24) = ~340 - ~35 stock pay = ~305. Capex (269 in 2025) is above depreciation
-# (~161) for new plants; maintenance set to depreciation.
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full deep dive 2026-12-24 (Duet, for Murphy). Reasons for every number: research.md section 6. Sums: data/ten_year.py.
+
 ticker: UFPI
 name: UFP Industries, Inc.
 industry: building_construction
 type: operating
 status: watch
 too_hard_reason: ''
-risk: medium
+risk: medium               # net cash and no losing year even in 2008-2011, but profit fell 94% from 2006 to 2008
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements FY2019-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity = Webull book value per share x shares; checked 2026-12-22 against company FY2025 Q4 and Q3 2026 results releases (8-K exhibits)
-notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Treated lumber, decking, fencing and other wood products for home-improvement
-  stores (Retail), pallets and crates (Packaging) and trusses and wall panels for builders (Construction) [Reference]. Net cash, with cash
-  725 vs debt 234 at Q3 2026; ~$430M of buybacks in 2025.
+updated: '2026-12-24'
+source: "10-Ks FY2016-FY2025 (sec.gov), 10-Q and release Q3 2026 (26 Sep 2026), 2026 proxy; Webull price"
+notes: "Full 10-year deep dive 2026-12-24: buy price cut from $60.61 to $43.09. Normal operating profit is about $350M (5.5% of sales, the average without the 2021-23 lumber boom), not $450M. Since 2019 it put about $1.4B into bought companies and extra plants; units without purchases are 7% below 2019 and operating profit per unit is back at the 2019 level. Net cash; two home-improvement chains are 28% of sales."
+
 market:
   price: 71.84  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 55
+  diluted_shares_m: 54.7   # 54.595M outstanding at 26 Sep 2026 (includes unvested staff shares) + a few performance units
+
 balance_sheet:
+  period: "Q3 2026 (26 Sep 2026)"
   short_term_debt: 5
   long_term_debt: 229
-  lease_liabilities: 0
+  lease_liabilities: 0          # $177M of operating leases; rent is already a cost in operating profit
   cash: 677
-  short_term_investments: 0
-  operating_cash_needed: 100
+  short_term_investments: 0     # $99M of securities belong to the in-house insurer and back its claims: not spare
+  operating_cash_needed: 155    # 2% of sales ($128M) + $27M for Apache Products (expected to close in November)
   minority_interest: 21
-  non_operating_assets: 0
+  non_operating_assets: 51      # half of Dempsey at book; its profit is outside operating profit. The sellers may sell UFP the other half for $50M until June 2030
+
 history:
-- {year: 2020, revenue: 5154, net_income: 240, dividends: 31, buybacks_net: 28, equity_end: 1700, d_and_a: 73, capex: 89, sbc: 0}
-- {year: 2021, revenue: 8636, net_income: 518, dividends: 40, buybacks_net: -2, equity_end: 2200, d_and_a: 98, capex: 151, sbc: 0}
-- {year: 2022, revenue: 9627, net_income: 665, dividends: 59, buybacks_net: 93, equity_end: 2700, d_and_a: 114, capex: 174, sbc: 0}
-- {year: 2023, revenue: 7218, net_income: 489, dividends: 68, buybacks_net: 79, equity_end: 3100, d_and_a: 132, capex: 180, sbc: 0}
-- {year: 2024, revenue: 6652, net_income: 398, dividends: 81, buybacks_net: 138, equity_end: 3200, d_and_a: 148, capex: 232, sbc: 0}
-- {year: 2025, revenue: 6320, net_income: 295, dividends: 82, buybacks_net: 431, equity_end: 3020, d_and_a: 161, capex: 269, sbc: 0}
+  - {year: 2015, revenue: 2887, net_income: 81, dividends: 17, buybacks_net: 1, equity_end: 766, d_and_a: 41, capex: 44, sbc: 2}
+  - {year: 2016, revenue: 3240, net_income: 101, dividends: 18, buybacks_net: 0, equity_end: 860, d_and_a: 44, capex: 54, sbc: 2}
+  - {year: 2017, revenue: 3941, net_income: 120, dividends: 20, buybacks_net: 13, equity_end: 974, d_and_a: 53, capex: 71, sbc: 4}
+  - {year: 2018, revenue: 4489, net_income: 149, dividends: 22, buybacks_net: 25, equity_end: 1089, d_and_a: 61, capex: 96, sbc: 4}
+  - {year: 2019, revenue: 4416, net_income: 180, dividends: 25, buybacks_net: 0, equity_end: 1258, d_and_a: 67, capex: 85, sbc: 4}
+  - {year: 2020, revenue: 5154, net_income: 247, dividends: 31, buybacks_net: 29, equity_end: 1460, d_and_a: 73, capex: 89, sbc: 4}
+  - {year: 2021, revenue: 8636, net_income: 536, dividends: 40, buybacks_net: 0, equity_end: 1979, d_and_a: 98, capex: 151, sbc: 11}
+  - {year: 2022, revenue: 9627, net_income: 693, dividends: 59, buybacks_net: 96, equity_end: 2564, d_and_a: 114, capex: 174, sbc: 28}
+  - {year: 2023, revenue: 7218, net_income: 514, dividends: 68, buybacks_net: 82, equity_end: 3000, d_and_a: 132, capex: 180, sbc: 35}
+  - {year: 2024, revenue: 6652, net_income: 415, dividends: 81, buybacks_net: 159, equity_end: 3224, d_and_a: 148, capex: 232, sbc: 38}
+  - {year: 2025, revenue: 6320, net_income: 295, dividends: 82, buybacks_net: 443, equity_end: 3062, d_and_a: 161, capex: 269, sbc: 38}
+
 assumptions:
-  normalized_owner_earnings: 340
+  normalized_owner_earnings: 270    # UNLEVERED [Inference]: $350M x (1 - 0.245) = $264M + D&A $171M - capex $163M (middle of the 2026 plan) = $272M, rounded
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.24
-  growth_1_5: 0.04
-  growth_6_10: null
-  terminal_growth: 0.03
-  discount_rate: 0.1
+  tax_rate: 0.245
+  growth_1_5: 0.03                  # [Inference] inflation and small purchases; units without purchases have not grown since 2017
+  growth_6_10: 0.03
+  terminal_growth: 0.02
+  discount_rate: 0.10
   reinvestment_roic: null
-  payout_ratio: 0.9
+  payout_ratio: 0.75                # the other 25% (~$68M a year) buys companies; the ten-year average without 2021 is $75M
   holding_years: 5
-  exit_ev_oe: 12
-  target_return: 0.2
-  margin_of_safety: 0.35
+  exit_ev_oe: 11                    # fair for 3% growth with 75% paid out at a 10% cost of capital: 0.75 x 1.03 / 0.07
+  target_return: 0.20
+  margin_of_safety: 0.30
   buy_price_override: null

@@ -1042,7 +1042,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-059 | ~~CDE~~ | materials | headwind | Duet | done | Done 2026-12-22: Too hard: gold/silver miner, losses 2021-23 (as in the materials study); no deep dive | 2026-12-22 |
 | IMS-060 | ~~CHRD~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $66.51 (price $121.99, ~5.3%/yr mid-cycle) | 2026-12-22 |
 | IMS-061 | ~~MTDR~~ | energy | neutral | Duet | done | Done 2026-12-22: Watch, buy price $1.28 (price $43.87, ~2.4%/yr) | 2026-12-22 |
-| IMS-062 | ~~UFPI~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $56.88 (price $71.27, ~13.1%/yr mid-cycle) Filing check 12-22: buy $56.88 → $54.49. Stock pay fix 12-22: buy $54.49 → $60.61. | 2026-12-22 |
+| IMS-062 | ~~UFPI~~ | building_construction | tailwind | Duet | done | (replaced Dec 25 by DD-UFPI: Watch $43.09) Done 2026-12-22: Watch, buy price $56.88 (price $71.27, ~13.1%/yr mid-cycle) Filing check 12-22: buy $56.88 → $54.49. Stock pay fix 12-22: buy $54.49 → $60.61. | 2026-12-22 |
 | IMS-063 | ~~GXO~~ | transportation | neutral | Duet | done | Done 2026-12-22: Watch, buy price $12.01 (price $56.15, ~-4%/yr) | 2026-12-22 |
 | IMS-064 | ~~FLS~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $39.88 (price $82.75, ~3.7%/yr) | 2026-12-22 |
 | IMS-065 | ~~VNT~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $19.93 (price $42.95, ~4.7%/yr) | 2026-12-22 |
@@ -2806,4 +2806,4 @@ NOK, TYL, SNDK, MRVL, CDNS, FFIV, HPQ, GEN, KT, ZBRA, MCHP, LITE, COHR, TWLO, FT
 | DD-ALLY | ALLY | consumer_finance | headwind | Duet | in progress | Full 10-year deep dive started 2026-12-25 (Duet) | 2026-12-25 |
 | DD-STNE | STNE | it_services | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 02:55 UTC | 2026-12-25 |
 | DD-BFH | BFH | consumer_finance | headwind | Duet | in progress | Full 10-year deep dive started 2026-12-25 (Murphy asked for the next closest names); was Watch $73.87 |
-| DD-UFPI | UFPI | building_construction | neutral | Duet | in progress | Full 10-year deep dive running (replaces IMS-062 lean study, buy $60.61) | 2026-12-25 |
+| DD-UFPI | ~~UFPI~~ | building_construction | neutral | Duet | done | Done 2026-12-25: Watch, buy price $43.09 (was $60.61; price $71.84, ~5%/yr). Normal operating profit ~$350M (5.5% of sales, the average without the 2021-23 lumber boom), not $450M; $1.4B put into bought companies and extra plants since 2019 earns 4-8c per dollar before tax; units without purchases 7% below 2019; 2026 purchases lose money; freight +$65M. 11c per kept dollar. All annual reports FY2015-25 opened. Review late February 2027 (Q4 results) | 2026-12-25 |

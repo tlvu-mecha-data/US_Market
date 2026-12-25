@@ -4962,3 +4962,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a fast-growing lender, divide bad loans by the loans of a year earlier. And check a filing's summary tables against the audited notes: the 20-F "net charge-offs" table (0.4%) is a tenth of the write-offs in the notes.
 - To learn from: if loans over 90 days late are below 5% by the end of 2027 with ROE above 18%, Too hard was too careful (about $3.15 would have been right).
 - Review: mid-February 2027 (Q4 2026 results).
+
+## 2026-12-25 — UFPI (UFP Industries) — full 10-year deep dive (Duet): Watch, buy $60.61 → $43.09, wait
+
+- Price $71.84 (Dec 24 close), 67% above. Value $73.42 (bear $48.08, bull $99.38), MOS 30%, about 5% a year expected. The 20%-a-year rule sets the buy price. Even the bull case gives 14% a year from here.
+- Why lower: normal operating profit $350M, not $450M (the old 7% margin was an average that included the 2021-23 lumber boom); growth 3% not 4%; exit 11x not 12x; $68M a year for buying companies, which the old study left out.
+- Main finding: since 2019 it put $944M into companies and $490M into plants beyond depreciation. Operating profit went from $245M to $297M (last 12 months) or $364M (2025): 4-8 cents per dollar before tax. Units without purchases are 7% below 2019 and profit per unit is back at the 2019 level.
+- Packaging earns a third less than in 2019 on 56% more sales, after $259M for PalletOne. The 2026 purchases ($123M) lost $7.8M in their first months.
+- New in 2026: truck costs, ~$65M net for the year, called structural by management.
+- Buybacks: $964M since 2022 at ~$94, 30% above today's price.
+- For it: net cash, a profit in every year including 2008-2011, bonuses tied to return on investment, 2026 plant spending cut by half, its own decking brand growing fast (but not yet more profitable).
+- Lesson: when a boom sits inside the averaging window, leave it out and check profit per unit, not margin.
+- To learn from: if the operating margin is back above 7% by 2028 without a lumber spike, $350M was too careful (about $59 would have been right).
+- Review: second half of February 2027 (Q4 2026 results).
