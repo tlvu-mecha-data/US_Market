@@ -20,7 +20,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | [PFBC](../industries/banks/PFBC/research.md) | banks | neutral | $89.27 | 2026-12-24 | $114.60 | **$77.09** | 15.8% above | 16.3% | 20.4% | 19.1% | P/B 1.34x | 2026-12-23 |
 |  | [PLBC](../industries/banks/PLBC/research.md) | banks | neutral | $51.25 | 2026-12-24 | $64.80 | **$44.15** | 16.1% above | 16.3% | 19.5% | 10.3% | P/B 1.36x | 2026-12-23 |
 |  | [GAIN](../industries/asset_managers_brokers/GAIN/research.md) | asset_managers_brokers | neutral | $13.86 | 2026-12-24 | $18.48 | **$11.93** | 16.2% above | 15.6% | 18.8% | 20.1% | P/B 0.84x | 2026-12-23 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | neutral | $50.85 | 2026-12-24 | $78.78 | **$43.69** | 16.4% above | 15.2% | 4.9% | 17.7% | EV/OE 8.2x | 2026-12-23 |
@@ -121,6 +120,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BCSF](../industries/asset_managers_brokers/BCSF/research.md) | asset_managers_brokers | neutral | $10.13 | 2026-12-24 | $11.78 | **$7.66** | 32.3% above | 19.1% | 10.2% | — | P/B 0.61x | 2026-12-23 |
 |  | [CIG](../industries/utilities/CIG/research.md) | utilities | neutral | $1.90 | 2026-12-24 | $2.92 | **$1.44** | 32.4% above | 11.9% | 23.1% | 11.2% | P/B 1.01x | 2026-12-22 |
 |  | [COLM](../industries/apparel_luxury/COLM/research.md) | apparel_luxury | neutral | $66.76 | 2026-12-24 | $82.76 | **$50.23** | 32.9% above | 12.2% | 13.9% | — | EV/OE 12.5x | 2026-12-21 |
+|  | [PFBC](../industries/banks/PFBC/research.md) | banks | neutral | $89.27 | 2026-12-24 | $121.47 | **$67.16** | 32.9% above | 12.9% | 20.4% | 19.1% | P/B 1.34x | 2026-12-25 |
 |  | [ZTS](../industries/pharma_biotech/ZTS/research.md) | pharma_biotech | neutral | $84.35 | 2026-12-24 | $93.85 | **$63.42** | 33.0% above | 14.2% | 51.9% | 47.5% | EV/OE 16.1x | 2026-12-21 |
 |  | [CCNE](../industries/banks/CCNE/research.md) | banks | neutral | $28.81 | 2026-12-24 | $32.98 | **$21.66** | 33.0% above | 13.0% | 10.5% | 5.3% | P/B 1.00x | 2026-12-23 |
 |  | [BBDC](../industries/asset_managers_brokers/BBDC/research.md) | asset_managers_brokers | neutral | $8.27 | 2026-12-24 | $9.55 | **$6.21** | 33.2% above | 14.5% | 7.3% | -6.3% | P/B 0.76x | 2026-12-23 |

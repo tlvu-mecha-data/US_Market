@@ -377,7 +377,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0365 | AHCO | AdaptHealth Corp. | healthcare_services | 1,069 | 3,154 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0366 | CRON | Cronos Group Inc. | pharma_biotech | 1,065 | 206 | yes |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0367 | NBTX | Nanobiotix S.A. | pharma_biotech | 1,062 | 9 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0368 | ~~PFBC~~ | Preferred Bank | banks | 1,054 | 301 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $77.09 |
+| G-0368 | ~~PFBC~~ | Preferred Bank | banks | 1,054 | 301 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $77.09; replaced by DD-PFBC |
 | G-0369 | KODK | EASTMAN KODAK CO | industrial_machinery | 1,053 | 1,142 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0370 | LIME | Neutron Holdings, Inc. | software | 1,045 | 665 | yes |  |  |  |  | Duet tech large | done: Too hard |
 | G-0371 | ~~OSBC~~ | OLD SECOND BANCORP INC | banks | 1,041 | 383 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $13.91 |

@@ -1,4 +1,4 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
+# Input for tools/valuation.py. History is PER SHARE:
 # net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
 ticker: PFBC
 name: Preferred Bank
@@ -8,14 +8,14 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'TTM EPS $10.83 (8.0x), book $66.85/share (1.30x; no preferred stock), dividend about $3.20 a year (3.7% Webull yield; $3.05 paid in 2025). ROE 12.9-22.6% every year 2016-25 (17.2% in 2025), with
-  very low costs (non-interest expense $91.7m on $290m revenue in 2025). Diluted shares cut from 14.9m (2020-21) to 12.8m (2025) and 11.85m now by buybacks. Sept 30, 2026: assets $7.82bn, deposits $6.55bn,
-  debt $149m, no goodwill or intangibles shown (tangible book about equal to book). Q2 2026 call said non-performing loans were cut by $70m and $60m more await court proceedings; Q3 2026 EPS $2.73 and loans
-  fell $40m after a large credit was put up for sale [Reference: Benzinga]. Price down 22% from a 52-week high of $110.59. Risk screen: Webull stock news and filings were empty; news since Jan 2026 is earnings,
-  call summaries and analyst targets (Piper Sandler Overweight $130, Stephens Equal-Weight $110); no going-concern, delisting, reverse split, auditor change or regulator action seen; I did not read the
-  10-Q, so the size of problem loans and commercial real estate exposure is not checked.'
+updated: '2026-12-25'
+source: 10-K FY2019-FY2025, 10-Q Q3 2026, proxy 2026 (bank's own site); FDIC call report data 2005-2026 and orders search; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+  Book $66.85 at 2026-09-30 (bond losses of $66.3M are already taken off equity; no preferred, no goodwill).
+  Normal EPS $9.85 against $10.83 in the last 12 months: net interest income $271.5M (the bank''s own base forecast, 3.55% margin), other income
+  $15M without property gains, costs $95M, loan losses 0.35% of loans a year (21-year average 0.33%; 0.09% in 2016-25), tax 30.6%, 11.95M shares.
+  Normal ROE 14.7% = $9.85 / $66.85. Retention 65% (dividend $3.20). Exit P/B 1.3x (was 1.5x) = 8.8 times normal profit.
+  Margin of safety 35% (was 25%): founder CEO is 85 with no published successor, late loans $213M, 21% of equity in one borrower group.'
 market:
   price: 89.27  # USD per share
   price_date: "2026-12-24"
@@ -39,7 +39,7 @@ history:
   net_income: 4.64
   dividends: 1.02
   buybacks_net: null
-  equity_end: 27.22
+  equity_end: 27.07  # 10-K FY2019; the first note had 27.22
 - year: 2019
   revenue: null
   net_income: 5.16
@@ -84,11 +84,14 @@ history:
   equity_end: 64.83
 financial:
   bvps: 66.85
-  sustainable_roe: 0.15
-  retention: 0.7
+  sustainable_roe: 0.147
+  retention: 0.65
+  eps_normalized: 9.85
+  growth_1_5: 0.05
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.5
+  exit_pb: 1.3
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.25
+  margin_of_safety: 0.35

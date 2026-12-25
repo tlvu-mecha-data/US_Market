@@ -366,7 +366,7 @@ G-0364,CSTL,CASTLE BIOSCIENCES INC,healthcare_services,Medical labs,Nasdaq,"1,07
 G-0365,AHCO,AdaptHealth Corp.,healthcare_services,Home health and other health services,Nasdaq,"1,069",over $1B,"3,154",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0366,CRON,Cronos Group Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,065",over $1B,206,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0367,NBTX,Nanobiotix S.A.,pharma_biotech,Pharma and biotech,Nasdaq,"1,062",over $1B,9,no,,,,,True,Duet,"done (HC small lane, Too hard)"
-G-0368,PFBC,Preferred Bank,banks,"Fund, SPAC, shell or no SEC industry code",Nasdaq,"1,054",over $1B,301,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $77.09"
+G-0368,PFBC,Preferred Bank,banks,"Fund, SPAC, shell or no SEC industry code",Nasdaq,"1,054",over $1B,301,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $77.09; replaced by DD-PFBC"
 G-0369,KODK,EASTMAN KODAK CO,industrial_machinery,Other manufacturing,NYSE,"1,053",over $1B,"1,142",no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0370,LIME,"Neutron Holdings, Inc.",software,Software,Nasdaq,"1,045",over $1B,665,yes,,,,,False,Duet tech large,done: Too hard
 G-0371,OSBC,OLD SECOND BANCORP INC,banks,Banks,Nasdaq,"1,041",over $1B,383,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $13.91"

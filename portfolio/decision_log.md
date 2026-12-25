@@ -4797,3 +4797,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 ## 2026-12-25 — Claude Docs, Watch names only, HC large lane
 - Made 11 Docs (WST, KMB, HRL, ADM, CL, HUM, MO, BF-B, BDX, CVS, ELAN); links in each research.md. The shared daily limit was reached at about 00:35 UTC Dec 25.
 - 25 Watch Docs still owed, in this order: STZ, RVTY, MDLZ, TGT, INCY, JAZZ, SOLV, KR, ZBH, CNC, CRL, CLX, BMY, EL, TSN, MOH, SJM, SYY, CPBI, FTLF, BIIB, KHC, GIS, HSIC, LW. Next one: STZ. Too hard names get no Doc (Murphy, Dec 24: "Watch names only").
+
+## 2026-12-25 — PFBC (Preferred Bank) — full 10-year deep dive (Duet): Watch, buy $77.09 → $67.16, wait
+
+- Price $89.27 (Dec 24 close), 33% above. Value $121 (bear $74, bull $157), MOS 25% → 35%, about 13% a year expected. The 20%-a-year rule sets the buy price.
+- Why lower: sale at 1.3x book, not 1.5x (8.8 times normal profit, as at the last four year-ends); normal EPS $9.85, not the $10.83 of the last 12 months; dividend is a third of profit.
+- Main findings: 32 cents of cost per dollar and ROE of 14–24% every year since 2016. But loans 30–89 days late went from $5M (2023) to $213M, stopped loans from $39M to $160M in nine months, one borrower group is 21% of equity, and the founder CEO is 85 with no named successor.
+- Gates: no order open; the FDIC and California order of March 2010 ended in May 2012. Stress test about even ($188M loss vs ~$192M profit). The reserve stayed flat while stopped loans went up fourfold.
+- 2008–10 cost 62% of equity, and $77M of new shares at $7.50 saved it. 2006–07 numbers looked as good as today's, so a ten-year average alone would mislead (18% against 10% over 20 years).
+- Kept money earned 17 cents per dollar over ten years, ~8 cents since 2022.
+- Lesson: for a bank, pull the FDIC call report data back to 2005. It is public, free and shows the last bust, which ten years of reports do not.
+- To learn from: if the $150M of late property loans is simply renewed in January and the $56.6M sale closed at full value, 35% and 1.3x were too careful (~$74).
+- Review: late January 2027 (Q4 2026 results).
