@@ -1,54 +1,61 @@
-# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
-ticker: "TIMB"
-name: "TIM S.A."
-industry: "telecom_cable"
+# Input for tools/valuation.py. History in BRL millions, IFRS, as reported. Edited by hand; do not regenerate.
+ticker: TIMB
+name: TIM S.A.
+industry: telecom_cable
 type: operating
 status: watch
-too_hard_reason: ""
+too_hard_reason: ''
 risk: high
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements 2021-2025 and Sep 2026 balance sheet (reported in BRL, converted at ~5.48 BRL per USD, the rate implied by Webull's USD EPS; approximate, TODO check against the 20-F); NYSE ADR close 2026-12-21 (1 ADS = 5 shares; ~475m ADS)"
-notes: "Revenue (BRL bn) 2021-25: 18.1, 21.5 (Oi mobile assets from 2022), 23.8, 25.4, 26.6; net income 2.96, 1.67, 2.84, 3.15, 4.31. 2025: operating cash 13.4, capex 4.6, lease and other financing 1.5, dividends 5.4, buybacks 0.75. Sep 2026 (BRL bn): cash and short investments 5.2, borrowings ~3.7 incl current lease part, leases 12.1 long-term, equity 25.2. 52-week range $15.94-27.68."
-
+updated: '2026-12-25'
+source: 20-F FY2015 to FY2025, results and accounts to September 30, 2026 (SEC 6-K), Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). History in BRL millions; buybacks_net 2025 is 748. 2018 profit holds a 952 tax credit, 2019 about 3,000 of tax
+  refunds before tax, 2021 a 273 gain and 535 of tax ruling. The owner earnings table below is only profit (not used). The inputs are in US DOLLARS AFTER CURRENCY LOSS
+  AND BRAZILIAN PAYOUT TAX. In reais: owner cash 4,700 a year after network, airwaves, tower rents, court cases and a 16% tax; growth 7%; the real loses 3.5% a year [Guess];
+  11% average tax on payouts; everything paid out; sold at 9.5x owner cash. 4,700 / 5.65 x 0.89 = 740; 9.5 / 0.89 = 10.67 on the after-tax figure; 1.07 / 1.035 = 3.4% growth in dollars.
+  Debts (R$7,809M) = loans net of hedges 1,726, licences still to pay 1,551, unpaid regulator fee 5,066 less 1,732 tax, court cases net 303, payouts declared 895.
+  Tower rents are NOT in debt because owner cash already pays them.'
 market:
-  price: 19.44  # USD per share
+  price: 19.44  # USD per ADS (1 ADS = 5 shares)
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 479
-
+  diluted_shares_m: 475.4
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026), converted from BRL at 5.48; long-term leases left out because owner earnings deduct lease payments"
-  short_term_debt: 489
-  long_term_debt: 185
+  period: "Q3 2026 (30 Sep 2026), BRL / 5.65, plus the December payout"
+  short_term_debt: 580.0   # loans net of hedges, licences still to pay
+  long_term_debt: 802.1    # unpaid regulator fee net of tax, court cases net, payouts declared
   lease_liabilities: 0
-  cash: 587
-  short_term_investments: 358
-  operating_cash_needed: 200
+  cash: 569.2
+  short_term_investments: 352.9
+  operating_cash_needed: 99.1
   minority_interest: 0
   non_operating_assets: 0
-
 history:
-  - {year: 2021, revenue: 3295, net_income: 540, dividends: 190, buybacks_net: 2, equity_end: , d_and_a: 1039, capex: 964, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2022, revenue: 3929, net_income: 305, dividends: 219, buybacks_net: -1, equity_end: , d_and_a: 1246, capex: 863, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 4349, net_income: 518, dividends: 397, buybacks_net: 1, equity_end: , d_and_a: 1299, capex: 822, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 4644, net_income: 576, dividends: 496, buybacks_net: 8, equity_end: , d_and_a: 1282, capex: 854, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 4858, net_income: 787, dividends: 978, buybacks_net: 137, equity_end: , d_and_a: 1292, capex: 844, sbc: , interest_expense: , other_adjustments: 0}
-
+- {year: 2015, revenue: 17142, net_income: 2085, dividends: 469, buybacks_net: 0, equity_end: 16577}
+- {year: 2016, revenue: 15617, net_income: 750, dividends: 149, buybacks_net: 0, equity_end: 17188}
+- {year: 2017, revenue: 16234, net_income: 1235, dividends: 293, buybacks_net: 0, equity_end: 18151}
+- {year: 2018, revenue: 16981, net_income: 2545, dividends: 850, buybacks_net: 0, equity_end: 19795}
+- {year: 2019, revenue: 17377, net_income: 3622, dividends: 995, buybacks_net: 0, equity_end: 22059, d_and_a: 5129, capex: 3853}
+- {year: 2020, revenue: 17268, net_income: 1828, dividends: 1083, buybacks_net: 7, equity_end: 23183, d_and_a: 5527, capex: 3891}
+- {year: 2021, revenue: 18058, net_income: 2957, dividends: 1047.5, buybacks_net: 11, equity_end: 25107, d_and_a: 5692, capex: 5284}
+- {year: 2022, revenue: 21531, net_income: 1671, dividends: 2000, buybacks_net: -5, equity_end: 25397, d_and_a: 6827, capex: 4730}
+- {year: 2023, revenue: 23834, net_income: 2837, dividends: 2910, buybacks_net: 0, equity_end: 26016, d_and_a: 7117, capex: 4504}
+- {year: 2024, revenue: 25448, net_income: 3154, dividends: 3500, buybacks_net: 45, equity_end: 26405, d_and_a: 7026, capex: 4550}
+- {year: 2025, revenue: 26625, net_income: 4312, dividends: 4000, buybacks_net: 748, equity_end: 23977, d_and_a: 7078, capex: 4541}
 assumptions:
-  normalized_owner_earnings: 1000
+  normalized_owner_earnings: 740.4   # USD, after payout tax
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.03
-  growth_6_10: 0.02
-  terminal_growth: 0.03
+  tax_rate: 0.16
+  growth_1_5: 0.0338
+  growth_6_10: 0.025
+  terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 1.0
   holding_years: 5
-  exit_ev_oe: 10
+  exit_ev_oe: 10.674
   target_return: 0.20
-  margin_of_safety: 0.35
+  margin_of_safety: 0.40
   buy_price_override:

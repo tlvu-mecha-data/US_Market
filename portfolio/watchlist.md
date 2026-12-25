@@ -23,7 +23,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.27 | 2026-12-24 | $50.01 | **$24.98** | 17.2% above | 15.5% | 16.2% | 24.2% | P/B 0.78x | 2026-12-24 |
 |  | [TAL](../industries/business_services/TAL/research.md) | business_services | headwind | $9.94 | 2026-12-24 | $14.04 | **$8.43** | 18.0% above | 19.5% | -1.8% | — | EV/OE 10.2x | 2026-12-24 |
 |  | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.75 | 2026-12-24 | $165.22 | **$74.35** | 20.7% above | 14.7% | 99.5% | 73.9% | P/B 2.95x | 2026-12-24 |
-|  | [TIMB](../industries/telecom_cable/TIMB/research.md) | telecom_cable | neutral | $19.44 | 2026-12-24 | $29.94 | **$15.95** | 21.8% above | 14.4% | — | 39.4% | EV/OE 9.2x | 2026-12-22 |
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $63.94 | 2026-12-24 | $88.81 | **$52.36** | 22.1% above | 15.1% | 18.1% | 12.1% | P/B 0.98x | 2026-12-24 |
 |  | [KYIV](../industries/telecom_cable/KYIV/research.md) | telecom_cable | neutral | $12.51 | 2026-12-24 | $22.91 | **$10.24** | 22.2% above | 14.7% | 21.7% | — | EV/OE 9.6x | 2026-12-23 |
 |  | [RBB](../industries/banks/RBB/research.md) | banks | neutral | $21.89 | 2026-12-24 | $24.94 | **$17.88** | 22.4% above | 15.0% | 9.5% | 2.1% | P/B 0.69x | 2026-12-23 |
@@ -447,6 +446,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CRDO](../industries/semiconductors/CRDO/research.md) | semiconductors | tailwind | $94.15 | 2026-12-24 | $88.03 | **$57.22** | 64.5% above | 10.6% | 23.8% | — | EV/OE 35.9x | 2026-12-22 |
 |  | [VITL](../industries/food_household/VITL/research.md) | food_household | neutral | $9.34 | 2026-12-24 | $11.67 | **$5.67** | 64.6% above | 9.8% | 17.3% | 63.5% | EV/OE 13.6x | 2026-12-22 |
 |  | [DFIN](../industries/asset_managers_brokers/DFIN/research.md) | asset_managers_brokers | neutral | $59.49 | 2026-12-24 | $63.78 | **$36.13** | 64.7% above | 8.2% | — | — | EV/OE 13.4x | 2026-12-23 |
+|  | [TIMB](../industries/telecom_cable/TIMB/research.md) | telecom_cable | neutral | $19.44 | 2026-12-24 | $20.18 | **$11.80** | 64.7% above | 7.5% | 11.8% | 134.4% | EV/OE 13.2x | 2026-12-25 |
 |  | [YUMC](../industries/restaurants_leisure/YUMC/research.md) | restaurants_leisure | neutral | $52.87 | 2026-12-24 | $54.46 | **$32.09** | 64.7% above | 6.3% | 13.1% | 5.2% | EV/OE 17.2x | 2026-12-22 |
 |  | [FBP](../industries/banks/FBP/research.md) | banks | neutral | $21.52 | 2026-12-24 | $21.31 | **$13.05** | 64.9% above | 7.2% | 18.6% | 35.9% | P/B 1.73x | 2026-12-22 |
 |  | [HTHT](../industries/restaurants_leisure/HTHT/research.md) | restaurants_leisure | neutral | $53.48 | 2026-12-24 | $57.24 | **$32.43** | 64.9% above | 6.8% | — | — | EV/OE 20.9x | 2026-12-22 |

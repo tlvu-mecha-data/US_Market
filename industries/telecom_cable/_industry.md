@@ -156,3 +156,7 @@ Charter balance sheet at Sept 30, 2026. Company releases: Verizon 1Q26 (Frontier
 close July 2026; Lumen fiber deal close Feb 2026), IDT FY2026, Spok Q3 2026, TDS Q3 2026. Third party: Light Reading on Q3 2026
 carrier results (with Recon Analytics estimates), Benzinga on Charter Q3 2026, beancount.io on Comcast Q3 2026, Bloomberg Law
 on Rocket Lab and Iridium.
+
+## Lessons from deep dives
+
+- 2026-12-25 (TIMB deep dive): Brazilian carriers have held back a yearly regulator fee (TFF/Fistel) since 2020 under a court order. TIM owes R$5.1bn, Vivo about R$7.5bn [Reference], and it sits in taxes payable, not in debt. Take it off the value. Also: spread the cost of airwaves over the years, use a normal tax, and turn reais into dollars with a falling real and the 2026 payout tax. TODO: redo VIV this way (its $6.84 comes from a short look); check AMX for Claro Brazil's share of the fee. TIM: buy $15.95 to $11.80.

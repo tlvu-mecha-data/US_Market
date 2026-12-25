@@ -5139,3 +5139,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a private-fund manager, take stock pay off fee profit in every year of the table. A jump in fee profit may be pay moved elsewhere, not growth.
 - To learn from: if fee profit passes $1.5bn in 2027 with stock pay still near $420M, this was too careful (~$30 would have been right).
 - Review: early February 2027 (Q4 2026 results).
+
+## 2026-12-25 — TIMB (TIM S.A.) — full 10-year deep dive (Duet): Watch, buy $15.95 → $11.80, wait
+
+- Price $19.44 (Dec 24 close), 65% above. Value $20.18, MOS 40% (was 35%), about 7.5% a year expected in dollars (weak -7%, good 18%).
+- Why lower: a regulator fee held back since 2020 (R$5.1bn, R$3.3bn after tax) that the company leaves out of its debt figure; owner cash R$4,700M, not 5,480 (16% tax, R$600M a year of airwaves, court cases); Brazil's new payout tax; sale at 9.5x, not 10x.
+- Main finding: dollar profit went from $659M (2014) to $772M (2025). Each dollar kept since 2015 added about 5 cents. In reais it looks like 40-46 cents.
+- Prices: Oi's exit lifted the average bill 33% from 2022 to Q3 2026. Now the monthly customer's bill is -0.3%, mobile service +4.0% (below inflation), and 1.7M lines were lost in a year.
+- Payouts 2022-25 were 110% of profit. Cash covered them; Oi and 5G were paid with cash and loans.
+- Claims called possible and not set aside: R$10.1bn (2015) to R$28.6bn, 55% of market value. Yearly payments under R$0.4bn. Each R$1bn = $0.37 a share.
+- Airwaves: the audit court refused the 850 MHz renewal (Nov 25) and ordered the 900/1,800 MHz one undone (Dec 2). Regulator asked for a new look Dec 23.
+- Control: Telecom Italia 67.8%, itself taken over by Poste Italiane in October 2026. Same-price rule for small holders if control is sold; nothing counted for it.
+- For it: no loss year in ten, hardly any bank debt, ~10% payout yield before tax, buybacks cancelled.
+- Lesson: read the tax-payable lines too. A bill that a court lets a company hold back is debt, and not paying it flatters cash flow every year.
+- To learn from: if the fee is wiped out and monthly bills beat inflation in 2027, R$4,700M and the full fee were too careful (~$13-15 would have been right).
+- Review: early February 2027 (Q4 results and 2027 payout plan); Poste's plan in Q1 2027.
