@@ -1265,7 +1265,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-282 | ~~CAPL~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: debt $722M vs negative equity, payout above earnings 2023-25; no deep dive | 2026-12-22 |
 | IMS-283 | ~~PKE~~ | aerospace_defense | tailwind | Duet | done | Done 2026-12-22: Watch, buy $12.88 vs $25.28, ~0%/yr | 2026-12-22 |
 | IMS-284 | ~~YORW~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy $10.78 vs $30.44, ~3.4%/yr | 2026-12-22 |
-| IMS-285 | ~~GNE~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy $14.11 vs $18.64, ~9%/yr Filing check 12-22: buy $14.11 → $14.11. | 2026-12-22 |
+| IMS-285 | ~~GNE~~ | utilities | neutral | Duet | done | Done 2026-12-22: Watch, buy $14.11 vs $18.64, ~9%/yr Filing check 12-22: buy $14.11 → $14.11. Replaced Dec 25 by DD-GNE (Too hard for now) | 2026-12-22 |
 | IMS-286 | ~~JBI~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy $1.39 vs $3.60, ~9.7%/yr Filing check 12-22: buy $1.39 → $1.36. | 2026-12-22 |
 | IMS-287 | ~~IIIN~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy $16.84 vs $24.22, ~9.9%/yr Filing check 12-22: buy $16.84 → $16.84. | 2026-12-22 |
 | IMS-288 | ~~SD~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas producer, $277M loss in 2020, profit lifted by tax credits; no deep dive | 2026-12-22 |
@@ -2914,7 +2914,7 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 | DD-PHM | PHM | homebuilders | neutral | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |
 | DD-AMSF | AMSF | insurance | neutral | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |
 | DD-OBDC | OBDC | asset_managers_brokers | neutral | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |
-| DD-GNE | GNE | energy | neutral | Duet | in progress | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |
+| DD-GNE | ~~GNE~~ | energy | headwind | Duet | done | Done 2026-12-25: Too hard for now, reference $6.98 (was Watch $14.11; price $18.65, ~-6%/yr; value $11.63, weak $5.02, good $20.09). 10-Ks FY2015-25 opened (FY2025 and Q3 2026 whole). Retail profit halved since 2022, meters below 2015, 2023-24 restated, controls failed, New York consent rule, Massachusetts bill due Jan 5. $195M cash, ~$109M free. Doc https://claude.ai/artifact/So3ndvCuPAaXjreGRzi9s9. Review Jan 5 and mid-March 2027 | 2026-12-25 |
 | DD-JD | JD | internet_platforms | neutral | Duet | in progress | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |
 
 ## Claude Docs owed, tech & comm large lane (updated 2026-12-25 00:30 UTC)

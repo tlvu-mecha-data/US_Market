@@ -1,5 +1,17 @@
 
 
+## 2026-12-25 — GNE (Genie Energy) — full 10-year deep dive (Duet): Watch at $14.11 → Too hard for now, reference $6.98
+
+- Price $18.65 (Dec 24 close). Value $11.63 (weak $5.02, good $20.09), MOS 40%, risk high, about -6% a year expected in the middle case, 8% in the good one.
+- Reason group: regulation / policy, with accounting close behind. States decide what this is worth: Maryland gone, New York needs consent for each price change, Massachusetts bill due January 5, 2027. 2023-24 restated, controls still failing in September 2026.
+- Why lower: owner earnings $20.4M, not $30M (the old figure held interest, investment gains and part of the 2022-23 boom); free cash $76M counted, not $138M (taxes, certificates and rebates owed, a bad-winter cushion, 30% off for family control); growth 1%, not 3%.
+- About 40% of 2021-23 retail profit ($80M of $199M) was unusual, mostly cheap power bought before the 2022 price jump.
+- Kept money: $117M since the end of 2021, normal profit no higher.
+- For it: no net debt, retail profitable every year for ten years, Q3 2026 margin 31% against 21%. Honest second view: Watch at about $7-8.
+- Lesson: the data provider's profit missed both the restatement and the tax debt. Read "income taxes payable" before counting cash.
+- To learn from: if retail earns $50M in 2027 and the controls pass, we were too careful.
+- Review: January 5, 2027 (Massachusetts); mid-March 2027 (annual report, controls, power supply contract).
+
 ## 2026-12-25 — CHA (Chagee Holdings) — full deep dive since the 2025 listing (Duet): Watch, buy $10.63 → $8.43, wait (close to Too hard)
 
 - Price $14.01 (Dec 24 close), 66% above. Value $14.05 (weak $8.13, good $19.88), MOS 40%, risk high, about 9% a year expected, 21% in the good case, -7% in the weak one.
