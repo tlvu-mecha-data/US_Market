@@ -1,5 +1,19 @@
 
 
+## 2026-12-25 — CASH (Pathward Financial) — full 10-year deep dive (Duet): Watch at $50.36 → Too hard for now, reference price $47.77
+
+- Price $64.39 (Dec 24 close), 35% above. Value $91.44 (bear ~$50, bull ~$116), MOS 40%, about 12% a year expected in the base case, 18% in the good one, -3% in the bad one.
+- Why Too hard: bank gate 1, the same rule as Bank OZK and Axos. Solar and similar projects went from 11% to 70% of term loans in three years, about $1.95B, 2.4 times equity, mostly unfinished.
+- First trouble: stopped loans $81M to $261M in a year, mostly one developer; 22% of term loans graded special mention or worse (10% a year ago). Reserve $67M in all; the part for company loans fell in the last quarter while problem loans rose.
+- The way out got narrower: the USDA stopped guaranteeing solar and wind loans in its main program in August 2025. The report's wording went from "will convert" to "should convert ... or other permanent financing options".
+- Books: controls failed in 5 of the last 8 years; FY2022 and FY2023 profit corrected down by $25.6M together in August 2025. Clean in FY2026 with a new auditor.
+- For it: $5.3B of card deposits that pay cardholders nothing, H&R Block to mid-2030 [Reference], ROE above 20% for four years, passes the stress test, no open regulator order found (the 2011 orders ended in 2014 and 2015).
+- Rates matter less than we thought: one point lower costs ~$12M before tax, because payments to partners fall too. Normal EPS $7.55 (FY2026: $8.14, of it ~$1.02 solar tax credits).
+- Buybacks: 17.8M shares at ~$52 since FY2020, but $77 and $83 in the last two years. About 60% of EPS growth since FY2021 is fewer shares. 15 cents a year per dollar kept or spent since FY2017.
+- Lesson: compare the same sentence in each year's report. One changed word showed the problem that no table did. And read why a report was amended before calling it a detail.
+- To learn from: if the projects are repaid in 2027 and EPS reaches $9.50, we were too careful.
+- Review: December 2026 quarter, late January 2027.
+
 ## 2026-12-25 — NTES (NetEase) — full 10-year deep dive (Duet): Watch, buy $88.90 → $71.24, wait
 
 - Price $112.54 (Dec 24 close), 58% above. Value ~$134 (weak ~$84, good ~$184), MOS 40%, about 9% a year expected in the base case, 18% in the good one, -3% in the weak one.

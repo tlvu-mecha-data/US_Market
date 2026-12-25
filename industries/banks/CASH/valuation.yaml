@@ -4,22 +4,22 @@ ticker: CASH
 name: Pathward Financial, Inc.
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
-risk: medium
+status: too_hard
+too_hard_reason: 'Bank gate 1: solar and similar energy projects went from 11% to 70% of term loans in three years (about $1.95B, 2.4x equity, mostly unfinished); stopped loans tripled to $261M in FY2026 while the reserve was cut in the last quarter; the USDA guarantee that was the planned way out was cut back in August 2025; controls failed in 5 of the last 8 years and FY2022-23 profit was corrected'
+risk: high
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
-notes: 'TTM EPS $8.14 (7.8x), book $39.53/share (1.62x; no preferred stock), dividend $0.20 (0.3%); returns most profit through buybacks (shares down from ~38m in 2019 to ~21m). Fiscal year ends September
-  30. ROE on start-of-year book 12-25% FY2019-26 (~20%); EPS $1.62 (FY2017) to $8.14 (FY2026), split-adjusted. Price down from a 52-week high of $101. Filing check (FY2026 10-K, filed Nov 27, 2026): $5.34bn
-  of its $5.69bn deposits (94%) come from card and payments partners; net charge-offs $71.7m on ~$5.2bn average loans (~1.4%), $14.5m of it on tax-refund advances; $13.7m of old trust preferred, no other
-  preferred; 20.7m shares on Nov 18. It filed an amended FY2024 annual report and amended quarterly reports in Aug-Sep 2025; I could not read the reason in the pages available, so that is a point to check.
-  Buy price unchanged.'
+updated: '2026-12-25'
+source: 10-K FY2016-FY2026 with 10-K/A FY2024, proxy Jan 2026 (sec.gov); FDIC call report data and OCC order search; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate. Reference numbers only while Too hard.
+  Book used $37.65 = $39.53 at 2026-09-30 less $1.88 for $50M of extra loss on stopped solar projects (guess). Tangible book $24.73. No preferred stock.
+  Normal EPS $7.55 against $8.14 in FY2026: rates one point lower (interest income $443M, fees $341M, costs $504M), $80M a year of loan losses (1.5% of loans, the FY2019-26 average), tax 22% (solar tax credits not
+  counted as lasting), 20.75M shares. Normal ROE 20% = $7.55 / $37.65. Retention 30% (plan: buy back 70-80% of profit). Exit P/B 1.5x = 7.5 times normal profit. Margin of safety 40% (was 30%).
+  FY2022 per-share history is as first published; net income was later corrected from $156.4M to $151.1M.'
 market:
   price: 64.39  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 20.7
+  diluted_shares_m: 20.75
 history:
 - year: 2017
   revenue: null
@@ -82,12 +82,12 @@ history:
   buybacks_net: null
   equity_end: 39.53
 financial:
-  bvps: 39.53
-  sustainable_roe: 0.18
-  retention: 0.4
+  bvps: 37.65  # USD, 2026-09-30 book $39.53 less $1.88 extra loss on stopped solar projects
+  sustainable_roe: 0.20
+  retention: 0.30
   terminal_growth: 0.03
-  discount_rate: 0.1
-  exit_pb: 1.6
+  discount_rate: 0.10
+  exit_pb: 1.5
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.3
+  target_return: 0.20
+  margin_of_safety: 0.40

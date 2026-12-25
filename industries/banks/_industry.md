@@ -126,7 +126,7 @@ Big banks first (JPM, BAC, WFC, USB, PNC), then the best regional and small/mid 
 | JPM | $261 | **$185** | $304.23 | 2.17x | 7.6% | 25% | Best big bank |
 
 **Watch not now:** MTB, FITB, HBAN, RF, CFG, BNY, STT, NTRS, WTFC, BOKF, BANF, WABC, CVBF, HOMB, CBU, PB, SSB, ONB,
-BPOP, FBP, CASH (fintech partnerships, high provisions), FCNCA (SVB purchase gain inflates history).
+BPOP, FBP, FCNCA (SVB purchase gain inflates history).
 **Too hard:** C (open 2020 consent orders on risk controls, 10-yr ROE 7%), KEY and TFC (losses or near-zero ROE in a bad
 year, bond-book losses), ZION and WAL (2023 deposit runs; WAL heavy uninsured/mortgage-warehouse deposits; WAL has since moved
 to Watch, $52.36, see `WAL/research.md`), FLG (former NYCB,
@@ -137,7 +137,9 @@ see `OZK/research.md`),
 AX (property and company loans doubled in three years, 42% of the bank's loans go to other lenders and funds, first large losses in September 2026;
 reference $52.54, see `AX/research.md`),
 BCS (two UK regulator reviews of its capital numbers reported open, £65B lent to funds and other lenders, investment bank over half the capital;
-reference $14.42, see `BCS/research.md`).
+reference $14.42, see `BCS/research.md`),
+CASH (solar project loans from 11% to 70% of term loans in three years, stopped loans tripled, controls failed five times in eight years;
+reference $47.77, see `CASH/research.md`).
 
 ## 4. Method notes
 
