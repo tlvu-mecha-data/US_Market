@@ -1,5 +1,7 @@
 # INFU — InfuSystem Holdings, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "InfuSystem Holdings (INFU) deep dive"): https://claude.ai/artifact/VQDkK7KbExVYSXra4ZVDgn
+
 | | |
 |---|---|
 | Industry | medical_devices (infusion pump rental and service) |

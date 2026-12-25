@@ -1,5 +1,7 @@
 # SCSC — ScanSource, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "ScanSource (SCSC) deep dive"): https://claude.ai/artifact/UKWJ9vBHtKJMWLAPTz4yiZ
+
 | | |
 |---|---|
 | Industry | business_services (specialty technology distribution) |

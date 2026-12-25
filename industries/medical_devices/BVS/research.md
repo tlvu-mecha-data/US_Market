@@ -1,5 +1,7 @@
 # BVS — Bioventus Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Bioventus (BVS) deep dive"): https://claude.ai/artifact/TCAc4pdRpPrivd1zet1xmm
+
 | | |
 |---|---|
 | Industry | medical_devices (knee joint injections, bone-healing devices, nerve and surgical products) |

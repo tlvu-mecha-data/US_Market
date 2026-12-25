@@ -1,5 +1,7 @@
 # ARDT — Ardent Health, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Ardent Health (ARDT) deep dive"): https://claude.ai/artifact/PcndRGbmM5ioAcWyd83ttD
+
 | | |
 |---|---|
 | Industry | healthcare_services (about 30 hospitals, many run jointly with university health systems) |

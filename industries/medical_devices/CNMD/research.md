@@ -1,5 +1,7 @@
 # CNMD — CONMED Corporation
 
+> Plain-English write-up for Murphy (Claude Doc "CONMED (CNMD) deep dive"): https://claude.ai/artifact/454nSmhs2DzMroJxy5z4Zb
+
 | | |
 |---|---|
 | Industry | medical_devices (orthopedic and general surgery tools) |

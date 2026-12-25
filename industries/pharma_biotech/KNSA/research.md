@@ -1,5 +1,7 @@
 # KNSA — Kiniksa Pharmaceuticals International, plc
 
+> Plain-English write-up for Murphy (Claude Doc "Kiniksa Pharmaceuticals (KNSA) deep dive"): https://claude.ai/artifact/2pTmgg3ER9yURyDJ9cnFR4
+
 | | |
 |---|---|
 | Industry | pharma_biotech (Arcalyst for recurrent pericarditis, an inflammation around the heart) |
