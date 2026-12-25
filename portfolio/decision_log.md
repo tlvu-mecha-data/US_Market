@@ -5757,3 +5757,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: check a bank's exit multiple against its own year-end prices for the last eight years. One step here (1.8x to 1.6x) made most of the change.
 - To learn from: if the shares pass $166 by the end of 2029 without a fall to our price, we asked too much of a good bank.
 - Review: Q4 results, second half of January 2027.
+
+## 2026-12-25 — JOUT (Johnson Outdoors) — full 10-year deep dive (Duet): Watch at $19.92 → Too hard for now, reference $10.36
+
+- Price $25.94 (Dec 24 close). Value $17.27 (weak $5.64, good $42.04), MOS 40%, risk high, about -7% a year expected in the middle case, 21% in the good one.
+- Reason group: unpredictable cash flow. Operating profit +$111M (FY2021), -$44M (FY2024), +$6M (FY2026), the last one all tariff refund ($15.6M). We can't tell whether Fishing goes back to a 15% margin or stays near 6%.
+- Why lower: normal operating profit $20M, not $30M (the old figure had no reason behind it); the season needs ~$70M of the $127M cash; 10.55M shares, not 10.3M.
+- The boom explains the fall in sales, not the lost margin: it earned 11% on $562M in FY2019 and nothing on $629M now. Garmin, price cuts, advertising up 47% and emptier plants explain the rest.
+- One customer (probably Bass Pro Shops / Cabela's) 16.5% of sales in FY2017, 19.1% now.
+- Kept $183M in ten years and earned nothing on it. Goodwill of three purchases written off ($8.5M, $6.2M, $11.2M).
+- For it: no debt; cash, stock and unpaid bills less all debts ~$23.5 a share, close to the price; dividend $1.32 not cut, but not covered. The Johnson family (75% of votes) has no need to pay the assets out.
+- Lesson: a mid-cycle margin needs a source. Average the years outside the boom (3.6%) and check it against the years since a new rival arrived, instead of picking a round 5%.
+- To learn from: if operating profit before one-offs passes $50M by FY2028, we were too careful with a cheap, debt-free company at its low.
+- Review: Q1 results early February 2027, Q2 early May 2027.

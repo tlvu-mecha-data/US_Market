@@ -1,48 +1,51 @@
 # Input for tools/valuation.py
 # Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full deep dive 2026-12-25 (Duet, for Murphy). Reasons for every number: research.md section 6. Sums: data/ten_year.py, cases: data/cases.py.
 
 ticker: "JOUT"
 name: "Johnson Outdoors Inc."
 industry: "restaurants_leisure"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # losses before one-offs three years running; Q4 FY2026 sales -23%; family-controlled
+status: too_hard
+too_hard_reason: "Unpredictable cash flow: operating profit swung from +$111M (FY2021) to a loss of $32M before write-offs (FY2024), and stayed below zero in FY2025-26 without tariff refunds; Garmin is over twice its size in marine electronics and earns three times the margin"
+risk: high
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2026 (years end ~1 Oct), price; Webull news (Q4 FY2026 results, 11 Dec 2026). FY2026 results 8-K checked 2026-12-22"
-notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 4). Fishing electronics (Humminbird, Minn Kota, Cannon) is the largest part; also camping (Eureka, Jetboil), watercraft (Old Town) and diving (SCUBAPRO) [Reference]. Johnson family controls the voting Class B shares [Reference]. Q4 FY2026: sales $103.9M (-23.5%), loss $1.24/share, higher raw material and freight costs (Webull news). FY2026 operating profit $6.1M includes a ~$15.0M one-off gain; FY2025 loss includes a ~$25M tax charge (valuation allowance [Inference]). No debt; cash $127M; dividend $1.32/yr."
+updated: "2026-12-25"
+source: "10-Ks FY2015-FY2026, 10-Qs Q2 and Q3 FY2026, 2026 proxy (sec.gov); calls; Webull price and statements"
+notes: "Full 10-year deep dive 2026-12-25: Watch at $19.92 -> Too hard for now, reference price only. Fishing (Minn Kota, Humminbird) is 78% of sales and nearly all profit. FY2026 operating profit $6.1M includes $15.6M of tariff refunds. The seven years outside the 2020-22 boom averaged 3% of sales. No debt, $127M cash, but the season needs about $70M of it and $69M sits abroad."
 
 market:
   price: 25.94  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 10.3   # FY2026 diluted average
+  diluted_shares_m: 10.55   # 10.456M Class A + B on 27 Nov 2026 plus ~0.1M performance shares at target
 
 balance_sheet:
   period: "FY2026 year end (2 Oct 2026)"
   short_term_debt: 0
-  long_term_debt: 0
-  lease_liabilities: 0
+  long_term_debt: 6           # other liabilities (mostly unsettled tax positions $5.4M); no bank debt
+  lease_liabilities: 0        # $49M of leases; the rent is already a cost in operating profit
   cash: 127
   short_term_investments: 0
-  operating_cash_needed: 40   # [Inference] seasonal stock build
+  operating_cash_needed: 79   # ~$70M drained every October to April to build stock (FY2025 $72M, FY2026 $69M) + 15% off the other $57M: no plan to pay it out, over half of all cash sits abroad and $6.9M of tax is due if all foreign profit comes home
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 0     # staff savings plan assets $32.7M equal the plan's debt; unused US tax reserves (~$1 a share at best) left out
 
 history:
-  - {year: 2020, revenue: 594, net_income: 55, dividends: 7, buybacks_net: 0, equity_end: 378, d_and_a: 15, capex: 16, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2021, revenue: 752, net_income: 83, dividends: 8, buybacks_net: 0, equity_end: 459, d_and_a: 13, capex: 21, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 743, net_income: 44, dividends: 12, buybacks_net: 0, equity_end: 488, d_and_a: 14, capex: 32, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 664, net_income: 20, dividends: 13, buybacks_net: 0, equity_end: 500, d_and_a: 16, capex: 23, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 593, net_income: -27, dividends: 13, buybacks_net: 0, equity_end: 463, d_and_a: 20, capex: 22, sbc: , interest_expense: 0, other_adjustments: 11}
-  - {year: 2025, revenue: 592, net_income: -34, dividends: 14, buybacks_net: 0, equity_end: 418, d_and_a: 21, capex: 16, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2026, revenue: 629, net_income: 8, dividends: 14, buybacks_net: 0, equity_end: 413, d_and_a: 20, capex: 24, sbc: , interest_expense: 0, other_adjustments: -15}
+  - {year: 2016, revenue: 434, net_income: 14, dividends: 3, buybacks_net: 1, equity_end: 207, d_and_a: , capex: , sbc: }
+  - {year: 2017, revenue: 491, net_income: 35, dividends: 4, buybacks_net: 1, equity_end: 243, d_and_a: 13, capex: 12, sbc: 2}
+  - {year: 2018, revenue: 544, net_income: 41, dividends: 4, buybacks_net: 1, equity_end: 279, d_and_a: 13, capex: 19, sbc: 2}
+  - {year: 2019, revenue: 562, net_income: 51, dividends: 6, buybacks_net: 1, equity_end: 325, d_and_a: 14, capex: 17, sbc: 2}
+  - {year: 2020, revenue: 594, net_income: 55, dividends: 7, buybacks_net: 0, equity_end: 378, d_and_a: 15, capex: 16, sbc: 3}
+  - {year: 2021, revenue: 752, net_income: 83, dividends: 8, buybacks_net: 0, equity_end: 459, d_and_a: 13, capex: 21, sbc: 4}
+  - {year: 2022, revenue: 743, net_income: 44, dividends: 12, buybacks_net: 0, equity_end: 488, d_and_a: 14, capex: 32, sbc: 4}
+  - {year: 2023, revenue: 664, net_income: 20, dividends: 13, buybacks_net: 0, equity_end: 500, d_and_a: 16, capex: 23, sbc: }
+  - {year: 2024, revenue: 593, net_income: -27, dividends: 13, buybacks_net: 0, equity_end: 463, d_and_a: 20, capex: 22, sbc: 1, other_adjustments: 11}
+  - {year: 2025, revenue: 592, net_income: -34, dividends: 14, buybacks_net: 0, equity_end: 418, d_and_a: 21, capex: 16, sbc: 1, other_adjustments: 26}
+  - {year: 2026, revenue: 629, net_income: 8, dividends: 14, buybacks_net: 0, equity_end: 413, d_and_a: 20, capex: 24, sbc: 3, other_adjustments: -16}
 
 assumptions:
-  normalized_owner_earnings: 20    # UNLEVERED, mid-cycle [Inference]. Operating profit ~$30M (5% on ~$600M; FY2020 $71M, FY2023 $12M,
-                                   # FY2024-26 losses before one-offs) x 0.75 after tax = ~22, + D&A ~$20M - capex ~$22M.
-                                   # Stock pay already in operating profit.
+  normalized_owner_earnings: 11    # UNLEVERED [Inference]: normal operating profit $20M x 0.75 = $15M + D&A $20M - capex $23M - ~$1M a year for purchases
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
@@ -52,9 +55,9 @@ assumptions:
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.70
+  payout_ratio: 0.80               # stock on the shelves grows with sales
   holding_years: 5
   exit_ev_oe: 10
   target_return: 0.20
-  margin_of_safety: 0.40
+  margin_of_safety: 0.40           # high risk
   buy_price_override:
