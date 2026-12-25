@@ -1,6 +1,6 @@
 # Text for the Claude Doc
 
-> Made from this text on Dec 25, 2026. The full study is in research.md.
+> No Doc yet (daily limit reached on Dec 25, 2026; it resets at 00:00 UTC). The full study is in research.md.
 
 # Adobe (ADBE) deep dive
 

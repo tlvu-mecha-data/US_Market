@@ -13,6 +13,8 @@
 | ROE on start-of-year equity | 63% in FY2026, 43% five-year average, but buybacks shrank the equity. With buybacks put back, ~13% |
 | $ earned per $1 kept | ~14 cents in total, ~16 cents per share since 2015; 8 and 12 cents since 2021. Fails 20 cents |
 
+> Claude Doc: none yet. The daily limit on new Docs was reached on Dec 25, 2026; the text is ready in `claude_doc_draft.md`.
+>
 > Labels: **[Fact]** company or government filings · **[Inference]** ours · **[Reference]** third party or a call transcript, not verified · **[Guess]** an assumption we chose.
 > USD millions unless noted. Adobe's year ends in late November.
 
