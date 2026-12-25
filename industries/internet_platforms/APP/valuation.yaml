@@ -1,52 +1,55 @@
-# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Input for tools/valuation.py (Duet, full deep dive 2026-12-25). USD millions; price USD/share.
+# Reasons for every number: research.md section 9. Cases: data/model_2026-12-25.py
 ticker: "APP"
 name: "AppLovin Corporation"
 industry: "internet_platforms"
 type: operating
-status: watch
-too_hard_reason: ""
+status: too_hard
+too_hard_reason: "Profit five years out cannot be put in a reasonable range. Since the start of 2025 all growth is more money per app install (+72% in 2025, +68% in nine months of 2026) while installs are flat (+3%, -7%), and nobody outside can say how much is better matching, a bigger cut, or new advertisers. The company gives no split of games and online shops. A 78% margin after stock pay rests on one product that Apple, Google and Meta can hinder and Unity now copies (Vector +126%). Value runs from about $151 to $752 a share. $255.44 is a reference price only."
 risk: high
 tailwind: tailwind
-updated: "2026-12-22"
-source: "Webull annual statements 2021-2025 (continuing operations after the 2025 apps sale), quarterly Q4 2025-Q3 2026, Q3 2026 balance sheet; Webull close 2026-12-21"
-notes: "TTM to Q3 2026: revenue 7,609, operating income 5,918 (78% margin), net income 5,013. 2025 operating cash 4,015, capex ~0, buybacks net 2,167. Cash 3,174, debt 3,516."
+updated: "2026-12-25"
+source: "Share-sale prospectus (Apr 2021), 10-Ks FY2021-FY2025, 10-Q Q3 2026, 2026 proxy and DEF 14C, read by section (see research.md, Not opened or checked); Q2 and Q3 2026 calls in extracts; press and short reports as [Reference]; Webull close 2026-12-24"
+notes: "Full deep dive 2026-12-25: Watch $400.35 -> Too hard for now, reference $255.44. Owner earnings $5,200M [Inference]: 2026 operating profit ~$6,520M after stock pay (9M $4,643M + ~$1,880M for Q4 from guidance) x (1 - 20% tax). Tax was 13% in 2025 and 17.5% in Q3 2026; a Singapore tax break ends in June 2028. Growth 15%/7% (old study 25%/10%), sold at 16x (20x). 334.2M shares with every option and staff share. The planned Criteo purchase ($27.50 a share, ~$1.2B net of its cash) is treated as worth what it costs."
 
 market:
   price: 505.65  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 335
+  diluted_shares_m: 334.2  # 331.3 out on Oct 31, 2026 + 1.3 options + 0.6 staff shares + 0.9 awards that need a $300B-$1T market value
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
-  long_term_debt: 3516
+  long_term_debt: 3550            # face value; four unsecured notes, 5.125% to 5.95%, due 2029-2054
   lease_liabilities: 0
   cash: 3174
   short_term_investments: 0
   operating_cash_needed: 500
   minority_interest: 0
-  non_operating_assets: 298
+  non_operating_assets: 260       # Tripledot stake $298M and private funds $222M, at half [Inference]
 
-history:
-  - {year: 2023, revenue: 3282, net_income: 357, dividends: 0, buybacks_net: 1128, equity_end: 1260, d_and_a: 489, capex: 4, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 3224, net_income: 1580, dividends: 0, buybacks_net: 939, equity_end: 1080, d_and_a: 449, capex: 5, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 5481, net_income: 3334, dividends: 0, buybacks_net: 2167, equity_end: 2130, d_and_a: 195, capex: 0, sbc: , interest_expense: , other_adjustments: 0}
+history:                          # as reported each year; 2025 is after the games sale. 2021-22 buybacks and all stock pay from the 10-Ks
+  - {year: 2021, revenue: 2793.1, net_income: 35.3, dividends: 0, buybacks_net: 0, equity_end: 2138.1, d_and_a: 431.1, capex: , sbc: 133.2, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 2817.1, net_income: -192.9, dividends: 0, buybacks_net: 338.8, equity_end: 1902.7, d_and_a: 547.1, capex: , sbc: 191.6, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 3283.1, net_income: 356.7, dividends: 0, buybacks_net: 1153.6, equity_end: 1256.3, d_and_a: 489, capex: 4, sbc: 363, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4709.2, net_income: 1579.8, dividends: 0, buybacks_net: 981, equity_end: 1089.8, d_and_a: 449, capex: 5, sbc: 376, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 5480.7, net_income: 3333.8, dividends: 0, buybacks_net: 2200, equity_end: 2134.7, d_and_a: 195, capex: 0, sbc: 208, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 5000
+  normalized_owner_earnings: 5200 # 2026 operating profit ~$6,520M after stock pay x (1 - 20% tax) [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.25
-  growth_6_10: 0.1
+  tax_rate: 0.20                  # 13% in 2025, 17.5% in Q3 2026; about 20% without the Singapore break that ends June 2028
+  growth_1_5: 0.15                # [Guess] e.g. +28%, 18, 12, 10, 8; revenue ~$8.3B in 2026 to ~$16.8B in 2031 at the same margin
+  growth_6_10: 0.07               # [Guess]
   terminal_growth: 0.03
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 0.85
   holding_years: 5
-  exit_ev_oe: 20
+  exit_ev_oe: 16                  # [Guess] one product, rebuilt in 2023
   target_return: 0.20
-  margin_of_safety: 0.4
+  margin_of_safety: 0.40
   buy_price_override:
