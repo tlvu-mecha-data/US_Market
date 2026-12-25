@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~9% 2022 to ~2% 2025 (equity approximate) |
 | $ earned per $1 retained | Fails: profit fell from $183M (2021) to $27M (2025) |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/QNmmxNNRq8HQcLL9GR5BaK
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

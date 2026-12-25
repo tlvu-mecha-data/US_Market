@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | High on book (equity is small after buybacks) |
 | $ earned per $1 retained | Fair: shares cut by ~20% since FY2022, but operating profit fell from $33M to $7M |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/GNKtjatfH6Wwq7M82nMNvE
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

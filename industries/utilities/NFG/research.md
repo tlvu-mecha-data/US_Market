@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~17-21% in good gas years, 2-3% in write-down years (FY2024); tool 5y avg 19.4% (equity approximated) |
 | $ earned per $1 retained | 30c (FY2021-26, tool): passes, helped by higher gas prices in FY2026 |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/Um37cpUJeyY1iQAwBpQey7
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2020-2026 (years end Sep 30) and Sep 30, 2026 balance sheet (data.sec.gov blocked from Duet) [Fact].
 

@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~20% 2023, ~15% 2024, ~11% 2025 (equity approximate) |
 | $ earned per $1 retained | Not meaningful: profit is set by power prices, not by money kept |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/So3ndvCuPAaXjreGRzi9s9
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary
