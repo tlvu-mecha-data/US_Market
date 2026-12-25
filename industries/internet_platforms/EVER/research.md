@@ -55,4 +55,4 @@ See valuation.md. EV ~$0.86B (market value ~$1.06B − ~$199M excess cash).
 **Watch.** Strong recovery and no debt, but profits swing with insurers' budgets. Main risk: car insurers cutting ad spending
 again when their own profits fall.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "EverQuote (EVER) research"): https://claude.ai/artifact/NQep5yPwNHsab1vSS361Lk

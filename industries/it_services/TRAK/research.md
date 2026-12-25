@@ -50,7 +50,7 @@ See valuation.md. EV ~$0.075B (market value ~$0.10B + $2.8M debt − ~$28M exces
 
 **Watch.** A small, very profitable software network priced a little under fair value; it needs to fall about 29% to reach the buy price. Main risk: slow growth at a very small company.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "ReposiTrak (TRAK) research"): https://claude.ai/artifact/ExUUqeQcwB31qneRGtbzQh
 
 ## Annual-report check (2026-12-22)
 

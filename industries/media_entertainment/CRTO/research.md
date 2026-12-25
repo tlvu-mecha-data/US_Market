@@ -58,4 +58,4 @@ See valuation.md. EV ~$1.13B (market value ~$1.32B + $8.5M debt + $38.5M minorit
 **Watch.** The takeover price ($27.50) is close to our fair value (~$29), so the offer looks fair for owners. Buying now only earns the small gap to $27.50 if the deal closes. Main risk: the deal fails and the business keeps
 shrinking (the stock was $13.95 earlier this year).
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Criteo (CRTO) research"): https://claude.ai/artifact/N4e6RrbnyeJxunEWYE7LrJ

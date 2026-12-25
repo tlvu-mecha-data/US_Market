@@ -71,7 +71,7 @@ No signs of dishonest management found in what was read. TODO: 10-K Item 1A.
 **Watch, buy price $6.18** (vs $8.98). Cash-rich and now profitable on GAAP, priced near fair value; one of the better expected
 returns in this lane, but the AI threat makes it a medium-risk bet. Review on Q4 FY2027 results (March 2027).
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "UiPath (PATH) research"): https://claude.ai/artifact/DXuyL2JN39hFf6CMxgf6xr
 
 ## Annual-report check (2026-12-22)
 

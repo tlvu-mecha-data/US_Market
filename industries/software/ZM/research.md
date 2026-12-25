@@ -60,4 +60,4 @@ See valuation.md. EV ~$15.5B (market value ~$26.1B − ~$6.8B excess cash − $3
 **Watch.** Profitable and cash-rich, but slow growth means the price would need to fall to ~$57 for 20% a year.
 Main risk: Teams and AI tools squeezing prices so revenue starts to shrink.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Zoom Communications (ZM) research"): https://claude.ai/artifact/Qv2XZAcRLgTmAriXaahFhM

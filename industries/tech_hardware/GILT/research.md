@@ -49,4 +49,4 @@ See valuation.md. EV ~$0.30B (78.8M diluted shares × $5.17 + $0.10B debt − $0
 
 **Watch.** Reasonably priced on today's thin profits, but not cheap enough given the unexplained fall. Main risk: whatever caused the 2026 collapse (contract loss or guidance cut) getting worse.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Gilat Satellite Networks (GILT) research"): https://claude.ai/artifact/1GrvRyGYFVX9KHeZsyPFiv
