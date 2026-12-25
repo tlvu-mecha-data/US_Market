@@ -122,6 +122,6 @@ The values are for someone happy with 10% a year. The buy price is lower because
 
 ## What was read
 
-All ten annual reports for 2016 to 2025 were opened, plus 2015. For 2015 to 2024 our reader stopped before the discussion of results, so those figures come from the yearly results releases and slides. We also read the September 2026 quarterly report, the October release and slides, the 2026 proxy, regulator order lists and yearly regulator data back to 2005.
+All ten annual reports for 2016 to 2025 were opened, plus 2015. For 2015 to 2024 our reader stopped before the discussion of results, so those figures come from the yearly results releases and slides. We also read the September 2026 quarterly report, the October release, slides and call, the 2026 proxy, regulator order lists and yearly regulator data back to 2005.
 
 Not published: the largest borrowers, the largest depositors and total lending to car-parts makers. Not found: why the auditor changed in 2023.

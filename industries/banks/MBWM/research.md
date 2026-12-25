@@ -197,7 +197,7 @@ Searched 25 Dec 2026. **No open order found.** [Fact]
 **From $5.61 to $4.60:**
 
 - **Loan losses −$0.78.** In twelve months it put back $3.6M from reserves. That can't go on. The bank's average since 2008 is 0.43% of loans a year, and 0.01% since 2016. We use 0.20%. [Inference]
-- **Costs −$0.50.** The buying of Eastern Michigan and hiring in the Detroit area lifted costs from $34.8M to $43.6M a quarter. [Fact]
+- **Costs −$0.50.** The buying of Eastern Michigan and hiring in the Detroit area lifted costs from $34.8M to $43.6M a quarter. The new computer system should save $0.6M a quarter from April 2027, ~$0.11 a share a year. We expect pay rises to use that up. [Fact; Reference: call; Inference]
 - **Tax −$0.21.** Buying energy tax credits cut the rate to 14.2% in 2025 and ~17% now. [Fact]
 - **Other income −$0.13, more shares −$0.09.** [Inference]
 - **Lending income +$0.70.** Today's bigger balance sheet earns more than the last twelve months show. [Inference]
@@ -208,7 +208,7 @@ Searched 25 Dec 2026. **No open order found.** [Fact]
 
 - **2023's margin of 4.05% was 0.46 points above average, worth ~$1.10 of that year's $5.13.** [Inference]
 - **Today's 3.73% is only a little above average.** Each 0.1 point is ~$0.31 a share. [Inference]
-- **If rates fall:** its own test shows lending income down 2.9%, 5.8% and 7.7% for one, two and three points. That is −$0.35, −$0.70 and −$0.93 a share. It moved a lot: in December 2021 four points up promised +26%. The bank has since shielded itself against cuts. ✅ [Fact; Inference]
+- **If rates fall:** its own test shows lending income down 2.9%, 5.8% and 7.7% for one, two and three points. That is −$0.35, −$0.70 and −$0.93 a share. It moved a lot: in December 2021 four points up promised +26%. The bank has since shielded itself, and the finance chief says the aim is a margin that stays put whatever the Fed does. ✅ [Fact; Reference: call]
 - **If rates go back near zero,** as in 2020, a 3.15% margin gives ~$3.20 a share. At 2021's 2.76%, ~$2.00. ⚠️ [Inference]
 - **Rates are rising now,** which helps a little: +2.7% for one point. [Fact]
 - **Old cheap assets still renew higher:** $191M of fixed property loans at 4.91% and $100M of bonds at 2.51% come due in 2027. ✅ [Fact]
@@ -241,7 +241,7 @@ Searched 25 Dec 2026. **No open order found.** [Fact]
 
 - **Only two loans caused nearly all losses in five years:** one business borrower in 2024 ($3.75M gross) and one building project in 2025 ($2.8M). [Fact]
 - Loans 30–89 days late: $1.2M, 0.03%. Eased loans in nine months: $15.2M, all paying. ✅ [Fact]
-- **The September quarter turned up a little.** $6.1M of new bad assets, all in business loans and owners' buildings, and $1.7M of new reserves on single loans. Small, but it is where trouble in Michigan industry would show first. ⚠️ [Fact; Inference]
+- **The September quarter turned up a little.** $6.1M of new bad assets, all in business loans and owners' buildings, and $1.7M of new reserves on single loans. Small, but it is where trouble in Michigan industry would show first. On the October call the CEO called them isolated cases, "a few drops of rainfall", and named no borrower. ⚠️ [Fact; Reference; Inference]
 - **Half of business and property loans, $2.1B, sit in the middle grades (5–7 of 9).** That amount rose 28% in 2024. Not bad loans, but not the best borrowers. ⚠️ [Fact]
 - **The reserve fell from 1.28% to 1.14% in a year.** Fair with losses this low, thin if the cycle turns. [Fact; Inference]
 
@@ -320,7 +320,7 @@ Method: price to book tied to normal ROE, two-stage earnings. Details in `valuat
 | October 2026 results release and slides | Read |
 | Proxy 2026 | People, pay, bonus rules, ownership, dealings |
 | 8-K Sep 25 and release Nov 17, 2026 | Read |
-| @@CALL@@ |
+| October 20, 2026 call | Read through a third-party transcript, in summary [Reference] |
 | FDIC call reports 2005–2026 | Yearly (`data/fdic_call_report_annual.csv`) |
 | FDIC and Federal Reserve order lists | Searched |
 
