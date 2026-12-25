@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~0% FY2022, ~3% FY2023, ~17% FY2024, loss FY2025, ~17% FY2026 (equity approximate) |
 | $ earned per $1 retained | ~38 cents from FY2021 (EPS $0.24 to $0.92, all kept) but from a thin year. Borderline |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/N37pXtRrWF5Jz9FjWANXia
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

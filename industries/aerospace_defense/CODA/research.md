@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~7% on equity, with half of equity in cash |
 | $ earned per $1 retained | Fair: profit steady at $3-5M a year with no dividend, so cash built up rather than growing earnings |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/Q3rnCSMsBxzR2SMTA47JJs
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

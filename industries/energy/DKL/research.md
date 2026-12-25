@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | Not usable: equity near zero or negative 2021-25 because payouts exceed profit |
 | $ earned per $1 retained | Fails: nothing retained (payouts above profit every year); EPS $4.18 (2020) to $3.30 (2025); units 34M to 58M |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/TNfy9MPfWarXL66DzTMNer
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

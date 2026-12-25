@@ -12,6 +12,8 @@
 | ROE on start-of-year equity (5y avg) | 15.9% (equity years approximate) |
 | $ earned per $1 retained | 11.5c (FY2021-26, tool): fails, measured to FY2026 when deal costs and interest cut profit |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/7iL5azEasmezieoJPx8UfK
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2021-2026 (years end 31 Mar), quarters to Sep 2026 and Sep 2026 balance sheet [Fact].
 

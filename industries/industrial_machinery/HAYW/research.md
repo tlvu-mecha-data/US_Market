@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~14% 2022, ~6% 2023, ~9% 2024, ~10% 2025; equity years approximate |
 | $ earned per $1 retained | ~4 cents (EPS $0.59 in 2021 to $0.68 in 2025 on ~$2.37/share kept, no dividend). Fails |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/PL71jk12zEgSRth88tkziB
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2020-2025, quarters to Sep 2026 and Sep 2026 balance sheet [Fact].
 
