@@ -1,5 +1,7 @@
 # VMD — Viemed Healthcare, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Viemed Healthcare (VMD) deep dive"): https://claude.ai/artifact/64p4YSbXyRF8guJTpEe5cc
+
 | | |
 |---|---|
 | Industry | healthcare_services (home medical equipment) |

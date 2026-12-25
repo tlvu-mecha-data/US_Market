@@ -1,5 +1,7 @@
 # LQDT — Liquidity Services, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Liquidity Services (LQDT) deep dive"): https://claude.ai/artifact/RvQF9cE1gdY7yJVGsduzUd
+
 | | |
 |---|---|
 | Industry | business_services (online surplus and salvage auctions) |

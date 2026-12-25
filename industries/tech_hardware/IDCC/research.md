@@ -1,5 +1,7 @@
 # IDCC — InterDigital, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "InterDigital (IDCC) deep dive"): https://claude.ai/artifact/PvwHxcVwQwXZm1FiPd6vcd
+
 | | |
 |---|---|
 | Industry | tech_hardware (wireless and video patent licensing) |

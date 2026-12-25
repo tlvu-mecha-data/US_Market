@@ -1,5 +1,7 @@
 # REYN — Reynolds Consumer Products Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Reynolds Consumer Products (REYN) deep dive"): https://claude.ai/artifact/UhBEee8Xi4nQ7HjVzHKE8L
+
 | | |
 |---|---|
 | Industry | food_household (foil, trash bags, food storage bags, disposable plates and cups) |

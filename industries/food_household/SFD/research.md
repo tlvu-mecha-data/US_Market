@@ -1,5 +1,7 @@
 # SFD — Smithfield Foods, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Smithfield Foods (SFD) deep dive"): https://claude.ai/artifact/LwQjxQBUKomhacMXTN6Gty
+
 | | |
 |---|---|
 | Industry | food_household (pork: hog farms, fresh pork and packaged meats) |

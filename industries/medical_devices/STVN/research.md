@@ -1,5 +1,7 @@
 # STVN — Stevanato Group S.p.A.
 
+> Plain-English write-up for Murphy (Claude Doc "Stevanato Group (STVN) deep dive"): https://claude.ai/artifact/3BknTKucUd61kiFuryqYdV
+
 | | |
 |---|---|
 | Industry | medical_devices (glass vials, cartridges and pre-fillable syringes for drug makers; inspection machines) |

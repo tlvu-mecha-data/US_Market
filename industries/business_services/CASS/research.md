@@ -1,5 +1,7 @@
 # CASS — Cass Information Systems, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Cass Information Systems (CASS) deep dive"): https://claude.ai/artifact/BK46ugCJQSLJcsyQAP8bEi
+
 | | |
 |---|---|
 | Industry | business_services (bill payment and audit, with its own bank) |

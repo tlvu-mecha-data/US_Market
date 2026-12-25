@@ -1,5 +1,7 @@
 # CLMB — Climb Global Solutions, Inc.
 
+> Plain-English write-up for Murphy (Claude Doc "Climb Global Solutions (CLMB) deep dive"): https://claude.ai/artifact/GzePup8yaNPBhySG6qc9F2
+
 | | |
 |---|---|
 | Industry | business_services (software distribution) |
