@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 52% (FY2018) down to **14%** (FY2026), because idle cash piles up |
 | $ earned per $1 kept | **~6 cents** FY2021-26, ~14 cents over ten years. Fails |
 
-> Claude Doc: not made yet. The daily limit of 100 new Docs was reached; make it after 00:00 UTC on December 25 (text is ready with the Clinuvel task)
+> Claude Doc: https://claude.ai/artifact/BYkrVfMMBoF4y5SkfNnjQB
 >
 > Labels: **[Fact]** company filings or official data · **[Inference]** ours · **[Reference]** third party, not verified. USD millions unless noted. **A$ = Australian dollars, at US$0.652.** Fiscal years end June 30. Per-share figures are before the planned 1-for-10 swap: multiply by 10 after it.
 
