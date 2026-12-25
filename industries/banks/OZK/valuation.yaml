@@ -1,22 +1,25 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = COMMON book value per share (preferred stock taken out). USD; price USD/share.
 ticker: OZK
 name: Bank OZK
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'Bank gate 1: loans grew 13.5%, 27.3% and 13.3% in 2022-24, led by large construction loans, and company loans went from $2.6B to $8.6B in 21 months; $420M of buildings taken back, one $915M life science loan at 16% of common equity, and outsiders cannot see which extended loans are sound'
 risk: high
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: TTM EPS $5.96 (7.3x), common book ~$53.50/share after ~$350m preferred (0.81x; Webull shows $56.72 including it), dividend ~$1.80 (4.2%). ROE on start-of-year book 6.9-14% 2016-25 (~12% average);
-  ROA ~1.8-2.2%, near the top of US banks. EPS $2.58 (2016) to $6.18 (2025). Normal ROE 11.5% with a larger allowance for construction-loan losses.
+updated: '2026-12-25'
+source: 10-K FY2016-FY2025, 10-Q Q3 2026, management comments Q4 2018-Q3 2026, proxy 2026 (bank's own site); FDIC call report data 2000-2026 and orders search; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate. Reference numbers only while Too hard.
+  Common book $53.59 at 2026-09-30, after $339M of preferred stock; bond losses are already in it. The earlier file had 2021-25 book values that included the preferred.
+  Normal EPS $5.60 against $5.96 in the last 12 months: net interest income $1,610M (after dearer notes), fees $155M, costs $750M, loan losses 0.60% of $34B a year
+  (0.59% now, 25-year average 0.30%), tax 22.5%, preferred dividends $16M, 109M shares. Normal ROE 10.45% = $5.60 / $53.59.
+  Retention 65% (dividend $1.92). Exit P/B 0.9x (was 1.0x) = 8.6 times normal profit. Margin of safety 40% (was 30%).'
 market:
   price: 44.21  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 110
+  diluted_shares_m: 109
 history:
 - year: 2016
   revenue: null
@@ -33,7 +36,7 @@ history:
 - year: 2018
   revenue: null
   net_income: 3.24
-  dividends: 0.8
+  dividends: 0.795
   buybacks_net: null
   equity_end: 29.32
 - year: 2019
@@ -45,7 +48,7 @@ history:
 - year: 2020
   revenue: null
   net_income: 2.26
-  dividends: 1.08
+  dividends: 1.0775
   buybacks_net: null
   equity_end: 33.03
 - year: 2021
@@ -53,38 +56,38 @@ history:
   net_income: 4.47
   dividends: 1.13
   buybacks_net: null
-  equity_end: 38.55
+  equity_end: 35.85
 - year: 2022
   revenue: null
   net_income: 4.54
   dividends: 1.26
   buybacks_net: null
-  equity_end: 40.02
+  equity_end: 37.13
 - year: 2023
   revenue: null
   net_income: 5.87
   dividends: 1.42
   buybacks_net: null
-  equity_end: 45.42
+  equity_end: 42.42
 - year: 2024
   revenue: null
   net_income: 6.14
   dividends: 1.58
   buybacks_net: null
-  equity_end: 50.29
+  equity_end: 47.30
 - year: 2025
   revenue: null
   net_income: 6.18
   dividends: 1.74
   buybacks_net: null
-  equity_end: 55.53
+  equity_end: 52.46
 financial:
-  bvps: 53.5
-  sustainable_roe: 0.115
-  retention: 0.7
+  bvps: 53.59
+  sustainable_roe: 0.1045
+  retention: 0.65
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.0
+  exit_pb: 0.9
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.3
+  margin_of_safety: 0.4
