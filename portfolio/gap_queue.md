@@ -617,7 +617,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0605 | PROK | PROKIDNEY CORP. | pharma_biotech | 463 | 1 | no | 2,350K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0606 | RMNI | Rimini Street, Inc. | business_services | 462 | 439 | yes | 3,281K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0607 | ~~CBAN~~ | COLONY BANKCORP INC | banks | 461 | 208 | yes | 6,243K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $10.67 |
-| G-0608 | ~~COFS~~ | CHOICEONE FINANCIAL SERVICES INC | banks | 460 | 172 | yes | 2,544K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $23.72 |
+| G-0608 | ~~COFS~~ | CHOICEONE FINANCIAL SERVICES INC | banks | 460 | 172 | yes | 2,544K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $20.40 (full deep dive DD-COFS 2026-12-25; was $23.72) |
 | G-0609 | ~~NRIM~~ | NORTHRIM BANCORP INC | banks | 459 | 215 | yes | 4,074K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $14.11 |
 | G-0610 | MAGN | Magnera Corp | materials | 457 | 3,296 | no | 4,920K |  |  |  | Duet | done: Too hard |
 | G-0611 | ~~BSRR~~ | SIERRA BANCORP | banks | 454 | 157 | yes | 2,532K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $23.10 |

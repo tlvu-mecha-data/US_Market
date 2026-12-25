@@ -1,0 +1,14 @@
+# FDIC BankFind, read 2026-12-25: the two larger banks ChoiceOne bought, in the 2008 crisis. Net income USD thousands (State Bank rounded to 0.1M); nco_pct = net charge-offs / average loans.
+bank,cert,year,net_income,nco_pct
+Lakestone Bank & Trust (County Bank Corp),14913,2007,2917,0.34
+Lakestone Bank & Trust (County Bank Corp),14913,2008,-3393,4.21
+Lakestone Bank & Trust (County Bank Corp),14913,2009,520,2.27
+Lakestone Bank & Trust (County Bank Corp),14913,2010,769,2.28
+Lakestone Bank & Trust (County Bank Corp),14913,2011,2139,0.88
+Lakestone Bank & Trust (County Bank Corp),14913,2012,1885,2.63
+The State Bank (Fentura),11406,2007,1000,1.56
+The State Bank (Fentura),11406,2008,-1000,1.08
+The State Bank (Fentura),11406,2009,-9700,3.58
+The State Bank (Fentura),11406,2010,-3000,2.41
+The State Bank (Fentura),11406,2011,-600,2.47
+The State Bank (Fentura),11406,2012,2100,1.35

@@ -5770,3 +5770,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: a mid-cycle margin needs a source. Average the years outside the boom (3.6%) and check it against the years since a new rival arrived, instead of picking a round 5%.
 - To learn from: if operating profit before one-offs passes $50M by FY2028, we were too careful with a cheap, debt-free company at its low.
 - Review: Q1 results early February 2027, Q2 early May 2027.
+
+## 2026-12-25 — COFS (ChoiceOne Financial Services, Inc.) — full 10-year deep dive (Duet): Watch, buy $23.72 → $20.40, wait
+
+- Price $31.01 (Dec 24 close), 52% above. Value $32 (bear $17, bull $43), MOS 35% (doesn't set the price), risk medium, close to Too hard. About 10% a year expected in the base case, 14% in the good one, 1% in the bad one.
+- Why lower: normal EPS $3.00, not $3.46 (last 12 months $3.63 include ~$0.59 of purchase income that runs out, and almost no loan losses); $2.76 a share of bond losses outside book taken off; sold at 1.05x that book, 10 times normal profit.
+- Against it: loans that stopped paying $19.9M to $38.6M in a year. The part not flagged before the Fentura merger went ~$11M to ~$26M in nine months, across business, property and home loans, with no cause given. The way the reserve is estimated changed in 2026 and the property reserve fell. $351M of rate hedges sold early in 2026, then long rates rose.
+- For it: no loss year since 2005, deposits at 1.54%, no open order, a third of the bad loans partly guaranteed by the government, 0.98 times book.
+- Growth was bought: shares 3.6M to 14.9M since 2015, tangible book per share +3% a year, kept dollar 15 cents (10 on normal profit).
+- Why not Too hard: the business is simple, the reserve still covers 93% of the bad loans, capital is sound and actual write-offs are 0.04%. It moves there if bad loans pass 1.5% of loans, the reserve falls under 75% of them, or the property reserve is cut again while they rise.
+- Lesson: for a bank built by mergers, pull the crisis record of the banks it bought. ChoiceOne lost ~1% of loans a year in 2008-11; The State Bank and Lakestone lost 2-4% and ran losses.
+- To learn from: if bad loans fall back under 0.8% by the end of 2027 without large write-offs, we were too careful with a bank at book value.
+- Review: Q4 results, late January 2027.

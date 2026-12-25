@@ -39,7 +39,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.40 | 2026-12-24 | $71.07 | **$40.88** | 30.6% above | 13.5% | 17.7% | 19.2% | P/B 1.41x | 2026-12-24 |
 |  | [USB](../industries/banks/USB/research.md) | banks | neutral | $53.56 | 2026-12-24 | $59.21 | **$40.99** | 30.7% above | 13.0% | 12.1% | 15.8% | P/B 1.26x | 2026-12-19 |
 |  | [FSUN](../industries/banks/FSUN/research.md) | banks | neutral | $32.88 | 2026-12-24 | $36.91 | **$25.15** | 30.7% above | 13.7% | 10.1% | 12.0% | P/B 0.83x | 2026-12-23 |
-|  | [COFS](../industries/banks/COFS/research.md) | banks | neutral | $31.01 | 2026-12-24 | $35.99 | **$23.72** | 30.8% above | 13.3% | 10.5% | -0.7% | P/B 0.98x | 2026-12-23 |
 |  | [ERIC](../industries/tech_hardware/ERIC/research.md) | tech_hardware | neutral | $10.77 | 2026-12-24 | $12.73 | **$8.23** | 30.8% above | 11.3% | 6.9% | — | EV/OE 11.8x | 2026-12-22 |
 |  | [IBOC](../industries/banks/IBOC/research.md) | banks | neutral | $58.72 | 2026-12-24 | $72.88 | **$44.71** | 31.3% above | 13.3% | 15.3% | 21.6% | P/B 1.09x | 2026-12-22 |
 |  | [ITUB](../industries/banks/ITUB/research.md) | banks | neutral | $6.97 | 2026-12-24 | $10.88 | **$5.30** | 31.4% above | 12.9% | 20.5% | 19.3% | P/B 1.82x | 2026-12-22 |
@@ -262,6 +261,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HBB](../industries/building_construction/HBB/research.md) | building_construction | neutral | $27.77 | 2026-12-24 | $31.20 | **$18.30** | 51.8% above | 7.3% | 21.7% | -19.8% | EV/OE 11.2x | 2026-12-22 |
 |  | [PLGO](../industries/insurance/PLGO/research.md) | insurance | neutral | $27.22 | 2026-12-24 | $26.99 | **$17.93** | 51.8% above | 9.8% | 26.0% | 4.8% | P/B 1.01x | 2026-12-23 |
 |  | [HAFC](../industries/banks/HAFC/research.md) | banks | neutral | $27.88 | 2026-12-24 | $27.40 | **$18.35** | 51.9% above | 9.6% | 12.9% | 13.1% | P/B 1.02x | 2026-12-22 |
+|  | [COFS](../industries/banks/COFS/research.md) | banks | neutral | $31.01 | 2026-12-24 | $31.86 | **$20.40** | 52.0% above | 9.6% | 10.5% | -0.6% | P/B 1.08x | 2026-12-25 |
 |  | [TOL](../industries/homebuilders/TOL/research.md) | homebuilders | neutral | $131.23 | 2026-12-24 | $157.79 | **$86.33** | 52.0% above | 9.4% | 19.2% | 4.7% | EV/OE 11.9x | 2026-12-21 |
 |  | [FCNCA](../industries/banks/FCNCA/research.md) | banks | neutral | $1,988.88 | 2026-12-24 | $1,881.86 | **$1,308.39** | 52.0% above | 9.2% | 15.1% | 22.9% | P/B 1.13x | 2026-12-22 |
 |  | [TUYA](../industries/software/TUYA/research.md) | software | neutral | $1.49 | 2026-12-24 | $2.20 | **$0.98** | 52.0% above | 8.3% | -23.4% | — | EV/OE -0.2x | 2026-12-24 |
