@@ -7,55 +7,52 @@ industry: "business_services"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # very high returns and steady demand, but negative equity from buybacks, debt $1.5B, free/AI filing and policy risk; MOS 30%
+risk: medium               # steady demand, but shrinking returns covered by price rises, TurboTax now has 650+ offices, AI and free filing, $1.5B debt with no equity, winter borrowing; MOS 35%
 tailwind: neutral
-updated: "2026-12-21"
-source: "Webull annual statements FY2020-FY2026 (June year-end; FY2021 ended April 2021) and Q1 FY2027 balance sheet; FY2026 results and FY2027 outlook from H&R Block's Q4 FY2026 and Q1 FY2027 releases (hrblock.com newsroom, Aug and Nov 2026). SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-21 (Duet). FY2026: revenue $3.95B (+4.9%), EPS cont. $5.69 incl. $0.65 one-off IRS exam tax benefit; adj. EPS $5.31 (+13.9%); bought back 10.5M shares (7.9%) for $500.3M; dividend raised 10% to $0.46/qtr. FY2027 guide: revenue $4.11-4.16B, adj. EBITDA $1.11-1.14B, adj. EPS $6.04-6.24, tax ~23%. Q1 FY2027 (seasonal loss quarter): revenue $224.3M, loss/share $1.53; 2.2M shares bought for $100.3M; ~$500M left on buyback plan. Equity -$242M at 30 Sep 2026 (seasonal) after buybacks. IRS Direct File ended after the 2025 season [Reference]."
+updated: "2026-12-25"
+source: "10-Ks FY2015-FY2026 (key parts), 10-Q Sept 2026, proxy Sept 2026, Investor Day release Dec 3, 2026, IRS filing statistics Oct 2016 and Oct 2026; Webull prices"
+notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $39.77 to $31.51: owner earnings $686M not $750M (franchise purchases, winter interest and extra building counted), no cash counted because the business borrows ~$0.9B more each winter, growth 3% not 4%. US office returns fell from 13.0M (FY15) to 11.3M (FY26); price did all the growing. Of the rise in EPS since FY15 about 72% came from fewer shares, 14% from lower tax, 13% from pretax profit. TurboTax has 650+ locations and a $150 flat full-service price for simple returns this season. Company aims for $8.20-8.95 adj. EPS in FY2029. ~11% a year expected at $48.21 on the whole business, ~13% on the shares."
 
 market:
   price: 48.21  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 124    # 122.4M outstanding (Webull Q1 FY2027) plus ~1.5M dilution
+  diluted_shares_m: 123.7  # 121,553,093 on Oct 30, 2026 (10-Q cover) + 2.1M staff share units
 
 balance_sheet:
   period: "Q1 FY2027 (30 Sep 2026; seasonal low for cash)"
   short_term_debt: 0
-  long_term_debt: 1492
-  lease_liabilities: 0     # TODO: operating lease liabilities from the 10-K (office leases are large; inside other liabilities)
-  cash: 390                # 30 Sep 2026; was $959M at 30 Jun 2026 (cash peaks after tax season)
+  long_term_debt: 1521.9   # notes 1,492.1 (500 due FY2029, 650 FY2031, 350 at 5.375% Sept 2032) + 29.8 still owed on past franchise purchases
+  lease_liabilities: 0     # office leases 602.3; rent is already a cost inside owner earnings
+  cash: 390.5              # 30 Sep 2026; 958.7 on 30 Jun 2026, of which 238.6 abroad
   short_term_investments: 0
-  operating_cash_needed: 0
+  operating_cash_needed: 390.5   # none counted: on Dec 31, 2025 debt was 2,435, i.e. ~945 of winter borrowing on top of the notes
   minority_interest: 0
   non_operating_assets: 0
 
 # history: fiscal years ending June (FY2021 ended April 2021). Net income = continuing ops where Webull splits it out.
 history:
-  - {year: 2021, revenue: 3414, net_income: 590, dividends: 195, buybacks_net: 189, equity_end: 352, d_and_a: 157, capex: 53, sbc: , interest_expense: 104, other_adjustments: 0}
-  - {year: 2022, revenue: 3463, net_income: 561, dividends: 186, buybacks_net: 557, equity_end: 212, d_and_a: 142, capex: 62, sbc: , interest_expense: 82, other_adjustments: 0}
-  - {year: 2023, revenue: 3472, net_income: 562, dividends: 178, buybacks_net: 566, equity_end: 32, d_and_a: 131, capex: 70, sbc: , interest_expense: 70, other_adjustments: 0}
-  - {year: 2024, revenue: 3610, net_income: 598, dividends: 180, buybacks_net: 380, equity_end: 91, d_and_a: 122, capex: 64, sbc: , interest_expense: 76, other_adjustments: 0}
-  - {year: 2025, revenue: 3761, net_income: 609, dividends: 197, buybacks_net: 437, equity_end: 89, d_and_a: 117, capex: 82, sbc: , interest_expense: 75, other_adjustments: 0}
-  - {year: 2026, revenue: 3945, net_income: 652, dividends: 211, buybacks_net: 513, equity_end: 117, d_and_a: 122, capex: 83, sbc: , interest_expense: 77, other_adjustments: 0}
+  - {year: 2021, revenue: 3414, net_income: 590.2, dividends: 195, buybacks_net: 188.2, equity_end: 352, d_and_a: 157, capex: 53, sbc: , interest_expense: 104, other_adjustments: -15.6}   # other_adjustments = cash paid for franchise offices
+  - {year: 2022, revenue: 3463, net_income: 560.6, dividends: 186, buybacks_net: 550.3, equity_end: 212, d_and_a: 142, capex: 62, sbc: , interest_expense: 82, other_adjustments: -35.9}
+  - {year: 2023, revenue: 3472, net_income: 561.8, dividends: 178, buybacks_net: 550.2, equity_end: 32.1, d_and_a: 131, capex: 70, sbc: , interest_expense: 70, other_adjustments: -48.2}
+  - {year: 2024, revenue: 3610, net_income: 598.0, dividends: 180, buybacks_net: 350.1, equity_end: 90.6, d_and_a: 122, capex: 63.7, sbc: 34.3, interest_expense: 79.1, other_adjustments: -43.4}
+  - {year: 2025, revenue: 3761, net_income: 609.5, dividends: 197, buybacks_net: 400.1, equity_end: 88.9, d_and_a: 117, capex: 82.0, sbc: 32.5, interest_expense: 78.1, other_adjustments: -35.5}
+  - {year: 2026, revenue: 3945, net_income: 652.2, dividends: 211, buybacks_net: 500.3, equity_end: 117.5, d_and_a: 122.4, capex: 82.6, sbc: 30.5, interest_expense: 80.6, other_adjustments: -57.6}   # without the $84.1M one-time tax gain
 
 assumptions:
-  normalized_owner_earnings: 750   # UNLEVERED. FY2026 net income $652M in Webull excludes the $84M one-off IRS tax benefit (release: $736M
-                                   # incl. it); adj. NI $688M. FY2027 guide adj. EPS ~$6.14 x ~124M = ~$760M (adds back acquired-intangible amortization).
-                                   # Free cash flow FY2024-26 averaged ~$664M (CFO $747M - capex $76M). Levered OE ~$690M + after-tax
-                                   # interest ~$59M = ~$750M. SBC is inside GAAP cost. [Inference]
+  normalized_owner_earnings: 686.5  # before interest on the notes. FY2026 pretax 853.9 + interest 80.6 = 934.5, less 23% tax = 719.6; - 15.4 winter interest after tax; + 47.4 write-downs of bought client lists; - 57.6 spent buying franchises; - 7.5 capex above depreciation. Stock pay (30.5) is already a cost [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.23
-  growth_1_5: 0.04                 # [Inference] revenue guide +3-5%, margins edging up; buybacks add per share on top
-  growth_6_10: 0.03
+  growth_1_5: 0.03                 # price +3-4%, volume about flat to -1%, wages rising faster; pretax +1.3% a year since FY2015, +6.7% since FY2022
+  growth_6_10: 0.02
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.95               # [Fact-based] dividends + buybacks ~= 100% of profit every year since FY2022
+  payout_ratio: 1.0                # dividends and buybacks took all free cash
   holding_years: 5
-  exit_ev_oe: 10                   # [Inference] tax-prep franchise with free/AI-filing risk; ~9.4x today
+  exit_ev_oe: 10                   # 10.9x today; AI, free filing and a new administration in January 2029 fall inside the five years
   target_return: 0.20
-  margin_of_safety: 0.30
+  margin_of_safety: 0.35
   buy_price_override:

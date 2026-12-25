@@ -5090,3 +5090,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a financial firm shows almost no tax, value it on a normal tax. Also check for a dividend paid after the balance sheet date.
 - To learn from: if tax stays under 12% through 2027 and retail money passes R$20bn a quarter, 17% and 40% were too careful (~$11 would have been right).
 - Review: mid-February 2027 (Q4 2026 results); any ruling on the Master suit.
+
+## 2026-12-25 — HRB (H&R Block) — full 10-year deep dive (Duet): Watch, buy $39.77 → $31.51, wait
+
+- Price $48.21 (Dec 24 close), 53% above. Value ~$62 (weak ~$37, good ~$74), MOS 35% (was 30%), about 11% a year expected on the whole business, 13% on the shares; -0.4% in the weak case, 15% in the good one.
+- US office returns 13.0M (FY2015) to 11.3M (FY2026), average charge $225 to ~$282. Price did all the growing. Share of returns e-filed by professionals ~15.6% (2016) to ~13% (2026).
+- EPS $1.75 to $5.04 without a one-time tax gain: ~72% from 55% fewer shares, 14% lower tax, 13% pretax profit (+15% in eleven years, but +6.7% a year since FY2022).
+- Why the number is lower: owner earnings $686M not $750M (franchise purchases, winter interest and extra building counted); no cash counted, because ~$945M was borrowed on top of the notes in December 2025; growth 3% not 4%.
+- Rival: TurboTax has 650+ locations and a flat $150 full-service price for simple returns for the 2027 season.
+- Company plan (Dec 3): FY2029 adjusted EPS $8.20-8.95, needs ~1% more clients a year after eleven years of fewer.
+- Buybacks ~$5.3B since FY2016 at ~$32.50; the first $2.0B at ~$35.50 partly on new debt. ~17 cents a year per kept dollar.
+- For it: 46% after tax on debt plus equity, ~$593M of owner cash a year, all paid out; volume -0.1% in FY2026.
+- Lesson: when a mature company grows, split every year into volume and price before choosing a growth rate, and look at December debt, not June cash.
+- To learn from: the shares were below $31.51 from mid-February to early May 2026. If the FY2029 plan is on track by mid-2028 with more clients, 3% and 35% were too careful.
+- Review: early May 2027 (tax season results).

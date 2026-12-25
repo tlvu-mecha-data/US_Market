@@ -89,7 +89,7 @@ the deep dive.
 
 ## Picks for deep dives (biggest first)
 
-1. **H&R Block (HRB):** the best price in the group, very high returns, pays out everything. Check AI/free-filing risk.
+1. **H&R Block (HRB)** (full study Dec 25: buy $31.51, ~11% a year at $48.21; fewer returns, higher prices): the best price in the group, very high returns, pays out everything. Check AI/free-filing risk.
 2. **FTI Consulting (FCN):** top restructuring and litigation consultant; quality check, expensive.
 3. **Exponent (EXPO):** the best margins and no debt; 40x, so a quality reference.
 4. **Korn Ferry (KFY):** biggest executive search firm, now half consulting and digital; 14x, 17c.
