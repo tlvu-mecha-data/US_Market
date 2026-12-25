@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. Full deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+# History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share, equity_end = book value per share. USD.
 ticker: SSB
 name: SouthState Bank Corporation
 industry: banks
@@ -8,11 +8,15 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: 'TTM EPS $9.40 (9.2x), book $93.51/share (0.93x). ROE on start-of-year book 3.4-10.7% 2016-25 (~8.6% average; 9.3-10.7% 2021-25). Bought Independent Bank Group (Texas) in 2025 and CenterState (2020)
-  with new shares. Normal ROE 10.5%. Checked against the Sept 2026 10-Q: book $93.50/share on 96.8m shares (bought back 2.75m in 2026), 9-month EPS $6.93 (~10% ROE annualized), credit costs down from 2025;
-  held-to-maturity bonds $386m (~$4 a share) below cost, not in book.'
+updated: '2026-12-25'
+source: 10-K FY2015-FY2025, 10-Q Q3 2026, proxy 2026 (SEC); FDIC call reports 2007-2026; OCC and Federal Reserve order lists; Q3 2026 call and November conference transcripts; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). No preferred stock.
+  Book $93.50 at 2026-09-30 less $3.07 a share of after-tax loss on bonds held to maturity = $90.43. Book includes $3.4B of goodwill and customer value.
+  Normal EPS $8.30 (last 12 months $9.39, adjusted 2025 $9.50): Q3 2026 at a yearly rate without discount income on bought loans and without write-offs of customer value,
+  half of the guided core margin gain for 2027, fees $382M, loan losses 0.30% of loans plus reserves for 5% growth, tax 23%, 96.76M shares.
+  Normal ROE 9.2% = 8.30 / 90.43 (8.4% a year reported on average 2016-25, 9.8% in 2021-25). Retention 68% (dividend $2.64).
+  Exit P/B 1.0x on this book = 10.9 times normal profit (today 0.98x and 10.6).
+  Margin of safety 35% (was 30%): stress test fails, a quarter of apartment loans are substandard with no published reason, property loans 282% of capital.'
 market:
   price: 88.30  # USD per share
   price_date: "2026-12-24"
@@ -22,25 +26,25 @@ history:
 - year: 2016
   revenue: null
   net_income: 4.18
-  dividends: 1.32
+  dividends: 1.21
   buybacks_net: null
-  equity_end: 46.83
+  equity_end: 46.82
 - year: 2017
   revenue: null
   net_income: 2.93
-  dividends: 1.38
+  dividends: 1.32
   buybacks_net: null
   equity_end: 62.81
 - year: 2018
   revenue: null
   net_income: 4.86
-  dividends: 1.5
+  dividends: 1.38
   buybacks_net: null
   equity_end: 66.04
 - year: 2019
   revenue: null
   net_income: 5.36
-  dividends: 1.71
+  dividends: 1.67
   buybacks_net: null
   equity_end: 70.32
 - year: 2020
@@ -52,13 +56,13 @@ history:
 - year: 2021
   revenue: null
   net_income: 6.71
-  dividends: 1.96
+  dividends: 1.92
   buybacks_net: null
   equity_end: 69.27
 - year: 2022
   revenue: null
   net_income: 6.6
-  dividends: 2.0
+  dividends: 1.98
   buybacks_net: null
   equity_end: 67.04
 - year: 2023
@@ -80,12 +84,15 @@ history:
   buybacks_net: null
   equity_end: 91.38
 financial:
-  bvps: 93.51
-  sustainable_roe: 0.105
-  retention: 0.7
+  bvps: 90.43
+  sustainable_roe: 0.0918
+  retention: 0.68
+  eps_normalized: 8.30
+  growth_1_5: 0.05
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.1
+  exit_pb: 1.0
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.3
+  margin_of_safety: 0.35

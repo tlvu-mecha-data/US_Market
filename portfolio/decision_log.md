@@ -5584,3 +5584,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read note 1 of the latest 10-Q for the words "error" and "revised", and the liquidity part for "covenant". Neither stood in the lean study.
 - To learn from: if these loans heal with write-offs under $5M by the end of 2027 and EPS stays above $8.50, the bank's own low estimate was right and we were too careful.
 - Review: Q4 results, about January 28, 2027 (stopped loans, student-loan sale); 10-K in mid-March (the contract).
+
+## 2026-12-25 — SSB (SouthState) — full 10-year deep dive (Duet): Watch, buy $68.88 → $52.93, wait
+
+- Price $88.30 (Dec 24 close), 67% above. Value $81 (bear $53, bull $107), MOS 35% (was 30%), risk medium, about 10% a year expected in the base case, 15% in the good one, 2% in the bad one.
+- Main finding: 25.7% of $2.8B of apartment loans are substandard, 34% with the watch and non-paying ones. It was 8.9% substandard at the end of 2024. No report or call we could open says why. Weak commercial loans in all: $0.4B in 2022, $2.3B in 2025, $2.1B now. Little written off so far (0.08%).
+- Normal EPS $8.30, not $9.82: no discount income on bought loans ($259M in 2025, ~$125M in 2026, half of that in 2027), loan losses 0.30% instead of ~0.05%, tax 23%.
+- $386M of bond losses held outside book are ~$3.07 a share: book $90.43, not $93.51. Sale at 1.0x book, not 1.1x (10.9 times normal profit).
+- Growth was bought: shares 24M to 97M, five all-share purchases at ~$80 a share on average, buybacks at ~$85. Merger costs in every year 2016-25, ~$420M. Kept dollar earned ~11 cents a year. Average ROE 8.4%.
+- For it: no open order found, no preferred stock, only 1.5% of loans to other lenders and funds, bonus counts bad loans, controls effective all eleven years.
+- Close to Too hard: property let to others 282% of capital and a failed stress test (short by ~$330M).
+- The December fall is the whole sector; no company news found.
+- Lesson: open the property table by type. One type can be a quarter weak while the total looks fine.
+- Lesson: the tool's kept-dollar test is misleading when the first year is a merger year. Redo it from a normal year.
+- To learn from: if the apartment loans leave the watch list by the end of 2027 with under $50M written off and EPS passes $9.50, we were too careful.
+- Review: Q4 results, second half of January 2027; 10-K in February.
