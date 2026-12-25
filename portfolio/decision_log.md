@@ -5180,3 +5180,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a company with half-owned ventures, ask where the cash sits before counting it, then take off the spending it is already promised to.
 - To learn from: if margins hold above 20% through 2027 and the ventures send cash home, $73M and 10x were too careful (~$14 would have been right).
 - Review: late February 2027 (Q1 FY2027 results).
+
+## 2026-12-25 — RBB (RBB Bancorp) — full 10-year deep dive (Duet): Watch, buy $17.88 → $14.00, wait
+
+- Price $21.89 (Dec 24 close), 56% above. Value $18.67 (bear $8, bull $25), MOS 25%, about 10% a year expected. The value less 25% sets the buy price; the 20%-a-year price is $14.32.
+- Why lower: normal EPS $2.22 (ROE 7.0%), not $2.70 (8.5%): the last 12 months hold $3.4M of property gains and almost no loan-loss cost. Sale at 0.75x book, not 0.9x; the last three year-ends were 0.67-0.71x.
+- Main finding: 97.4% of home loans were made with reduced income papers, ~49% of all loans. 55% of the home's value at the start and credit score 763, but the bank opened in November 2008 and has never seen a housing crash.
+- Gates: no order open (FDIC-23-0042b, anti-money-laundering, October 2023, ended 21 August 2024). Stress test fails on profit ($102M loss vs ~$58M), but CET1 17.9% would absorb it.
+- 2022-23: founder left after an investigation, eight other directors gone by mid-2023, four control failures, late annual report. All fixed in 2024; what was found was never explained.
+- Loans: stopped loans $81.0M (2024) to $18.8M; $19.4M sits in one unfinished Los Angeles project. Largest borrowers not disclosed.
+- Free deposits went from 40% to 16% of the total and did not come back. ~53% uninsured. $80M of notes now cost 7.39%.
+- Kept money earned 5.5 cents per dollar over ten years. Buybacks of 4.6M shares at ~$20 were fair, bank purchases weak.
+- For it: ~$8 a share of spare capital, 0.80x tangible book, new plan for 1M shares.
+- Lesson: read the home-loan risk paragraph in every bank's annual report. The share of loans without full income papers is one sentence there and appears in no table.
+- To learn from: if the spare capital comes back through a big buyback and ROE passes 9%, 7% and 0.75x were too careful (~$19).
+- Review: late January 2027 (Q4 2026 results).

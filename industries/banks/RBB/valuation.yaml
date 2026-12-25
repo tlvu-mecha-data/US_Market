@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE:
+# net_income = diluted EPS, dividends = DPS, equity_end = book value per share. USD; price USD/share.
 ticker: RBB
 name: RBB Bancorp
 industry: banks
@@ -8,15 +8,14 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'Los Angeles-based bank serving mainly Asian-American communities. TTM EPS $2.59 (8.4x): quarterly EPS $0.59 (Q4 2025), $0.66, $0.59 and $0.74 (Q3 2026, which included a $2.7m pre-tax gain on selling
-  a Brooklyn office building, about $0.12 a share per the Q3 call summary). Book $31.74/share (0.69x; no preferred stock; $72k minority interest left out). Goodwill $71.5m and intangibles $16.2m: tangible
-  book ~$26.53/share (0.82x). Dividend $0.64 a year ($0.16 a quarter, 2.9%). ROE 11-13.5% in 2016-22 (7.9% in 2020), then 8.5% (2023), 5.2% (2024), 6.2% (2025); TTM about 8.3% [Inference]. Sept 30, 2026:
-  assets $4.25bn, loans $3.36bn, deposits $3.40bn (loans about 99% of deposits), debt $95.5m, unrealized losses in equity $21.4m. Diluted shares fell from 20.4m (2019) to 17.0m by buybacks; a new plan for
-  up to 1m shares (~6%) runs to June 2028. Risk screen: news showed quarterly beats, a buyback and partial redemption of subordinated notes (June 2026), an analyst upgrade and targets of $29-30, and nonperforming
-  loans down to 0.55% of loans (Q3 call summary); filings list shows regular 10-K and 10-Qs; no going-concern, delisting, reverse-split or merger item seen; past management and regulatory issues around
-  2023 [Reference], filing text and auditor not checked.'
+updated: '2026-12-25'
+source: 10-K FY2017-FY2025, IPO prospectus 2017, 10-Q Q3 2026, proxy 2026 (SEC); FDIC call report data 2008-2025; FDIC, California and Federal Reserve orders; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+  Book $31.75 at 2026-09-30 (bond losses of $21.4M already taken off; $4.31 a share is goodwill and bought deposits; tangible $27.44).
+  Normal EPS $2.22 against $2.59 in the last 12 months: net interest income $123.5M, other income $12M without the building and property gains, costs $77.5M,
+  loan losses 0.20% of loans a year (0.23% in 2023-25, 0.08% in 2016-25; almost nothing was set aside in the last 12 months), tax 26.9%, 16.83M shares.
+  Normal ROE 7.0% = $2.22 / $31.75. Retention 70% (dividend $0.64). Exit P/B 0.75x (was 0.9x) = 10.7 times normal profit; the last three year-ends were 0.67-0.71x.
+  Margin of safety 25%, not higher, because the value gives no credit for spare capital of about $8 a share.'
 market:
   price: 21.89  # USD per share
   price_date: "2026-12-24"
@@ -25,16 +24,16 @@ market:
 history:
 - year: 2016
   revenue: null
-  net_income: 1.22
-  dividends: 0
+  net_income: 1.39
+  dividends: 0.2
   buybacks_net: null
-  equity_end: 11.58
+  equity_end: 14.16  # 10-K FY2020 five-year table; the first note had 1.22 / 0 / 11.58
 - year: 2017
   revenue: null
   net_income: 1.68
-  dividends: 0.08
+  dividends: 0.38
   buybacks_net: null
-  equity_end: 16.67
+  equity_end: 16.67  # dividend per 10-K; the first note had 0.08
 - year: 2018
   revenue: null
   net_income: 2.01
@@ -68,9 +67,9 @@ history:
 - year: 2023
   revenue: null
   net_income: 2.24
-  dividends: 0.8
+  dividends: 0.64
   buybacks_net: null
-  equity_end: 27.47
+  equity_end: 27.47  # dividend per 10-K; the first note had 0.80
 - year: 2024
   revenue: null
   net_income: 1.47
@@ -82,14 +81,17 @@ history:
   net_income: 1.83
   dividends: 0.64
   buybacks_net: null
-  equity_end: 30.68
+  equity_end: 30.69
 financial:
-  bvps: 31.74
-  sustainable_roe: 0.085
-  retention: 0.75
+  bvps: 31.75
+  sustainable_roe: 0.07
+  retention: 0.70
+  eps_normalized: 2.22
+  growth_1_5: 0.03
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 0.9
+  exit_pb: 0.75
   holding_years: 5
   target_return: 0.2
   margin_of_safety: 0.25

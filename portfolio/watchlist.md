@@ -25,7 +25,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.75 | 2026-12-24 | $165.22 | **$74.35** | 20.7% above | 14.7% | 99.5% | 73.9% | P/B 2.95x | 2026-12-24 |
 |  | [WAL](../industries/banks/WAL/research.md) | banks | neutral | $63.94 | 2026-12-24 | $88.81 | **$52.36** | 22.1% above | 15.1% | 18.1% | 12.1% | P/B 0.98x | 2026-12-24 |
 |  | [KYIV](../industries/telecom_cable/KYIV/research.md) | telecom_cable | neutral | $12.51 | 2026-12-24 | $22.91 | **$10.24** | 22.2% above | 14.7% | 21.7% | — | EV/OE 9.6x | 2026-12-23 |
-|  | [RBB](../industries/banks/RBB/research.md) | banks | neutral | $21.89 | 2026-12-24 | $24.94 | **$17.88** | 22.4% above | 15.0% | 9.5% | 2.1% | P/B 0.69x | 2026-12-23 |
 |  | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.33 | 2026-12-24 | $31.67 | **$18.22** | 22.6% above | 13.1% | 14.2% | -1.6% | EV/OE 9.1x | 2026-12-24 |
 |  | [SYF](../industries/consumer_finance/SYF/research.md) | consumer_finance | headwind | $64.11 | 2026-12-24 | $111.86 | **$52.11** | 23.0% above | 14.1% | 24.9% | 75.7% | P/B 1.65x | 2026-12-24 |
 |  | [CAL](../industries/retail/CAL/research.md) | retail | negative | $9.22 | 2026-12-24 | $19.17 | **$7.47** | 23.4% above | 16.9% | 35.3% | — | EV/OE 7.1x | 2026-12-22 |
@@ -346,6 +345,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NEU](../industries/materials/NEU/research.md) | materials | headwind | $695.57 | 2026-12-24 | $688.18 | **$445.21** | 56.2% above | 10.1% | 37.2% | 39.2% | EV/OE 14.4x | 2026-12-22 |
 |  | [OPY](../industries/asset_managers_brokers/OPY/research.md) | asset_managers_brokers | neutral | $81.68 | 2026-12-24 | $79.31 | **$52.25** | 56.3% above | 9.5% | 10.6% | 12.7% | P/B 0.88x | 2026-12-23 |
 |  | [WRB](../industries/insurance/WRB/research.md) | insurance | neutral | $74.86 | 2026-12-24 | $67.98 | **$47.88** | 56.4% above | 9.0% | 20.4% | 28.6% | P/B 2.89x | 2026-12-22 |
+|  | [RBB](../industries/banks/RBB/research.md) | banks | neutral | $21.89 | 2026-12-24 | $18.67 | **$14.00** | 56.4% above | 9.6% | 9.5% | 2.0% | P/B 0.69x | 2026-12-25 |
 |  | [GBDC](../industries/asset_managers_brokers/GBDC/research.md) | asset_managers_brokers | neutral | $11.82 | 2026-12-24 | $11.62 | **$7.55** | 56.5% above | 10.0% | 7.8% | -10.2% | P/B 0.84x | 2026-12-22 |
 |  | [MTH](../industries/homebuilders/MTH/research.md) | homebuilders | neutral | $56.30 | 2026-12-24 | $85.00 | **$35.96** | 56.5% above | 11.5% | 21.2% | 0.9% | EV/OE 10.3x | 2026-12-21 |
 |  | [DHI](../industries/homebuilders/DHI/research.md) | homebuilders | neutral | $131.49 | 2026-12-24 | $154.81 | **$83.99** | 56.5% above | 8.9% | 21.5% | -6.1% | EV/OE 12.2x | 2026-12-21 |
