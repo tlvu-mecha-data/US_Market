@@ -1,10 +1,10 @@
 # Claude Docs: mid/small financials lane (Duet)
 
-Updated 2026-12-24 01:50 UTC. The daily limit of 100 new Docs (shared by all lanes) was reached at 01:49 UTC on Dec 24; it resets 2026-12-25 00:00 UTC.
+Updated 2026-12-25 00:30 UTC. Murphy, Dec 24: Docs for Watch names only. The shared daily limit of 100 new Docs was reached again at about 00:30 UTC on Dec 25; it resets 2026-12-26 00:00 UTC.
 
-Docs are built from the latest verdicts and buy prices in data/watchlist.csv, closest to the buy price first. Companies left out by the safety check get no Doc.
+Docs use the latest verdicts and buy prices in data/watchlist.csv, closest to the buy price first. No Docs for Too hard, Rejected or companies left out by the safety check.
 
-## Made (14)
+## Made (19)
 
 - APAM: https://claude.ai/artifact/24f6yEMD4aiMSiNno3eCCM
 - WAL: https://claude.ai/artifact/SdLVFsFGREEGVaqmAGKA3d
@@ -20,7 +20,12 @@ Docs are built from the latest verdicts and buy prices in data/watchlist.csv, cl
 - NPB: https://claude.ai/artifact/LBN9gUGEBUAcxx49EvDiBp
 - PLBC: https://claude.ai/artifact/Rd8s6wGLeetEyz7v9oc9nm
 - RBB: https://claude.ai/artifact/QTMTY4AVABe37nAMGNMKnc
+- SMBC: https://claude.ai/artifact/KmTTj4n9YA85h8XvzXbjg3
+- CASH: https://claude.ai/artifact/4RSuLaQze6LnTjNV53xjJa
+- SSB: https://claude.ai/artifact/CEQqnVhMHVyCHWzQGqXUW9
+- FNB: https://claude.ai/artifact/RFm4y7Soy6mXX1WkNmQ7EY
+- CZFS: https://claude.ai/artifact/GU13VG51uQKit5jRh8Q6sj
 
-## Still owed (215), next first
+## Watch Docs still owed (172), next first
 
-SMBC, CASH, NECB, SSB, NCDL, PNFP, CZFS, FNB, COFS, PRI, IBOC, CIVB, FFBC, EFSC, FAF, AGM, CCAP, FHB, TCBX, PFS, FNF, AMSF, HOMB, CUBI, ONB, PCB, LPLA, FNLC, CATY, ESNT, TSLX, RDN, FBIZ, WTFC, NMIH, BPOP, GLAD, CVBF, AUB, FIBK, UCB, ASB, WSBC, RNST, BANF, PFIS, FULT, SNEX, BKU, OFG, COLB, NRIM, SRCE, INDB, ORI, MTG, BUSE, WSFS, NBTB, HAFC, FCNCA, BSRR, TOWN, BSVN, RGA, SHBI, WTM, AROW, MKL, ISTR, AXS, RNR, TBBK, CWBC, HTH, ABCB, AVBH, BOKF, PB, SYBT, TRMK, SFNC, CBAN, PRK, FHN, GABC, VALU, MCY, CBU, UBSI, PJT, VOYA, CHCO, PFSI, BMRC, FBP, BCAL, LAZ, BWB, SFST, RYAN, WCCB, HTB, BHB, GBCI, UNM, AFG, BWFG, CNS, SF, BOH, BANC, VLY, ACNB, HMN, GCBC, NNI, FDBC, CNO, VIRT, GLPI, SKWD, RRBI, SIGI, NWBI, EVR, EBC, JEF, SBCF, ECPG, CBNA, JLL, VCTR, LAMR, OHI, REXR, MSBI, THG, CARE, SUI, AAMI, EPRT, TRNO, GSHD, AMG, AVBC, NNN, FCBM, CUBE, FCPT, AMH, JOE, PIPR, FR, CURB, SBRA, VINP, ADC, RYN, STAG, PECO, APLE, NTST, BGC, RHP, IVT, VRSA, SKT, KRG, BRX, IRT, CRD-A, EPR, CDP, UE, CWK, CUZ, SOFI, HR, KRC, JXN, LNC, RITM, BWIN, HHH, COLD, PK, HIW, AKR, SHO, WAFD, WD, BHF, MBI, DRH, LMND, PEB, TRUP, UPST, UWMC, XHR, PDLB, YB, OPRT, SUPV, GLRE, ABX, CBNK, KRNY, VEL, NOAH, BRBI, FRPH, WDH, WYFI
+NCDL, PNFP, NECB, COFS, IBOC, PRI, CIVB, FFBC, EFSC, PFS, AGM, FHB, TCBX, FAF, CCAP, AMSF, FNF, HOMB, CUBI, ONB, PCB, CATY, FNLC, RDN, ESNT, LPLA, FBIZ, BPOP, WTFC, TSLX, AUB, UCB, FIBK, CVBF, NMIH, GLAD, SNEX, ASB, WSBC, BKU, RNST, BANF, FULT, PFIS, OFG, COLB, NRIM, SRCE, INDB, WSFS, BUSE, ORI, NBTB, MTG, HAFC, FCNCA, BSVN, BSRR, TOWN, RGA, SHBI, WTM, AROW, ISTR, MKL, RNR, CWBC, AXS, VALU, ABCB, TBBK, HTH, AVBH, BOKF, PB, PRK, SYBT, TRMK, SFNC, MCY, FHN, CBAN, GABC, CBU, UBSI, CHCO, VOYA, PJT, BMRC, PFSI, FBP, BCAL, WCCB, LAZ, SFST, RYAN, BWB, HTB, GBCI, BHB, AFG, UNM, BWFG, SF, CNS, BOH, BANC, VLY, HMN, FDBC, ACNB, NNI, GCBC, CNO, VIRT, EVR, GLPI, RRBI, SIGI, NWBI, SKWD, EBC, JEF, SBCF, ECPG, CBNA, JLL, VCTR, LAMR, OHI, REXR, MSBI, THG, GSHD, CARE, SUI, AAMI, EPRT, TRNO, AMG, AVBC, NNN, FCBM, CUBE, FCPT, AMH, JOE, PIPR, FR, CURB, SBRA, VINP, ADC, RYN, STAG, PECO, APLE, RHP, NTST, VRSA, BGC, IVT, SKT, KRG, BRX, IRT, CRD-A, EPR, CDP, UE, CWK, CUZ
