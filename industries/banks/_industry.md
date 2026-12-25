@@ -11,7 +11,7 @@ Valuation type: Financial (P/B tied to sustainable ROE, two-stage earnings model
 > book). In December 2026 US bank stocks entered a **bear market** (record 12-day slide on a flatter yield curve, corporate
 > refinancing stress and rate worries) [Reference: StockAnalysis, FinanceFeeds, Zerohedge]: many trade near 52-week lows.
 > On through-the-cycle ROE, the closest to our 20% target is **Commerce (~16%, buy $36)**; ServisFirst looked closer (~19%)
-> until the full study of 2026-12-24 cut it to ~12% a year and a buy price of $25.07; then East West and U.S. Bancorp (~14%). Citigroup and the troubled names go to the too
+> until the full study of 2026-12-24 cut it to ~12% a year and a buy price of $25.07; then East West (~11%) and U.S. Bancorp (~13%). Citigroup and the troubled names go to the too
 > hard pile. Wind **neutral**: banks grow with the economy; fintech and stablecoins nibble at payments and deposits.
 
 > Labels: **[Fact]** company filings or SEC data · **[Inference]** our own reasoning · **[Reference]** news or third party.
@@ -117,7 +117,7 @@ Big banks first (JPM, BAC, WFC, USB, PNC), then the best regional and small/mid 
 | CBSH | $47 | **$33.82** | $45.22 (Dec 24) | 1.61x | 12.6% | 25% | Full study 2026-12-25 (was $36.36); no loss in 2008-10, ROE flattered by bond losses, FineMark paid in shares at a full price |
 | UMBF | $152 | **$88.04** | $115.79 (Dec 24) | 1.16x | 13.3% | 35% | Full study 2026-12-25 (was $92.79); low loan losses for 20 years, fast-growing fund fees, but 65% uninsured and $8 a share of bond losses outside book |
 | EWBC | $136 | **$79.44** | $114.85 (Dec 24) | 1.74x | 10.8% | 30% | Full study 2026-12-25 (was $88.70); ROE 11-19% for ten years, strong capital, but 55% uninsured, 9.4% of 2007 loans lost in 2008-10, China risk through customers |
-| USB | $59 | **$41** | $52.40 | 1.23x | 13.6% | 30% | Payments arm |
+| USB | $68 | **$40.85** | $53.56 (Dec 24) | 1.69x (1.40x before the bond loss) | 12.8% | 30% | Full study 2026-12-25 (was $40.99); no loss in 2008-09, problem loans falling, but EPS +3.9% a year, 52% uninsured, $6.49 a share of bond losses outside book, card cap risk |
 | FFIN | $24 | **$18** | $25.23 | 1.97x | 12.3% | 25% | ROA 1.8% |
 | WFC | $85 | **$56** | $78.40 | 1.34x | 11.3% | 30% | Asset cap lifted 2025 |
 | PNC | $198 | **$138** | $199.09 | 1.27x | 10.5% | 30% | Ordinary ROE |
@@ -148,5 +148,5 @@ FNB (two court consent orders on fair lending until February 2029, loss on its o
 
 - `type: financial`, two-stage model: eps_normalized = through-the-cycle ROE x today's book per share, growth 4-8%,
   exit P/B 1.1-2.2x set from ROE. Book value is not yet reduced for unrealised losses on held-to-maturity bonds
-  (TODO for BAC, USB, FFIN, CFR: methodology says deduct them; this would lower buy prices, mainly BAC and USB).
+  (TODO for BAC, FFIN, CFR: methodology says deduct them; this would lower buy prices, mainly BAC. Done for USB on 2026-12-25).
 - Custody banks (BNY, STT, NTRS) are fee businesses; better valued later with asset managers.

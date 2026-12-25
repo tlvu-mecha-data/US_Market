@@ -37,9 +37,9 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [EDU](../industries/business_services/EDU/research.md) | business_services | headwind | $44.81 | 2026-12-24 | $59.83 | **$34.63** | 29.4% above | 13.0% | 2.4% | — | EV/OE 10.8x | 2026-12-24 |
 |  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $112.23 | 2026-12-24 | $139.91 | **$86.37** | 29.9% above | 12.5% | 25.1% | — | EV/OE 11.4x | 2026-12-25 |
 |  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.40 | 2026-12-24 | $71.07 | **$40.88** | 30.6% above | 13.5% | 17.7% | 19.2% | P/B 1.41x | 2026-12-24 |
-|  | [USB](../industries/banks/USB/research.md) | banks | neutral | $53.56 | 2026-12-24 | $59.21 | **$40.99** | 30.7% above | 13.0% | 12.1% | 15.8% | P/B 1.26x | 2026-12-19 |
 |  | [FSUN](../industries/banks/FSUN/research.md) | banks | neutral | $32.88 | 2026-12-24 | $36.91 | **$25.15** | 30.7% above | 13.7% | 10.1% | 12.0% | P/B 0.83x | 2026-12-23 |
 |  | [ERIC](../industries/tech_hardware/ERIC/research.md) | tech_hardware | neutral | $10.77 | 2026-12-24 | $12.73 | **$8.23** | 30.8% above | 11.3% | 6.9% | — | EV/OE 11.8x | 2026-12-22 |
+|  | [USB](../industries/banks/USB/research.md) | banks | neutral | $53.56 | 2026-12-24 | $68.49 | **$40.85** | 31.1% above | 12.8% | 13.0% | 16.1% | P/B 1.69x | 2026-12-25 |
 |  | [IBOC](../industries/banks/IBOC/research.md) | banks | neutral | $58.72 | 2026-12-24 | $72.88 | **$44.71** | 31.3% above | 13.3% | 15.3% | 21.6% | P/B 1.09x | 2026-12-22 |
 |  | [ITUB](../industries/banks/ITUB/research.md) | banks | neutral | $6.97 | 2026-12-24 | $10.88 | **$5.30** | 31.4% above | 12.9% | 20.5% | 19.3% | P/B 1.82x | 2026-12-22 |
 |  | [UMBF](../industries/banks/UMBF/research.md) | banks | neutral | $115.79 | 2026-12-24 | $151.62 | **$88.04** | 31.5% above | 13.3% | 13.1% | 10.8% | P/B 1.27x | 2026-12-25 |

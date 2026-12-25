@@ -5782,3 +5782,14 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a bank built by mergers, pull the crisis record of the banks it bought. ChoiceOne lost ~1% of loans a year in 2008-11; The State Bank and Lakestone lost 2-4% and ran losses.
 - To learn from: if bad loans fall back under 0.8% by the end of 2027 without large write-offs, we were too careful with a bank at book value.
 - Review: Q4 results, late January 2027.
+
+## 2026-12-25 — USB (U.S. Bancorp) — full 10-year deep dive (Duet): Watch, buy $40.99 → $40.85, wait
+
+- Price $53.56 (Dec 24 close), 31% above. Value $68.49 (bear $48.95, bull $82.43), MOS 30% (the 20%-a-year rule sets the price), risk medium. About 13% a year expected in the base case, 18% in the good one, 3% in the bad one.
+- Why nearly the same: two old mistakes hid each other. Book $42.63 counted preferred stock as common ($4.36 a share) and left out $13.5B of losses on bonds held at cost ($6.49 a share after tax). New book $31.78, normal EPS $5.33, sold at 10.5 times normal profit instead of a too-low 1.4x on a too-high book.
+- For it: no losing quarter in 2008-09, return on book 10-16% in every year of the last ten, problem loans down from $1,832M to $1,324M in 21 months, passes the stress test, no open order.
+- Against it: EPS +3.9% a year since 2015, 7 cents per kept dollar. Union Bank cost ~$9.7B all in and is not visible in profit per share. Payments fees +2.6% a year and profit below 2019. 52% of deposits uninsured. ~$50B lent to lenders and funds.
+- New in 2027: a 10% card interest cap in Congress (we guess ~$1 a share), a swipe-fee ruling (~$0.10), and stricter capital rules as it passes $700B, which keep buybacks small.
+- Lesson: check that "book value per share" from a data provider leaves out preferred stock. Webull's does not for USB (nor for HBAN).
+- To learn from: if the margin reaches 3% in 2027 and buybacks pass $3B a year without a card cap, normal profit near $5.90 gives a buy price of about $46, and we were too careful.
+- Review: Q4 results, second half of January 2027.
