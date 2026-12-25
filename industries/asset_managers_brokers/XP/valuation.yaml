@@ -1,5 +1,4 @@
-# Input for tools/valuation.py. Per-ADR/per-share history (net_income = EPS, equity_end = book per share; ROE is per share).
-# Duet large non-S&P 500 lane, 2026-12-22.
+# Input for tools/valuation.py. History in BRL millions, IFRS, attributable to owners (equity 2021-24 is total equity, outside holders are under R$5M). Edited by hand; do not regenerate.
 ticker: XP
 name: XP Inc.
 industry: asset_managers_brokers
@@ -8,55 +7,38 @@ status: watch
 too_hard_reason: ''
 risk: high
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual financial indicators FY2020-25 (BRL), Dec 22 snapshot (USD)
-notes: "Lean deep dive 2026-12-22 (Duet fourth group). History in BRL per share; valuation in USD (Webull book $10.05, EPS $1.77, TTM $2.00). ROE 21-28% (2020-25). Brazil's largest independent investment\
-  \ platform (brokerage, advisers, asset management, banking); Ita\xFA owned a large stake until 2023 [Reference]. Sustainable ROE 20% [Inference]. 2019 book set equal to 2020."
+updated: '2026-12-25'
+source: 20-F FY2019 to FY2025, IPO prospectus of December 2019, 6-K results Q4 2025 to Q3 2026 (SEC), Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Close to Too hard. History in BRL millions. buybacks_net is NEGATIVE where shares were sold or given
+  (2018 673, 2019 4,482, 2020 1,411) and 2023 is 916 of buybacks less 2,097 of new shares for Banco Modal. The financial inputs below are in US DOLLARS AFTER
+  CURRENCY LOSS AND BRAZILIAN PAYOUT TAX, so the ROE is not the reported one. In reais: ROE 20% on start-of-year book (this is 2026 profit before tax
+  with a 17% tax, not today''s 5-12%), payout 60%, book growth 8%; the real loses 3.5% a year [Guess]; 9% average tax on payouts leaving Brazil. That becomes 14.9% a year in
+  dollars, of which 29% is book growth (4.3%) and 71% cash (10.6%). Book $8.64 = (R$26,200M owners equity on Sep 30, 2026, less the R$1,294M dividend paid
+  Dec 17, 2026) / 510M diluted shares / R$5.65. Exit 1.6x book is 8 times next year''s profit. Webull book per share ($10.05) uses another exchange rate, do not use it.'
 market:
   price: 16.78  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 519.0
+  diluted_shares_m: 510.0
 history:
-- year: 2020
-  net_income: 3.71
-  dividends: null
-  buybacks_net: 0
-  equity_end: 19.49
-- year: 2021
-  net_income: 6.26
-  dividends: null
-  buybacks_net: 0
-  equity_end: 25.8
-- year: 2022
-  net_income: 6.25
-  dividends: null
-  buybacks_net: 0
-  equity_end: 31.47
-- year: 2023
-  net_income: 7.16
-  dividends: null
-  buybacks_net: 0
-  equity_end: 35.46
-- year: 2024
-  net_income: 8.23
-  dividends: null
-  buybacks_net: 0
-  equity_end: 37.46
-- year: 2025
-  net_income: 9.72
-  dividends: null
-  buybacks_net: 0
-  equity_end: 45.39
+- {year: 2015, equity_end: 396}
+- {year: 2016, revenue: 1252, net_income: 188.7, dividends: 145, buybacks_net: null, equity_end: 1045}
+- {year: 2017, revenue: 1907, net_income: 413.9, dividends: 315, buybacks_net: 0, equity_end: 1144}
+- {year: 2018, revenue: 2958, net_income: 461.4, dividends: 200, buybacks_net: -673, equity_end: 2085}
+- {year: 2019, revenue: 5128, net_income: 1080.5, dividends: 500, buybacks_net: -4482, equity_end: 7153}
+- {year: 2020, revenue: 8152, net_income: 2076.4, dividends: 0, buybacks_net: -1411, equity_end: 10895}
+- {year: 2021, revenue: 12077, net_income: 3589.4, dividends: 0, buybacks_net: 0, equity_end: 14420}
+- {year: 2022, revenue: 13347, net_income: 3579.1, dividends: 0, buybacks_net: 1815, equity_end: 17042}
+- {year: 2023, revenue: 14860, net_income: 3898.7, dividends: 3542, buybacks_net: -1181, equity_end: 19451}
+- {year: 2024, revenue: 17031, net_income: 4513.4, dividends: 2037, buybacks_net: 1354, equity_end: 20047}
+- {year: 2025, revenue: 18399, net_income: 5169.8, dividends: 495, buybacks_net: 1901, equity_end: 23547}
 financial:
-  bvps: 10.05
-  sustainable_roe: 0.2
-  retention: 0.5
-  eps_normalized: 1.85
-  growth_1_5: 0.06
-  terminal_growth: 0.03
+  bvps: 8.64
+  sustainable_roe: 0.149   # dollars, after currency loss and payout tax (20% in reais)
+  retention: 0.292
+  terminal_growth: 0.04
   discount_rate: 0.1
   exit_pb: 1.6
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.35
+  margin_of_safety: 0.40

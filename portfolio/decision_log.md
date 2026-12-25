@@ -5076,3 +5076,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a builder, the boom year to leave out is also the last one (2024), because homes on old cheap land were still being sold at boom prices.
 - To learn from: if the home-building margin is back at 22%+ by the end of 2027, 19.5% was too careful (~$95-125 would have been right).
 - Review: late January 2027 (Q4 2026 results).
+
+## 2026-12-25 — XP (XP Inc.) — full 10-year deep dive (Duet): Watch, buy $13.95 → $9.42, wait
+
+- Price $16.78 (Dec 24 close), 78% above. Value $15.70 (weak ~$6.50, good ~$23), MOS 40% (was 35%), about 6% a year expected in dollars. Close to Too hard.
+- Why lower: own exchange rate (R$5.65), the $0.46 December dividend out of book, a real that loses 3.5% a year, 9% tax on payouts, 17% profit tax, bigger margin for claims nobody can size.
+- Main finding: ROE averaged 25.9% in 2021-25, but XP paid 1-9% tax. Income sits in funds it owns. The rate was 12% in Q3 2026 and Brazil raised the bank tax from April 2027. At 17% tax ROE is ~20% in reais, ~15% in dollars.
+- Client money: R$230bn new in 2021, R$94bn in 2025, R$22bn in Q3 2026 against BTG's R$58bn. Older clients add 34% in their first year, not 83%.
+- 57% of revenue is "financial instruments" and XP does not publish the split.
+- Short seller (March 2025): core Ponzi claim rests on unnamed people and is not proven; no court has ruled on it as far as we found. No mention found in the 2024 and 2025 annual reports.
+- Banco Master: XP sold ~R$26bn of its notes. Suit in Rio over losses above the deposit-fund limit, no ruling. Each R$1bn = $0.35 a share. Client claims called possible: R$971M (2024) to R$1,644M.
+- For it: no loss year in ten, 70% of 2022-25 profit paid out in cash, capital 20.3% against a 16-19% goal, 11% fewer shares since 2020, ~8.4x reported profit.
+- Lesson: when a financial firm shows almost no tax, value it on a normal tax. Also check for a dividend paid after the balance sheet date.
+- To learn from: if tax stays under 12% through 2027 and retail money passes R$20bn a quarter, 17% and 40% were too careful (~$11 would have been right).
+- Review: mid-February 2027 (Q4 2026 results); any ruling on the Master suit.
