@@ -1,5 +1,17 @@
 
 
+## 2026-12-25 — MNDY (monday.com) — full deep dive since the 2021 listing (Duet): Watch, buy $54.64 → $51.24, wait, close to Too hard
+
+- Price $67.58 (Dec 24 close), 32% above. Value $85.40 (weak ~$44, strong ~$148), MOS 40%, about 12.5% a year expected in the middle case, 27% in the strong one, -8% in the weak one.
+- No real profit yet: interest was more than all of the pre-tax profit of 2023, 2024 and 2025. Since 2024 most sales commissions are stored on the balance sheet, which lifted profit by $65M in 2025 and $41M in the first half of 2026. With commissions as paid, the first half of 2026 was at zero before one-time costs. Q3 2026 was the first good quarter.
+- Why the number is lower: only $619M of the $1.1B cash is free ($451M is customers' prepayment); growth 10% falling to 4%, not 15% then 10%; sold at 16 times, not 20. Against that, the margin rises from 8% (2027) to 16% (2036), which has never been shown.
+- New small customers dried up after Google changed its search: new revenue per marketing dollar fell from $0.55 (2021) to $0.37 (2025). Old customers pay 108% of a year ago, down from 121% in 2022. Q4 2026 is guided about 1% above Q3.
+- Buybacks: 10.5M shares for $870M at $82.97; 7.8M new shares since 2021 undid three of every four. The two chiefs' pay can double by 2029, voted two weeks after a 20% staff cut. One founder holds a veto on a takeover.
+- For it: customers above $50,000 a year +26%, 91% of their sales kept; signed work +27%; no debt; new $500M buyback.
+- Lesson: read the commission note. A company that starts storing commissions shows rising profit while cash pay goes up. Check it for every fast-growing software company.
+- To learn from: if the margin after stock pay holds above 12% through 2027 and the shares pass $90, we were too careful.
+- Review: Q4 results and 2027 forecast, about February 9, 2027.
+
 ## 2026-12-25 — CAL (Caleres) — full 10-year deep dive (Duet): Watch at $7.47 → Too hard for now, reference price $3.60
 
 - Price $9.22 (Dec 24 close), about 2.6 times the reference. Value ~$11.53 (weak ~$2, good ~$27), MOS 40%, about 9% a year expected in the base case, 25% in the good one.

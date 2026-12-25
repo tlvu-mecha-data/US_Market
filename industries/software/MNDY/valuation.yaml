@@ -7,47 +7,51 @@ industry: "software"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high               # work-management software (Israel); growth slowing; heavy stock pay; AI tools may change how teams plan work
+risk: high                 # new small customers have dried up; the margin this value needs has never been shown; AI may change paying per seat
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull quarters Q4 2025-Q3 2026, Q3 2026 balance sheet and FY2024-FY2025 cash flows (data.sec.gov blocked from Duet); Webull price"
-notes: "Second look 2026-12-22 (Duet, mid/small tech lane; marked Too hard earlier as too expensive to value). Revenue ~$1.43B TTM (quarters $334M, $351M, $365M, $378M; ~+15-20% y/y). GAAP operating profit (stock pay kept as a cost) $2.4M, $19.8M, -$1.5M, $31.2M; ~$83M TTM before ~$31M of charges. Q4 2025 net income lifted by a $61M tax benefit. Cash from operations $311M (2024), $334M (2025), mostly stock pay added back and customers paying ahead. Cash and investments $1.10B, no debt. Diluted shares 52.8M (Q4 2025) -> 43.8M (Q3 2026) after a large buyback [Inference]. Stock down from a 52-week high of $151."
+updated: "2026-12-25"
+source: "Prospectus (May 2021), 20-Fs FY2021-FY2025 by section, Q1-Q3 2026 releases and calls, June 2026 half-year accounts, 2026 proxy (summaries), class action complaint, rivals' releases; Webull price"
+notes: "Full deep dive 2026-12-25 (Duet), since the 2021 listing. Buy price $54.64 -> $51.24. Wait, close to Too hard. All of 2023-25 pre-tax profit was interest. Since 2024 most sales commissions go on the balance sheet: profit was lifted by $65M in 2025 and $41M in the first half of 2026. Customers with more than 10 users +5% a year; renewals 121% (2022) to 108%. 10.5M shares bought for $870M, 7.8M new ones issued since 2021. $451M of the $1.1B cash is customers' money paid ahead."
 
 market:
   price: 67.58  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 43.75   # diluted average Q3 2026
+  diluted_shares_m: 43.75   # diluted average Q3 2026; 42.27M were outstanding on Jun 30, 2026
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
+  lease_liabilities: 0            # rent is already a cost in owner earnings
   cash: 869.6
   short_term_investments: 229.8
-  operating_cash_needed: 150
+  operating_cash_needed: 480.5    # $451.0M customers paid ahead + 2% of 2026 revenue
   minority_interest: 0
   non_operating_assets: 0
 
 history:
-  - {year: 2024, revenue: , net_income: 32.4, dividends: 0, buybacks_net: -55, d_and_a: 12, capex: 15, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: , net_income: 118.7, dividends: 0, buybacks_net: 108, d_and_a: 14, capex: 24, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 308.2, net_income: -129.3, dividends: 0, buybacks_net: 0, equity_end: 703.4, capex: 13.8, sbc: 73.5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 519.0, net_income: -136.9, dividends: 0, buybacks_net: 0, equity_end: 679.7, capex: 19.0, sbc: 104.9, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 729.7, net_income: -1.9, dividends: 0, buybacks_net: 0, equity_end: 813.5, d_and_a: 9.0, capex: 10.5, sbc: 100.2, interest_expense: 0, other_adjustments: -3.7}
+  - {year: 2024, revenue: 972.0, net_income: 32.4, dividends: 0, buybacks_net: 0, equity_end: 1030.2, d_and_a: 11.9, capex: 15.2, sbc: 147.1, interest_expense: 0, other_adjustments: -16.8}
+  - {year: 2025, revenue: 1232.0, net_income: 118.7, dividends: 0, buybacks_net: 135.0, equity_end: 1246.8, d_and_a: 13.8, capex: 23.8, sbc: 177.0, interest_expense: 0, other_adjustments: -126.4}  # less 61.1 one-time tax gain, less 65.3 commissions paid but not charged; still holds 61.1 of interest
 
 assumptions:
-  normalized_owner_earnings: 100  # UNLEVERED. GAAP operating profit before charges ~$83M TTM and ~$165M on the Q3 2026 run-rate (stock pay ~$180M a year kept as a cost); use ~$118M x (1 - 15% tax) = ~$100M; interest on cash left out [Inference]
+  normalized_owner_earnings: 90  # No interest in it. Middle case: 2027 revenue $1,621M x 8% margin (after stock pay, commissions counted when paid) x (1 - 18% tax) = $106M,
+                                 # taken one year back at the growth below [Inference]. 2026 itself is nearer $40M. See data/model_2026-12-25.py
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.15
-  growth_1_5: 0.15               # [Inference] revenue up ~13% from Q4 2025 to Q3 2026 (~17% a year); slowing
-  growth_6_10: 0.1
-  terminal_growth: 0.03
+  tax_rate: 0.18
+  growth_1_5: 0.179              # [Guess] revenue grows 10% falling to 6%; margin goes from 8% (2027) to ~12% (2031)
+  growth_6_10: 0.114             # [Guess] revenue 5% falling to 4%; margin to 16% (2036)
+  terminal_growth: 0.0267        # = sold at 14x in year ten
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.3
+  payout_ratio: 1.0
   holding_years: 5
-  exit_ev_oe: 20                 # [Guess]
+  exit_ev_oe: 16                 # [Guess] was 20x
   target_return: 0.20
-  margin_of_safety: 0.4
-  buy_price_override: 
+  margin_of_safety: 0.40
+  buy_price_override:            # the tool's own $51.24 is used; the year-by-year script gives $51.55
