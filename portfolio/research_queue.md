@@ -2789,6 +2789,7 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 | DD-NICE | ~~NICE~~ | software | neutral | Duet | done | Done 2026-12-24: Watch, wait, buy $56.97 (was $78.20; price $89.83). ~$200M a year of deals now counted; cloud growth, renewals and the cash goal all slipped in 2026; Genesys grows twice as fast; Actimize sale not signed. Review Feb 2027 | 2026-12-24 |
 | DD-PLBC | PLBC | banks | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-24 (closest to buy price list: $51.25 against $44.15) | 2026-12-24 |
 | DD-NPB | NPB | banks | neutral | Duet | in progress | Full deep dive (since listing, plus earlier years) running since 2026-12-25 00:35 UTC (Northpointe Bancshares thread) | 2026-12-24 |
+| DD-PFBC | PFBC | banks | neutral | Duet | in progress | Full 10-year deep dive started 2026-12-25 (was Watch, buy $77.09; price $89.27) | 2026-12-25 |
 
 ## Claude Docs owed, tech & comm large lane (updated 2026-12-25 00:30 UTC)
 Watch names only (Murphy, Dec 24). Dec 24: 16 made; Dec 25: 11 made (BIDU, STM, WDAY, TSEM, Q, PTC, GFS, SNPS, SKM, ON, SPOT), then the shared limit of 100 a day was reached. 43 owed names are now Too hard and get no Doc. 40 Watch Docs still owed, closest to buy first; restart at NOK after 2026-12-26 00:00 UTC:
