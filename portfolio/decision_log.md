@@ -1,5 +1,18 @@
 
 
+## 2026-12-25 — MC (Moelis & Company) — full 10-year deep dive (Duet): Watch, buy $38.55 → $26.03, wait
+
+- Price $45.38 (Dec 24 close), 74% above. Value ~$40 (weak ~$22, good ~$59), MOS 35% (was 30%), about 7% a year expected in the base case, about -10% in the weak one, ~19% in the good one.
+- Why lower: the old $250M of owner earnings was close to 2025, a good year. A normal year is ~$193M: revenue $1,550M, 18% margin, 31% tax. Shares 86.4M, not 84M. Spare cash $230M, not $300M.
+- Main finding: growth went to staff. Pay took 56-59% of revenue in good years before 2022, 66-67% now. Shares, partners' units included, are up 36% since 2017. Operating profit per share, taxed alike, was $2.46 in 2018 and $2.33 in 2025, on 71% more revenue.
+- Buybacks covered 38% of share pay in dollars and 32% in shares. Dividends and buybacks came to $2.98B in ten years against $1.81B of profit; share pay filled the gap.
+- The $2.60 regular dividend (5.7%) is ~91% covered by a normal year. No special found since October 2021.
+- Control: the founder has ~5% of the shares, 36% of the votes and consent rights over nearly every big step, which Delaware's top court upheld in January 2026.
+- For it: no debt, a loss in only one of ten years, record pipeline, 24 senior bankers added in 2026.
+- Lesson: for an advisory bank, use the margin of a whole cycle and profit per fully diluted share. EVR, HLI, PJT and LAZ are lean passes and may have the same good-year problem.
+- To learn from: if pay falls to 62% of revenue with a flat share count, normal profit is ~$260M and $35-40 was a fair buy price.
+- Review: December-quarter results, early February 2027.
+
 ## 2026-12-25 — OZK (Bank OZK) — full 10-year deep dive (Duet): Watch at $37.97 → Too hard for now, reference price $33.48
 
 - Price $44.21 (Dec 24 close), 32% above. Value ~$57 (weak ~$32, good ~$77), MOS 40%, about 13% a year expected in the base case.
