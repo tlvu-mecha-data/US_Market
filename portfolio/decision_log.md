@@ -5829,3 +5829,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a quarterly report describes a big loss, read the 8-K that announced it too. Only the 8-K told of the suspected fraud.
 - To learn from: if it earns $5 in 2027 with low losses, we were too careful.
 - Review: Q4 results, late January 2027; first auditor's opinion on controls around March 2027.
+
+## 2026-12-25 — IBOC (International Bancshares) — full 10-year deep dive (Duet): Watch, buy $44.71 → $40.65, wait
+
+- Price $58.72 (Dec 24 close), 44% above. Value $71.48 (bear $60, bull $81), MOS 30% (the 20%-a-year rule sets the price), risk medium. About 11% a year expected in the base case, 16% in the good one, 4% in the bad one.
+- Missed before: loans that stopped paying went from $140M to $337M in nine months, 3.45% of loans. Most is one unnamed borrower group with loans secured by stakes in affordable-housing projects, about $189M or 5.7% of equity (our estimate). $96M more, secured by housing bonds, was 60-89 days late. $202M has nothing set aside.
+- Why lower: $0.70 a share taken off book for a likely loss, normal profit $6.32 a share (not $6.71), sold at 1.1x book (10.6 times profit, like peers), not 1.15x.
+- For it: profit in every year 2005-25, only 2.2% of 2007 loans lost in 2008-13, 35% free deposits, bond losses already in book, passes the stress test with room, no open order found.
+- Against it: profit flat since 2023, ~14 cents per kept dollar, about $24 a share of spare capital (a guess) that nobody uses, a chief of 83 without a named successor, a third of deposits from Mexico.
+- Why not Too hard: losing the whole $337M costs about seven months of profit. It moves there if bad loans pass 5% of loans, a second group shows up, or the reports stay silent on the first for another year.
+- Lesson: a lean study built on yearly figures misses a jump in problem loans inside the year. Read the latest 10-Q's loan notes first.
+- To learn from: if the borrower pays in full and a successor hands out the spare capital, we were too careful.
+- Review: 10-K, late February 2027.
