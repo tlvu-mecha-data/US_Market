@@ -5315,3 +5315,19 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when the CEO also owns the main customer, take one-off fees out of profit first, and read the ending clauses in the contract, not the summary in the annual report.
 - To learn from: if operating profit stays above $16M in 2026 and 2027 with cash to match, this was too careful (~$13 would have been right).
 - Review: mid-March 2027 (full-year results).
+
+## 2026-12-25 — HWC (Hancock Whitney) — full 10-year deep dive (Duet): Watch, buy $41.02 → $40.37, wait
+
+- Price $51.44 (Dec 24 close), 27% above. Value $71 (bear $52, bull $98), MOS 30% (was 25%), about 14% a year expected in the base case. The 20%-a-year price sets the buy price.
+- Main finding, missed before: on Nov 12 2026 it agreed to buy Trustmark (TRMK) for 0.7463 share each, ~43M new shares on 80.4M. The stock fell from $72.38. Votes Jan 15 2027, closing expected late March.
+- Valued alone. With Trustmark, normal EPS is ~$5.83 with no savings, ~$6.82 with three quarters, ~$7.14 with all; the same rule gives ~$37, ~$46, ~$49. Break-even needs ~$58M of the $205.5M planned.
+- Oil loans: ~$413M written off in 2015-20 against management's $50-75M, later $65-95M. Counted in, return on start-of-year equity was 9.6% a year over 2016-25, not 12%.
+- Normal EPS $6.20: ~$750M core profit before loan losses, 0.35% loan losses. Book $51.00 after $173M of bond losses held outside book.
+- Gates: no open order (FDIC, Federal Reserve, Mississippi searched). Stress test narrowly fails ($796M loss vs ~$750M). Uninsured, unsecured deposits 44%, up from 39% in December.
+- Capital: CET1 14.1% to 11.6% in a year, spent on a Florida bank ($378M cash for $166M of net assets) and $223M of buybacks at ~$72. Paused now.
+- Management: Hairston since 2008, owns little; both leaders sold at $73-76 before the fall. The bonus leaves out bond losses and purchase costs.
+- Kept money earned 15 cents per dollar from 2016, but 9-12 cents from 2018.
+- TRMK's lean study does not mention the merger either. Its price now follows HWC's; redo it only after the votes.
+- Lesson: check the 8-K list after the last quarterly report before valuing anything. The biggest fact here came six weeks after quarter-end and is in no annual or quarterly report.
+- To learn from: if savings show by mid-2027 with book down no more than 7%, ~$46 was the right price and we were too careful. If property loans follow oil, Watch was too kind.
+- Review: Jan 15 2027 votes, then Q4 2026 results in the second half of January.

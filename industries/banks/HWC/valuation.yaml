@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. Full deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate.
+# History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share, equity_end = book value per share. USD.
 ticker: HWC
 name: Hancock Whitney Corporation
 industry: banks
@@ -8,16 +8,21 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: 'TTM EPS $4.98 (10.2x), book $53.27/share (0.95x), tangible book ~$37.83 (1.34x), dividend $2.00 (3.9%). Checked against the 10-Q for the quarter to Sept 30, 2026 (stored copy of the SEC filing):
-  2026 profit was cut by a $98.6m pre-tax loss on selling $1.48bn of low-yield bonds and ~$30m of costs for buying One Florida Bank (OFB Bancshares, $378m cash, closed Aug 1, 2026); without them 2026 earnings
-  run near $6.40 a share. Bought back 3.1m shares for $223m in 9 months. ROE on start-of-year book -1% (2020, energy-loan losses) to 15% (2022); 11-12% in 2023-25. Normal ROE 11.5%.'
+updated: '2026-12-25'
+source: 10-K FY2015-FY2025, 10-Q Q3 2026, 8-K and slides Nov 12 2026, S-4/A Dec 11 2026, proxy 2026 (SEC); FDIC, Federal Reserve and Mississippi order pages; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Valued ALONE, without the Trustmark purchase (votes Jan 15 2027, closing expected late Q1 2027).
+  Book $4,234.3M / 80.4M shares (Dec 9 2026) = $52.67, less $1.67 a share of after-tax loss on bonds held at cost = $51.00. No preferred stock.
+  Normal EPS $6.20: Q3 2026 core profit before loan losses at a yearly rate without purchase discounts and the non-cash pension credit (~$750M),
+  loan losses 0.35% of loans (ten-year average 0.39% with the 2020 energy losses, ~0.2% without) plus reserves for growth, tax 21.5%.
+  Normal ROE 12.2% = 6.20 / 51.00 (~10.4% with bond losses added back; 9.6% a year reported on average 2016-25). Retention 65%.
+  Exit P/B 1.1x = 9.0 times normal profit (year-ends 2024 and 2025: 1.14x and 1.17x; today 1.0x).
+  Margin of safety 30% (was 25%): stress test narrowly fails, 44% of deposits uninsured and unsecured, two purchases at once.
+  With Trustmark: normal EPS ~$5.8 with no savings, ~$6.8 with three quarters, ~$7.1 with all; same rule gives ~$37, ~$46, ~$49.'
 market:
   price: 51.44  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 79.5
+  diluted_shares_m: 80.4
 history:
 - year: 2016
   revenue: null
@@ -80,12 +85,15 @@ history:
   buybacks_net: null
   equity_end: 54.22
 financial:
-  bvps: 53.27
-  sustainable_roe: 0.115
+  bvps: 51.00
+  sustainable_roe: 0.1216
   retention: 0.65
+  eps_normalized: 6.20
+  growth_1_5: 0.05
+  growth_6_10: null
   terminal_growth: 0.03
   discount_rate: 0.1
   exit_pb: 1.1
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.25
+  margin_of_safety: 0.30
