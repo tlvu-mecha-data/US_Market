@@ -1,0 +1,31 @@
+# FDIC BankFind API (api.fdic.gov/banks/financials, CERT 35546, Axos Bank only), read in a browser 2026-12-25. Net charge-offs as % of loans, calendar years; 2026 = nine months, annualised.
+year,net_chargeoffs_pct
+2007,0.04
+2008,0.28
+2009,0.73
+2010,0.48
+2011,0.36
+2012,0.28
+2013,0.03
+2014,0.03
+2015,-0.01
+2016,0.06
+2017,0.07
+2018,0.21
+2019,0.24
+2020,0.23
+2021,0.07
+2022,0.04
+2023,0.04
+2024,0.15
+2025,0.12
+2026,0.09
+# Loans to non-bank lenders and funds (LNNDEPD), USD millions
+date,loans_to_nonbank_lenders
+2024-06-30,6959
+2024-12-31,7833
+2025-06-30,8318
+2025-12-31,9419
+2026-06-30,10719
+2026-09-30,10653
+# 2026-09-30, USD millions: loans 25314, equity 2876, loan reserve 260.3 (264.0 in June), nonaccrual 133.4 (97.7 in June), quarter net charge-offs 6.3, quarter provision -0.6, undrawn commitments 6166 (3727 at 2024-06-30)

@@ -133,7 +133,9 @@ to Watch, $52.36, see `WAL/research.md`), FLG (former NYCB,
 losses), small banks with big office-property books,
 NPB (one program lending to mortgage companies grew ~4x in under three years on thin capital; reference $12.31, see `NPB/research.md`),
 OZK (large construction loans grew 13-27% a year in 2022-24, one loan at 16% of common equity, untested company loans; reference $33.48,
-see `OZK/research.md`).
+see `OZK/research.md`),
+AX (property and company loans doubled in three years, 42% of the bank's loans go to other lenders and funds, first large losses in September 2026;
+reference $52.54, see `AX/research.md`).
 
 ## 4. Method notes
 

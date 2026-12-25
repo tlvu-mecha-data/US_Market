@@ -1,5 +1,18 @@
 
 
+## 2026-12-25 — AX (Axos Financial) — full 10-year deep dive (Duet): Watch at $64.63 → Too hard for now, reference price $52.54
+
+- Price $80.82 (Dec 24 close), 54% above. Value $87.57 (bear ~$44, bull ~$111), MOS 40%, about 12% a year expected in the base case, 18% in the good one, -5% in the bad one.
+- Why Too hard: bank gate 1, the same rule as Bank OZK. Property and company loans went from $8.8B to $18.4B in three years. $10.7B, 42% of the bank's loans and 3.7 times its equity, goes to other lenders and funds. None of it has been through a bad period.
+- First losses: two shared company loans cost $66M in the September quarter, against $43M in all of FY2026. The reserve was cut from $347M to $304M. Inside the bank, stopped loans rose from $98M to $133M; the group figure hides it.
+- One-time money: loans bought from the FDIC in December 2023 at 63 cents gave $92M at once and ~$200M of extra interest since. EPS without it ~$5.95, $6.40 and $7.65 for FY2024-26, about 16-18% on starting book. The extra is nearly gone.
+- Why the number is lower: normal EPS $7.86, not $8.69 (15% on book); loan losses at 0.45% against an average of 0.11%; margin 40%, not 30%; half of a $49M arbitration award is not booked yet. The first note used basic EPS.
+- Critics: the former auditor won $1.5M for retaliation, final in October 2025; no court found false accounts. The property losses that Hindenburg expected in 2024 have not come.
+- For it: 78% of special property loans have a partner who loses first, no order found, 15% uninsured, buybacks at ~$34 on average, CEO owns ~$136M. Against: kept money earned 14 cents; CEO and chairman have home loans from the bank at 0.43% and 0.56%.
+- Lesson: compare a bank's own FDIC filing with the group's report. Here nearly all of the loss was in companies outside the bank, and the bank's own trouble was growing.
+- To learn from: if charge-offs go back to 0.1-0.2% through 2027 and the shares pass $100, the partner design was real protection and we were too strict.
+- Review: December 2026 quarter, late January 2027.
+
 ## 2026-12-25 — MNDY (monday.com) — full deep dive since the 2021 listing (Duet): Watch, buy $54.64 → $51.24, wait, close to Too hard
 
 - Price $67.58 (Dec 24 close), 32% above. Value $85.40 (weak ~$44, strong ~$148), MOS 40%, about 12.5% a year expected in the middle case, 27% in the strong one, -8% in the weak one.
