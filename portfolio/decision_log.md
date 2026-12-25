@@ -5570,3 +5570,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: a bonus tied to loans that don't pay today rewards writing them off. It paid 113-124% of target in 2025.
 - To learn from: if it earns $4 in 2027 with low losses, the shares would probably be near $40 and we were too careful.
 - Review: Q4 2026 results, second half of January 2027.
+
+## 2026-12-25 — CZFS (Citizens Financial Services, Inc.) — full 10-year deep dive (Duet): Watch at $56.06 → Too hard for now, reference price $44.91
+
+- Price $72.06 (Dec 24 close), 60% above. Value $74.85 (bear ~$41, bull ~$102), MOS 40% (was 25%), about 10% a year expected in the base case, 16% in the good one, 2% in the bad one.
+- Why Too hard: loans that stopped paying went $20.6M to $47.1M in a year, and only $1.5M was set aside, nothing in the last quarter. The reserve covers half (226% in 2021). The company names no borrower, place or kind of property.
+- Second reason: in Q3 2026 it found that student loans under one contract must be sold to a third party after 270 days, though it had shown them as kept. $245M, 70% of equity, overnight borrowing under it, buyer not named, sales slipped to Q4.
+- The parent broke the bad-loan limit on its $15M credit line (undrawn). Rented property and construction are 293% of capital.
+- For it: almost no write-offs in 2007-11 and 2015-25, no open regulator order found, 2025 bonuses (which need a satisfactory rating) were paid in June 2026, early late loans halved this year.
+- Normal EPS $7.25, not $8.95 and not the $8.40 used before: no discount income on bought loans, no one-time items, loan losses 0.25%, tax 19%. Sale at 1.0x book, not 1.1x.
+- Kept dollar earned 12 cents since 2015 (9 on normal profit). About 44% of loan growth was bought; about 26% more shares apart from stock dividends. Tangible book per share +7.5% a year, flat from 2021 to 2024 because of HV Bancorp.
+- Lesson: compare the money set aside with the rise in stopped loans, quarter by quarter. A record profit quarter with nothing set aside while bad loans double is a warning, not good news.
+- Lesson: read note 1 of the latest 10-Q for the words "error" and "revised", and the liquidity part for "covenant". Neither stood in the lean study.
+- To learn from: if these loans heal with write-offs under $5M by the end of 2027 and EPS stays above $8.50, the bank's own low estimate was right and we were too careful.
+- Review: Q4 results, about January 28, 2027 (stopped loans, student-loan sale); 10-K in mid-March (the contract).

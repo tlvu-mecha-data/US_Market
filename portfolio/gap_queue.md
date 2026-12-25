@@ -700,7 +700,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0688 | EVMN | Evommune, Inc. | pharma_biotech | 344 | 7 | no | 3,117K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0689 | EGG | ENIGMATIG LTD | business_services | 344 | 1 | no | 6,020K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0690 | ASUR | ASURE SOFTWARE INC | it_services | 342 | 166 | no | 2,836K |  |  |  | Duet tech large | done: Too hard |
-| G-0691 | ~~CZFS~~ | CITIZENS FINANCIAL SERVICES INC | banks | 342 | 121 | yes | 1,875K |  |  |  | Duet (mid/small financials lane) | done |
+| G-0691 | ~~CZFS~~ | CITIZENS FINANCIAL SERVICES INC | banks | 342 | 121 | yes | 1,875K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $56.06 (replaced Dec 25 by DD-CZFS: Too hard, reference $44.91) |
 | G-0692 | ~~BRBI~~ | BRBI BR Partners S.A. | banks | 337 | 311 | yes | 29K |  |  | thin trading ~$29K/day | Duet (mid/small financials lane) | done |
 | G-0693 | ~~FDBC~~ | FIDELITY D & D BANCORP INC | banks | 337 | 103 | yes | 838K |  |  |  | Duet (mid/small financials lane) | done |
 | G-0694 | ~~ISTR~~ | Investar Holding Corp | banks | 336 | 132 | yes | 3,067K |  |  |  | Duet (mid/small financials lane) | done |
