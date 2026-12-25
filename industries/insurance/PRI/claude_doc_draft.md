@@ -47,7 +47,7 @@ December 25, 2026 · Duet research, insurance list · full 10-year deep dive
 - About a third of all agents leave each year. Only about 14% of recruits get a licence.
 - An agent sells about two policies a year.
 - Average pay was $8,199 in 2025, before costs. Primerica says its figure is not typical. We think most recruits earn nothing or very little.
-- A new Labor Department rule from November 2026 is easier on companies that use contractors. A federal rule on income promises is still open. In September 2026, Amway paid $225 million to settle a case about such promises, though Primerica’s agents don’t buy goods to resell.
+- A new Labor Department rule from November 2026 is easier on companies that use contractors. A federal rule on income promises is still open. In September 2026, Amway agreed to pay $225 million to settle a case about such promises, though Primerica’s agents don’t buy goods to resell.
 
 ## Main risks
 
