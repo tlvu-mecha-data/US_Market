@@ -121,7 +121,7 @@ P/B = Webull close 2026-12-17 / book value per share Q3 2026.
 ## 3. Who passes our rules
 
 - **Pass (ROE ≥ 15% through the cycle and retained test ≥ 20c):** PGR, RLI, KNSL, PLMR, SKWD, HG; brokers MRSH,
-  ERIE, CRVL; life PRI; mortgage NMIH. Near: ACGL (15.8% over ten years without the tax credit, 13% normal; 14c on normal profit), ALL (volatile), WRB (history broken by splits), AFG, ESNT, MTG.
+  ERIE, CRVL; life PRI (full study Dec 25, 2026: ~17c without the 2023 accounting lift, so just short); mortgage NMIH. Near: ACGL (15.8% over ten years without the tax credit, 13% normal; 14c on normal profit), ALL (volatile), WRB (history broken by splits), AFG, ESNT, MTG.
 - **Fail retained test:** CB (15c), TRV (16c), MKL (14c), EG (8c), most life insurers (MET 0c, PRU -5c, UNM 2c, PFG 3c,
   CNO 5c, AFL 8c, GL 12c), title FAF (12c), mortgage MTG (3c, buybacks at book).
 - **Low returns:** AIG (10-yr ROE 3%), AXS (7%), EG (10%), HIG (11%), MCY, SAFT, CNO.

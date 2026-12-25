@@ -1,5 +1,16 @@
 
 
+## 2026-12-25 — PRI (Primerica) — full 10-year deep dive (Duet): Watch, buy $198.80 → $179.26, wait
+
+- Price $261.79 (Dec 24 close), 46% above. Value ~$310 (weak ~$221, good ~$397), MOS 30% (was 25%), about 10% a year expected at 10.5x earnings, 14% if today's profit level lasts, 18% in the good case, about -0.5% in the weak one.
+- Why wait: term life (59% of profit) has stopped growing. New policies -11% in nine months of 2026, agents about -3% by year end, and the company raised its lapse guess in Q3.
+- Why the number is lower: growth 4% instead of 7% then 5%, sold at 10.5x. Normal EPS went up, $21 to $23, on fewer shares and higher investment profit.
+- For it: ROE above 22% every year, 79% of 2023-25 profit reached the parent as cash, 20.6M shares bought since August 2015 at ~$129, $600M of 2.80% notes matched by parent cash and bonds.
+- Against: about a third of agents leave each year; investment profit (41%) rests on high share prices, a 30% fall costs ~$3.50-4.10 a share; e-TeleQuote lost ~$500M; insiders own 0.6%.
+- Lesson: when premiums kept grow much faster than premiums sold, find out why. Here an old reinsured block was running off, and that ends. An accounting change can also lift profit by a quarter with no cash.
+- To learn from: if term profit without reserve gains grows 5% a year or more through 2028, we were too careful.
+- Review: Q4 results and 2027 outlook, about mid-February 2027. A case or rule aimed at its recruiting = Too hard.
+
 ## 2026-12-25 — ATAT (Atour Lifestyle) — full deep dive since the 2022 listing (Duet): Watch, buy $28.95 → $22.42, wait
 
 - Price $38.13 (Dec 24 close), 70% above. Value ~$39 (weak ~$20, good ~$58), MOS 40%, about 7% a year expected at a 12x exit, 13% if today's ~18x holds, 17% in the good case, -9% in the weak one.
