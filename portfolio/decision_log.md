@@ -5104,3 +5104,14 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a mature company grows, split every year into volume and price before choosing a growth rate, and look at December debt, not June cash.
 - To learn from: the shares were below $31.51 from mid-February to early May 2026. If the FY2029 plan is on track by mid-2028 with more clients, 3% and 35% were too careful.
 - Review: early May 2027 (tax season results).
+
+## 2026-12-25 — MRP (Millrose Properties) — full deep dive (Duet): Watch, buy $19.38 → Too hard for now, reference $16.03
+
+- Price $23.40 (Dec 24 close), 46% above the reference. Worth $24.67 in the normal case (7% return on $35.24 of book, no growth), $31.71 with no slump, $14.77 with a bad one soon; 35% margin; about 11% a year expected.
+- Why Too hard: the value turns on what $9.9bn of land is worth if Lennar walks. No independent appraisal, no lot prices against the market, no loss reserve, under two years of record. A price near $16 would most likely come with news that Lennar is leaving.
+- Why lower: normal return 7.0% (was 8.5%) after one bad slump every twelve years, no growth (was 3%), sale at 0.70x book (was 0.90x), 35% margin (was 30%).
+- Other findings: walking costs Lennar ~10% of a lot's price, capped per pool; leverage ~40% after the October deals against a 45% bank limit, so a ~10% land loss reaches it; earned $4.72 and declared $4.87 a share since the spin-off; new debt on Lennar's land leaves ~0.65% after the manager's fee; 1,233 homes bought from Lennar below its borrowing cost, class action open; ending the manager costs ~$2.08 a share.
+- For it: no contract ended in seven quarters, 93% of lots in tied pools, $2.2bn of lots bought in nine months of 2026, Lennar's own debt is low, no big debt due before 2028.
+- Lesson: for a high payout, read the bank limits in the credit agreement, not only the payout cover. The room before the payout can stop was the tighter number.
+- To learn from: if by the end of 2027 no contract has ended, leverage is under 33% and the payout is still $0.80, Too hard was too careful.
+- Review: late February 2027 (Q4 2026 results).

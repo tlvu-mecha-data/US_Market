@@ -1,58 +1,33 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py (Duet, full deep dive 2026-12-25; every report since the Feb 2025 spin-off). History is PER SHARE, calendar years:
+# net_income = EPS, dividends = declared, equity_end = book value per share. 2022-2024 are Lennar's land department before the spin-off (no revenue).
 ticker: MRP
 name: Millrose Properties, Inc.
 industry: real_estate
 type: financial
-status: watch
-too_hard_reason: ''
-risk: high
-tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'Land-banking REIT spun off from Lennar in Feb 2025: it owns homesites and earns option fees from homebuilders that buy the lots back over time, so it is valued like a lender on book. TTM EPS $3.02
-  (7.8x), book $35.24/share (0.67x; equity $5.85bn on 166.0m shares, no preferred), dividend $0.79 in Q3 2026 ($3.16 a year, 13.4%). Quarterly EPS rose steadily from $0.74 (Q4 2025) to $0.78 (Q3 2026);
-  Q3 AFFO $0.80 and Q4 AFFO guidance $0.82-0.84 (Benzinga, Oct 27). ROE 6.9% in 2025 (part year) and about 8.6-8.9% on current earnings. Webull history before 2025 is Lennar carve-out data (no revenue,
-  losses of $1.16-1.48 a share), so there is under two years of real record. Debt $3.35bn (about 36% of equity plus debt), cash $65m; it authorized a $250m buyback. Risk screen: Webull filings list shows
-  only routine 10-K and 10-Qs and news shows no going-concern, delisting or reverse split items; Citizens downgraded in Oct 2026; I could not check how many lots Lennar might walk away from in a housing
-  slump, nor read the filings.'
+status: too_hard
+too_hard_reason: "The value turns on what builders, above all Lennar, do with $9.9bn of land in a housing slump, and nothing public lets us judge it: under two years of record, no independent land appraisal, no loss reserve, lot prices against the market not shown, and Lennar earning almost nothing on homes while it asks land partners for better terms"
+risk: high                 # one builder is ~70% of revenue; leverage ~40% of capital against a 45% bank limit; outside manager paid on size; fraud suit open
+tailwind: headwind         # Lennar margin 12.2% to ~11%, 10-year Treasury near 5%, incentives 12.9%
+updated: '2026-12-25'
+source: 'SEC: spin-off prospectus (424B1, part), Lennar contracts (8-K Feb 7 2025), 10-K FY2024 (part) and FY2025, all seven 10-Qs (Sept 2026 nearly whole), 2026 proxy, March 2026 credit agreement, Sept and Dec 2026 8-Ks; Lennar Q4 FY2026 results and 10-Qs; Webull price'
+notes: 'REFERENCE PRICE ONLY while Too hard. Full deep dive 2026-12-25 (Duet), replaces the Dec 23 look (Watch $19.38). Normal return 7.0% = today''s ~9.2% less 2.2% a year for one bad housing slump every twelve years (30% of land dropped at a 30% net loss and two years without fees: our guess). No growth: it has declared $0.15 a share more than it earned. Cases, covenant room and slump table in data/value_model.py.'
 market:
   price: 23.40  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
   diluted_shares_m: 166.05
 history:
-- year: 2022
-  revenue: null
-  net_income: -1.16
-  dividends: 0
-  buybacks_net: null
-  equity_end: 29.81
-- year: 2023
-  revenue: null
-  net_income: -1.26
-  dividends: 0
-  buybacks_net: null
-  equity_end: 26.86
-- year: 2024
-  revenue: null
-  net_income: -1.48
-  dividends: 0
-  buybacks_net: null
-  equity_end: 31.07
-- year: 2025
-  revenue: null
-  net_income: 2.44
-  dividends: 2.55
-  buybacks_net: null
-  equity_end: 35.28
+  - {year: 2022, net_income: -1.16, dividends: 0, equity_end: 29.81}
+  - {year: 2023, net_income: -1.26, dividends: 0, equity_end: 26.86}
+  - {year: 2024, net_income: -1.48, dividends: 0, equity_end: 31.07}
+  - {year: 2025, net_income: 2.44, dividends: 2.55, equity_end: 35.28}
 financial:
-  bvps: 35.24
-  sustainable_roe: 0.085
-  retention: 0.1
-  terminal_growth: 0.03
-  discount_rate: 0.1
-  exit_pb: 0.9
+  bvps: 35.24              # [Fact] Sept 30, 2026: 5,850.9 / 166.05m shares
+  sustainable_roe: 0.07    # [Inference] ~9.2% on current earnings and the October deals, less 2.2% for slump losses; was 8.5%
+  retention: 0.0           # [Fact] pays out all it earns; was 0.10
+  terminal_growth: 0.0     # nothing kept, nothing grows; was 0.03
+  discount_rate: 0.10
+  exit_pb: 0.70            # 7% return on book is worth 0.70x at a 10% rate; 0.66x now; was 0.90
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.3
+  target_return: 0.20
+  margin_of_safety: 0.35   # was 0.30

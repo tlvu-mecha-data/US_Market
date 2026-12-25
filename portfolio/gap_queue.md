@@ -121,7 +121,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0109 | AXGN | Axogen, Inc. | medical_devices | 3,942 | 267 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0110 | TARS | Tarsus Pharmaceuticals, Inc. | pharma_biotech | 3,913 | 682 | no |  |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0111 | ~~OTF~~ | Blue Owl Technology Finance Corp. | asset_managers_brokers | 3,911 | 1,326 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $6.17 |
-| G-0112 | ~~MRP~~ | Millrose Properties, Inc. | real_estate | 3,902 | 792 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $19.38 |
+| G-0112 | ~~MRP~~ | Millrose Properties, Inc. | real_estate | 3,902 | 792 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Too hard, reference $16.03 (full deep dive Dec 25; was Watch $19.38) |
 | G-0113 | ~~TFSL~~ | TFS Financial CORP | banks | 3,890 | 352 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $1.53 |
 | G-0114 | MANU | Manchester United plc | restaurants_leisure | 3,890 | 907 | no |  |  |  |  | Duet | done 2026-12-23: Too hard |
 | G-0115 | ~~BMA~~ | Macro Bank Inc. | banks | 3,858 | 4,115 | yes |  |  |  |  | Duet (mid/small financials lane) | done: Too hard |

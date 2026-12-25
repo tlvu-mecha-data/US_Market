@@ -110,7 +110,7 @@ G-0108,IRTC,"iRhythm Holdings, Inc.",medical_devices,Medical devices and supplie
 G-0109,AXGN,"Axogen, Inc.",medical_devices,Medical devices and supplies,Nasdaq,"3,942",over $1B,267,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0110,TARS,"Tarsus Pharmaceuticals, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"3,913",over $1B,682,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0111,OTF,Blue Owl Technology Finance Corp.,asset_managers_brokers,"Fund, SPAC, shell or no SEC industry code",NYSE,"3,911",over $1B,"1,326",yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $6.17"
-G-0112,MRP,"Millrose Properties, Inc.",real_estate,Real estate services and developers,NYSE,"3,902",over $1B,792,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $19.38"
+G-0112,MRP,"Millrose Properties, Inc.",real_estate,Real estate services and developers,NYSE,"3,902",over $1B,792,yes,,,,,False,Duet (mid/small financials lane),"done: Too hard, reference $16.03 (full deep dive Dec 25; was Watch $19.38)"
 G-0113,TFSL,TFS Financial CORP,banks,Banks,Nasdaq,"3,890",over $1B,352,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $1.53"
 G-0114,MANU,Manchester United plc,restaurants_leisure,"Leisure, gaming and fitness",NYSE,"3,890",over $1B,907,no,,,,,True,Duet,done 2026-12-23: Too hard
 G-0115,BMA,Macro Bank Inc.,banks,Banks,NYSE,"3,858",over $1B,"4,115",yes,,,,,True,Duet (mid/small financials lane),done: Too hard
