@@ -11,8 +11,8 @@ USB: {name: U.S. Bancorp, status: watch, risk: medium, price: 52.40, shares: 156
   note: "TTM EPS $5.14; 10-yr ROE 12.4% (worst 9.6%). Normal 12.5% x BVPS = $5.3, trimmed to $5.2. Payments arm (Elavon) is a plus."}
 PNC: {name: The PNC Financial Services Group, Inc., status: watch, risk: medium, price: 199.09, shares: 400, bvps: 156.96, roe: 0.115, eps: 18.0, g: 0.04, keep: 0.4, exit_pb: 1.3, mos: 0.30,
   note: "TTM EPS $18.81; 10-yr ROE 9.7% (worst 5.5%), 12.1% in 2025. Normal 11.5% x BVPS = $18.0."}
-EWBC: {name: East West Bancorp, Inc., status: watch, risk: medium, price: 113.71, shares: 138, bvps: 65.97, roe: 0.155, eps: 10.2, g: 0.07, keep: 0.6, exit_pb: 1.8, mos: 0.30,
-  note: "TTM EPS $10.52; 10-yr ROE 16.3% (worst 11.3%), ROA 1.6%. Normal 15.5% x BVPS = $10.2. US-China trade banking adds political risk."}
+EWBC: {name: East West Bancorp, status: watch, risk: medium, price: 114.85, shares: 137.4, bvps: 63.28, roe: 0.1632, eps: 10.33, g: 0.06, keep: 0.6, exit_pb: 1.6, mos: 0.30,
+  note: "Full deep dive 2026-12-25 (Duet); EWBC/valuation.yaml is edited by hand, do not overwrite it with make_valuations.py."}
 CBSH: {name: Commerce Bancshares, Inc., status: watch, risk: low, price: 45.15, shares: 149, bvps: 28.04, roe: 0.145, eps: 3.95, g: 0.05, keep: 0.5, exit_pb: 2.0, mos: 0.25,
   note: "TTM EPS $3.95; 10-yr ROE 15.4% (worst 11.8%), ROA 1.5%, very conservative lender. Normal 14.5% x BVPS = $4.07, kept at TTM $3.95."}
 CFR: {name: Cullen/Frost Bankers, Inc., status: watch, risk: low, price: 129.90, shares: 64.5, bvps: 64.04, roe: 0.145, eps: 9.50, g: 0.06, keep: 0.45, exit_pb: 1.8, mos: 0.25,

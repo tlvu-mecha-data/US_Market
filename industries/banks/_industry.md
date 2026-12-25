@@ -116,7 +116,7 @@ Big banks first (JPM, BAC, WFC, USB, PNC), then the best regional and small/mid 
 | PFBC | $121 | **$67.16** | $89.27 (Dec 24) | 1.34x | 12.9% | 35% | Full study 2026-12-25 (was $77.09); 32 cents of cost per dollar, but $213M of late loans, one borrower at 21% of equity, CEO 85 |
 | CBSH | $47 | **$33.82** | $45.22 (Dec 24) | 1.61x | 12.6% | 25% | Full study 2026-12-25 (was $36.36); no loss in 2008-10, ROE flattered by bond losses, FineMark paid in shares at a full price |
 | UMBF | $152 | **$88.04** | $115.79 (Dec 24) | 1.16x | 13.3% | 35% | Full study 2026-12-25 (was $92.79); low loan losses for 20 years, fast-growing fund fees, but 65% uninsured and $8 a share of bond losses outside book |
-| EWBC | $136 | **$89** | $113.71 | 1.72x | 13.8% | 30% | US-China niche |
+| EWBC | $136 | **$79.44** | $114.85 (Dec 24) | 1.74x | 10.8% | 30% | Full study 2026-12-25 (was $88.70); ROE 11-19% for ten years, strong capital, but 55% uninsured, 9.4% of 2007 loans lost in 2008-10, China risk through customers |
 | USB | $59 | **$41** | $52.40 | 1.23x | 13.6% | 30% | Payments arm |
 | FFIN | $24 | **$18** | $25.23 | 1.97x | 12.3% | 25% | ROA 1.8% |
 | WFC | $85 | **$56** | $78.40 | 1.34x | 11.3% | 30% | Asset cap lifted 2025 |

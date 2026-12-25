@@ -35,7 +35,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PNFP](../industries/banks/PNFP/research.md) | banks | neutral | $87.26 | 2026-12-24 | $113.16 | **$68.41** | 27.6% above | 14.1% | 10.0% | 14.9% | P/B 0.97x | 2026-12-25 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.29 | 2026-12-24 | $44.07 | **$24.34** | 28.6% above | 13.6% | 17.9% | — | EV/OE 10.4x | 2026-12-24 |
 |  | [EDU](../industries/business_services/EDU/research.md) | business_services | headwind | $44.81 | 2026-12-24 | $59.83 | **$34.63** | 29.4% above | 13.0% | 2.4% | — | EV/OE 10.8x | 2026-12-24 |
-|  | [EWBC](../industries/banks/EWBC/research.md) | banks | neutral | $114.85 | 2026-12-24 | $135.52 | **$88.70** | 29.5% above | 13.5% | 17.8% | 20.3% | P/B 1.74x | 2026-12-19 |
 |  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $112.23 | 2026-12-24 | $139.91 | **$86.37** | 29.9% above | 12.5% | 25.1% | — | EV/OE 11.4x | 2026-12-25 |
 |  | [JOUT](../industries/restaurants_leisure/JOUT/research.md) | restaurants_leisure | neutral | $25.94 | 2026-12-24 | $33.20 | **$19.92** | 30.2% above | 11.8% | 0.6% | -288.5% | EV/OE 9.0x | 2026-12-22 |
 |  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.40 | 2026-12-24 | $71.07 | **$40.88** | 30.6% above | 13.5% | 17.7% | 19.2% | P/B 1.41x | 2026-12-24 |
@@ -177,6 +176,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GMED](../industries/medical_devices/GMED/research.md) | medical_devices | tailwind | $80.18 | 2026-12-24 | $92.62 | **$55.53** | 44.4% above | 10.2% | 8.6% | 91.0% | EV/OE 15.9x | 2026-12-22 |
 |  | [STBA](../industries/banks/STBA/research.md) | banks | neutral | $44.19 | 2026-12-24 | $42.40 | **$30.60** | 44.4% above | 10.8% | 10.9% | 5.0% | P/B 1.11x | 2026-12-23 |
 |  | [STRT](../industries/autos/STRT/research.md) | autos | headwind | $57.45 | 2026-12-24 | $66.28 | **$39.77** | 44.5% above | 7.9% | 5.5% | -3.4% | EV/OE 10.6x | 2026-12-21 |
+|  | [EWBC](../industries/banks/EWBC/research.md) | banks | neutral | $114.85 | 2026-12-24 | $135.75 | **$79.44** | 44.6% above | 10.8% | 17.8% | 21.1% | P/B 1.81x | 2026-12-25 |
 |  | [GSBC](../industries/banks/GSBC/research.md) | banks | neutral | $68.20 | 2026-12-24 | $67.65 | **$47.14** | 44.7% above | 10.8% | 12.2% | 3.3% | P/B 1.20x | 2026-12-23 |
 |  | [GILT](../industries/tech_hardware/GILT/research.md) | tech_hardware | neutral | $5.12 | 2026-12-24 | $6.50 | **$3.54** | 44.8% above | 6.1% | — | — | EV/OE 10.0x | 2026-12-22 |
 |  | [SIG](../industries/retail/SIG/research.md) | retail | negative | $96.73 | 2026-12-24 | $111.51 | **$66.75** | 44.9% above | 9.2% | 22.7% | — | EV/OE 9.7x | 2026-12-22 |

@@ -5744,3 +5744,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a bank listed after the 2008 crisis, pull the regulator's data for 2007-13 first. The prospectus starts after the bad years.
 - To learn from: if losses stay under 0.15% through 2028 and the shares pass $48, we weighed 2010 too heavily.
 - Review: Q4 results, late January 2027; 10-K early March.
+
+## 2026-12-25 — EWBC (East West Bancorp) — full 10-year deep dive (Duet): Watch, buy $88.70 → $79.44, wait
+
+- Price $114.85 (Dec 24 close), 45% above. Value $136 (bear $86, bull $166), MOS 30% (doesn't set the price), risk medium, about 11% a year expected in the base case, 16% in the good one, 1% in the bad one.
+- Why lower: sold at 1.6x book in five years, not 1.8x (the year-end average since 2018 is ~1.57x), and $2.69 a share of bond losses that sit outside book are taken off.
+- Normal EPS $10.33 (last 12 months $10.52): 3.4% margin, loan losses 0.30% (0.12% in 2015-25, ~0.66% in 2007-25).
+- For it: ROE 11-19% every year, costs 36 cents per dollar, CET1 15.4%, passes the stress test, buybacks at $32.64 (2020) and $54.56 (2023), no open order found.
+- Against it: 55% of US deposits uninsured, 13.6% of loans to funds and lenders with little detail, late home loans and property taken back rising, kept dollar earned 15 cents, CEO since 1992 with no named successor sold ~70,000 shares in November.
+- The past: 9.4% of 2007 loans written off in 2008-10; 2009 was a profit only through a $471M takeover gain; shares 63M to 148M. The old study missed it.
+- China and Hong Kong are ~6% of assets. The larger exposure is through customers, and the bank gives no total.
+- Lesson: check a bank's exit multiple against its own year-end prices for the last eight years. One step here (1.8x to 1.6x) made most of the change.
+- To learn from: if the shares pass $166 by the end of 2029 without a fall to our price, we asked too much of a good bank.
+- Review: Q4 results, second half of January 2027.
