@@ -57,7 +57,7 @@ See valuation.md. EV ~$0.67B (market value ~$0.92B − ~$254M excess cash).
 **Watch, cheap on numbers** (price ~41% above the buy price). Very cheap on today's profit, but the market it serves may keep
 shrinking. Main risk: AI replacing freelance jobs faster than Upwork can move to bigger, harder work.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Upwork (UPWK) research"): https://claude.ai/artifact/QFBY5B2C3FDaMf3ukUxMMa
 
 ## Annual-report check (2026-12-22)
 

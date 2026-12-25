@@ -49,7 +49,7 @@ See valuation.md. EV ~$108M (10.5M shares × $14.91 − $18M spare cash − $26M
 
 **Watch.** Cheap and growing with no debt, but the business depends on the CEO's own companies; about 26% above the buy price. Main risk: the CEO's companies cutting fees or moving work in-house.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Comstock Holding Companies (CHCI) research"): https://claude.ai/artifact/U37ASC1SYhZwDyyjVXULBA
 
 ## Annual-report check (2026-12-22)
 

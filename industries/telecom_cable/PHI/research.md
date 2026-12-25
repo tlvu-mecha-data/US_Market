@@ -50,4 +50,4 @@ See valuation.md. EV ~$8.8B (market value ~$3.22B + ~$6.24B debt − ~$0.16B exc
 
 **Watch.** A slow-growing, high-dividend telecom with heavy debt; the buy price needs a ~27% drop. Main risk: peso weakness and heavy capex while debt stays high.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "PLDT (PHI) research"): https://claude.ai/artifact/XZtMzgdba5EpVEY1VG74Ym

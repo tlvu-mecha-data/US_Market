@@ -55,7 +55,7 @@ See valuation.md. EV ~$0.48B (market value ~$0.53B + $4M debt − ~$54M excess c
 **Watch, cheap on numbers** (price ~35% above the buy price). Main risk: AI search answers taking the traffic that its referral
 fees depend on.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "NerdWallet (NRDS) research"): https://claude.ai/artifact/BoQdnpszPsMV4V3mqHKHEv
 
 ## Annual-report check (2026-12-22)
 

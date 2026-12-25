@@ -50,7 +50,7 @@ See valuation.md. EV ~$0.93B (market value ~$1.25B − ~$0.32B excess cash and i
 
 **Watch.** Very profitable and debt-free, but relies on its parent as its main customer; it needs to fall about 23% to reach the buy price. Main risk: dependence on its controlling parent HCI as its main customer.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Exzeo Group (XZO) research"): https://claude.ai/artifact/4Wg8HpztMf5AKJTKcaaQ6C
 
 ## Annual-report check (2026-12-22)
 
