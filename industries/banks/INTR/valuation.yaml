@@ -1,83 +1,44 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History in BRL millions, IFRS, attributable to owners (2021: total equity). Edited by hand; do not regenerate.
 ticker: INTR
 name: Inter & Co, Inc.
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'Bank gate 1: loans grew 31%, 20% and 36% in 2023-25 and 25% now, 2-3 times the market, while impaired loans went from 4.8% to 7.7%; almost no profit in 2019-22; weak accounting controls 2022-24; open agreement with the pension agency on how it sells loans'
 risk: high
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'Brazilian digital bank; Webull reports its statements in Brazilian reais (BRL) and the snapshot in US dollars. Snapshot: TTM EPS $0.71 (5.7x), book $4.84/share (0.83x), yield 2.8%; 52-week range
-  $3.58-10.23. In reais: four quarters to Sept 2026 earned R$1,615.5m for common holders (R$3.64 a share, up from R$0.85 in Q4 2025 to R$0.95 in Q3 2026), on equity of R$11,045m (R$25.02 a share; R$129m
-  minority interest left out; no preferred shown), so about 14.6% ROE. ROE was -1.2% to 1.8% in 2019-22, then 4.1% (2023), 10.9% (2024) and 13.5% (2025). Revenue R$517m (2018) to R$8,583m (2025). Diluted
-  shares 228.8m (2018), 401.2m (2019-22; the jump is not explained in the data I saw) and 441.5m now. Sept 30, 2026: assets R$107.2bn, loans R$54.9bn, deposits R$71.6bn, intangibles R$2.18bn (tangible book
-  ~R$20.1/share). Value in US dollars also moves with the real; I use a lower ROE (12%) than the reais figure for that. Risk screen: Webull news shows a UBS buy rating with the target cut to $6.6 (Nov 25)
-  and a Brazil-wide rally on Nov 27 after the new finance minister was named; filings are regular 6-Ks, including the end of its Brazilian BDR program (Nov 10); no going-concern, delisting, reverse split
-  or auditor change seen; I did not read the results releases, so bad-loan ratios and cost of risk are not checked.'
+updated: '2026-12-25'
+source: 20-F FY2021-FY2025, F-4 draft of August 2021, 6-K results Q1-Q3 2026, audited 2017 accounts of Banco Inter for 2015-2017, Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Reference numbers only while Too hard. History in BRL millions; buybacks_net is NEGATIVE where
+  shares were sold (2018 541, 2019 1,229, 2020 1,181 less 36 of net buybacks, 2021 5,488, 2024 823) and +1,146 for the 2022 cash-out. 2015-17 from the audited 2017 accounts (dividends = paid);
+  2021 equity includes outside holders. The financial inputs below are in US DOLLARS AFTER CURRENCY LOSS AND BRAZILIAN PAYOUT TAX.
+  In reais: ROE 14%, payout 25%, book growth 10.5% a year; real loses 3.5% a year; 10% tax on payouts. That becomes 9.81% a year in
+  dollars, of which 69% is book growth (6.8%) and 31% cash (3.0%). Book $4.43 = R$11,045M / 441.54M shares / R$5.65.
+  Webull book per share ($4.84) uses another exchange rate, do not use it.'
 market:
   price: 4.07  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 441.54
+  diluted_shares_m: 448.8
 history:
-- year: 2018
-  revenue: null
-  net_income: 0.23
-  dividends: 0
-  buybacks_net: null
-  equity_end: 4.07
-- year: 2019
-  revenue: null
-  net_income: 0.07
-  dividends: 0
-  buybacks_net: null
-  equity_end: 5.38
-- year: 2020
-  revenue: null
-  net_income: 0.04
-  dividends: 0
-  buybacks_net: null
-  equity_end: 8.17
-- year: 2021
-  revenue: null
-  net_income: -0.18
-  dividends: 0
-  buybacks_net: null
-  equity_end: 6.62
-- year: 2022
-  revenue: null
-  net_income: -0.03
-  dividends: 0
-  buybacks_net: null
-  equity_end: 17.4
-- year: 2023
-  revenue: null
-  net_income: 0.75
-  dividends: 0.1456
-  buybacks_net: null
-  equity_end: 18.58
-- year: 2024
-  revenue: null
-  net_income: 2.08
-  dividends: 0.4947
-  buybacks_net: null
-  equity_end: 20.23
-- year: 2025
-  revenue: null
-  net_income: 2.98
-  dividends: 0
-  buybacks_net: null
-  equity_end: 23.04
+- {year: 2015, net_income: 33.7, dividends: 3, buybacks_net: 0, equity_end: 337.1}
+- {year: 2016, net_income: 25.8, dividends: 7, buybacks_net: 0, equity_end: 353.6}
+- {year: 2017, net_income: 47.7, dividends: 7, buybacks_net: 0, equity_end: 390.6}
+- {year: 2018, net_income: 55.7, dividends: null, buybacks_net: -541, equity_end: 932}
+- {year: 2019, net_income: 27.7, dividends: null, buybacks_net: -1229, equity_end: 2158}
+- {year: 2020, net_income: 17.9, dividends: 40, buybacks_net: -1145, equity_end: 3276}
+- {year: 2021, net_income: -72.7, dividends: 23, buybacks_net: -5488, equity_end: 8450}
+- {year: 2022, net_income: -11.1, dividends: 76, buybacks_net: 1146, equity_end: 6992}
+- {year: 2023, net_income: 302.3, dividends: 0, buybacks_net: 0, equity_end: 7472}
+- {year: 2024, net_income: 907.1, dividends: 69, buybacks_net: -823, equity_end: 8895}
+- {year: 2025, net_income: 1312, dividends: 202, buybacks_net: 27, equity_end: 10170}
 financial:
-  bvps: 4.84
-  sustainable_roe: 0.12
-  retention: 0.8
-  terminal_growth: 0.03
+  bvps: 4.43
+  sustainable_roe: 0.0981   # dollars, after currency loss and payout tax (14% in reais)
+  retention: 0.69
+  terminal_growth: 0.04
   discount_rate: 0.1
-  exit_pb: 1.0
+  exit_pb: 0.9
   holding_years: 5
   target_return: 0.2
-  margin_of_safety: 0.35
+  margin_of_safety: 0.40

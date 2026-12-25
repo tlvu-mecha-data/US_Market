@@ -248,7 +248,7 @@ G-0246,KLRA,"Kailera Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasda
 G-0247,SDGR,"Schrodinger, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,791",over $1B,269,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0248,CNXC,Concentrix Corp,business_services,"Business services (payments, security, other)",Nasdaq,"1,789",over $1B,"9,995",no,,,,,False,Duet,done: Too hard
 G-0249,PRG,"PROG Holdings, Inc.",business_services,Equipment rental and business services,NYSE,"1,782",over $1B,"2,714",yes,,,,,False,Duet,"done: Watch, buy $25.51"
-G-0250,INTR,"Inter & Co, Inc.",banks,Banks,Nasdaq,"1,768",over $1B,"2,038",yes,,,,,True,Duet (mid/small financials lane),"done: Watch, buy $3.48"
+G-0250,INTR,"Inter & Co, Inc.",banks,Banks,Nasdaq,"1,768",over $1B,"2,038",yes,,,,,True,Duet (mid/small financials lane),"done: Watch, buy $3.48 (2026-12-25 full study: Too hard reference $2.57)"
 G-0251,ZYME,Zymeworks Inc.,pharma_biotech,Pharma and biotech,Nasdaq,"1,751",over $1B,256,yes,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0252,TYRA,"Tyra Biosciences, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,"1,722",over $1B,2,no,,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0253,FCF,FIRST COMMONWEALTH FINANCIAL CORP /PA/,banks,Banks,NYSE,"1,720",over $1B,554,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $10.43"

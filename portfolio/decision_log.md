@@ -4950,3 +4950,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a lender's losses jump or fall, first check what changed in its rules for pauses and easier terms.
 - To learn from: if profit is above $3.40 again by 2028, $12.37 was too careful.
 - Review: second half of January 2027 (Q4 2026 results, 2027 forecast, changed loans, new loan sale).
+
+## 2026-12-25 — INTR (Inter & Co) — full 10-year deep dive (Duet): Watch, buy $3.48 → Too hard for now, reference $2.57
+
+- Price $4.07 (Dec 24 close), 58% above the reference. Value $4.29 (weak ~$1.90, good ~$8.90), MOS 40%, about 10% a year expected in dollars.
+- Why lower: 14% in reais is 9.8% in dollars after a real that loses 3.5% a year and the tax on dividends (the lean study used 12%); book is $4.43 at R$5.65, not $4.84; exit 0.9x not 1.0x; MOS 40% not 35%.
+- Gate 1 fails: loans grew 31%, 20% and 36% in 2023-25 and 25% now, 2-3 times the market, while impaired loans went from 4.8% to 7.7%. Against the loans of a year earlier: 6.3% to 9.6%.
+- Other findings: almost no profit in 2019-22; ~$1.7B net put in by owners since 2018 against $1.8B of market value; 15 cents per real added since 2017; weak controls in 2022, 2023 (adverse auditor opinion on controls) and 2024; R$922M lent to the family's companies at a low shown interest; CEO (the chairman's son) paid R$48.2M in 2025.
+- Regulators: no central bank order found; the October 2025 agreement with the pension agency (INSS) has no end date.
+- In its favour: ROE ~16%, cheap deposits (68-70% of the interbank rate), 135% reserve cover, early late-payments falling, 5.8x profit, stress gate passes.
+- Lesson: for a fast-growing lender, divide bad loans by the loans of a year earlier. And check a filing's summary tables against the audited notes: the 20-F "net charge-offs" table (0.4%) is a tenth of the write-offs in the notes.
+- To learn from: if loans over 90 days late are below 5% by the end of 2027 with ROE above 18%, Too hard was too careful (about $3.15 would have been right).
+- Review: mid-February 2027 (Q4 2026 results).
