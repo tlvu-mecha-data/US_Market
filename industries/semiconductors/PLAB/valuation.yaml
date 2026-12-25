@@ -1,59 +1,60 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
-
+# Input for tools/valuation.py. USD millions unless noted. Edited by hand; do not regenerate.
 ticker: "PLAB"
 name: "Photronics, Inc."
 industry: "semiconductors"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium-high          # photomasks (the stencils used to print chips and display panels); cyclical, heavy capex, most
-                           # plants in Taiwan, China and Korea with partners who own ~25-30% of the profit
+risk: high                 # was medium-high: repeated heavy spending, most cash inside half-owned ventures, China 27% of sales, unexplained 2024 review
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements and cash flows FY2022-FY2026 (years end Oct 31), quarters Q1-Q4 FY2026 and Q4 FY2026 balance sheet (data.sec.gov blocked from Duet); Webull price; Benzinga news via Webull for Q1 FY2027 guidance"
-notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Stock fell ~40% on 2026-12-09 after Q1 FY2027 guidance of $0.26-0.39 adjusted EPS (vs ~$0.53 expected) [Reference]. Minority partners (Taiwan, China JVs) take ~30% of after-tax profit, so owner earnings are cut by that share and only ~75% of the cash is counted. Capex rose to $258M in FY2026 (growth plants) vs ~$82M depreciation."
-
+updated: "2026-12-25"
+source: "10-K FY2015 to FY2026 (SEC), FY2026 10-Q notes, 2025 and 2026 proxies, Webull price; Dec 9, 2026 call from third-party transcripts"
+notes: "Full 10-year deep dive 2026-12-25 (Duet). Every input is the HOLDERS' part only. Owner cash 73.0 = normal operating profit 165 (19% of sales, the ten-year average) less 24% tax, times 69%
+  after partners, less 13.5 for upkeep above depreciation (100 against 82, our 75%). No interest or currency gains in it. Cash 341 = 111 outside the ventures plus half of the 529 inside them less 13%
+  tax to bring it home. operating_cash_needed 262.7 = running cash 50 + unpaid equipment bills 32.7 + our 80% of the FY2027 spending above upkeep, 180 (its gain is in the 4.5% growth).
+  Fiscal years end around Oct 31."
 market:
   price: 19.02  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 58.6   # diluted average Q4 FY2026
-
+  diluted_shares_m: 59.5   # 58.758M on Dec 10, 2026 plus about half of the 1.41M unvested
 balance_sheet:
-  period: "Q4 FY2026 (31 Oct 2026)"
+  period: "Q4 FY2026 (31 Oct 2026), holders' part"
   short_term_debt: 3.9
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 384.0              # 75% of $512M cash (partners own part of the JV cash) [Inference]
-  short_term_investments: 95.8   # 75% of $128M
-  operating_cash_needed: 60
-  minority_interest: 0     # partners' share taken out of owner earnings instead
+  lease_liabilities: 0     # about 9, paid through costs
+  cash: 341.0              # [Inference] see notes; reported total is 512.1 cash + 127.8 investments
+  short_term_investments: 0
+  operating_cash_needed: 262.7   # see notes
+  minority_interest: 0     # partners' share is taken out of owner cash and of cash instead
   non_operating_assets: 0
-
 history:
-  - {year: 2022, revenue: 824.5, net_income: 118.8, dividends: 0, buybacks_net: 2.5, d_and_a: 80.3, capex: 112.5, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 892.1, net_income: 125.5, dividends: 0, buybacks_net: 0, d_and_a: 80.8, capex: 131.4, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 866.9, net_income: 130.7, dividends: 0, buybacks_net: 0, d_and_a: 82.8, capex: 131.0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 849.3, net_income: 136.4, dividends: 0, buybacks_net: 97.4, d_and_a: 77.6, capex: 188.2, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2026, revenue: 871.4, net_income: 122.7, dividends: 0, buybacks_net: 0, d_and_a: 82.0, capex: 257.7, sbc: , interest_expense: 0, other_adjustments: 0}
-
+  - {year: 2015, revenue: 524.2, net_income: 44.6, dividends: 0, buybacks_net: 0, equity_end: 646.6, capex: 104.0}
+  - {year: 2016, revenue: 483.5, net_income: 46.2, dividends: 0, buybacks_net: 0, equity_end: 710.4, capex: 50.1}
+  - {year: 2017, revenue: 450.7, net_income: 13.1, dividends: 0, buybacks_net: 0, equity_end: 744.6, capex: 92.0, d_and_a: 81.7}
+  - {year: 2018, revenue: 535.3, net_income: 42.1, dividends: 0, buybacks_net: 23.1, equity_end: 759.7, capex: 92.6, d_and_a: 84.3}
+  - {year: 2019, revenue: 550.7, net_income: 29.8, dividends: 0, buybacks_net: 21.7, equity_end: 769.9, capex: 178.4, d_and_a: 83.9}
+  - {year: 2020, revenue: 609.7, net_income: 33.8, dividends: 0, buybacks_net: 34.4, equity_end: 805.0, capex: 70.8, d_and_a: 93.8}
+  - {year: 2021, revenue: 663.8, net_income: 55.4, dividends: 0, buybacks_net: 48.2, equity_end: 823.7, capex: 109.1, d_and_a: 90.4}
+  - {year: 2022, revenue: 824.5, net_income: 118.8, dividends: 0, buybacks_net: 2.5, equity_end: 831.5, capex: 112.3, d_and_a: 80.3}
+  - {year: 2023, revenue: 892.1, net_income: 125.5, dividends: 0, buybacks_net: 0, equity_end: 975.0, capex: 131.3, d_and_a: 80.8}
+  - {year: 2024, revenue: 866.9, net_income: 130.7, dividends: 0, buybacks_net: 0, equity_end: 1120.9, capex: 130.9, d_and_a: 82.8}
+  - {year: 2025, revenue: 849.3, net_income: 136.4, dividends: 0, buybacks_net: 97.4, equity_end: 1173.6, capex: 188.1, d_and_a: 77.6}
+  - {year: 2026, revenue: 871.4, net_income: 122.7, dividends: 0, buybacks_net: 0, equity_end: 1341.4, capex: 257.6, d_and_a: 82.0}
 assumptions:
-  normalized_owner_earnings: 85  # UNLEVERED, owners' share. Mid-cycle operating profit ~$170M (FY2026 $188M; Q1 FY2027 guided
-                                 # lower) x 0.8 tax = $136M + $82M depreciation - ~$100M maintenance capex = ~$118M,
-                                 # x ~72% owners' share = ~$85M [Inference]
+  normalized_owner_earnings: 73.0
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.20
-  growth_1_5: 0.03               # [Inference] revenue flat ~$825-890M for five years; new plants could add some
-  growth_6_10: 0.03
+  tax_rate: 0.24
+  growth_1_5: 0.045
+  growth_6_10: 0.025
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.5              # buybacks some years; much cash goes to new plants
+  payout_ratio: 0.75       # [Guess] a quarter stays in the ventures, goes to tax or sits idle; no dividend has ever been paid
   holding_years: 5
-  exit_ev_oe: 9                  # [Guess]
+  exit_ev_oe: 10           # [Guess]
   target_return: 0.20
-  margin_of_safety: 0.35
+  margin_of_safety: 0.40
   buy_price_override:

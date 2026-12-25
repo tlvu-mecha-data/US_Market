@@ -298,6 +298,10 @@ AOSL, SITM (3–6 loss years each). [Fact: Webull]
 | AMD, ARM, MCHP, ON, STM, ENTG, TSEM, AMKR, LSCC, RMBS, ALAB, CRDO, SWKS, FORM, KLIC, DIOD, SLAB, ALGM | Watch, not now | | |
 | INTC, GFS, MRVL, MKSI, SMTC, ACMR, VECO, COHU, UCTT, ICHR, AOSL, SITM | Too hard | | |
 
+## Lessons from deep dives
+
+- 2026-12-25 (PLAB deep dive): photomask profit follows spare capacity. Prices rose in 2021-23 when mask makers were full, and operating margin went from 11% to 25%; older chip masks have lost 22% of sales since. Use a ten-year margin, not the last five. Much of the cash and profit in Taiwan and China sits in half-owned ventures with DNP, so count only the holders' half, after tax. Tekscend (Tokyo) is the larger independent and is gaining. PLAB: buy $15.53 to $10.49.
+
 ## Sources
 
 - Webull connector: `get_financial_indicators` (annual, up to 10 periods) for 54 tickers and `get_stock_snapshot` prices,

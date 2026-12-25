@@ -5167,3 +5167,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: after a listing, split stock pay into the one-time part and the yearly part before setting owner earnings.
 - To learn from: if the first earnings-test numbers show little damage and sign-ups recover in 2027, Too hard was too careful (~$19-24 would have been right).
 - Review: mid-January 2027 (Q1 FY2027 results), July 2027 (first earnings-test numbers).
+
+## 2026-12-25 — PLAB (Photronics) — full 10-year deep dive (Duet): Watch, buy $15.53 → $10.49, wait
+
+- Price $19.02 (Dec 24 close), 81% above. Value $18.89, MOS 40% (was 35%), about 3% a year expected if sold at 10x after five years (weak -17%, good 18%). Close to Too hard.
+- Why lower: $529M of the $640M cash and investments sits in two ventures it owns 50.01% of, so the holders' part is ~$341M after tax, not $480M; $180M of it is already promised to FY2027 growth spending; owner cash $73M, not $85M (partners 31%, normal tax, upkeep above depreciation).
+- Main finding: operating margin was 11% in FY2017-21 and 25% in FY2022-26 because mask prices rose when the industry was full. It has fallen three years in a row; next quarter is guided to 14-18%. We use 19%, the ten-year average.
+- Kept money: 1 cent of extra profit per dollar since FY2022, 15 cents since FY2016. In ten years $1,363M of $1,978M of cash went into plants.
+- Trust: the top lawyer left in 2024 during an internal review with no findings published; a customer worth 16% of sales has a family tie to an executive; the chief sold shares near $42.90 seven weeks before a 36% fall; a class action is open.
+- For it: hardly any debt, 0.83 of book, 9x profit, high-end chip masks +12%. If four good things happen together $19.02 pays ~19% a year.
+- Correction: the fall on December 9 was 23% ($25.30 to $19.50), not 40% as our old note said.
+- Lesson: for a company with half-owned ventures, ask where the cash sits before counting it, then take off the spending it is already promised to.
+- To learn from: if margins hold above 20% through 2027 and the ventures send cash home, $73M and 10x were too careful (~$14 would have been right).
+- Review: late February 2027 (Q1 FY2027 results).
