@@ -1629,7 +1629,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-1617 | HHS | HARTE HANKS INC | business_services | 33 | 155 | no | 616K |  |  | losing money | Duet tech large | done: Too hard |
 | G-1618 | ANGH | Anghami Inc | telecom_cable | 33 | 99 | no | 14K |  |  | losing money; thin trading ~$14K/day | Duet | done: Too hard (loss-making) |
 | G-1619 | MYO | MYOMO, INC. | medical_devices | 32 | 46 | no | 190K |  |  | losing money | Duet | done (HC small lane, Too hard) |
-| G-1620 | RAVE | RAVE RESTAURANT GROUP, INC. | business_services | 32 | 13 | yes | 116K |  | pass | buybacks -3%/yr; insiders 7% | Duet tech large | done: Watch buy 1.89 (second look) |
+| G-1620 | RAVE | RAVE RESTAURANT GROUP, INC. | business_services | 32 | 13 | yes | 116K |  | pass | buybacks -3%/yr; insiders 7% | Duet tech large | done: (replaced Dec 25 by DD-RAVE: buy $1.57) Watch buy 1.89 (second look) |
 | G-1621 | CVV | CVD EQUIPMENT CORP | industrial_machinery | 32 | 10 | yes | 181K |  | pass | insiders 22% | Duet | done: Too hard |
 | G-1622 | SRTS | Sensus Healthcare, Inc. | medical_devices | 32 | 17 | no | 253K |  |  | losing money | Duet | done (HC small lane, Too hard) |
 | G-1623 | ADBT | Advasa Holdings, Inc. | software | 32 | 20 | no | 141K |  |  | losing money | Duet | done: Too hard (loss-making, price collapse, under $1) |

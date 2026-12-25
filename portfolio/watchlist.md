@@ -36,7 +36,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.29 | 2026-12-24 | $44.07 | **$24.34** | 28.6% above | 13.6% | 17.9% | — | EV/OE 10.4x | 2026-12-24 |
 |  | [EDU](../industries/business_services/EDU/research.md) | business_services | headwind | $44.81 | 2026-12-24 | $59.83 | **$34.63** | 29.4% above | 13.0% | 2.4% | — | EV/OE 10.8x | 2026-12-24 |
 |  | [EWBC](../industries/banks/EWBC/research.md) | banks | neutral | $114.85 | 2026-12-24 | $135.52 | **$88.70** | 29.5% above | 13.5% | 17.8% | 20.3% | P/B 1.74x | 2026-12-19 |
-|  | [RAVE](../industries/restaurants_leisure/RAVE/research.md) | restaurants_leisure | neutral | $2.45 | 2026-12-24 | $3.15 | **$1.89** | 29.6% above | 12.8% | 43.5% | 10.2% | EV/OE 8.7x | 2026-12-23 |
 |  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $112.23 | 2026-12-24 | $139.91 | **$86.37** | 29.9% above | 12.5% | 25.1% | — | EV/OE 11.4x | 2026-12-25 |
 |  | [SPFI](../industries/banks/SPFI/research.md) | banks | neutral | $37.16 | 2026-12-24 | $44.84 | **$28.58** | 30.0% above | 13.6% | 14.3% | 7.2% | P/B 1.12x | 2026-12-23 |
 |  | [JOUT](../industries/restaurants_leisure/JOUT/research.md) | restaurants_leisure | neutral | $25.94 | 2026-12-24 | $33.20 | **$19.92** | 30.2% above | 11.8% | 0.6% | -288.5% | EV/OE 9.0x | 2026-12-22 |
@@ -309,6 +308,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [NCDL](../industries/asset_managers_brokers/NCDL/research.md) | asset_managers_brokers | neutral | $11.26 | 2026-12-24 | $11.13 | **$7.24** | 55.6% above | 12.1% | 9.3% | — | P/B 0.66x | 2026-12-25 |
 |  | [ISTR](../industries/banks/ISTR/research.md) | banks | neutral | $24.88 | 2026-12-24 | $23.91 | **$15.97** | 55.8% above | 9.4% | 8.6% | 9.9% | P/B 0.89x | 2026-12-23 |
 |  | [CALM](../industries/food_household/CALM/research.md) | food_household | neutral | $63.57 | 2026-12-24 | $74.58 | **$40.78** | 55.9% above | 4.2% | — | 19.1% | EV/OE 12.8x | 2026-12-22 |
+|  | [RAVE](../industries/restaurants_leisure/RAVE/research.md) | restaurants_leisure | neutral | $2.45 | 2026-12-24 | $2.62 | **$1.57** | 55.9% above | 5.6% | 43.5% | 10.2% | EV/OE 10.0x | 2026-12-25 |
 |  | [MKL](../industries/insurance/MKL/research.md) | insurance | neutral | $1,885.89 | 2026-12-24 | $1,726.67 | **$1,208.67** | 56.0% above | 9.9% | 12.4% | 20.5% | P/B 1.25x | 2026-12-22 |
 |  | [NTB](../industries/banks/NTB/research.md) | banks | neutral | $51.32 | 2026-12-24 | $56.52 | **$32.89** | 56.0% above | 9.1% | 22.2% | 24.5% | P/B 1.82x | 2026-12-23 |
 |  | [COSO](../industries/banks/COSO/research.md) | banks | neutral | $25.49 | 2026-12-24 | $30.52 | **$16.33** | 56.1% above | 9.7% | 13.9% | 15.1% | P/B 1.14x | 2026-12-23 |

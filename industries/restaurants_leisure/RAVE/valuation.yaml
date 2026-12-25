@@ -1,15 +1,16 @@
 # Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Weak, base and good cases and the sensitivity table are in data/cases.py (same formulas).
 ticker: "RAVE"
 name: "Rave Restaurant Group, Inc."
 industry: "restaurants_leisure"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high
+risk: high               # $35M company; supplier payments (44% of revenue) jumped without a clear reason; same-store sales falling; CEO fired Dec 2026
 tailwind: neutral
-updated: "2026-12-23"
-source: "Webull annual statements, latest quarters and balance sheet (company filings via Webull; SEC site blocked from this workspace); Webull previous close 2026-12-22"
-notes: "Fiscal years end late June. Revenue FY2021-26: 8.6, 10.7, 11.9, 12.2, 12.0, 12.9; operating income 1.5, 1.7, 2.2, 3.1, 3.6, 3.9 (includes ~0.4 of interest on cash in FY2025-26). Net income 1.5, 8.0 (FY2022 includes a 5.7 tax asset release), 1.6, 2.5, 2.7, 2.9. Capex under 0.3 a year. Sep 2026: cash and investments 14.8, no debt, equity 18.0; 14.4M diluted shares, down from 18.1M in FY2021 (buybacks). Normalized OE [Inference]: operating income ~3.5 without interest x 0.79 = 2.8 + D&A 0.2 - capex 0.1 = ~2.8. Second look 2026-12-23: owner earnings cut to 2.6 and growth to 0-2% because Pizza Inn domestic same-store sales fell 4.2% and Pie Five 18.2% in Q1 FY2027, and units fell; risk raised to high after the CEO was fired in December 2026 following his discrimination complaint [Reference: FSR Magazine]."
+updated: "2026-12-25"
+source: "Rave 10-Ks FY2015-FY2026 (FY2026 whole, others key parts), 10-Q Sep 27 2026 whole, 2026 proxy, 8-Ks, Forms 4 on sec.gov; Webull prices, volume and cash flow"
+notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $1.89 to $1.57, close to Too hard. Pizza Inn supplier payments rose 18% in FY2026 on 3.4% higher restaurant sales and gave all of the profit growth; no reason disclosed. Same-store sales -2.8% and -4.2% in the last two quarters after an $8 buffet offer passed its first year. Buffets 70 to 81 since 2021, all US Pizza Inns 182 to 86 since 2014, Pie Five 88 to 13. Losses of 2015-2020 came from company-owned Pie Five stores, all gone. Cash $14.8M, no debt, no payout plan, chairman's group 22.9%. Taxed in full; $12M of old losses counted once at $1.9M. About 6% a year expected at $2.45."
 
 market:
   price: 2.45  # USD per share
@@ -21,35 +22,40 @@ balance_sheet:
   period: "Q1 FY2027 (27 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
+  lease_liabilities: 0       # small office lease; the rent is already inside operating profit
   cash: 1.23
   short_term_investments: 13.6
-  operating_cash_needed: 2
+  operating_cash_needed: 5.2075 # 2.0 to run the business (equal to all liabilities) + 3.2075 (a quarter of the rest): no payout plan, past expansion lost money
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 1.9  # old tax losses, $12M x 21% used over ~4 years, today's value
 
-history:
-  - {year: 2021, revenue: 8.59, net_income: 1.52, dividends: 0.0, buybacks_net: -3.76, equity_end: 5.73, d_and_a: 0.17, capex: 0.29, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2022, revenue: 10.69, net_income: 8.02, dividends: 0.0, buybacks_net: 0.51, equity_end: 13.41, d_and_a: 0.19, capex: 0.16, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 11.89, net_income: 1.61, dividends: 0.0, buybacks_net: 4.98, equity_end: 10.39, d_and_a: 0.21, capex: 0.23, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 12.15, net_income: 2.47, dividends: 0.0, buybacks_net: 0.0, equity_end: 12.7, d_and_a: 0.22, capex: 0.08, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 12.04, net_income: 2.7, dividends: 0.0, buybacks_net: 1.2, equity_end: 14.15, d_and_a: 0.18, capex: 0.07, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2026, revenue: 12.91, net_income: 2.88, dividends: 0.0, buybacks_net: 0.0, equity_end: 17.33, d_and_a: 0.17, capex: 0.05, sbc: , interest_expense: , other_adjustments: 0}
+history:   # buybacks_net is negative when shares were sold; equity_end 2017 was below zero
+  - {year: 2017, revenue: 26.08, net_income: -12.49, dividends: 0, buybacks_net: -0.81, equity_end: -2.08, d_and_a: 2.46, capex: 0.57, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 15.12, net_income: 1.91, dividends: 0, buybacks_net: -5.13, equity_end: 6.30, d_and_a: 0.87, capex: 1.08, sbc: , interest_expense: , other_adjustments: 0}  # 3.4 tax gain
+  - {year: 2019, revenue: 12.32, net_income: -0.75, dividends: 0, buybacks_net: -0.09, equity_end: 4.43, d_and_a: 0.47, capex: 0.08, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 10.03, net_income: -4.23, dividends: 0, buybacks_net: -0.36, equity_end: 0.50, d_and_a: 0.19, capex: 0.06, sbc: , interest_expense: , other_adjustments: 0}  # 4.1 tax write-down
+  - {year: 2021, revenue: 8.59, net_income: 1.52, dividends: 0, buybacks_net: -3.76, equity_end: 5.73, d_and_a: 0.17, capex: 0.29, sbc: , interest_expense: , other_adjustments: 0}  # 0.66 forgiven loan
+  - {year: 2022, revenue: 10.69, net_income: 8.02, dividends: 0, buybacks_net: 0.51, equity_end: 13.41, d_and_a: 0.19, capex: 0.16, sbc: , interest_expense: , other_adjustments: 0}  # 5.7 tax gain, 0.7 government credit
+  - {year: 2023, revenue: 11.89, net_income: 1.61, dividends: 0, buybacks_net: 4.98, equity_end: 10.39, d_and_a: 0.21, capex: 0.23, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 12.15, net_income: 2.47, dividends: 0, buybacks_net: 0, equity_end: 12.70, d_and_a: 0.22, capex: 0.08, sbc: 0.15, interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 12.04, net_income: 2.70, dividends: 0, buybacks_net: 1.20, equity_end: 14.15, d_and_a: 0.18, capex: 0.07, sbc: 0.14, interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 12.91, net_income: 2.88, dividends: 0, buybacks_net: 0, equity_end: 17.33, d_and_a: 0.17, capex: 0.05, sbc: 0.30, interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 2.6
+  normalized_owner_earnings: 2.375  # [Inference] operating profit 3.1 (FY2026 3.47 x 0.90, the latest quarter's pace; no interest) x (1 - 25% tax) + 0.05 depreciation above equipment spending
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
+  tax_rate: 0.25
   growth_1_5: 0.0
-  growth_6_10: 0.02
-  terminal_growth: 0.03
+  growth_6_10: 0.01
+  terminal_growth: 0.015
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 0.85             # nothing is paid out today; part of yearly cash treated as lost to poor uses
   holding_years: 5
-  exit_ev_oe: 10
+  exit_ev_oe: 9                  # [Guess] tiny franchisor with a shrinking count
   target_return: 0.20
-  margin_of_safety: 0.4
+  margin_of_safety: 0.40
+  expected_return_override: 0.056 # data/cases.py: cash is not received on day one
   buy_price_override:

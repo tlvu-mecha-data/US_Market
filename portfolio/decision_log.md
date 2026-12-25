@@ -5719,3 +5719,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a foreign company with much cash, run the PFIC sum at the buy price and not only at today's price. Here it goes from 32% to about 50%.
 - To learn from: if the shares pass $5 by the end of 2028 without a fall to our price, we took a weak Brazilian year for a lasting one.
 - Review: Q4 2026 results and the annual report, late February 2027.
+
+## 2026-12-25 — RAVE (Rave Restaurant Group) — full 10-year deep dive (Duet): Watch, buy $1.89 → $1.57, wait (close to Too hard)
+
+- Price $2.45 (Dec 24 close), 56% above. Value ~$2.62 (weak ~$1.43, good ~$3.75), MOS 40%, about 6% a year expected.
+- Why lower: normal operating profit $3.1M (latest quarter's pace), not $3.5M; a quarter off the $12.8M of spare cash because there is no payout plan; long-run growth 1.5%, not 3%. Taxed in full; $12M of old losses counted once at $1.9M.
+- Main finding: supplier and distributor payments (44% of revenue) rose 16% while restaurant sales rose 3%, and gave all of FY2026's profit growth. The filings give no real reason.
+- Same-store sales at Pizza Inn: +8.1% (Sep 2025) to −4.2% (Sep 2026) after an $8 buffet offer passed its first year.
+- The 2015-2020 losses came from company-owned Pie Five stores. All are gone, so a repeat needs a new decision to build.
+- CEO fired Dec 8; the finance chief signs both roles and bought 50,000 shares on Dec 21-23.
+- Lesson: for a franchisor, set supplier rebates against restaurant sales each year. A jump there is not growth until it is explained.
+- To learn from: if the cash is paid out or the ten-buffet deal opens on time, a quarter off the cash and zero growth were too careful.
+- Review: early February 2027 (October-December results); any new CEO or cash plan.
