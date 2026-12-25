@@ -5652,3 +5652,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a lending fund's profit fee has a loss cap, redo loan income at the full fee before trusting the payout cover.
 - To learn from: if loans not paying fall below 3% at cost by the end of 2027 and losses run under 0.75% a year, we were too careful.
 - Review: full-year results, late February or early March 2027.
+
+## 2026-12-25 — NECB (NorthEast Community Bancorp, Inc.) — full 10-year deep dive (Duet): Watch at $20.28 → Too hard for now, reference price $14.11
+
+- Price $26.17 (Dec 24 close), 85% above. Value $23.51 (bear ~$13, bull ~$36), MOS 40% (was 25%), about 8% a year expected in the base case, 15% in the good one, −2% in the bad one. The 20%-a-year rule alone gives $16.30.
+- Why Too hard: construction is 76% of loans and 425% of the bank's capital, grown 34% a year from 2015 to 2023 (bank gate 1). This book has never seen a bust. In 2010, when construction was under 4% of loans, 90% of it had stopped paying.
+- The first bad loan of this cycle, $17.4M to one Bronx borrower, was "current" on June 30 and in foreclosure on Sept 30, with nothing set aside. The reserve is 0.23% of loans and smaller than in 2021 on twice the loans.
+- The chief executive's wife runs loan review, his brother compliance, the president's wife loan servicing. A director's law firm got $1.38M from the bank's builders in 2025.
+- For it: equity 16.7% of assets, 18% of shares bought back at about $15.40, very low costs, no open regulator order found (FDIC, Federal Reserve and New York searched).
+- Normal EPS $2.40, not $3.03 and not the $2.96 used before: Fed rate about 3.25%, loan losses 0.40%. One point off rates costs about $0.50 a share. Book after options $26.20. Sale at 0.95x book, not 1.1x.
+- Kept dollar earned 20 cents since 2015 (16 on normal profit), all of it from the 2022-23 rate rise. Since 2023 profit per share fell on $6.87 more kept.
+- Lesson: when builders pay interest out of a reserve they fund up front, "no late loans" says little. Look at changed terms, loan age and the watch list.
+- Lesson: read "Other Transactions" in the proxy for who runs loan review and compliance.
+- To learn from: if write-offs stay under $5M through 2028 and the Bronx loans are paid in full, the bank's judgment was right and we were too careful.
+- Review: Q4 results, about January 28, 2027; annual report in March (auditor's first test of controls).

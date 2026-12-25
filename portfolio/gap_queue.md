@@ -686,7 +686,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0674 | ~~PLBC~~ | PLUMAS BANCORP | banks | 356 | 115 | yes | 7,233K |  |  |  | Duet (mid/small financials lane) | done |
 | G-0675 | CV | CapsoVision, Inc | medical_devices | 355 | 14 | no | 961K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0676 | TMCI | TREACE MEDICAL CONCEPTS, INC. | medical_devices | 355 | 203 | no | 3,041K |  |  |  | Duet | done (HC small lane, Too hard) |
-| G-0677 | ~~NECB~~ | NorthEast Community Bancorp, Inc./MD/ | banks | 355 | 103 | yes | 1,934K |  |  |  | Duet (mid/small financials lane) | done |
+| G-0677 | ~~NECB~~ | NorthEast Community Bancorp, Inc./MD/ | banks | 355 | 103 | yes | 1,934K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $20.28 (replaced Dec 25 by DD-NECB: Too hard, reference $14.11) |
 | G-0678 | RLMD | RELMADA THERAPEUTICS, INC. | pharma_biotech | 353 |  | no | 5,829K | yes |  |  | Duet | done (HC small lane, Too hard) |
 | G-0679 | ~~FNLC~~ | First Bancorp, Inc /ME/ | banks | 352 | 104 | yes | 1,061K |  |  |  | Duet (mid/small financials lane) | done |
 | G-0680 | VMD | VIEMED HEALTHCARE, INC. | healthcare_services | 352 | 309 | yes | 1,857K |  |  |  | Duet | done (HC small lane, Watch $3.72) |
