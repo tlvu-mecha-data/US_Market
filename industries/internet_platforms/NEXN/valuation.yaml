@@ -1,58 +1,58 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share (Nasdaq ordinary shares since the ADS program ended [Reference]).
-
+# Input for tools/valuation.py (Duet, full deep dive 2026-12-25). USD millions; price USD/share.
+# Reasons for every number: research.md section 13. Cases: data/model_2026-12-25.py
 ticker: "NEXN"
 name: "Nexxen International Ltd."
 industry: "internet_platforms"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # Israel-based video and connected-TV ad-tech (demand- and supply-side platforms, data);
-                           # depends on an exclusive deal with Hisense's VIDAA smart-TV system [Reference]
+status: too_hard
+too_hard_reason: "Profit five years out cannot be put in a reasonable range (value about $5 to $21 a share). It has changed its main business four times since 2014, does not publish how much of each ad dollar it keeps, and its largest buyers also compete with it: two were 23% of 2025 revenue, can leave on 30 days' notice, and one cutting back made Q4 2025 fall 7%. About $480M of purchases since 2019 added ~4 cents a year per dollar; profit per share is about where it was in 2018. TV-ad growth swung from -12% to +39% within a year, helped by one-off events in 2026. $6.73 is a reference price only."
+risk: high
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements and cash flow FY2022-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet"
-notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Revenue $335M (2022) -> $365M (2025), ~$391M TTM; GAAP operating profit ~$25M TTM (Q1 2026 loss). D&A ~$67M a year vs capex ~$30M, the rest being amortization of acquired intangibles and VIDAA rights. 2025 cash from operations $110M, capex $30M, other investing (VIDAA payments) $19M, buybacks $101M; shares cut from ~69M to ~56M."
+updated: "2026-12-25"
+source: "Annual reports 2014-2017, 2019, 2020 (first part), 2018 results statement, 20-Fs FY2021-FY2025 by section, Q4 2025, Q2 and Q3 2026 results, 6-Ks to December 2026 (see research.md, Not opened or checked); Webull statements and close 2026-12-24"
+notes: "Full deep dive 2026-12-25: Watch $8.28 -> Too hard for now, reference $6.73. Owner earnings $40M [Inference], after stock pay, lease rent, equipment and software: 2026 guidance midpoint gives ~$39M, the 2022-2025 cash average ~$41M. $55M of the cash is owed to publishers and suppliers above what customers owe. V (Hisense TV system) stake at half of its $60M cost."
 
 market:
   price: 10.66  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 57.9   # Q3 2026 diluted average
+  diluted_shares_m: 59.0   # 56.5 out on Nov 27, 2026 + staff shares and options (company's own non-IFRS count, Q3 2026)
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 15.7    # leases
-  long_term_debt: 23.6     # leases
+  short_term_debt: 0       # no bank debt; $39.3M of leases left out because lease rent is already taken out of owner earnings
+  long_term_debt: 0
   lease_liabilities: 0
   cash: 152.9
   short_term_investments: 0
-  operating_cash_needed: 30
+  operating_cash_needed: 75   # 55 owed to publishers and suppliers above money due from customers + 20 to run the business
   minority_interest: 0
-  non_operating_assets: 0  # $60M long-term investment counted at zero
+  non_operating_assets: 30    # V stake $60M at half [Inference]
 
-history:
-  - {year: 2022, revenue: 335.3, net_income: 22.7, dividends: 0, buybacks_net: 0, d_and_a: 42.7, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 332.0, net_income: -21.5, dividends: 0, buybacks_net: 0, d_and_a: 78.3, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 365.5, net_income: 35.4, dividends: 0, buybacks_net: 59.6, d_and_a: 58.7, capex: 23.5, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 364.8, net_income: 25.0, dividends: 0, buybacks_net: 101.3, d_and_a: 63.1, capex: 29.7, sbc: , interest_expense: 0, other_adjustments: 0}
+history:                      # revenue from 2020 is after paying publishers; 2019 is before. 2021 buybacks_net: US share sale [Inference: gross less costs]
+  - {year: 2018, revenue: 276.9, net_income: 22.2, dividends: 6.4, buybacks_net: 0, equity_end: 124.3, d_and_a: 10.8, capex: , sbc: 8.0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 325.8, net_income: 6.2, dividends: 0, buybacks_net: 25, equity_end: 300.6, d_and_a: , capex: , sbc: 15.8, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 211.9, net_income: 2.1, dividends: 0, buybacks_net: 10, equity_end: 329.0, d_and_a: 45.2, capex: , sbc: 14.5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 341.9, net_income: 73.2, dividends: 0, buybacks_net: -135, equity_end: 572.4, d_and_a: 40.3, capex: 8.3, sbc: 42.8, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 335.3, net_income: 22.7, dividends: 0, buybacks_net: 86.3, equity_end: 551.6, d_and_a: 42.7, capex: 15.2, sbc: 50.5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 332.0, net_income: -21.5, dividends: 0, buybacks_net: 9.3, equity_end: 543.5, d_and_a: 78.3, capex: 19.6, sbc: 19.2, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 365.5, net_income: 35.4, dividends: 0, buybacks_net: 61.7, equity_end: 530.9, d_and_a: 58.7, capex: 23.5, sbc: 11.5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 364.8, net_income: 25.0, dividends: 0, buybacks_net: 100.8, equity_end: 474.7, d_and_a: 63.1, capex: 29.7, sbc: 18.0, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 48  # UNLEVERED. Cross-check two ways [Inference]: (a) TTM operating profit ~$25M + ~$35M
-                                 # amortization above capex = $60M × (1 − 20% tax) = $48M; (b) 2025 cash from operations
-                                 # $110M − capex $30M − VIDAA payments $19M − stock pay ~$20M ≈ $41M
+  normalized_owner_earnings: 40   # 2026e: EBITDA 127 - stock pay 18 - equipment and software 47 - lease rent 15 - tax 8 = 39; 2022-25 average 41 [Inference]
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.20
-  growth_1_5: 0.05               # [Inference] CTV growing; revenue +7% TTM
-  growth_6_10: 0.03
+  tax_rate: 0.25                  # 33% in 2025, 8% in 2024; Israel 23%
+  growth_1_5: 0.04                # [Guess] 2022 pro forma to 2025 it shrank; 2026 about +12% with one-off events
+  growth_6_10: 0.02               # [Guess]
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 1.0              # all free cash used for buybacks
+  payout_ratio: 0.85              # 15% goes to small purchases, as it always has
   holding_years: 5
-  exit_ev_oe: 10                 # [Guess]
+  exit_ev_oe: 9                   # [Guess] small middleman with large rivals
   target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:
