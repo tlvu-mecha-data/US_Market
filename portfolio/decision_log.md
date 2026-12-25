@@ -1,5 +1,17 @@
 
 
+## 2026-12-25 — APP (AppLovin) — full deep dive since the 2021 listing (Duet): Watch at $400.35 → Too hard for now, reference price $255.44
+
+- Price $505.65 (Dec 24 close), 98% above. Value $426 (weak ~$151, good ~$752), MOS 40%, about 4% a year expected in the base case, 19% in the good one, -20% in the weak one.
+- Why Too hard: installs rose 3% in 2025 and fell 7% in nine months of 2026, so all growth is money per install (+72%, +68%). The company doesn't explain that number or give a dollar figure for online shops. One product, three good years, a 78% margin that can only be competed down.
+- The whole argument is one number: at management's 30% a year the shares are worth ~$906, at 10% ~$336.
+- Why the number is lower: growth 25% to 15%, sale at 16 times instead of 20, tax at 20% because a Singapore break ends in June 2028. Owner earnings went up a little, $5.0B to $5.2B.
+- Critics: nothing proven. The CFO says the SEC closed its inquiry; the first investor suit was dismissed on Dec 11 and can be filed again to about Jan 8; the money-laundering report was withdrawn. Still open: a second investor suit, San Diego County, and Culper's claim that 65% of the shops with its tool are shells or scams.
+- For it: 84.6M shares bought back at ~$90, clean accounts, debt easily carried, no customer at 10%. Against: insiders sold ~$574M in a year and bought none; 67% of votes with the founder and one partner and a move to Nevada approved without a meeting; two thirds of buyback money spent at ~$398; $1.5B offer for shrinking Criteo.
+- Lesson: split growth into volume and price before trusting it. The same revenue line hid a stop in volume two years ago.
+- To learn from: if revenue still grows above 30% at the end of 2027 with the margin above 75%, we were too careful.
+- Review: Q4 results, mid-February 2027.
+
 ## 2026-12-25 — AX (Axos Financial) — full 10-year deep dive (Duet): Watch at $64.63 → Too hard for now, reference price $52.54
 
 - Price $80.82 (Dec 24 close), 54% above. Value $87.57 (bear ~$44, bull ~$111), MOS 40%, about 12% a year expected in the base case, 18% in the good one, -5% in the bad one.
