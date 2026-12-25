@@ -1,72 +1,82 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = COMMON book value per share (preferred stock, redeemed Feb 2024, left out). USD; price USD/share.
 ticker: FNB
 name: F.N.B. Corporation
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
+status: too_hard
+too_hard_reason: 'Bank gate 1: two court consent orders on lending (US Justice Department and North Carolina, fair lending in Charlotte and Winston-Salem) run for five years from Feb 13, 2024, and are still open in the Nov 3, 2026 quarterly report. Our rule is to skip a bank while such an order is open'
 risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: 'TTM EPS $1.69 (8.9x), book $19.42/share (0.77x), dividend $0.48 (3.2%). ROE on start-of-year book 5.7-8.7% 2016-25 (~7.8% average), held down by goodwill from many share-issuing acquisitions (Yadkin
-  2017, Howard 2022, UB Bancorp 2022). EPS $0.78 (2016) to $1.56 (2025), $1.69 TTM. Price near its 52-week low ($14.64). Normal ROE 9.0%: checked against the Sept 2026 10-Q (9-month EPS $1.23, ROE ~8.6%
-  annualized; full-cycle average ~7.8%), so the earlier 9.5% was too generous. Unrealized losses on held-to-maturity bonds of $383m (~$1.09 a share) are not in book value; no preferred stock; 350.8m shares.'
+updated: '2026-12-25'
+source: 10-K FY2015-FY2025 and parts of FY2008-2010, 10-Q Q1 2025-Q3 2026, proxy 2026, consent order and docket (sec.gov, justice.gov, Civil Rights Litigation Clearinghouse); OCC, Federal Reserve and CFPB order searches; Webull price
+notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regenerate. Reference numbers only while Too hard.
+  Book used $18.56 = common book $19.42 at 2026-09-30 less $0.86 a share of after-tax loss on bonds held at cost ($383M before tax). A possible Q4 2026 loss on the headquarters tower is not taken off (size not told).
+  Normal EPS $1.64 against $1.69 in the last 12 months: Q3 2026 at a yearly rate, loan losses 0.25% of loans plus reserves for 4% growth, tax 21% without solar credits ($0.09 a share in Q4 2025).
+  Normal ROE 8.8% (reported average 7.6% a year on start-of-year common book 2016-25). Retention 68% (dividend $0.52).
+  Exit P/B 0.90x on this book = 10.2 times normal profit; its own year-ends 2018-25 averaged about 0.80x reported book and 10.5 times profit.
+  Margin of safety 35% (was 25%): stress test fails by about $0.25B, watched loans up 19% in nine months, court orders, tower.
+  The lean study used total equity with preferred stock as book for 2016-23; corrected here.'
 market:
   price: 15.16  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 351
+  diluted_shares_m: 355
 history:
+- year: 2015
+  revenue: null
+  net_income: 0.86
+  dividends: 0.48
+  buybacks_net: null
+  equity_end: 11.34
 - year: 2016
   revenue: null
   net_income: 0.78
   dividends: 0.48
   buybacks_net: null
-  equity_end: 12.18
+  equity_end: 11.68
 - year: 2017
   revenue: null
   net_income: 0.63
   dividends: 0.48
   buybacks_net: null
-  equity_end: 13.63
+  equity_end: 13.30
 - year: 2018
   revenue: null
   net_income: 1.12
   dividends: 0.48
   buybacks_net: null
-  equity_end: 14.21
+  equity_end: 13.88
 - year: 2019
   revenue: null
   net_income: 1.16
   dividends: 0.48
   buybacks_net: null
-  equity_end: 15.02
+  equity_end: 14.70
 - year: 2020
   revenue: null
   net_income: 0.85
   dividends: 0.48
   buybacks_net: null
-  equity_end: 15.42
+  equity_end: 15.09
 - year: 2021
   revenue: null
   net_income: 1.23
   dividends: 0.48
   buybacks_net: null
-  equity_end: 16.15
+  equity_end: 15.81
 - year: 2022
   revenue: null
   net_income: 1.22
   dividends: 0.48
   buybacks_net: null
-  equity_end: 15.68
+  equity_end: 15.39
 - year: 2023
   revenue: null
   net_income: 1.31
   dividends: 0.48
   buybacks_net: null
-  equity_end: 16.86
+  equity_end: 16.56
 - year: 2024
   revenue: null
   net_income: 1.27
@@ -80,12 +90,15 @@ history:
   buybacks_net: null
   equity_end: 18.92
 financial:
-  bvps: 19.42
-  sustainable_roe: 0.09
-  retention: 0.7
+  bvps: 18.56  # USD, common, less hidden bond losses, 2026-09-30
+  sustainable_roe: 0.0884
+  eps_normalized: 1.64
+  growth_1_5: 0.055
+  growth_6_10: 0.04
+  retention: 0.68
   terminal_growth: 0.03
-  discount_rate: 0.1
-  exit_pb: 0.95
+  discount_rate: 0.10
+  exit_pb: 0.90
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.25
+  target_return: 0.20
+  margin_of_safety: 0.35

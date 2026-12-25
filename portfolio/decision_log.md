@@ -5599,3 +5599,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: the tool's kept-dollar test is misleading when the first year is a merger year. Redo it from a normal year.
 - To learn from: if the apartment loans leave the watch list by the end of 2027 with under $50M written off and EPS passes $9.50, we were too careful.
 - Review: Q4 results, second half of January 2027; 10-K in February.
+
+## 2026-12-25 — FNB (F.N.B. Corporation) — full 10-year deep dive (Duet): Watch at $11.80 → Too hard for now, reference price $10.14
+
+- Price $15.16 (Dec 24 close), 50% above. Value $15.60 (bear $12.27, bull $18.98), MOS 35% (was 25%), about 11% a year expected in the base case, 17% in the good one, 5% in the bad one.
+- Why Too hard: two court consent orders on fair lending (US Justice Department, North Carolina; Charlotte and Winston-Salem, 2017-21) run five years from February 13, 2024. The November 2026 quarterly report still lists them. Our bank rule is to skip a bank with an open order about lending.
+- It is the mildest kind of order: no fine, nothing about bad loans or false books. No exception made, because the price would not reward one: even the good case returns less than 20% a year.
+- Normal EPS $1.64, not $1.75: no solar tax credits (~$0.09 a share in Q4 2025, left inside "operating" profit), losses 0.25% of loans, tax 21%. Book $18.56 after $0.86 of hidden bond losses. Sale at 0.90x book, not 0.95x.
+- New: on October 28 the bank agreed to take over its own headquarters tower ($32M plus debt) after the building stopped paying its loans. A loss is possible and not sized. It stands only in the last note of the 10-Q.
+- Loans on watch $1,232M to $1,466M in nine months, but $1,577M in early 2025; write-offs 0.12% in Q3. A ~$35M loan has been over 90 days late since March and still counts as paying.
+- Corrected: the lean study's book values for 2016-23 counted preferred stock as common.
+- Kept money: 12 cents per dollar since 2015, 7 cents since 2018. Shares 175M to 351M.
+- Lesson: search every bank's 10-K for "consent order" before anything else. Court orders from the Justice Department are on no bank regulator's list.
+- Lesson: read the "subsequent events" note. The company said nothing of the tower on its call eight days before it signed.
+- To learn from: if the orders end in 2027 and profit passes $1.85 a share without tax credits, we were too careful.
+- Review: Q4 results, second half of January 2027.

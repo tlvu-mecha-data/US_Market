@@ -141,7 +141,8 @@ reference $14.42, see `BCS/research.md`),
 CASH (solar project loans from 11% to 70% of term loans in three years, stopped loans tripled, controls failed five times in eight years;
 reference $47.77, see `CASH/research.md`),
 MBIN (private agreement with the FDIC and Indiana on loan concentration since June 2025, $124M of write-offs in 2025 partly from borrower fraud, unknown loans to Pedcor;
-reference $29.11, see `MBIN/research.md`).
+reference $29.11, see `MBIN/research.md`),
+FNB (two court consent orders on fair lending until February 2029, loss on its own headquarters tower not sized; reference $10.14, see `FNB/research.md`).
 
 ## 4. Method notes
 
