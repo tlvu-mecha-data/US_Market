@@ -16,7 +16,7 @@
 
 > Labels: **[Fact]** company filings or regulator documents · **[Inference]** our reasoning · **[Reference]** third party, not verified ·
 > **[Guess]** an assumption we chose. USD millions unless stated; shares are diluted.
-> Claude Doc: https://claude.ai/artifact/4VhK5nSqLDPMqGt79D8Sdr
+> Claude Doc: https://claude.ai/artifact/4VhK5nSqLDPMqGt79D8Sdr (still the text of Dec 21 with $13.17; update waits)
 
 ## 0. Thesis summary
 
