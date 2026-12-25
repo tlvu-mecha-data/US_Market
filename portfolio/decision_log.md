@@ -4937,3 +4937,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when one client is 89% of revenue, read the client's own accounts. The university publishes them for its bondholders.
 - To learn from: if starts grow 5% again in 2027 and no large program fails the earnings test, 4% growth and 11x were too careful (~$109).
 - Review: mid-February 2027 (Q4 2026 results and 2027 guide).
+
+## 2026-12-25 — SLM (Sallie Mae) — full 10-year deep dive (Duet): Watch, buy $13.17 → $12.37, wait
+
+- Price $15.52 (Dec 24 close), 25% above. Value $25.86 (bear $12.10, bull $38.04), MOS 40%, about 14% a year expected. The 20%-a-year rule sets the buy price. Close to Too hard.
+- Why lower: 30% of profit kept in the business, not 40%, because the loan book is planned flat; sale at 1.3x tangible book, not 1.4x, because ~30% of normal profit is gains from selling loans.
+- Normal EPS ~$2.13 (2026 forecast ~$2.00, 2025 $3.46). Without any loan-sale gains ~$1.50. Gains were 37% of 2025 profit before tax; the price buyers pay fell from ~13% (2021) to ~4% (2026).
+- Main finding: losses were held down twice, first by easy pauses (until 2020), then by easier loan terms (since late 2023). ~$2.55B of loans changed since 2023; a quarter of the last year's are late again. Charge-offs 2.47%. The 2023 loans are later than the 2022 loans were at that age.
+- Buybacks: ~251M shares for ~$4.2B since 2020, ~$16.70 each, paid for with loan sales. Half of 2025's profit per share comes from them. 2025-26 purchases at $29 and $23 were poor.
+- For it: 64% market share, no order open (last one ended March 2017), 3.5% uninsured deposits, stress gate passes, graduate loans +119% in Q3 after the federal limits.
+- Against: reserve fits only if losses fall to ~2%; Congress may bring federal graduate loans back in 2027.
+- Lesson: when a lender's losses jump or fall, first check what changed in its rules for pauses and easier terms.
+- To learn from: if profit is above $3.40 again by 2028, $12.37 was too careful.
+- Review: second half of January 2027 (Q4 2026 results, 2027 forecast, changed loans, new loan sale).
