@@ -5181,6 +5181,21 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - To learn from: if margins hold above 20% through 2027 and the ventures send cash home, $73M and 10x were too careful (~$14 would have been right).
 - Review: late February 2027 (Q1 FY2027 results).
 
+## 2026-12-25 — KYIV (Kyivstar Group) — full deep dive (Duet): Watch, buy $10.24 → Too hard for now, reference $7.05
+
+- Price $12.51 (Dec 24 close), 77% above. Worth ~$10.40 in the normal case, about 6% a year expected (worse war ~$2 and -17%, lasting ceasefire ~$13 and 21%). None of these counts a state seizure; each 10% chance of one takes off ~$0.70.
+- Why Too hard: the value turns on the war and on the Ukrainian state. Only €1M a month may leave the country (~$14M a year against $351M of profit). Three sanctioned Russians hold ~43% through its parents, and the shares of its operating company are still blocked. The auditor's report carries a going-concern doubt.
+- Why lower: owner cash is $240M, not $318M. Tower and other rents ($100M), licences and tax were left out. Growth 4%, not higher, after currency. Cash inside Ukraine counts at 70 cents and nothing is paid for five years.
+- Main finding: revenue in hryvnia grew almost four times from 2013 to 2025 and fell 28% in dollars ($1,610M to $1,157M). Profit before depreciation was $704M in 2021 and is $722M now, with the companies it bought.
+- Money limits last: after 2014 it took about five years before the parent reported no trapped cash. The door shut again in 2022.
+- Kept money: ~$470M of purchases since January 2025 against ~$462M of owner cash. About 10 cents of profit per kept dollar.
+- Related party: about $73M a year of tower rent goes to a company its parent owns.
+- For it: 47% of Ukraine's lines, 54% margin before depreciation, more cash than loans, network kept running through the war and the December 2023 cyberattack.
+- Correction: the old look said no cash can leave Ukraine. A little can.
+- Lesson: for a company in a country with money limits, ask how much can reach the owner each year before valuing the profit. Then check who the landlord of its towers is.
+- To learn from: if a lasting ceasefire comes in 2027 and the limits are lifted within a year, Too hard was too careful (~$13 would have been fair).
+- Review: March 2027 (Q4 results and annual report), or a real change in the ceasefire talks.
+
 ## 2026-12-25 — RBB (RBB Bancorp) — full 10-year deep dive (Duet): Watch, buy $17.88 → $14.00, wait
 
 - Price $21.89 (Dec 24 close), 56% above. Value $18.67 (bear $8, bull $25), MOS 25%, about 10% a year expected. The value less 25% sets the buy price; the 20%-a-year price is $14.32.

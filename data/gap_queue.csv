@@ -156,7 +156,7 @@ G-0154,NIC,NICOLET BANKSHARES INC,banks,Banks,NYSE,"2,971",over $1B,589,yes,,,,,
 G-0155,SPNT,SiriusPoint Ltd,insurance,Property and casualty insurance,NYSE,"2,954",over $1B,"3,162",yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $14.43"
 G-0156,CELC,Celcuity Inc.,healthcare_services,Medical labs,Nasdaq,"2,919",over $1B,,no,,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0157,TLX,Telix Pharmaceuticals Ltd,pharma_biotech,Pharma and biotech,Nasdaq,"2,914",over $1B,891,yes,,,,,True,US_Market,done: Too hard
-G-0158,KYIV,Kyivstar Group Ltd.,telecom_cable,Telecom carriers,Nasdaq,"2,854",over $1B,"1,332",yes,,,,,True,Duet tech large,done: Watch
+G-0158,KYIV,Kyivstar Group Ltd.,telecom_cable,Telecom carriers,Nasdaq,"2,854",over $1B,"1,332",yes,,,,,True,Duet tech large,"done: Too hard, reference $7.05 (full deep dive Dec 25; was Watch $10.24)"
 G-0159,AB,ALLIANCEBERNSTEIN HOLDING L.P.,asset_managers_brokers,Asset managers,NYSE,"2,841",over $1B,342,yes,,,,,False,Duet (mid/small financials lane),"done: Watch, buy $28.31"
 G-0160,LCLN,"Lincoln International, Inc.",asset_managers_brokers,Asset managers,NYSE,"2,824",over $1B,"1,933",yes,,,,,False,Duet (mid/small financials lane),done: Too hard
 G-0161,IQMX,IQM Quantum Computers Oyj,software,Software,Nasdaq,"2,822",over $1B,42,no,,,,,False,Duet tech large,done: Too hard
