@@ -1,4 +1,4 @@
-<!-- Text for a Claude Doc. No Doc for this company was found on 2026-12-25. -->
+<!-- Text of the Claude Doc https://claude.ai/artifact/PvLN8kXPg7StgADhabYWZs -->
 # FirstSun Capital (FSUN): 10-year deep dive
 
 Dec 25, 2026

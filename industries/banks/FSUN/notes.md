@@ -7,4 +7,4 @@
   Unclear in the filings: the Q3 10-Q says $42.0M of $202.9M nonperforming loans were "acquired from First Foundation". Q2 gave a similar figure ($32.7M) for already-weak bought loans only, so the First Foundation part may be larger.
   Useful tricks: (1) the 10-Q may be silent on what an 8-K says: only the 8-K of Jul 9 tells of the suspected fraud; (2) split bought-loan discount income into the part that is re-lent at market and the part that disappears; (3) FDIC data by certificate number (4767) fills the years before a bank was listed.
   Next check: Q4 2026 results, late January 2027; then the first auditor's opinion on controls in the 2026 annual report.
-- Claude Doc: none found on 2026-12-25. Text ready in `claude_doc_draft.md`.
+- Claude Doc: https://claude.ai/artifact/PvLN8kXPg7StgADhabYWZs (made 2026-12-26 UTC from `claude_doc_draft.md`).
