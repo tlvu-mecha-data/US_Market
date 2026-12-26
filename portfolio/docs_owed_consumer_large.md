@@ -23,3 +23,8 @@ Made 14 (links in each notes.md): CFFN, WASH, CPF, CSWC, CVSA, TRST, RELY, PRG, 
 Stopped at MXC (refused for the daily limit, resets 2026-12-26 00:00 UTC). DASH already had a Doc, skipped.
 Still owed (Watch, closest to buy first, 22): MXC, CNXN, PAY, BWA, AS, IHG, CRCT, SAFT, MGA, BRCB, F, CCL, INIO, GPC, PAYP, KMX, MMYT, SN, PAGP, GIL, ZGN, ARMK.
 Not this lane's to make (other lanes redid them): ONON, JD. No Docs for Too hard or Rejected names.
+
+## 2026-12-26 run (routine 'Claude Docs for Watch names')
+Made 19 (links in each notes.md): MXC, CNXN, PAY, BWA, AS, IHG, CRCT, SAFT, MGA, BRCB, F, CCL, INIO, GPC, PAYP, KMX, MMYT, SN, PAGP.
+Stopped at GIL (refused for the daily limit, resets 2026-12-27 00:00 UTC).
+Still owed (Watch, closest to buy first, 3): GIL, ZGN, ARMK.
