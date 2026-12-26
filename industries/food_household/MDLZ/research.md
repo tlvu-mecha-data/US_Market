@@ -1,7 +1,7 @@
 # Mondelez International, Inc. (MDLZ) — research
 
 Updated: 2026-12-22 · Industry: food_household (packaged food; headwind) · Outcome: **Watch, buy price $21.09** (price $62.71, Webull close 2026-12-21)
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 26)
+Claude Doc: https://claude.ai/artifact/2x7jeTYLj1Tmtm4ibp9wtu
 
 ## 1. The answer
 Strong global snack brands (Oreo, Cadbury, Milka, Toblerone, belVita) sold in ~150 countries, but profit has gone nowhere since

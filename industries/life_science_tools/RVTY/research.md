@@ -1,6 +1,6 @@
 # Revvity (RVTY) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 26)
+Claude Doc: https://claude.ai/artifact/FbjnhyV2YpKJ7UkaUMocoF
 
 ## 1. The answer
 **Watch. Buy price $53.34 vs $158.39 (Dec 21 close); about -1% a year at today's price.** Intrinsic about $84. Revvity (formerly PerkinElmer) is growing again (organic +5-7%), but it trades at ~33x owner earnings, its profit is below 2019's after the Covid boom and bust, and ROE averages ~10% after the BioLegend purchase.
