@@ -71,4 +71,4 @@ No signs of dishonest management found in what was read. TODO: 10-K Item 1A, 9A.
 **Watch, buy price $28** (vs $50.61). A turnaround that worked: cash-rich, growing ~12-15% with VMware's customers as a tailwind,
 but after stock pay it earns ~$380M, so the price already counts on years of growth. Review on Q2 FY2027 results (February 2027).
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Nutanix (NTNX) research"): https://claude.ai/artifact/XQaFJ9NcHtwGYn7etHH7y7

@@ -52,4 +52,4 @@ See valuation.md. EV ~$0.19B (market value ~$0.28B − ~$92M excess cash).
 
 **Watch.** A good small defense supplier, priced for growth. Main risk: defense program delays or how it spends the new cash.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "M-tron Industries (MPTI) research"): https://claude.ai/artifact/BFFSRmiDYok5CHFmc4aR6F

@@ -50,4 +50,4 @@ See valuation.md. EV ~$0.44B (market value ~$0.47B − ~$39M excess cash).
 
 **Watch.** A clean, debt-free cash payer in a slowly shrinking business; fair value ~$15.42, under the $18.76 price. Main risk: steady decline in demand for printed business forms.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Ennis (EBF) research"): https://claude.ai/artifact/2KRpWEHSjB85dvZbxT7tBg

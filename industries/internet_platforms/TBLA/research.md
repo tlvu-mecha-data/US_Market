@@ -50,4 +50,4 @@ See valuation.md. EV ~$0.52B (market value ~$0.52B + $79M debt − ~$69M excess 
 
 **Watch.** Looks cheap on cash flow, but the stock's big fall is unexplained in my data and the business may be shrinking. Main risk: publishers losing traffic to AI search, or losing a big partner.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Taboola.com (TBLA) research"): https://claude.ai/artifact/LM5h4RmhTBxunhUbFywVcK

@@ -50,4 +50,4 @@ See valuation.md. EV ~$0.07B (market value ~$0.12B − ~$56M excess cash).
 
 **Watch.** Cash covers most of the price, but sales are slowly shrinking; fair value ~$4.58, about the $4.70 price. Main risk: shrinking sales as bigger AI customer-service tools compete.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "eGain (EGAN) research"): https://claude.ai/artifact/XyVCjF7Gwxv8tsP5iFHsUq

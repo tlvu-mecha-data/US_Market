@@ -67,4 +67,4 @@ No signs of dishonest management found in what was read. TODO: 10-K Item 1A.
 **Watch, buy price $5.78** (vs $10.92). Cash-rich and just turning profitable; the low P/E on Webull is a one-off tax gain.
 Review on Q4 2026 results (February 2027).
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Freshworks (FRSH) research"): https://claude.ai/artifact/UpAYQbreF8o5Ur13o2r1zR
