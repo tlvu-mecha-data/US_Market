@@ -8,7 +8,7 @@ Rules: buy price = min(intrinsic value × (1 − margin of safety), highest pric
 adjusted by risk. ROE uses start-of-year equity; "$ per $1 retained" must be ≥ 20%.
 
 <!-- AUTO_TABLE:START -->
-_Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
+_Generated 2026-12-26 by `tools/portfolio.py`. Do not edit between the markers._
 
 ### Holding
 
@@ -49,7 +49,6 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CIVB](../industries/banks/CIVB/research.md) | banks | neutral | $24.69 | 2026-12-24 | $30.50 | **$18.47** | 33.7% above | 12.8% | 10.9% | 7.0% | P/B 0.93x | 2026-12-23 |
 |  | [CBSH](../industries/banks/CBSH/research.md) | banks | neutral | $45.22 | 2026-12-24 | $47.15 | **$33.82** | 33.7% above | 12.6% | 17.2% | 15.0% | P/B 1.61x | 2026-12-25 |
 |  | [FRME](../industries/banks/FRME/research.md) | banks | neutral | $33.32 | 2026-12-24 | $38.18 | **$24.85** | 34.1% above | 12.6% | 10.3% | 10.0% | P/B 0.90x | 2026-12-25 |
-|  | [GRBK](../industries/homebuilders/GRBK/research.md) | homebuilders | neutral | $49.00 | 2026-12-24 | $74.86 | **$36.48** | 34.3% above | 13.0% | 27.3% | 15.9% | EV/OE 9.7x | 2026-12-21 |
 |  | [FFBC](../industries/banks/FFBC/research.md) | banks | neutral | $26.65 | 2026-12-24 | $27.39 | **$19.82** | 34.5% above | 12.6% | 10.4% | 16.4% | P/B 0.97x | 2026-12-22 |
 |  | [ZION](../industries/banks/ZION/research.md) | banks | neutral | $56.46 | 2026-12-24 | $70.52 | **$41.96** | 34.6% above | 12.3% | 13.3% | 12.0% | P/B 1.30x | 2026-12-22 |
 |  | [KKR](../industries/asset_managers_brokers/KKR/research.md) | asset_managers_brokers | neutral | $94.18 | 2026-12-24 | $134.73 | **$69.97** | 34.6% above | 12.9% | 15.0% | 3.8% | EV/OE 17.6x | 2026-12-22 |
@@ -808,6 +807,7 @@ _Generated 2026-12-25 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ASML](../industries/semiconductors/ASML/research.md) | semiconductors | tailwind | $1,344.54 | 2026-12-24 | $921.84 | **$645.29** | 108.4% above | 4.4% | 59.0% | 117.3% | EV/OE 40.9x | 2026-12-18 |
 |  | [OHI](../industries/real_estate/OHI/research.md) | real_estate | neutral | $49.27 | 2026-12-24 | $40.78 | **$23.65** | 108.4% above | 6.5% | 10.0% | — | EV/OE 17.0x | 2026-12-22 |
 |  | [GCO](../industries/retail/GCO/research.md) | retail | neutral | $27.66 | 2026-12-24 | $31.92 | **$13.26** | 108.5% above | 6.0% | 5.7% | — | EV/OE 11.4x | 2026-12-22 |
+|  | [GRBK](../industries/homebuilders/GRBK/research.md) | homebuilders | neutral | $49.00 | 2026-12-24 | $38.89 | **$23.49** | 108.6% above | 4.5% | 28.7% | 18.8% | EV/OE 17.3x | 2026-12-26 |
 |  | [GGG](../industries/industrial_machinery/GGG/research.md) | industrial_machinery | tailwind | $71.12 | 2026-12-24 | $48.69 | **$34.08** | 108.7% above | 3.5% | 26.1% | 14.3% | EV/OE 24.1x | 2026-12-18 |
 |  | [TTAM](../industries/materials/TTAM/research.md) | materials | tailwind | $9.93 | 2026-12-24 | $10.68 | **$4.75** | 109.0% above | 6.5% | — | 32.2% | EV/OE 13.5x | 2026-12-22 |
 |  | [PPG](../industries/materials/PPG/research.md) | materials | headwind | $116.98 | 2026-12-24 | $92.46 | **$55.94** | 109.1% above | 6.3% | 20.0% | 24.6% | EV/OE 19.1x | 2026-12-21 |

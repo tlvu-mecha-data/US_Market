@@ -1,59 +1,60 @@
 # Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full deep dive 2026-12-26 (Duet). Reasons for every number: research.md section 7. Sums: data/ten_year.py, cases: data/cases.py.
 ticker: "GRBK"
 name: "Green Brick Partners, Inc."
 industry: "homebuilders"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # land-heavy (80% of lots owned, self-developed) but net debt to capital ~10%; MOS 30%
+risk: medium               # owns 80% of its lots (about ten years of building) in crowded Texas markets, but net debt is only ~10% of capital
 tailwind: neutral
-updated: "2026-12-21"
-source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99, sec.gov, Oct 2026); Webull close 2026-12-21"
-notes: "Q3 2026 release: revenue 448.2 (491.6), deliveries 978 (+2.6%), ASP $446.7k (-12.1%), homebuilding GM 28.0% (-410bp), SG&A ~11.8%, net income to GRBK 59.2, EPS $1.35 ($1.77); 9M EPS $4.44 ($5.29), GM 29.0%. Net orders Q3 926 (+3.1%), cancellations 8.2%; backlog 629 homes / $379M; 104 communities. Lots owned 40,869; 51,435 owned or controlled, 79.5% owned. Cash 100, debt 338, homebuilding net debt to capital 9.6%. BVPS $46.10 (+14%). Buybacks Q3 $17.9M. No dividend on common; $47.6M preferred stock (included with minority interest below). No guidance."
+updated: "2026-12-26"
+source: "10-Ks FY2015-FY2025 incl. 10-K/A No. 2 (May 2026), 10-Q Q3 2026, 2026 proxy information (sec.gov); Q3 2026 call; Webull price"
+notes: "Full 10-year deep dive 2026-12-26: buy price cut from $36.48. A normal year earns about $200M for common shares ($4.65), not $250M; home margin fell from 34.4% (2024) to 28.0% (Q3 2026) against about 22% before the boom. Growing 3% a year ties up a third of profit in land. Only 12% of ten-year profit came out as cash. Owned lots 6,419 (2019) to 40,869, about ten years of building, while Atlanta and Austin are rated significantly oversupplied with lots. Reports for 2023-25 restated in May 2026 (sales, not profit). Einhorn's Greenlight ~22%. Net debt to capital 9.6%."
 
 market:
   price: 49.00  # USD per share
   price_date: "2026-12-24"
   price_source: "Webull close"
-  diluted_shares_m: 43.0    # 42.43m shares (Webull total), plus dilution
+  diluted_shares_m: 43.0    # 42.43M outstanding 22 Oct 2026 + ~0.5M staff stock awards
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
-  long_term_debt: 338
+  long_term_debt: 307       # bank line 105 + senior notes 187.5 + other notes 14.4; $33.4M mortgage bank line left out (matched by $33M of loans being sold)
   lease_liabilities: 0
   cash: 100
   short_term_investments: 0
-  operating_cash_needed: 50
-  minority_interest: 123       # non-controlling interests 75.1 + preferred stock 47.6
-  non_operating_assets: 87     # Webull long-term investments (title/mortgage JVs, land)
+  operating_cash_needed: 70    # ~3.5% of revenue: day-to-day cash, the mortgage arm, and $24M of federal tax owed
+  minority_interest: 50        # preferred stock at its $50M redemption value. Minority owners' share of profit is already out of the profit figure, so their stake is not taken off again
+  non_operating_assets: 0      # was 87: that is land being developed with other builders, not spare
 
-# history: Webull; net income attributable to GRBK; equity_end approximated as book value per share x diluted shares.
-history:
-  - {year: 2018, revenue: 624, net_income: 52, dividends: 0, buybacks_net: , equity_end: 470, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2019, revenue: 792, net_income: 59, dividends: 0, buybacks_net: , equity_end: 525, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2020, revenue: 976, net_income: 114, dividends: 0, buybacks_net: , equity_end: 642, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2021, revenue: 1403, net_income: 190, dividends: 0, buybacks_net: , equity_end: 880, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2022, revenue: 1758, net_income: 292, dividends: 3, buybacks_net: , equity_end: 1107, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 1778, net_income: 285, dividends: 3, buybacks_net: , equity_end: 1327, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 2099, net_income: 382, dividends: 3, buybacks_net: , equity_end: 1637, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 2098, net_income: 313, dividends: 3, buybacks_net: , equity_end: 1889, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+history:   # 10-Ks; revenue 2023-25 as restated; net income to Green Brick; equity_end = common equity; dividends = preferred
+  - {year: 2016, revenue: 391, net_income: 24, dividends: 0, buybacks_net: 0, equity_end: 385, d_and_a: , capex: 1, sbc: }
+  - {year: 2017, revenue: 458, net_income: 15, dividends: 0, buybacks_net: 0, equity_end: 416, d_and_a: , capex: 0, sbc: }
+  - {year: 2018, revenue: 624, net_income: 52, dividends: 0, buybacks_net: 1, equity_end: 468, d_and_a: , capex: 3, sbc: }
+  - {year: 2019, revenue: 792, net_income: 59, dividends: 0, buybacks_net: 2, equity_end: 523, d_and_a: , capex: 3, sbc: }
+  - {year: 2020, revenue: 976, net_income: 114, dividends: 0, buybacks_net: 0, equity_end: 640, d_and_a: , capex: 3, sbc: }
+  - {year: 2021, revenue: 1403, net_income: 190, dividends: 0, buybacks_net: 0, equity_end: 827, d_and_a: , capex: 2, sbc: }
+  - {year: 2022, revenue: 1758, net_income: 292, dividends: 3, buybacks_net: 101, equity_end: 1014, d_and_a: , capex: 2, sbc: }
+  - {year: 2023, revenue: 1749, net_income: 285, dividends: 3, buybacks_net: 45, equity_end: 1253, d_and_a: , capex: 8, sbc: 7}
+  - {year: 2024, revenue: 2062, net_income: 382, dividends: 3, buybacks_net: 48, equity_end: 1578, d_and_a: , capex: 4, sbc: 8}
+  - {year: 2025, revenue: 2040, net_income: 313, dividends: 3, buybacks_net: 83, equity_end: 1811, d_and_a: , capex: 5, sbc: 12}
 
 assumptions:
-  normalized_owner_earnings: 250   # [Inference] ~12.5% net margin (to GRBK) on ~$2.0B revenue (2018-19 7.4-8.3%, 2021-24 13.6-18.2%, 2025 14.9%,
-                                   # TTM ~$274M); gross margin still 28-29% from self-developed lots, falling ~3-4 pts a year.
+  normalized_owner_earnings: 141.07    # [Inference] normal profit $210M after tax and minority owners, before debt interest, less the 33% that 3% growth needs in land and houses at a 9.1% return on capital
   normalize_years: 1
   maintenance_capex_factor: 1.0
-  add_back_interest: false
-  tax_rate: 0.22
+  add_back_interest: false          # already done by hand: $9M of interest inside cost of sales added back
+  tax_rate: 0.215
   growth_1_5: 0.03
   growth_6_10: 0.03
   terminal_growth: 0.025
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 1.0                 # growth money already taken out above
   holding_years: 5
-  exit_ev_oe: 10
+  exit_ev_oe: 13.4                  # = 9x profit before growth money (9 / 0.67); year-end P/E median 8.7x in 2016-25
   target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

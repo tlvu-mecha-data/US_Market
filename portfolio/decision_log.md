@@ -1,5 +1,16 @@
 
 
+## 2026-12-26 — GRBK (Green Brick Partners) — full 10-year deep dive (Duet): Watch, buy $36.48 → $23.49, wait
+
+- Price $49.00 (Dec 24 close), about twice the buy price. Value $38.89 (weak $20, good $70), MOS 30%, risk medium, about 5% a year at a 9x profit exit, 18% in the good case, -10% in the weak one.
+- Why wait: the home margin fell from 34.4% (2024) to 28.0% (Q3 2026) and was about 22% before the boom. Cheap land from 2020-21 is about four fifths used. It owns 40,869 lots, about ten years of building, while Austin and Atlanta are oversupplied with lots.
+- Why the number is lower: $210M normal profit before debt interest, not $250M; a third of it kept for 3% growth, not 10%; 9x exit, not 10x; $87M of land ventures not spare. In the other direction, the minority owners' stake had been taken off twice.
+- For it: net debt under 10% of capital, 8% cancellations, a named successor, $21 buybacks in 2022, and at the 12-month profit level the price would still earn 12.5% a year.
+- Kept money since 2016: 20 cents to 2025, 16 cents to the last 12 months, 11 cents to a normal year. Only 12% of ten-year profit came out as cash.
+- Lesson: a low P/E (7.8x) can mean the margin has not finished falling. Compare the margin with the years before the boom, and count how much of the land bought cheaply is left.
+- To learn from: if the margin holds at 28% or more through 2027 while it builds more homes, 26% was too careful.
+- Review: Q4 2026 results, late February 2027.
+
 ## 2026-12-25 — CIG (Cemig) — full 10-year deep dive (Duet): Watch, buy $1.44 → $0.86, wait (close to Too hard)
 
 - Price $1.90 (Dec 24 close), 121% above. Value $1.43, MOS 40% (was 30%), risk high, about 4.5% a year in dollars after Brazilian tax at a 7x profit exit, 17% in the good case, -10% in the weak one. The 20%-a-year price is $1.00.
