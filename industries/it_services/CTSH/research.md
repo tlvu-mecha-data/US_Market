@@ -182,11 +182,11 @@ the Samlink exit; 2025 US tax law -$390M and a $62M property gain; 2024 cash flo
 | Company | Operating margin | EV / owner earnings (as valued in each file) | Expected return | Buy price vs price |
 |---|---|---|---|---|
 | **Cognizant** | ~16% | 10.7x before deals, 15.0x after | ~10% | $40.10 vs $60.64 |
-| Accenture (ACN) | ~15% | 14.2x, **deals not taken out** | 14.0% | $169.43 vs $225.76 |
+| Accenture (ACN; redone 2026-12-25) | ~15% | 15.9x before deals, 27.5x after | ~6% | $115.19 vs $225.76 |
 | Infosys (INFY) | ~20% | 15.7x | 6.5% | $7.57 vs $11.93 |
 | Wipro (WIT) | ~16% | 13.2x | 8.3% | $1.44 vs $2.05 |
 
-[From each file; prices Dec 24.] **Accenture's file has the same hole:** it buys companies every year too, so its buy price is probably too high. TODO: fix ACN.
+[From each file; prices Dec 24.] Accenture's file had the same hole; its full study of 2026-12-25 took the purchases out and cut the buy price from $169.43 to $115.19.
 
 ## 10. Valuation
 
