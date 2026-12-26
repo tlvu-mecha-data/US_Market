@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~30-45% in 2022-25 (thin book equity after years of payouts) |
 | $ earned per $1 retained | not meaningful: it pays out about all it earns (MLP) |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/3Z3vu6tL3ZHrWQ4MkLapAu
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2020-2025 and Q3 2026 balance sheet (data.sec.gov blocked from Duet) [Fact].
 > Tax: a partnership; unitholders get a K-1 [Reference].

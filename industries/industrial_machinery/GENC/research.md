@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~7% FY2023-26 (equity approximate; held down by the cash pile) |
 | $ earned per $1 retained | Low: most of the money kept sits in securities |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/FAH3fgy75ZwnhJsiMx5JAp
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

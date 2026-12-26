@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~12% FY2023-24, negative FY2025, ~4% FY2026 (equity approximate) |
 | $ earned per $1 retained | Fails: EPS CAD 1.97 in FY2024 vs 0.73 in FY2026 and losses since |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/29H4RjWRzX9rPJ2hgh1gVV
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull statements in Canadian dollars, converted at 1.4418 per USD (FRED, Dec 18 2026) [Fact/Inference].
 

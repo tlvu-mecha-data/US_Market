@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~19% 2024, ~25% 2025 (equity approximate) |
 | $ earned per $1 retained | Passes: profit $109M (2021) to $202M (2025), TTM ~$290M, on little capital kept |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/BccbGAvQgfBxrH7LPej9YZ
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

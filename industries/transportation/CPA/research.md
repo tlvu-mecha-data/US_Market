@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~25-28% 2023-2025 (equity approximate) |
 | $ earned per $1 retained | ~39 cents from 2021 to 2025, flattered by the recovery after 2020. Passes, with that caveat |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/1wb6q5cL18NqSJBtyYKXBM
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

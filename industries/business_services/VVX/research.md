@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | Loss 2023, ~3.5% 2024, ~7% 2025 (equity approximate) |
 | $ earned per $1 retained | Not meaningful: the 2022 merger tripled the shares (12M to 32M); GAAP EPS $3.86 (2021) to $2.45 (2025). Fails |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/3RR2Pd4rSfcRRo4jiJdzy1
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

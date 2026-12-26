@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~9% 2021-22, ~8% 2023, ~8.5% 2024, ~9% 2025 (equity approximate) |
 | $ earned per $1 retained | ~8 cents: EPS $1.79 (2020) to $2.21 (2025) on ~$5/share kept, plus new shares in 2023. Fails |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/DNXHPRRazv9diiMZAV78eR
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 
 ## 0. Thesis summary

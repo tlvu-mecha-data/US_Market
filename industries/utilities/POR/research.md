@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~7.5-8.5% (2023-25; equity years approximate) |
 | $ earned per $1 retained | Not meaningful: growth funded mostly by new shares (~90M in 2022 to ~119M); EPS $2.72 (2021) vs $2.76 (2025) |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/6zxWFfZeL9QDd5Unjk1Znu
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2020-2025, quarters to Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet) [Fact].
 

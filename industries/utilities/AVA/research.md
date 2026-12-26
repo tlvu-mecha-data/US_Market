@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~6.5-7.5% in 2021-2025; equity years approximate |
 | $ earned per $1 retained | ~24 cents (EPS $1.90 in 2020 to $2.38 in 2025 on ~$2/share kept), but helped by ~20% more shares sold, so not a clean pass |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/StAUEDjcZcuRbiVtJE18xo
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2020-2025, Q3 2026 balance sheet and TTM EPS [Fact].
 

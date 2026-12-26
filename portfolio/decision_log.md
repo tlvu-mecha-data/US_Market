@@ -6025,3 +6025,7 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Corrected: 2025 payouts were $1.95, not $1.80.
 - To learn from: if losses run under 0.75% a year through 2027 and asset value stays above $16, we were too careful.
 - Review: late February 2027 (full-year results and the payout decision).
+
+## 2026-12-26 — Claude Docs, Duet industrials mid/small lane (Watch names only, nightly routine)
+- Made 15: ECG, ARTNA, AVA, OMAB, CPA, AZZ, MPLX, GENC, WES, POR, DY, VMI, ATS, VVX, TNC (links in each research.md). Stopped when the shared daily limit (100) refused TILE; it resets 2026-12-27 00:00 UTC.
+- Watch Docs still owed: 172, closest to buy price first. Next: TILE, TKR, KAI, HESM, CXT, ACLS, WLFC, MLKN, ENS, DINO ... Full order: TILE TKR KAI HESM CXT ACLS WLFC MLKN ENS DINO WOR MRTN ENIC ABM TTEK TTAM SARO OVV GIC AXTA APOG ST PR NX HTO FELE ERII AVNT WMS CAAP VNT GLP SGU LSTR WLKP AAON TFII SPXC CBT ZWS KNF GRC WTRG CHRD RCMT ESAB CMC VSEC INVX OGE MDU FLS WTS SSD NWN MGEE TFPM PAA ITRI CWT UTL UGP SR CSTM CQP NPO CPK AIR SKYW ESI WHD OGS SWX TTC NWPX RBA AROC YORW TREX RGCO DMLP CWCO REX OR MYE KGS BAH PRIM HZN CPAC NVT HXL DRS PLPC BCO TGLS SNDR MTDR KMT FTI BMI CLB ROAD PLOW MSEX OFLX BSM MGY ASR NOV ALNT WLDN LOAR TRN CW APG WFRD NPK CGNX R ALH HLMN VTOL ASTE PKE GXO WDFC EMBJ CR MOG-A ITT CIX EVI SXT KALU INTT RLGT AM CWST ORA MIR CVLG RBC RNGR III CMT FA SHLS PRLB MYRG PCYO KEX TAYD AGX ESOA DTM TWIN XPO MTRN EML TRNS DCO CTRI RELL ACU RGLD GHM CRS TDW SCCO MDA ATI.

@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~13% on TTM profit before the JV sale gain (~$167M on ~$1.3B); lower in FY2023-2025 with heavy interest; equity years approximate |
 | $ earned per $1 retained | Not meaningful: the 2022 Precoat purchase and the FY2026 sale of the AVAIL stake reshaped the company. Per-share profit before one-offs rose from ~$2.74 (FY2023) to ~$5.55 TTM as debt was repaid |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/VUTsamQaqTmrdG2WC4LA9B
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2022-2026 (years end February), quarters to Aug 2026 and Aug 2026 balance sheet [Fact].
 

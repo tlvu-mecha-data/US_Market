@@ -12,6 +12,8 @@
 | ROE on start-of-year equity (5y avg) | 20.1% |
 | $ earned per $1 retained | 62c (2020-25, tool): passes |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/UvrTHDAi6VmJtt3S4MhsD6
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2020-2025, quarters to Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet) [Fact].
 

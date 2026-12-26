@@ -12,6 +12,8 @@
 | ROE on start-of-year equity | ~45-55% 2023-2025 (pays out most profit, so equity stays small) |
 | $ earned per $1 retained | Passes on a small base: EPS MXN 7.35 (2021) to 13.83 (2025) while paying out most profit |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/M3MKnAvjMjJKfGuXN7q3vA
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull statements in Mexican pesos, converted at 20.06 per USD (FRED, Dec 18 2026) [Fact/Inference].
 

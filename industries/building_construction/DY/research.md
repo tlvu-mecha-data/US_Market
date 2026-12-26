@@ -12,6 +12,8 @@
 | ROE on start-of-year equity (5y avg) | 17.9% |
 | $ earned per $1 retained | 81c (FY2021-26, tool): passes, flattered by ~$1.9B of new debt in FY2026 |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/9qASyJdkDMVW2bKfY6iBoK
+
 > Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
 > Numbers: Webull annual statements FY2020-2026 (years end late January), quarters to Q3 FY2027 (Oct 2026) and Oct 31, 2026 balance
 > sheet (data.sec.gov blocked from Duet) [Fact]. Recent events from Benzinga via Webull news, Nov 24-30, 2026 [Reference].
