@@ -1,6 +1,6 @@
 # Centene (CNC) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 26)
+Claude Doc: https://claude.ai/artifact/GKEHJqwbdeexJ6VmPgQiFj
 
 ## 1. The answer
 **Watch (high risk). Buy price $17.36 vs $64.15 (Dec 21 close); about 3.4% a year at today's price.** Intrinsic about $82 if profit gets back to a normal ~$6.50 a share, but Centene earns only 1-2 cents per dollar of premium, lost $6.7B in 2025, and its debt is large next to its share value. ROE has averaged under 2% for five years.

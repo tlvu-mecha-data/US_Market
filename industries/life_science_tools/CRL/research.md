@@ -1,6 +1,6 @@
 # Charles River Laboratories (CRL) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 26)
+Claude Doc: https://claude.ai/artifact/YZwEWHNhMwn3XJJ8gewVRG
 
 ## 1. The answer
 **Watch. Buy price $92.03 vs $350.07 (Dec 21 close); about -3% a year at today's price.** Intrinsic about $168. The leader in drug-safety testing is recovering (non-GAAP EPS +27% last quarter), but the price has run to about 32x owner earnings while GAAP profit has been near zero for two years.
