@@ -1,5 +1,7 @@
 # PRMB — Primo Brands Corporation
 
+> Plain-English write-up for Murphy (Claude Doc "Primo Brands (PRMB) deep dive"): https://claude.ai/artifact/X2jzk6aMmFoLyGGHAPWJ9w
+
 | | |
 |---|---|
 | Industry | beverages (bottled spring water and home and office water delivery) |

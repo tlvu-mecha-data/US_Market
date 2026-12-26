@@ -1,5 +1,7 @@
 # NRC — National Research Corporation (NRC Health)
 
+> Plain-English write-up for Murphy (Claude Doc "National Research Corporation (NRC) deep dive"): https://claude.ai/artifact/FqQg8PCfVMYgezze7NYWUy
+
 | | |
 |---|---|
 | Industry | healthcare_services (patient and staff survey data and analytics sold to hospitals by subscription) |
