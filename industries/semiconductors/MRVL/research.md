@@ -1,6 +1,7 @@
 # Marvell Technology (MRVL) — research
 
 Updated: 2026-12-22 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $61.78** (price $174.90, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/4rcevtihgYqJDAw8UzunQB
 
 ## 1. The answer
 Marvell designs chips for data centers: custom AI chips built with big cloud companies, optical and networking chips that link AI servers, and storage chips. Revenue is growing fast with AI spending (TTM $10.5B; the latest quarter $3.16B). GAAP profit looks weak because of large amortization from past acquisitions, and FY2026 profit was boosted by selling its car-networking unit. On owner earnings of about $2.6B it costs about 61.1x, and the expected return is about 0.6% a year. Buy price $61.78.

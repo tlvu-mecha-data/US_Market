@@ -1,6 +1,7 @@
 # Microchip Technology (MCHP) — research
 
 Updated: 2026-12-22 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $23.11** (price $64.93, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/7Agr4WzyUaoMKakCHTpVau
 
 ## 1. The answer
 Microchip makes microcontrollers and analog chips used in cars, factories and appliances. After a boom (FY2023 EPS $4.02) it suffered a deep inventory bust (FY2025-26 near zero) and is now recovering. On mid-cycle owner earnings (~$1.6B) it costs about 26.5x, and the expected return is about -0.2% a year. Buy price $23.11.

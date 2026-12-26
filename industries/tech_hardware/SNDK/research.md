@@ -1,6 +1,7 @@
 # Sandisk Corporation (SNDK) — research
 
 Updated: 2026-12-22 · Industry: tech_hardware (neutral) · Outcome: **Watch, buy price $34.75** (price $91.85, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/34SV9dUwh1AtHxLqptviNK
 
 ## 1. The answer
 Sandisk makes NAND flash memory (with Kioxia in a joint venture). AI data-centre demand sent flash prices to records: net income was $19.4B over the last four quarters, after three loss years. Memory is a commodity with violent cycles, so we value it on mid-cycle earnings of ~$4B, not the peak. On that basis it costs about 26.8x owner earnings and the expected return is about -5.9% a year. Buy price $34.75.

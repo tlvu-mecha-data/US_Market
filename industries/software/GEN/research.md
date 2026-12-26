@@ -1,6 +1,7 @@
 # Gen Digital (GEN) — research
 
 Updated: 2026-12-22 · Industry: software (neutral) · Outcome: **Watch, buy price $11.60** (price $32.26, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/AyKruR8n6uPBtgLmdY7knU
 
 ## 1. The answer
 Gen sells security and identity-protection subscriptions to consumers (Norton, Avast, LifeLock) and bought MoneyLion (consumer finance app) in 2025. Subscribers renew year after year, margins are high and capex is tiny, but the company carries ~$8.1B of debt from buying Avast. Most reported profit is held down by amortization of acquired intangibles, so cash earnings are higher than net income. On owner earnings of about $1.65B it costs about 16.3x, and the expected return is about 4.3% a year. Buy price $11.60.

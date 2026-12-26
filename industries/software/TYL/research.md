@@ -1,6 +1,7 @@
 # Tyler Technologies (TYL) — research
 
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $168.23** (price $404.27, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/NbQ69WrZ8YxjSCh6NLopxF
 
 ## 1. The answer
 Tyler is the largest software provider to US state and local governments (courts, tax, permits, schools, payments). Customers almost never switch and revenue grows ~9-10% a year as clients move to the cloud. It is a steady, low-risk business, but at about 37.6x owner earnings the expected return is about 0.4% a year. Buy price $168.23.

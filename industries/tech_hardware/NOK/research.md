@@ -1,6 +1,7 @@
 # Nokia (NOK) — research
 
 Updated: 2026-12-22 · Industry: tech hardware, telecom equipment (neutral) · Outcome: **Watch, buy price $3.45** (ADR price $8.37, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/6tzywJ5ZQcSajR7jSuZSFW
 
 ## 1. The answer
 Nokia sells mobile, fixed and optical network gear plus a patent licensing business. Mobile network spending has shrunk for years, and reported profit is thin (3-7% net margin except 2022). The bet now is AI data-center networking after buying Infinera. The ADR spiked to about $17 this year and fell back to $8.37. On owner earnings of about $1.7B it costs about 26.1x, so the expected return is only about -3.9% a year. Buy price $3.45.

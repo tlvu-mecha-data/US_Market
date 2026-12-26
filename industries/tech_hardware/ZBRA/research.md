@@ -1,6 +1,7 @@
 # Zebra Technologies (ZBRA) — research
 
 Updated: 2026-12-22 · Industry: tech hardware (neutral) · Outcome: **Watch, buy price $112.56** (price $327.53, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/XxgFrPuewhjgb7pnsyVP9U
 
 ## 1. The answer
 Zebra makes the handheld scanners, rugged mobile computers and label printers used in warehouses, stores and hospitals. It is the market leader, but demand swings: customers overbought in 2021-22, then cut back hard in 2023 (EPS fell to $5.72). Profit is recovering (TTM EPS $12.39). On owner earnings of about $700M it costs about 25.7x, and the expected return is about -0.2% a year. Buy price $112.56.

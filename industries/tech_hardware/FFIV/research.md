@@ -1,6 +1,7 @@
 # F5 (FFIV) — research
 
 Updated: 2026-12-22 · Industry: tech hardware / security software (neutral) · Outcome: **Watch, buy price $170.11** (price $453.54, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/Tf5hfiMdUcSCYEbMmGB96y
 
 ## 1. The answer
 F5 sells the boxes and software that sit in front of company apps to spread traffic and block attacks (BIG-IP and newer cloud and API security tools). Revenue was flat for years, then grew again in FY2025-26 (~$3.4B) as customers refreshed hardware and moved to subscriptions. Profit doubled since FY2022 and the company has no debt. On owner earnings of about $750M it costs about 33.8x, and the expected return is about -4.9% a year. Buy price $170.11.

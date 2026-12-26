@@ -1,6 +1,7 @@
 # Cadence Design Systems (CDNS) — research
 
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $106.58** (price $322.41, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/NmBzjRvGAm51FZo3DBRKSn
 
 ## 1. The answer
 Cadence and Synopsys together own the software every chip designer needs (EDA), a near-duopoly with high margins and steady 10-15% growth. It is a wonderful business, but at about 62.3x owner earnings the expected return is about -3.5% a year. Buy price $106.58.

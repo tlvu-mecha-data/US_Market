@@ -1,6 +1,7 @@
 # HP Inc. (HPQ) — research
 
 Updated: 2026-12-22 · Industry: tech hardware (headwind) · Outcome: **Watch, buy price $12.20** (price $31.09, Webull close 2026-12-21)
+Claude Doc: https://claude.ai/artifact/2U4XzjFYNkhsBV8w2PFfx7
 
 ## 1. The answer
 HP sells PCs and printers. Revenue grew in FY2026 (~$60B) with the PC upgrade cycle, but profit keeps sliding: EPS fell from $3.26 (FY2023) to $2.62 (FY2026). The stock is cheap at ~12x earnings and pays a ~3.5% dividend, but the business is shrinking in its most profitable part, printing. On owner earnings of about $2.7B it costs about 12.8x, and the expected return is about 2.3% a year. Buy price $12.20.
