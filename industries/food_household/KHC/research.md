@@ -1,6 +1,6 @@
 # The Kraft Heinz Company (KHC) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 26)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 27)
 
 ## 1. The answer
 **Watch (high risk). Buy price $2.67 vs $23.54 (Dec 21 close); about 0% a year at today's price.** Intrinsic about $14. It still makes about $2.5B of adjusted profit, but $18B of debt takes most of the value, volumes keep slipping, and the plan to split into two companies is paused.
