@@ -1,6 +1,6 @@
 # FitLife Brands (FTLF) — research
 
-Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 26)
+Claude Doc: TODO (daily Doc limit; make after 00:00 UTC Dec 27)
 
 ## 1. The answer
 **Watch (high risk). Buy price $1.12 vs $6.80 (Dec 23); about 1% a year at today's price.** Intrinsic about $4.80. The stock fell about 60% in 2026, but it still isn't cheap: it is a debt-funded roll-up of supplement brands whose original business is shrinking about a quarter a year, and $39M of debt sits ahead of shareholders.
