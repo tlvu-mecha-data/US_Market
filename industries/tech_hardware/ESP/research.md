@@ -50,4 +50,4 @@ See valuation.md. EV ~$0.10B (market value ~$0.13B − ~$20M excess cash).
 
 **Watch.** A small, well-run, debt-free defense supplier priced a bit under fair value; it needs to fall about 35% to reach the buy price. Main risk: lumpy defense orders at a very small company.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Espey Mfg. & Electronics (ESP) research"): https://claude.ai/artifact/3bcuLz2bjx6FK7RMKJZFfd

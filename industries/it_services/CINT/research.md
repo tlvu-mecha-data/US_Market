@@ -49,7 +49,7 @@ See valuation.md. EV ~$0.48B (market value ~$0.38B + $127M debt − ~$33M excess
 
 **Watch.** Growing and profitable, but carries acquisition debt and faces AI pressure on coding work; fair value ~$5, buy price $1.84. Main risk: AI tools shrinking demand for outsourced coding, plus $85M of debt due within a year.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "CI&T Inc (CINT) research"): https://claude.ai/artifact/Y7eVYCAhruMtfm7nAxfWeY
 
 ## Annual-report check (2026-12-22)
 

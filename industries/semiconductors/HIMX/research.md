@@ -51,4 +51,4 @@ See valuation.md. EV ~$1.07B (market value ~$1.33B + $637M loans − ~$785M exce
 
 **Watch.** Priced near our fair value on mid-cycle earnings; only a deep dip would reach the buy price. Main risk: another downturn in display chips.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Himax Technologies (HIMX) research"): https://claude.ai/artifact/XxkpQ38chSantAxiWRMQnA

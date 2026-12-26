@@ -50,4 +50,4 @@ See valuation.md. EV ~$8.0B (market value $8.3B + $1.47B debt − ~$1.83B excess
 
 **Watch.** A strong grower in AI chip packaging, priced about at fair value; it needs to fall about 39% to reach the buy price. Main risk: the chip-equipment cycle turning down after the AI build-out.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Onto Innovation (ONTO) research"): https://claude.ai/artifact/8RUR7pXx78xxMBH5mxVg4J

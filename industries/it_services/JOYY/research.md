@@ -50,7 +50,7 @@ See valuation.md. EV ~$1.39B (market value ~$4.10B + $67M debt − ~$2.8B excess
 
 **Watch.** A cash-rich company paying out a lot, but its business barely earns money; fair value ~$90, so the price needs to fall about 37% to reach the buy price. Main risk: very thin operating margins, and cash that may be partly held in China.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "JOYY (JOYY) research"): https://claude.ai/artifact/5jtMSvm1GAUUqeBkdB568K
 
 ## Annual-report check (2026-12-22)
 

@@ -66,4 +66,4 @@ No signs of dishonest management found in what was read. TODO: 10-K Item 1A.
 **Watch, buy price $46.88** (vs $75.94). A quality network business now trading near fair value; one of the better names in this
 lane. Review on Q4 2026 results (February 2027).
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "SPS Commerce (SPSC) research"): https://claude.ai/artifact/YBZUYE3kAGHSd2S6Ht8noG

@@ -51,4 +51,4 @@ See valuation.md. EV ~$4.4B (168.6M diluted shares × $28.06 − ~$0.25B spare c
 
 **Watch.** A sticky business near fair value, not yet cheap. Main risk: an adverse Appian retrial, or customers moving workflow to bigger platforms.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Pegasystems (PEGA) research"): https://claude.ai/artifact/Lry84wsENmJEdbsofWggaT

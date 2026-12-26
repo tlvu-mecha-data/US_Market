@@ -50,4 +50,4 @@ See valuation.md. EV ~$0.54B (market value ~$0.68B − ~$142M excess cash).
 
 **Watch.** Cash-rich and shrinking its share count, but GAAP profit is thin once stock pay is counted. Main risk: AI tools and cheaper rivals taking new-business filings.
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "LegalZoom.com (LZ) research"): https://claude.ai/artifact/XgBkcioG9EmRV8NVHHVM9i

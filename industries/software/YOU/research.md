@@ -68,4 +68,4 @@ No signs of dishonest management found in what was read. TODO: 10-K Item 1A.
 **Watch, buy price $33** (vs $57.14). A fast-growing, cash-rich membership business with a regulatory risk at its core; fair value
 ~$48. Review on Q4 2026 results (late February 2027).
 
-Plain-English doc: TODO (Claude Doc daily limit reached 2026-12-22)
+Plain-English doc (Claude Doc "Clear Secure (YOU) research"): https://claude.ai/artifact/VUqoJXAc2oniAzsqdi2Q4K
