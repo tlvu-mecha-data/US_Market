@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 19.7% in FY2025, about 15% on the last 12 months; 12.5% in 2018–19 before the boom |
 | $ earned per $1 retained | $0.20 to FY2025, **$0.16** to the last 12 months, **$0.11** to our normal year ❌ |
 
-> Plain-English Claude Doc: https://claude.ai/artifact/XirQMAJsEXnk7THBtaFrRk
+> Plain-English Claude Doc: https://claude.ai/artifact/XirQMAJsEXnk7THBtaFrRk (updated Dec 26, 2026 with the full study)
 
 > Labels: **[Fact]** company filing · **[Inference]** our reasoning · **[Reference]** third party, not verified · **[Guess]** an assumption we chose.
 > Money in USD millions. "TTM" = 12 months to 30 Sep 2026. The sums are in `data/ten_year.py`, the cases in `data/cases.py`.

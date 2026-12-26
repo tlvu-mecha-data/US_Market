@@ -1,4 +1,4 @@
-<!-- Text for the Claude Doc XirQMAJsEXnk7THBtaFrRk. The full study is in research.md. -->
+<!-- This text went into the Claude Doc on Dec 26, 2026. The full study is in research.md. -->
 # Green Brick Partners (GRBK): plain-English summary
 
 **Verdict: wait.** Buy price **$23.49**, against $49.00 on December 24, 2026. At today's price we expect about **5% a year**. We think a share is worth about $39. The buy price is the one that should earn 20% a year.
