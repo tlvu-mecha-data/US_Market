@@ -1,3 +1,7 @@
+# Text of the Claude Doc (https://claude.ai/artifact/9TbsobDv7g1c18bSKURhEu)
+
+> Made on Dec 29, 2026. The full study is in research.md.
+
 # KKR deep dive
 
 **Watch: wait, close to Too hard.** Buy price $56.27 (was $69.97). Price $93.94 on Dec 28, 2026. About 7% a year at that price. Full 10-year study, Dec 29, 2026. Every source is in the US_Market repo: industries/asset_managers_brokers/KKR/research.md.

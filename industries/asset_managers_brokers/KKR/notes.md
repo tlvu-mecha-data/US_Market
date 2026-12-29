@@ -7,3 +7,4 @@
   Key find: Global Atlantic publishes its own accounts (globalatlantic.com/investor/financial-statements). Net loss $1.9B from 2024 to Sept 2026, $5.2B of capital put in, no dividend. KKR's insurance number leaves the investment losses out.
   Reading tip: sec.gov 10-Q opens in a browser with snapshot depth=3 (400k characters); tables by ref with depth=2. The FY2025 10-K is too big and would not load. R pages and the year-end releases give the numbers.
   Check: Q4 2026 results early Feb 2027 (USI gain ~$2B is one-time); the filing on one share, one vote (due Dec 31, 2026); Global Atlantic's Q4 2025 vs Q4 2026 accounts; judge's ruling on the $250M DOJ settlement; Kentucky.
+  Claude Doc: https://claude.ai/artifact/9TbsobDv7g1c18bSKURhEu
