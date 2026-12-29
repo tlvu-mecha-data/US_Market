@@ -6405,3 +6405,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a company drops a sales split or its old brands, ask what the missing line would have shown. And tax savings from old purchases run out: value them for the years left, not forever.
 - To learn from: if Commercial gross margin passes 33% with sales growing 3% without purchases, or the 2028 target of 12.5% is met, this was too careful; that is worth $60 or more.
 - Review: Q4 2026 results, about February 10, 2027.
+
+## 2026-12-29 — EZPW (EZCORP) — full ten-year study (Duet), buy-zone list: Watch, average business, buy $22.69 → $11.44, wait
+
+- Two verdicts: an average business; at $21.91 (Dec 29 close) wait, close to Too hard. Fair value $17.60 (gold falls further $13, gold stays $17, stores keep improving $21, gold back to $4,400 $22), MOS 35%.
+- Why it looks cheap: 11x last year's profit, little debt after January, fast growth. But gold averaged ~$4,400 in that year and is ~$3,540 now. Profit at today's gold is about $1.44 a share, not $2.07.
+- Gold sold for melting was 32% of profit before tax in FY2026 and in FY2012. It then fell 84% in three years.
+- For it: US profit per store without melting now equals FirstCash's (~$402K against ~$405K), up from ~$189K in 2017.
+- Against it: return on equity about 5% a year in 2017-25 against about 12% at FirstCash; all votes with one holder who was paid ~$35M of advice fees until 2014; the Caribbean purchase (SMG, ~$217M) earns 6-9% after tax; a Guatemala bill could cap interest near 24.5% a year.
+- Why the number is lower: the old $34.90 took the record gold year as normal and let it grow with no charge for new loans and stores. It also counted $230M of convertible notes as debt and as shares; they become 21.3M shares by Jan 5, 2027.
+- Lesson: when profit leans on a commodity, write down that price beside the profit, then ask what the same stores earn at today's price. And check news of the last two weeks for called notes.
+- To learn from: if gold stays under $3,700 and operating profit still passes $200M, this was too careful; the stock would be worth about $21.
+- Review: October-December 2026 results, early February 2027.

@@ -178,7 +178,7 @@ XPEL sits about 1% above its buy price. None of the next ten apart from Birkenst
 | Company | Price Dec 28 | Fair value | Why it is cheap, and what the fair value rests on |
 |---|---|---|---|
 | Optex Systems (OPXS) | $7.26 | $6.45 | **Full study done 2026-12-29: average, wait. Buy price $3.87.** Last year was a peak; orders on hand fell 36% and a new rival has won Army periscope contracts since 2025; six customers are 81% of sales. No real debt |
-| EZCORP (EZPW) | $22.43 | $34.90 | Record year on record gold prices; under 8% on equity in seven of ten years; half FirstCash's store count. On FY2025 profit, about $24 |
+| EZCORP (EZPW) | $21.91 | $17.60 | **Full study done 2026-12-29: average, wait. Buy price $11.44.** A third of last year's profit came from melting gold; about $1.44 a share at today's gold, not $2.07; 21.3M new shares by Jan 5; public owners have no vote. FirstCash earns more than twice as much on equity over ten years |
 | Sallie Mae (SLM) | $15.29 | $25.86 | Leads private student loans, but the full study found a narrow edge, loan losses twice the pre-2022 level and 37% of 2025 profit from selling loans. Weak case $12.10 |
 | Regional Management (RM) | $29.38 | $50.01 | The full study found no real advantage: loans tripled while profit per loan halved; debt 4.6x equity. Weak case ~$28 |
 | Bath & Body Works (BBWI) | $13.79 | $25.46 | **Full study done 2026-12-29: now average and slipping; wait. Fair value $18, buy price $11.70.** Good brand, but sales have slipped every year since FY2022, equity is negative and debt is $3.4B. If profit shrinks 3% a year, about $17 |

@@ -23,7 +23,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.20 | 2026-12-28 | $165.22 | **$99.13** | 10.0% below | 46.0% below | 99.5% | 73.9% | P/B 2.93x | 2026-12-24 |
 | ✅ | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.38 | 2026-12-28 | $50.01 | **$30.01** | 2.1% below | 41.3% below | 16.2% | 24.2% | P/B 0.79x | 2026-12-24 |
 | ✅ | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.29 | 2026-12-28 | $25.86 | **$15.52** | 1.5% below | 40.9% below | 39.6% | 11.0% | P/B 1.44x | 2026-12-25 |
-| ✅ | [EZPW](../industries/consumer_finance/EZPW/research.md) | consumer_finance | headwind | $22.43 | 2026-12-28 | $34.90 | **$22.69** | 1.1% below | 35.7% below | — | 62.3% | EV/OE 12.0x | 2026-12-21 |
 |  | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.42 | 2026-12-28 | $31.67 | **$22.17** | 1.1% above | 29.2% below | 14.2% | -1.6% | EV/OE 9.2x | 2026-12-24 |
 |  | [OMF](../industries/consumer_finance/OMF/research.md) | consumer_finance | headwind | $54.94 | 2026-12-28 | $90.35 | **$54.21** | 1.3% above | 39.2% below | 25.6% | — | P/B 3.84x | 2026-12-21 |
 |  | [BFAM](../industries/business_services/BFAM/research.md) | business_services | neutral | $47.75 | 2026-12-28 | $72.34 | **$47.02** | 1.6% above | 34.0% below | 9.2% | 64.8% | EV/OE 11.5x | 2026-12-21 |
@@ -1027,6 +1026,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TXRH](../industries/restaurants_leisure/TXRH/research.md) | restaurants_leisure | neutral | $184.15 | 2026-12-28 | $137.62 | **$96.34** | 91.2% above | 33.8% above | 30.0% | 133.8% | EV/OE 28.8x | 2026-12-21 |
 |  | [CHCT](../industries/real_estate/CHCT/research.md) | real_estate | neutral | $15.89 | 2026-12-28 | $12.78 | **$8.30** | 91.3% above | 24.4% above | — | — | EV/OE 13.4x | 2026-12-22 |
 |  | [FR](../industries/real_estate/FR/research.md) | real_estate | neutral | $57.63 | 2026-12-28 | $40.14 | **$30.10** | 91.4% above | 43.6% above | 12.4% | 7.5% | EV/OE 21.4x | 2026-12-22 |
+|  | [EZPW](../industries/consumer_finance/EZPW/research.md) | consumer_finance | headwind | $21.91 | 2026-12-29 | $17.60 | **$11.44** | 91.5% above | 24.5% above | 10.8% | 62.4% | EV/OE 14.6x | 2026-12-29 |
 |  | [OBMT](../industries/banks/OBMT/research.md) | banks | neutral | $18.62 | 2026-12-28 | $16.19 | **$9.71** | 91.7% above | 15.0% above | 7.4% | -13.1% | P/B 0.85x | 2026-12-23 |
 |  | [KWR](../industries/materials/KWR/research.md) | materials | neutral | $142.08 | 2026-12-28 | $105.78 | **$74.05** | 91.9% above | 34.3% above | — | -24.3% | EV/OE 17.8x | 2026-12-22 |
 |  | [PSO](../industries/media_entertainment/PSO/research.md) | media_entertainment | neutral | $17.11 | 2026-12-28 | $12.73 | **$8.91** | 92.0% above | 34.4% above | 7.6% | — | EV/OE 19.7x | 2026-12-23 |
