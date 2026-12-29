@@ -1,22 +1,133 @@
 # LZB — La-Z-Boy Incorporated
 
-> **Current buy price: $22.17** (2026-12-29: fair value $31.67 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+> **Current buy price: $18.41** (2026-12-29 second look: fair value $26.30 less a 30% margin of safety). It replaces $22.17, which stood for a few hours after the owner dropped the old 20%-a-year test, and $18.22 before that. **Read "Second look" first: where it differs from sections 0 to 8, it wins.** Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
 
 | | |
 |---|---|
 | Industry | building_construction (furniture maker and retailer) |
 | Exchange | NYSE |
-| Updated | 2026-12-24 (full 10-year deep dive from the annual reports; replaces the shorter studies of 22–23 December) |
-| Status | **Watch: wait** |
-| Intrinsic value (USD/share) | **$31.67** base case (range $19.50 bear – $41.96 bull, section 6) |
+| Updated | 2026-12-29 (second look by a different session, on top of the full 10-year deep dive of 2026-12-24) |
+| How good is the business | **Average.** Steadier than most furniture makers and free of bank debt, but its spending on growth has not paid |
+| Status | **Watch: wait.** $22.12 at the Dec 29 close is 20% above the buy price and 16% below fair value |
+| Intrinsic value (USD/share) | **$26.30** base ($16 weak, $20 if this year's profit is the new normal, $36 good). Was $31.67 |
 | Old buy price, before 2026-12-29 (USD/share) | **$18.22** (was $21.40). Price on 2026-12-23: $22.46, 23% above |
-| Expected return at $22.46 | about 13% a year base; −3% bear; 23% bull |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 13.8% average FY2017–26; 10.0% in FY2026; about 7% on the last 12 months |
 | $ earned per $1 retained | **$0.08** FY2017–26 ❌ (kept $296M, yearly profit rose from $79M to $102M); negative since FY2021 |
 
 > Labels: **[Fact]** company filing or release · **[Inference]** our reasoning · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. Money in USD millions. Fiscal years end in late April (FY2026 = year to 25 Apr 2026). "TTM" = 12 months to 24 Oct 2026.
+
+## Second look, 2026-12-29
+
+Done by a session that did not do the first study. The question was whether $22.17 is a real buy price, since the stock closed at $22.12.
+**It isn't. The buy price is $18.41.** Labels as above. FY2027 is the year to April 2027.
+
+### A. Two verdicts
+
+1. **How good is the business: average.** It is one of the steadiest names in furniture: no losing year in ten, no bank debt, cash that really arrives. But operating margin has
+   fallen from 8.8% to 6.1% in ten years, older stores sell less, and each dollar spent on growth added 2 to 5 cents.
+2. **At $22.12: wait.** It is a fair price for an average business in a slump, with a 16% discount instead of 30%. It is not Too hard: the business is easy to follow and nothing threatens its survival.
+
+### B. What was wrong with $22.17
+
+| Input | First study | Now | Effect on the buy price | Why |
+|---|---|---|---|---|
+| Growth | 3% a year for ten years, then 2%, at no cost | **1.5%** | **−$2.50** | The study itself found growth spending barely pays. It took 25% of cash off for growth in the old 20%-a-year test, but not in fair value. When that test went, the cost of growth went with it |
+| Spare cash | $161M | **$114M** | −$0.84 | $78M is customers' deposits. About $14M went on 0.44M shares between Oct 24 and Nov 10, and the study used the lower share count with the higher cash. $45M stays set aside for the warehouses |
+| Normal operating profit | $118M | **$115M** | −$0.43 | See C |
+| **Buy price** | **$22.17** | **$18.41** | **−$3.76** | |
+
+**Growth makes the difference.** Without that one change the price would be about $21, still under $22.12.
+
+Other ways to the same place, before the margin of safety:
+
+- Take the study's own 25% growth cost off its own numbers: **$24.70**.
+- Use the $69M a year that was really left after stock pay and purchases over ten years, growing 2%: **$25.00**.
+- To be worth $31.67 it would have to earn about **$139M** a year for good, a 6.7% margin. It is on course for roughly $99M this year after charges that recur.
+- Today's price pays for about **$96M** a year for good. So the market is assuming this year never gets better. That is why it isn't expensive.
+
+### C. Is the normal profit normal?
+
+| Operating profit, $M | FY2026 | FY2027 likely |
+|---|---|---|
+| As the company adjusts it | 150.7 | 44.7 (first half, actual) + 24.5 (Q3, middle of its guide) + ~41 (Q4) = ~110 |
+| Less a one-time cut in the warranty reserve, Q2 FY2026 | −5.6 | |
+| Less casegoods stock and pricing gains before the sale, Q4 FY2026, "non-repeatable" | −5.7 | |
+| Less tariff refunds, amount not published | | ~−3 [Guess] |
+| Less plant and brand charges that come almost every year | −8 | −8 |
+| **Clean** | **~131** | **~99** |
+
+[Fact: FY2026 release and 10-K, Q1 and Q2 FY2027 releases, 10-Q note 7. Q4 FY2027 is our estimate: last year's clean $51M less 20%.] The middle is **$115M, 5.5% of sales**.
+
+- **The 2021–22 boom is not in it.** Nor is interest on cash ($11M a year).
+- **Tariff refunds are small here.** None were booked in FY2026 [Fact: 10-K]. The finance chief called them "significantly less than others in our industry" and said they are nearly finished
+  [Reference: Q1 and Q2 calls]. Refunds and price rises, less tariff costs, added 1.7 points to Wholesale gross margin in the half, about $12M. The refund part is not given.
+- **Stock pay ($16M) and rent ($109M) are both costs already.** The $539M of leases is not hidden debt on top, but it is a bill that stays when sales fall.
+- **Other debts look covered.** Life insurance worth $48M backs two pay plans for managers. One owes $20M; the size of the other was not found [Fact: 10-K]. Neither side is in the value; at most it adds about $0.70 a share.
+
+### D. Against rivals [Fact via Webull annual and quarterly statements unless marked]
+
+| Operating margin, % | FY19 | FY20 | FY21 | FY22 | FY23 | FY24 | FY25 | FY26 | Average | Latest quarter |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **La-Z-Boy** | 7.4 | 7.0 | 7.9 | 8.8 | 9.0 | 7.4 | 6.4 | 6.1 | **7.5** | **4.1** (5.0 adjusted) |
+| Ethan Allen | 4.5 | 2.5 | 11.3 | 16.9 | 17.3 | 12.1 | 10.1 | 7.8 | 10.3 | 1.3 (2.2 adjusted) |
+| Flexsteel | −9.7 | −9.4 | 6.5 | 1.2 | 2.7 | 4.1 | 6.0 | 9.3 (7.5 adjusted) | 1.3 | 6.0 |
+| Havertys | 5.1 | 3.4 | 10.2 | 11.7 | 11.3 | 7.8 | 2.8 | 2.9 | 6.9 | 3.7 |
+| Arhaus | 6.1 | 6.1 | 4.1 | 15.0 | 12.8 | 6.8 | 6.4 | | 8.2 | 2.7 (below zero without a $12M gain) |
+| RH | 9.1 | 13.5 | 15.7 | 23.9 | 15.4 | 12.1 | 10.1 | 11.3 | 13.9 | 5.7, a net loss after interest |
+| Williams-Sonoma | 7.7 | 7.9 | 13.4 | 17.6 | 17.3 | 16.1 | 18.5 | 18.1 | 14.6 | 18.9 (17.5 without a gain) |
+
+La-Z-Boy, Ethan Allen and Flexsteel years end in April or June. The others are eight calendar or January years in order (seven for Arhaus); the last is 2025.
+
+| | Orders or sales in the same stores, latest quarter | Return on start-of-year equity: latest year, five-year average | Price ÷ last 12 months' profit | Bank debt |
+|---|---|---|---|---|
+| **La-Z-Boy** | **−1%** (Aug–Oct) | **10%, 14%** | 12.8 | none |
+| Ethan Allen | −1.2% (Jul–Sep) | 8%, 18% | 11.0 | none |
+| Flexsteel | sales +3% | 20%, 11% | 9.0 | none at June |
+| Havertys | +2.3% (Jul–Sep) | 6%, 21% | 15.2 | none |
+| Arhaus | +13.9% (Jul–Sep) | 20%, not meaningful | 22.5 | none |
+| RH | sales +3% | not meaningful, almost no equity | 16.1 | $3.3B with finance leases |
+| Williams-Sonoma | sales +6% | 51%, 59% | 17.2 | none |
+
+- **Steady, not better.** Its margin moves least, but its average is fifth of these seven. In the boom it earned 9% where Ethan Allen earned 17% and Havertys 11%.
+- **It may be losing ground.** US furniture-store sales rose 4.7% in September to November [Reference: Census figures via HawaExpo]. Its own older stores were down 1% in August to October. The months differ, so this is a hint.
+- **Correction:** the first study called Flexsteel the best run at 9.3%. About $9M of tariff refunds sit in that year [Reference: Quartr summary; amount is ours]. Without them it is 7.5%, close to La-Z-Boy.
+- **Only Williams-Sonoma is clearly a better business,** and at $175 it costs far more than its $129 value here.
+
+### E. The industry and what management did
+
+- **Home sales are at their worst since 2010, but furniture is not collapsing.** Signed home contracts hit a record low in November, 18.8% below a year earlier, with mortgages at 7.2% [Reference: MarketIntelLabs on the NAR release].
+  November furniture-store sales were still 3.5% higher than a year before.
+- **Price cuts are the nearer risk.** RH discounts up to 60% through December 31 [Reference: Benzinga, TD Cowen note].
+- **The tariff on imported sofas is due to rise from 25% to 30% on January 1, 2027** [Reference: trade press; it was put off once before]. That helps a maker with US plants a little.
+- **Management kept spending through the downturn:** $86M on dealers in FY2026, 15 new stores, $90–110M of capital spending this year. Store profit per owned store went from about $1.0M (FY2023, boom) to $0.47M (FY2026), against $0.31M in FY2020.
+- **It also paid owners:** $67M in the last half against $3.5M of free cash flow, so the rest came from cash. Dividend up 12%. The shares were bought at about $35, 58% above today's price.
+- **No insider has bought since the fall.** The latest filings are a new director's first statement (Dec 11) and a $91,000 sale at $30.30 (Nov 25) [Fact: SEC filing list; price from Webull].
+
+### F. New since December 24
+
+No company news. The stock went from $22.33 to $22.12. One filing the first study didn't mention: Bryan Hughes, finance chief of Winnebago, joined the board on December 7 [Fact: 8-K]. The next real news is the Q3 report, around mid-February.
+
+### G. Value
+
+| Case | Operating profit | Growth | Value per share |
+|---|---|---|---|
+| Weak: profit falls to $80M and stays | 80 | 0% | $16 |
+| This year is the new normal | 99 | 0.5% | $20 |
+| **Base** | **115** | **1.5%** | **$26.30** |
+| Good: margin back to about 7%, as management says it will be | 150 | 2% | $36 |
+
+At 9% instead of 10% the base is $29.46 (buy $20.62); at 11%, $23.80 (buy $16.66). At $22.12 the base case is worth about 19% more than the price, and the "new normal" case about 8% less.
+
+### H. The biggest doubt
+
+**Whether profit comes back at all.** Every $10M of lasting operating profit is worth about $2.25 a share. If margin returns to 6.7% or more, the first study's $31.67 was right and this look is too careful.
+
+**Raise the price if** same-store orders turn positive for two quarters, the margin passes 6% without refunds, and the company buys back shares instead of dealers.
+**Lower it if** the Q3 report misses the 4.0–5.5% guide or the older stores fall more than 3%.
+
+**Not checked:** the size of the tariff refunds; rivals' own reports beyond Ethan Allen's, Arhaus's and data-service figures; the auditor's full letter on controls (management reports no change in them); what the bought stores earn on their own.
 
 ## 0. Thesis summary
 
@@ -28,7 +139,7 @@
   FY2026, 35% more, yet store profit fell from $162M to $108M (FY2023 was helped by a pandemic backlog).
 - **Why the price fell 25% in a month:** no bad company news found. November home sales were the lowest since July 2010, and RH warned of a "sharp
   and sudden downturn" on 10 December. La-Z-Boy's own latest report covers only to 24 October, so this is not in its numbers yet.
-- **Decision:** a decent business at a fair price, not a 20%-a-year price. **Wait for $18.22**, and read the February report first.
+- **Decision (Dec 24, replaced by the second look):** a decent business at a fair price. Wait for $18.22, and read the February report first.
 
 ### What changed from the 23 December study
 
@@ -163,7 +274,7 @@ it owned 83 stores in 2011 and 237 now, and lease costs are **$107M a year**, a 
 † HOFT also moved some businesses to discontinued operations. ‡ 8 years. Margins are before removing one-off items.
 
 - **La-Z-Boy is the largest and one of the steadiest.** Bassett and Hooker lost money in four years each.
-- **It is not the best run today.** Flexsteel, much smaller, raised its margin from 1% to 9% in four years in the same bad market.
+- **It is not the best run today.** Flexsteel, much smaller, raised its margin from 1% to 9% in four years in the same bad market. (Corrected 2026-12-29: 7.5% without tariff refunds.)
 - **It may be losing ground at retail.** Havertys' orders in comparable stores rose 2.3% in July–September; La-Z-Boy's fell slightly in August–October. The
   months differ, so this is a hint, not proof [Inference].
 - **Ethan Allen** went to Too hard today (Murphy's call). Its operating profit was only $1.6M in its latest quarter, and an activist won control of the board in November.
@@ -274,7 +385,7 @@ Before charges, six-month operating profit fell from $60.6M to $44.7M, **−26%*
 **Cross-checks:** the ten-year average operating margin is 7.7%, or 7.3% without the two boom years; that would be about $155M today. So $118M is a weak-market figure, with recovery left to the 3% growth.
 Against that, real free cash flow after stock pay *and* acquisitions averaged **$69M a year** over ten years, below our $80M.
 
-### 6.2 Result (`valuation.yaml`, `valuation.md`)
+### 6.2 Result of 2026-12-24 (history: the second look replaced these numbers in `valuation.yaml`)
 
 Enterprise value: $883M market value − $161M spare cash + $12M minority = **$734M, 9.2 times owner earnings**.
 
@@ -300,7 +411,7 @@ Note the first test: at $22.46 the stock is almost 30% below our value. **It is 
 
 ## 8. Decision and what would change it
 
-- **Decision: Watch, buy price $18.22. Wait.** It passes on understanding, balance sheet and honesty. It fails on ROE (below 15%), money kept (rule 5) and tailwind.
+- **Decision on Dec 24: Watch, buy price $18.22. Wait.** (Now $18.41, see the second look.) It passes on understanding, balance sheet and honesty. It fails on ROE (below 15%), money kept (rule 5) and tailwind.
 - **Next date:** Q3 FY2027 results, around mid-February 2027 [Inference from last year's 17 February].
 - **Raise the buy price if:** orders in comparable stores turn positive, adjusted margin beats 5.5%, and store purchases slow while buybacks continue. Each $10M more of
   normal operating profit adds about $1.35 to the buy price.
@@ -310,6 +421,8 @@ Note the first test: at $22.46 the stock is almost 30% below our value. **It is 
 ownership is from Webull. The size of the tariff refunds is not disclosed. December insider trades not seen. FY2012–FY2016 reports were not opened; FY2013–16 figures come from tables in later reports.
 
 ## Sources read
+
+- Second look, 2026-12-29: 10-K FY2026 and FY2025 and 10-Q to Oct 24, 2026 on sec.gov (results, warranty, deposits, lease and pension parts); FY2024, FY2026, Q1 and Q2 FY2027 releases; Q4 FY2026, Q1 and Q2 FY2027 calls; 8-K of Dec 7, 2026; SEC filing list to Dec 29; Webull annual and quarterly statements for six rivals; Ethan Allen and Arhaus releases.
 
 - 10-K FY2017 to FY2026, all ten years (business, risks, management discussion; cash flow, equity, lease, goodwill, segment and acquisition notes through SEC data tables for some years); 10-K FY2011 for the last housing crash.
 - 10-Q for 24 Oct 2026 (statements and first notes); results releases for Q4 FY2020, Q4 FY2024, Q4 FY2026, Q2 FY2027; 2026 proxy statement (in part).

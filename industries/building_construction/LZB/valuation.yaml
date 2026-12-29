@@ -1,6 +1,6 @@
 # Input for tools/valuation.py
 # Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
-# Full deep dive 2026-12-24 (Duet, for Murphy). Reasons for every number: research.md section 6.
+# Full deep dive 2026-12-24, second look 2026-12-29 (Duet, for Murphy). Reasons for every number: research.md, "Second look".
 
 ticker: "LZB"
 name: "La-Z-Boy Incorporated"
@@ -10,9 +10,9 @@ status: watch
 too_hard_reason: ""
 risk: medium               # debt-free, but cyclical: lost $123M in FY2009; existing home sales at a 16-year low in Nov 2026
 tailwind: neutral
-updated: "2026-12-24"
+updated: "2026-12-29"
 source: "10-Ks FY2017-FY2026 (sec.gov), 10-Q Q2 FY2027 (24 Oct 2026), company releases; Webull price"
-notes: "Full 10-year deep dive 2026-12-24: buy price cut from $21.40 to $18.22. Profit follows home sales (3.49M in Nov 2026, lowest since 2010). $375M of acquisitions and $160M of capex above depreciation in FY2017-26 added almost no profit. No bank debt; rent (operating leases, $539M) is already inside operating profit, so it is not added to EV."
+notes: "Second look 2026-12-29: buy price $22.17 -> $18.41, fair value $31.67 -> $26.30. The old value grew 3% a year at no cost, although $535M of growth spending in ten years added only 2-5 cents of yearly profit per dollar; customers' deposits and cash spent on shares after Oct 24 were counted as spare; $5.7M of one-time casegoods profit was in the base. Average business, steady, no bank debt. Same-store orders -1% last quarter. No bank debt; rent (operating leases, $539M) is already inside operating profit, so it is not added to EV."
 
 market:
   price: 22.12  # USD per share
@@ -27,7 +27,7 @@ balance_sheet:
   lease_liabilities: 0        # $539M of operating leases; rent ($107M in FY2026) is already a cost in operating profit
   cash: 251
   short_term_investments: 0
-  operating_cash_needed: 90   # [Inference] ~2% of sales ($43M) + ~$45M still to be spent on the three-hub distribution project above normal capex. Customer deposits were $78M (Apr 2026)
+  operating_cash_needed: 137  # not spare: $78M customers' deposits (Apr 2026, 10-K note 9) + ~$45M left on the three-hub project above normal capex [Inference] + ~$14M spent on 0.44M shares between Oct 24 and Nov 10 (share counts, 10-Q; price ~$31 [Inference]), because diluted_shares_m already uses the lower count
   minority_interest: 12
   non_operating_assets: 0
 
@@ -45,19 +45,19 @@ history:
   - {year: 2026, revenue: 2127, net_income: 102, dividends: 38, buybacks_net: 51, equity_end: 1050, d_and_a: 47, capex: 76, sbc: 16, interest_expense: 0, other_adjustments: 14}
 
 assumptions:
-  normalized_owner_earnings: 80    # UNLEVERED [Inference]: operating profit $118M x 0.74 = $87M + D&A $50M - capex $57M (maintenance plus some new stores).
-                                   # $118M = adjusted TTM $135M - ~$9M for the weaker Q3 FY2027 guide - ~$8M of "one-off" charges that recur. SBC stays a cost.
+  normalized_owner_earnings: 78    # UNLEVERED [Inference]: operating profit $115M x 0.74 = $85M + D&A $50M - capex $57M. $115M = middle of a clean FY2026 ($131M) and the likely FY2027 ($99M).
+                                   # Clean FY2026: adjusted $150.7M - $5.6M warranty release - $5.7M one-time casegoods profit - $8M of charges that recur. SBC stays a cost.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.26
-  growth_1_5: 0.03                 # [Inference] some housing recovery; sales have only kept up with inflation since FY2016
-  growth_6_10: 0.03
-  terminal_growth: 0.02
+  growth_1_5: 0.015                # [Inference] prices only. Adjusted operating profit grew about 1% a year FY2016-26 even with $535M of growth spending
+  growth_6_10: 0.015
+  terminal_growth: 0.015
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.75               # the other 25% (~$20M a year) buys dealers and opens stores; actual spend in FY2022-26 was about $70M a year
+  payout_ratio: 1.0                # no paid growth in the value: buying dealers is treated as worth what it costs, no more
   holding_years: 5
-  exit_ev_oe: 10                   # fair for 3% growth at a 10% cost of capital
+  exit_ev_oe: 10                   # information only (expected return)
   margin_of_safety: 0.30
   buy_price_override:

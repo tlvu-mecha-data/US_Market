@@ -1,5 +1,16 @@
 
 
+## 2026-12-29 — LZB (La-Z-Boy) — second look by another session (Duet): Watch, average business, buy $22.17 → $18.41, wait
+
+- Two verdicts: an average business, steadier than most furniture makers; at $22.12 (Dec 29 close) wait. Fair value $26.30 (weak $16, this year as the new normal $20, good $36), MOS 30%.
+- Why it was checked: dropping the 20%-a-year test had lifted the buy price from $18.22 to $22.17, and the stock closed five cents under it.
+- Why the number is lower: fair value grew 3% a year for free (−$2.50), although the study found each dollar of growth spending adds 2-5 cents; customers' deposits and cash already spent on shares counted as spare (−$0.84); normal operating profit $118M → $115M (−$0.43).
+- Against rivals: average margin 7.5% over eight years, fifth of seven; same-store orders −1% last quarter, against +2% at Havertys and +14% at Arhaus. Flexsteel's 9.3% margin is 7.5% without tariff refunds.
+- What the price says: $22.12 pays for about $96M of operating profit for good, close to what this year should bring (~$99M clean).
+- Lesson: the old return test took the cost of growth off cash, fair value never did. Now that fair value alone sets the price, check that growth in it is paid for.
+- To learn from: if the operating margin gets back to 6.7% or more, a share is worth ~$32 and this was too careful.
+- Review: Q3 FY2027 results, about mid-February 2027.
+
 ## 2026-12-29 — WGO (Winnebago Industries) — full ten-year study (Duet), buy-zone list: Watch, average business, buy $24.51 → $16.34, wait
 
 - Two verdicts: an average business, weaker than it was; at $23.97 (Dec 29, during the day) wait, close to Too hard. Fair value $27.24 (keeps losing ground $9, stays like the last three years $19, normal recovery $38, old margins return $69), MOS 40%.

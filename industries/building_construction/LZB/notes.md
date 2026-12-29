@@ -15,3 +15,8 @@
 - Result: Watch, buy price $21.40 -> $18.22 (price $22.46). research.md rewritten.
 - Claude Doc of 2026-12-23 updated 2026-12-24 to $18.22 at Murphy's ask (same link).
 - Next: Q3 FY2027 results, about mid-February 2027.
+
+## 2026-12-29 second look (Duet, for Murphy)
+- Read: 10-K FY2026 and FY2025, 10-Q Oct 24 2026, releases FY2024, FY2026, Q1 and Q2 FY2027, three calls, 8-K Dec 7, SEC filing list, six rivals on Webull, Ethan Allen and Arhaus releases, housing and furniture-store figures for November.
+- Result: average business, wait. Fair value $31.67 -> $26.30, buy $22.17 -> $18.41 (price $22.12). Growth had been free in fair value; customers' deposits counted as spare; $5.7M one-time casegoods profit in the base.
+- Next: Q3 FY2027 results, about mid-February 2027.

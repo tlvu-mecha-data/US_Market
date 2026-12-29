@@ -23,7 +23,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $88.88 | 2026-12-29 | $165.22 | **$99.13** | 10.3% below | 46.2% below | 99.5% | 73.9% | P/B 2.92x | 2026-12-24 |
 | ✅ | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $14.90 | 2026-12-29 | $25.86 | **$15.52** | 4.0% below | 42.4% below | 39.6% | 11.0% | P/B 1.40x | 2026-12-25 |
 | ✅ | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $28.89 | 2026-12-29 | $50.01 | **$30.01** | 3.7% below | 42.2% below | 16.2% | 24.2% | P/B 0.77x | 2026-12-24 |
-| ✅ | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.12 | 2026-12-29 | $31.67 | **$22.17** | 0.2% below | 30.2% below | 14.2% | -1.6% | EV/OE 9.0x | 2026-12-24 |
 | ✅ | [BFAM](../industries/business_services/BFAM/research.md) | business_services | neutral | $46.92 | 2026-12-29 | $72.34 | **$47.02** | 0.2% below | 35.1% below | 9.2% | 64.8% | EV/OE 11.4x | 2026-12-21 |
 |  | [VEON](../industries/telecom_cable/VEON/research.md) | telecom_cable | neutral | $73.92 | 2026-12-28 | $119.55 | **$71.73** | 3.1% above | 38.2% below | — | — | EV/OE 11.4x | 2026-12-22 |
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.25 | 2026-12-28 | $71.03 | **$49.72** | 3.1% above | 27.8% below | 12.5% | — | P/B 1.00x | 2026-12-25 |
@@ -93,6 +92,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VICI](../industries/real_estate/VICI/research.md) | real_estate | neutral | $24.25 | 2026-12-28 | $31.09 | **$20.21** | 20.0% above | 22.0% below | 10.5% | 15.3% | EV/OE 13.0x | 2026-12-22 |
 |  | [AIG](../industries/insurance/AIG/research.md) | insurance | neutral | $77.83 | 2026-12-28 | $92.57 | **$64.80** | 20.1% above | 15.9% below | 9.0% | — | P/B 1.06x | 2026-12-22 |
 |  | [MLKN](../industries/building_construction/MLKN/research.md) | building_construction | neutral | $13.47 | 2026-12-28 | $17.25 | **$11.21** | 20.1% above | 21.9% below | — | — | EV/OE 11.4x | 2026-12-22 |
+|  | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.12 | 2026-12-29 | $26.30 | **$18.41** | 20.2% above | 15.9% below | 14.2% | -1.6% | EV/OE 9.8x | 2026-12-29 |
 |  | [ICFI](../industries/business_services/ICFI/research.md) | business_services | neutral | $78.28 | 2026-12-28 | $92.94 | **$65.06** | 20.3% above | 15.8% below | 9.7% | 21.5% | EV/OE 12.3x | 2026-12-22 |
 |  | [WEX](../industries/business_services/WEX/research.md) | business_services | neutral | $180.34 | 2026-12-28 | $213.87 | **$149.71** | 20.5% above | 15.7% below | — | — | EV/OE 13.9x | 2026-12-23 |
 |  | [WTM](../industries/insurance/WTM/research.md) | insurance | neutral | $2,028.65 | 2026-12-28 | $2,242.77 | **$1,682.08** | 20.6% above | 9.5% below | 12.1% | 29.0% | P/B 0.90x | 2026-12-22 |
