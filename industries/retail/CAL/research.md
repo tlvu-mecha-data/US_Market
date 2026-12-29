@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | swings from −68% to +68%. Ten-year profit over average equity is about **7%** |
 | Earned per $1 kept | fails: about $793M went into buying brands, and profit without one-offs is lower than in fiscal 2015 |
 
-> Claude Doc: not made yet (text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/BcBm6FiR8ZhJYPRK5SamNh (made Dec 29, 2026)
 >
 > Labels: **[Fact]** company filing or release · **[Inference]** our reasoning · **[Reference]** third party, not verified · **[Guess]** our assumption.
 > USD millions unless noted. Years are the company's own: "fiscal 2025" is the year ended Jan 31, 2026.
