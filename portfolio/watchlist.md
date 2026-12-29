@@ -25,7 +25,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 | ✅ | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $28.89 | 2026-12-29 | $50.01 | **$30.01** | 3.7% below | 42.2% below | 16.2% | 24.2% | P/B 0.77x | 2026-12-24 |
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.25 | 2026-12-28 | $71.03 | **$49.72** | 3.1% above | 27.8% below | 12.5% | — | P/B 1.00x | 2026-12-25 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $32.61 | 2026-12-28 | $44.07 | **$30.85** | 5.7% above | 26.0% below | 17.9% | — | EV/OE 10.8x | 2026-12-24 |
-|  | [MMS](../industries/business_services/MMS/research.md) | business_services | neutral | $60.59 | 2026-12-28 | $86.66 | **$56.33** | 7.6% above | 30.1% below | 16.7% | 32.3% | EV/OE 11.3x | 2026-12-21 |
 |  | [G](../industries/business_services/G/research.md) | business_services | neutral | $43.27 | 2026-12-28 | $56.48 | **$39.54** | 9.4% above | 23.4% below | 23.8% | — | EV/OE 13.6x | 2026-12-23 |
 |  | [BLX](../industries/banks/BLX/research.md) | banks | neutral | $49.76 | 2026-12-28 | $60.57 | **$45.43** | 9.5% above | 17.8% below | 12.9% | 49.3% | P/B 1.17x | 2026-12-23 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | headwind | $50.53 | 2026-12-28 | $76.67 | **$46.00** | 9.8% above | 34.1% below | 4.9% | 17.4% | EV/OE 8.1x | 2026-12-25 |
@@ -457,6 +456,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SYK](../industries/medical_devices/SYK/research.md) | medical_devices | tailwind | $299.24 | 2026-12-28 | $289.58 | **$202.70** | 47.6% above | 3.3% above | 16.4% | 23.9% | EV/OE 22.6x | 2026-12-18 |
 |  | [GIC](../industries/business_services/GIC/research.md) | business_services | neutral | $45.47 | 2026-12-28 | $41.05 | **$30.79** | 47.7% above | 10.8% above | 26.4% | 1.5% | EV/OE 18.4x | 2026-12-22 |
 |  | [PGR](../industries/insurance/PGR/research.md) | insurance | neutral | $231.10 | 2026-12-28 | $223.31 | **$156.31** | 47.8% above | 3.5% above | 26.8% | 35.6% | P/B 3.88x | 2026-12-18 |
+|  | [MMS](../industries/business_services/MMS/research.md) | business_services | headwind | $60.75 | 2026-12-29 | $63.19 | **$41.07** | 47.9% above | 3.9% below | 16.7% | 33.3% | EV/OE 11.5x | 2026-12-29 |
 |  | [WTBA](../industries/banks/WTBA/research.md) | banks | neutral | $25.11 | 2026-12-28 | $24.25 | **$16.97** | 48.0% above | 3.6% above | — | — | P/B 1.58x | 2026-12-23 |
 |  | [GEHC](../industries/medical_devices/GEHC/research.md) | medical_devices | tailwind | $80.40 | 2026-12-28 | $77.60 | **$54.32** | 48.0% above | 3.6% above | 23.1% | 3.1% | EV/OE 19.1x | 2026-12-22 |
 |  | [WAY](../industries/it_services/WAY/research.md) | it_services | neutral | $27.85 | 2026-12-28 | $26.88 | **$18.81** | 48.0% above | 3.6% above | — | — | EV/OE 23.1x | 2026-12-22 |

@@ -1,6 +1,20 @@
 
 
 
+## 2026-12-29 — MMS (Maximus) — full ten-year study (Duet), buy price watch file: Watch, good but not great business, buy $56.33 → $41.07, wait
+
+- Two verdicts: a good business, not a great one; at $60.75 (Dec 29 close) wait. Fair value $63.19 (weak $32.27, base $68.61, good $96.04), MOS 35% for debt and one very large contract up for bids.
+- Why it looks cheap: 8x last year's profit, 11.7% operating margin against 8-10% at SAIC, ICF, Booz Allen and CACI, about 89% of rebids kept, 18% fewer shares than in 2019.
+- Why it isn't: $75M of VA bonuses ended in July; a normal year is ~$6.40 a share, not $7.27. Sales without disposals -3.2%, orders half of sales.
+- The swing: veterans' exams, about a fifth of sales and by our estimate a third of profit. Bids are due Jan 22, 2027, without bonuses. No change is worth ~$77 a share, losing it all ~$45.
+- Against rivals: cheapest solid earner of the group, but Leidos, CACI and SAIC still grow.
+- Missed on Dec 21: $1.6B of unpaid bills sold to a bank in the year (~$180M out on average, our estimate), up to $50M more for Agile Defense, the data breach case.
+- Money: ~14 cents per kept dollar. $462M of buybacks in 2025 at ~$80, none at $51-59 last summer. Bonuses ignore return on capital.
+- Lesson: read the note on receivables sold. Late payment and bill sales together hid how much cash the business was short.
+- Lesson: ask how long each big contract really runs. The VA one was described as ten years and has been rebid twice since 2024.
+- To learn from: if it keeps its exam share near today's price and orders go above sales, it is worth $77 to $96 and this was too careful.
+- Review: Q1 FY2027 results, early February 2027; then the VA award, expected in spring.
+
 ## 2026-12-29 — VEON (VEON Ltd.) — full study (Duet), buy price watch file: Watch at $71.73 → Too hard, reference price $23.85
 
 - Two verdicts: an average business; at $75.31 (Dec 29 close) too hard, don't buy. Fair value ~$43 (weak: nothing after debt, good ~$104), MOS 45%.
