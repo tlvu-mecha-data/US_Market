@@ -1,5 +1,7 @@
 # TDY — Teledyne Technologies Incorporated
 
+> **Current buy price: $314.68** (2026-12-29: fair value $449.54 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense (digital imaging incl. FLIR thermal cameras and sensors; test and measurement instruments; aerospace and defense electronics; engineered systems) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $449.54 (10% discount rate) |
-| Buy price (USD/share) | **$294.18** (20%-a-year price; intrinsic less 30% is $314.68; price $675.84, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$294.18** (20%-a-year price; intrinsic less 30% is $314.68; price $675.84, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~8–9% GAAP since FLIR (goodwill-heavy) [Inference] |
 | $ earned per $1 retained | Fails on EPS: $10.73 (2019) → $18.88 (2025) on ~$92 a share retained (no dividend) ≈ 9c; FLIR (2021) was paid partly in shares. Market value passes: ~$346 → $676 [Inference] |

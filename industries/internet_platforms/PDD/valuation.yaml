@@ -57,7 +57,6 @@ assumptions:
   payout_ratio: 0.4                # 80% kept as cash, counted at half
   holding_years: 5
   exit_ev_oe: 8                    # today's multiple when the cash is counted at half
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 44.70        # 20% a year in data/cash_model.py, base case. Reference only
+  buy_price_override:
   expected_return_override: 0.043  # base case of the same model

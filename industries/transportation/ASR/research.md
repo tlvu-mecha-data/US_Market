@@ -1,5 +1,7 @@
 # ASR — Grupo Aeroportuario del Sureste
 
+> **Current buy price: $73.75** (2026-12-29: fair value $105.36 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (airport concessions) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/ADS) | $105.36 |
-| Buy price (USD/ADS) | **$60.68** (20%-a-year price; close $249.72 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$60.68** (20%-a-year price; close $249.72 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~22-29% 2022-2025 (equity approximate, in USD at 20.06 MXN) |
 | $ earned per $1 retained | ~20 cents or more: EPS MXN 19.95 (2021) to 34.96 (2025) on ~MXN 70/share kept before the 2025 special dividend. Borderline pass |

@@ -1,12 +1,14 @@
 # TFX — Teleflex Incorporated
 
+> **Current buy price: $66.31** (2026-12-29: fair value $94.73 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices (hospital catheters, surgical and vascular devices) |
 | Exchange | NYSE (S&P 400) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$45.82** (20%-a-year price; intrinsic $94.73) vs $162.71 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$45.82** (20%-a-year price; intrinsic $94.73) vs $162.71 (Webull close 2026-12-21) |
 | Expected return at today's price | about −2%/yr on our numbers |
 | Risk | Medium |
 

@@ -50,6 +50,5 @@ assumptions:
   payout_ratio: 0.85                 # dividend ~28% of owner earnings; the rest builds up, is bought back or goes into deals like Fuel50
   holding_years: 5
   exit_ev_oe: 6                      # about today's 5.8. Was 8
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

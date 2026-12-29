@@ -65,6 +65,5 @@ assumptions:
   payout_ratio: 0.9                # [Fact-based] 2026: dividends + buybacks > 90% of free cash flow (Q3 2026 release)
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] below WM's ~25x today; a steady landfill owner has rarely traded under ~18x
-  target_return: 0.20
   margin_of_safety: 0.25           # low business risk
   buy_price_override:

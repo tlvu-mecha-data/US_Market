@@ -1,5 +1,7 @@
 # CIVB — Civista Bancshares, Inc.
 
+> **Current buy price: $18.56** (2026-12-29: fair value $26.51 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Sandusky, Ohio; $4.3B of assets; 44 branches in Ohio, southeast Indiana and northern Kentucky) |
@@ -9,7 +11,7 @@
 | Claude Doc | https://claude.ai/artifact/Bz6vuEi11B5DmyVWnyhgWD |
 | Status | **Watch**: wait |
 | Value (USD/share) | $26.51 base (bear $19.41, bull $34.14), for someone happy with 10% a year |
-| **Buy price (USD/share)** | **$16.74** (the old buy price was $18.47). Price $24.53 at the 2026-12-28 close, 47% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.74** (the old buy price was $18.47). Price $24.53 at the 2026-12-28 close, 47% above |
 | Risk / margin of safety | Medium / 30% (was 25%). The 20%-a-year rule sets the price; the margin alone gives $18.56 |
 | ROE on start-of-year common book | 12.8% / 8.5% / 10.5% in 2023 / 24 / 25; **10.3%** a year over 2016–25; normal now ~9.7% |
 | $ earned per $1 kept (per share) | **$0.10** over 2015–25 as reported, $0.09 on normal profit. **Zero since 2021.** Fails the $0.20 test |

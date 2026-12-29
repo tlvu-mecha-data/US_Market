@@ -1,5 +1,7 @@
 # SU — Suncor Energy Inc.
 
+> **Current buy price: $29.99** (2026-12-29: fair value $42.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (integrated oil sands, refining, Petro-Canada retail) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $42.84 (10% discount rate) |
-| Buy price (USD/share) | **$25.91** (the 20%-a-year price; intrinsic less 30% is ~$29.99; price $66.55, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.91** (the 20%-a-year price; intrinsic less 30% is ~$29.99; price $66.55, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~9–19% in 2021–25 [Inference: Webull] |
 | $ earned per $1 retained | n/a (2020 loss year); since 2021 Suncor paid out nearly all it earned (dividends + buybacks) [Fact: Webull] |

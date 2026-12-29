@@ -58,6 +58,5 @@ assumptions:
   payout_ratio: 0.7                # [Fact-based] regular dividend $0.60/share ($2.4B) plus supplemental dividends in good years
   holding_years: 5
   exit_ev_oe: 8                    # [Inference] carmakers trade at 5-8x earnings through the cycle
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

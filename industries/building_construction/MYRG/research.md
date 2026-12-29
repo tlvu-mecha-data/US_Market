@@ -1,5 +1,7 @@
 # MYRG — MYR Group Inc.
 
+> **Current buy price: $130.76** (2026-12-29: fair value $186.80 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (electrical contractor: power lines, substations, commercial wiring) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $175.00 |
-| Buy price (USD/share) | **$105.09** (20%-a-year price; intrinsic less 30% is $122.50; close $315.02 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$105.09** (20%-a-year price; intrinsic less 30% is $122.50; close $315.02 on 2026-12-19) |
 | Risk / margin of safety | Medium (contractor) / 30% |
 | ROE on start-of-year equity | ~15-18% 2021-2023, ~5% 2024 (losses on some jobs), ~20% 2025, ~29% TTM; equity years approximate |
 | $ earned per $1 retained | ~16 cents (EPS $3.48 in 2020 to $7.53 in 2025 on ~$24.6/share kept, no dividend); ~36 cents on TTM EPS $12.31. Mixed |

@@ -1,5 +1,7 @@
 # T — AT&T Inc.
 
+> **Current buy price: $10.72** (2026-12-29: fair value $15.31 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | telecom_cable |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $15 |
-| Buy price (USD/share) | **$2.83** on the EV method (close $23.57 on 2026-12-21); shareholder cross-check ~$12-15 |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.83** on the EV method (close $23.57 on 2026-12-21); shareholder cross-check ~$12-15 |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 10.7% (2021-25: 12.4%, −5.1%, 14.8%, 10.6%, 21.0%; 2025 lifted by a gain) |
 | Return on capital | ~8% after tax (2025 operating profit $24.2B × 78% ÷ start-of-year equity + debt + minority − cash ≈ $240B) |

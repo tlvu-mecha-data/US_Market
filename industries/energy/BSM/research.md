@@ -1,5 +1,7 @@
 # BSM — Black Stone Minerals, L.P.
 
+> **Current buy price: $5.98** (2026-12-29: fair value $9.97 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (oil and gas mineral and royalty rights) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/unit) | $9.97 |
-| Buy price (USD/unit) | **$5.43** (20%-a-year price; intrinsic less 40% is $5.98; close $13.02 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/unit) | **$5.43** (20%-a-year price; intrinsic less 40% is $5.98; close $13.02 on 2026-12-19) |
 | Risk / margin of safety | High (gas prices) / 40% |
 | ROE on start-of-year equity | ~25-50% (small book value after years of payouts); not a useful guide here |
 | $ earned per $1 retained | Not meaningful: it pays out about everything it earns, sometimes more |

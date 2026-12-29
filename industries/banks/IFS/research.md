@@ -1,12 +1,14 @@
 # IFS — Intercorp Financial Services Inc.
 
+> **Current buy price: $40.03** (2026-12-29: fair value $57.19 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $57.19 (10% discount rate, normal-cycle ROE 14.5%) |
-| Buy price (USD/share) | **$34.70** (price $46.96 on 2026-12-23; 20%-a-year price $34.70) |
+| Old buy price, before 2026-12-29 (USD/share) | **$34.70** (price $46.96 on 2026-12-23; 20%-a-year price $34.70) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 16.0% |
 | $ earned per $1 retained (per share, last 5y) | 46.8% — passes in PEN: EPS PEN 7.64 (2016) to PEN 17.30 (2025) while book per share rose PEN 45.63 to PEN 111.17. Webull shows no dividend for 2016-18 (0 used; the company did pay in those years per general knowledge, not checked). DPS from Webull's annual income statements, in PEN. |

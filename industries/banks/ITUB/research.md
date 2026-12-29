@@ -1,5 +1,7 @@
 # ITUB — Itaú Unibanco Holding S.A. (ADR)
 
+> **Current buy price: $3.49** (2026-12-29: fair value $5.36 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Brazil; about 16% of loans in Chile, Uruguay, Paraguay and Colombia) |

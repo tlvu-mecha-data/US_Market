@@ -1,5 +1,7 @@
 # NX — Quanex Building Products
 
+> **Current buy price: $10.77** (2026-12-29: fair value $16.56 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (window and door components) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $16.56 |
-| Buy price (USD/share) | **$4.19** (20%-a-year price; close $15.35 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$4.19** (20%-a-year price; close $15.35 on 2026-12-19) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~12% FY2022, ~10% FY2023, ~4% FY2024, loss FY2025, ~6% FY2026 (equity approximate) |
 | $ earned per $1 retained | Fails: profit about where it was in FY2021 after a debt-funded purchase (Tyman) |

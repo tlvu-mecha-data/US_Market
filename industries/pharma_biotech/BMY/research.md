@@ -1,5 +1,7 @@
 # Bristol-Myers Squibb Company (BMY) — research
 
+> **Current buy price: $30.09** (2026-12-29: fair value $42.98 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: pharma_biotech (neutral) · Outcome: **Watch, buy price $14.41** (price $55.75, Webull close 2026-12-21)
 
 Filing check 2026-12-22: buy price $14.41 (was $15.23) after taking out interest on spare cash that was counted twice; intrinsic about $42.98; about -3% a year at the Dec 21 price.

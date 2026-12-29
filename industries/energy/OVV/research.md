@@ -1,5 +1,7 @@
 # OVV — Ovintiv Inc.
 
+> **Current buy price: $35.70** (2026-12-29: fair value $59.51 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (oil and gas producer: Permian, Anadarko, Montney) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $59.51 (mid-cycle prices) |
-| Buy price (USD/share) | **$29.32** (20%-a-year price; close $56.24 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$29.32** (20%-a-year price; close $56.24 on 2026-12-19) |
 | Risk / margin of safety | High / 40% (commodity price taker; $6.1B loss in 2020) |
 | ROE on start-of-year equity | ~10-11% in 2024-25 [Inference: net income $1.1-1.2B on ~$10.5-11.5B equity] |
 | $ earned per $1 retained | n/a (2020 base year: $6.1B loss) |

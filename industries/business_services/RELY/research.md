@@ -1,5 +1,7 @@
 # Remitly Global, Inc. (RELY) — research
 
+> **Current buy price: $17.47** (2026-12-29: fair value $26.88 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Watch**, buy price **$15.21** · price $26.47 (Dec 22 close) · intrinsic $26.88 · 6.3% a year at today's price · Industry: business_services
 
 Lean deep dive (Duet, from the gap queue, over-$300M industrials/business services). Numbers: Webull quarterly income statements Q4 2025-Q3 2026, cash flow FY2024-25, balance sheet 30 Sep 2026, Dec 23 snapshot. Filings not read.

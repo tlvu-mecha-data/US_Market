@@ -107,7 +107,6 @@ assumptions:
   payout_ratio:
   holding_years: 5
   exit_ev_oe: 15                # conservative: ≤ company's own 10-year median and the industry's
-  target_return: 0.20
   margin_of_safety:             # blank → by risk
   buy_price_override:           # optional manual buy price; warns if above the rule
 

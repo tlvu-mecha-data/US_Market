@@ -1,12 +1,14 @@
 # BTI — British American Tobacco p.l.c. (ADR, 1 ADR = 1 share)
 
+> **Current buy price: $21.55** (2026-12-29: fair value $30.79 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (tobacco: Lucky Strike, Dunhill, Newport, Camel, Vuse vapes, glo heated tobacco, Velo pouches) |
 | Listing | NYSE ADR; main listing London |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$17.40** (20%-a-year price; intrinsic $30.79) vs $56.87 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$17.40** (20%-a-year price; intrinsic $30.79) vs $56.87 (Webull close 2026-12-21) |
 | Expected return at today's price | about 0.5%/yr (the dividend is offset by our assumption that the EV multiple falls to 10x) |
 | Risk | Medium |
 

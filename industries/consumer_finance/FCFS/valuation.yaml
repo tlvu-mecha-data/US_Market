@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.60                # [Fact] dividend $1.84/yr (~20% of EPS) + buybacks $250m in 9M 2026
   holding_years: 5
   exit_ev_oe: 15                    # [Guess] steady, counter-cyclical, but leveraged 2.7x EBITDA and exposed to Mexico
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

@@ -63,5 +63,4 @@ assumptions:
   payout_ratio: 0.90               # [Fact] dividends + buybacks were above net income 2020-2025; little reinvestment needed
   holding_years: 5
   exit_ev_oe: 12                   # [Inference] today ~12.4x unlevered OE; insurer/PBM peers trade low on politics
-  target_return: 0.20
   margin_of_safety:                # blank -> 40% (high risk)

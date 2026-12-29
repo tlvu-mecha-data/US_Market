@@ -1,12 +1,14 @@
 # PNTG — The Pennant Group, Inc.
 
+> **Current buy price: $16.99** (2026-12-29: fair value $24.28 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (home health, hospice, senior living) |
 | Exchange | Nasdaq (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$8.95** (20%-a-year price; intrinsic $24.28) vs $34.71 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$8.95** (20%-a-year price; intrinsic $24.28) vs $34.71 (Webull close 2026-12-21) |
 | Expected return at today's price | about −1%/yr on our numbers |
 | Risk | Medium |
 

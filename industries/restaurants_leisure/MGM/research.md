@@ -1,5 +1,7 @@
 # MGM — MGM Resorts International
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (casino resorts: Las Vegas Strip, US regional, Macau via ~56%-owned MGM China, BetMGM online JV, Japan (Osaka) project) |

@@ -1,5 +1,7 @@
 # Humana (HUM) — research
 
+> **Current buy price: $314.93** (2026-12-29: fair value $524.89 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/Q8VbvhTAe25BuqKxwbq7mr
 
 ## 1. The answer

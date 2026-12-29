@@ -1,12 +1,14 @@
 # ORI — Old Republic International Corporation
 
+> **Current buy price: $28.88** (2026-12-29: fair value $38.50 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $38.50 (10% discount rate, normal-cycle ROE 14.0%) |
-| Buy price (USD/share) | **$25.84** (price $37.92 on 2026-12-19; 20%-a-year price $25.84) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.84** (price $37.92 on 2026-12-19; 20%-a-year price $25.84) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 15.1% |
 | $ earned per $1 retained (per share, last 5y) | 100.5% — not meaningful: most profit is paid out as regular and special dividends plus buybacks (DPS incl. specials approximate). |

@@ -1,5 +1,7 @@
 # Empire State Realty Trust (ESRT) — research
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Too hard** (leverage; reference value ~$1.96 per share, no 20%-a-year price) · price $5.37 (Dec 22 close) · Industry: real estate (NYC office, headwind)
 
 Lean deep dive (Duet, consumer large lane, overflow from the mid/small financials queue). Numbers: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot; Q3 2026 results 8-K (SEC, Nov 2, 2026). TODO: AFFO and recurring leasing capex from the supplemental package.

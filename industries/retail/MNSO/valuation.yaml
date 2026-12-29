@@ -52,7 +52,7 @@ assumptions:
   payout_ratio: 0.6                # 40% kept to pay for the growth
   holding_years: 5
   exit_ev_oe: 11
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 6.74         # data/value_model.py: takes the money kept for growth out of value; the tool does not
+  intrinsic_value_override: 11.23   # research.md and data/value_model.py: takes the money kept for growth out of value
+  buy_price_override:
   expected_return_override: 0.13   # same model at $9.62

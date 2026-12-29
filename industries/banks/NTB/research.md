@@ -1,12 +1,14 @@
 # NTB — The Bank of N.T. Butterfield & Son Limited
 
+> **Current buy price: $39.56** (2026-12-29: fair value $56.52 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $56.52 (10% discount rate, normal-cycle ROE 17.0%) |
-| Buy price (USD/share) | **$32.89** (price $50.96 on 2026-12-23; 20%-a-year price $32.89) |
+| Old buy price, before 2026-12-29 (USD/share) | **$32.89** (price $50.96 on 2026-12-23; 20%-a-year price $32.89) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 22.2% |
 | $ earned per $1 retained (per share, last 5y) | 24.5% — passes: EPS $1.18 (2016, listing year with a $58m deduction from common profit) or $2.76 (2017) to $5.47 (2025) on ~$16 kept per share, while the share count fell by a quarter. DPS from Webull's annual income statements (2016 shows $0.10, the listing year). |

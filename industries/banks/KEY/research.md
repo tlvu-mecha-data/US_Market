@@ -1,12 +1,14 @@
 # KEY — KeyCorp
 
+> **Current buy price: $14.33** (2026-12-29: fair value $20.48 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $20.48 (10% discount rate) |
-| Buy price (USD/share) | **$12.53** (price $17.90 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.53** (price $17.90 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | GAAP (Webull): 7.7% (FY2020), 14.8%, 12.4%, 6.9%, -1.0% (FY2024, bond-sale loss), 9.5% (FY2025); ROTCE 15.1% in Q3 2026 [Fact, release] |
 | $ earned per $1 retained | Fails: EPS $1.27 (FY2020) to $1.52 (FY2025) while GAAP book per share stayed ~$18.5; bond losses and the 2024 repositioning ate retained earnings |

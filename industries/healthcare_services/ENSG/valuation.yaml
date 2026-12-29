@@ -137,6 +137,5 @@ assumptions:
                                    # 12% growth at 15% keeps ~80% of earnings in the business
   holding_years: 5
   exit_ev_oe: 22                   # [Guess] still growing ~8-10%/yr in 2031; today ~29x
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk
   buy_price_override:

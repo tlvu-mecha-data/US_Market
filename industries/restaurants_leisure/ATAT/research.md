@@ -1,12 +1,14 @@
 # ATAT — Atour Lifestyle Holdings (ADS)
 
+> **Current buy price: $23.28** (2026-12-29: fair value $38.81 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (hotels in China, plus pillows and bedding) |
 | Exchange | Nasdaq ATAT, 1 ADS = 3 Class A shares |
 | Updated | 2026-12-25 (full deep dive since the 2022 listing, with figures back to 2019, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait** |
-| Buy price (USD/ADS) | **$22.42** (was $28.95). Price $38.13 on Dec 24, about 70% above |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$22.42** (was $28.95). Price $38.13 on Dec 24, about 70% above |
 | Intrinsic value (USD/ADS) | **~$39** base · ~$20 weak case · ~$58 good case |
 | Expected return at $38.13 | ~7% a year before US tax; ~13% if the share keeps today's multiple |
 | Risk / margin of safety | high / 40% |

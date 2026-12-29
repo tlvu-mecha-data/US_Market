@@ -1,12 +1,14 @@
 # TPR — Tapestry, Inc.
 
+> **Current buy price: $64.69** (2026-12-29: fair value $92.42 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | apparel_luxury |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $92.42 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$55.48** (price $121.13 on 2026-12-18; 20%-a-year price $55.48) |
+| Old buy price, before 2026-12-29 (USD/share) | **$55.48** (price $121.13 on 2026-12-18; 20%-a-year price $55.48) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 57.5%  |
 | $ earned per $1 retained | n/a (company, 2021–2026); per share 36c (2020-25; passes) |

@@ -1,12 +1,14 @@
 # SPB — Spectrum Brands Holdings, Inc.
 
+> **Current buy price: $31.85** (2026-12-29: fair value $49.00 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (pet care, home and garden, small appliances) |
 | Exchange | NYSE (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$25.70** (20%-a-year price; intrinsic $49.00) vs $69.34 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$25.70** (20%-a-year price; intrinsic $49.00) vs $69.34 (Webull close 2026-12-21) |
 | Expected return at today's price | about 2%/yr |
 | Risk | High |
 

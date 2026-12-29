@@ -1,5 +1,7 @@
 # SBH — Sally Beauty Holdings, Inc.
 
+> **Current buy price: $12.94** (2026-12-29: fair value $19.90 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (Sally Beauty stores for hair colour and care, and CosmoProf/Beauty Systems Group supplies for salons; ~$3.7B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~2x the buy price**) |
 | Intrinsic value (USD/share) | $19.90 (10% discount rate) |
-| Buy price (USD/share) | **$8.39** (20%/yr price; intrinsic less 35% is $12.94; price $16.64, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.39** (20%/yr price; intrinsic less 35% is $12.94; price $16.64, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | 43% avg FY2022–26 (equity was near zero in FY2020; ~25% in FY2026) |
 | $ earned per $1 retained | **Fails**: −5.6 cents (FY2021–26; $714M kept, mostly used to cut debt, net income $240M → $200M) |

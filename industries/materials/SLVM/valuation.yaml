@@ -9,7 +9,7 @@ name: Sylvamo Corp.
 industry: materials
 type: operating
 status: too_hard
-too_hard_reason: shrinking paper market, profit down by half, net debt about 6x owner earnings, 20%-a-year price below zero
+too_hard_reason: shrinking paper market, profit down by half, net debt about 6x owner earnings, too much debt for a dependable price
 risk: high
 tailwind: headwind
 updated: '2026-12-22'
@@ -52,6 +52,5 @@ assumptions:
   payout_ratio: 0.9
   holding_years: 5
   exit_ev_oe: 9
-  target_return: 0.2
   margin_of_safety: 0.4
   buy_price_override: null

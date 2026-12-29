@@ -1,12 +1,14 @@
 # ONB — Old National Bancorp
 
+> **Current buy price: $15.99** (2026-12-29: fair value $22.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $22.84 (10% discount rate, normal-cycle ROE 10.5%) |
-| Buy price (USD/share) | **$15.18** (price $21.18 on 2026-12-19; 20%-a-year price $15.18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.18** (price $21.18 on 2026-12-19; 20%-a-year price $15.18) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 9.3% |
 | $ earned per $1 retained (per share, last 5y) | 8.0% — fails per share 2020-25 (~8c: EPS $1.36 to $1.79 on ~$5.4 kept); mergers diluted owners. DPS approximate. |

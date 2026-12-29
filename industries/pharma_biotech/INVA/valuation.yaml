@@ -55,7 +55,7 @@ assumptions:
   payout_ratio: 1.0
   holding_years: 5
   exit_ev_oe: 6
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 9.76         # price for 20% a year in the parts model; 40% margin of safety gives $10.05
+  intrinsic_value_override: 16.75   # research.md: base case of the parts model
+  buy_price_override:
   expected_return_override: 0.033  # same model, at $18.69

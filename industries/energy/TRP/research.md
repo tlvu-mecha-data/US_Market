@@ -1,5 +1,7 @@
 # TRP — TC Energy Corporation
 
+> **Current buy price: $23.09** (2026-12-29: fair value $32.99 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (natural gas pipelines in Canada, the US and Mexico; Bruce Power nuclear stake; gas storage) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (effectively not buyable on our rules) |
 | Intrinsic value (USD/share) | $32.99 (9% discount rate) |
-| Buy price (USD/share) | **$0.98** (the 20%-a-year price; intrinsic less 30% is ~$23.09; price $67.44, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$0.98** (the 20%-a-year price; intrinsic less 30% is ~$23.09; price $67.44, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~8–12% on common equity in good years; low in 2021–22 (Keystone XL and Coastal GasLink write-downs) [Inference: Webull] |
 | $ earned per $1 retained | n/a: dividends near or above earnings most years; growth funded by debt, asset sales and partners [Fact: Webull; Inference] |

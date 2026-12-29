@@ -1,5 +1,16 @@
 
 
+## 2026-12-29 — Rule change: the 20%-a-year return target is dropped
+
+- **Decision (owner, 2026-12-29):** no yearly return target any more. Every industry is different, and 20% a year is very hard to find. What we
+  want is a good business, compared within its own industry, at a good price with a margin of safety.
+- **New buy price:** fair value × (1 − margin of safety), 30% by default, 25% for low risk, 40% or more for high risk. The "20 cents per $1 kept" test stays.
+- **What moved:** every company with a valuation file was worked out again. Buy prices in the entries below are the ones of that day; current ones are in `watchlist.md`.
+- **Fair value from the full study instead of the tool** (`intrinsic_value_override`): CHA, GRVY, INVA, MNSO, SYF, TCOM, TUYA, UBER, YALA.
+  The tool counts cash inside a company in full, or does not weigh a known threat; those studies did.
+- **Verdicts were not changed.** A name at or under its new buy price needs a second look before it can become a buy.
+
+
 ## 2026-12-29 — ABEV (Ambev) — full ten-year deep dive (Duet): Watch, buy $1.93 → $1.04, wait, close to Too hard
 
 - Price $2.59 (Dec 28 close), 148% above. Value $1.60, MOS 35%, risk high, about 1% a year in dollars after Brazilian tax at a 13x exit, 5% if today's 16.3x holds, 14% in the good case, -11% in the weak one. The 20%-a-year price is $1.23.

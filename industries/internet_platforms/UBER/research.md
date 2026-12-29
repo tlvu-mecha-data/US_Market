@@ -1,12 +1,14 @@
 # UBER — Uber Technologies
 
+> **Current buy price: $41.10** (2026-12-29: fair value $68.50 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms (rides, food delivery, freight; about 70 countries) |
 | Exchange | NYSE: UBER |
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait.** Close to Too hard |
-| Buy price | **$39.29** (was $52.63). Price $61.67 on Dec 24, about 57% above |
+| Old buy price, before 2026-12-29 | **$39.29** (was $52.63). Price $61.67 on Dec 24, about 57% above |
 | Intrinsic value per share | **~$68** base · ~$24 weak case · ~$105 good case |
 | Expected return at $61.67 | ~9% a year |
 | Risk / margin of safety | high / 40% |

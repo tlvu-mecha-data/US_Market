@@ -1,5 +1,7 @@
 # UHS — Universal Health Services, Inc.
 
+> **Current buy price: $127.03** (2026-12-29: fair value $211.72 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (hospitals: acute care + behavioral/psychiatric) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch (high risk, close to Too hard) |
 | Intrinsic value (USD/share) | $212 base (bear $151 if the state extra payments are halved; bull $285 if the 2025 law's cuts never come) |
-| Buy price (USD/share) | **$74** (the 20%-a-year price; price $182.51, Webull close 2026-12-17; ~$188 intraday 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$74** (the 20%-a-year price; price $182.51, Webull close 2026-12-17; ~$188 intraday 2026-12-18) |
 | Risk / margin of safety | High / 40% (40% off intrinsic gives $127; the 20% return test is lower and sets the price) |
 | Expected return at today's price | ~7%/yr base (2% bear, 13% bull) on the tool's enterprise-value model; ~10%/yr on a simple per-share view with buybacks (section 6) |
 | ROE on start-of-year equity | 2019–25: 15.1%, 17.2%, 15.7%, 11.1%, 12.1%, 18.6%, 22.3% (5y avg 16.0%); TTM ~20%. **Without the state extra payments, ~5%** (section 3) |

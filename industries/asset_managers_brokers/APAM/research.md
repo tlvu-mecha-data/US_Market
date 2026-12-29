@@ -1,5 +1,7 @@
 # APAM — Artisan Partners Asset Management Inc.
 
+> **Current buy price: $26.19** (2026-12-29: fair value $37.42 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers (invests clients' money in stock and bond funds for a yearly fee) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-24 (full 10-year deep dive; replaces the lean pass of 2026-12-22 and second look of 12-23) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | $37.42 (10% discount rate); range about $24–59 |
-| Buy price (USD/share) | **$22.98** (the 20%-a-year price; intrinsic less 30% is $26.19). Was $28.74 |
+| Old buy price, before 2026-12-29 (USD/share) | **$22.98** (the 20%-a-year price; intrinsic less 30% is $26.19). Was $28.74 |
 | Price | $31.74 close 2026-12-24, 38% above the buy price |
 | Expected return at today's price | ~11% a year, nearly all of it dividends |
 | Risk / margin of safety | Medium / 30% |

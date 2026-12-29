@@ -156,6 +156,5 @@ assumptions:
   payout_ratio: 0.85               # [Inference] FY2026 dividends + buybacks = 64% of net income; FY2027 plan >$1.85B (>100%, MatrixCare cash); 85% sustainable
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] steady 7% grower with buybacks; below today's ~21x
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

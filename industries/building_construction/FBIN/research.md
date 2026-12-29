@@ -1,5 +1,7 @@
 # FBIN — Fortune Brands Innovations, Inc.
 
+> **Current buy price: $28.82** (2026-12-29: fair value $48.03 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (faucets, doors, decking and locks) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (moved from Too hard after a revisit) |
 | Intrinsic value (USD/share) | $48.03 |
-| Buy price (USD/share) | **$20.56** (price $44.89, Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$20.56** (price $44.89, Webull close 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~20% average 2021-25 on start equity [Fact: Webull, via valuation.py] |
 | $ earned per $1 retained | Fails on reported numbers (-37c), but 2020-22 profit includes the cabinets business spun off in Dec 2022, so the test compares two different companies; continuing operating profit before charges was flat (~$700-800M) [Fact: Webull; Inference] |

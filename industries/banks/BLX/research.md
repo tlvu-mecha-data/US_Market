@@ -1,12 +1,14 @@
 # BLX — Bladex, Inc. (Banco Latinoamericano de Comercio Exterior)
 
+> **Current buy price: $45.43** (2026-12-29: fair value $60.57 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $60.57 (10% discount rate, normal-cycle ROE 13.0%) |
-| Buy price (USD/share) | **$34.81** (price $49.34 on 2026-12-23; 20%-a-year price $34.81) |
+| Old buy price, before 2026-12-29 (USD/share) | **$34.81** (price $49.34 on 2026-12-23; 20%-a-year price $34.81) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 12.9% |
 | $ earned per $1 retained (per share, last 5y) | 49.3% — passes: EPS $2.22 (2016) to $6.11 (2025), +$3.89 on ~$9 kept per share, though most of the jump came with higher dollar interest rates since 2022. Book per share for 2025 is Webull's figure and likely includes the AT1 notes. DPS from Webull's annual income statements. |

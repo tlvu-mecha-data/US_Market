@@ -1,5 +1,7 @@
 # ILMN — Illumina, Inc.
 
+> **Current buy price: $62.60** (2026-12-29: fair value $96.30 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | life_science_tools (DNA sequencing machines and the chemicals they use) |

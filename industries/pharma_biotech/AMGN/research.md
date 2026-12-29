@@ -1,12 +1,14 @@
 # AMGN — Amgen Inc.
 
+> **Current buy price: $178.04** (2026-12-29: fair value $273.91 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $273.91 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$132.00** (price $475.54 on 2026-12-18; 20%-a-year price $132.00) |
+| Old buy price, before 2026-12-29 (USD/share) | **$132.00** (price $475.54 on 2026-12-18; 20%-a-year price $132.00) |
 | Risk / margin of safety | medium, 35% |
 | ROE on start-of-year equity (5y avg) | 108.1%  |
 | $ earned per $1 retained | n/a (company, 2020–2025); per share 14c (2020-25; fails - Horizon deal debt) |

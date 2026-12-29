@@ -1,12 +1,14 @@
 # AMH — American Homes 4 Rent
 
+> **Current buy price: $17.03** (2026-12-29: fair value $24.33 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $24.33 (10% discount rate, owner earnings $950m, exit 18x EV/OE) |
-| Buy price (USD/share) | **$13.87** (price $33.02 on 2026-12-19; 20%-a-year price $13.87) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.87** (price $33.02 on 2026-12-19; 20%-a-year price $13.87) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 4.7% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: a REIT pays out about all GAAP profit; growth funded with debt, new shares and home sales. DPS approximate. |

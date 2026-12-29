@@ -1,5 +1,7 @@
 # CG — The Carlyle Group Inc.
 
+> **Current buy price: $25.32** (2026-12-29: fair value $38.95 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers (runs private buyout, credit and second-hand fund money for clients) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full ten-year deep dive; replaces the lean pass of 2026-12-22) |
 | Status | **Watch: wait**, close to Too hard |
 | Intrinsic value (USD/share) | $38.95 (10% discount rate); range about $20–62 |
-| Buy price (USD/share) | **$23.43** (the 20%-a-year price; intrinsic less 35% is $25.32). Was $30.82 |
+| Old buy price, before 2026-12-29 (USD/share) | **$23.43** (the 20%-a-year price; intrinsic less 35% is $25.32). Was $30.82 |
 | Price | $37.11 close 2026-12-24, 58% above the buy price |
 | Expected return at today's price | ~8% a year in the base case, about -11% in the weak one, ~23% in the good one |
 | Risk / margin of safety | High / 35% |

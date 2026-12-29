@@ -6,7 +6,7 @@ name: "MGM Resorts International"
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "leverage: after selling its real estate (to VICI and others) MGM rents most of its casinos under long leases; lease and other long-term obligations ~$24B plus debt $5.9B is ~6-7x EBITDAR, so a small drop in Las Vegas profit swings the equity a lot. ~44% of MGM China belongs to minority holders; BetMGM online JV still building. Q3 2026 was a loss. Reference intrinsic ~$32 vs $33.13; 20%-a-year price ~$12."
+too_hard_reason: "leverage: after selling its real estate (to VICI and others) MGM rents most of its casinos under long leases; lease and other long-term obligations ~$24B plus debt $5.9B is ~6-7x EBITDAR, so a small drop in Las Vegas profit swings the equity a lot. ~44% of MGM China belongs to minority holders; BetMGM online JV still building. Q3 2026 was a loss. Reference intrinsic ~$32 vs $33.13; reference price $19.04 (fair value less margin)."
 risk: high
 tailwind: neutral
 updated: "2026-12-22"
@@ -56,6 +56,5 @@ assumptions:
   payout_ratio: 0.8
   holding_years: 5
   exit_ev_oe: 11
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

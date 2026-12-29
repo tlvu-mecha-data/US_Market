@@ -56,6 +56,5 @@ assumptions:
   payout_ratio: 0.95             # pays out nearly everything as dividends + buybacks
   holding_years: 5
   exit_ev_oe: 14                 # [Guess] mature hardware brand
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

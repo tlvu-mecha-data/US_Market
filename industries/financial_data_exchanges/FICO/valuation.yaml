@@ -188,6 +188,5 @@ assumptions:
   payout_ratio: 0.95              # [Inference] the business needs almost no capital (capex $38m on $2.5B revenue); cash goes to debt paydown and buybacks
   holding_years: 5
   exit_ev_oe: 16                  # [Guess] below ICE/BR/MORN (18x): the mortgage price is now set by negotiation with a regulator watching
-  target_return: 0.20
   margin_of_safety: 0.40          # high risk (methodology default for high)
   buy_price_override:

@@ -1,12 +1,14 @@
 # BMO — Bank of Montreal
 
+> **Current buy price: $79.04** (2026-12-29: fair value $105.38 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $103.59 (10% discount rate) |
-| Buy price (USD/share) | **$77.69** (price $145.61 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$77.69** (price $145.61 on 2026-12-22) |
 | Risk / margin of safety | low, 25 |
 | ROE on start-of-year equity | ROE (Webull, CAD): FY2021 13.6%, FY2022 21.1% (hedge gain), FY2023 6.0% (hedge reversal, deal costs), FY2024 9.1%, FY2025 10.1%, FY2026 10.8%. Underlying about 10-12%. |
 | $ earned per $1 retained | Fails: book per share rose CAD 36 since FY2021, much of it from shares sold to pay for Bank of the West, while EPS rose about CAD 1. The test is distorted, but returns have clearly not improved since the deal [Inference]. |

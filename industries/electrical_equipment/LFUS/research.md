@@ -1,5 +1,7 @@
 # LFUS — Littelfuse, Inc.
 
+> **Current buy price: $182.14** (2026-12-29: fair value $260.21 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | electrical_equipment (circuit protection and power semiconductors) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $260.21 |
-| Buy price (USD/share) | **$158.22** (price $388.19, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$158.22** (price $388.19, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~10% average on start equity 2021-25; 14-17% in the good years 2021-22 [Fact: Webull, via valuation.py] |
 | $ earned per $1 retained | Fails: 2025 was a loss after $320M of charges, and even before charges profit is below 2022's [Fact: Webull, via valuation.py] |

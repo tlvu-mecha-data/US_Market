@@ -1,12 +1,14 @@
 # COLM — Columbia Sportswear Company
 
+> **Current buy price: $39.48** (2026-12-29: fair value $56.40 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | apparel_luxury (outdoor jackets, fishing shirts, boots; half sold through other stores, half through its own) |
 | Exchange | Nasdaq |
 | Updated | 2026-12-25 (full 10-year deep dive from the annual reports, Duet; replaces the short look of Dec 21) |
 | Status | **Watch, wait** |
-| Buy price (USD/share) | **$35.50** (was $50.23). Price $66.76 on Dec 24, 88% above it |
+| Old buy price, before 2026-12-29 (USD/share) | **$35.50** (was $50.23). Price $66.76 on Dec 24, 88% above it |
 | Value (USD/share) | **$56.40** base · weak $26 · good $87 |
 | Expected return at $66.76 | about **3% a year** base (8% if today's multiple holds); good case about 17%, weak case about −15% |
 | Risk / margin of safety | high / 30% (the 20%-a-year rule sets the price) |

@@ -1,5 +1,7 @@
 # KARO — Karooooo Ltd.
 
+> **Current buy price: $34.53** (2026-12-29: fair value $53.12 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (vehicle tracking and fleet software (Cartrack), mainly in South Africa) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $53.12 |
-| Buy price (USD/share) | **$31.33** (price $57.80 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$31.33** (price $57.80 on 2026-12-22) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~32% on ~ZAR 3.1B equity [Inference from Webull] |
 | $ earned per $1 retained | Passes: net income more than doubled from ZAR 0.45B (FY2022) to ZAR 0.99B (FY2026) while paying large dividends |

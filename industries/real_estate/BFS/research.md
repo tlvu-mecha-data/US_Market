@@ -1,5 +1,7 @@
 # BFS — Saul Centers, Inc.
 
+> **Current buy price: $8.23** (2026-12-29: fair value $13.71 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (owner of about 60 shopping centers and mixed-use buildings around Washington, DC) |

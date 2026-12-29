@@ -1,5 +1,7 @@
 # DASH — DoorDash, Inc.
 
+> **Current buy price: $90.97** (2026-12-29: fair value $151.62 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 Claude Doc: https://claude.ai/artifact/9nADfytwRLVU4zAnH31VyE
 |---|---|

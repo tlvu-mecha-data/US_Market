@@ -1,12 +1,14 @@
 # PSA — Public Storage
 
+> **Current buy price: $110.89** (2026-12-29: fair value $147.85 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $147.85 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$94.76** (price $320.59 on 2026-12-21; 20%-a-year price $94.76) |
+| Old buy price, before 2026-12-29 (USD/share) | **$94.76** (price $320.59 on 2026-12-21; 20%-a-year price $94.76) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 26.0%  |
 | $ earned per $1 retained | 6.3% per $1 retained (company, 2020–2025); n/a (REIT) |

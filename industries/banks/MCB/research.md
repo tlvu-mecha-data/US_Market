@@ -1,12 +1,14 @@
 # MCB — Metropolitan Bank Holding Corp.
 
+> **Current buy price: $68.01** (2026-12-29: fair value $90.67 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $90.67 (10% discount rate, normal-cycle ROE 11.0%) |
-| Buy price (USD/share) | **$59.47** (price $80.75 on 2026-12-23; 20%-a-year price $59.47) |
+| Old buy price, before 2026-12-29 (USD/share) | **$59.47** (price $80.75 on 2026-12-23; 20%-a-year price $59.47) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.9% |
 | $ earned per $1 retained (per share, last 5y) | 6.7% — close to passing: EPS $0.20 (2016, pre-IPO) to $6.62 (2025), +$6.42 on ~$37.5 kept (about 17c); since 2018 EPS roughly doubled while book per share more than doubled, so returns on new capital were near 10%. Webull shows no dividend for years without a figure (2018-24); the bank paid none before 2025 [Reference]. DPS from Webull's annual income statements. |

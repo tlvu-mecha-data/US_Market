@@ -1,5 +1,7 @@
 # EWBC — East West Bancorp
 
+> **Current buy price: $95.03** (2026-12-29: fair value $135.75 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (business bank, Pasadena, California; $86.0B of assets, more than 110 offices in the US and Asia) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$136** base (bear $86, bull $166), for someone happy with 10% a year |
-| Buy price (USD/share) | **$79.44** (was $88.70). Price $114.85 at the 2026-12-24 close, 45% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$79.44** (was $88.70). Price $114.85 at the 2026-12-24 close, 45% above |
 | Risk / margin of safety | Medium / 30%. The buy price is set by the 20%-a-year rule, not by the margin |
 | ROE on start-of-year equity | 19.4% / 16.8% / 17.2% in 2023 / 2024 / 2025; 10-year average 16.3% |
 | $ earned per $1 retained (per share) | **$0.15** over 2016–25. Fails the $0.20 test |

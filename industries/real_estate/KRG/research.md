@@ -1,12 +1,14 @@
 # KRG — Kite Realty Group Trust
 
+> **Current buy price: $11.97** (2026-12-29: fair value $17.09 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $17.09 (10% discount rate, owner earnings $440m, exit 15x EV/OE) |
-| Buy price (USD/share) | **$6.17** (price $23.92 on 2026-12-19; 20%-a-year price $6.17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.17** (price $23.92 on 2026-12-19; 20%-a-year price $6.17) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 2.5% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: GAAP profit is depressed by depreciation and merger amortization from the 2021 RPAI merger and the REIT pays out more than GAAP profit. DPS approximate. |

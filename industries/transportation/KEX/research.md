@@ -1,5 +1,7 @@
 # KEX — Kirby Corporation
 
+> **Current buy price: $48.02** (2026-12-29: fair value $73.87 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (inland tank barges, engine and power equipment services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $73.87 |
-| Buy price (USD/share) | **$36.15** (20%-a-year price; intrinsic less 35% is $48.02; close $125.84 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$36.15** (20%-a-year price; intrinsic less 35% is $48.02; close $125.84 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity (5y avg) | 4.7% (losses 2020-21; ~11% in 2025) |
 | $ earned per $1 retained | not meaningful: losses in 2020-21 |

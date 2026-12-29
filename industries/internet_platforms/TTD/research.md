@@ -1,5 +1,7 @@
 # The Trade Desk (TTD) — research
 
+> **Current buy price: $8.08** (2026-12-29: fair value $13.47 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: internet_platforms (tailwind) · Outcome: **Watch, buy price $8.08** (price $15.29, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/7mTjcSrJn2uoG9pd6sjdGw
 

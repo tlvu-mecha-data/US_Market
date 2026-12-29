@@ -1,12 +1,14 @@
 # BSVN — Bank7 Corp.
 
+> **Current buy price: $34.48** (2026-12-29: fair value $49.25 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $49.25 (10% discount rate, normal-cycle ROE 15.0%) |
-| Buy price (USD/share) | **$33.39** (price $50.76 on 2026-12-23; 20%-a-year price $33.39) |
+| Old buy price, before 2026-12-29 (USD/share) | **$33.39** (price $50.76 on 2026-12-23; 20%-a-year price $33.39) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 21.9% |
 | $ earned per $1 retained (per share, last 5y) | 19.5% — about passes: EPS $1.66 (2016) to $4.50 (2025), +$2.84 on about $14.5 a share kept (~20c per $1); book per share $11.87 (2020) to $26.52 (2025) with diluted shares about flat at 9.1-9.6m; 2016-17 were untaxed S-corp years, so the early base is flattered. DPS from Webull's annual income statements (2016-17 show $0). |

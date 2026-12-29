@@ -6,7 +6,7 @@ name: "Edgewell Personal Care Company"
 industry: "food_household"
 type: operating
 status: too_hard
-too_hard_reason: "Operating profit before charges fell every year from $289m (FY2023) to $149m (FY2026) with charges every year, and $1.28B of debt leaves a negative 20%-a-year price"
+too_hard_reason: "Operating profit before charges fell every year from $289m (FY2023) to $149m (FY2026) with charges every year, and $1.28B of debt means too much debt for a dependable price"
 risk: high
 tailwind: headwind
 updated: "2026-12-22"
@@ -51,6 +51,5 @@ assumptions:
   reinvestment_roic: 0.08
   holding_years: 5
   exit_ev_oe: 10
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

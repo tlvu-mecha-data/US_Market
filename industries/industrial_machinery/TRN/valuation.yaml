@@ -42,5 +42,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.3              # [Inference] ~11x year-5 EPS; trades at ~1.9x book now
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35    # high risk (leverage ~4.7x equity, gains-dependent)

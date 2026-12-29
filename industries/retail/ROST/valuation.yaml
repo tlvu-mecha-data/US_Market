@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.80               # [Inference] ~20% of OE into new stores and DCs; rest to dividends and buybacks
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] Ross traded ~17-28x earnings over the decade; 20x is the low-middle
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

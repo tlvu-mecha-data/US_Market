@@ -1,12 +1,14 @@
 # MELI — MercadoLibre, Inc.
 
+> **Current buy price: $806.60** (2026-12-29: fair value $1,344.33 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $1,344.33 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$680.10** (price $1,445.32 on 2026-12-17; 20%-a-year price $680.10) |
+| Old buy price, before 2026-12-29 (USD/share) | **$680.10** (price $1,445.32 on 2026-12-17; 20%-a-year price $680.10) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity (5y avg) | 39.7%  |
 | $ earned per $1 retained | n/a (company, 2020–2025); per share 5y 0.37 (passes) |

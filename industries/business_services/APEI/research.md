@@ -1,5 +1,7 @@
 # APEI — American Public Education, Inc.
 
+> **Current buy price: $28.50** (2026-12-29: fair value $47.50 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (online and campus schools: American Public University System (military, online), Rasmussen University and Hondros College of Nursing) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $47.50 (10% discount rate) |
-| Buy price (USD/share) | **$27.58** (20%/yr price; intrinsic less 40% is $28.50; price $46.59, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$27.58** (20%/yr price; intrinsic less 40% is $28.50; price $46.59, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | −3.8% avg 2021–25 (Rasmussen write-downs); ~17% on 2026E profit |
 | $ earned per $1 retained | n/a: losses 2022–23 wiped out retained profit. EPS $0.62 (2019) → $1.36 (2025) → ~$2.7 (2026E), with 23% more shares. Fails on 2019–25 |

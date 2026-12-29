@@ -1,5 +1,7 @@
 # PLUS — ePlus inc.
 
+> **Current buy price: $63.43** (2026-12-29: fair value $90.61 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (IT reseller and services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $90.61 |
-| Buy price (USD/share) | **$52.90** (price $102.30, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$52.90** (price $102.30, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~15.5% average on start equity FY2022-26 [Fact: Webull, via valuation.py] |
 | $ earned per $1 retained | Fails: ~13c of extra yearly profit per $1 kept, FY2021-26, because it kept most of its profit as cash [Fact: Webull, via valuation.py] |

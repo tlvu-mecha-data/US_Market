@@ -1,5 +1,7 @@
 # COFS — ChoiceOne Financial Services, Inc.
 
+> **Current buy price: $20.71** (2026-12-29: fair value $31.86 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (ChoiceOne Bank, Sparta, Michigan; 47 offices in western, central and southeastern Michigan, 598 staff) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study). Fiscal years end December 31 |
 | Status | **Watch** (wait), close to Too hard |
 | Intrinsic value (USD/share) | **$32** base (bear $17, bull $43), for someone happy with 10% a year |
-| Buy price (USD/share) | **$20.40** (was $23.72). Price $31.01 at the 2026-12-24 close, 52% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$20.40** (was $23.72). Price $31.01 at the 2026-12-24 close, 52% above |
 | Risk / margin of safety | Medium / 35% (was 25%). The 20%-a-year rule and the margin give almost the same price ($20.40 and $20.71) |
 | ROE on start-of-year equity | 12.6% / 12.5% / 6.9% in 2023 / 2024 / 2025 (12.7% in 2025 without merger costs). Ten-year average 9.4%. **~9.5%** on normal profit |
 | $ earned per $1 retained | **$0.15** per share over 2016–25 without merger costs, ~$0.10 on normal profit. Fails the $0.20 test |

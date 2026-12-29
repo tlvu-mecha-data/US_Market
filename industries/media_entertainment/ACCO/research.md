@@ -1,5 +1,7 @@
 # ACCO — ACCO Brands Corporation
 
+> **Current buy price: $1.36** (2026-12-29: fair value $2.26 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment (office and school supplies (Swingline, Five Star, Mead, AT-A-GLANCE, Kensington) and PowerA gaming accessories) |

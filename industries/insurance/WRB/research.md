@@ -1,12 +1,14 @@
 # WRB — W. R. Berkley Corporation
 
+> **Current buy price: $50.99** (2026-12-29: fair value $67.98 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance (specialty commercial P&C) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $67.98 (10% discount rate, normal ROE 19%) |
-| Buy price (USD/share) | **$47.88** (price $72.69 on 2026-12-22; 20%-a-year price; intrinsic less 25% $50.99) |
+| Old buy price, before 2026-12-29 (USD/share) | **$47.88** (price $72.69 on 2026-12-22; 20%-a-year price; intrinsic less 25% $50.99) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 20.4% (10-yr 15.9%, worst 8.7%) |
 | $ earned per $1 retained | 28.6c (2020-2025, passes) |

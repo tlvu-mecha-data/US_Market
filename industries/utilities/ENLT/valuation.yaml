@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.2
   holding_years: 5
   exit_ev_oe: 18                   # [Inference] contracted renewable owners ~14-20x
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 0          # the 20%-a-year price is negative (net debt ~$6.5B vs ~$0.3B owner earnings); no buy price for now
+  buy_price_override:

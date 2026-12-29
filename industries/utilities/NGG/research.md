@@ -1,5 +1,7 @@
 # NGG — National Grid plc (ADR)
 
+> **Current buy price: $45.93** (2026-12-29: fair value $65.61 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | utilities (UK electricity transmission and distribution, US electricity and gas networks in New York and Massachusetts) |

@@ -1,5 +1,7 @@
 # Farm inputs industry study (fertilizer, seeds, crop protection)
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-21 · Worker: Duet · Wind: **neutral** (food demand grows slowly and steadily; fertilizer prices swing hard
 with gas, war and crop prices; crop protection is in a downturn; seeds have the best economics)
 Prices: Webull close 2026-12-21. Numbers: Webull annual financial indicators (diluted EPS, book value per share) FY2018–FY2025

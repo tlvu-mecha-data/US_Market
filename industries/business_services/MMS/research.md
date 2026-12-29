@@ -1,5 +1,7 @@
 # MMS — Maximus, Inc.
 
+> **Current buy price: $56.33** (2026-12-29: fair value $86.66 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (government program outsourcing: Medicaid/CHIP enrolment and eligibility, VA medical disability exams, federal contact centres and IT, UK/Australia employment programs) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $86.66 (10% discount rate) |
-| Buy price (USD/share) | **$25.28** (20%/yr price; intrinsic less 35% is $56.33; price $60.99, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.28** (20%/yr price; intrinsic less 35% is $56.33; price $60.99, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | 16.7% avg FY2022–26 (10.4% FY2023 → 23.5% FY2026) |
 | $ earned per $1 retained | Tool 32.3c FY2021–26; per share ~18c (FY2026 incl. one-off VA incentives; ~13c without). Borderline |

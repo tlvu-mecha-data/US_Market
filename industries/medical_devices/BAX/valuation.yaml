@@ -4,7 +4,7 @@ name: "Baxter International Inc."
 industry: "medical_devices"
 type: operating
 status: too_hard
-too_hard_reason: "Debt ($8.6B) is large next to share value (~$13B) after the Hillrom deal; at normal profit the 20%-a-year price is about $0.75 and intrinsic ~$20 is below the price. FDA warning letter and seven years without growth."
+too_hard_reason: "Debt ($8.6B) is large next to share value (~$13B) after the Hillrom deal; at normal profit reference price $12.09 (fair value less margin) and intrinsic ~$20 is below the price. FDA warning letter and seven years without growth."
 risk: high                 # overpaid for Hillrom (2021, ~$12.5B, mostly debt), big write-downs, sold Kidney Care (2025); FDA warning letter; dividend cut to $0.04/yr; MOS 40%
 tailwind: neutral
 updated: "2026-12-22"
@@ -54,6 +54,5 @@ assumptions:
   payout_ratio: 0.20                # dividend almost gone; cash repays debt
   holding_years: 5
   exit_ev_oe: 12                    # [Inference]
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

@@ -6,7 +6,7 @@ name: "Cracker Barrel Old Country Store, Inc."
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "Underlying operating profit about zero after one-off gains; traffic falling; remodel spending; 20%-a-year price below zero"
+too_hard_reason: "Underlying operating profit about zero after one-off gains; traffic falling; remodel spending; too much debt for a dependable price"
 risk: high                 # ~650 company-owned family restaurants with gift shops on US highways, plus Maple Street Biscuit [Reference];
                            # falling traffic; costly remodel plan; 2025 rebrand drew a public backlash [Reference]
 tailwind: negative         # [Inference]
@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.80
   holding_years: 5
   exit_ev_oe: 12
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

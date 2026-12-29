@@ -1,12 +1,14 @@
 # SRCE — 1st Source Corporation
 
+> **Current buy price: $55.77** (2026-12-29: fair value $74.36 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $74.36 (10% discount rate, normal-cycle ROE 12.5%) |
-| Buy price (USD/share) | **$50.78** (price $75.15 on 2026-12-22; 20%-a-year price $50.78) |
+| Old buy price, before 2026-12-29 (USD/share) | **$50.78** (price $75.15 on 2026-12-22; 20%-a-year price $50.78) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 13.7% |
 | $ earned per $1 retained (per share, last 5y) | 19.3% — close to passing: EPS $2.22 (2016) to $6.41 (2025), +$4.19 on ~$28.2 kept (~15c), all grown from within. DPS from Webull's annual income statements. |

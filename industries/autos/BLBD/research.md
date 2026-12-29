@@ -1,5 +1,7 @@
 # BLBD — Blue Bird Corporation
 
+> **Current buy price: $33.63** (2026-12-29: fair value $56.05 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (largest US school bus maker: diesel, propane, gas and electric; now owns Micro Bird; ~$1.8B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~28% above the buy price**) |
 | Intrinsic value (USD/share) | $59.79 (10% discount rate) |
-| Buy price (USD/share) | **$26.90** (20%/yr price; intrinsic less 40% is $35.87; price $36.70, Webull close 2026-12-21, near the 52-week low $36.36) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.90** (20%/yr price; intrinsic less 40% is $35.87; price $36.70, Webull close 2026-12-21, near the 52-week low $36.36) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not meaningful before FY2024 (equity near zero or negative); 66% FY2024, 80% FY2025 |
 | $ earned per $1 retained | Not meaningful: equity was negative in FY2020–21. Net income went from ~$0 (FY2021) to ~$165M (FY2026 before a one-off gain) with little capital added [Fact: Webull; Inference]. |

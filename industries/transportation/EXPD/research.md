@@ -1,5 +1,7 @@
 # EXPD — Expeditors International of Washington
 
+> **Current buy price: $83.98** (2026-12-29: fair value $119.98 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (freight forwarding and customs brokerage) |

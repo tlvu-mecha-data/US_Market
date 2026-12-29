@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.85             # dividend ~$260M + buybacks ~$600M+ a year; little capital needed
   holding_years: 5
   exit_ev_oe: 15                 # [Guess] steady 5-7% grower with debt; today ~17x
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

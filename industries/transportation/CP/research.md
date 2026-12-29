@@ -1,5 +1,7 @@
 # CP — Canadian Pacific Kansas City (CPKC)
 
+> **Current buy price: $29.45** (2026-12-29: fair value $42.07 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $42 (20%-return price $27.63; sensitivity $16–50 for growth 3–11%, exit 14–26x) |
-| Buy price (USD/share) | **$27.63** (price $87.98, Webull close 2026-12-17; $88.48 intraday 12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$27.63** (price $87.98, Webull close 2026-12-17; $88.48 intraday 12-18) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 35–39% 2019–21; 10.4% / 10.1% / 9.0% / 8.6% 2022–25; ~8% 2026 pace |
 | $ earned per $1 retained | ~6c per share 2020–25 (fails 20c); 14c on company totals (flattered by KCS bought with shares) |

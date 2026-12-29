@@ -1,12 +1,14 @@
 # KB — KB Financial Group Inc. (ADR)
 
+> **Current buy price: $82.91** (2026-12-29: fair value $118.45 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $118.45 (10% discount rate) |
-| Buy price (USD/share) | **$69.87** (price $104.61 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$69.87** (price $104.61 on 2026-12-22) |
 | Risk / margin of safety | medium, 30 |
 | ROE on start-of-year equity | ROE (Webull, KRW): 2020 8.4%, 2021 9.6%, 2022 8.1%, 2023 8.2%, 2024 8.6%, 2025 9.7%; average about 9%. |
 | $ earned per $1 retained | Fails: book per share rose KRW 55,000 since 2020 while EPS rose KRW 6,500, about 12 cents per won kept (dividends not in this rough measure) [Inference]. |

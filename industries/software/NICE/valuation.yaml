@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 1.0                # deals already taken out above
   holding_years: 5
   exit_ev_oe: 19.46                # = 11x owner earnings BEFORE deals (460 x 11 / 260), about today's 10.8x. Was 13x.
-  target_return: 0.20
   margin_of_safety: 0.3
   buy_price_override:

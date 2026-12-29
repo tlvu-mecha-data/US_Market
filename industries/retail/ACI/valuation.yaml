@@ -6,7 +6,7 @@ name: "Albertsons Companies, Inc."
 industry: "retail"
 type: operating
 status: too_hard
-too_hard_reason: "Profit falling four years in a row with $9.3B debt plus store leases: even with no further decline, no positive price gives 20% a year (tool) and intrinsic ~$10 is below the price"
+too_hard_reason: "Profit falling four years in a row with $9.3B debt plus store leases: even with no further decline there is too much debt for a dependable price; intrinsic ~$10 is below the price"
 risk: high                 # profit falling four years in a row (op. income $2.43B FY2022 -> ~$0.44B TTM GAAP, ~$1.6B before one-offs);
                            # debt $9.3B plus large store leases; Walmart/Costco/Amazon price pressure; legal fight with Kroger after the failed merger
 tailwind: neutral
@@ -52,6 +52,5 @@ assumptions:
   reinvestment_roic: 0.08
   holding_years: 5
   exit_ev_oe: 10                   # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

@@ -1,5 +1,7 @@
 # CACC — Credit Acceptance Corporation
 
+> **Current buy price: $345.33** (2026-12-29: fair value $575.55 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $576 |
-| Buy price (USD/share) | **$307.45** (20%-a-year price; close $454.08 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$307.45** (20%-a-year price; close $454.08 on 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE | 25.5% average 2021-2025 (14-46% since 2016), no goodwill |
 | $ earned per $1 retained (per share) | ~4 cents 2016 to TTM (no dividends; buybacks at ~3x book). Fails |

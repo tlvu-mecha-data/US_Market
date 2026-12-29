@@ -1,5 +1,7 @@
 # HURN — Huron Consulting Group Inc.
 
+> **Current buy price: $93.19** (2026-12-29: fair value $133.12 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (consulting and managed services for hospitals and health systems, universities, and companies) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $133.12 (10% discount rate) |
-| Buy price (USD/share) | **$75.15** (20%/yr price; intrinsic less 30% is $93.19; price $179.22, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$75.15** (20%/yr price; intrinsic less 30% is $93.19; price $179.22, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 15.3% avg 2021–25 (11.4% 2021 → 18.7% 2025; TTM Q3 2026 ~21%) |
 | $ earned per $1 retained | Tool n/a (window starts in the 2020 loss year; pays out 142% via buybacks). Per share 2019–25 ~19c. Borderline |

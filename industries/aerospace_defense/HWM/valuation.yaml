@@ -118,6 +118,5 @@ assumptions:
   payout_ratio: 0.7                # [Inference] FCF ~90% of net income, but capex is set to rise after 2027 and deals (CAM) take cash
   holding_years: 5
   exit_ev_oe: 22                   # [Guess] premium aerospace multiple on normal OE, same as GE and TDG in this folder
-  target_return: 0.20
   margin_of_safety: 0.35           # medium-high risk
   buy_price_override:

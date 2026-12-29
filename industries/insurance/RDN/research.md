@@ -1,12 +1,14 @@
 # RDN — Radian Group Inc.
 
+> **Current buy price: $29.90** (2026-12-29: fair value $46.00 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $46.00 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$26.14** (price $36.64 on 2026-12-19; 20%-a-year price $26.14) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.14** (price $36.64 on 2026-12-19; 20%-a-year price $26.14) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg, per share) | 14.8% |
 | $ earned per $1 retained (per share, last 5y) | 15.9% — per share 2020-25: EPS $2.00 (pandemic reserving) to $4.14 on ~$13 kept (~16c); from 2019 ($3.20) only ~$0.94 on ~$15 kept. Fails; the per-share gain came mostly from buybacks and benign credit. DPS 2016-19 was $0.01. |

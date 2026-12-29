@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.6              # buybacks and debt paydown
   holding_years: 5
   exit_ev_oe: 11                 # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.35
-  buy_price_override: 17.65     # debt makes the 20% formula negative; set to the margin-of-safety price ($27.16 x 0.65)
+  buy_price_override:

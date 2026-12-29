@@ -1,5 +1,7 @@
 # FLEX — Flex Ltd.
 
+> **Current buy price: $28.75** (2026-12-29: fair value $47.92 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (contract manufacturing; data-centre power and cooling; auto, health and industrial electronics) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $48 |
-| Buy price (USD/share) | **$21.83** (price $83.48 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.83** (price $83.48 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~15-18% FY2025-2026 [Inference from Webull] |
 | $ earned per $1 retained | Weak: profit ~$0.8-1.0B for five years while shares fell 23% via buybacks |

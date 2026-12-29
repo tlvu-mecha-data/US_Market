@@ -1,5 +1,7 @@
 # NTCT — NetScout Systems, Inc.
 
+> **Current buy price: $21.37** (2026-12-29: fair value $30.53 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (network monitoring and DDoS protection for telecom carriers and large companies) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $31 |
-| Buy price (USD/share) | **$21.24** (price $38.79 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.24** (price $38.79 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~6% FY2026 (equity mostly goodwill) [Inference from Webull] |
 | $ earned per $1 retained | Fails: revenue and profit flat for years; ~$660M goodwill written off |

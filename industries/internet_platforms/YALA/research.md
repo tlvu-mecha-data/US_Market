@@ -1,12 +1,14 @@
 # YALA — Yalla Group Limited
 
+> **Current buy price: $5.23** (2026-12-29: fair value $8.72 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms (voice-chat rooms and phone games for Arabic speakers) |
 | Exchange | NYSE, 1 ADS = 1 Class A share |
 | Updated | 2026-12-24 (full deep dive since the September 2020 listing, Duet; replaces the Dec 22-23 looks) |
 | Status | **Watch: wait.** Close to Too hard |
-| Buy price (USD/share) | **$4.00** (was $5.42). Price $5.98 on Dec 24, about 50% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$4.00** (was $5.42). Price $5.98 on Dec 24, about 50% above |
 | Intrinsic value (USD/share) | **~$8.72** base · ~$4.57 weak case · ~$13.77 good case |
 | Expected return at $5.98 | ~10% a year before US tax |
 | Risk / margin of safety | high / 40% |

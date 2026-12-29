@@ -1,5 +1,7 @@
 # BSRT — BSR Real Estate Investment Trust
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (Toronto-listed trust owning about 25 Texas apartment communities) |

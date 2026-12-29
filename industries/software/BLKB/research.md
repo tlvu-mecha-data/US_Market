@@ -1,5 +1,7 @@
 # BLKB — Blackbaud, Inc.
 
+> **Current buy price: $24.32** (2026-12-29: fair value $34.74 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (fundraising, accounting and payments software for nonprofits and schools) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $35 |
-| Buy price (USD/share) | **$13.49** (price $48.07 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.49** (price $48.07 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | Not meaningful: equity only ~$120M after buybacks and the 2024 write-down |
 | $ earned per $1 retained | Not testable: pays out more than it earns |

@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 0.85                # [Fact] $1.20/share dividend (~$21m) + buybacks ($68m 2025, ~$55m 9M 2026)
   holding_years: 5
   exit_ev_oe: 14                    # [Guess] two mature regional casinos, no debt, slow growth
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

@@ -1,12 +1,14 @@
 # ESQ — Esquire Financial Holdings, Inc.
 
+> **Current buy price: $76.24** (2026-12-29: fair value $101.66 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $101.66 (10% discount rate, normal-cycle ROE 14.0%) |
-| Buy price (USD/share) | **$68.97** (price $113.57 on 2026-12-23; 20%-a-year price $68.97) |
+| Old buy price, before 2026-12-29 (USD/share) | **$68.97** (price $113.57 on 2026-12-23; 20%-a-year price $68.97) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 20.2% |
 | $ earned per $1 retained (per share, last 5y) | 25.8% — passes: EPS $0.40 (2016) to $5.87 (2025), +$5.46 on ~$25.5 kept (~21c) with little dilution before 2026. Webull shows no dividend for years without a figure (2016-22); DPS 2023-25 from Webull's annual income statements. |

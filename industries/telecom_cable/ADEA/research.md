@@ -1,5 +1,7 @@
 # ADEA — Adeia Inc.
 
+> **Current buy price: $9.09** (2026-12-29: fair value $13.99 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | telecom_cable (patent licensing for TV, streaming and chip bonding) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $14 |
-| Buy price (USD/share) | **$8.07** (price $17.45 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.07** (price $17.45 on 2026-12-22) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~15-25% 2023-2025 [Inference from Webull] |
 | $ earned per $1 retained | n/a (spun off Oct 2022; profit mostly used to repay debt) |

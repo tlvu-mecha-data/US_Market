@@ -1,5 +1,7 @@
 # SOBO — South Bow
 
+> **Current buy price: $16.07** (2026-12-29: fair value $22.96 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (crude oil pipelines (Keystone)) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $22.96 |
-| Buy price (USD/share) | **$9.97** (price $36.16, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.97** (price $36.16, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~16% on start equity (2025) [Inference from Webull] |
 | $ earned per $1 retained | Not applicable: pays out most cash as dividends since the 2024 spin-off [Fact: Webull] |

@@ -1,5 +1,7 @@
 # YOU — Clear Secure, Inc.
 
+> **Current buy price: $33.57** (2026-12-29: fair value $47.96 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (identity: CLEAR airport lanes, CLEAR+ memberships, identity checks for businesses) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $48 |
-| Buy price (USD/share) | **$33** (close $57.14 before 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$33** (close $57.14 before 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | Not meaningful: equity only ~$130M after buybacks and special dividends; profitable since FY2023 |
 | $ earned per $1 retained | Not testable yet |

@@ -1,12 +1,14 @@
 # FR — First Industrial Realty Trust, Inc.
 
+> **Current buy price: $30.10** (2026-12-29: fair value $40.14 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $40.14 (10% discount rate, owner earnings $490m, exit 18x EV/OE) |
-| Buy price (USD/share) | **$21.98** (price $55.69 on 2026-12-19; 20%-a-year price $21.98) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.98** (price $55.69 on 2026-12-19; 20%-a-year price $21.98) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 12.4% |
 | $ earned per $1 retained (per share, last 5y) | 7.5% — not meaningful as a REIT, but notable: GAAP ROE 9-15% every year 2016-25 thanks to development gains; DPS approximate. |

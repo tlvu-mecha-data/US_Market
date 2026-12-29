@@ -1,5 +1,7 @@
 # KMDA — Kamada Ltd.
 
+> **Current buy price: $6.37** (2026-12-29: fair value $9.10 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "Kamada (KMDA) deep dive"): https://claude.ai/artifact/Gqi7EtXipFXKNnCnx85yKR
 
 | | |
@@ -8,7 +10,7 @@
 | Exchange | Nasdaq; also Tel Aviv |
 | Updated | 2026-12-23 |
 | Status | **Watch** |
-| Buy price | **$4.90** (20%-a-year price; intrinsic $9.10) vs $8.96 (Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 | **$4.90** (20%-a-year price; intrinsic $9.10) vs $8.96 (Webull close 2026-12-22) |
 | Expected return at today's price | about 4%/yr, plus a dividend of about 4% |
 | Risk | Medium |
 

@@ -1,5 +1,7 @@
 # VLO — Valero Energy Corporation
 
+> **Current buy price: $114.40** (2026-12-29: fair value $190.67 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (oil refining: 15 refineries in the US, Canada, UK and Peru; plus 50% of Diamond Green Diesel renewable diesel and 12 ethanol plants) |

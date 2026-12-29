@@ -1,5 +1,7 @@
 # FSBW — FS Bancorp, Inc.
 
+> **Current buy price: $31.11** (2026-12-29: fair value $44.44 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/YSESHf3XidMQpFWz4ZumcP
 
 | | |
@@ -8,7 +10,7 @@ Claude Doc: https://claude.ai/artifact/YSESHf3XidMQpFWz4ZumcP
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $44.44 (10% discount rate) |
-| Buy price (USD/share) | **$28.60** (price $38.44 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$28.60** (price $38.44 on 2026-12-23) |
 | Market cap | about $303M (small-cap) |
 | Risk / margin of safety | medium, 30% |
 | Expected return at today's price | about 12.7% a year |

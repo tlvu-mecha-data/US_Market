@@ -1,5 +1,7 @@
 # RS — Reliance, Inc.
 
+> **Current buy price: $197.00** (2026-12-29: fair value $281.42 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (metals service centres) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $281.42 |
-| Buy price (USD/share) | **$157.04** (close $406.31 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$157.04** (close $406.31 on 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 19.5% (2021-25), boom-heavy: ~10-12% in 2024-25 |
 | $ earned per $1 retained | 19.3c (2020-25); ~9c per share 2016-25: fails |

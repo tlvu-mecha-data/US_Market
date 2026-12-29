@@ -1,5 +1,7 @@
 # MBWM — Mercantile Bank Corporation
 
+> **Current buy price: $32.29** (2026-12-29: fair value $49.68 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Mercantile Bank, Grand Rapids, Michigan, and Eastern Michigan Bank, Croswell, Michigan; 54 offices at the end of 2025, 812 staff) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study). Fiscal years end December 31 |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$50** base (bear $28, bull $68), for someone happy with 10% a year. The simpler one-step formula gives $47 |
-| Buy price (USD/share) | **$32.01** (was $40.63). Price $52.13 at the 2026-12-24 close, 63% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$32.01** (was $40.63). Price $52.13 at the 2026-12-24 close, 63% above |
 | Risk / margin of safety | Medium / 35% (was low / 25%). The 20%-a-year rule and the margin give almost the same price ($32.01 and $32.29) |
 | ROE on start-of-year equity | 18.6% / 15.2% / 15.1% in 2023 / 2024 / 2025; **~10.7%** on normal profit |
 | $ earned per $1 retained | **$0.17** per share over 2016–25, ~$0.13 on normal profit. Fails the $0.20 test |

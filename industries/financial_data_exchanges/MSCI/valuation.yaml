@@ -184,6 +184,5 @@ assumptions:
   payout_ratio: 0.95            # [Inference] OE already deducts capex and acquisitions; MSCI pays out >100% of profit (debt-funded buybacks)
   holding_years: 5
   exit_ev_oe: 22                # [Guess] same as Visa/Mastercard: more recurring than ratings (MCO/SPGI 20x), but fees move with markets
-  target_return: 0.20
   margin_of_safety:             # blank → 30% (medium risk)
   buy_price_override:

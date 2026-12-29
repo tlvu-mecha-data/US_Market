@@ -1,5 +1,7 @@
 # SK hynix (SKHY, US-listed shares) — research
 
+> **Current buy price: $45.60** (2026-12-29: fair value $76.01 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $44.80** (price $125.34, Webull close 2026-12-22)
 
 ## 1. The answer

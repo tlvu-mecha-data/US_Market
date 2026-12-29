@@ -1,5 +1,7 @@
 # CLDT — Chatham Lodging Trust
 
+> **Current buy price: $5.38** (2026-12-29: fair value $8.97 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (hotel REIT owning about 35 extended-stay and select-service hotels) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $8.97 |
-| Buy price (USD/share) | **$0.71** (price $13.06 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$0.71** (price $13.06 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~1-2% on equity of ~$0.72B [Fact; Webull] |
 | $ earned per $1 retained | Fails: cash from operations flat at ~$64-80M since 2022 |

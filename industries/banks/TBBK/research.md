@@ -1,12 +1,14 @@
 # TBBK — The Bancorp, Inc.
 
+> **Current buy price: $31.98** (2026-12-29: fair value $45.68 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $45.68 (10% discount rate, normal-cycle ROE 22.0%) |
-| Buy price (USD/share) | **$29.12** (price $44.76 on 2026-12-19; 20%-a-year price $29.12) |
+| Old buy price, before 2026-12-29 (USD/share) | **$29.12** (price $44.76 on 2026-12-19; 20%-a-year price $29.12) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 24.9% |
 | $ earned per $1 retained (per share, last 5y) | 26.7% — per share 2020-25: EPS $1.37 to $4.92 on ~$6.2 net book added (~57c); passes the 20c bar easily, though buybacks mean much profit leaves the book. |

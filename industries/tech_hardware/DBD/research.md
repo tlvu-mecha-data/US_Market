@@ -1,5 +1,7 @@
 # DBD — Diebold Nixdorf, Incorporated
 
+> **Current buy price: $23.50** (2026-12-29: fair value $39.17 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (ATMs, store checkout machines and their service) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $39 |
-| Buy price (USD/share) | **$10.72** (price $50.44 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.72** (price $50.44 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~10% on 2025 equity of ~$0.94B; earlier years were losses or a bankruptcy gain [Inference from Webull] |
 | $ earned per $1 retained | Not usable: the company went through bankruptcy in 2023, so retained earnings restarted |

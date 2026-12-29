@@ -1,12 +1,14 @@
 # MPC — Marathon Petroleum Corporation
 
+> **Current buy price: $116.77** (2026-12-29: fair value $179.65 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $179.65 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$43.93** (price $362.50 on 2026-12-21; 20%-a-year price $43.93) |
+| Old buy price, before 2026-12-29 (USD/share) | **$43.93** (price $362.50 on 2026-12-21; 20%-a-year price $43.93) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg) | 34.2%  |
 | $ earned per $1 retained | n/a (company, 2020–2025); per share 38c (2020-25) |

@@ -1,12 +1,14 @@
 # WMG — Warner Music Group Corp.
 
+> **Current buy price: $18.28** (2026-12-29: fair value $26.12 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $26.12 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$14.27** (price $33.34 on 2026-12-21; 20%-a-year price $14.27) |
+| Old buy price, before 2026-12-29 (USD/share) | **$14.27** (price $33.34 on 2026-12-21; 20%-a-year price $14.27) |
 | Risk / margin of safety | medium, 30% MOS |
 | ROE on start-of-year equity (5y avg) | 477.4%  |
 | $ earned per $1 retained | 108.7% per $1 retained (company, 2021–2026); n/a (negative equity history) |

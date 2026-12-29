@@ -1,12 +1,14 @@
 # HSTM — HealthStream, Inc.
 
+> **Current buy price: $11.14** (2026-12-29: fair value $14.85 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (hospital staff training, credentialing and scheduling software) |
 | Exchange | Nasdaq (small cap) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$10.99** (intrinsic $14.85, 25% margin of safety) vs $25.52 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$10.99** (intrinsic $14.85, 25% margin of safety) vs $25.52 (Webull close 2026-12-21) |
 | Expected return at today's price | about -1%/yr |
 | Risk | Low |
 

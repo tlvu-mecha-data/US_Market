@@ -1,5 +1,7 @@
 # AMCR — Amcor plc
 
+> **Current buy price: $16.22** (2026-12-29: fair value $27.04 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: flexible packaging (films, pouches, lidding, medical packaging) ~55% of sales; rigid plastic packaging (bottles, containers, closures, Berry's consumer and healthcare items) ~45% |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$27 (unlevered owner earnings ~$2,000M growing 4%/yr then 2.5%, 10% discount rate) |
-| Buy price (USD/share) | **$5.19** (highest price for 20% a year, exit 13x; intrinsic less 40% is $16.22; price $40.60, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.19** (highest price for 20% a year, exit 13x; intrinsic less 40% is $16.22; price $40.60, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 17, 25, 18, 13, 9% (FY2022–FY2026; FY2026 on post-Berry equity) |
 | $ earned per $1 retained | **n/a, fails in spirit.** Pays out ~100% of GAAP profit (FY2021–26 dividends + buybacks exceeded net income by ~$1.4B); GAAP EPS FY2021 $3.01 → FY2026 $2.38 per (restated) share |

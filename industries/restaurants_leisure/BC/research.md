@@ -1,5 +1,7 @@
 # BC — Brunswick Corporation
 
+> **Current buy price: $34.01** (2026-12-29: fair value $56.68 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (recreational marine: Mercury Marine engines, boat brands such as Sea Ray, Boston Whaler, Bayliner, Lund; Navico electronics; parts and accessories) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~3.8x the buy price**) |
 | Intrinsic value (USD/share) | $56.68 (10% discount rate) |
-| Buy price (USD/share) | **$18.18** (20%/yr price; intrinsic less 40% is $34.01; price $69.51, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$18.18** (20%/yr price; intrinsic less 40% is $34.01; price $69.51, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 18.8% avg 2021–25, swinging from 39% (2021) to −7% (2025) |
 | $ earned per $1 retained | **Fails**: net income $265M (2018) → −$137M (2025); EPS $3.01 → −$2.08 (adjusted $3.65 → $1.96) |

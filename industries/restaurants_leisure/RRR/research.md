@@ -1,5 +1,7 @@
 # RRR — Red Rock Resorts, Inc. (Station Casinos)
 
+> **Current buy price: $21.03** (2026-12-29: fair value $35.05 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (Las Vegas locals casinos: Red Rock, Green Valley Ranch, Durango, Palace Station, Boulder Station and others; Native American casino management) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price far above the buy price; intrinsic $35 is also below the price**) |
 | Intrinsic value (USD/share) | $35.05 (10% discount rate) |
-| Buy price (USD/share) | **$4.13** (20%/yr price; intrinsic less 40% is $21.03; price $47.77, Webull close 2026-12-21). The 20%-a-year price is tiny because debt ($3.7B) takes most of the future value. |
+| Old buy price, before 2026-12-29 (USD/share) | **$4.13** (20%/yr price; intrinsic less 40% is $21.03; price $47.77, Webull close 2026-12-21). The 20%-a-year price is tiny because debt ($3.7B) takes most of the future value. |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not meaningful: equity small after debt-funded dividends and buybacks (2021) |
 | $ earned per $1 retained | Not meaningful: little retained; growth funded by debt |

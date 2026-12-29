@@ -1,5 +1,7 @@
 # AEO — American Eagle Outfitters, Inc.
 
+> **Current buy price: $14.79** (2026-12-29: fair value $22.76 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (teen and young adult apparel: American Eagle jeans and Aerie intimates/activewear; ~$5.5B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~57% above the buy price**) |
 | Intrinsic value (USD/share) | $22.76 (10% discount rate) |
-| Buy price (USD/share) | **$12.39** (20%/yr price; intrinsic less 35% is $14.79; price $19.49, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.39** (20%/yr price; intrinsic less 35% is $14.79; price $19.49, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | 17.6% avg FY2021–25 (9–19% after the FY2021 rebound) |
 | $ earned per $1 retained | **n/a**: it paid out more than it earned (116% of net income FY2020–25), and the window starts in the COVID loss year. Net income in FY2025 ($192M) was below FY2019 ($191M, a pre-COVID year) despite ~$1.3B of capex [Fact: Webull]. |

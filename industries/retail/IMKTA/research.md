@@ -1,12 +1,14 @@
 # IMKTA — Ingles Markets, Incorporated
 
+> **Current buy price: $44.36** (2026-12-29: fair value $63.37 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (supermarkets, Southeast US) |
 | Exchange | Nasdaq (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$35.08** (20%-a-year price; intrinsic $63.37) vs $70.90 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$35.08** (20%-a-year price; intrinsic $63.37) vs $70.90 (Webull close 2026-12-21) |
 | Expected return at today's price | about 4%/yr |
 | Risk | Medium |
 

@@ -1,12 +1,14 @@
 # WT — WisdomTree, Inc.
 
+> **Current buy price: $13.00** (2026-12-29: fair value $18.57 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $18.57 (10% discount rate, owner earnings $180m, exit 15x EV/OE) |
-| Buy price (USD/share) | **$8.34** (price $17.71 on 2026-12-23; 20%-a-year price $8.34) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.34** (price $17.71 on 2026-12-23; 20%-a-year price $8.34) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 15.0% |
 | $ earned per $1 retained (per share, last 5y) | n/a — passes on earnings: EPS $0.19 (2016) to $0.75 (2025), +$0.56 on ~$0.9 kept (~62c), though book per share is flat near $3 and buybacks and deals shaped it. Operating cash flow per share rose from $0.40 (2016) to $1.05 (2025). DPS from Webull's annual income statements. |

@@ -1,5 +1,7 @@
 # NOV — NOV Inc.
 
+> **Current buy price: $8.97** (2026-12-29: fair value $14.95 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (drilling rigs, equipment and parts) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $14.95 (mid-cycle) |
-| Buy price (USD/share) | **$6.72** (20%-a-year price; intrinsic less 40% is $8.97; close $17.64 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.72** (20%-a-year price; intrinsic less 40% is $8.97; close $17.64 on 2026-12-19) |
 | Risk / margin of safety | Medium (deep oil cycle) / 40% |
 | ROE on start-of-year equity | ~2-3% in a normal year (2023 lifted by a one-off tax benefit) |
 | $ earned per $1 retained | Fails: big losses in 2020-21; book value per share ~$17.50 vs $17.64 price |

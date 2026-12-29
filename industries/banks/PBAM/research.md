@@ -1,5 +1,7 @@
 # PBAM — Private Bancorp of America
 
+> **Current buy price: $48.43** (2026-12-29: fair value $80.71 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "Private Bancorp of America (PBAM) deep dive"): https://claude.ai/artifact/DyKeAach8YwDhEagHbDnqz
 
 | | |

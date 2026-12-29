@@ -1,5 +1,7 @@
 # SHOO — Steven Madden, Ltd.
 
+> **Current buy price: $18.46** (2026-12-29: fair value $28.39 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | apparel_luxury (fashion shoes, handbags and accessories: Steve Madden, Dolce Vita, Betsey Johnson, Kurt Geiger; ~$2.5B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~87% above the buy price**) |
 | Intrinsic value (USD/share) | $28.39 (10% discount rate) |
-| Buy price (USD/share) | **$16.45** (20%/yr price; intrinsic less 35% is $18.46; price $30.73, Webull close 2026-12-21, near the 52-week low $30.04) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.45** (20%/yr price; intrinsic less 35% is $18.46; price $30.73, Webull close 2026-12-21, near the 52-week low $30.04) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | 19.5% avg 2021–25 (21–27% in 2021–24, 5% in 2025) |
 | $ earned per $1 retained | **n/a**: it paid out more than it earned (112% of net income), and the window starts in the 2020 loss year. Net income was $141M in 2019 and ~$150M normal today. |

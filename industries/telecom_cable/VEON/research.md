@@ -1,5 +1,7 @@
 # VEON — VEON Ltd.
 
+> **Current buy price: $71.73** (2026-12-29: fair value $119.55 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | telecom_cable (mobile phone and digital services in Pakistan, Kazakhstan, Ukraine, Bangladesh and Uzbekistan) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $119.55 |
-| Buy price (USD/share) | **$4.21** (price $75.71 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$4.21** (price $75.71 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~30% on ~$1.65B equity, which is small after the Russia write-off [Inference from Webull] |
 | $ earned per $1 retained | Not usable: retained earnings are −$4.9B after selling the Russian business in 2023 |

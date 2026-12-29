@@ -78,6 +78,5 @@ assumptions:
   payout_ratio: 0.85            # [Inference] OE already deducts capex and normal acquisitions; the rest goes to buybacks and dividends
   holding_years: 5
   exit_ev_oe: 22                # [Guess] TW's adjusted P/E low since 2019 was ~25x (2022); we pick below that, same as V/MA, above CME/MCO (20x) for faster growth
-  target_return: 0.20
   margin_of_safety:             # blank → 30% (medium risk)
   buy_price_override:

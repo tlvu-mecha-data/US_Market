@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.85               # [Fact] dividends + buybacks were ~90% of net income 2022-25
   holding_years: 5
   exit_ev_oe: 17                   # [Guess] NXP traded at ~13-25x earnings over the decade
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

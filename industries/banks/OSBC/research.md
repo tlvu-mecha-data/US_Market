@@ -1,12 +1,14 @@
 # OSBC — Old Second Bancorp, Inc.
 
+> **Current buy price: $17.14** (2026-12-29: fair value $22.86 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $22.86 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$13.91** (price $21.03 on 2026-12-23; 20%-a-year price $13.91) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.91** (price $21.03 on 2026-12-23; 20%-a-year price $13.91) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 12.9% |
 | $ earned per $1 retained (per share, last 5y) | 11.3% — fails on reported EPS: $0.53 (2016) to $1.62 (2025), +$1.09 on ~$9.6 kept (about 11c), though 2025 carried deal costs and TTM EPS is $2.13. Webull shows no dividend for years without a figure (2016-20); the bank did pay a small dividend then [Reference]. DPS from Webull's annual income statements. |

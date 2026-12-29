@@ -1,5 +1,7 @@
 # Kimberly-Clark (KMB) — research
 
+> **Current buy price: $47.93** (2026-12-29: fair value $79.89 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/2fxb3sMS1kVahoLpVdYCU7
 
 ## 1. The answer

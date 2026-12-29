@@ -1,5 +1,7 @@
 # CARS — Cars.com Inc.
 
+> **Current buy price: $9.70** (2026-12-29: fair value $14.92 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms (car-shopping website and software for car dealers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $15 |
-| Buy price (USD/share) | **$5.94** (price $16.99 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.94** (price $16.99 on 2026-12-22) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~4-10% on ~$450M equity [Inference from Webull] |
 | $ earned per $1 retained | Fails on book numbers: retained earnings still −$906M from a 2020 write-down; profit has grown slowly while buybacks took most cash |

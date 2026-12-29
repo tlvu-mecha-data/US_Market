@@ -1,5 +1,7 @@
 # Euroholdings (EHLD) — research
 
+> **Current buy price: $7.81** (2026-12-29: fair value $14.21 less a 45% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Industry: transportation / shipping (neutral) · Outcome: **Watch, buy price $3.49** (price $11.00, Webull previous close 2026-12-22)
 
 ## 1. The answer

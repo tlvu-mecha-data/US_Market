@@ -57,7 +57,6 @@ assumptions:
   payout_ratio: 0.8
   holding_years: 5
   exit_ev_oe: 15
-  target_return: 0.20
   margin_of_safety: 0.30
-  buy_price_override: 0          # rule gives -$0.41: with ~US$79B of net debt and preferreds, no share price returns 20%/yr on
+  buy_price_override:
                                    # mid-cycle owner earnings. Shown as $0 (not buyable on our rules); intrinsic ~$23.5

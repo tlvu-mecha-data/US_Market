@@ -1,5 +1,7 @@
 # TMUS — T-Mobile US, Inc.
 
+> **Current buy price: $103.99** (2026-12-29: fair value $148.56 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | telecom_cable |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $149 |
-| Buy price (USD/share) | **$75** (close $168.55 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$75** (close $168.55 on 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 11.1% (2021-25: 4.6%, 3.7%, 11.9%, 17.5%, 17.8%); equity swollen by the 2020 Sprint merger |
 | Return on capital | ~10% after tax (2025 operating profit $18.3B × 76% ÷ start-of-year equity + debt − cash ≈ $140B) |

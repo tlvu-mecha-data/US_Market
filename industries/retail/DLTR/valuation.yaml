@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.30                # no dividend; buybacks; most cash to new stores
   holding_years: 5
   exit_ev_oe: 15                    # [Inference]
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

@@ -1,12 +1,14 @@
 # BOTJ — Bank of the James Financial Group, Inc. (Bank of the James)
 
+> **Current buy price: $12.03** (2026-12-29: fair value $21.87 less a 45% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $27.15 (10% discount rate) |
-| Buy price (USD/share) | **$15.36** (price $22.925 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.36** (price $22.925 on 2026-12-23) |
 | Market cap | $104M (micro-cap) |
 | Risk / margin of safety | high, 40% |
 | Expected return at today's price | 10.4% a year |

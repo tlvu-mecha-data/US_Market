@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.95               # [Fact] FY2026 returned $5.4B of $5.5B free cash flow (results release 2026-11-24)
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] same as TXN
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

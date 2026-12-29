@@ -1,5 +1,7 @@
 # Cadence Design Systems (CDNS) — research
 
+> **Current buy price: $106.58** (2026-12-29: fair value $142.11 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $106.58** (price $322.41, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/NmBzjRvGAm51FZo3DBRKSn
 

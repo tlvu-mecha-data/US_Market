@@ -151,6 +151,5 @@ assumptions:
   payout_ratio: 0.80              # [Inference] regular + special dividends took ~70% of profit 2022-2025; little capital needed
   holding_years: 5
   exit_ev_oe: 22                  # [Guess] near-monopoly niche, net cash, ~10% grower after the swap; below today's ~46x
-  target_return: 0.20
   margin_of_safety: 0.30          # medium risk
   buy_price_override:

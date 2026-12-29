@@ -1,12 +1,14 @@
 # ALC — Alcon Inc.
 
+> **Current buy price: $43.81** (2026-12-29: fair value $58.42 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices (eye care: cataract and retina surgery equipment, lenses, contact lenses, eye drops) |
 | Listing | NYSE; main listing SIX Swiss Exchange |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$30.00** (20%-a-year price; intrinsic $58.42) vs $76.80 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$30.00** (20%-a-year price; intrinsic $58.42) vs $76.80 (Webull close 2026-12-21) |
 | Expected return at today's price | about 0.7%/yr |
 | Risk | Low |
 

@@ -1,5 +1,7 @@
 # ETSY — Etsy, Inc.
 
+> **Current buy price: $40.26** (2026-12-29: fair value $57.51 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms (online marketplace) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $57.51 |
-| Buy price (USD/share) | **$34.88** (20%/yr price; 30% margin of safety gives $40.26) |
+| Old buy price, before 2026-12-29 (USD/share) | **$34.88** (20%/yr price; 30% margin of safety gives $40.26) |
 | Price | $74.30 (Webull close 2026-12-21), ~2.1x the buy price, ~4%/yr expected |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | not meaningful: equity negative since 2022 after buybacks and a $1.0B write-off |

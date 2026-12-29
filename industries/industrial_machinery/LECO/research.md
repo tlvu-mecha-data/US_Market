@@ -1,12 +1,14 @@
 # LECO — Lincoln Electric Holdings, Inc.
 
+> **Current buy price: $100.64** (2026-12-29: fair value $143.77 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $143.77 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$90.54** (price $256.41 on 2026-12-17; 20%-a-year price $90.54) |
+| Old buy price, before 2026-12-29 (USD/share) | **$90.54** (price $256.41 on 2026-12-17; 20%-a-year price $90.54) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 36% (10y avg); worst 21% |
 | $ earned per $1 retained | 0.64 company 2020–25; 0.20 per share 10y — passes |

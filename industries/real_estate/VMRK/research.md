@@ -1,12 +1,14 @@
 # VMRK — Vivmark Residential (Equity Residential + AvalonBay)
 
+> **Current buy price: $32.66** (2026-12-29: fair value $43.55 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (apartment REIT, coastal + expansion markets) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $43.55 (10% discount rate; 3.5% growth) |
-| Buy price (USD/share) | **$27.73** (price $66.335 on 2026-12-22; 20%-a-year price; intrinsic less 25% $32.66) |
+| Old buy price, before 2026-12-29 (USD/share) | **$27.73** (price $66.335 on 2026-12-22; 20%-a-year price; intrinsic less 25% $32.66) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity | not meaningful yet (merged Aug 2026; Q3 2026 loss from merger costs) |
 | $ earned per $1 retained | n/a (REIT) |

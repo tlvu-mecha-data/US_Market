@@ -1,5 +1,7 @@
 # GPI — Group 1 Automotive, Inc.
 
+> **Current buy price: $217.11** (2026-12-29: fair value $361.85 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (new and used car dealer group in the US and UK, ~$22.6B revenue; parts and service; finance and insurance) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~2.9x the buy price**) |
 | Intrinsic value (USD/share) | $361.85 (10% discount rate) |
-| Buy price (USD/share) | **$89.85** (20%/yr price; intrinsic less 40% is $217.11; price $262.55, Webull close 2026-12-21). Non-vehicle debt (~$3.9B) takes much of the future value, so the 20%-a-year price is low. |
+| Old buy price, before 2026-12-29 (USD/share) | **$89.85** (20%/yr price; intrinsic less 40% is $217.11; price $262.55, Webull close 2026-12-21). Non-vehicle debt (~$3.9B) takes much of the future value, so the 20%-a-year price is low. |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 27.1% avg 2021–25, falling from 41% (2022) to 11% (2025) |
 | $ earned per $1 retained | **Fails**: 2.7 cents (2020–25; $1.4B kept, net income +$39M) |

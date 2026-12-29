@@ -1,12 +1,14 @@
 # HSBC — HSBC Holdings plc (ADR)
 
+> **Current buy price: $50.21** (2026-12-29: fair value $71.73 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (global, Asia-focused) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $68.12 (10% discount rate) |
-| Buy price (USD/share) | **$43.45** (price $77.12 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$43.45** (price $77.12 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | 11.3% avg 2022-25 per ADR (6.9% in 2021, 12.5% in 2023-24) |
 | $ earned per $1 retained | n/a (dividends not in this data; book per ADR +24% 2021-25 while paying ~50% of profit) |

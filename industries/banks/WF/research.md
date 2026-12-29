@@ -1,12 +1,14 @@
 # WF — Woori Financial Group Inc. (ADR)
 
+> **Current buy price: $47.41** (2026-12-29: fair value $79.02 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $79.02 (10% discount rate) |
-| Buy price (USD/share) | **$42.41** (price $65.63 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$42.41** (price $65.63 on 2026-12-22) |
 | Risk / margin of safety | high, 40 |
 | ROE on start-of-year equity | ROE (Webull, KRW): 2020 5.0%, 2021 9.3%, 2022 10.4%, 2023 7.7%, 2024 8.9%, 2025 8.5%. |
 | $ earned per $1 retained | Fails: 2020-2023 about 16 cents per won kept by this rough measure; EPS since 2021 has been flat around KRW 10,000-12,500 per ADR [Fact, Webull; Inference]. |

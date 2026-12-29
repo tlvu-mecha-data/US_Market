@@ -1,12 +1,14 @@
 # MET — MetLife, Inc.
 
+> **Current buy price: $51.74** (2026-12-29: fair value $79.60 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $79.60 (10% discount rate) |
-| Buy price (USD/share) | **$50.04** (price $90.37 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$50.04** (price $90.37 on 2026-12-22) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity | On GAAP book (Webull): 9.6% (FY2021), 10.8%, 5.2%, 15.3%, 11.9% (FY2025); distorted by bond-price swings in book. Company adjusted ROE 19.2% in Q3 2026 [Fact, Q3 2026 release] |
 | $ earned per $1 retained | Not a clean test: GAAP book swings with interest rates. On per-share terms MetLife shrinks its share count (~669M to ~640M diluted shares in a year) and grows adjusted book ($59.41, up 5% a year) [Fact, Q3 2026 release] |

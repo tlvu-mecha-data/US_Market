@@ -56,6 +56,5 @@ assumptions:
   payout_ratio:
   holding_years: 5
   exit_ev_oe: 25                   # [Inference] premium luxury multiple, well below today's ~37x
-  target_return: 0.20
   margin_of_safety: 0.25           # low risk
   buy_price_override:

@@ -1,5 +1,7 @@
 # Industry: Machinery
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Wind: tailwind  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
 Updated: 2026-12-18
 Valuation type: Operating (EV / owner earnings). **Cyclical:** value on margins normalised over a full cycle, never on 2023–2026 peaks.

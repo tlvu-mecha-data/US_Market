@@ -1,12 +1,14 @@
 # DEO — Diageo plc (ADR, 1 ADR = 4 shares)
 
+> **Current buy price: $61.13** (2026-12-29: fair value $87.33 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | beverages (spirits and beer: Johnnie Walker, Smirnoff, Don Julio, Casamigos, Tanqueray, Guinness) |
 | Listing | NYSE ADR; main listing London |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$35.37** (20%-a-year price; intrinsic $87.33) vs $96.66 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$35.37** (20%-a-year price; intrinsic $87.33) vs $96.66 (Webull close 2026-12-21) |
 | Expected return at today's price | about 3%/yr |
 | Risk | Medium |
 

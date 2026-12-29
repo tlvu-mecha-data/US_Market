@@ -1,5 +1,7 @@
 # IEX — IDEX Corporation
 
+> **Current buy price: $103.34** (2026-12-29: fair value $147.62 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (niche pumps and meters, precision fluidics and optics for life sciences and chips, fire-rescue tools) |

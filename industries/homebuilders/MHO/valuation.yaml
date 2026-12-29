@@ -56,6 +56,5 @@ assumptions:
   payout_ratio: 1.0                 # growth money already taken out above
   holding_years: 5
   exit_ev_oe: 13.25                 # = 9x profit before growth money (9 / 0.68), about 0.85x book at the end; year-end P/E median 8.5x, P/B median 1.04x in 2015-25
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

@@ -1,5 +1,7 @@
 # GWW — W.W. Grainger: research
 
+> **Current buy price: $560.82** (2026-12-29: fair value $801.17 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Lean deep dive, 2026-12-19 (Duet thread). Numbers in USD. Plain-English doc: https://claude.ai/artifact/VH3g49EAa35YEmX9KeFZ3F
 
 ## Decision

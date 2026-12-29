@@ -1,12 +1,14 @@
 # HRB — H&R Block, Inc.
 
+> **Current buy price: $39.98** (2026-12-29: fair value $61.51 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (tax returns prepared in 8,600 US offices and online, refund products, small-business services, Canada and Australia) |
 | Exchange | NYSE |
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the Dec 21 look) |
 | Status | **Watch: wait** |
-| Buy price (USD/share) | **$31.51** (was $39.77). Price $48.21 on Dec 24, about 53% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$31.51** (was $39.77). Price $48.21 on Dec 24, about 53% above |
 | Intrinsic value (USD/share) | **~$62** base · ~$37 weak case · ~$74 good case |
 | Expected return at $48.21 | ~11% a year on the whole business, ~13% on the shares because of the debt |
 | Risk / margin of safety | medium-high / 35% |

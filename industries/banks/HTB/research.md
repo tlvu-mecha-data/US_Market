@@ -1,12 +1,14 @@
 # HTB — HomeTrust Bancshares, Inc.
 
+> **Current buy price: $27.04** (2026-12-29: fair value $36.05 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $36.05 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$23.65** (price $39.68 on 2026-12-23; 20%-a-year price $23.65) |
+| Old buy price, before 2026-12-29 (USD/share) | **$23.65** (price $39.68 on 2026-12-23; 20%-a-year price $23.65) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 9.6% |
 | $ earned per $1 retained (per share, last 5y) | 27.6% — passes: EPS $0.64 (2016) to $3.72 (2025), +$3.08 on ~$14.3 kept (~22c), helped by recovery from weak earlier years and buybacks. Webull shows no dividend for years without a figure (2016-18; 2016 has no income statement row, EPS and book from indicators). |

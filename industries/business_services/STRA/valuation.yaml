@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.95               # dividend ~$53M + buybacks have been at or above all free cash flow in 2025-26
   holding_years: 5
   exit_ev_oe: 8                    # [Inference] same multiple as today: no re-rating counted. Was 9
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

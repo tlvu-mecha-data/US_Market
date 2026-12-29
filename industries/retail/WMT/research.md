@@ -1,5 +1,7 @@
 # Walmart Inc. (WMT) — research
 
+> **Current buy price: $37.54** (2026-12-29: fair value $50.05 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: retail (neutral; staples part) · Outcome: **Watch, buy price $37.54** (price $121.66, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/PLj2px9u9NBdLBErCnNmBn
 

@@ -1,5 +1,7 @@
 # Sturm, Ruger & Company, Inc. (RGR): research
 
+> **Current buy price: $22.55** (2026-12-29: fair value $34.69 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · Outcome: **Watch**, buy price **$22.23** (price $51.53)
 
 ## 1. The business

@@ -6,7 +6,7 @@ name: Alexandria Real Estate Equities, Inc.
 industry: real_estate
 type: operating
 status: too_hard
-too_hard_reason: 'Heavy debt and minority stakes against falling rents in an oversupplied lab-office market; reference value $24 vs $38.85, no price returns 20% a year'
+too_hard_reason: 'Heavy debt and minority stakes against falling rents in an oversupplied lab-office market; reference value $24 vs $38.85, too much debt for a dependable price'
 risk: high
 tailwind: neutral
 updated: '2026-12-22'
@@ -63,6 +63,5 @@ assumptions:
   payout_ratio: 0.7
   holding_years: 5
   exit_ev_oe: 11
-  target_return: 0.2
   margin_of_safety: 0.4
   buy_price_override: null

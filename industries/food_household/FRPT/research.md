@@ -1,5 +1,7 @@
 # FRPT — Freshpet, Inc.
 
+> **Current buy price: $37.46** (2026-12-29: fair value $57.63 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (refrigerated fresh pet food sold from its own fridges in stores) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (high risk) |
 | Intrinsic value (USD/share) | ~$57.63 (tool DCF, growth 10% then 7%, 10% discount) |
-| Buy price (USD/share) | **$30.38** (highest price for 20%/yr; intrinsic less 35% = $37.46). Price $62.40 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$30.38** (highest price for 20%/yr; intrinsic less 35% = $37.46). Price $62.40 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~4% (2024), ~11% (2025, helped by tax benefit) [Inference] |
 | $ earned per $1 retained | **n/a** (losses 2019-2023; plants paid for with shares and ~$400m of convertible notes) |

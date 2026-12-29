@@ -1,12 +1,14 @@
 # TRMK — Trustmark Corporation
 
+> **Current buy price: $25.22** (2026-12-29: fair value $33.62 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $33.62 (10% discount rate, normal-cycle ROE 9.5%) |
-| Buy price (USD/share) | **$23.72** (price $37.34 on 2026-12-19; 20%-a-year price $23.72) |
+| Old buy price, before 2026-12-29 (USD/share) | **$23.72** (price $37.34 on 2026-12-19; 20%-a-year price $23.72) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 9.7% |
 | $ earned per $1 retained (per share, last 5y) | 15.4% — per share 2020-25: EPS $2.51 to $3.70 on ~$9.0 kept (~13c); fails the 20c bar. DPS approximate. |

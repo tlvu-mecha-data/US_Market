@@ -1,12 +1,14 @@
 # FNLC — The First Bancorp, Inc.
 
+> **Current buy price: $25.99** (2026-12-29: fair value $34.65 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $34.65 (10% discount rate, normal-cycle ROE 12.5%) |
-| Buy price (USD/share) | **$21.98** (price $31.02 on 2026-12-23; 20%-a-year price $21.98) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.98** (price $31.02 on 2026-12-23; 20%-a-year price $21.98) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 13.9% |
 | $ earned per $1 retained (per share, last 5y) | 7.9% — middling: EPS $1.66 (2016) to $3.07 (2025), +$1.41 on about $12.9 kept (~11c per dollar), with almost no share issuance; book dipped in 2022 on bond losses. DPS from Webull's annual income statements. |

@@ -64,6 +64,5 @@ assumptions:
   payout_ratio: 0.80               # [Fact] dividends + net buybacks were ~74% of net income 2017-26E (Webull)
   holding_years: 5
   exit_ev_oe: 22                   # [Guess] TER traded at roughly 15-35x earnings over the decade
-  target_return: 0.20
   margin_of_safety: 0.35           # between medium and high: strong niche (2 of 2 big SoC testers) but deep cycles and customer concentration
   buy_price_override:

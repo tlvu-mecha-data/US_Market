@@ -1,12 +1,14 @@
 # CNA — CNA Financial Corporation
 
+> **Current buy price: $33.71** (2026-12-29: fair value $44.95 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $47.85 (10% discount rate) |
-| Buy price (USD/share) | **$31.25** (price $46.105 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$31.25** (price $46.105 on 2026-12-22) |
 | Risk / margin of safety | low, 25 |
 | ROE on start-of-year equity | ROE (Webull): 2020 5.5%, 2021 9.3%, 2022 6.4%, 2023 13.1%, 2024 9.4%, 2025 11.6%; average 10.1%. |
 | $ earned per $1 retained | Fails by this rough per-share measure (12.5 cents), which leaves out dividends; CNA pays out most of its profit (regular plus special dividends), mainly to Loews [Inference]. |

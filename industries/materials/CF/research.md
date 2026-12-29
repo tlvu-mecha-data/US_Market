@@ -1,5 +1,7 @@
 # CF — CF Industries Holdings Inc
 
+> **Current buy price: $99.93** (2026-12-29: fair value $142.75 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: farm inputs — nitrogen (ammonia, urea, UAN, ammonium nitrate) from US, Canadian and UK plants on natural gas |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$144 (mid-cycle unlevered owner earnings ~$1.9B consolidated, growing 3%/yr, 10% discount rate) |
-| Buy price (USD/share) | **$71.37** (highest price for 20% a year at an 11x exit; intrinsic less 30% is $100.50; price $110.90, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$71.37** (highest price for 20% a year at an 11x exit; intrinsic less 30% is $100.50; price $110.90, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 31, 100, 29, 21, 27% (FY2021–FY2025, CF holders' equity, which buybacks keep small) |
 | $ earned per $1 retained | **Borderline pass.** Per share FY2018→FY2025: normal EPS ~$1.3 → ~$8.2–9.3 on ~$37 kept ≈ 19–21c; tool 2020–25: 59c (starts in a trough). Much of the gain came from cheap US gas vs Europe, not from capital put in. [Inference] |

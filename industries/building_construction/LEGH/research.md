@@ -1,5 +1,7 @@
 # LEGH — Legacy Housing Corporation
 
+> **Current buy price: $21.23** (2026-12-29: fair value $30.33 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (manufactured homes, with lending to buyers, dealers and parks) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $30.33 |
-| Buy price (USD/share) | **$18.50** (20%-a-year price; close $26.97 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$18.50** (20%-a-year price; close $26.97 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~16% 2022, ~13% 2023, ~13% 2024, ~8% 2025 (equity approximate) |
 | $ earned per $1 retained | ~1 cent: EPS $1.57 (2020) to $1.74 (2025) while all profit (~$12/share) was kept. Fails |

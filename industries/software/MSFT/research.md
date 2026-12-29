@@ -1,12 +1,14 @@
 # MSFT — Microsoft Corporation
 
+> **Current buy price: $271.39** (2026-12-29: fair value $387.70 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $387.70 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$269.20** (price $439.20 on 2026-12-17; 20%-a-year price $269.20) |
+| Old buy price, before 2026-12-29 (USD/share) | **$269.20** (price $439.20 on 2026-12-17; 20%-a-year price $269.20) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 42.9%  |
 | $ earned per $1 retained | 38.7% per $1 retained (company, 2021–2026); per share 10y 0.25 (passes) |

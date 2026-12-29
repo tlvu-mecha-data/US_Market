@@ -1,5 +1,7 @@
 # ABM — ABM Industries Incorporated
 
+> **Current buy price: $37.06** (2026-12-29: fair value $52.95 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (janitorial, building maintenance, parking and technical services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $45.67 |
-| Buy price (USD/share) | **$15.84** (20%-a-year price; intrinsic less 30% is $31.97; close $52.30 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.84** (20%-a-year price; intrinsic less 30% is $31.97; close $52.30 on 2026-12-19) |
 | Risk / margin of safety | Medium (debt, thin margins) / 30% |
 | ROE on start-of-year equity | ~14-15% FY2022-2023, ~5% FY2024, ~9% FY2025, ~11% FY2026; equity years approximate |
 | $ earned per $1 retained | ~15 cents (EPS $1.86 in FY2021 to $3.31 in FY2026 on ~$9.4/share kept). Fails |

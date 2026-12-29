@@ -1,12 +1,14 @@
 # RJF — Raymond James Financial, Inc.
 
+> **Current buy price: $103.57** (2026-12-29: fair value $147.96 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers (adviser-led wealth management, bank, capital markets) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $147.96 (10% discount rate) |
-| Buy price (USD/share) | **$89.26** (price $152.81 on 2026-12-22; 20%-a-year price; intrinsic less 30% $103.57) |
+| Old buy price, before 2026-12-29 (USD/share) | **$89.26** (price $152.81 on 2026-12-22; 20%-a-year price; intrinsic less 30% $103.57) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 18.8% |
 | $ earned per $1 retained | 11.2c company FY2021-26 (fails; buybacks not netted, so overstated); 17c per share (US_Market table, fails) |

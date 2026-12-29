@@ -1,5 +1,7 @@
 # BCO — The Brink's Company
 
+> **Current buy price: $65.40** (2026-12-29: fair value $93.43 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (armored cash transport, ATM and cash-handling services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $81.48 |
-| Buy price (USD/share) | **$13.58** (20%-a-year price; intrinsic less 30% is $57.04; close $125.16 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.58** (20%-a-year price; intrinsic less 30% is $57.04; close $125.16 on 2026-12-19) |
 | Risk / margin of safety | Medium-high (debt) / 30% |
 | ROE on start-of-year equity | Not meaningful: equity only ~$300M after years of buybacks; ~50-65% on paper |
 | $ earned per $1 retained | Not meaningful: little kept after buybacks; reported EPS rose from $0.31 (2020) to $4.70 (2025) but Webull normalized EPS was ~$7 in 2022 and ~$6.55 in 2025 |

@@ -109,6 +109,5 @@ assumptions:
   payout_ratio: 0.6                # [Inference] ~40% of OE goes to acquisitions to keep growth near 9%
   holding_years: 5
   exit_ev_oe: 25                   # [Guess] premium franchise multiple on normal OE (HEICO has traded at 30-60x)
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

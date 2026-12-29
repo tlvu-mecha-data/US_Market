@@ -1,5 +1,7 @@
 # DXC — DXC Technology Company
 
+> **Current buy price: $12.33** (2026-12-29: fair value $20.55 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (IT outsourcing, applications and consulting for large companies) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $20.55 |
-| Buy price (USD/share) | **$5.18** (price $14.89 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.18** (price $14.89 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | low and erratic: net income -$568M to $389M a year on ~$3B equity [Fact; Webull] |
 | $ earned per $1 retained | Fails: revenue fell from $14.4B to $12.6B over FY2023-FY2026 while ~$1.2B went into buybacks; what it kept did not grow profits |

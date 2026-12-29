@@ -1,12 +1,14 @@
 # FAF — First American Financial Corporation
 
+> **Current buy price: $44.80** (2026-12-29: fair value $64.00 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $64.00 (10% discount rate, normal-cycle ROE 11.5%) |
-| Buy price (USD/share) | **$43.60** (price $58.96 on 2026-12-19; 20%-a-year price $43.60) |
+| Old buy price, before 2026-12-29 (USD/share) | **$43.60** (price $58.96 on 2026-12-19; 20%-a-year price $43.60) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 9.9% |
 | $ earned per $1 retained (per share, last 5y) | -1.2% — fails per share 2020-25 (EPS $6.16 to $6.00): the housing slump wiped out growth. DPS approximate. |

@@ -1,5 +1,7 @@
 # IBKR — Interactive Brokers Group, Inc.
 
+> **Current buy price: $28.64** (2026-12-29: fair value $40.92 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |

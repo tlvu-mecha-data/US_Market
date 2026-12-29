@@ -6,7 +6,7 @@ name: "ARKO Corp."
 industry: "retail"
 type: operating
 status: too_hard
-too_hard_reason: "~$826M debt plus $100M preferred and large store leases against ~$105M operating profit; interest takes most of it; intrinsic value about $0.32 a share; no price returns 20% a year"
+too_hard_reason: "~$826M debt plus $100M preferred and large store leases against ~$105M operating profit; interest takes most of it; intrinsic value about $0.32 a share; too much debt for a dependable price"
 risk: high                 # thin margins; ~$826M debt plus large store leases; $100M preferred; fuel volumes falling
 tailwind: headwind
 updated: "2026-12-22"
@@ -52,6 +52,5 @@ assumptions:
   payout_ratio: 0.70
   holding_years: 5
   exit_ev_oe: 11
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

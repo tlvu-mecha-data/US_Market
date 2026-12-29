@@ -1,5 +1,7 @@
 # Meritage Homes Corporation (MTH) — research
 
+> **Current buy price: $59.50** (2026-12-29: fair value $85.00 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $35.96** (was $38 before the Dec 23 interest-on-cash fix) (price $54.76, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/RLgt2Ac8sv7mQJgj4td22v
 

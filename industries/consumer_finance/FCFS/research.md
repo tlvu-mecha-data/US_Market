@@ -1,5 +1,7 @@
 # FCFS — FirstCash Holdings, Inc.
 
+> **Current buy price: $123.24** (2026-12-29: fair value $176.06 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $176 |
-| Buy price (USD/share) | **$78.72** (20%-a-year price; close $178.07 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$78.72** (20%-a-year price; close $178.07 on 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE | 6-15% 2016-2025 (goodwill-heavy), ~17% TTM |
 | $ earned per $1 retained (per share) | ~20 cents since 2017 (~22c since 2016). Borderline pass |

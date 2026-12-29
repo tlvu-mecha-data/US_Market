@@ -1,5 +1,7 @@
 # PPC — Pilgrim's Pride Corporation
 
+> **Current buy price: $15.59** (2026-12-29: fair value $23.99 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (chicken in the US and Mexico; pork and prepared foods in the UK and Europe) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (high risk) |
 | Intrinsic value (USD/share) | ~$24 (tool DCF on mid-cycle owner earnings, growth 3% then 2%, 9.5% discount) |
-| Buy price (USD/share) | **$5.74** (highest price for 20%/yr; intrinsic less 35% = $15.59). Price $29.20 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.74** (highest price for 20%/yr; intrinsic less 35% = $15.59). Price $29.20 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | swings ~1% (2021) to ~25% (2024-2025) [Inference] |
 | $ earned per $1 retained | **fails** (kept ~$1.37B 2020-2025 after the 2025 special dividend; mid-cycle profit barely above 2019) |

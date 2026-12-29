@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.75                # buybacks ~$3B + dividends ~$0.4B
   holding_years: 5
   exit_ev_oe: 13                    # [Inference] big biotech with one main drug; now ~14x
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

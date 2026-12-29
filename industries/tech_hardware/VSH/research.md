@@ -1,5 +1,7 @@
 # VSH — Vishay Intertechnology, Inc.
 
+> **Current buy price: $10.84** (2026-12-29: fair value $18.07 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (resistors, capacitors, inductors and power chips) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $18 |
-| Buy price (USD/share) | **$9.47** (price $25.15 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.47** (price $25.15 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~11-16% in 2021-2023, below zero 2024-2025 [Inference from Webull] |
 | $ earned per $1 retained | Fails over 2021-2025 (profit $298M → a loss) while retaining most earnings |

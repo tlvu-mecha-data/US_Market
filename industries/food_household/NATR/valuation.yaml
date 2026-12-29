@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.75               # dividends and buybacks 2016-2025 were ~$82M of ~$110M owner cash
   holding_years: 5
   exit_ev_oe: 8                    # direct sellers in this repo trade at 7-9x
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

@@ -1,5 +1,7 @@
 # PKE — Park Aerospace Corp.
 
+> **Current buy price: $12.88** (2026-12-29: fair value $17.18 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense (composite materials and parts for jet engines, missiles, drones) |

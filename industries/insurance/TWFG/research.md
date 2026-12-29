@@ -1,12 +1,14 @@
 # TWFG — TWFG, Inc.
 
+> **Current buy price: $11.54** (2026-12-29: fair value $16.49 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $16.49 (10% discount rate, owner earnings $44m, exit 16x EV/OE) |
-| Buy price (USD/share) | **$10.48** (price $22.89 on 2026-12-23; 20%-a-year price $10.48) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.48** (price $22.89 on 2026-12-23; 20%-a-year price $10.48) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 21.1% |
 | $ earned per $1 retained (per share, last 5y) | -27.9% — not meaningful: Class A per-share figures changed with the 2024 IPO and Up-C structure [Inference]; operating cash flow for all holders rose from $25.8m (2022) to $53.5m (2025). Webull shows no dividend for years without a figure (2022-25). |

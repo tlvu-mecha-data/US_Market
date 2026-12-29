@@ -1,5 +1,7 @@
 # MUSA — Murphy USA Inc.
 
+> **Current buy price: $218.55** (2026-12-29: fair value $312.21 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (low-price fuel and convenience stores: ~1,800 Murphy USA/Murphy Express sites, many beside Walmart, plus QuickChek [Reference]) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $312.21 (10% discount rate) |
-| Buy price (USD/share) | **$176.68** (20%/yr price; intrinsic less 30% is $218.55; price $480.50, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$176.68** (20%/yr price; intrinsic less 30% is $218.55; price $480.50, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 67.5% avg 2021–25 (equity kept small by buybacks) |
 | $ earned per $1 retained | Tool n/a: keeps ~2% of profit, pays out the rest (fine). Per share: EPS $6.48 (2018) → $24.10 (2025) |

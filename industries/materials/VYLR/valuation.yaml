@@ -54,6 +54,5 @@ assumptions:
   payout_ratio: 0.6                # dividend $0.52/yr (~$350M) + $3B buyback authorization
   holding_years: 5
   exit_ev_oe: 22                   # [Guess] ~29x today; high-quality ag franchise
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

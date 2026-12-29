@@ -1,5 +1,7 @@
 # NVEC — NVE Corporation
 
+> **Current buy price: $34.75** (2026-12-29: fair value $49.65 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (spintronic sensors and signal isolators, tiny niche maker) |

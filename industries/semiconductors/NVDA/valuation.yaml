@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.80                 # [Fact] dividends + net buybacks were ~34-53% of net income FY2024-26; 9M FY2027 $74B of $183B [Inference: room to pay out more]
   holding_years: 5
   exit_ev_oe: 15                     # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.45             # high risk: probes, control weakness, peak cycle, China, customer concentration
   buy_price_override:

@@ -1,12 +1,14 @@
 # FNF — Fidelity National Financial, Inc.
 
+> **Current buy price: $39.63** (2026-12-29: fair value $56.61 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $56.61 (10% discount rate, normal-cycle ROE 16.0%) |
-| Buy price (USD/share) | **$31.15** (price $42.49 on 2026-12-19; 20%-a-year price $31.15) |
+| Old buy price, before 2026-12-29 (USD/share) | **$31.15** (price $42.49 on 2026-12-19; 20%-a-year price $31.15) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 16.6% |
 | $ earned per $1 retained (per share, last 5y) | -15.8% — fails per share 2020-25 (EPS $4.99 to $2.21); book jumped in 2020 when F&G was bought and swings with bond prices. DPS approximate. |

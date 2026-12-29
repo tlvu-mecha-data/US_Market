@@ -1,3 +1,5 @@
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 **Verdict: too hard for now.** There is no buy price. Our reference price is **$3.97** (the old buy price was $6.04), against $7.95 on December 24, 2026. Our middle case puts a share at about $6.60, which gives about 2% a year from today's price. But the answer runs from about $2 to about $14, and the facts that would settle it aren't published.
 
 This is the full study: the 2021 listing prospectus, all five annual reports and this year's three quarterly reports were opened and their main parts read.

@@ -54,6 +54,5 @@ assumptions:
   payout_ratio: 0.4              # debt paydown; dividend restarting [Reference]
   holding_years: 5
   exit_ev_oe: 15                 # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

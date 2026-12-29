@@ -1,5 +1,7 @@
 # CGI (GIB) — research
 
+> **Current buy price: $65.82** (2026-12-29: fair value $94.02 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: IT services (neutral) · Outcome: **Watch, buy price $48.63** (NYSE price $84.31, Webull close 2026-12-22)
 Claude Doc: https://claude.ai/artifact/Jr4oGnyLb9i2GXSoVroV2p
 

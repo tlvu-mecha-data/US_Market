@@ -1,5 +1,7 @@
 # RBC — RBC Bearings Incorporated
 
+> **Current buy price: $196.60** (2026-12-29: fair value $280.86 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (precision bearings, gears and valves for aerospace, defense and industry) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $267.72 |
-| Buy price (USD/share) | **$181.79** (20%-a-year price; close $529.38 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$181.79** (20%-a-year price; close $529.38 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 7.2% (9% in FY2026; equity swollen by the Dodge deal goodwill) |
 | $ earned per $1 retained | 11c (FY2021-26, tool): fails; per share EPS $5.06 (FY2020) → $9.09 (FY2026) |

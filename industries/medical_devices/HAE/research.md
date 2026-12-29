@@ -1,5 +1,7 @@
 # HAE — Haemonetics Corporation
 
+> **Current buy price: $48.13** (2026-12-29: fair value $68.75 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices (plasma collection systems and disposables; hospital blood clot tests, vascular closure devices) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$68.75 (tool DCF, growth 7% then 5%, 9.5% discount) |
-| Buy price (USD/share) | **$27.36** (highest price for 20%/yr; intrinsic less 30% = $48.13). Price $134.36 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$27.36** (highest price for 20%/yr; intrinsic less 30% = $48.13). Price $134.36 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~10-19% FY2023-FY2025 [Inference] |
 | $ earned per $1 retained | **fails on GAAP** (no dividend; ~$620m kept FY2021-FY2026, ~$450m spent on buybacks; net income $77m → ~$104m TTM) |

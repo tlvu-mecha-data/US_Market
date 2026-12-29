@@ -1,12 +1,14 @@
 # NTES — NetEase (ADS)
 
+> **Current buy price: $80.51** (2026-12-29: fair value $134.19 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment (online games, China) |
 | Exchange | Nasdaq NTES and Hong Kong 9999, 1 ADS = 5 ordinary shares |
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait** |
-| Buy price (USD/ADS) | **$71.24** (was $88.90). Price $112.54 on Dec 24, about 58% above |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$71.24** (was $88.90). Price $112.54 on Dec 24, about 58% above |
 | Intrinsic value (USD/ADS) | **~$134** base · ~$84 weak case · ~$184 good case |
 | Expected return at $112.54 | ~9% a year before US tax |
 | Risk / margin of safety | high / 40% |

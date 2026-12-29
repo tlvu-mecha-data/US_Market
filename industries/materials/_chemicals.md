@@ -1,5 +1,7 @@
 # Chemicals industry study (specialty chemicals, industrial gases, coatings)
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-18 · Worker: Duet · Wind: **headwind for commodity chemicals, neutral for gases and the best specialty/coatings names**
 Prices: Webull close 2026-12-17. Numbers: Webull annual financial indicators (EPS, book value per share) FY2020–FY2025/26;
 SEC data site is often blocked from Duet, so key lines must be checked against the 10-K in each deep dive.

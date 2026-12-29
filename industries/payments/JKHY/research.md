@@ -1,12 +1,14 @@
 # JKHY — Jack Henry & Associates, Inc.
 
+> **Current buy price: $86.90** (2026-12-29: fair value $115.87 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | payments |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $115.87 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$82.23** (price $149.49 on 2026-12-17; 20%-a-year price $82.23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$82.23** (price $149.49 on 2026-12-17; 20%-a-year price $82.23) |
 | Risk / margin of safety | Low / 25% |
 | ROE on start-of-year equity (5y avg) | 25.2%  |
 | $ earned per $1 retained | 39.5% per $1 retained (company, 2021–2026); per share 10y 0.13, 5y 0.16 (fails per share; passes on company basis) |

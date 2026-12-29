@@ -1,12 +1,14 @@
 # TAK — Takeda Pharmaceutical Company Limited (ADR, 1 ADR = 0.5 share)
 
+> **Current buy price: $8.68** (2026-12-29: fair value $12.40 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (gut and rare diseases, plasma therapies, cancer, vaccines) |
 | Listing | NYSE ADR; main listing Tokyo |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$3.27** (20%-a-year price; intrinsic $12.40) vs $21.23 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$3.27** (20%-a-year price; intrinsic $12.40) vs $21.23 (Webull close 2026-12-21) |
 | Expected return at today's price | about -4%/yr |
 | Risk | Medium |
 

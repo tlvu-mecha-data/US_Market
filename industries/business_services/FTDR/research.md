@@ -1,5 +1,7 @@
 # FTDR — Frontdoor, Inc.
 
+> **Current buy price: $42.36** (2026-12-29: fair value $65.17 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (home service plans / home warranties: American Home Shield, Frontdoor app, 2-10 Home Buyers Warranty) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $65.17 (10% discount rate) |
-| Buy price (USD/share) | **$39.50** (20%/yr price; intrinsic less 35% is $42.36; price $88.46, Webull 2026-12-21; $89.60 close 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$39.50** (20%/yr price; intrinsic less 35% is $42.36; price $88.46, Webull 2026-12-21; $89.60 close 2026-12-18) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | Not meaningful: equity is tiny after the 2018 spin-off debt and buybacks (106% in 2025, 173% in 2024) |
 | $ earned per $1 retained | ~13c per share 2019–25, ~19c 2020–25; ~10c company level 2019–25 (no dividend: everything kept went to buybacks and the 2-10 deal). Fails |

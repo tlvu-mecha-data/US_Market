@@ -1,5 +1,7 @@
 # BYD — Boyd Gaming Corporation
 
+> **Current buy price: $58.80** (2026-12-29: fair value $84.00 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (travel and leisure part) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $84 |
-| Buy price (USD/share) | **$33.70** (20%-a-year price; close $77.02 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$33.70** (20%-a-year price; close $77.02 on 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~39% (2023), ~33% (2024); 2025 not meaningful (FanDuel gain) |
 | $ earned per $1 retained (per share) | ~25 cents 2019→2024 with debt falling. Passes (weak 2019 base; EPS flat since 2022) |

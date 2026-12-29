@@ -1,5 +1,7 @@
 # VSEC — VSE Corporation
 
+> **Current buy price: $110.77** (2026-12-29: fair value $158.25 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (aircraft parts distribution and repair) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $147.84 |
-| Buy price (USD/share) | **$92.37** (20%-a-year price; intrinsic less 30% is $103.49; close $206.54 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$92.37** (20%-a-year price; intrinsic less 30% is $103.49; close $206.54 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~2-6% reported 2022-2025 (heavy one-offs and losses on units sold); equity years approximate |
 | $ earned per $1 retained | Not meaningful: growth came mostly from new shares (~12.6M in 2021 to ~31.8M diluted) and debt, not retained profit |

@@ -1,5 +1,7 @@
 # PSN — Parsons Corporation
 
+> **Current buy price: $28.14** (2026-12-29: fair value $40.20 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (defense and intelligence tech services, plus infrastructure engineering) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $40 |
-| Buy price (USD/share) | **$18** (price $57.00 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$18** (price $57.00 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~9-10% (FY2025: $241M on ~$2.5B) [Inference from Webull] |
 | $ earned per $1 retained | Profit $64M (2021) → $241M (2025) on ~$600M kept plus debt-funded acquisitions; helped by buying growth |

@@ -1,5 +1,7 @@
 # INFU — InfuSystem Holdings, Inc.
 
+> **Current buy price: $5.49** (2026-12-29: fair value $7.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "InfuSystem Holdings (INFU) deep dive"): https://claude.ai/artifact/VQDkK7KbExVYSXra4ZVDgn
 
 | | |
@@ -7,7 +9,7 @@
 | Industry | medical_devices (infusion pump rental and service) |
 | Updated | 2026-12-23 |
 | Status | **Watch** |
-| Buy price | **$3.80** (intrinsic $7.84) vs $14.99 (Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 | **$3.80** (intrinsic $7.84) vs $14.99 (Webull close 2026-12-22) |
 | Expected return at today's price | about -8%/yr |
 | Risk | Medium |
 

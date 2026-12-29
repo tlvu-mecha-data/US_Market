@@ -59,7 +59,6 @@ assumptions:
   payout_ratio: 0.8
   holding_years: 5
   exit_ev_oe: 8
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 20.23        # 20% a year in data/value_model.py, base case. Reference only
+  buy_price_override:
   expected_return_override: 0.119  # base case of the same model

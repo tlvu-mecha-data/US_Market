@@ -1,5 +1,7 @@
 # XPEL — XPEL, Inc.
 
+> **Current buy price: $34.44** (2026-12-29: fair value $49.20 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (car paint protection film) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $49.20 |
-| Buy price (USD/share) | **$25.59** (20%/yr price; 30% margin of safety gives $34.44) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.59** (20%/yr price; 30% margin of safety gives $34.44) |
 | Price | $35.43 (Webull close 2026-12-21), ~38% above buy price, ~12.3%/yr expected |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 39.9% (59% in 2021 falling to 23% in 2025 as equity grew) |

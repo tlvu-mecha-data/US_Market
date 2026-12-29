@@ -1,12 +1,14 @@
 # HLI — Houlihan Lokey, Inc.
 
+> **Current buy price: $87.77** (2026-12-29: fair value $125.38 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-19 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $125.38 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$86.87** (price $128.20 on 2026-12-18; 20%-a-year price $86.87) |
+| Old buy price, before 2026-12-29 (USD/share) | **$86.87** (price $128.20 on 2026-12-18; 20%-a-year price $86.87) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 21.6%  |
 | $ earned per $1 retained | 16.6% per $1 retained (company, 2020–2025); company basis 25c (passes) |

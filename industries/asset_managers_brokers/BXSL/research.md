@@ -1,12 +1,14 @@
 # BXSL — Blackstone Secured Lending Fund
 
+> **Current buy price: $16.90** (2026-12-29: fair value $24.14 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $24.14 (10% discount rate) |
-| Buy price (USD/share) | **$15.95** (price $22.34 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.95** (price $22.34 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | 10.3% (FY2022 on start NAV, approx.), 14.1%, 12.9%, 9.0% (FY2025) [Inference from Webull EPS and NAV per share]; TTM EPS $1.20 on $25.25 NAV = ~4.8% |
 | $ earned per $1 retained | Not a clean test: a BDC pays out ~90% of taxable income. NAV per share flat FY2021-25 ($26.79 to $26.92) and lower since ($25.25) [Fact, Webull] |

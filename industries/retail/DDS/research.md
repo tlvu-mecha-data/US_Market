@@ -1,5 +1,7 @@
 # DDS — Dillard's, Inc.
 
+> **Current buy price: $176.46** (2026-12-29: fair value $294.10 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (department stores: ~270 Dillard's stores in the South and West, mostly owned [Reference]; CDI construction unit) |

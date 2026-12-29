@@ -1,5 +1,7 @@
 # GENC — Gencor Industries
 
+> **Current buy price: $14.37** (2026-12-29: fair value $20.53 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (asphalt plants and road-building equipment) |

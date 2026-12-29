@@ -1,5 +1,7 @@
 # GIC — Global Industrial Company
 
+> **Current buy price: $30.79** (2026-12-29: fair value $41.05 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (industrial and facility supplies distributor) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $41.05 |
-| Buy price (USD/share) | **$27.54** (20%-a-year price; close $44.96 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$27.54** (20%-a-year price; close $44.96 on 2026-12-19) |
 | Risk / margin of safety | Low / 25% |
 | ROE on start-of-year equity | ~34% 2022, ~27% 2023, ~21% 2024, ~23% 2025 (equity approximate) |
 | $ earned per $1 retained | ~3 cents on 2025 EPS ($1.70 in 2020 to $1.86) or ~15 cents on TTM EPS $2.40, on ~$4.8/share kept. Fails |

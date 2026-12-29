@@ -1,12 +1,14 @@
 # FRT — Federal Realty Investment Trust
 
+> **Current buy price: $59.85** (2026-12-29: fair value $79.80 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (shopping-centre and mixed-use REIT) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $79.80 (10% discount rate; 4% growth) |
-| Buy price (USD/share) | **$41.14** (price $108.10 on 2026-12-22; 20%-a-year price; intrinsic less 25% $59.85) |
+| Old buy price, before 2026-12-29 (USD/share) | **$41.14** (price $108.10 on 2026-12-22; 20%-a-year price; intrinsic less 25% $59.85) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 11.3% GAAP |
 | $ earned per $1 retained | n/a (REIT) |

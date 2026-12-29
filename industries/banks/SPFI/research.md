@@ -1,5 +1,7 @@
 # SPFI — South Plains Financial, Inc.
 
+> **Current buy price: $24.57** (2026-12-29: fair value $37.79 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (City Bank, Lubbock, Texas; 26 branches on the regulator's June 2026 list: Lubbock area, Dallas, Houston, El Paso, Odessa–Midland, College Station, Ruidoso NM) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study of Dec 23) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$38** base (bear $21, bull $48), for someone happy with 10% a year |
-| Buy price (USD/share) | **$24.40** (was $28.58). Price $37.16 at the 2026-12-24 close, 52% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$24.40** (was $28.58). Price $37.16 at the 2026-12-24 close, 52% above |
 | Risk / margin of safety | Medium / 35% (was low / 25%). The buy price is set by the 20%-a-year rule; the margin gives almost the same, $24.57 |
 | ROE on start-of-year equity | 17.3% / 11.8% / 12.9% in 2023 / 2024 / 2025 (2023 is ~11% without a one-time sale); **~10.7%** normal profit on today's book |
 | $ earned per $1 retained | **~$0.12** per share over 2016–25. Fails the $0.20 test |

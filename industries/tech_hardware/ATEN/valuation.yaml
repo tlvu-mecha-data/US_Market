@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.8              # dividend $0.24/share + buybacks
   holding_years: 5
   exit_ev_oe: 18                 # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

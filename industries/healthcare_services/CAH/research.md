@@ -1,5 +1,7 @@
 # Cardinal Health, Inc. (CAH) — research
 
+> **Current buy price: $162.90** (2026-12-29: fair value $232.71 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: healthcare_services (neutral) · Outcome: **Watch, buy price $130.46** (price $270.18, Webull close 2026-12-21)
 
 Filing check 2026-12-22: buy price $130.46 (was $135.80) after taking out interest on spare cash that was counted twice; intrinsic about $232.71; about 4.4% a year at the Dec 21 price.

@@ -56,6 +56,5 @@ assumptions:
   payout_ratio:
   holding_years: 5
   exit_ev_oe: 12                   # below the ~15x of today; between CCU (11) and KOF (13)
-  target_return: 0.20
   margin_of_safety: 0.35           # above the 30% default for Argentina and currency risk
   buy_price_override:

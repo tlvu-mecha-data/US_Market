@@ -1,12 +1,14 @@
 # UVV — Universal Corporation
 
+> **Current buy price: $20.47** (2026-12-29: fair value $31.49 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (leaf tobacco supplier, plant ingredients) |
 | Exchange | NYSE (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$14.68** (20%-a-year price; intrinsic $31.49) vs $34.82 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$14.68** (20%-a-year price; intrinsic $31.49) vs $34.82 (Webull close 2026-12-21) |
 | Expected return at today's price | about 7%/yr, mostly the dividend |
 | Risk | High |
 

@@ -1,5 +1,7 @@
 # CNQ — Canadian Natural Resources Limited
 
+> **Current buy price: $22.23** (2026-12-29: fair value $31.76 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (oil sands mining and upgrading, thermal heavy oil, conventional oil and gas) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $31.76 (10% discount rate) |
-| Buy price (USD/share) | **$16.09** (the 20%-a-year price; intrinsic less 30% is ~$22.23; price $44.89, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.09** (the 20%-a-year price; intrinsic less 30% is ~$22.23; price $44.89, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~15–25% in 2021–25 [Inference: Webull] |
 | $ earned per $1 retained | n/a (2020 loss year). 2021–25: ~US$9B kept, net income +US$2.2B ≈ 24c, but 2025 includes a one-off gain; adjusted roughly borderline [Inference] |

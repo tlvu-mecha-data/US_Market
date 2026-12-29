@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.70               # [Fact-based] regular plus year-end extra dividends ~50-95% of profit; the rest piles up as cash
   holding_years: 5
   exit_ev_oe: 14                   # [Inference] mid-cycle multiple for a quality cyclical
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

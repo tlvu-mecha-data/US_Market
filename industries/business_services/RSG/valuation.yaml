@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 0.9                # [Fact-based] 9M 2026 dividends $577M + buybacks $856M = 63% of adj. FCF; plus $1.1B of deals
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] below ~28x today; same exit as WM
-  target_return: 0.20
   margin_of_safety: 0.25           # low business risk
   buy_price_override:

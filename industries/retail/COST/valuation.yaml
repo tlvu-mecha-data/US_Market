@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.35               # [Inference] regular dividend + buybacks ~35% of OE; specials come on top in some years
   holding_years: 5
   exit_ev_oe: 30                   # [Guess] COST traded ~22-35x earnings 2015-2020; 47x now is the top of its own history
-  target_return: 0.20
   margin_of_safety: 0.25           # low risk
   buy_price_override:

@@ -1,12 +1,14 @@
 # GCBC — Greene Bancorp, Inc. (formerly Greene County Bancorp, Inc.)
 
+> **Current buy price: $19.80** (2026-12-29: fair value $26.40 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $26.40 (10% discount rate, normal-cycle ROE 14.0%) |
-| Buy price (USD/share) | **$17.83** (price $31.36 on 2026-12-23; 20%-a-year price $17.83) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.83** (price $31.36 on 2026-12-23; 20%-a-year price $17.83) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 16.8% |
 | $ earned per $1 retained (per share, last 5y) | 15.1% — close to passing: EPS $0.66 (FY2017) to $2.41 (FY2026), +$1.75 on about $10.9 a share kept (~16c per $1), with a flat share count. DPS from Webull's annual income statements (per public share; the MHC may waive dividends [Inference]). |

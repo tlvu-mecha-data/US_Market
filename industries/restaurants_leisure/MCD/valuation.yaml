@@ -63,6 +63,5 @@ assumptions:
   payout_ratio: 0.95                # [Fact pattern] dividends + buybacks ~ all of free cash flow
   holding_years: 5
   exit_ev_oe: 20                    # [Guess] below today's ~23.6x; the best-known franchisor growing mid-single digits
-  target_return: 0.20
   margin_of_safety: 0.25
   buy_price_override:

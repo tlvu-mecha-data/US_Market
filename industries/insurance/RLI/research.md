@@ -1,12 +1,14 @@
 # RLI — RLI Corp.
 
+> **Current buy price: $40.16** (2026-12-29: fair value $53.55 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $53.55 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$39.33** (price $61.02 on 2026-12-17; 20%-a-year price $39.33) |
+| Old buy price, before 2026-12-29 (USD/share) | **$39.33** (price $61.02 on 2026-12-17; 20%-a-year price $39.33) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 29.8%  |
 | $ earned per $1 retained | 34.8% per $1 retained (company, 2020–2025); per share 28c over 10 years (passes) |

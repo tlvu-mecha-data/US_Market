@@ -1,12 +1,14 @@
 # CIB — Grupo Cibest S.A. (Bancolombia) (ADR)
 
+> **Current buy price: $58.30** (2026-12-29: fair value $89.69 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $89.69 (10% discount rate) |
-| Buy price (USD/share) | **$56.70** (price $80.73 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$56.70** (price $80.73 on 2026-12-22) |
 | Risk / margin of safety | high, 35 |
 | ROE on start-of-year equity | ROE (Webull, COP): 2020 1.0% (COVID provisions), 2021 13.2%, 2022 18.4%, 2023 15.5%, 2024 15.0%, 2025 8.9%. |
 | $ earned per $1 retained | Passes on 2020-2024 (35 cents per peso kept), flattered by the weak 2020 start; 2021-24 EPS rose about COP 9,300 per ADR on COP 100,000 of book growth, about 9 cents [Inference]. Unclear. |

@@ -1,5 +1,7 @@
 # SSNC — SS&C Technologies Holdings, Inc.
 
+> **Current buy price: $57.93** (2026-12-29: fair value $82.76 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (fund administration and software for asset managers, banks, insurers and health plans) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $83 |
-| Buy price (USD/share) | **$41** (close $81.28 before 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$41** (close $81.28 before 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 11.8% (FY2021-25: 14.0%, 10.5%, 10.0%, 12.0%, 12.2%) on equity that is ~200% goodwill and intangibles |
 | $ earned per $1 retained | 17c (FY2020-25), fails narrowly; EPS $2.35 → $3.15 (FY2025) → ~$3.47 TTM Q3 2026 |

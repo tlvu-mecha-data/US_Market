@@ -1,12 +1,14 @@
 # BSBR — Banco Santander (Brasil) S.A. (ADR)
 
+> **Current buy price: $2.55** (2026-12-29: fair value $3.92 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $3.92 (10% discount rate) |
-| Buy price (USD/share) | **$2.46** (price $4.715 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.46** (price $4.715 on 2026-12-22) |
 | Risk / margin of safety | high, 35 |
 | ROE on start-of-year equity | ROE (Webull, BRL): 2020 13.2%, 2021 14.6%, 2022 13.2%, 2023 8.4%, 2024 11.4%, 2025 10.4%. |
 | $ earned per $1 retained | Fails: EPS fell from BRL 1.80 (2020) to BRL 1.68 (2025) while the bank kept part of its profit; returns have not improved [Fact, Webull; Inference]. |

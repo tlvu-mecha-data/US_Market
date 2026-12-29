@@ -39,5 +39,4 @@ financial:
   discount_rate: 0.09
   exit_pb: 1.7              # [Inference] trades ~1.9x common book, ~16x EPS
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.25

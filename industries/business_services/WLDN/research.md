@@ -1,5 +1,7 @@
 # WLDN — Willdan Group
 
+> **Current buy price: $36.85** (2026-12-29: fair value $52.64 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (energy-efficiency programs and engineering) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $52.64 |
-| Buy price (USD/share) | **$34.34** (20%-a-year price; close $76.80 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$34.34** (20%-a-year price; close $76.80 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~3% 2023, ~7% 2024, ~16% 2025 (tax benefit; approximate) |
 | $ earned per $1 retained | Passes since 2023, after losses 2020-22 |

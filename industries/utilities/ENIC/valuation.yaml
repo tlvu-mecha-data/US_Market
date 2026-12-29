@@ -41,5 +41,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.0              # [Inference] trades at ~1.07x book now
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.3     # medium risk (rainfall, Chile politics)

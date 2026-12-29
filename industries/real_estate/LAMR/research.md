@@ -1,12 +1,14 @@
 # LAMR — Lamar Advertising Company
 
+> **Current buy price: $81.76** (2026-12-29: fair value $109.01 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $109.01 (10% discount rate, owner earnings $940m, exit 18x EV/OE) |
-| Buy price (USD/share) | **$75.69** (price $151.74 on 2026-12-19; 20%-a-year price $75.69) |
+| Old buy price, before 2026-12-29 (USD/share) | **$75.69** (price $151.74 on 2026-12-19; 20%-a-year price $75.69) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 39.0% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: a REIT pays out more than GAAP profit, so almost nothing is retained; dividends per share approximate (Webull dividends paid / shares). |

@@ -1,5 +1,7 @@
 # SGI — Somnigroup International Inc. (formerly Tempur Sealy)
 
+> **Current buy price: $24.84** (2026-12-29: fair value $41.40 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction / home durables (mattresses: Tempur-Pedic, Sealy, Stearns & Foster; Mattress Firm stores since Feb 2025; Dreams UK; Leggett & Platt components since Aug 2026) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $41.40 (10% discount rate) |
-| Buy price (USD/share) | **$17.02** (20%/yr price; intrinsic less 40% is $24.84; price $58.93, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.02** (20%/yr price; intrinsic less 40% is $24.84; price $58.93, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not meaningful: equity was $215–560M (negative in 2022) from buybacks until the 2025–26 stock-funded deals |
 | $ earned per $1 retained | Per share ~9c on GAAP EPS (2019 $0.86 → 2025 $1.84 on ~$11 kept per share). Fails |

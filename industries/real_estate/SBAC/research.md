@@ -1,12 +1,14 @@
 # SBAC — SBA Communications Corporation
 
+> **Current buy price: $99.06** (2026-12-29: fair value $141.52 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (tower REIT) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $141.52 (10% discount rate; 4% growth) |
-| Buy price (USD/share) | **$69.63** (price $188.45 on 2026-12-22; 20%-a-year price; intrinsic less 30% $99.06) |
+| Old buy price, before 2026-12-29 (USD/share) | **$69.63** (price $188.45 on 2026-12-22; 20%-a-year price; intrinsic less 30% $99.06) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | not meaningful (equity -$4.8B after debt-funded buybacks) |
 | $ earned per $1 retained | n/a (returns all cash and more; shares ~130M (2014) → 104M) |

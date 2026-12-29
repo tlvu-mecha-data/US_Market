@@ -1,5 +1,7 @@
 # OLLI — Ollie's Bargain Outlet Holdings, Inc.
 
+> **Current buy price: $67.02** (2026-12-29: fair value $95.75 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (closeout discount stores, "good stuff cheap"; ~600+ stores in the eastern and central US [Reference]) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**~85% above the buy price**) |
 | Intrinsic value (USD/share) | $95.75 (10% discount rate) |
-| Buy price (USD/share) | **$53.20** (20%/yr price; intrinsic less 30% is $67.02; price $98.18, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$53.20** (20%/yr price; intrinsic less 30% is $67.02; price $98.18, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 12.1% avg FY2021–25 (held down by $675M of goodwill and trade name from the 2013 buyout) |
 | $ earned per $1 retained | **Fails**: ~12 cents from FY2018 (net income $135M → $241M on ~$860M kept); −0.3c in the tool's window because FY2020 was a COVID peak |

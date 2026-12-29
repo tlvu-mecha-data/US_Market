@@ -58,6 +58,5 @@ assumptions:
   payout_ratio: 1.0
   holding_years: 5
   exit_ev_oe: 4                  # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 3.68       # the tool treats the cash as received on day one; at a realistic payout (~$110M a year) 20% a year needs $3.68. See research.md section 6
+  buy_price_override:

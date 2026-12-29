@@ -69,6 +69,5 @@ assumptions:
   payout_ratio: 0.85              # [Inference] OE already deducts capex and bolt-ons; the rest goes to dividends (~30% of profit) and buybacks
   holding_years: 5
   exit_ev_oe: 20                  # [Guess] same as CME and Cboe; NDAQ P/E (non-GAAP) ~20-30x over 2019-2026
-  target_return: 0.20
   margin_of_safety:               # blank → 30% (medium risk)
   buy_price_override:

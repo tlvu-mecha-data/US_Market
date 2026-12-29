@@ -1,5 +1,7 @@
 # MHO — M/I Homes, Inc.
 
+> **Current buy price: $79.38** (2026-12-29: fair value $113.39 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | homebuilders (single-family homes in 17 US markets, with its own mortgage and title business) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive from the annual reports; replaces the lean study of 21 December) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | **$113.39** base case (range $62 weak – $193 good, section 7) |
-| Buy price (USD/share) | **$72.28** (was $96.61). Price on 2026-12-24: $115.21, 59% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$72.28** (was $96.61). Price on 2026-12-24: $115.21, 59% above |
 | Expected return at $115.21 | about 9% a year base; −7% weak; 23% good |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 13.7% in FY2025, about 9% on the last 12 months; 9–15% in 2016–19 before the boom |

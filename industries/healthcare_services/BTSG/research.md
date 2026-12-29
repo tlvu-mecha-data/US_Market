@@ -1,5 +1,7 @@
 # BTSG — BrightSpring Health Services, Inc.
 
+> **Current buy price: $23.12** (2026-12-29: fair value $35.57 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (specialty and infusion pharmacy; home health, hospice, disability and behavioral care) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (high risk) |
 | Intrinsic value (USD/share) | ~$35.57 (tool DCF, growth 12% then 6%, 10% discount) |
-| Buy price (USD/share) | **$14.94** (highest price for 20%/yr; intrinsic less 35% = $23.12). Price $69.55 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$14.94** (highest price for 20%/yr; intrinsic less 35% = $23.12). Price $69.55 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~9% 2025 [Inference] |
 | $ earned per $1 retained | **n/a** (losses 2023-2024; IPO money repaid debt) |

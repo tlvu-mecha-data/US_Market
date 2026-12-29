@@ -1,5 +1,7 @@
 # DVA — DaVita Inc.
 
+> **Current buy price: $68.61** (2026-12-29: fair value $114.35 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (kidney dialysis) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$114 (bear ~$54 if operating profit stays flat; bull ~$145 at +3%/yr) |
-| Buy price (USD/share) | **$69** (intrinsic less 40%; price $162.87, Webull close 2026-12-17, so ~58% fall needed). The repo tool's whole-business 20% test gives $37; the shareholder-level 20% price is ~$125 (section 6) |
+| Old buy price, before 2026-12-29 (USD/share) | **$69** (intrinsic less 40%; price $162.87, Webull close 2026-12-17, so ~58% fall needed). The repo tool's whole-business 20% test gives $37; the shareholder-level 20% price is ~$125 (section 6) |
 | Risk / margin of safety | High / 40% (debt ~3.4x EBITDA, commercial-payer dependence, flat volumes, HHS kidney plan, past fraud settlements) |
 | ROE on start-of-year equity | Meaningless: equity went from $4.6bn (2016) to -$591m (Q3 2026) through buybacks; computed ROE runs 14% → 617%. On capital used (debt + equity incl. partners − cash, ~$11.3bn incl. $7.5bn goodwill) after-tax operating return ~12-13% |
 | $ earned per $1 retained | **n/a** classic (2019-25 buybacks $9.9bn vs net income $5.5bn: nothing retained). **On capital: ~35c** (capital +$0.83bn 2019→Q3 2026; after-tax operating profit to DaVita +$0.29bn) → passes |

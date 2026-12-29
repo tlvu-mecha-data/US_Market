@@ -58,6 +58,5 @@ assumptions:
   payout_ratio: 1.0                # growth above needs no bought companies; any deals would come out of this
   holding_years: 5
   exit_ev_oe: 14                   # [Inference] about what our own piece-by-piece value works out to; ~19x at today's price
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

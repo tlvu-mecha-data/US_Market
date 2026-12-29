@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 0.90                # [Fact pattern] dividends ($1.44/share from 2027) + buybacks ~ all free cash flow
   holding_years: 5
   exit_ev_oe: 14                    # [Guess] two-market casino operator with China risk
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

@@ -132,6 +132,5 @@ assumptions:
   payout_ratio: 0.6                # [Inference] capex ~4% of sales now for capacity, bolt-on deals; ~60% of OE free
   holding_years: 5
   exit_ev_oe: 22                   # [Guess] on normal-cycle OE; premium to Eaton's 20 for faster growth
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk
   buy_price_override:

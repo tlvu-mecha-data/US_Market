@@ -1,12 +1,14 @@
 # OPRA — Opera Limited
 
+> **Current buy price: $11.05** (2026-12-29: fair value $18.42 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (web browsers paid by search and advertising; also resells other sites' ad space) |
 | Exchange | Nasdaq, ordinary shares since December 7, 2026 (ADSs before, swapped one for one) |
 | Updated | 2026-12-24 (full deep dive, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait.** Close to Too hard |
-| Buy price (USD/share) | **$10.72** (was $13.38). Price $14.48 on Dec 24, 35% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.72** (was $13.38). Price $14.48 on Dec 24, 35% above |
 | Intrinsic value (USD/share) | **~$18.40** · weak ~$8 · good ~$27 |
 | Expected return at $14.48 | ~10% a year (weak −13%, good 24%) |
 | Risk / margin of safety | high / 40% |

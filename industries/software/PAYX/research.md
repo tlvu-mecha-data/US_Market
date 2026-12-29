@@ -1,12 +1,14 @@
 # PAYX — Paychex, Inc.
 
+> **Current buy price: $59.97** (2026-12-29: fair value $85.67 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $85.67 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$58.77** (price $107.84 on 2026-12-17; 20%-a-year price $58.77) |
+| Old buy price, before 2026-12-29 (USD/share) | **$58.77** (price $107.84 on 2026-12-17; 20%-a-year price $58.77) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 46.5%  |
 | $ earned per $1 retained | 68.1% per $1 retained (company, 2020–2025); per share 10y 0.41 (passes) |

@@ -1,12 +1,14 @@
 # EFSC — Enterprise Financial Services Corp
 
+> **Current buy price: $44.21** (2026-12-29: fair value $58.95 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $58.95 (10% discount rate, normal-cycle ROE 11.0%) |
-| Buy price (USD/share) | **$38.79** (price $51.49 on 2026-12-22; 20%-a-year price $38.79) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.79** (price $51.49 on 2026-12-22; 20%-a-year price $38.79) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.6% |
 | $ earned per $1 retained (per share, last 5y) | 14.7% — fails: EPS $2.41 (2016) to $5.31 (2025), +$2.90 on ~$29.4 kept (~10c), and part of the gain came with share-funded deals. Book per share from 2021 on is Webull's figure and includes the preferred stock. DPS from Webull's annual income statements. |

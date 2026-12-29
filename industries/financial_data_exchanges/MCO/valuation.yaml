@@ -180,6 +180,5 @@ assumptions:
   payout_ratio: 0.90            # [Inference] OE already deducts capex and acquisitions; Moody's paid out ~90% of profit 2023–TTM
   holding_years: 5
   exit_ev_oe: 20                # [Guess] below Visa/Mastercard (22x): ratings are cyclical; MCO's P/E fell to ~22x in 2018 and 2022 lows
-  target_return: 0.20
   margin_of_safety:             # blank → 30% (medium risk)
   buy_price_override:

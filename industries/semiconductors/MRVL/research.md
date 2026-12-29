@@ -1,5 +1,7 @@
 # Marvell Technology (MRVL) — research
 
+> **Current buy price: $61.78** (2026-12-29: fair value $95.04 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $61.78** (price $174.90, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/4rcevtihgYqJDAw8UzunQB
 

@@ -1,5 +1,7 @@
 # CMI — Cummins Inc.
 
+> **Current buy price: $332.95** (2026-12-29: fair value $475.64 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (diesel and natural-gas engines, components, parts distribution, generators/power systems, Accelera low-carbon unit) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $475.64 (10% discount rate) |
-| Buy price (USD/share) | **$290.80** (20%-a-year price; intrinsic less 30% is $332.95; price $440.11, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$290.80** (20%-a-year price; intrinsic less 30% is $332.95; price $440.11, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~25% in normal years 2021–25 (GAAP; 2023 hit by $2.0B pickup-emissions settlement) [Inference] |
 | $ earned per $1 retained | Borderline: EPS $15.21 (2019 normalized) → ~$29 (2026 run-rate) on ~$79 a share retained 2020–26 ≈ 18c (15c on normalized ~$27). Market value passes easily: share price ~$179 → $440 on that $79 [Inference] |

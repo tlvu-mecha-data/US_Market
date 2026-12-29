@@ -1,12 +1,14 @@
 # INMD — InMode Ltd.
 
+> **Current buy price: $9.49** (2026-12-29: fair value $15.81 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices (machines for skin tightening, fat removal and other cosmetic treatments; Israel) |
 | Exchange | Nasdaq, ordinary shares |
 | Updated | 2026-12-25 (full deep dive since the August 2019 listing, Duet; replaces the Dec 22 short look) |
 | Status | **Watch: wait** |
-| Buy price (USD/share) | **$8.87** (was $10.51). Price $12.22 on Dec 24, about 38% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.87** (was $10.51). Price $12.22 on Dec 24, about 38% above |
 | Intrinsic value (USD/share) | **~$15.81** base · ~$8.39 weak case · ~$25.86 good case |
 | Expected return at $12.22 | ~10% a year before US tax |
 | Risk / margin of safety | high / 40% |

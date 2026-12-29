@@ -1,12 +1,14 @@
 # FMBH — First Mid Bancshares, Inc.
 
+> **Current buy price: $28.71** (2026-12-29: fair value $38.28 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $38.28 (10% discount rate, normal-cycle ROE 9.5%) |
-| Buy price (USD/share) | **$26.78** (price $42.12 on 2026-12-22; 20%-a-year price $26.78) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.78** (price $42.12 on 2026-12-22; 20%-a-year price $26.78) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 9.9% |
 | $ earned per $1 retained (per share, last 5y) | 10.5% per $1 retained |

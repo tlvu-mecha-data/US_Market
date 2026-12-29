@@ -1,5 +1,7 @@
 # CNM — Core & Main: research
 
+> **Current buy price: $21.52** (2026-12-29: fair value $33.11 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Lean deep dive, 2026-12-18 (Duet thread). Numbers in USD. Company fiscal labels: FY2025 = year ended Feb 1 2026;
 FY2026 = year ending Jan 31 2027. Plain-English doc: https://claude.ai/artifact/PBdu8t1cJFbHJ21XAvCdXE
 

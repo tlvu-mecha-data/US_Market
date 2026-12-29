@@ -1,5 +1,7 @@
 # DY — Dycom Industries, Inc.
 
+> **Current buy price: $132.42** (2026-12-29: fair value $203.72 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (telecom network contractor) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $188.41 |
-| Buy price (USD/share) | **$71.25** (20%-a-year price; intrinsic less 35% is $122.47; close $181.07 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$71.25** (20%-a-year price; intrinsic less 35% is $122.47; close $181.07 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity (5y avg) | 17.9% |
 | $ earned per $1 retained | 81c (FY2021-26, tool): passes, flattered by ~$1.9B of new debt in FY2026 |

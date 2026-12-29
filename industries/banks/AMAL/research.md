@@ -1,12 +1,14 @@
 # AMAL — Amalgamated Financial Corp.
 
+> **Current buy price: $32.99** (2026-12-29: fair value $43.98 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $43.98 (10% discount rate, normal-cycle ROE 14.0%) |
-| Buy price (USD/share) | **$29.60** (price $41.26 on 2026-12-23; 20%-a-year price $29.60) |
+| Old buy price, before 2026-12-29 (USD/share) | **$29.60** (price $41.26 on 2026-12-23; 20%-a-year price $29.60) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 14.8% |
 | $ earned per $1 retained (per share, last 5y) | 18.9% — passes: EPS $0.33 (2016) to $3.41 (2025), +$3.08 on ~$16.2 kept (~19c), with no share issuance. Webull shows 0 dividend for 2016-17. DPS from Webull's annual income statements. |

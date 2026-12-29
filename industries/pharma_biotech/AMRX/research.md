@@ -1,12 +1,14 @@
 # AMRX — Amneal Pharmaceuticals, Inc.
 
+> **Current buy price: $8.27** (2026-12-29: fair value $12.72 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (generic and branded drugs, AvKARE distribution) |
 | Exchange | Nasdaq |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$1.97** (20%-a-year price; intrinsic $12.72) vs $21.84 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$1.97** (20%-a-year price; intrinsic $12.72) vs $21.84 (Webull close 2026-12-21) |
 | Expected return at today's price | about −4%/yr on our numbers |
 | Risk | High |
 

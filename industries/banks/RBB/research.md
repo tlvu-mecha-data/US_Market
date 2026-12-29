@@ -1,5 +1,7 @@
 # RBB — RBB Bancorp
 
+> **Current buy price: $14.00** (2026-12-29: fair value $18.67 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Royal Business Bank, Los Angeles; 24 branches in California, New York, New Jersey, Chicago, Las Vegas and Honolulu; 369 staff) |

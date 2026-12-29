@@ -69,6 +69,5 @@ assumptions:
   payout_ratio: 0.90              # [Inference] OE already deducts capex and acquisitions; dividends ~22% of profit, the rest goes to buybacks or piles up as cash
   holding_years: 5
   exit_ev_oe: 20                  # [Guess] same as CME: Cboe's P/E has ranged ~17x (2022) to ~28x over 2016-2026; SPX franchise as strong as CME's benchmarks, cash equities weaker
-  target_return: 0.20
   margin_of_safety:               # blank → 30% (medium risk)
   buy_price_override:

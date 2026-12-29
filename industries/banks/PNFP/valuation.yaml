@@ -17,7 +17,7 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet) of Pinnacle and Synovus, merged
   BHG at $115M (its 2021-26 average), a quarter of the $250M savings still to come through, loan losses 0.40% of loans (now 0.23%) plus reserves for 5% growth, tax 21%, $60M preferred dividends, 151.7M shares.
   Normal ROE 11.4% = 10.20 / 89.83 (old Pinnacle averaged 9.6% on start-of-year book 2016-25). Retention 80% (dividend $2.00).
   Exit P/B 1.1x on this book = 9.7 times normal profit (today 0.97x and 8.6).
-  Margin of safety 35% (was 30%): stress test fails narrowly, 51% of deposits above the insured limit, integration not finished, BHG. The 20%-a-year rule sets the price, not the margin.'
+  Margin of safety 35% (was 30%): stress test fails narrowly, 51% of deposits above the insured limit, integration not finished, BHG.'
 market:
   price: 87.28  # USD per share
   price_date: "2026-12-28"
@@ -46,5 +46,4 @@ financial:
   discount_rate: 0.1
   exit_pb: 1.1
   holding_years: 5
-  target_return: 0.2
   margin_of_safety: 0.35

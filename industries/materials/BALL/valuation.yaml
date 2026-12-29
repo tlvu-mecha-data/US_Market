@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.75               # dividend $0.80 (~$210M) + buybacks (~$1.3B 2025, $272M 9M 2026)
   holding_years: 5
   exit_ev_oe: 15                   # [Guess] can makers ~9-10x EBITDA in normal times
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

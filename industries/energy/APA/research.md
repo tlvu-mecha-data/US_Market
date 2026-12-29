@@ -1,5 +1,7 @@
 # APA — APA Corporation
 
+> **Current buy price: $23.57** (2026-12-29: fair value $36.26 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (oil and gas production: Permian Basin, Egypt, North Sea; Suriname offshore project) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $36.26 (10% discount rate) |
-| Buy price (USD/share) | **$13.87** (the 20%-a-year price; intrinsic less 35% is ~$23.57; price $40.82, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.87** (the 20%-a-year price; intrinsic less 35% is ~$23.57; price $40.82, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | Swings with oil: losses 2019–20, ~20%+ in 2022–23, ~11–20% 2024–25 [Fact: Webull; Inference] |
 | $ earned per $1 retained | Not meaningful: big write-offs 2019–20 wiped out equity; most cash since 2021 went to debt paydown and buybacks [Fact: Webull] |

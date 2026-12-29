@@ -1,12 +1,14 @@
 # CFR — Cullen/Frost Bankers, Inc.
 
+> **Current buy price: $89.72** (2026-12-29: fair value $119.63 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-19 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $119.63 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$80.55** (price $129.90 on 2026-12-18; 20%-a-year price $80.55) |
+| Old buy price, before 2026-12-29 (USD/share) | **$80.55** (price $129.90 on 2026-12-18; 20%-a-year price $80.55) |
 | Risk / margin of safety | low, 25% |
 | **ROA, the main test for a bank** | 1.14% in a middle year, 1.14% average 2016–25, worst 0.87% (2020), at least 1% in 8 of 10 years, 1.31% so far in 2026. No. 34 of 79 banks in its group (US $10-100B). **Average: steady, below its ROE rank because it runs with little equity** ([comparison](../roa_comparison.md), 2026-12-29) |
 | ROE on start-of-year equity (5y avg) | 15.6%  |

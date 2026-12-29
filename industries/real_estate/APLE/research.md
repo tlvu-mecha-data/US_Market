@@ -1,12 +1,14 @@
 # APLE — Apple Hospitality REIT, Inc.
 
+> **Current buy price: $10.44** (2026-12-29: fair value $14.91 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $14.91 (10% discount rate, owner earnings $365m, exit 12x EV/OE) |
-| Buy price (USD/share) | **$5.82** (price $18.72 on 2026-12-19; 20%-a-year price $5.82) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.82** (price $18.72 on 2026-12-19; 20%-a-year price $5.82) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 4.5% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: a REIT pays out most profit; book per share slipped from $15.78 (2016) to $13.36 (2025). DPS approximate. |

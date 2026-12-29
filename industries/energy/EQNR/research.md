@@ -1,5 +1,7 @@
 # EQNR — Equinor ASA (ADR)
 
+> **Current buy price: $20.84** (2026-12-29: fair value $29.77 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (Norwegian offshore oil and gas, European gas supply, international upstream, renewables) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $29.77 (10% discount rate) |
-| Buy price (USD/share) | **$17.74** (the 20%-a-year price; intrinsic less 30% is ~$20.84; price $38.15, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.74** (the 20%-a-year price; intrinsic less 30% is ~$20.84; price $38.15, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | Swings with gas prices: very high in 2022 (~70%), ~11% in 2025 [Inference: Webull] |
 | $ earned per $1 retained | n/a: 2020 loss year; 2022 windfall paid out as special dividends and buybacks [Fact: Webull] |

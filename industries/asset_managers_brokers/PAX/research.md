@@ -1,12 +1,14 @@
 # PAX — Patria Investments Limited
 
+> **Current buy price: $8.29** (2026-12-29: fair value $11.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $11.84 (10% discount rate, owner earnings $130m, exit 14x EV/OE) |
-| Buy price (USD/share) | **$6.26** (price $9.07 on 2026-12-23; 20%-a-year price $6.26) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.26** (price $9.07 on 2026-12-23; 20%-a-year price $6.26) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 56.3% |
 | $ earned per $1 retained (per share, last 5y) | n/a — fails on book: listed in 2021 and pays out more than it earns; EPS $0.90 (2021) to $0.53 (2025) while book per share held near $3.1-3.8 only because acquisitions were partly paid in shares. 2018-20 rows use pre-listing share counts. Webull shows no dividend for years without a figure (2020); DPS from Webull's annual income statements. |

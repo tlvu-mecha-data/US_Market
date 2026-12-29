@@ -1,5 +1,7 @@
 # DT — Dynatrace, Inc.
 
+> **Current buy price: $25.08** (2026-12-29: fair value $35.83 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (observability: monitoring companies' apps, cloud systems and security) |

@@ -1,5 +1,7 @@
 # QCOM — Qualcomm
 
+> **Current buy price: $73.28** (2026-12-29: fair value $122.13 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (phone, car and IoT chips designed in-house and made by TSMC/Samsung; wireless patent licensing) |

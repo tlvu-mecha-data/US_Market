@@ -1,5 +1,7 @@
 # LRCX — Lam Research Corporation
 
+> **Current buy price: $108.84** (2026-12-29: fair value $155.49 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (equipment) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $155 (bear ~$119 on trend sales and 26% margin; bull ~$199 if $32B sales at 30% is normal) |
-| Buy price (USD/share) | **$103** (price $199.65, Webull close 2026-12-17; $189.46 intraday 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$103** (price $199.65, Webull close 2026-12-17; $189.46 intraday 2026-12-18) |
 | Risk / margin of safety | Medium / 30% (the 20%-a-year price, $103, is the lower of the two tests) |
 | ROE on start-of-year equity (5y avg) | 66% (FY2022–26: 76%, 72%, 47%, 63%, 74%); buyback-inflated. After-tax operating profit on start debt + equity ~50% (FY2026) |
 | $ earned per $1 retained | **99 cents** (company total, FY2021–26). Per share: EPS $1.37 → $5.76 (FY2019–26) on ~$13.70 kept → ~32 cents. Passes |

@@ -1,5 +1,7 @@
 # HWC — Hancock Whitney Corporation
 
+> **Current buy price: $49.72** (2026-12-29: fair value $71.03 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Gulfport, Mississippi; ~180 offices in Mississippi, Alabama, Louisiana, Florida and Texas; ~3,800 staff). Hancock Holding (HBHC) until May 2018 |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$71** base (bear $52, bull $98), for someone happy with 10% a year. The simpler one-step formula gives $67 |
-| Buy price (USD/share) | **$40.37** (was $41.02). Price $51.44 at the 2026-12-24 close, 27% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$40.37** (was $41.02). Price $51.44 at the 2026-12-24 close, 27% above |
 | Risk / margin of safety | Medium / 30% (was 25%). The buy price is set by the 20%-a-year rule, not by the margin |
 | ROE on start-of-year equity | 11.6% / 12.0% / 11.8% in 2023 / 2024 / 2025. **9.6% a year on average over 2016–25**, 2020 included |
 | $ earned per $1 retained | **$0.15** per share 2016–25, but **$0.09–0.12** measured from 2018, a normal year. Fails the $0.20 test |

@@ -1,5 +1,7 @@
 # ALG — Alamo Group Inc.
 
+> **Current buy price: $114.66** (2026-12-29: fair value $176.40 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (roadside mowers, street sweepers, vacuum trucks, snow and farm equipment) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $166.32 |
-| Buy price (USD/share) | **$97.98** (20%-a-year price; intrinsic less 35% is $108.11; close $144.15 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$97.98** (20%-a-year price; intrinsic less 35% is $108.11; close $144.15 on 2026-12-19) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~11% 2021, ~14% 2022, ~16% 2023, ~12% 2024, ~10% 2025; equity years approximate |
 | $ earned per $1 retained | ~9 cents (EPS $4.88 in 2020 to $8.59 in 2025 on ~$40/share kept). Fails |

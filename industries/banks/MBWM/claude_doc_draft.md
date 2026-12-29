@@ -1,6 +1,8 @@
 <!-- Text of the Claude Doc https://claude.ai/artifact/3ctnUHqpv831P8yRJj2GKe, made 2026-12-29. Read the Doc first before changing it, and keep any edits made by hand. -->
 # Mercantile Bank of Michigan (MBWM): 10-year deep dive
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Dec 25, 2026
 
 **Wait. Buy price $32.01** (it was $40.63). The shares closed at $52.13 on Dec 24, 2026, 63% above. At that price we expect about 8% a year, and the goal is 20%.

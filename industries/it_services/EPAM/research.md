@@ -1,12 +1,14 @@
 # EPAM — EPAM Systems, Inc.
 
+> **Current buy price: $113.10** (2026-12-29: fair value $174.00 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $174.00 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$104.46** (price $149.23 on 2026-12-17; 20%-a-year price $104.46) |
+| Old buy price, before 2026-12-29 (USD/share) | **$104.46** (price $149.23 on 2026-12-17; 20%-a-year price $104.46) |
 | Risk / margin of safety | high, 35% (AI + Eastern Europe) |
 | ROE on start-of-year equity (5y avg) | 15.7%  |
 | $ earned per $1 retained | 2.9% per $1 retained (company, 2020–2025); company basis 3c (fails) |

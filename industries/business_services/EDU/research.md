@@ -1,12 +1,14 @@
 # EDU — New Oriental Education & Technology Group (ADS)
 
+> **Current buy price: $35.90** (2026-12-29: fair value $59.83 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (education, China) |
 | Exchange | NYSE, 1 ADS = 10 common shares (also Hong Kong 9901) |
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait** |
-| Buy price (USD/ADS) | **$34.63** (was $40.99). Price $44.81 on Dec 24, about 29% above |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$34.63** (was $40.99). Price $44.81 on Dec 24, about 29% above |
 | Intrinsic value (USD/ADS) | **~$60** base · ~$36 weak case · ~$80 good case |
 | Expected return at $44.81 | ~13% a year before US tax |
 | Risk / margin of safety | high / 40% |

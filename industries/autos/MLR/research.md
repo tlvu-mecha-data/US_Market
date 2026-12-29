@@ -1,5 +1,7 @@
 # MLR — Miller Industries, Inc.
 
+> **Current buy price: $33.07** (2026-12-29: fair value $47.24 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (tow truck bodies and car carriers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $47.24 (normalized over the cycle) |
-| Buy price (USD/share) | **$26.95** (20%/yr price; 30% margin of safety gives $33.07) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.95** (20%/yr price; 30% margin of safety gives $33.07) |
 | Price | $42.11 (Webull close 2026-12-21), ~64% above buy price, ~5.9%/yr expected |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 11.3% (range 5.7% to 19.9%) |

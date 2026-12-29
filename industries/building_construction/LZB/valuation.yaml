@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.75               # the other 25% (~$20M a year) buys dealers and opens stores; actual spend in FY2022-26 was about $70M a year
   holding_years: 5
   exit_ev_oe: 10                   # fair for 3% growth at a 10% cost of capital
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

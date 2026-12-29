@@ -37,18 +37,17 @@ Retained earnings test 2020–2025: retained 10, net income grew 1 → **7.5% pe
 | Normalised EPS / growth yrs 1–5 / yrs 6–10 | $3.17 / 5.0% / 4.0% (payout each year = 1 − growth ÷ ROE) |
 | Fair P/B (two-stage earnings model) | 1.39x |
 | Cross-check: one-stage P/B = (ROE − g) / (r − g) | 1.30x → $34.09 |
-| Intrinsic value per share | $36.28 |
-| After 30% margin of safety | $25.39 |
-| Highest price for 20% a year (hold 5 years, exit P/B 1.15x) | $21.44 |
-| **Buy price** | **$21.44** (price is 49.0% above the buy price) |
-| Expected return at today's price | 10.1% |
+| Intrinsic (fair) value per share | $36.28 |
+| Margin of safety | 30% |
+| **Buy price** (fair value less the margin) | **$25.39** (price is 25.8% above the buy price; 12.0% below fair value) |
+| Expected return at today's price (information only; hold 5 years, exit P/B 1.15x) | 10.1% |
 
-## Sensitivity: highest price for 20% a year
+## Sensitivity: fair value per share before the margin of safety
 
-| ROE \ exit P/B | 0.7x | 0.9x | 1.1x | 1.3x | 1.5x |
+| ROE \ discount rate | 8.0% | 9.0% | 10.0% | 11.0% | 12.0% |
 |---|---|---|---|---|---|
-| 8% | $12.62 | $15.34 | $18.06 | $20.77 | $23.49 |
-| 10% | $13.93 | $16.82 | $19.71 | $22.60 | $25.49 |
-| 12% | $15.29 | $18.37 | $21.44 | $24.51 | $27.58 |
-| 14% | $16.72 | $19.98 | $23.24 | $26.51 | $29.77 |
-| 16% | $18.22 | $21.68 | $25.14 | $28.60 | $32.05 |
+| 8.1% | $27.82 | $22.65 | $19.00 | $16.29 | $14.20 |
+| 10.1% | $39.99 | $32.77 | $27.64 | $23.82 | $20.88 |
+| 12.1% | $52.17 | $42.88 | $36.28 | $31.36 | $27.55 |
+| 14.1% | $64.35 | $52.99 | $44.91 | $38.89 | $34.23 |
+| 16.1% | $76.53 | $63.10 | $53.55 | $46.42 | $40.91 |

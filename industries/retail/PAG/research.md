@@ -1,5 +1,7 @@
 # PAG — Penske Automotive Group, Inc.
 
+> **Current buy price: $117.44** (2026-12-29: fair value $167.77 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (car and truck dealerships in the US, UK, Australia, Germany, Italy, Japan; premium brands; Premier Truck Group; 28.9% of Penske Transportation Solutions) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $167.77 (10% discount rate) |
-| Buy price (USD/share) | **$85.38** (20%/yr price; intrinsic less 30% is $117.44; price $213.41, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$85.38** (20%/yr price; intrinsic less 30% is $117.44; price $213.41, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 26.9% avg 2021–25 (36% 2021, 17% 2025: falling from the car-shortage peak) |
 | $ earned per $1 retained | Tool 14c (2020–25). Fails |

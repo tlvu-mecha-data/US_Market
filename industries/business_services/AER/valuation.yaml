@@ -38,5 +38,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.2              # [Inference] has traded ~0.7-1.4x book over the cycle
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.30

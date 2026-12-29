@@ -1,5 +1,7 @@
 # ITRI — Itron, Inc.
 
+> **Current buy price: $56.96** (2026-12-29: fair value $81.38 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | electrical_equipment (smart meters, utility networks and grid software) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $69.27 |
-| Buy price (USD/share) | **$38.76** (20%-a-year price; intrinsic less 30% is $48.49; close $100.95 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.76** (20%-a-year price; intrinsic less 30% is $48.49; close $100.95 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 7.5% (losses 2020-22; ~20% in 2025) |
 | $ earned per $1 retained | not meaningful: losses in 2020-22 |

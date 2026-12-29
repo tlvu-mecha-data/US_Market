@@ -1,5 +1,7 @@
 # ODFL — Old Dominion Freight Line
 
+> **Current buy price: $86.54** (2026-12-29: fair value $123.63 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (less-than-truckload, LTL) |

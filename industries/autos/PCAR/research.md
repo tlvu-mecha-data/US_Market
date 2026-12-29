@@ -1,5 +1,7 @@
 # PCAR — PACCAR Inc
 
+> **Current buy price: $75.86** (2026-12-29: fair value $108.38 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (heavy and medium trucks: Kenworth, Peterbilt, DAF; aftermarket parts; truck finance) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $108.38 (10% discount rate) |
-| Buy price (USD/share) | **$69.93** (20%/yr price; intrinsic less 30% is $75.86; price $103.51, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$69.93** (20%/yr price; intrinsic less 30% is $75.86; price $103.51, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 11–35% 2020–25, average ~24% (2021–25) |
 | $ earned per $1 retained | ~13c company level 2020–25 (tool, 2025 is a cycle low); ~15c per share cycle-average to cycle-average (2016–19 vs 2022–25). Fails |

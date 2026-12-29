@@ -1,5 +1,7 @@
 # Research queue
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Order: tailwind industries first, then neutral, then headwind. Within an industry, the companies that pass the screen
 (ROE on start-of-year equity, retained earnings test, no red flags) go first.
 

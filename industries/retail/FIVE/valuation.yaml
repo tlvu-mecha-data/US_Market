@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.30               # [Inference] buybacks starting (Q3 FY2026); most cash still builds stores
   holding_years: 5
   exit_ev_oe: 18
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

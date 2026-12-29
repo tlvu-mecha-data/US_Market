@@ -1,5 +1,7 @@
 # RIO — Rio Tinto Group (ADR)
 
+> **Current buy price: $55.40** (2026-12-29: fair value $79.14 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (diversified mining: iron ore, copper, aluminium, lithium) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $79.14 (10% discount rate) |
-| Buy price (USD/share) | **$37.96** (the 20%-a-year price; intrinsic less 30% is ~$55.40; price $78.13, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$37.96** (the 20%-a-year price; intrinsic less 30% is ~$55.40; price $78.13, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~16–20% in 2023–25 (~$10–11.5B on ~$55–60B equity) [Inference: Webull] |
 | $ earned per $1 retained | Fails: ~$18B kept 2020–25, net income flat ($9.8B → $10.0B) ≈ 1c [Fact: Webull; tool]. Cyclical, so the test is rough; the money went into Simandou, copper and lithium that are only now starting up [Inference] |

@@ -1,12 +1,14 @@
 # ARCC — Ares Capital Corporation
 
+> **Current buy price: $13.03** (2026-12-29: fair value $18.61 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $18.61 (10% discount rate) |
-| Buy price (USD/share) | **$12.76** (price $18.14 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.76** (price $18.14 on 2026-12-22) |
 | Risk / margin of safety | medium, 30 |
 | ROE on start-of-year equity | ROE (Webull, GAAP): 2020 6.6%, 2021 19.5%, 2022 6.5%, 2023 14.7%, 2024 12.4%, 2025 9.4%; average 12.7%. GAAP includes loan value changes; net investment income is steadier [Inference]. |
 | $ earned per $1 retained | Fails by design: as a business development company it must pay out 90%+ of taxable income, so it keeps almost nothing; it grows by issuing new shares above NAV [Inference]. NAV per share rose only from $16.96 (2020) to $19.94 (2025) [Fact, Webull]. |

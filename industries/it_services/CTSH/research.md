@@ -1,5 +1,7 @@
 # CTSH — Cognizant Technology Solutions Corporation
 
+> **Current buy price: $40.10** (2026-12-29: fair value $57.28 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (runs computer systems, writes and tests software, handles back-office work for large companies, mostly from India) |

@@ -1,5 +1,7 @@
 # WCN — Waste Connections, Inc.
 
+> **Current buy price: $66.06** (2026-12-29: fair value $94.38 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (solid waste collection, transfer, landfills; E&P oilfield waste; recycling) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $94 (10% discount rate; 20%-return price $44–$82 across the sensitivity table) |
-| Buy price (USD/share) | **$59** (price $169.62, Webull close 2026-12-18; $170.02 intraday 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$59** (price $169.62, Webull close 2026-12-18; $170.02 intraday 2026-12-21) |
 | Risk / margin of safety | Medium / 30% (Chiquita Canyon lawsuits not sized) |
 | ROE on start-of-year equity | 8–14% 2017–25 (GAAP, after write-offs); 13.7% in 2025; ~13.7% TTM Q3 2026 on Dec 2025 equity |
 | $ earned per $1 retained | Fails on adjusted earnings: ~17c 2017–25, ~13c 2020–25; ~9c counting the ~$5B of debt added. Only "passes" (23–30c) on GAAP EPS, which write-offs push down |

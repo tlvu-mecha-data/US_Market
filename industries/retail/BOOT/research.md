@@ -1,5 +1,7 @@
 # BOOT — Boot Barn Holdings, Inc.
 
+> **Current buy price: $114.10** (2026-12-29: fair value $175.54 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (specialty: western and work wear) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $176 (DCF on owner earnings $227m, growth 11% then 7%) |
-| Buy price (USD/share) | **$90** ($90.33, the 20%-a-year price; price $139.87, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$90** ($90.33, the 20%-a-year price; price $139.87, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium / 35% (35% off intrinsic gives $114; the 20% return test is lower and sets the price) |
 | ROE on start-of-year equity | FY2018–26: 16%, 18%, 18%, 19%, 49%, 28%, 19%, 19%, 20% (5y avg 27%, ~19% in normal years). Almost no debt |
 | $ earned per $1 retained | **21c, passes** (repo test FY2021–26: kept $778m, yearly profit +$166m). Over FY2017–26 ~23c. Pays no dividend; started buybacks FY2026 |

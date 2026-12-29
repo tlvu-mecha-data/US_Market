@@ -1,12 +1,14 @@
 # PFG — Principal Financial Group, Inc.
 
+> **Current buy price: $84.72** (2026-12-29: fair value $130.34 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance (retirement, asset management, benefits, life) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $130.34 (10% discount rate) |
-| Buy price (USD/share) | **$60.90** (price $96.58 on 2026-12-22; 20%-a-year price; intrinsic less 35% $84.72) |
+| Old buy price, before 2026-12-29 (USD/share) | **$60.90** (price $96.58 on 2026-12-22; 20%-a-year price; intrinsic less 35% $84.72) |
 | Risk / margin of safety | high, 35% (life-insurer reserves and investment marks are hard to see into) |
 | ROE on start-of-year equity (5y avg) | 14.1% (worst 6.2%; GAAP swings with market marks) |
 | $ earned per $1 retained | -3.1c company 2020-25 (fails; buybacks not netted and 2025 marks depressed profit) |

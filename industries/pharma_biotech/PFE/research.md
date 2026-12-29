@@ -1,5 +1,7 @@
 # Pfizer Inc. (PFE) — research
 
+> **Current buy price: $13.64** (2026-12-29: fair value $19.48 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: pharma_biotech (neutral) · Outcome: **Watch, buy price $6.78** (price $26.11, Webull close 2026-12-21)
 
 Filing check 2026-12-22: buy price $6.78 (was $7.20) after taking out interest on spare cash that was counted twice; intrinsic about $19.48; about -1% a year at the Dec 21 price.

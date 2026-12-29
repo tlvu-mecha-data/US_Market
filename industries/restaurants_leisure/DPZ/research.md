@@ -1,5 +1,7 @@
 # DPZ — Domino's Pizza, Inc.
 
+> **Current buy price: $162.67** (2026-12-29: fair value $232.38 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-19 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $232 |
-| Buy price (USD/share) | **$151** (price $361.44 on 2026-12-17; 12-18 close $368.28) |
+| Old buy price, before 2026-12-29 (USD/share) | **$151** (price $361.44 on 2026-12-17; 12-18 close $368.28) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | Not meaningful (equity -$3.9B). ROIC ~95%, return on assets ~35% |
 | $ earned per $1 retained (5y) | ~11 cents per share (fails the 20c hurdle) |

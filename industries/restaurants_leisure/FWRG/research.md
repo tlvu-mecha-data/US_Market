@@ -1,5 +1,7 @@
 # FWRG — First Watch Restaurant Group, Inc.
 
+> **Current buy price: $12.11** (2026-12-29: fair value $18.63 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (~600 breakfast, brunch and lunch restaurants open daytime only, mostly company-owned; ~$1.2B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~2.6x the buy price**) |
 | Intrinsic value (USD/share) | $18.63 (10% discount rate) |
-| Buy price (USD/share) | **$5.57** (20%/yr price; intrinsic less 35% is $12.11; price $14.32, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.57** (20%/yr price; intrinsic less 35% is $12.11; price $14.32, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | 3.2% avg 2022–25 |
 | $ earned per $1 retained | **n/a**: window starts in a loss year; the 2021 IPO raised most equity. Net income only ~$20M on ~$600M equity [Fact: Webull]. |

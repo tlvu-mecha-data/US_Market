@@ -1,5 +1,7 @@
 # VSTS — Vestis
 
+> **Current buy price: $6.25** (2026-12-29: fair value $10.41 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (uniform and workplace supplies rental) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $10.41 |
-| Buy price (USD/share) | **$3.27** (price $16.83, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.27** (price $16.83, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% (turnaround, debt) |
 | ROE on start-of-year equity | ~2-3% (FY2024, FY2026), loss FY2025 [Inference from Webull] |
 | $ earned per $1 retained | Fails: profit fell from $213M (FY2023) to $23M (FY2026) since the spin-off [Fact: Webull] |

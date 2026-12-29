@@ -1,5 +1,7 @@
 # ExlService (EXLS) — research
 
+> **Current buy price: $28.22** (2026-12-29: fair value $40.31 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Industry: business services (neutral) · Outcome: **Watch, buy price $23.62** (price $44.92, Nasdaq close 2026-12-22)
 Claude Doc: https://claude.ai/artifact/AJ8aPVkVZy74Pr6nuic9Bq
 

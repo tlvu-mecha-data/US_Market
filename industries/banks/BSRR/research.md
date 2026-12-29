@@ -1,12 +1,14 @@
 # BSRR — Sierra Bancorp
 
+> **Current buy price: $25.41** (2026-12-29: fair value $33.88 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $33.88 (10% discount rate, normal-cycle ROE 11.5%) |
-| Buy price (USD/share) | **$23.10** (price $34.99 on 2026-12-23; 20%-a-year price $23.10) |
+| Old buy price, before 2026-12-29 (USD/share) | **$23.10** (price $34.99 on 2026-12-23; 20%-a-year price $23.10) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.7% |
 | $ earned per $1 retained (per share, last 5y) | 10.1% — close to passing: EPS $1.29 (2016) to $3.11 (2025), +$1.82 on ~$12.8 kept (~14c), helped lately by buybacks. DPS from Webull's annual income statements (2023's $1.15 is as Webull shows it). |

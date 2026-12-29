@@ -1,5 +1,7 @@
 # TRGP — Targa Resources Corp.
 
+> **Current buy price: $116.50** (2026-12-29: fair value $166.43 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (midstream: Permian natural-gas gathering and processing; NGL pipelines, Mont Belvieu fractionation, LPG export dock) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $166.43 (10% discount rate) |
-| Buy price (USD/share) | **$80.17** (20%-a-year price; intrinsic less 30% is $116.50; price $308.51, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$80.17** (20%-a-year price; intrinsic less 30% is $116.50; price $308.51, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~45–50% 2024–25 on a small equity base ($3.8B, shrunk by buybacks and dividends) [Inference] |
 | $ earned per $1 retained | Passes on EPS: −$1.44 (2019, write-downs) → $8.49 (2025) on ~$2 a share retained since 2020; but growth was paid for with debt (up to $19.8B), not retained profit [Inference] |

@@ -1,5 +1,7 @@
 # KSPI — Kaspi.kz JSC (ADR)
 
+> **Current buy price: $99.13** (2026-12-29: fair value $165.22 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (payments app + online marketplace + consumer bank, Kazakhstan) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-24 (full deep dive, Duet; replaces the Dec 22-23 looks) |
 | Status | **Watch: wait.** Great business, but not a 20%-a-year price |
 | Intrinsic value (USD/share) | **$165** at the house 10% discount rate; about $99 after 40% margin of safety |
-| Buy price (USD/share) | **$74.35** (was $88.79; price $89.67 on Dec 24, 2026, about 21% above) |
+| Old buy price, before 2026-12-29 (USD/share) | **$74.35** (was $88.79; price $89.67 on Dec 24, 2026, about 21% above) |
 | Expected return at $89.67 | about **15% a year** (about 10% dividend + about 5% growth) |
 | Risk / margin of safety | high / 40% |
 | ROE on start-of-year equity | 10-year range 51% to 117%; 71% in 2025; about 43% in 2026 and falling |

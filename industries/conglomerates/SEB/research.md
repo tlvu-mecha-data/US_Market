@@ -1,12 +1,14 @@
 # SEB — Seaboard Corporation
 
+> **Current buy price: $2,220.17** (2026-12-29: fair value $3,700.29 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | conglomerates |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $3,700 (fair P/B 0.64x at 7.5% normal ROE, 10% discount rate) |
-| Buy price (USD/share) | **$2,180** (price $3,532.51 on 2026-12-21; after 40% MOS $2,220; 20%-a-year price $2,180) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2,180** (price $3,532.51 on 2026-12-21; after 40% MOS $2,220; 20%-a-year price $2,180) |
 | Risk / margin of safety | high, 40% |
 | ROE on start-of-year equity | 7.7% avg 2017-25 (range 0.1% to 14.9%) |
 | $ earned per $1 retained | ~9c (net income 312 → 496, 2016-25, on ~$2.1B retained); fails the 20c test |

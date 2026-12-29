@@ -1,5 +1,7 @@
 # EFOR — Everforth Inc. (formerly ASGN)
 
+> **Current buy price: $38.12** (2026-12-29: fair value $54.46 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (IT consulting and staffing) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $40.14 |
-| Buy price (USD/share) | **$9.92** (20%-a-year price; intrinsic less 30% is $28.10; close $37.51 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.92** (20%-a-year price; intrinsic less 30% is $28.10; close $37.51 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~15% 2022, ~12% 2023, ~10% 2024, ~6% 2025; equity years approximate |
 | $ earned per $1 retained | Negative: EPS fell from $4.33 (2021) to $2.60 (2025) while all profit was kept and spent on buybacks and purchases. Fails |

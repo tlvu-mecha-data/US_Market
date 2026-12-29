@@ -1,5 +1,7 @@
 # LRN — Stride, Inc.
 
+> **Current buy price: $63.87** (2026-12-29: fair value $106.45 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (online public schools run for states and districts (K12), career learning programs, adult training) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $106.45 (10% discount rate) |
-| Buy price (USD/share) | **$56.03** (20%/yr price; intrinsic less 40% is $63.87; price $83.20, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$56.03** (20%/yr price; intrinsic less 40% is $63.87; price $83.20, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 19.6% avg FY2022–26 (10.6% FY2021 → 24.5% FY2025) |
 | $ earned per $1 retained | Tool 33.5c FY2021–26; per share FY2021–26 ~26c (no dividend). Passes |

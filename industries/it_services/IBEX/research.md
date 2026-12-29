@@ -1,5 +1,7 @@
 # IBEX — IBEX Limited
 
+> **Current buy price: $31.61** (2026-12-29: fair value $48.63 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (outsourced customer-service centers for US brands) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $49 |
-| Buy price (USD/share) | **$25.58** (price $61.78 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.58** (price $61.78 on 2026-12-22) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~25% on ~$180M equity [Inference from Webull] |
 | $ earned per $1 retained | Passes: net income rose from $21M (FY2022) to $46M (FY2026) while ~$84M went to buybacks |

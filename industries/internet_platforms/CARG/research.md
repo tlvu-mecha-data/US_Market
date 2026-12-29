@@ -1,12 +1,14 @@
 # CARG — CarGurus, Inc.
 
+> **Current buy price: $23.64** (2026-12-29: fair value $33.77 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms (used-car listings site; dealers pay a monthly subscription) |
 | Exchange | Nasdaq |
 | Updated | 2026-12-29 (full deep dive from every annual report since the 2017 listing, Duet; replaces the short look of Dec 18) |
 | Status | **Watch, wait** |
-| Buy price (USD/share) | **$20.42** (was $24.91). Price $32.74 on Dec 28, 60% above it |
+| Old buy price, before 2026-12-29 (USD/share) | **$20.42** (was $24.91). Price $32.74 on Dec 28, 60% above it |
 | Value (USD/share) | **$33.77** base · weak $15 · good $45 |
 | Expected return at $32.74 | about **7% a year** base (11% if today's multiple holds); good case about 17%, weak case about −13% |
 | Risk / margin of safety | high / 30% (the 20%-a-year rule sets the price; a 40% margin would give $20.26, almost the same) |

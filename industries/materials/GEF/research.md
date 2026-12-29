@@ -1,5 +1,7 @@
 # GEF — Greif
 
+> **Current buy price: $35.52** (2026-12-29: fair value $50.74 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (industrial packaging: drums, IBCs, closures) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $50.74 |
-| Buy price (USD/share) | **$20.94** (price $58.77, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$20.94** (price $58.77, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~10-14% in FY2021-23 on start equity; lower since [Inference from Webull] |
 | $ earned per $1 retained | TODO: need equity history; FY2020-26 per-share profit roughly flat ($2.25 to $5.50 with peaks of ~$8) while ~$1.1B of debt-funded deals were made and later partly sold [Fact: Webull; Inference] |

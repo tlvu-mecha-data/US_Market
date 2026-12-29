@@ -4,7 +4,7 @@ name: Ingram Micro Holding Corp
 industry: business_services
 type: operating
 status: too_hard
-too_hard_reason: 'Too hard: thin-margin distributor (1.7% operating margin) with ~$2.9B net debt and Platinum Equity control (~two-thirds of shares); ROE ~7.5% and retained earnings failed the 20-cent test (2023-25). On owner earnings of ~$660M the price that returns 20% a year is only ~$3.66 (intrinsic ~$24.70 vs $26.76), so the debt leaves no margin of safety.'
+too_hard_reason: 'Too hard: thin-margin distributor (1.7% operating margin) with ~$2.9B net debt and Platinum Equity control (~two-thirds of shares); ROE ~7.5% and retained earnings failed the 20-cent test (2023-25). On owner earnings of ~$660M the reference price $17.29 (fair value less margin) (intrinsic ~$24.70 vs $26.76), so the debt leaves no margin of safety.'
 risk: medium
 tailwind: neutral
 updated: '2026-12-23'
@@ -75,6 +75,5 @@ assumptions:
   payout_ratio: 0.5
   holding_years: 5
   exit_ev_oe: 12
-  target_return: 0.2
   margin_of_safety: 0.3
   buy_price_override: null

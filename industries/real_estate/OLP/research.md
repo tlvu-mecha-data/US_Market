@@ -1,5 +1,7 @@
 # OLP — One Liberty Properties, Inc.
 
+> **Current buy price: $10.37** (2026-12-29: fair value $15.95 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (net-lease REIT owning about 100 properties, now mostly industrial warehouses) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $15.95 |
-| Buy price (USD/share) | **$2.03** (price $20.59 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.03** (price $20.59 on 2026-12-22) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~9% on equity of ~$0.30B, helped by property-sale gains [Fact; Webull] |
 | $ earned per $1 retained | Fails: cash from operations fell from $46M (2023) to $36M TTM while debt rose |

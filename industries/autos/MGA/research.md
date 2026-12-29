@@ -1,5 +1,7 @@
 # Magna International (MGA) — research
 
+> **Current buy price: $45.04** (2026-12-29: fair value $64.35 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Outcome: **Watch**, buy price **$23.05** (price $60.42, Dec 21 close) · Risk: medium (MOS 30%) · Industry: auto parts (headwind)
 
 Lean deep dive (Duet, consumer discretionary lane, part 3). Numbers: Webull statements.

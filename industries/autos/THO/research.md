@@ -1,5 +1,7 @@
 # THO — THOR Industries, Inc.
 
+> **Current buy price: $49.62** (2026-12-29: fair value $82.69 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (largest RV maker in the world: towables and motorhomes in North America, Erwin Hymer in Europe; ~$9.6B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~69% above the buy price**) |
 | Intrinsic value (USD/share) | $82.69 (10% discount rate, mid-cycle earnings) |
-| Buy price (USD/share) | **$38.46** (20%/yr price; intrinsic less 40% is $49.62; price $65.06, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.46** (20%/yr price; intrinsic less 40% is $49.62; price $65.06, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 13.3% avg FY2022–26: 39% at the FY2022 peak, 4% in FY2026 |
 | $ earned per $1 retained | **Fails**: −25.7 cents (FY2021–26; $1.9B kept, net income −$482M). The window runs from the COVID boom to a deep downturn. |

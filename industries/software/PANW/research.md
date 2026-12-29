@@ -1,5 +1,7 @@
 # Palo Alto Networks (PANW) — research
 
+> **Current buy price: $87.49** (2026-12-29: fair value $134.59 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $87.49** (price $493.26, Webull close 2026-12-21)
 
 ## 1. The answer

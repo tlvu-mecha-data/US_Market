@@ -1,5 +1,7 @@
 # Roper Technologies (ROP) — research
 
+> **Current buy price: $276.85** (2026-12-29: fair value $369.13 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $230.43** (price $450.68, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/PjxKnkui3mmMLvu4WUqvFQ
 

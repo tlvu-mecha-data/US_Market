@@ -1,5 +1,7 @@
 # MRTN — Marten Transport, Ltd.
 
+> **Current buy price: $7.56** (2026-12-29: fair value $10.81 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (temperature-controlled trucking) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $10.81 |
-| Buy price (USD/share) | **$7.48** (20%-a-year price; close $11.77 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.48** (20%-a-year price; close $11.77 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~15% 2022, ~10% 2023, ~3.5% 2024, ~2% 2025 (equity approximate) |
 | $ earned per $1 retained | Negative: EPS $0.84 (2020) to $0.21 (2025) while ~$3/share was kept. Fails |

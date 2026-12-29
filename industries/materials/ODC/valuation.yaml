@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.45               # dividends ~$12M + buybacks ~$10M a year of ~$50M
   holding_years: 5
   exit_ev_oe: 16                   # [Guess] P/E ~12-17x at normal earnings; ~20x EV/OE today
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

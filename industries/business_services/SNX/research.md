@@ -1,5 +1,7 @@
 # SNX — TD SYNNEX Corporation
 
+> **Current buy price: $129.19** (2026-12-29: fair value $198.75 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (IT distribution) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $198.75 |
-| Buy price (USD/share) | **$84.19** (price $238.41, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$84.19** (price $238.41, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~8-10% on start equity FY2022-25 (equity swelled with the 2021 Tech Data merger) [Inference from Webull] |
 | $ earned per $1 retained | Passes: ~58c of extra yearly profit per $1 kept, FY2020-25 [Fact: Webull, via valuation.py] |

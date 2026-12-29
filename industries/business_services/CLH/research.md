@@ -1,5 +1,7 @@
 # CLH — Clean Harbors, Inc.
 
+> **Current buy price: $119.09** (2026-12-29: fair value $183.22 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (hazardous waste incineration and landfills, field and industrial services; used oil re-refining) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $183 (10% discount rate) |
-| Buy price (USD/share) | **$114** (price $285.27, Webull close 2026-12-18; $285.40 intraday 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$114** (price $285.27, Webull close 2026-12-18; $285.40 intraday 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% (industrial and oil cycle, base oil price swings, environmental liabilities not sized) |
 | ROE on start-of-year equity | 15.2% (2025), 19.0% avg 2021–25 (27.2% in 2022); ~19% TTM Q3 2026 on Dec 2025 equity |
 | $ earned per $1 retained | Fails per share: ~15c 2021–25 ($2.42 → $7.28 EPS on $32.92 kept), ~18c through Q3 2026. Tool's company-level 20.6c ignores ~$1.0B of added net debt; ~11c counting it |

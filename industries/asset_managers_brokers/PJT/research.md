@@ -1,12 +1,14 @@
 # PJT — PJT Partners Inc.
 
+> **Current buy price: $82.37** (2026-12-29: fair value $117.67 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $117.67 (10% discount rate, owner earnings $260m, exit 18x EV/OE) |
-| Buy price (USD/share) | **$80.28** (price $129.19 on 2026-12-19; 20%-a-year price $80.28) |
+| Old buy price, before 2026-12-29 (USD/share) | **$80.28** (price $129.19 on 2026-12-19; 20%-a-year price $80.28) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 61.4% |
 | $ earned per $1 retained (per share, last 5y) | 13.8% — not meaningful: Class A book per share is small and was negative at the 2015 spin-off; profit is returned mainly through buybacks of units and shares. |

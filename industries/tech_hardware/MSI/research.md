@@ -1,12 +1,14 @@
 # MSI — Motorola Solutions, Inc.
 
+> **Current buy price: $169.92** (2026-12-29: fair value $226.57 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $226.57 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$158.74** (price $552.97 on 2026-12-17; 20%-a-year price $158.74) |
+| Old buy price, before 2026-12-29 (USD/share) | **$158.74** (price $552.97 on 2026-12-17; 20%-a-year price $158.74) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | n/a  |
 | $ earned per $1 retained | 72.0% per $1 retained (company, 2020–2025); company basis 72c (passes; negative equity from buybacks) |

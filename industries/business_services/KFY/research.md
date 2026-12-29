@@ -1,5 +1,7 @@
 # KFY — Korn Ferry
 
+> **Current buy price: $53.97** (2026-12-29: fair value $83.03 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (executive search, leadership and organization consulting, assessment/digital tools, recruitment outsourcing (RPO/MSP, now incl. AMS), professional search) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $83.03 (10% discount rate) |
-| Buy price (USD/share) | **$36.08** (20%/yr price; intrinsic less 35% is $53.97; price $68.12, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$36.08** (20%/yr price; intrinsic less 35% is $53.97; price $68.12, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | 15.4% avg FY2022–26 (9.4–23.9% since FY2021) |
 | $ earned per $1 retained | Tool 31.5c FY2021–26 (from a COVID-low base); per share FY2021–26 ~17c. Borderline |

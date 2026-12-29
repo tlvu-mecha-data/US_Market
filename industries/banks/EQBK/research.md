@@ -1,12 +1,14 @@
 # EQBK — Equity Bancshares, Inc.
 
+> **Current buy price: $31.80** (2026-12-29: fair value $42.40 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $42.40 (10% discount rate, normal-cycle ROE 10.5%) |
-| Buy price (USD/share) | **$26.66** (price $40.92 on 2026-12-23; 20%-a-year price $26.66) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.66** (price $40.92 on 2026-12-23; 20%-a-year price $26.66) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 8.6% |
 | $ earned per $1 retained (per share, last 5y) | n/a — uneven: EPS $1.07 (2016) to $1.23 (2025) on paper, but 2025 and 2023 were cut by bond-sale losses and 2020 by a large one-off expense; 2026 run-rate ~$5 a share. Book per share grew $22.09 to $38.62 partly through share-funded deals. Webull shows no dividend for years without a figure (2016-21). |

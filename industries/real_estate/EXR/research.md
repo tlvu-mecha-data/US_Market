@@ -1,12 +1,14 @@
 # EXR — Extra Space Storage Inc.
 
+> **Current buy price: $76.64** (2026-12-29: fair value $102.18 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $102.18 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$62.04** (price $155.20 on 2026-12-21; 20%-a-year price $62.04) |
+| Old buy price, before 2026-12-29 (USD/share) | **$62.04** (price $155.20 on 2026-12-21; 20%-a-year price $62.04) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 19.5%  |
 | $ earned per $1 retained | n/a (company, 2020–2025); n/a (REIT) |

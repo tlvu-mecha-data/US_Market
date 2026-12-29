@@ -1,12 +1,14 @@
 # TSLX — Sixth Street Specialty Lending, Inc.
 
+> **Current buy price: $12.14** (2026-12-29: fair value $17.35 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $17.35 (10% discount rate, normal-cycle ROE 10.5%) |
-| Buy price (USD/share) | **$11.51** (price $16.46 on 2026-12-22; 20%-a-year price $11.51) |
+| Old buy price, before 2026-12-29 (USD/share) | **$11.51** (price $16.46 on 2026-12-22; 20%-a-year price $11.51) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 12.5% |
 | $ earned per $1 retained (per share, last 5y) | -50.6% — not meaningful for a BDC, which pays out nearly all income; NAV per share has held about flat at $16-17 for ten years while paying ~$1.6-2.1 a year, which is good for a BDC. DPS from Webull's annual income statements (includes specials). |

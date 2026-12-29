@@ -1,5 +1,7 @@
 # USAC — USA Compression Partners
 
+> **Current buy price: $11.86** (2026-12-29: fair value $16.94 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (natural gas compression rental) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $16.94 |
-| Buy price (USD/share) | **$3.37** (price $24.95, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.37** (price $24.95, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% (high debt, pays out nearly all cash) |
 | ROE on start-of-year equity | Not meaningful: equity only ~$0.26B after years of paying out more than profit [Fact: Webull] |
 | $ earned per $1 retained | Not applicable: distributions ($267M in 2025) are well above net income ($111M); growth is funded by debt and new units [Fact: Webull] |

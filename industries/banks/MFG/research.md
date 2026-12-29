@@ -1,12 +1,14 @@
 # MFG — Mizuho Financial Group (ADR)
 
+> **Current buy price: $4.27** (2026-12-29: fair value $6.10 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Japan) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $6.10 (10% discount rate) |
-| Buy price (USD/share) | **$4.00** (price $9.255 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$4.00** (price $9.255 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | 5.5% avg FY2022-26 per share (US GAAP losses FY2022-23; 11.4% FY2026) |
 | $ earned per $1 retained | 34c per share FY2021-26 (passes from a low base; dividends not in data) |

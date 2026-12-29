@@ -1,6 +1,8 @@
 <!-- This text went into the Claude Doc on Dec 26, 2026. The full study is in research.md. -->
 # Green Brick Partners (GRBK): plain-English summary
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 **Verdict: wait.** Buy price **$23.49**, against $49.00 on December 24, 2026. At today's price we expect about **5% a year**. We think a share is worth about $39. The buy price is the one that should earn 20% a year.
 
 This is the full study: every annual report from 2015 to 2025 was opened and its main parts read, plus the September 2026 report and call.

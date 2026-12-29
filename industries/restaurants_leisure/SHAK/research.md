@@ -1,5 +1,7 @@
 # SHAK — Shake Shack Inc.
 
+> **Current buy price: $31.25** (2026-12-29: fair value $44.65 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (premium burger chain: ~350 company-run US restaurants plus ~250 licensed abroad and at airports; ~$1.45B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~2.2x the buy price**) |
 | Intrinsic value (USD/share) | $44.65 (10% discount rate) |
-| Buy price (USD/share) | **$29.75** (20%/yr price; intrinsic less 30% is $31.25; price $65.96, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$29.75** (20%/yr price; intrinsic less 30% is $31.25; price $65.96, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 2.1% avg 2021–25 (≈9% in 2025) |
 | $ earned per $1 retained | **n/a**: equity came mostly from share sales (2020), not kept profit; net income only turned steadily positive in 2025 |

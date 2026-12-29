@@ -1,12 +1,14 @@
 # CSCO — Cisco Systems, Inc.
 
+> **Current buy price: $43.21** (2026-12-29: fair value $57.62 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $57.62 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$38.52** (price $125.22 on 2026-12-17; 20%-a-year price $38.52) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.52** (price $125.22 on 2026-12-17; 20%-a-year price $38.52) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 26.9%  |
 | $ earned per $1 retained | n/a (company, 2021–2026); per share 13c over 10 years (fails) |

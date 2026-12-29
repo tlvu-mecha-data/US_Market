@@ -1,5 +1,7 @@
 # Corning Incorporated (GLW) — research
 
+> **Current buy price: $29.28** (2026-12-29: fair value $41.82 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: tech_hardware (neutral) · Outcome: **Watch, buy price $22.49** (price $110.73, Webull close 2026-12-21)
 
 ## 1. The answer

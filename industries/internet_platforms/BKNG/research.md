@@ -1,12 +1,14 @@
 # BKNG — Booking Holdings Inc.
 
+> **Current buy price: $119.17** (2026-12-29: fair value $170.25 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms (Booking.com, Priceline, Agoda, KAYAK, OpenTable; takes about 14.5% of each booking) |
 | Exchange | Nasdaq |
 | Updated | 2026-12-29 (full deep dive, annual reports FY2015–FY2025, Duet; replaces the short look of Dec 18) |
 | Status | **Watch, wait** |
-| Buy price (USD/share) | **$103.26** (was $112.77). Price $151.58 on Dec 28, 47% above it |
+| Old buy price, before 2026-12-29 (USD/share) | **$103.26** (was $112.77). Price $151.58 on Dec 28, 47% above it |
 | Value (USD/share) | **$170.25** base · weak $70 · good $209 |
 | Expected return at $151.58 | about **11% a year** base (12.5% if today's multiple holds); good case about 19%, weak case about −9% |
 | Risk / margin of safety | medium / 30% (the 20%-a-year rule sets the price; value less 30% is $119.17) |

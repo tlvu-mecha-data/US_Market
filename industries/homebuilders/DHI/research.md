@@ -1,12 +1,14 @@
 # DHI — D.R. Horton, Inc.
 
+> **Current buy price: $108.36** (2026-12-29: fair value $154.81 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | homebuilders |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $155 (EV / normal owner earnings, 10% discount) |
-| Buy price (USD/share) | **$84** (price $128.23 on 2026-12-21; after 30% MOS $108; 20%-a-year price $83.99) |
+| Old buy price, before 2026-12-29 (USD/share) | **$84** (price $128.23 on 2026-12-21; after 30% MOS $108; 20%-a-year price $83.99) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | ~21.5% (FY2022-26); FY2026 ~11.5% |
 | $ earned per $1 retained | ~8c per share FY2019→FY2026 (EPS +$5.82 on ~$76 kept); fails, measured into a down year |

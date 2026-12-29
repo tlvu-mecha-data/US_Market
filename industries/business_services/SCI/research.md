@@ -1,5 +1,7 @@
 # SCI — Service Corporation International
 
+> **Current buy price: $44.50** (2026-12-29: fair value $63.57 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (death care) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $64 (bear ~$45, bull ~$80) |
-| Buy price (USD/share) | **$32.50** (price $72.58, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$32.50** (price $72.58, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 22–46% every year 2017–25; 32.4% in 2025 (equity kept small by buybacks; debt ~3x equity) |
 | $ earned per $1 retained | ~15c per share 2016–25 (fails); ~7c 2020–25 (COVID-high base); company totals n/a (paid out 107% of profit) |

@@ -1,5 +1,7 @@
 # TE Connectivity (TEL) — research
 
+> **Current buy price: $131.97** (2026-12-29: fair value $188.53 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: tech_hardware (neutral) · Outcome: **Watch, buy price $112.48** (price $217.94, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/3mFq5aZLkUDdMyFPPiFK27
 

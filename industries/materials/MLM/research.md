@@ -1,5 +1,7 @@
 # MLM — Martin Marietta Materials, Inc.
 
+> **Current buy price: $163.09** (2026-12-29: fair value $232.98 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (aggregates, now also lime) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $232.98 |
-| Buy price (USD/share) | **$135.33** (close $547.21 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$135.33** (close $547.21 on 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 12.6% (2021-25, before one-off gains): fails the 15% bar |
 | $ earned per $1 retained | 9.8c (2020-25); ~11c per share 2016-25 (before one-offs): fails |

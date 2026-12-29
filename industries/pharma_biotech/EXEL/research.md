@@ -1,5 +1,7 @@
 # EXEL — Exelixis, Inc.
 
+> **Current buy price: $34.94** (2026-12-29: fair value $49.91 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (cancer drugs: cabozantinib — Cabometyx/Cometriq) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$50 (tool DCF, growth 6% to 2030 then flat as generics arrive, 10% discount) |
-| Buy price (USD/share) | **$31.87** (highest price for 20%/yr; intrinsic less 30% = $34.94). Price $68.01 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$31.87** (highest price for 20%/yr; intrinsic less 30% = $34.94). Price $68.01 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 5-yr avg 17.4%; 2025 35% |
 | $ earned per $1 retained | **Passes** (little kept: $2.0B of buybacks 2023-2025 used almost all profit; net income $112m → $783m) |

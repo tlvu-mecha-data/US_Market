@@ -1,5 +1,7 @@
 # CDRE — Cadre Holdings
 
+> **Current buy price: $10.89** (2026-12-29: fair value $15.55 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense (body armor, holsters and bomb disposal gear) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $15.55 |
-| Buy price (USD/share) | **$8.43** (price $32.26, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.43** (price $32.26, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~12-13% on start equity (2023-25) [Inference from Webull] |
 | $ earned per $1 retained | Weak: EPS $1.11 (2020) vs $1.02 (2025) while shares rose ~25% and deals were bought [Fact: Webull] |

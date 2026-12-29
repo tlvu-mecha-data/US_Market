@@ -1,5 +1,7 @@
 # OceanFirst Financial Corp. (OCFC) — research
 
+> **Current buy price: $9.76** (2026-12-29: fair value $13.94 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Watch**, buy price **$9.76** · price $15.66 (Dec 22 close) · intrinsic $13.94 · expected 12.9%/yr at today's price · Industry: banks
 
 Lean deep dive (Duet, consumer large lane, overflow from the mid/small financials queue). Numbers: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.

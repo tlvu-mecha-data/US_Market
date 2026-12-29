@@ -1,5 +1,7 @@
 # ENVA — Enova International, Inc.
 
+> **Current buy price: $122.94** (2026-12-29: fair value $204.90 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $205 |
-| Buy price (USD/share) | **$118.28** (20%-a-year price; close $169.45 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$118.28** (20%-a-year price; close $169.45 on 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE | ~22% average 2016-2025 (10-58%); ~30% on tangible book TTM |
 | $ earned per $1 retained (per share) | ~21 cents 2016 to TTM (no dividends). Passes narrowly |

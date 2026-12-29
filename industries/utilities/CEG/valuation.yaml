@@ -42,5 +42,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.45             # [Guess] about 17x year-5 earnings (utilities' long-run average; 20x for water, 14x for CEG)
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.4

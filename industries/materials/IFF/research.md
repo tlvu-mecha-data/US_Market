@@ -1,5 +1,7 @@
 # IFF — International Flavors & Fragrances Inc.
 
+> **Current buy price: $23.21** (2026-12-29: fair value $35.70 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (flavors, fragrances, food and health ingredients, enzymes and probiotics) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $35.70 (10% discount rate) |
-| Buy price (USD/share) | **$15.42** (the 20%-a-year price; intrinsic less 35% is ~$23.20; price $79.08, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.42** (the 20%-a-year price; intrinsic less 35% is ~$23.20; price $79.08, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | Low single digits or negative since 2021 (GAAP); merger goodwill inflates equity [Fact: Webull] |
 | $ earned per $1 retained | Fails: EPS $4.00 (2019, pre-merger) → −$1.41 (2025); adjusted EPS fell too [Fact: Webull; Inference] |

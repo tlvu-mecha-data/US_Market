@@ -1,12 +1,14 @@
 # RPC — Ridgepost Capital, Inc.
 
+> **Current buy price: $5.20** (2026-12-29: fair value $7.43 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $7.43 (10% discount rate, owner earnings $80m, exit 14x EV/OE) |
-| Buy price (USD/share) | **$1.90** (price $8.99 on 2026-12-23; 20%-a-year price $1.90) |
+| Old buy price, before 2026-12-29 (USD/share) | **$1.90** (price $8.99 on 2026-12-23; 20%-a-year price $1.90) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 4.8% |
 | $ earned per $1 retained (per share, last 5y) | -45.2% — not meaningful on book: per-share book jumped with the 2021 IPO and acquisitions and is mostly goodwill. Reported EPS is held down by amortization of acquired intangibles. Webull shows no dividend for years without a figure (2016-21). DPS from Webull's annual income statements. |

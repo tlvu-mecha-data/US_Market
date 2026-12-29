@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.80                # dividend ~$5.1B; rest paid down debt in 2025-26
   holding_years: 5
   exit_ev_oe: 9                     # [Inference] pharma past a patent cliff; now ~12x
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

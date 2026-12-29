@@ -1,12 +1,14 @@
 # TCBX — Third Coast Bancshares, Inc.
 
+> **Current buy price: $29.07** (2026-12-29: fair value $41.53 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $41.53 (10% discount rate, normal-cycle ROE 11.0%) |
-| Buy price (USD/share) | **$24.61** (price $33.26 on 2026-12-23; 20%-a-year price $24.61) |
+| Old buy price, before 2026-12-29 (USD/share) | **$24.61** (price $33.26 on 2026-12-23; 20%-a-year price $24.61) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 7.0% |
 | $ earned per $1 retained (per share, last 5y) | 19.5% — passes from 2021: EPS $0.85 (2021) to $3.52 (2025) on ~$8.98 kept; from 2020 it is +$1.61 on ~$9.8 kept (~16c). Webull's book per share includes the preferred. Webull shows no dividend for years without a figure; Webull shows no data before 2020. |

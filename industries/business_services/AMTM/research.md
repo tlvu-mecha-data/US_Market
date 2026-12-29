@@ -1,5 +1,7 @@
 # AMTM — Amentum Holdings, Inc.
 
+> **Current buy price: $20.73** (2026-12-29: fair value $31.90 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (government services contractor) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $29.70 |
-| Buy price (USD/share) | **$12.31** (20%-a-year price; intrinsic less 35% is $19.30; close $25.04 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.31** (20%-a-year price; intrinsic less 35% is $19.30; close $25.04 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~7% in FY2026 (first profitable years after the 2024 merger) |
 | $ earned per $1 retained | too short a history to test |

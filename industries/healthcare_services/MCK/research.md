@@ -1,5 +1,7 @@
 # MCK — McKesson Corporation
 
+> **Current buy price: $611.58** (2026-12-29: fair value $873.69 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (drug distribution, oncology practice services, pharmacy technology, medical-surgical supplies) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$874 (tool DCF, owner earnings growth 9% then 7%, 10% discount) |
-| Buy price (USD/share) | **$557** (highest price for 20%/yr; close $1,058.97 on 2026-12-18, Webull, so ~47% fall needed). Intrinsic less 30% = $612 |
+| Old buy price, before 2026-12-29 (USD/share) | **$557** (highest price for 20%/yr; close $1,058.97 on 2026-12-18, Webull, so ~47% fall needed). Intrinsic less 30% = $612 |
 | Risk / margin of safety | Medium / 30% (opioid payments to ~2038, drug-price laws, big pharmacy customers) |
 | ROE on start-of-year equity | n/a: McKesson's own equity is negative since FY2021 (−$2.2bn at March 2026, −$4.0bn at Sep 2026) |
 | $ earned per $1 retained | Classic test n/a (paid out ~121% of GAAP profit FY2022-26). **Per share ~16c (fails)**: buybacks at 15-25x earnings. **On capital used ~63c (passes)** |

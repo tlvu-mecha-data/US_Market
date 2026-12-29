@@ -1,5 +1,7 @@
 # PM — Philip Morris International Inc
 
+> **Current buy price: $90.07** (2026-12-29: fair value $128.67 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (tobacco and nicotine) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | ~$129 |
-| Buy price (USD/share) | **$83** (20%-a-year price; after 30% MOS $90) |
+| Old buy price, before 2026-12-29 (USD/share) | **$83** (20%-a-year price; after 30% MOS $90) |
 | Price | $178.92 (Webull close 2026-12-17; $182.15 intraday 12-18) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | No meaning: equity is negative every year (−$8B to −$13B). Return on capital used instead |

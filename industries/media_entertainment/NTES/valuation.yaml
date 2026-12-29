@@ -57,7 +57,6 @@ assumptions:
   payout_ratio: 1.0
   holding_years: 5
   exit_ev_oe: 11                   # same as TME, about today's own multiple; a step under TCOM, EDU and YMM (12x)
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 71.24        # data/value_model.py: 20% a year with $2.4B a year paid out and the rest staying inside; value less 40% would be $80.51
+  buy_price_override:
   expected_return_override: 0.088  # same model at $112.54; the tool counts spare cash as received on day one

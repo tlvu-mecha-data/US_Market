@@ -1,12 +1,14 @@
 # PRSU — Pursuit Attractions and Hospitality, Inc.
 
+> **Current buy price: $23.11** (2026-12-29: fair value $35.55 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $35.55 |
-| Buy price (USD/share) | **$15.57** (price $48.15 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.57** (price $48.15 on 2026-12-23) |
 | Risk / margin of safety | medium, 35% |
 | ROE on start-of-year equity | 4.4% |
 | $ earned per $1 retained | n/a (record too short) |

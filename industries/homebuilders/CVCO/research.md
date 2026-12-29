@@ -1,5 +1,7 @@
 # Cavco Industries, Inc. (CVCO) — research
 
+> **Current buy price: $357.85** (2026-12-29: fair value $477.14 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-21 · Industry: homebuilders (neutral) · Outcome: **Watch, buy price $322** (price $650.08, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/1WJzjVC6ZunHd5uAZGPtPH
 

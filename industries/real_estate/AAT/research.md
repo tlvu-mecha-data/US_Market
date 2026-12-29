@@ -1,5 +1,7 @@
 # AAT — American Assets Trust, Inc.
 
+> **Current buy price: $4.02** (2026-12-29: fair value $6.69 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (West Coast REIT owning offices, shopping centers, apartments and a Waikiki hotel) |

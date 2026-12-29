@@ -1,5 +1,7 @@
 # NBHC — National Bank Holdings Corporation
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Denver, Colorado; about 90 branches in Colorado, Kansas City, Texas, Utah, Wyoming, New Mexico and Idaho; $12.6B of assets) |

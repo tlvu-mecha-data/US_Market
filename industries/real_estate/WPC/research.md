@@ -1,12 +1,14 @@
 # WPC — W. P. Carey Inc.
 
+> **Current buy price: $31.72** (2026-12-29: fair value $45.31 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $45.31 (10% discount rate) |
-| Buy price (USD/share) | **$21.54** (price $65.005 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.54** (price $65.005 on 2026-12-22) |
 | Risk / margin of safety | medium, 30 |
 | ROE on start-of-year equity | ROE not useful for a REIT (depreciation lowers book). Net income $410M (2021) to $466M (2025), with sale gains of $40-316M a year inside it [Fact, Webull]. |
 | $ earned per $1 retained | n/a for a REIT: it pays out most cash flow (dividends $720-1,030M a year vs net income $410-710M) and grows by issuing shares and debt; diluted shares rose from 183M (2021) to 221M (2025) [Fact, Webull]. |

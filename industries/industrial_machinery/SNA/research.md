@@ -1,12 +1,14 @@
 # SNA — Snap-on Incorporated
 
+> **Current buy price: $210.43** (2026-12-29: fair value $300.62 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $300.62 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$209.37** (price $339.24 on 2026-12-17; 20%-a-year price $209.37) |
+| Old buy price, before 2026-12-29 (USD/share) | **$209.37** (price $339.24 on 2026-12-17; 20%-a-year price $209.37) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 21% (10y avg); worst 18% |
 | $ earned per $1 retained | 0.20 company 2020–25 (just passes); 0.12 per share 10y |

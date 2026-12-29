@@ -49,6 +49,5 @@ assumptions:
   payout_ratio: 0.5
   holding_years: 5
   exit_ev_oe: 12                 # [Guess] regional telecom
-  target_return: 0.20
-  margin_of_safety: 0.35
-  buy_price_override: 5.37       # MOS price (intrinsic $8.95 × 0.6); the 20%-a-year price is negative because of debt and heavy capex
+  margin_of_safety: 0.40       # the margin the earlier hand-set price used
+  buy_price_override:

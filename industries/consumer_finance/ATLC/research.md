@@ -1,12 +1,14 @@
 # ATLC — Atlanticus Holdings Corporation
 
+> **Current buy price: $63.99** (2026-12-29: fair value $98.45 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $98.45 (10% discount rate, normal-cycle ROE 16.0%) |
-| Buy price (USD/share) | **$53.69** (price $72.21 on 2026-12-23; 20%-a-year price $53.69) |
+| Old buy price, before 2026-12-29 (USD/share) | **$53.69** (price $72.21 on 2026-12-23; 20%-a-year price $53.69) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg, per share) | 35.9% |
 | $ earned per $1 retained (per share, last 5y) | 7.6% — mixed: EPS $0.56 (2018) to $5.96 (2025), +$5.40 on ~$34.5 kept (~16c), all earnings retained, but EPS is below the 2021 peak of $7.56; book per share rose from negative to $43.47 (Webull figures include preferred). Webull shows no dividend for years without a figure (2016-25); no common dividend was paid. |

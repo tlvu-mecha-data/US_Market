@@ -1,12 +1,14 @@
 # RYN — Rayonier Inc.
 
+> **Current buy price: $7.48** (2026-12-29: fair value $10.69 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $10.69 (10% discount rate, owner earnings $320m, exit 18x EV/OE) |
-| Buy price (USD/share) | **$6.82** (price $18.37 on 2026-12-19; 20%-a-year price $6.82) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.82** (price $18.37 on 2026-12-19; 20%-a-year price $6.82) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 13.7% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: a timber REIT pays out most of its cash, 2024-25 profit is mostly gains from selling New Zealand forests and land, and the 2026 merger reset the base. DPS 2023-25 approximate (Webull shows none; special dividends not included). |

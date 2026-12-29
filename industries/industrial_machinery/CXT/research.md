@@ -1,5 +1,7 @@
 # CXT — Crane NXT, Co.
 
+> **Current buy price: $38.13** (2026-12-29: fair value $54.47 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (payment and cash-handling devices, banknote security) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $49.10 |
-| Buy price (USD/share) | **$21.14** (20%-a-year price; intrinsic less 30% is $34.37; close $52.61 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.14** (20%-a-year price; intrinsic less 30% is $34.37; close $52.61 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~18-20% 2022-2024, ~13% 2025; equity years approximate |
 | $ earned per $1 retained | Negative: EPS fell from $3.14 (2021) to $2.50 (2025) while ~$8.5/share was kept and spent on purchases. Fails |

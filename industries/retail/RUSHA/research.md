@@ -1,5 +1,7 @@
 # RUSHA — Rush Enterprises, Inc.
 
+> **Current buy price: $23.24** (2026-12-29: fair value $33.20 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (commercial truck dealers: new and used trucks, parts, service, body shops, leasing; ~150 locations in the US and Canada [Reference]) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**~164% above the buy price**) |
 | Intrinsic value (USD/share) | $33.20 (10% discount rate) |
-| Buy price (USD/share) | **$16.38** (20%/yr price; intrinsic less 30% is $23.24; price $43.15 Class A, Webull close 2026-12-21; Class B $51.56) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.38** (20%/yr price; intrinsic less 30% is $23.24; price $43.15 Class A, Webull close 2026-12-21; Class B $51.56) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 18.9% avg 2021–25, falling to 12.4% in 2025 |
 | $ earned per $1 retained | **Fails**: 16.9 cents (2020–25); from 2018 ~13 cents |

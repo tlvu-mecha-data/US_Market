@@ -1,5 +1,7 @@
 # LUV — Southwest Airlines Co.
 
+> **Current buy price: $14.76** (2026-12-29: fair value $22.70 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (US airline, Boeing 737-only fleet) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $22.70 (10% discount rate) |
-| Buy price (USD/share) | **$5.75** (the 20%-a-year price; intrinsic less 35% is ~$14.76; price $42.20, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.75** (the 20%-a-year price; intrinsic less 35% is ~$14.76; price $42.20, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~4–5% (2023–25) vs ~24% in 2019 [Fact: Webull; Inference] |
 | $ earned per $1 retained | Fails: EPS $4.21 (2019) → $0.79 (2025) [Fact: Webull] |

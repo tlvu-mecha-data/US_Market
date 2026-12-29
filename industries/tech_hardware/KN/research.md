@@ -1,5 +1,7 @@
 # KN — Knowles Corporation
 
+> **Current buy price: $14.57** (2026-12-29: fair value $20.81 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (specialty capacitors and RF filters; hearing-aid microphones and speakers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $21 |
-| Buy price (USD/share) | **$11.79** (price $34.06 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$11.79** (price $34.06 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~6-9% on continuing profit [Inference from Webull] |
 | $ earned per $1 retained | Fails: profit far below 2021 after selling the phone-microphone business at a loss |

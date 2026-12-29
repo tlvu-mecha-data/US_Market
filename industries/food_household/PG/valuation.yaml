@@ -63,6 +63,5 @@ assumptions:
   payout_ratio: 0.90               # [Fact] FY2027 plan: >$10B dividends + ~$5B buybacks vs ~$16.6B normal profit
   holding_years: 5
   exit_ev_oe: 20                   # [Inference] staples leaders' long-run normal; today ~27x
-  target_return: 0.20
   margin_of_safety: 0.25           # low risk
   buy_price_override:

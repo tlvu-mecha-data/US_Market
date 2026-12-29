@@ -1,5 +1,7 @@
 # SMBC — Southern Missouri Bancorp, Inc.
 
+> **Current buy price: $43.50** (2026-12-29: fair value $66.93 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Southern Bank, Poplar Bluff, Missouri; 63 full branches, mostly in Missouri, also in Arkansas and Illinois; 739 staff) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study). Fiscal years end June 30 |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$67** base (bear $35, bull $87), for someone happy with 10% a year. The simpler one-step formula gives $63 |
-| Buy price (USD/share) | **$41.09** (was $46.33). Price $59.14 at the 2026-12-24 close, 44% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$41.09** (was $46.33). Price $59.14 at the 2026-12-24 close, 44% above |
 | Risk / margin of safety | Medium / 35% (was low / 25%). The buy price is set by the 20%-a-year rule, not by the margin |
 | ROE on start-of-year equity | 11.2% / 11.9% / 13.3% in FY2024 / FY2025 / FY2026; **~11%** on normal profit |
 | $ earned per $1 retained | **$0.15** per share over FY2016–26, ~$0.11 on normal profit. Fails the $0.20 test |

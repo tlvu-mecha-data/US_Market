@@ -1,5 +1,7 @@
 # RPM — RPM International Inc.
 
+> **Current buy price: $49.34** (2026-12-29: fair value $70.49 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: paints, coatings, sealants and waterproofing (specialty, repair-and-maintenance) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$70 (bear ~$55 if construction stays weak and margins stall; bull ~$85 if MAP lifts operating margin to 13%+) |
-| Buy price (USD/share) | **$39.86** (= highest price for 20% a year; intrinsic less 30% is $49.34; price $98.88, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$39.86** (= highest price for 20% a year; intrinsic less 30% is $49.34; price $98.88, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 24, 16, 22, 40, 28, 24, 27, 27, 23% (FY2018–FY2026; fiscal year ends May 31) |
 | $ earned per $1 retained | **Fails.** FY2021→FY2026 per share: kept $12.96, EPS +$1.30 reported / +$1.55 normal = **10–12c**. FY2017→FY2026: kept $18.21, normal EPS +$2.78 = **~15c** (21c on reported EPS, but FY2017 was cut by a ~$190M write-off) |

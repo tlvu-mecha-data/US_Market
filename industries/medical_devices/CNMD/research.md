@@ -1,5 +1,7 @@
 # CNMD — CONMED Corporation
 
+> **Current buy price: $34.37** (2026-12-29: fair value $49.11 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "CONMED (CNMD) deep dive"): https://claude.ai/artifact/454nSmhs2DzMroJxy5z4Zb
 
 | | |
@@ -8,7 +10,7 @@
 | Exchange | NYSE (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$14.76** (20%-a-year price; intrinsic $49.11) vs $43.96 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$14.76** (20%-a-year price; intrinsic $49.11) vs $43.96 (Webull close 2026-12-21) |
 | Expected return at today's price | about 6.7%/yr |
 | Risk | Medium |
 

@@ -1,5 +1,7 @@
 # MU — Micron Technology
 
+> **Current buy price: $167.76** (2026-12-29: fair value $305.01 less a 45% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (memory: DRAM, high-bandwidth memory for AI, NAND flash) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch (high risk) |
 | Intrinsic value | $305 (on normal, mid-cycle earnings) |
-| Buy price | **$156** (close 2026-12-17 $859.81; 2026-12-18 intraday $770.05, −10.4% after Q1 FY2027 results) |
+| Old buy price, before 2026-12-29 | **$156** (close 2026-12-17 $859.81; 2026-12-18 intraday $770.05, −10.4% after Q1 FY2027 results) |
 | Risk / margin of safety | High / 45% (commodity at a record price peak, DRAM price-fixing class action, China) |
 | ROE on start-of-year equity | FY2018–25 average 18.3% (from −11.7% to 75.9%); FY2026 157%; Q1 FY2027 annualised ~136% |
 | $ earned per $1 retained | **10 cents** mid-cycle to mid-cycle (FY2017→FY2025): fails the 20c hurdle. The tool's FY2021→26 figure (384c) only measures the boom |

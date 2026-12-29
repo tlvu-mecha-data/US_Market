@@ -1,5 +1,7 @@
 # WES — Western Midstream Partners, LP
 
+> **Current buy price: $29.98** (2026-12-29: fair value $46.12 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (gas, crude and water gathering and processing) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/unit) | $46.12 |
-| Buy price (USD/unit) | **$18.36** (20%-a-year price; intrinsic less 35% is $29.98; close $41.90 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/unit) | **$18.36** (20%-a-year price; intrinsic less 35% is $29.98; close $41.90 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~30-45% in 2022-25 (thin book equity after years of payouts) |
 | $ earned per $1 retained | not meaningful: it pays out about all it earns (MLP) |

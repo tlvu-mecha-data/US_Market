@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.85               # [Fact-based] $375-425M returned in 2026 plus debt paydown; key money and JV loans need some cash
   holding_years: 5
   exit_ev_oe: 20                   # [Inference] fee-based hotel brands trade ~20-25x; Hyatt carries more owned assets and debt
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

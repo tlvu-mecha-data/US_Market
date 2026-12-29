@@ -1,5 +1,7 @@
 # ATR — AptarGroup Inc
 
+> **Current buy price: $66.00** (2026-12-29: fair value $94.28 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: drug-delivery devices (nasal spray pumps, inhaler valves, injectable stoppers, active packaging) ~46% of sales; beauty and personal-care pumps ~35%; dispensing closures for food and drinks ~19% |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$94 (unlevered owner earnings ~$420M growing 6%/yr then 4.5%, 10% discount rate) |
-| Buy price (USD/share) | **$54.37** (highest price for 20% a year, exit 18x; intrinsic less 30% is $66.00; price $132.52, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$54.37** (highest price for 20% a year, exit 18x; intrinsic less 30% is $66.00; price $132.52, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 13, 13, 12, 14, 16, 16% (FY2020–FY2025); 5-year average 14.0% (below our 15% warning line) |
 | $ earned per $1 retained | **Borderline.** Tool 21.6c (2020–25, from the weak COVID year); ~12c per share FY2016→FY2025; ~14c from FY2019; lower again on 2026's dip |

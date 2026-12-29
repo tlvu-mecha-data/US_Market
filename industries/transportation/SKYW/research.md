@@ -1,5 +1,7 @@
 # SKYW — SkyWest, Inc.
 
+> **Current buy price: $48.01** (2026-12-29: fair value $80.01 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (regional airline flying under contract) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $80.01 (through-cycle) |
-| Buy price (USD/share) | **$22.21** (20%-a-year price; intrinsic less 40% is $48.01; close $79.63 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$22.21** (20%-a-year price; intrinsic less 40% is $48.01; close $79.63 on 2026-12-19) |
 | Risk / margin of safety | Medium (contract renewals, pilot supply) / 40% |
 | ROE on start-of-year equity (5y avg) | 8.6%; ~15-18% in 2024-25 (equity years approximate) |
 | $ earned per $1 retained | n/a (tool): window starts with a 2020 loss; EPS $6.62 (2019) to $10.33 TTM, helped by buying back ~25% of shares |

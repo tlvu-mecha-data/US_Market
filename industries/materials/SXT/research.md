@@ -1,5 +1,7 @@
 # SXT — Sensient Technologies Corporation
 
+> **Current buy price: $44.00** (2026-12-29: fair value $62.86 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (food colours, flavours and extracts) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $58.77 |
-| Buy price (USD/share) | **$38.20** (20%-a-year price; intrinsic less 30% is $41.14; close $125.11 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.20** (20%-a-year price; intrinsic less 30% is $41.14; close $125.11 on 2026-12-19) |
 | Risk / margin of safety | Low / 30% |
 | ROE on start-of-year equity (5y avg) | 13.0% (equity years approximate) |
 | $ earned per $1 retained | 12c (2020-25, tool): fails; to TTM net income (~$169M) it is ~29c, as 2026 profit jumped |

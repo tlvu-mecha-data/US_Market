@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.8                # [Inference] history: kept most cash until FY2026; now buybacks + acquisitions
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] about today's 21x; Copart traded higher for most of 2019-2025
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

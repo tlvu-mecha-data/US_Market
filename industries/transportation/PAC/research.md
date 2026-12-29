@@ -1,5 +1,7 @@
 # PAC — Grupo Aeroportuario del Pacífico (ADS)
 
+> **Current buy price: $66.55** (2026-12-29: fair value $95.08 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (airport concessions: 12 in Mexico, 2 in Jamaica, plus the Cross Border Xpress bridge at Tijuana) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADS) | $95.08 |
-| Buy price (USD/ADS) | **$63.68** (the 20%-a-year price; intrinsic less 30% is $66.55; price $222.86, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$63.68** (the 20%-a-year price; intrinsic less 30% is $66.55; price $222.86, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~40–50% in 2022–25 on a small equity base (pays out nearly all profit) [Fact: Webull; tool] |
 | $ earned per $1 retained | n/a: keeps only ~7% of profit; paying it out is fine. Growth is funded with debt. [tool] |

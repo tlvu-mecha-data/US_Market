@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.95               # [Fact-based] dividends ~$2.7B + buybacks historically ~all of free cash flow
   holding_years: 5
   exit_ev_oe: 16                   # [Inference] below today's ~20x; HD trades higher
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

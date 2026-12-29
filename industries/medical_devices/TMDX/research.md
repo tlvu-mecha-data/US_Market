@@ -1,5 +1,7 @@
 # TMDX — TransMedics Group, Inc.
 
+> **Current buy price: $22.63** (2026-12-29: fair value $37.71 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices (Organ Care System: keeps donor organs alive and working during transport; runs its own aircraft) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (high risk) |
 | Intrinsic value (USD/share) | ~$38 (tool DCF on owner earnings ~$80m, growth 15% then 8%, 11% discount) |
-| Buy price (USD/share) | **$21.43** (highest price for 20%/yr; intrinsic less 40% = $22.63). Price $95.54 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.43** (highest price for 20%/yr; intrinsic less 40% = $22.63). Price $95.54 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | not meaningful (profitable only since 2024) |
 | $ earned per $1 retained | **n/a → fails by default** (losses 2020-2023; growth paid for with ~$250m of shares and ~$0.85B of notes and aircraft leases) |

@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.80               # small dividend, big buybacks (shares 18.6M in 2019 -> 11.95M)
   holding_years: 5
   exit_ev_oe: 11
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

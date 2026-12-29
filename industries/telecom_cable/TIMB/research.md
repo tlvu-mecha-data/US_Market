@@ -1,5 +1,7 @@
 # TIMB — TIM S.A.
 
+> **Current buy price: $12.11** (2026-12-29: fair value $20.18 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | telecom_cable (Brazil's third mobile carrier; mobile is 92% of service revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the Dec 22 short note) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | **about $20.20** base at a 10% discount rate |
-| Buy price (USD/share) | **$11.80** (was $15.95; price $19.44 at the Dec 24, 2026 close, 65% above) |
+| Old buy price, before 2026-12-29 (USD/share) | **$11.80** (was $15.95; price $19.44 at the Dec 24, 2026 close, 65% above) |
 | Expected return at $19.44 | about **7.5% a year** in dollars over five years, after Brazilian payout tax |
 | Risk / margin of safety | high / 40% (was 35%) |
 | ROE on start-of-year equity | 5-year average **11.8%** (2021-25) in reais, with very little tax |

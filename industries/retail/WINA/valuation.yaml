@@ -125,6 +125,5 @@ assumptions:
   payout_ratio: 1.0               # [Fact pattern] pays out ~100% (dividends + specials + buybacks), needs no capital
   holding_years: 5
   exit_ev_oe: 20                  # [Guess] traded ~30-40x in 2023-early 2026, ~23x now; assume no re-rating back up
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

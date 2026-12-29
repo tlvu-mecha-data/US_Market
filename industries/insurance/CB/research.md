@@ -1,12 +1,14 @@
 # CB — Chubb Limited
 
+> **Current buy price: $229.28** (2026-12-29: fair value $305.71 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $305.71 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$213.83** (price $352.82 on 2026-12-17; 20%-a-year price $213.83) |
+| Old buy price, before 2026-12-29 (USD/share) | **$213.83** (price $352.82 on 2026-12-17; 20%-a-year price $213.83) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 14.6%  |
 | $ earned per $1 retained | 23.7% per $1 retained (company, 2020–2025); per share 15c over 10 years (weak: big ACE-Chubb and Cigna Asia deals) |

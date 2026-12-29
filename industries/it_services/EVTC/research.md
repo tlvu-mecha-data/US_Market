@@ -1,5 +1,7 @@
 # EVTC — EVERTEC, Inc.
 
+> **Current buy price: $22.05** (2026-12-29: fair value $36.75 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (card processing, ATM/debit network and banking software in Puerto Rico and Latin America) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $36.75 |
-| Buy price (USD/share) | **$6.20** (price $29.56 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.20** (price $29.56 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~17-22% on ~$0.65B equity in 2024-2025 [Fact; Webull] |
 | $ earned per $1 retained | Passes narrowly: ~$500M kept over 2021-2025 (with ~$0.5B of new debt) lifted operating profit before amortization from ~$270M to ~$350M |

@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.40               # [Fact-based] buybacks ~$225-255M a year (37-45% of profit); no dividend
   holding_years: 5
   exit_ev_oe: 18                   # [Inference] TJX/ROST trade ~25x; Burlington is smaller with weaker margins
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

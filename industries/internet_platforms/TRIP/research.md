@@ -1,5 +1,7 @@
 # TRIP — Tripadvisor, Inc.
 
+> **Current buy price: $1.77** (2026-12-29: fair value $2.95 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms (travel reviews, tours and restaurant bookings (Tripadvisor, Viator, TheFork)) |

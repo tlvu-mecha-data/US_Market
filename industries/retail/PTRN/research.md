@@ -1,5 +1,7 @@
 # PTRN — Pattern Group Inc.
 
+> **Current buy price: $8.51** (2026-12-29: fair value $14.19 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail |

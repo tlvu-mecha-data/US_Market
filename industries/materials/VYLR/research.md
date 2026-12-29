@@ -1,5 +1,7 @@
 # VYLR — Vylor Inc
 
+> **Current buy price: $29.36** (2026-12-29: fair value $41.94 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: farm inputs, seeds and traits (Pioneer corn and soybean seed, trait licensing), spun out of Corteva Oct 1, 2026 |

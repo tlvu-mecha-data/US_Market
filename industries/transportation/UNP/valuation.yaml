@@ -58,6 +58,5 @@ assumptions:
   payout_ratio:
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] below today's ~31x; UNP's P/E ranged ~17-25x over 2016-2025
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

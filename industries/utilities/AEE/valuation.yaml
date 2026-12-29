@@ -37,5 +37,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.75             # [Inference] ~16-17x year-5 EPS; trades ~2.09x book, ~19.7x 2026 EPS
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.30

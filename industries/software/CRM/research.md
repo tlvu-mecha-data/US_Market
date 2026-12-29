@@ -1,12 +1,14 @@
 # CRM — Salesforce, Inc.
 
+> **Current buy price: $79.07** (2026-12-29: fair value $131.79 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $131.79 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$59.95** (price $159.24 on 2026-12-17; 20%-a-year price $59.95) |
+| Old buy price, before 2026-12-29 (USD/share) | **$59.95** (price $159.24 on 2026-12-17; 20%-a-year price $59.95) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity (5y avg) | 6.7%  |
 | $ earned per $1 retained | n/a (company, 2020–2025); per share 10y 0.33 (passes) |

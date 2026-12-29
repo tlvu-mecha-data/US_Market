@@ -123,6 +123,5 @@ assumptions:
   payout_ratio: 0.85               # [Inference] pays ~65% of earnings as dividends plus small buybacks; free cash ~90% of earnings
   holding_years: 5
   exit_ev_oe: 24                   # [Guess] KO's usual range is ~20-28x; below today's ~31x
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

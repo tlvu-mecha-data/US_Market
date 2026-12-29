@@ -52,6 +52,5 @@ assumptions:
   reinvestment_roic: 0.11          # [Inference] royalty deals priced for ~high-single to low-double-digit returns
   holding_years: 5
   exit_ev_oe: 16                   # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

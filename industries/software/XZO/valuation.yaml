@@ -50,7 +50,6 @@ assumptions:
   payout_ratio: 0.7               # needs little money to grow, but pays nothing out until late
   holding_years: 5
   exit_ev_oe: 10                  # [Guess] one controlling customer
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 6.26        # data/value_model.py: spare cash and yearly profit received only in year five
+  buy_price_override:
   expected_return_override: 0.023 # same script

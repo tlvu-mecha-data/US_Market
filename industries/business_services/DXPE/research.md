@@ -1,5 +1,7 @@
 # DXPE — DXP Enterprises: research
 
+> **Current buy price: $69.58** (2026-12-29: fair value $115.97 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Lean deep dive, 2026-12-21 (Duet thread). Numbers in USD; fiscal years end Dec 31. Plain-English doc:
 https://claude.ai/artifact/UYUv3Y3uBjavS1X5PiXax2
 

@@ -63,6 +63,5 @@ assumptions:
   payout_ratio: 1.0               # [Fact] pays out all earnings and more (dividends + buybacks + Oct 2026 tender)
   holding_years: 5
   exit_ev_oe: 10                  # [Guess] shrinking niche maker; ~10x operating owner earnings
-  target_return: 0.20
   margin_of_safety: 0.35          # high risk (shrinking sales, litigation, tiny stock), below the 40% default since net cash is ~30% of the price
   buy_price_override:

@@ -1,12 +1,14 @@
 # RGA — Reinsurance Group of America, Incorporated
 
+> **Current buy price: $180.94** (2026-12-29: fair value $258.48 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $258.48 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$162.43** (price $246.37 on 2026-12-19; 20%-a-year price $162.43) |
+| Old buy price, before 2026-12-29 (USD/share) | **$162.43** (price $246.37 on 2026-12-19; 20%-a-year price $162.43) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 8.6% |
 | $ earned per $1 retained (per share, last 5y) | 29.3% — passes 2020-25 per share (~29c) only because 2020 was a COVID-death low; over 2016-25 EPS rose ~$7 on roughly $90 kept per share, under 10c. DPS before 2020 approximate. |

@@ -43,5 +43,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.1              # [Inference] ~14x year-5 EPS at ~8% ROE; trades at ~1.06x book now
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.25    # low risk (regulated), wildfire suits noted

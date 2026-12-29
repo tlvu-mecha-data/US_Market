@@ -1,5 +1,7 @@
 # PBA — Pembina Pipeline Corporation
 
+> **Current buy price: $17.25** (2026-12-29: fair value $24.64 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (Canadian midstream: oil and NGL pipelines, gas processing, fractionation, export terminals, LNG) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $24.64 (9% discount rate) |
-| Buy price (USD/share) | **$6.41** (the 20%-a-year price; intrinsic less 30% is ~$17.25; price $51.44, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.41** (the 20%-a-year price; intrinsic less 30% is ~$17.25; price $51.44, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~10–11% on common equity in 2023–25 [Inference: Webull] |
 | $ earned per $1 retained | n/a: dividends exceed earnings most years (2025 dividend C$2.82 vs EPS C$2.66) [Fact: Webull] |

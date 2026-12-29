@@ -1,5 +1,7 @@
 # FLYW — Flywire Corporation
 
+> **Current buy price: $8.66** (2026-12-29: fair value $14.43 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | payments (cross-border payments for schools, hospitals and travel) |

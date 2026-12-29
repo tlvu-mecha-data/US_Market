@@ -1,5 +1,7 @@
 # Energys Group Ltd (ENGS) — research
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Industry: building_construction · Outcome: **Too hard** (dilution) · Price $0.1869 (Webull close 2026-12-22)
 
 ## 1. The answer

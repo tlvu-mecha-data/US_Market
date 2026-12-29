@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.60               # [Fact] dividends 45-65% of normal earnings 2019-26E plus occasional buybacks (2024, Q3 2026)
   holding_years: 5
   exit_ev_oe: 35                   # [Guess] MPWR has traded at ~40-80x earnings; a still-growing company in 5 years at 35x
-  target_return: 0.20
   margin_of_safety: 0.35           # high-ish risk: restatement + material weakness, investor suit, Asia supply, boom
   buy_price_override:

@@ -1,5 +1,7 @@
 # TGTX — TG Therapeutics, Inc.
 
+> **Current buy price: $23.28** (2026-12-29: fair value $38.81 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (Briumvi, an infusion for relapsing multiple sclerosis) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (high risk) |
 | Intrinsic value (USD/share) | ~$38.81 (tool DCF, growth 18% then 6%, 11% discount) |
-| Buy price (USD/share) | **$23.03** (highest price for 20%/yr; intrinsic less 40% = $23.28). Price $65.23 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$23.03** (highest price for 20%/yr; intrinsic less 40% = $23.28). Price $65.23 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | not meaningful (accumulated losses; 2025 profit mostly a tax benefit) |
 | $ earned per $1 retained | **n/a** (losses until 2022; profitable since 2023) |

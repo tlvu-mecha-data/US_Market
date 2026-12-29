@@ -43,5 +43,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.6              # [Inference] ~17x year-5 EPS at ~9.5% ROE; trades at ~1.87x book now
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.25    # low risk (regulated gas), growing Florida service area

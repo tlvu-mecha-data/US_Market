@@ -1,12 +1,14 @@
 # SPNT — SiriusPoint Ltd.
 
+> **Current buy price: $15.50** (2026-12-29: fair value $22.14 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $22.14 (10% discount rate, normal-cycle ROE 11.0%) |
-| Buy price (USD/share) | **$14.43** (price $25.83 on 2026-12-23; 20%-a-year price $14.43) |
+| Old buy price, before 2026-12-29 (USD/share) | **$14.43** (price $25.83 on 2026-12-23; 20%-a-year price $14.43) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 6.0% |
 | $ earned per $1 retained (per share, last 5y) | 89.4% — unreliable: EPS $0.26 (2016) to $3.64 (2025, with a one-off gain) on ~$7.8 kept, but with big swings and two loss years, so the test means little; 2016-20 are Third Point Re before the 2021 Sirius merger [Reference]. Webull shows no dividend for years without a figure; no common dividend was paid. |

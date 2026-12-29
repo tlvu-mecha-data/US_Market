@@ -1,12 +1,14 @@
 # EQIX — Equinix, Inc.
 
+> **Current buy price: $346.83** (2026-12-29: fair value $495.47 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $495.47 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$341.28** (price $1,055.02 on 2026-12-21; 20%-a-year price $341.28) |
+| Old buy price, before 2026-12-29 (USD/share) | **$341.28** (price $1,055.02 on 2026-12-21; 20%-a-year price $341.28) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 7.2%  |
 | $ earned per $1 retained | 34.0% per $1 retained (company, 2020–2025); n/a (REIT) |

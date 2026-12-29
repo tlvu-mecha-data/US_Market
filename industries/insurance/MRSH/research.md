@@ -1,12 +1,14 @@
 # MRSH — Marsh McLennan Companies, Inc.
 
+> **Current buy price: $106.56** (2026-12-29: fair value $142.07 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $142.07 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$83.31** (price $205.65 on 2026-12-17; 20%-a-year price $83.31) |
+| Old buy price, before 2026-12-29 (USD/share) | **$83.31** (price $205.65 on 2026-12-17; 20%-a-year price $83.31) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 31.9%  |
 | $ earned per $1 retained | 39.5% per $1 retained (company, 2020–2025); per share 17c over 10 years |

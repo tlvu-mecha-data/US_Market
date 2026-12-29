@@ -1,5 +1,7 @@
 # LXU — LSB Industries Inc
 
+> **Current buy price: $6.40** (2026-12-29: fair value $10.67 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: farm inputs and industrial chemicals — ammonia, UAN, ammonium nitrate (fertilizer and mining explosives), nitric acid; plants in El Dorado (AR), Pryor (OK) and Cherokee (AL) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$10.70 (mid-cycle unlevered owner earnings ~$72M growing 5%/yr then 2%, 10% discount rate) |
-| Buy price (USD/share) | **$3.09** (highest price for 20% a year at a 10x exit; intrinsic less 40% is $6.40; price $9.95, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.09** (highest price for 20% a year at a 10x exit; intrinsic less 40% is $6.40; price $9.95, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 10, 50, 5, −4, 5% (FY2021–FY2025) |
 | $ earned per $1 retained | **Fails.** Losses 2018–20 and 2024; the 2021 preferred exchange roughly doubled the share count; normal EPS (~$0.55) is below what shareholders' capital earned a decade ago. [Fact: Webull; Inference] |

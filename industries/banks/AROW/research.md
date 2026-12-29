@@ -1,12 +1,14 @@
 # AROW — Arrow Financial Corporation
 
+> **Current buy price: $25.31** (2026-12-29: fair value $33.74 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $33.74 (10% discount rate, normal-cycle ROE 11.5%) |
-| Buy price (USD/share) | **$21.41** (price $32.97 on 2026-12-23; 20%-a-year price $21.41) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.41** (price $32.97 on 2026-12-23; 20%-a-year price $21.41) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.1% |
 | $ earned per $1 retained (per share, last 5y) | 3.6% — fails on reported EPS: $1.65 (2016) to $2.65 (2025), +$1.01 on ~$11.7 kept (~9c), after a weak 2023-24; book per share rose from $14.44 to $26.26 (uneven Webull DPS such as $1.05641 look adjusted for past stock dividends [Inference]). DPS from Webull's annual income statements. |

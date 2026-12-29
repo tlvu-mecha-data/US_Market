@@ -150,6 +150,5 @@ assumptions:
   payout_ratio: 0.9
   holding_years: 5
   exit_ev_oe: 15                   # about 10.9x adjusted EBITDA; today 16.1x owner cash
-  target_return: 0.2
   margin_of_safety: 0.3
   buy_price_override: null

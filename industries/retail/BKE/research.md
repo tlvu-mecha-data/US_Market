@@ -1,12 +1,14 @@
 # BKE — The Buckle, Inc.
 
+> **Current buy price: $27.92** (2026-12-29: fair value $42.95 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (jeans and casual clothes, mostly in malls) |
 | Exchange | NYSE |
 | Updated | 2026-12-24 (full 10-year deep dive from the annual reports, Duet; replaces the short look of Dec 18) |
 | Status | **Watch, wait** |
-| Buy price (USD/share) | **$25.89** (was $34.88). Price $39.66 on Dec 24, 53% above it |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.89** (was $34.88). Price $39.66 on Dec 24, 53% above it |
 | Value (USD/share) | **$42.95** base · weak $25 · good $56 |
 | Expected return at $39.66 | about **7% a year** base; about 10% if it still sells at today's multiple; good case 15%, weak case −7% |
 | Risk / margin of safety | medium / 35% |

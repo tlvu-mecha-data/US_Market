@@ -1,5 +1,7 @@
 # KNSL — Kinsale Capital Group, Inc.
 
+> **Current buy price: $246.56** (2026-12-29: fair value $352.23 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |

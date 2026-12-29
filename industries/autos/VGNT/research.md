@@ -1,12 +1,14 @@
 # VGNT — Versigent PLC
 
+> **Current buy price: $29.44** (2026-12-29: fair value $49.06 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $49.06 |
-| Buy price (USD/share) | **$6.11** (price $48.42 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.11** (price $48.42 on 2026-12-23) |
 | Risk / margin of safety | high, 40% |
 | ROE on start-of-year equity | n/a (no full year as a listed company) |
 | $ earned per $1 retained | n/a (record too short) |

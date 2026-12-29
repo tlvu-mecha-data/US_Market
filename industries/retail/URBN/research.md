@@ -1,5 +1,7 @@
 # URBN — Urban Outfitters, Inc.
 
+> **Current buy price: $50.81** (2026-12-29: fair value $84.69 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (Anthropologie, Free People / FP Movement, Urban Outfitters stores and online; Nuuly clothing rental; wholesale) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**~44% above the buy price**) |
 | Intrinsic value (USD/share) | $84.69 (10% discount rate) |
-| Buy price (USD/share) | **$47.31** (20%/yr price; intrinsic less 40% is $50.81; price $68.06, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$47.31** (20%/yr price; intrinsic less 40% is $50.81; price $68.06, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 16.8% avg FY2021–25; 19% in FY2024–25 |
 | $ earned per $1 retained | **Borderline**: the tool's 2020–25 window shows 52c, but it starts at the COVID year (profit ~$0). From FY2018 (net income $298M → $465M on ~$1.1B kept) it is ~15c; per share EPS $2.72 → $5.06 |

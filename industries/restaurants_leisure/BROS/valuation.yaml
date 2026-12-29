@@ -61,6 +61,5 @@ assumptions:
                                   # needs all earnings and more, so no cash comes back to owners for 5 years.
   holding_years: 5
   exit_ev_oe: 22                  # [Guess] a chain still growing ~10%/yr in 2031; today ~42x
-  target_return: 0.20
   margin_of_safety: 0.40          # high risk
   buy_price_override:

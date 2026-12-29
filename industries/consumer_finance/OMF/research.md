@@ -1,5 +1,7 @@
 # OMF — OneMain Holdings, Inc.
 
+> **Current buy price: $54.21** (2026-12-29: fair value $90.35 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $90 |
-| Buy price (USD/share) | **$40.37** (20%-a-year price; close $53.35 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$40.37** (20%-a-year price; close $53.35 on 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE | 25.6% avg 2021-2025 on book; ~40% on tangible book |
 | $ earned per $1 retained (per share) | ~18 cents 2016 to TTM; ~2 cents since 2019. Fails |

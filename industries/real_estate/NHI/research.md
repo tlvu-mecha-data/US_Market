@@ -1,12 +1,14 @@
 # NHI — National Health Investors, Inc.
 
+> **Current buy price: $41.74** (2026-12-29: fair value $59.63 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $59.63 (10% discount rate) |
-| Buy price (USD/share) | **$32.26** (price $64.15 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$32.26** (price $64.15 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | ~7% on GAAP equity in FY2025 [Inference: $142M / ~$2.0B]; FY2026 GAAP is inflated by the $542M NHC sale gain |
 | $ earned per $1 retained | Not meaningful: a REIT pays out most earnings; EPS $1.48 (FY2022) to $3.02 (FY2025) came partly from lower 2022 write-downs [Fact, Webull] |

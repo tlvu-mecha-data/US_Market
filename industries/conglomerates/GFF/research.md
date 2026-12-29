@@ -1,12 +1,14 @@
 # GFF — Griffon Corporation
 
+> **Current buy price: $58.70** (2026-12-29: fair value $83.86 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | conglomerates (now a building-products pure play: Clopay garage doors + Hunter Fan) |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $84 (EV/owner earnings, 10% discount) |
-| Buy price (USD/share) | **$52** (price $94.92 on 2026-12-21; after 30% MOS $59; 20%-a-year price $52) |
+| Old buy price, before 2026-12-29 (USD/share) | **$52** (price $94.92 on 2026-12-21; after 30% MOS $59; 20%-a-year price $52) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | not meaningful (equity $307M after buybacks and 2023 special dividend) |
 | $ earned per $1 retained | not measurable (business reshaped 2024-26); ROIC on continuing business ~25% [Inference] |

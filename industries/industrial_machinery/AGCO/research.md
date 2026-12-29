@@ -1,5 +1,7 @@
 # AGCO — AGCO Corporation
 
+> **Current buy price: $68.59** (2026-12-29: fair value $114.32 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (farm machinery) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (moved from Too hard after a revisit) |
 | Intrinsic value (USD/share) | $114.32 |
-| Buy price (USD/share) | **$39.11** (price $97.25, Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$39.11** (price $97.25, Webull close 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~19% average 2021-25 on start equity, from -9% (2024, charges) to 30% (2021) [Fact: Webull, via valuation.py] |
 | $ earned per $1 retained | Passes: ~26c of extra yearly profit per $1 kept, 2020-25 [Fact: Webull, via valuation.py] |

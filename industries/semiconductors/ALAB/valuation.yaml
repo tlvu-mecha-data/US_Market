@@ -51,6 +51,5 @@ assumptions:
   payout_ratio: 0.3              # no buybacks or dividend yet; reinvesting
   holding_years: 5
   exit_ev_oe: 22                 # [Guess] still-growing chip company in year 5
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

@@ -1,5 +1,7 @@
 # CSTM — Constellium SE
 
+> **Current buy price: $11.33** (2026-12-29: fair value $18.89 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (aluminium rolled and shaped products) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $16.46 |
-| Buy price (USD/share) | **$3.50** (20%-a-year price on mid-cycle profit; close $21.48 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.50** (20%-a-year price on mid-cycle profit; close $21.48 on 2026-12-19) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~6% 2024, ~29% 2025 (equity approximate); ~50% on the last four quarters, a peak |
 | $ earned per $1 retained | Mixed: EPS $2.10 in 2022 vs $1.92 in 2025 (2022 helped by a tax gain); $4.10 last four quarters. Fails on full years |

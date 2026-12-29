@@ -1,12 +1,14 @@
 # HBT — HBT Financial, Inc.
 
+> **Current buy price: $22.22** (2026-12-29: fair value $29.63 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $29.63 (10% discount rate, normal-cycle ROE 13.0%) |
-| Buy price (USD/share) | **$19.54** (price $31.53 on 2026-12-23; 20%-a-year price $19.54) |
+| Old buy price, before 2026-12-29 (USD/share) | **$19.54** (price $31.53 on 2026-12-23; 20%-a-year price $19.54) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 14.7% |
 | $ earned per $1 retained (per share, last 5y) | 17.3% — not meaningful before 2020: pre-IPO S-corporation years carried little tax and Webull shows no dividend for 2017-19 (0 used; large owner distributions were likely paid [Inference]); since 2020 EPS rose $1.34 to $2.44 and book $13.25 to $19.58. 2016 left out because Webull shows no 2016 book figure. DPS from Webull's annual income statements. |

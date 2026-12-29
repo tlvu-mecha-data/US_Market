@@ -1,5 +1,7 @@
 # INGR — Ingredion Inc
 
+> **Current buy price: $66.44** (2026-12-29: fair value $110.73 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (ingredients and processing) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | ~$111 standalone (before Tate & Lyle) |
-| Buy price (USD/share) | **$51** (20%-a-year price; after 40% MOS $66) |
+| Old buy price, before 2026-12-29 (USD/share) | **$51** (20%-a-year price; after 40% MOS $66) |
 | Price | $84.42 (Webull close 2026-12-17) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity (5y avg) | 15.5% (2021 impairment year included); 18–20% in 2023–25; ~12–13% in 2026E |

@@ -1,12 +1,14 @@
 # PEBO — Peoples Bancorp Inc.
 
+> **Current buy price: $25.67** (2026-12-29: fair value $34.23 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $34.23 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$23.11** (price $32.06 on 2026-12-22; 20%-a-year price $23.11) |
+| Old buy price, before 2026-12-29 (USD/share) | **$23.11** (price $32.06 on 2026-12-22; 20%-a-year price $23.11) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 10.5% |
 | $ earned per $1 retained (per share, last 5y) | 18.6% per $1 retained |

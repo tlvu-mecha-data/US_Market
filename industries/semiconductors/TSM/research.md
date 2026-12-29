@@ -1,5 +1,7 @@
 # TSM — Taiwan Semiconductor Manufacturing Co., Ltd.
 
+> **Current buy price: $229.26** (2026-12-29: fair value $382.10 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/ADR) | $382 |
-| Buy price (USD/ADR) | **$206** (price $357.07, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/ADR) | **$206** (price $357.07, Webull close 2026-12-17) |
 | Risk / margin of safety | High / 40% (Taiwan) |
 | ROE on start-of-year equity (5y avg) | 36.3% (FY2021–25: 32.3%, 46.9%, 28.5%, 33.9%, 40.1%); 2026 on track for ~53% (peak) |
 | $ earned per $1 retained (5y) | 45 cents (repo window FY2020→FY2025, ends at a peak); 32 cents over FY2016→FY2025. Passes the 20c hurdle |

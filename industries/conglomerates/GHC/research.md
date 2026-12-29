@@ -1,5 +1,7 @@
 # GHC — Graham Holdings Company
 
+> **Current buy price: $636.45** (2026-12-29: fair value $909.22 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | conglomerates (Kaplan education, TV stations, home health care, factories, car dealers, restaurants, framing shops, a stock portfolio) |

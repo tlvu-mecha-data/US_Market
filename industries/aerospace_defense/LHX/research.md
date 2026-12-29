@@ -1,5 +1,7 @@
 # LHX — L3Harris Technologies, Inc.
 
+> **Current buy price: $168.45** (2026-12-29: fair value $240.64 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense (defense electronics and communications, space sensors and satellites, Aerojet rocket motors) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $240.64 (10% discount rate) |
-| Buy price (USD/share) | **$147.28** (20%-a-year price; intrinsic less 30% is $168.45; price $272.31, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$147.28** (20%-a-year price; intrinsic less 30% is $168.45; price $272.31, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~8% GAAP 2025 on ~$19B equity (goodwill and intangibles $26.4B) |
 | $ earned per $1 retained | Fails: GAAP EPS $5.18 (2020) → $8.52 (2025) mostly from deal charges falling; little retained after dividends and buybacks |

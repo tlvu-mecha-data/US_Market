@@ -1,12 +1,14 @@
 # FCF — First Commonwealth Financial Corporation
 
+> **Current buy price: $12.30** (2026-12-29: fair value $16.40 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $16.40 (10% discount rate, normal-cycle ROE 10.5%) |
-| Buy price (USD/share) | **$10.43** (price $17.75 on 2026-12-23; 20%-a-year price $10.43) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.43** (price $17.75 on 2026-12-23; 20%-a-year price $10.43) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 12.0% |
 | $ earned per $1 retained (per share, last 5y) | 18.0% — passes: EPS $0.67 (2016) to $1.47 (2025), +$0.80 on ~$5.3 kept per share (~15c), helped by share-funded bank purchases. 2024 DPS $0.645 is above 2025's $0.54 (not explained in the data I saw). DPS from Webull's annual income statements. |

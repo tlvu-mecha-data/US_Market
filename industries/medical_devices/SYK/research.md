@@ -1,5 +1,7 @@
 # SYK — Stryker Corporation
 
+> **Current buy price: $202.70** (2026-12-29: fair value $289.58 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $290 (about today's price) |
-| Buy price (USD/share) | **$150** (price $290.88, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$150** (price $290.88, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 16.4% (FY2021–25: 15.2%, 15.8%, 19.0%, 16.1%, 15.7%); equity is mostly goodwill, tangible equity is negative |
 | $ earned per $1 retained (5y) | 24 cents on GAAP FY2020→25 (COVID-low base); 13 cents from FY2019; ~21 cents from FY2019 if the 2025 one-off $660m tax charge is removed. Borderline at the 20c hurdle |

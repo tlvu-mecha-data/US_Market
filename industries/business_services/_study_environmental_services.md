@@ -2,6 +2,8 @@
 
 # Business and environmental services: industry study
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Duet, December 18, 2026. Prices are the December 17 close from Webull. Earnings figures are Webull's reported (GAAP) per-share numbers, not adjusted ones. Everything here is a first pass to choose which companies get a full deep dive. The deep dives set the real buy prices.
 
 Scope: garbage and recycling, hazardous waste, uniform rental, pest control, car and equipment auctions, rentals, home warranties and funeral homes. Distribution (Fastenal, Grainger and others) is a separate study. Staffing, education and consulting are left for later. Verisk and Equifax were already covered in the financial data study, and ADP and Paychex in software, so they are not repeated here.

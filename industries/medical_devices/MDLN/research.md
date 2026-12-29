@@ -1,5 +1,7 @@
 # MDLN — Medline Inc.
 
+> **Current buy price: $17.79** (2026-12-29: fair value $25.41 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices (maker and distributor of medical-surgical supplies to hospitals, nursing homes, clinics) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$25 (tool DCF, growth 9% then 7%, 10% discount) |
-| Buy price (USD/share) | **$12.96** (highest price for 20%/yr; intrinsic less 30% = $17.79). Price $41.15 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.96** (highest price for 20%/yr; intrinsic less 30% = $17.79). Price $41.15 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~7% (2024, 2025) on buyout equity (goodwill + intangibles $21.5B of $40B assets) |
 | $ earned per $1 retained | **Not meaningful yet**: 2021 buyout, 2025 IPO; tool's 64c comes from a weak 2023 base |

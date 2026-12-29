@@ -1,5 +1,7 @@
 # KRYS — Krystal Biotech, Inc.
 
+> **Current buy price: $116.61** (2026-12-29: fair value $194.35 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (Vyjuvek gene therapy gel for a rare blistering skin disease; gene therapy pipeline) |

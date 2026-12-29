@@ -1,5 +1,7 @@
 # PFGC — Performance Food Group Company
 
+> **Current buy price: $48.42** (2026-12-29: fair value $69.16 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (food distribution: Foodservice, Vistar, Convenience/Core-Mark; consumer staples by GICS) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$69 (tool DCF, growth 9% then 6%, 10% discount) |
-| Buy price (USD/share) | **$18.88** (highest price for 20%/yr: growth needs nearly all cash, so little is paid out; intrinsic less 30% = $48.41). Price $111.01 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$18.88** (highest price for 20%/yr: growth needs nearly all cash, so little is paid out; intrinsic less 30% = $48.41). Price $111.01 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 5-yr avg 9.1%; FY2026 8% |
 | $ earned per $1 retained | Tool 24c from the FY2021 low (passes on paper); net income flat FY2023-FY2026 ($397m → $359m) while $1.2B was kept, so recent years fail |

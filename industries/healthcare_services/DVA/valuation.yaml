@@ -11,7 +11,7 @@ risk: high                 # debt ~3.4x EBITDA, flat patient numbers, profit han
 tailwind: neutral
 updated: "2026-12-18"
 source: "Webull annual statements 2016-2025 and quarters to Q3 2026 (data.sec.gov blocked for scripts); Q3 2026 lines (revenue $3,578m, operating income $499m, EPS $3.40, debt $10,832m, 63.4m shares, 2026 guidance) checked against DaVita's Q3 2026 results release (8-K exhibit 99.1, copy on stockanalysis.com); Webull price"
-notes: "Deep dive 2026-12-18 (Duet thread). Book equity is negative (-$591m at Q3 2026) because buybacks (~$9.9bn 2019-25) exceeded earnings (~$5.5bn), so ROE is meaningless. Webull net income is after the partners' (noncontrolling interests) share. Operating leases (~$2.3bn of clinic rent) are already a cost in EBIT, so not added as debt. Buy price set by override: the tool's 20% test works on the whole business (EV), which is too harsh for a company that runs on fixed ~3.4x leverage; research.md section 6 shows the equity-level model."
+notes: "Deep dive 2026-12-18 (Duet thread). Book equity is negative (-$591m at Q3 2026) because buybacks (~$9.9bn 2019-25) exceeded earnings (~$5.5bn), so ROE is meaningless. Webull net income is after the partners' (noncontrolling interests) share. Operating leases (~$2.3bn of clinic rent) are already a cost in EBIT, so not added as debt. Buy price: fair value less 40%. The company runs on fixed ~3.4x leverage; research.md section 6 shows the equity-level model."
 
 market:
   price: 165.46  # USD per share
@@ -161,6 +161,5 @@ assumptions:
   payout_ratio: 0.95               # all free cash goes to buybacks (no dividend)
   holding_years: 5
   exit_ev_oe: 14                   # [Guess] ~15x today (EV/EBITDA ~7.2x); 14x ~ 6.7x EBITDA, a bit below its 6.5-9x history
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk: leverage, policy, commercial-payer dependence, flat volumes
-  buy_price_override: 69           # intrinsic ~$114 (equity, DCF 10%) x (1 - 40%) = $68.6; the equity-level 20% price is ~$125
+  buy_price_override:

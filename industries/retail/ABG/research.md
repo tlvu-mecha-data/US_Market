@@ -1,5 +1,7 @@
 # ABG — Asbury Automotive Group, Inc.
 
+> **Current buy price: $138.80** (2026-12-29: fair value $231.34 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (US new and used car dealer group, ~$18B revenue; parts and service; Total Care Auto service contracts; Clicklane online sales) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~6x the buy price**) |
 | Intrinsic value (USD/share) | $231.34 (10% discount rate) |
-| Buy price (USD/share) | **$33.10** (20%/yr price; intrinsic less 40% is $138.80; price $206.58, Webull close 2026-12-21). Debt (~$3.4B non-vehicle) takes much of the future value, so the 20%-a-year price is low. |
+| Old buy price, before 2026-12-29 (USD/share) | **$33.10** (20%/yr price; intrinsic less 40% is $138.80; price $206.58, Webull close 2026-12-21). Debt (~$3.4B non-vehicle) takes much of the future value, so the 20%-a-year price is low. |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 30.8% avg 2021–25, falling to 13–14% in 2024–25 |
 | $ earned per $1 retained | **Fails**: 8.8 cents (2020–25; $2.7B kept, net income +$238M) |

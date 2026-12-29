@@ -1,5 +1,7 @@
 # EE — Excelerate Energy
 
+> **Current buy price: $24.34** (2026-12-29: fair value $34.77 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (floating LNG import terminals) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $34.77 |
-| Buy price (USD/share) | **$15.58** (price $42.85, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.58** (price $42.85, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | TODO: need equity for the whole company (Up-C split) [Inference] |
 | $ earned per $1 retained | TODO: Up-C structure makes per-share retained profit hard to read from Webull; ~$1B Jamaica deal 2025 funded by debt and new shares [Fact: Webull cash flow] |

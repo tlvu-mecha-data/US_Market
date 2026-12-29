@@ -1,12 +1,14 @@
 # RYAN — Ryan Specialty Holdings, Inc.
 
+> **Current buy price: $37.64** (2026-12-29: fair value $53.77 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $53.77 (10% discount rate, owner earnings $800m, exit 18x EV/OE) |
-| Buy price (USD/share) | **$28.00** (price $46.22 on 2026-12-19; 20%-a-year price $28.00) |
+| Old buy price, before 2026-12-29 (USD/share) | **$28.00** (price $46.22 on 2026-12-19; 20%-a-year price $28.00) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 34.3% |
 | $ earned per $1 retained (per share, last 5y) | -7.2% — not meaningful: book value is tiny next to goodwill and the Up-C structure; growth has been bought with debt (net debt raised $1.29bn in 2024). DPS approximate (incl. 2024 special). |

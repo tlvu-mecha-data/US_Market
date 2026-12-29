@@ -1,5 +1,7 @@
 # QTWO — Q2 Holdings, Inc.
 
+> **Current buy price: $28.87** (2026-12-29: fair value $41.24 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (online and mobile banking software for community banks and credit unions) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $41 |
-| Buy price (USD/share) | **$27.48** (price $59.11 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$27.48** (price $59.11 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | Not meaningful yet: losses until 2025; accumulated deficit −$523M |
 | $ earned per $1 retained | Not testable |

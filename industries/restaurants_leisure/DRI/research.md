@@ -1,5 +1,7 @@
 # DRI — Darden Restaurants, Inc.
 
+> **Current buy price: $121.96** (2026-12-29: fair value $174.23 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $174 |
-| Buy price (USD/share) | **$109** (close $245.37 on 2026-12-18; $242.60 intraday 12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$109** (close $245.37 on 2026-12-18; $242.60 intraday 12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 44.8% (FY2022-26: 33.9%, 44.7%, 46.7%, 46.8%, 52.2%), lifted by buybacks and debt |
 | Return on capital | ~24% after tax (FY2026 operating profit after tax ÷ start-of-year equity + debt + finance leases − cash) |

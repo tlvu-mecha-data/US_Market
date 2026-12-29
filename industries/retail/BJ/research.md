@@ -1,5 +1,7 @@
 # BJ — BJ's Wholesale Club Holdings, Inc.
 
+> **Current buy price: $56.49** (2026-12-29: fair value $75.32 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (membership warehouse clubs, East Coast; consumer staples) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$94 (tool DCF, growth 7% then 5%, 10% discount) |
-| Buy price (USD/share) | **$47.04** (highest price for 20%/yr; intrinsic $75.32; was $58.80 before the 10-Q check). Price $93.54 (Webull close 2026-12-21), ~4%/yr |
+| Old buy price, before 2026-12-29 (USD/share) | **$47.04** (highest price for 20%/yr; intrinsic $75.32; was $58.80 before the 10-Q check). Price $93.54 (Webull close 2026-12-21), ~4%/yr |
 | Risk / margin of safety | Medium-low / 25% |
 | ROE on start-of-year equity | 66% 5-yr avg (equity small after the 2018 buyout re-IPO); FY2026 31%, FY2025 37% |
 | $ earned per $1 retained | **Borderline**: tool 9c from pandemic-boosted FY2021; ~20c from FY2020 (net income $187m → $578m on ~$2.0B kept); ~24c to TTM |

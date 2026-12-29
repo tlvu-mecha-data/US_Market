@@ -58,6 +58,5 @@ assumptions:
   payout_ratio: 0.75                # the other 25% (~$68M a year) buys companies; the ten-year average without 2021 is $75M
   holding_years: 5
   exit_ev_oe: 11                    # fair for 3% growth with 75% paid out at a 10% cost of capital: 0.75 x 1.03 / 0.07
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override: null

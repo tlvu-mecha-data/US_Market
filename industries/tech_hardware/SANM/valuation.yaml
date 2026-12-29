@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.70             # buybacks + debt paydown; working capital grows with sales
   holding_years: 5
   exit_ev_oe: 12                 # [Guess] EMS peers trade ~10-15x owner earnings in normal times
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

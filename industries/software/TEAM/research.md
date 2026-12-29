@@ -1,5 +1,7 @@
 # Atlassian (TEAM) — research
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: software (neutral) · Outcome: **Too hard** (reference buy price $63.60; price $129.55, Webull close 2026-12-21)
 
 ## 1. The answer

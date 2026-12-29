@@ -1,12 +1,14 @@
 # EPR — EPR Properties
 
+> **Current buy price: $37.19** (2026-12-29: fair value $53.13 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $53.13 (10% discount rate, owner earnings $540m, exit 13x EV/OE) |
-| Buy price (USD/share) | **$10.93** (price $58.80 on 2026-12-19; 20%-a-year price $10.93) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.93** (price $58.80 on 2026-12-19; 20%-a-year price $10.93) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 6.0% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful for a REIT that pays out most cash; cash flow per share in 2025 was about where it was in 2019. DPS approximate. |

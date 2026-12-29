@@ -1,5 +1,7 @@
 # MT — ArcelorMittal S.A.
 
+> **Current buy price: $15.69** (2026-12-29: fair value $26.15 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (steel: Europe, Americas, India via AMNS, iron ore mining in Liberia and Canada) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $26.15 (11% discount rate) |
-| Buy price (USD/share) | **$5.70** (the 20%-a-year price; intrinsic less 40% is ~$15.69; price $60.10, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.70** (the 20%-a-year price; intrinsic less 40% is ~$15.69; price $60.10, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Swings from losses (2019–20) to ~30% (2021) and ~2–6% (2023–25) [Inference: Webull] |
 | $ earned per $1 retained | n/a (2019–20 loss years); since 2021 profit fell while ~$14B was kept [Fact: Webull] |

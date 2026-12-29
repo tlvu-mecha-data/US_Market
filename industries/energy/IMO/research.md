@@ -1,5 +1,7 @@
 # IMO — Imperial Oil Limited
 
+> **Current buy price: $46.71** (2026-12-29: fair value $66.73 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (integrated Canadian oil: oil sands, refining, Esso fuels) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $66.73 (10% discount rate) |
-| Buy price (USD/share) | **$43.64** (the 20%-a-year price; intrinsic less 30% is ~$46.71; price $115.83, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$43.64** (the 20%-a-year price; intrinsic less 30% is ~$46.71; price $115.83, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~14–30% in 2022–25 [Inference: Webull] |
 | $ earned per $1 retained | n/a: pays out more than it earns (buybacks); nothing retained [Fact: Webull] |

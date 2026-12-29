@@ -1,12 +1,14 @@
 # INVH — Invitation Homes Inc.
 
+> **Current buy price: $15.60** (2026-12-29: fair value $20.80 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (single-family rental REIT) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $20.80 (10% discount rate; 4% growth) |
-| Buy price (USD/share) | **$10.96** (price $27.12 on 2026-12-22; 20%-a-year price; intrinsic less 25% $15.60) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.96** (price $27.12 on 2026-12-22; 20%-a-year price; intrinsic less 25% $15.60) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg) | 4.5% GAAP |
 | $ earned per $1 retained | n/a (REIT) |

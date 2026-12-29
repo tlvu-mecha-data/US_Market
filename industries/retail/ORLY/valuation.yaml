@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 0.75               # [Inference] ~25% of OE goes to new stores/hubs; the rest (plus new debt) to buybacks
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] ORLY traded at ~20-28x earnings for a decade; 20x is the low end
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

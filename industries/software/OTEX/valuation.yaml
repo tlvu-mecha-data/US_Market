@@ -54,6 +54,5 @@ assumptions:
   payout_ratio: 0.95             # dividend $1.10/share (~5%) + buybacks + debt repayment
   holding_years: 5
   exit_ev_oe: 9                  # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.40         # high risk: shrinking revenue plus heavy debt
   buy_price_override:

@@ -1,5 +1,7 @@
 # BHP — BHP Group Limited
 
+> **Current buy price: $30.91** (2026-12-29: fair value $51.52 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (metals and mining) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/ADR) | $51.52 |
-| Buy price (USD/ADR) | **$29.35** (close $75.62 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADR) | **$29.35** (close $75.62 on 2026-12-21) |
 | Risk / margin of safety | High / 40% (price taker) |
 | ROE on start-of-year equity (5y avg) | 28.5% (FY2022-26); ~19% leaving out the FY2022 Woodside gain |
 | $ earned per $1 retained | n/a: pays out nearly all profit (and handed its oil business to owners in 2022) |

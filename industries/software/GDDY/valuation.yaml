@@ -9,7 +9,7 @@ risk: medium-high               # renewals are steady, but AI site builders sell
 tailwind: neutral
 updated: "2026-12-25"
 source: "10-Ks FY2015-FY2025 (all eleven opened, key parts), 10-Q Sept 2026, proxy Apr 2026, Q3 2026 call, UBS conference Dec 2, 2026 (recap of the Dec 1 investor night), Domain Name Wire (ICANN data); Webull prices"
-notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $82.97 to $60.58: growth 3.5% not 6% (company guides 2027 to low to mid single digits with no price rises), tax at the full 24% (it pays ~2% in cash), sale at 12x not 14x, patent verdict counted, saved tax losses counted once at ~$600M. Customers 20.7M (2021) to 20.5M (Sep 2026) while revenue per customer rose 35%. It lost ~1.0M .com names in 2025 while rivals gained. About 8.5% a year expected at $105.16 on the whole business, ~10% on the shares. With the debt at its own cost the 20% price is ~$76."
+notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $82.97 to $60.58: growth 3.5% not 6% (company guides 2027 to low to mid single digits with no price rises), tax at the full 24% (it pays ~2% in cash), sale at 12x not 14x, patent verdict counted, saved tax losses counted once at ~$600M. Customers 20.7M (2021) to 20.5M (Sep 2026) while revenue per customer rose 35%. It lost ~1.0M .com names in 2025 while rivals gained. About 8.5% a year expected at $105.16 on the whole business, ~10% on the shares. With the debt at its own cost reference price $68.01 (fair value less margin)."
 
 market:
   price: 104.37  # USD per share
@@ -51,6 +51,5 @@ assumptions:
   payout_ratio: 1.0
   holding_years: 5
   exit_ev_oe: 12
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

@@ -1,5 +1,7 @@
 # Gap queue: US-listed companies with no verdict yet
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated 2026-12-23 (Duet). Built from `data/company_industries.csv` (SEC list of 6,020 NYSE/Nasdaq names, Dec 17) minus funds, ETFs, ETNs, SPACs, preferreds and trust certificates, then compared with every company that has a folder, a watchlist row or a Too hard row. Prices, market caps and volume from Webull on Dec 23, 2026. Full data, including the risk columns, is in `data/gap_queue.csv`.
 
 How to use: lanes claim rows here (owner Duet, status open → claimed → done) and start each deep dive from the quick risk screen. `no revenue = yes` marks a candidate for a quick Too hard.

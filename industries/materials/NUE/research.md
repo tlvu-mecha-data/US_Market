@@ -1,5 +1,7 @@
 # NUE — Nucor Corporation
 
+> **Current buy price: $110.13** (2026-12-29: fair value $183.56 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (steel) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $183.56 |
-| Buy price (USD/share) | **$98.90** (close $265.70 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$98.90** (close $265.70 on 2026-12-21) |
 | Risk / margin of safety | High / 40% (steel price taker) |
 | ROE on start-of-year equity (5y avg) | 31.7% (2021-25), boom-heavy: 9-10% in 2024-25 |
 | $ earned per $1 retained | 10.8c (2020-25); ~6c per share 2016-25: fails |

@@ -1,6 +1,8 @@
 <!-- Text of the Claude Doc https://claude.ai/artifact/YNUnDf5UCPBNG3jKEUjawD, made 2026-12-29. Read the Doc before changing it and keep any edits made by hand. -->
 # National Bank Holdings (NBHC): 10-year deep dive
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Dec 25, 2026
 
 **Too hard for now.** The reference buy price is **$19.26** (the old buy price was $24.05). The shares closed at $30.84 on Dec 24, 2026, 60% above. At that price we expect about 9% a year if things go normally, and the goal is 20%.

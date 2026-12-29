@@ -1,5 +1,7 @@
 # Archer-Daniels-Midland (ADM) — research
 
+> **Current buy price: $40.39** (2026-12-29: fair value $67.32 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/PGj2mYmDquYY79FguCNjED
 
 ## 1. The answer

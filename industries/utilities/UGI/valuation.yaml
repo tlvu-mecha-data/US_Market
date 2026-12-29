@@ -47,5 +47,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.2              # [Inference] ~10x year-5 EPS at 12.5% ROE; trades at 1.3x book now
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35    # medium-high: propane decline, $7.2B debt, hedge-driven profit swings

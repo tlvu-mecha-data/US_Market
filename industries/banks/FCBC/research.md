@@ -1,12 +1,14 @@
 # FCBC — First Community Bankshares, Inc.
 
+> **Current buy price: $21.62** (2026-12-29: fair value $28.83 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $28.83 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$19.39** (price $36.62 on 2026-12-23; 20%-a-year price $19.39) |
+| Old buy price, before 2026-12-29 (USD/share) | **$19.39** (price $36.62 on 2026-12-23; 20%-a-year price $19.39) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 10.7% |
 | $ earned per $1 retained (per share, last 5y) | 8.1% — close to failing: EPS $1.45 (2016) to $2.65 (2025), +$1.20 on ~$13.5 kept (~9c); EPS has been flat at $2.65-2.94 since 2021. DPS from Webull's annual income statements. |

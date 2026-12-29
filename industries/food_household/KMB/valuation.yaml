@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.85                # dividend ~$3.9B on 614m shares eats most of the profit while debt is paid down
   holding_years: 5
   exit_ev_oe: 14                    # [Inference]
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

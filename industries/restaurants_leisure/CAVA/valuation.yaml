@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.0                # all cash reinvested in new restaurants
   holding_years: 5
   exit_ev_oe: 25                   # still growing at year 5
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

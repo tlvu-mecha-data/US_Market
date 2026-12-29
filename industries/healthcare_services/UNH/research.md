@@ -1,5 +1,7 @@
 # UNH — UnitedHealth Group
 
+> **Current buy price: $251.22** (2026-12-29: fair value $418.70 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Industry: healthcare_services (neutral) · Decision: **Watch** · Buy price **$206** · Close $349.16 (2026-12-17, Webull) · Risk: high (40% MOS)
 Updated 2026-12-19 (Duet thread). Plain-English doc: https://claude.ai/artifact/DQp1HrEBcLJS4Q73pb36Js
 

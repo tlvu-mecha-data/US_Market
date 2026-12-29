@@ -1,12 +1,14 @@
 # JJSF — J&J Snack Foods Corp.
 
+> **Current buy price: $44.53** (2026-12-29: fair value $59.38 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (soft pretzels, ICEE drinks, frozen treats) |
 | Exchange | Nasdaq (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$36.50** (20%-a-year price; intrinsic $59.38) vs $90.67 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$36.50** (20%-a-year price; intrinsic $59.38) vs $90.67 (Webull close 2026-12-21) |
 | Expected return at today's price | about −3%/yr on our numbers |
 | Risk | Low |
 

@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.85             # little capital needed; cash goes to buybacks (~$270M a year)
   holding_years: 5
   exit_ev_oe: 22                 # [Guess] infrastructure software growing ~8% by year 5
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

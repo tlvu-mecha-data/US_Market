@@ -1,5 +1,7 @@
 # ROL — Rollins, Inc.
 
+> **Current buy price: $15.44** (2026-12-29: fair value $22.06 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (pest and termite control: Orkin, HomeTeam, Clark, Northwest and other local brands) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $22.06 (10% discount rate) |
-| Buy price (USD/share) | **$15** ($15.07 for 20%/yr; price $38.06, Webull 2026-12-21; $37.21 close 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15** ($15.07 for 20%/yr; price $38.06, Webull 2026-12-21; $37.21 close 2026-12-18) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 32–40% 2020–25 (39.6% in 2025); ~38% TTM to Q3 2026 |
 | $ earned per $1 retained | ~31c company level 2020–25 (30c per share; 28c per share 2016–25); ~21c counting added net debt |

@@ -55,6 +55,5 @@ assumptions:
   reinvestment_roic: 0.10          # [Inference] no retained profits to test; past deals (Actavis) destroyed value
   holding_years: 5
   exit_ev_oe: 12                   # [Guess] drug company with patent cliffs and debt
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk
   buy_price_override:

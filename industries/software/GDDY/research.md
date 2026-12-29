@@ -1,12 +1,14 @@
 # GDDY — GoDaddy Inc.
 
+> **Current buy price: $68.01** (2026-12-29: fair value $104.63 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (domain names, websites, hosting, email and payments for small businesses) |
 | Exchange | NYSE |
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait.** Close to Too hard |
-| Buy price (USD/share) | **$60.58** (was $82.97). Price $105.16 on Dec 24, about 74% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$60.58** (was $82.97). Price $105.16 on Dec 24, about 74% above |
 | Intrinsic value (USD/share) | **~$105** base · ~$48 weak case · ~$142 good case |
 | Expected return at $105.16 | ~8.5% a year on the whole business, ~10% on the shares because of the debt |
 | Risk / margin of safety | medium-high / 35% |

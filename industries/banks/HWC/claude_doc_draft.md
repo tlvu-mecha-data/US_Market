@@ -1,6 +1,8 @@
 <!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Hancock Whitney (HWC): 10-year deep dive
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Dec 25, 2026
 
 **Wait. Buy price $40.37** (it was $41.02). The shares closed at $51.44 on Dec 24, 2026, 27% above. At that price we expect about 14% a year, and the goal is 20%.

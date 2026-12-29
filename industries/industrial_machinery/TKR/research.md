@@ -1,5 +1,7 @@
 # TKR — The Timken Company
 
+> **Current buy price: $68.29** (2026-12-29: fair value $105.05 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (bearings and power transmission) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $98.71 |
-| Buy price (USD/share) | **$52.64** (20%-a-year price; intrinsic less 35% is $64.16; close $108.13 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$52.64** (20%-a-year price; intrinsic less 35% is $64.16; close $108.13 on 2026-12-19) |
 | Risk / margin of safety | Medium (industrial cycle) / 35% |
 | ROE on start-of-year equity (5y avg) | 13.6% (equity years approximate) |
 | $ earned per $1 retained | 0.4c (2020-25, tool): fails; ~$800M kept and spent on deals, net income flat |

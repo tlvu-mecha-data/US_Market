@@ -1,12 +1,14 @@
 # OUT — OUTFRONT Media Inc.
 
+> **Current buy price: $14.64** (2026-12-29: fair value $20.92 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $20.92 (10% discount rate) |
-| Buy price (USD/share) | **$8.16** (price $33.99 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.16** (price $33.99 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | ~20% on FY2025 start equity [Inference: $147M / ~$0.75B]; high only because past losses and payouts shrank equity to $0.71B |
 | $ earned per $1 retained | Fails: revenue flat FY2022-25 at ~$1.8B while the company pays out most earnings; retained earnings -$1.9B [Fact, Webull] |

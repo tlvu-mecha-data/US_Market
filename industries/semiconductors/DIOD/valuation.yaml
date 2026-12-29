@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.4              # no dividend; small buybacks; reinvests in plants
   holding_years: 5
   exit_ev_oe: 14                 # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

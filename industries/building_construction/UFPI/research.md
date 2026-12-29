@@ -1,5 +1,7 @@
 # UFPI — UFP Industries, Inc.
 
+> **Current buy price: $51.39** (2026-12-29: fair value $73.42 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (treated lumber and decking, pallets and crates, trusses and wall panels) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-24 (full 10-year deep dive from the annual reports; replaces the lean study of 22 December) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | **$73.42** base case (range $48.08 bear – $99.38 bull, section 6) |
-| Buy price (USD/share) | **$43.09** (was $60.61). Price on 2026-12-24: $71.84, 67% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$43.09** (was $60.61). Price on 2026-12-24: $71.84, 67% above |
 | Expected return at $71.84 | about 5% a year base; −10% bear; 14% bull |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 9.1% in FY2025, about 7% on the last 12 months; 14.5% average FY2016–25 without 2021–23 |

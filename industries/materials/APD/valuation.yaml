@@ -64,6 +64,5 @@ assumptions:
   payout_ratio: 0.55               # dividends ~53% of adjusted profit; no buybacks; rest to capex / debt
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] EV/OE now ~25x; 18x allows for lower trust after the write-offs
-  target_return: 0.20
   margin_of_safety: 0.35           # high-ish risk: project execution record, NEOM offtake exposure
   buy_price_override:

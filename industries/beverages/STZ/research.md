@@ -1,5 +1,7 @@
 # Constellation Brands (STZ) — research
 
+> **Current buy price: $79.28** (2026-12-29: fair value $113.25 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/Arze3k3AAcmBi8ECqz3ZAk
 
 ## 1. The answer

@@ -1,12 +1,14 @@
 # SII — Sprott Inc.
 
+> **Current buy price: $48.46** (2026-12-29: fair value $69.23 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $69.23 (10% discount rate, owner earnings $90m, exit 15x EV/OE) |
-| Buy price (USD/share) | **$45.95** (price $97.21 on 2026-12-23; 20%-a-year price $45.95) |
+| Old buy price, before 2026-12-29 (USD/share) | **$45.95** (price $97.21 on 2026-12-23; 20%-a-year price $45.95) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 13.6% |
 | $ earned per $1 retained (per share, last 5y) | 93.1% — passes in a sense: EPS $0.95 (2016) to $2.61 (2025) while book per share rose only $3.25, because most profit was paid out; growth came from assets under management in physical metal trusts, not retained capital. DPS from Webull's annual income statements (2016-19 converted figures as Webull shows them). |

@@ -1,12 +1,14 @@
 # JNJ — Johnson & Johnson
 
+> **Current buy price: $107.74** (2026-12-29: fair value $153.92 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $153.92 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$93.09** (price $254.11 on 2026-12-18; 20%-a-year price $93.09) |
+| Old buy price, before 2026-12-29 (USD/share) | **$93.09** (price $254.11 on 2026-12-18; 20%-a-year price $93.09) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 32.2%  |
 | $ earned per $1 retained | 46.9% per $1 retained (company, 2020–2025); per share 25c (adjusted 2020-25 SEC EPS; passes) |

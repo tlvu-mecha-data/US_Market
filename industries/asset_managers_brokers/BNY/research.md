@@ -1,12 +1,14 @@
 # BNY — The Bank of New York Mellon Corporation
 
+> **Current buy price: $84.23** (2026-12-29: fair value $120.34 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers (custody bank; also in the banks study peer data as "custody") |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $120.34 (10% discount rate) |
-| Buy price (USD/share) | **$78.28** (price $140.05 on 2026-12-22; 20%-a-year price; intrinsic less 30% $84.23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$78.28** (price $140.05 on 2026-12-22; 20%-a-year price; intrinsic less 30% $84.23) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 9.4% (15% in 2025, rising) |
 | $ earned per $1 retained | 16.4c (2020-2025, fails 20c); per share BVPS $31.90 → $55.08 and EPS $2.71 → $7.40 (2015-25) |

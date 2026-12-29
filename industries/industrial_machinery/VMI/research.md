@@ -1,5 +1,7 @@
 # VMI — Valmont Industries, Inc.
 
+> **Current buy price: $273.76** (2026-12-29: fair value $391.09 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (utility poles and structures, irrigation) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $376.17 |
-| Buy price (USD/share) | **$227.54** (20%-a-year price; intrinsic less 30% is $263.32; close $407.67 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$227.54** (20%-a-year price; intrinsic less 30% is $263.32; close $407.67 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 20.1% |
 | $ earned per $1 retained | 62c (2020-25, tool): passes |

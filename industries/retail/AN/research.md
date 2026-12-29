@@ -1,5 +1,7 @@
 # AN — AutoNation, Inc.
 
+> **Current buy price: $127.15** (2026-12-29: fair value $211.91 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (US new and used car dealer group, ~$28B revenue; collision centres, parts; in-house auto lender AutoNation Finance) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**~130% above the buy price**) |
 | Intrinsic value (USD/share) | $211.91 (10% discount rate) |
-| Buy price (USD/share) | **$76.80** (20%/yr price; intrinsic less 40% is $127.15; price $177.05, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$76.80** (20%/yr price; intrinsic less 40% is $127.15; price $177.05, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 41.6% avg 2021–25, falling: 58% (2022) → 26% (2025); equity kept small by buybacks |
 | $ earned per $1 retained | Not testable: paid out 112% of profit in buybacks since 2020 (funded partly with debt). Per share EPS $4.34 (2018) → $17.04 (2025), mostly from the 2021–22 car shortage and a 64% cut in shares |

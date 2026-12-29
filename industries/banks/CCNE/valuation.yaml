@@ -16,7 +16,7 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Webull shows $3.79 for the last 12 months. That is wrong by an accounting change: the company undid a $16.4M first-day reserve for ESSA in Q4 2025 and recast Q3 2025. It was not a reserve release from better loans, as the lean study said.
   Normal ROE 10.6% (reported average 11.9% a year on start-of-year common book 2016-25). Retention 75% (dividend $0.76).
   Exit P/B 1.00x on this book = 9.5 times normal profit; its own year-ends 2020-25 averaged about 1.0x.
-  Margin of safety 35% (was 25%): court order, stress test fails before the reserve, problem loans up in 2026. The 20%-a-year rule sets the price.
+  Margin of safety 35% (was 25%): court order, stress test fails before the reserve, problem loans up in 2026.
   The lean study counted preferred stock as common book for 2020-25; corrected here.'
 market:
   price: 28.81  # USD per share
@@ -101,5 +101,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.00
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35

@@ -1,5 +1,7 @@
 # EQT — EQT Corporation
 
+> **Current buy price: $23.00** (2026-12-29: fair value $35.38 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (largest US natural-gas producer, Appalachia; owns Equitrans pipelines since 2024; agreed to buy Range Resources, close expected Q1 2027) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $35.38 (10% discount rate, mid-cycle ~$3.50 gas, standalone) |
-| Buy price (USD/share) | **$13.87** (20%-a-year price; intrinsic less 35% is $23.00; price $46.35, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.87** (20%-a-year price; intrinsic less 35% is $23.00; price $46.35, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% (same as COP) |
 | ROE on start-of-year equity | Losses 2019–21; ~8–10% 2022–25 [Inference] |
 | $ earned per $1 retained | Fails: losses 2019–21 and many new shares (255M → 626M) for deals; share price ~$11 (end 2019) → $46 mostly from gas prices and deals [Inference] |

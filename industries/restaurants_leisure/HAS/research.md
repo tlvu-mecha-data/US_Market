@@ -1,5 +1,7 @@
 # HAS — Hasbro, Inc.
 
+> **Current buy price: $54.74** (2026-12-29: fair value $84.22 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (travel and leisure part) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $84 (upside case ~$101) |
-| Buy price (USD/share) | **$50.70** (20%-a-year price; close $105.07 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$50.70** (20%-a-year price; close $105.07 on 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | -52% to +35% since 2017; not meaningful after write-downs (12-31% before eOne) |
 | $ earned per $1 retained (per share) | Nothing retained (dividends 194% of EPS 2016-TTM); net debt/share $3.5 to $14.8, shares +13%. Fails in substance |

@@ -66,6 +66,5 @@ assumptions:
   payout_ratio: 0.95              # dividend ~65-70% of adjusted EPS plus buybacks of 3G's units
   holding_years: 5
   exit_ev_oe: 20                  # [Guess] a little below today's ~23x
-  target_return: 0.20
   margin_of_safety: 0.35          # medium-high risk: leverage, weak Popeyes, franchisee health at BK US
   buy_price_override:

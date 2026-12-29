@@ -1,5 +1,7 @@
 # GLOB — Globant S.A.
 
+> **Current buy price: $33.94** (2026-12-29: fair value $52.21 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (software development and digital services, with engineers mostly in Latin America) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $52.21 |
-| Buy price (USD/share) | **$17.41** (price $40.53 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.41** (price $40.53 on 2026-12-22) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~5-8% on ~$2.1B equity, mostly goodwill from purchases [Inference from Webull] |
 | $ earned per $1 retained | Weak: net income $96M (2021) to $103M (2025) while equity roughly doubled through purchases |

@@ -1,5 +1,7 @@
 # NWFL — Norwood Financial Corp
 
+> **Current buy price: $21.65** (2026-12-29: fair value $30.92 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/RjL8EguRQiWFx3YpLzhhpp
 
 | | |
@@ -8,7 +10,7 @@ Claude Doc: https://claude.ai/artifact/RjL8EguRQiWFx3YpLzhhpp
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $30.92 (10% discount rate) |
-| Buy price (USD/share) | **$19.54** (price $29.74 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$19.54** (price $29.74 on 2026-12-23) |
 | Market cap | about $325M (small-cap) |
 | Risk / margin of safety | medium, 30% |
 | Expected return at today's price | about 9.8% a year |

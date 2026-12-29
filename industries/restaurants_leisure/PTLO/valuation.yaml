@@ -6,7 +6,7 @@ name: "Portillo's Inc."
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "Thin profit and ~$325M debt; owner earnings ~$25M at ~29x EV; 20%-a-year price below zero"
+too_hard_reason: "Thin profit and ~$325M debt; owner earnings ~$25M at ~29x EV; too much debt for a dependable price"
 risk: high                 # Chicago-style hot dog and Italian beef chain, ~100 large company-owned restaurants, most in the Chicago area,
                            # expanding to Texas, Arizona and Florida [Reference]; thin profit, debt, new-market openings so far weaker
 tailwind: neutral          # [Inference]
@@ -52,6 +52,5 @@ assumptions:
   payout_ratio: 0.50               # no dividend; cash goes to new restaurants and debt
   holding_years: 5
   exit_ev_oe: 15
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

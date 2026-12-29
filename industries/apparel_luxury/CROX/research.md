@@ -1,5 +1,7 @@
 # CROX — Crocs, Inc.
 
+> **Current buy price: $107.75** (2026-12-29: fair value $179.58 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | apparel_luxury (casual footwear: Crocs clogs and sandals ~84% of sales, HEYDUDE ~16%) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**~54% above the buy price**) |
 | Intrinsic value (USD/share) | $179.58 (10% discount rate) |
-| Buy price (USD/share) | **$93.37** (20%/yr price; intrinsic less 40% is $107.75; price $144.07, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$93.37** (20%/yr price; intrinsic less 40% is $107.75; price $144.07, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 65–97% in 2023–24; not meaningful earlier (equity shrunk to $14M in 2021 by buybacks) |
 | $ earned per $1 retained | Per share: EPS $1.66 (2019) → ~$14.55 adjusted (2026 guide) on ~$52 of retained EPS = **~25 cents, passes** (helped by buybacks and the debt-funded HEYDUDE deal). The tool's company-level test shows −29c only because 2025 GAAP has a $737M write-down. |

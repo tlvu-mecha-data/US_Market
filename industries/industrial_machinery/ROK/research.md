@@ -1,5 +1,7 @@
 # ROK — Rockwell Automation, Inc.
 
+> **Current buy price: $198.82** (2026-12-29: fair value $284.03 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (factory automation: Allen-Bradley controllers and drives, motion, software, and lifecycle services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $284.03 (10% discount rate) |
-| Buy price (USD/share) | **$189.81** (20%-a-year price; intrinsic less 30% is $198.82; price $398.02, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$189.81** (20%-a-year price; intrinsic less 30% is $198.82; price $398.02, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~25–40% (GAAP; equity kept small by buybacks) [Inference] |
 | $ earned per $1 retained | Fails/borderline: GAAP EPS $8.77 (FY2020) → $12.54 (FY2026) on ~$31 a share retained ≈ 12c; ~19c on adjusted EPS ($7.62 → $13.42) [Inference] |

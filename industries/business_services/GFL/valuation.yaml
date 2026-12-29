@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.9
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] below WM/RSG/WCN (20x) for leverage, GAAP losses and deal dependence
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

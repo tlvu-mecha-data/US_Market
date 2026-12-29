@@ -1,5 +1,7 @@
 # FUL — H.B. Fuller Company
 
+> **Current buy price: $43.99** (2026-12-29: fair value $62.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (industrial adhesives) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $57.16 |
-| Buy price (USD/share) | **$19.60** (20%-a-year price; intrinsic less 30% is $40.01; close $46.79 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$19.60** (20%-a-year price; intrinsic less 30% is $40.01; close $46.79 on 2026-12-19) |
 | Risk / margin of safety | Medium (debt) / 30% |
 | ROE on start-of-year equity | ~7-10% in 2021-2025; equity years approximate |
 | $ earned per $1 retained | ~4 cents reported (EPS $2.36 in FY2020 to $2.75 in FY2025 on ~$9.9/share kept); ~10 cents on Webull normalized EPS. Fails |

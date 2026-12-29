@@ -6,7 +6,7 @@ name: Herc Holdings Inc.
 industry: business_services
 type: operating
 status: too_hard
-too_hard_reason: 'leverage: debt ~4x operating profit before depreciation after the H&E deal; 20%-a-year price below zero'
+too_hard_reason: 'leverage: debt ~4x operating profit before depreciation after the H&E deal; too much debt for a dependable price'
 risk: high
 tailwind: neutral
 updated: '2026-12-22'
@@ -49,6 +49,5 @@ assumptions:
   payout_ratio: 0.9
   holding_years: 5
   exit_ev_oe: 12
-  target_return: 0.2
   margin_of_safety: 0.4
   buy_price_override: null

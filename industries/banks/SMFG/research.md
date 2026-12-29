@@ -1,12 +1,14 @@
 # SMFG — Sumitomo Mitsui Financial Group (ADR)
 
+> **Current buy price: $11.57** (2026-12-29: fair value $16.53 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Japan) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $16.53 (10% discount rate) |
-| Buy price (USD/share) | **$10.83** (price $21.865 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.83** (price $21.865 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | 7.9% avg FY2022-26 per share (4.5% → 10.3%) |
 | $ earned per $1 retained | 28c per share FY2021-26 (passes; dividends not in data, so overstated) |

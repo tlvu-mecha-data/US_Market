@@ -1,5 +1,7 @@
 # KLAC — KLA Corporation
 
+> **Current buy price: $64.52** (2026-12-29: fair value $99.26 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (equipment: process control, i.e. inspection and measurement) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value | $99 |
-| Buy price | **$63** (price $147.23, Webull 2026-12-18; close 2026-12-17 $151.30) |
+| Old buy price, before 2026-12-29 | **$63** (price $147.23, Webull 2026-12-18; close 2026-12-17 $151.30) |
 | Risk / margin of safety | Medium-high / 35% (China ~30% of sales, chip capex near a peak) |
 | ROE on start-of-year equity (5y avg) | 132% (FY2022–26: 98%, 242%, 95%, 121%, 103%). Not meaningful: buybacks keep equity tiny. Return on invested capital (equity + net debt) ~80% in FY2026 |
 | $ earned per $1 retained (5y) | 109 cents (FY2021→FY2026); 88 cents over FY2017→FY2026. Passes the 20c hurdle easily, but part of the "retained" money was replaced with debt |

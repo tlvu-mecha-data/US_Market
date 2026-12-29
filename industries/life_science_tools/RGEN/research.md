@@ -1,5 +1,7 @@
 # RGEN — Repligen Corporation
 
+> **Current buy price: $47.72** (2026-12-29: fair value $68.17 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | life_science_tools (bioprocessing: filtration, chromatography, analytics for biologic drug makers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$68 (tool DCF on mid-cycle owner earnings $150m, growth 12% then 7%, 10% discount) |
-| Buy price (USD/share) | **$44.95** (highest price for 20%/yr; intrinsic less 30% = $47.72). Price $180.95 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$44.95** (highest price for 20%/yr; intrinsic less 30% = $47.72). Price $180.95 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 2021-2022 7-11%; 2023-2025 −1% to 2.5% |
 | $ earned per $1 retained | **fails** (equity $1.06B → $2.09B 2019-2026 mostly from ~$0.9B of shares sold and notes converted; net income $186m peak 2022 → −$12m TTM) |

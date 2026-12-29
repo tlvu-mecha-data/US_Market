@@ -1,12 +1,14 @@
 # ACNB — ACNB Corporation
 
+> **Current buy price: $39.89** (2026-12-29: fair value $53.19 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $53.19 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$32.53** (price $56.97 on 2026-12-23; 20%-a-year price $32.53) |
+| Old buy price, before 2026-12-29 (USD/share) | **$32.53** (price $56.97 on 2026-12-23; 20%-a-year price $32.53) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.7% |
 | $ earned per $1 retained (per share, last 5y) | 12.9% — borderline: EPS $1.80 (2016) to $3.60 (2025), +$1.80 on ~$18.9 kept (~10c), held down by 2025 merger costs; TTM EPS $5.40 would be ~19c. DPS from Webull's annual income statements. |

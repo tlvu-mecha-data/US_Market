@@ -1,12 +1,14 @@
 # MWA — Mueller Water Products, Inc.
 
+> **Current buy price: $12.28** (2026-12-29: fair value $17.54 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $17.54 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$10.78** (price $22.01 on 2026-12-17; 20%-a-year price $10.78) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.78** (price $22.01 on 2026-12-17; 20%-a-year price $10.78) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 17% (5y avg), 12–23% range |
 | $ earned per $1 retained | 0.37 company FY2021–26 — passes |

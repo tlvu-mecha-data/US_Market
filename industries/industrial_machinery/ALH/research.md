@@ -1,5 +1,7 @@
 # ALH — Alliance Laundry Holdings
 
+> **Current buy price: $11.14** (2026-12-29: fair value $15.91 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (commercial laundry machines) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $15.91 |
-| Buy price (USD/share) | **$7.09** (20%-a-year price; close $27.10 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.09** (20%-a-year price; close $27.10 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~20% 2025 (equity small after a 2024 payout; approximate) |
 | $ earned per $1 retained | Not meaningful: short public record, equity reshaped by its owners |

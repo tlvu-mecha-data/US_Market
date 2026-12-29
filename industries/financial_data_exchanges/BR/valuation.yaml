@@ -79,6 +79,5 @@ assumptions:
   holding_years: 5
   exit_ev_oe: 18                # [Guess] OE here is before acquisitions, so a bit below the 20x used for CME/MCO/SPGI (which deduct them);
                                 # BR's GAAP P/E ranged ~22x (2022 low) to ~35x (2021) over 2016-26, today 20x
-  target_return: 0.20
   margin_of_safety:             # blank → 30% (medium risk)
   buy_price_override:

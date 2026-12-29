@@ -1,5 +1,7 @@
 # PODD — Insulet Corporation
 
+> **Current buy price: $112.96** (2026-12-29: fair value $161.37 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices (tubeless insulin pumps: Omnipod 5 automated insulin delivery) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$161 (tool DCF, growth 15% then 9%, 10% discount) |
-| Buy price (USD/share) | **$95.60** (highest price for 20%/yr; intrinsic less 30% = $113). Price $142.37 (Webull close 2026-12-21), ~33% fall needed |
+| Old buy price, before 2026-12-29 (USD/share) | **$95.60** (highest price for 20%/yr; intrinsic less 30% = $113). Price $142.37 (Webull close 2026-12-21), ~33% fall needed |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 1% (2021), 1%, 43%, 57% (tax benefit), 20% (2025); TTM ~28%; 5-yr avg 25% |
 | $ earned per $1 retained | **~25c on retained profits 2020-2025 → passes** (retained earnings −$666m → +$287m; net income +$240m); tool 19c (counts the 2020 share sale) |

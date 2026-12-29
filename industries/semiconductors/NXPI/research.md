@@ -1,5 +1,7 @@
 # NXPI — NXP Semiconductors
 
+> **Current buy price: $125.38** (2026-12-29: fair value $179.11 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (car, industrial and payment chips; own fabs plus TSMC) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value | $179 |
-| Buy price | **$111** (20%-a-year price; after 30% MOS $125). Price $269.43, Webull 2026-12-18 intraday; close 2026-12-17 $272.76 |
+| Old buy price, before 2026-12-29 | **$111** (20%-a-year price; after 30% MOS $125). Price $269.43, Webull 2026-12-18 intraday; close 2026-12-17 $272.76 |
 | Risk / margin of safety | Medium / 30% (car/industrial cycle, $11B debt, China, two fab JVs not yet producing, new CEO) |
 | ROE on start-of-year equity (5y avg) | 32% (2022–26E: 43%, 37%, 29%, 22%, 30%). GAAP ROE before 2021 is distorted by Freescale merger amortization (~$1.4B/yr) |
 | $ earned per $1 retained | Company level n/a (paid out more than it earned 2021–26). Per share: ~19c 2021→2026E (borderline fail), ~7c 2022→2026E (fail), ~21c 2017→2026E (messy base) |

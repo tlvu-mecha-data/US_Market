@@ -1,5 +1,7 @@
 # TBLA — Taboola.com Ltd.
 
+> **Current buy price: $1.14** (2026-12-29: fair value $1.90 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms ("recommended for you" ads on news sites and apps) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $1.90 |
-| Buy price (USD/share) | **$1.11** (price $1.95 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$1.11** (price $1.95 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~5% on ~$0.94B equity [Inference from Webull] |
 | $ earned per $1 retained | Fails: losses 2022-2024; ~$314M of buybacks in 2024-2025 while profit stayed small |

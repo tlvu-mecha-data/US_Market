@@ -1,12 +1,14 @@
 # DOC — Healthpeak Properties, Inc.
 
+> **Current buy price: $7.75** (2026-12-29: fair value $11.92 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (healthcare REIT: outpatient medical, lab, senior living) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $11.92 (10% discount rate; 2% growth) |
-| Buy price (USD/share) | **$2.69** (price $20.34 on 2026-12-22; 20%-a-year price; intrinsic less 35% $7.75) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.69** (price $20.34 on 2026-12-22; 20%-a-year price; intrinsic less 35% $7.75) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity | ~1% GAAP (Q3 2026 net income $17M) |
 | $ earned per $1 retained | n/a (REIT) |

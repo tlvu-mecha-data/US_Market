@@ -1,12 +1,14 @@
 # RY — Royal Bank of Canada
 
+> **Current buy price: $108.35** (2026-12-29: fair value $144.47 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Canada) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $141.54 (10% discount rate) |
-| Buy price (USD/share) | **$101.30** (price $180.08 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$101.30** (price $180.08 on 2026-12-22) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity | 15.0% avg FY2022-26 (13.1-17.3%) |
 | $ earned per $1 retained | n/a in this data (dividends not included); book per share CAD 69.30 (FY2021) → 106.10 (FY2026), +8.9%/yr while paying ~45% out |

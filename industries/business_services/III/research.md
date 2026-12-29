@@ -1,5 +1,7 @@
 # III — Information Services Group
 
+> **Current buy price: $2.78** (2026-12-29: fair value $3.97 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (technology sourcing advice and research) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $3.97 |
-| Buy price (USD/share) | **$2.07** (20%-a-year price; close $6.33 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.07** (20%-a-year price; close $6.33 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~3-20% 2020-25 on ~$90-100M equity (approximate) |
 | $ earned per $1 retained | Low: profit $16-20M in 2021-22, $9M in 2025, as revenue fell from $291M |

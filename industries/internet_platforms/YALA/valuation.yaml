@@ -53,7 +53,7 @@ assumptions:
   payout_ratio: 0.5
   holding_years: 5
   exit_ev_oe: 4                  # on top of the cash; the market paid ~3.4x on average at the 2022-2025 year ends
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 4.00       # the tool treats the cash as received on day one. Here ~$40M a year is paid out and the rest stays inside earning 3%. See data/value_model.py
+  intrinsic_value_override: 8.72   # research.md: base case, cash paid out over time (the tool counts it as received on day one)
+  buy_price_override:
   expected_return_override: 0.10 # same model, at $5.98, before US tax

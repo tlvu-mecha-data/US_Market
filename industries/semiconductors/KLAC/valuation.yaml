@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.90               # [Fact] free cash flow was ~95% of net income FY2022-26 (78% in FY2026 on inventory build); all of it returned
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] KLA traded at ~15-25x earnings over the decade
-  target_return: 0.20
   margin_of_safety: 0.35           # medium-high risk: China export rules, cyclical peak
   buy_price_override:

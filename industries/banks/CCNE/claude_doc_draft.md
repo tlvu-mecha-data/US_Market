@@ -1,6 +1,8 @@
 <!-- This text went into the Claude Doc on Dec 29, 2026: https://claude.ai/artifact/TLqbKv4K76DwuEqKWoZtwE . The full study is in research.md. -->
 # CNB Financial (CCNE): 10-year deep dive
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Dec 25, 2026
 
 **Too hard for now.** A court order about fair lending came with its 2025 purchase of ESSA Bank and runs until June 2028. Our rule is to skip a bank while such an order is open. For reference, our price would be **$19.25** (it was $21.66). The shares closed at $28.81 on Dec 24, 2026. At that price we would expect about 10% a year, and the goal is 20%.

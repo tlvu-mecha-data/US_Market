@@ -1,5 +1,7 @@
 # MTDR — Matador Resources Company
 
+> **Current buy price: $14.95** (2026-12-29: fair value $24.92 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (oil and gas production, Delaware Basin, plus midstream) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $24.92 (free cash flow after all drilling, ~mid-cycle oil) |
-| Buy price (USD/share) | **$1.28** (20%-a-year price; intrinsic less 40% is $14.95; close $43.87 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$1.28** (20%-a-year price; intrinsic less 40% is $14.95; close $43.87 on 2026-12-19) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~15-30% in 2022-25 on accounting profit |
 | $ earned per $1 retained | passes on accounting profit, but cash after drilling is much smaller than profit |

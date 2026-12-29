@@ -1,5 +1,7 @@
 # SAIC — Science Applications International Corporation
 
+> **Current buy price: $79.94** (2026-12-29: fair value $114.20 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (IT, cloud and engineering services for the US government) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $114 |
-| Buy price (USD/share) | **$56** (price $150.32 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$56** (price $150.32 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~22% average (equity shrunk by buybacks; goodwill heavy) [Fact via Webull] |
 | $ earned per $1 retained | Not testable: pays out more than it earns (buybacks partly with debt) |

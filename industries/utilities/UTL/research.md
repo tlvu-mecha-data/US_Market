@@ -1,5 +1,7 @@
 # UTL — Unitil Corporation
 
+> **Current buy price: $22.13** (2026-12-29: fair value $29.51 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | utilities (regulated electric and gas, New Hampshire, Massachusetts, Maine) |

@@ -1,5 +1,7 @@
 # FHI — Federated Hermes, Inc.
 
+> **Current buy price: $42.00** (2026-12-29: fair value $60.00 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers (runs money-market, stock and bond funds for a yearly fee) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive; replaces the lean pass of 2026-12-19) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | $60.00 (10% discount rate); range about $31–91 |
-| Buy price (USD/share) | **$36.07** (the 20%-a-year price; intrinsic less 30% is $42.00). Was $47.94 |
+| Old buy price, before 2026-12-29 (USD/share) | **$36.07** (the 20%-a-year price; intrinsic less 30% is $42.00). Was $47.94 |
 | Price | $59.71 close 2026-12-24, 66% above the buy price |
 | Expected return at today's price | ~7.6% a year |
 | Risk / margin of safety | Medium / 30% |

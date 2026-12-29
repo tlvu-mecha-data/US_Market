@@ -1,12 +1,14 @@
 # FBIZ — First Business Financial Services, Inc.
 
+> **Current buy price: $52.85** (2026-12-29: fair value $70.47 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $70.47 (10% discount rate, normal-cycle ROE 13.5%) |
-| Buy price (USD/share) | **$45.52** (price $64.30 on 2026-12-23; 20%-a-year price $45.52) |
+| Old buy price, before 2026-12-29 (USD/share) | **$45.52** (price $64.30 on 2026-12-23; 20%-a-year price $45.52) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 15.7% |
 | $ earned per $1 retained (per share, last 5y) | 25.0% — close to passing: EPS $1.71 (2016) to $5.94 (2025), +$4.23 on about $24.9 a share kept (~17c per $1), with a flat share count. DPS from Webull's annual income statements. |

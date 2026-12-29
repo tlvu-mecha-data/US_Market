@@ -1,12 +1,14 @@
 # BOSC — B.O.S. Better Online Solutions Ltd.
 
+> **Current buy price: $3.05** (2026-12-29: fair value $5.09 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (sells electronic parts to defense makers, plus barcode and warehouse systems) |
 | Exchange | Nasdaq, Israeli company, files 20-F |
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 23 looks) |
 | Status | **Watch: wait** |
-| Buy price (USD/share) | **$2.80** (was $3.53). Price $3.85 on Dec 24, about 37% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.80** (was $3.53). Price $3.85 on Dec 24, about 37% above |
 | Intrinsic value (USD/share) | **~$5.10** · weak ~$2.20 · good ~$8.40 |
 | Expected return at $3.85 | ~9% a year (weak −14%, good 29%) |
 | Risk / margin of safety | high / 40% |

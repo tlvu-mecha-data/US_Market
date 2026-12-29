@@ -1,5 +1,7 @@
 # Twilio (TWLO) — research
 
+> **Current buy price: $59.29** (2026-12-29: fair value $84.70 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: software (neutral) · Outcome: **Watch, buy price $59.29** (price $178.33, Webull close 2026-12-21)
 
 ## 1. The answer

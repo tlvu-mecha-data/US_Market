@@ -56,6 +56,5 @@ assumptions:
   payout_ratio: 0.80               # [Fact-based] buybacks $6-11B a year plus small dividend
   holding_years: 5
   exit_ev_oe: 7                    # [Inference] GM has traded at ~5-9x earnings since its 2010 IPO
-  target_return: 0.20
   margin_of_safety: 0.35           # high risk
   buy_price_override:

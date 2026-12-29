@@ -1,5 +1,7 @@
 # SPXC — SPX Technologies, Inc.
 
+> **Current buy price: $86.12** (2026-12-29: fair value $123.02 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (HVAC and detection equipment) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $123.02 |
-| Buy price (USD/share) | **$78.33** (20%-a-year price; intrinsic less 30% is $86.12; close $159.58 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$78.33** (20%-a-year price; intrinsic less 30% is $86.12; close $159.58 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 10.0% (13-15% in 2024-25) |
 | $ earned per $1 retained | 37c (2020-25, tool): passes, though growth also used new shares and debt |

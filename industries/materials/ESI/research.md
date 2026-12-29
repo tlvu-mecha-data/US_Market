@@ -1,5 +1,7 @@
 # ESI — Element Solutions Inc
 
+> **Current buy price: $17.25** (2026-12-29: fair value $24.65 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (specialty chemicals for electronics and plating) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $22.36 |
-| Buy price (USD/share) | **$12.02** (20%-a-year price; intrinsic less 30% is $15.66; close $32.77 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.02** (20%-a-year price; intrinsic less 30% is $15.66; close $32.77 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~5-10% (heavy deal amortisation; goodwill and intangibles $3.5B of $2.9B equity); equity years approximate |
 | $ earned per $1 retained | ~21 cents on reported EPS ($0.31 in 2020 to $0.79 in 2025 on ~$2.34/share kept), ~15 cents on Webull normalized EPS. Borderline |

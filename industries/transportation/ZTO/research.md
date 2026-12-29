@@ -1,5 +1,7 @@
 # ZTO — ZTO Express (Cayman) Inc. (ADR)
 
+> **Current buy price: $16.34** (2026-12-29: fair value $27.23 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (express parcel delivery in China) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADS) | $27.27 (11% discount rate) |
-| Buy price (USD/ADS) | **$15.68** (the 20%-a-year price; intrinsic less 40% is ~$16.36; price $20.23, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$15.68** (the 20%-a-year price; intrinsic less 40% is ~$16.36; price $20.23, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~15–17% in 2023–25 [Inference: Webull] |
 | $ earned per $1 retained | Tool shows 14c, but it counts all profit as kept (dividends and buybacks not entered); with ~40% paid out, roughly 20–25c [Inference] |

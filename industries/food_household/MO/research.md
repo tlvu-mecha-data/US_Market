@@ -1,5 +1,7 @@
 # Altria Group, Inc. (MO) — research
 
+> **Current buy price: $29.94** (2026-12-29: fair value $49.90 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: food_household (tobacco; headwind) · Outcome: **Watch, buy price $29.94** (price $75.80, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/CF2Hg2CUZLmaVcamKwP54K
 

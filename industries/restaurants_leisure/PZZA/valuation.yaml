@@ -6,7 +6,7 @@ name: "Papa John's International, Inc."
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "North America sales falling 8%, dividend suspended for a turnaround; ~$747M debt and negative equity on ~$85M owner earnings; no price returns 20% a year"
+too_hard_reason: "North America sales falling 8%, dividend suspended for a turnaround; ~$747M debt and negative equity on ~$85M owner earnings; too much debt for a dependable price"
 risk: high                 # North America sales falling, dividend suspended, debt ~$747M with negative equity
 tailwind: neutral
 updated: "2026-12-22"
@@ -54,6 +54,5 @@ assumptions:
   payout_ratio: 0.60               # dividend suspended; debt paydown counts as return to owners
   holding_years: 5
   exit_ev_oe: 11
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

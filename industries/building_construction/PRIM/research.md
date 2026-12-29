@@ -1,5 +1,7 @@
 # PRIM — Primoris Services Corporation
 
+> **Current buy price: $45.92** (2026-12-29: fair value $70.65 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (utility and energy construction) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $70.65 |
-| Buy price (USD/share) | **$30.96** (20%-a-year price; intrinsic less 35% is $45.92; close $74.47 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$30.96** (20%-a-year price; intrinsic less 35% is $45.92; close $74.47 on 2026-12-19) |
 | Risk / margin of safety | Medium (fixed-price project risk) / 35% |
 | ROE on start-of-year equity (5y avg) | 14.5% (equity years approximate) |
 | $ earned per $1 retained | 23c (2020-25, tool): just passes, measured to a strong 2025; TTM profit is far lower |

@@ -1,5 +1,7 @@
 # IDXX — IDEXX Laboratories, Inc.
 
+> **Current buy price: $232.18** (2026-12-29: fair value $309.58 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech |

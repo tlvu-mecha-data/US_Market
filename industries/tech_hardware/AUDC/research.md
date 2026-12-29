@@ -1,5 +1,7 @@
 # AUDC — AudioCodes Ltd.
 
+> **Current buy price: $4.31** (2026-12-29: fair value $7.18 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (voice-over-internet equipment and Microsoft Teams calling and AI voice software for businesses and phone carriers) |

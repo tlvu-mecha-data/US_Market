@@ -2,6 +2,8 @@
 
 # monday.com Ltd. (MNDY): wait, buy price $51.24
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 2026-12-25 · Price $67.58 (Dec 24 close) · Was $54.64
 
 monday.com is rated **Watch: wait, close to Too hard**. Our estimate of value is $85.40 a share, from about $44 if it goes badly to $148 if it goes well. At today's price the middle case earns about 12.5% a year. Risk is high, so we keep a 40% safety margin.

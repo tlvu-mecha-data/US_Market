@@ -1,12 +1,14 @@
 # DCI — Donaldson Company, Inc.
 
+> **Current buy price: $38.45** (2026-12-29: fair value $54.92 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $54.92 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$33.56** (price $86.19 on 2026-12-17; 20%-a-year price $33.56) |
+| Old buy price, before 2026-12-29 (USD/share) | **$33.56** (price $86.19 on 2026-12-17; 20%-a-year price $33.56) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 29% (10y avg); worst 21% |
 | $ earned per $1 retained | 0.29 company FY2021–26; 0.15 per share 10y |

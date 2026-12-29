@@ -1,5 +1,7 @@
 # CRS — Carpenter Technology Corporation
 
+> **Current buy price: $86.30** (2026-12-29: fair value $143.84 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (specialty alloys for aerospace, defense, medical, energy) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $143.84 (mid-cycle) |
-| Buy price (USD/share) | **$78.25** (20%-a-year price; close $319.48 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$78.25** (20%-a-year price; close $319.48 on 2026-12-19) |
 | Risk / margin of safety | High / 40% (deeply cyclical: losses in FY2021-22) |
 | ROE on start-of-year equity (5y avg) | 12.8% (−16% FY2021 to +28% FY2026) |
 | $ earned per $1 retained | ~48c per share FY2019-26 (EPS $3.43 → $10.51 on ~$14.8 retained per share) [Inference]; tool n/a (window starts in a loss year) |

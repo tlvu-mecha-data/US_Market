@@ -1,5 +1,7 @@
 # PEGA — Pegasystems Inc.
 
+> **Current buy price: $17.35** (2026-12-29: fair value $28.92 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (workflow automation and AI decisioning software for large companies) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $28.92 |
-| Buy price (USD/share) | **$16.88** (price $28.06 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.88** (price $28.06 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~18% in 2024 and ~70% in 2025 (tax benefit) on a small equity base after buybacks [Fact; Webull] |
 | $ earned per $1 retained | Passes on cash: operating profit went from -$118M (2021) to ~$173-263M while equity stayed small, but 2021-2022 losses and the Appian case cloud the record |

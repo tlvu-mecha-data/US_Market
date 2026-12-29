@@ -1,5 +1,7 @@
 # NFG — National Fuel Gas Company
 
+> **Current buy price: $45.70** (2026-12-29: fair value $70.31 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | utilities (gas utility, pipelines and storage, plus Appalachian gas production) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $70.31 (P/B-ROE method at mid-cycle gas prices) |
-| Buy price (USD/share) | **$43.49** (20%-a-year price; intrinsic less 35% is $45.70; close $68.63 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$43.49** (20%-a-year price; intrinsic less 35% is $45.70; close $68.63 on 2026-12-19) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~17-21% in good gas years, 2-3% in write-down years (FY2024); tool 5y avg 19.4% (equity approximated) |
 | $ earned per $1 retained | 30c (FY2021-26, tool): passes, helped by higher gas prices in FY2026 |

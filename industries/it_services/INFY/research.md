@@ -1,5 +1,7 @@
 # Infosys (INFY) — research
 
+> **Current buy price: $8.31** (2026-12-29: fair value $11.87 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: IT services (neutral) · Outcome: **Watch, buy price $7.57** (ADR price $12.13, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/3zdQuiYLDEANBbgz2USpsu
 

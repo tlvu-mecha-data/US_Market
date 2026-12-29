@@ -1,12 +1,14 @@
 # ORRF — Orrstown Financial Services, Inc.
 
+> **Current buy price: $31.32** (2026-12-29: fair value $41.76 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $41.76 (10% discount rate, normal-cycle ROE 12.5%) |
-| Buy price (USD/share) | **$26.57** (price $36.35 on 2026-12-23; 20%-a-year price $26.57) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.57** (price $36.35 on 2026-12-23; 20%-a-year price $26.57) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.9% |
 | $ earned per $1 retained (per share, last 5y) | 21.0% — passes: EPS $0.81 (2016) to $4.18 (2025), +$3.36 on ~$14.6 kept (~23c), though part of the gain came with the 2024 share-funded merger. DPS from Webull's annual income statements. |

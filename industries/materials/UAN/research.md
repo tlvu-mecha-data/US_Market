@@ -1,5 +1,7 @@
 # UAN — CVR Partners LP
 
+> **Current buy price: $67.31** (2026-12-29: fair value $112.18 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: farm inputs — nitrogen (ammonia and UAN) from two plants: Coffeyville, Kansas (pet coke feedstock) and East Dubuque, Illinois (natural gas) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/unit) | ~$112 (mid-cycle unlevered owner earnings ~$145M, flat, 10% discount rate) |
-| Buy price (USD/unit) | **$52.50** (highest price for 20% a year at a 9x exit; intrinsic less 40% is $67.31; price $92.81, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/unit) | **$52.50** (highest price for 20% a year at a 9x exit; intrinsic less 40% is $67.31; price $92.81, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 24, 84, 42, 20, 34% (FY2021–FY2025) on a small, shrinking equity base |
 | $ earned per $1 retained | **Not applicable**: it distributes all available cash (distributions exceeded profit in 2021 and 2023–25), so nothing is kept. |

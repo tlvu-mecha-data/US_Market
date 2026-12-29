@@ -1,12 +1,14 @@
 # BNS — Bank of Nova Scotia
 
+> **Current buy price: $43.59** (2026-12-29: fair value $62.27 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $61.09 (10% discount rate) |
-| Buy price (USD/share) | **$42.76** (price $79.03 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$42.76** (price $79.03 on 2026-12-22) |
 | Risk / margin of safety | medium, 30 |
 | ROE on start-of-year equity | ROE (Webull, CAD): FY2021 13.4%, FY2022 13.4%, FY2023 9.6%, FY2024 9.5%, FY2025 9.0%, FY2026 12.0%; 5-year average about 10.6%. |
 | $ earned per $1 retained | Fails: EPS (CAD 7.70 to 8.17) barely moved over five years while book per share rose CAD 13.5. This rough per-share test leaves out dividends (about CAD 4 a year), but profit has not grown either way [Inference]. |

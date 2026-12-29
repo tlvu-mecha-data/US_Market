@@ -1,12 +1,14 @@
 # AAMI — Acadian Asset Management Inc.
 
+> **Current buy price: $45.33** (2026-12-29: fair value $64.75 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $64.75 (10% discount rate, owner earnings $136m, exit 14x EV/OE) |
-| Buy price (USD/share) | **$37.23** (price $82.56 on 2026-12-22; 20%-a-year price $37.23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$37.23** (price $82.56 on 2026-12-22; 20%-a-year price $37.23) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 326.5% |
 | $ earned per $1 retained (per share, last 5y) | -6.6% — not meaningful: book per share is near zero after buybacks and boutique sales; 2021 EPS includes gains on selling affiliates. DPS from Webull's annual income statements. |

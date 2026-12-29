@@ -1,12 +1,14 @@
 # VIRT — Virtu Financial, Inc.
 
+> **Current buy price: $30.30** (2026-12-29: fair value $46.61 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $46.61 (10% discount rate, normal-cycle ROE 25.0%) |
-| Buy price (USD/share) | **$28.36** (price $52.21 on 2026-12-19; 20%-a-year price $28.36) |
+| Old buy price, before 2026-12-29 (USD/share) | **$28.36** (price $52.21 on 2026-12-19; 20%-a-year price $28.36) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg, per share) | 39.9% |
 | $ earned per $1 retained (per share, last 5y) | -0.3% — not meaningful: profit swings with market volatility and most cash goes to dividends and buybacks. |

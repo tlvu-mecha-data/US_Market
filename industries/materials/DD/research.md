@@ -1,5 +1,7 @@
 # DD — DuPont de Nemours, Inc.
 
+> **Current buy price: $78.19** (2026-12-29: fair value $120.29 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (Tyvek and building materials, water filtration membranes, medical packaging and device components) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $120.29 (10% discount rate) |
-| Buy price (USD/share) | **$76.47** (the 20%-a-year price; intrinsic less 35% is ~$78.19; price $150.61, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$76.47** (the 20%-a-year price; intrinsic less 35% is ~$78.19; price $150.61, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | Low single digits GAAP; goodwill and intangibles $10.6B of $20.8B assets [Fact: Webull; Inference] |
 | $ earned per $1 retained | Not comparable: the company changed shape almost every year (Dow and Corteva split 2019, N&B to IFF 2021, M&M sold 2022, Qnity spun 2025, Aramids sold 2026) [Fact: Webull; Reference] |

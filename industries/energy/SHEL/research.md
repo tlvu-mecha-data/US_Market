@@ -1,5 +1,7 @@
 # SHEL — Shell plc (ADR)
 
+> **Current buy price: $56.20** (2026-12-29: fair value $80.28 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (integrated oil and gas: upstream, LNG, refining and chemicals, marketing) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADR) | $80.28 (10% discount rate) |
-| Buy price (USD/ADR) | **$39.20** (the 20%-a-year price; intrinsic less 30% is ~$56.20; price $95.28, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADR) | **$39.20** (the 20%-a-year price; intrinsic less 30% is ~$56.20; price $95.28, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~8–10% (2023–25), ~23% (2022) [Fact: Webull; Inference] |
 | $ earned per $1 retained | Fails narrowly: EPS $1.95 (2019) → $3.00 (2025) per ordinary share on ~$7.2 kept ≈ 14c; most kept money went to buybacks (shares −27%) [Inference] |

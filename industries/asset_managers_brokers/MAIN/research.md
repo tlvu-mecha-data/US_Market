@@ -1,12 +1,14 @@
 # MAIN — Main Street Capital Corporation
 
+> **Current buy price: $31.67** (2026-12-29: fair value $45.25 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $45.25 (10% discount rate) |
-| Buy price (USD/share) | **$30.46** (price $58.81 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$30.46** (price $58.81 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | 12.8% (FY2022), 19.5%, 20.0%, 17.4% (FY2025) on start-of-year NAV per share [Fact-based, Webull]; includes gains on investments |
 | $ earned per $1 retained | Not a clean test: as a BDC it must pay out ~90% of taxable income. NAV per share still rose $25.30 to $33.33 (FY2021-25) while paying dividends, partly from selling new shares above NAV [Inference] |

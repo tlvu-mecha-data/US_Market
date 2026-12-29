@@ -1,5 +1,7 @@
 # FFBC — First Financial Bancorp.
 
+> **Current buy price: $22.44** (2026-12-29: fair value $32.05 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Cincinnati, Ohio; $22.3B of assets; Ohio, Indiana, Kentucky and Illinois) |
@@ -9,7 +11,7 @@
 | Claude Doc | https://claude.ai/artifact/9hue26nHbWJJhyHNxHYnJo |
 | Status | **Watch**: wait |
 | Value (USD/share) | $32.05 base (bear $22.89, bull $38.17), for someone happy with 10% a year |
-| **Buy price (USD/share)** | **$19.57** (the old buy price was $19.82). Price $26.59 at the 2026-12-28 close, 36% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$19.57** (the old buy price was $19.82). Price $26.59 at the 2026-12-28 close, 36% above |
 | Risk / margin of safety | Medium / 30% (was low / 25%). The 20%-a-year rule sets the price; the margin alone gives $22.44 |
 | **ROA, ten years 2016–25** | **1.42% a year at the bank** (low 1.14% in 2020), against 1.09% for US banks of $10–50B. Fourth of 13 similar banks. Company level 1.28% (US_Market comparison: **Strong**, 24th of 79 US banks of $10–100B) |
 | ROE on start-of-year book (side figure) | 12.5% / 10.1% / 10.4% in 2023 / 24 / 25; 10.3% a year over 2016–25 |

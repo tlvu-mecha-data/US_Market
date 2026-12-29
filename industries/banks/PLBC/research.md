@@ -1,5 +1,7 @@
 # PLBC — Plumas Bancorp
 
+> **Current buy price: $37.53** (2026-12-29: fair value $57.74 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (community bank; 18 branches in northeastern California and northern Nevada, head office in Reno) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the lean study) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$57.74** base (bear $39, bull $74) |
-| Buy price (USD/share) | **$35.65** (was $44.15). Price $51.25 at the 2026-12-24 close (Webull), 44% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$35.65** (was $44.15). Price $51.25 at the 2026-12-24 close (Webull), 44% above |
 | Risk / margin of safety | Medium, high end / 35% (was low / 25%). The buy price is set by the 20%-a-year rule, not by the margin |
 | ROE on start-of-year equity | 25.0% / 19.4% / 16.6% in 2023 / 2024 / 2025; 10-year average 20%. **Normal from here: ~13%**, because the bank now holds much more equity |
 | $ earned per $1 retained (per share) | **$0.12–0.16** (2016–25). Fails the $0.20 test |

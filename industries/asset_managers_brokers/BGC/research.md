@@ -1,12 +1,14 @@
 # BGC — BGC Group, Inc.
 
+> **Current buy price: $4.97** (2026-12-29: fair value $7.10 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $7.10 (10% discount rate, owner earnings $270m, exit 15x EV/OE) |
-| Buy price (USD/share) | **$3.20** (price $10.62 on 2026-12-22; 20%-a-year price $3.20) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.20** (price $10.62 on 2026-12-22; 20%-a-year price $3.20) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 11.6% |
 | $ earned per $1 retained (per share, last 5y) | 35.8% — not meaningful: book per share is thin and per-share history was reshaped by the 2018 Newmark spin-off and the 2023 change from a partnership to a corporation. DPS from Webull's annual income statements. |

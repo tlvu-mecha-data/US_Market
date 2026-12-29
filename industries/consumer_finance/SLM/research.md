@@ -1,5 +1,7 @@
 # SLM — SLM Corporation (Sallie Mae)
 
+> **Current buy price: $15.52** (2026-12-29: fair value $25.86 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance (private student loans, funded by an online bank in Utah; $29.8B of assets) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study of Dec 21) |
 | Status | **Watch** (wait), close to Too hard |
 | Value (USD/share) | $25.86 base (bear $12.10, bull $38.04), for someone happy with 10% a year |
-| Buy price (USD/share) | **$12.37** (was $13.17). Price $15.52 at the 2026-12-24 close, 25% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.37** (was $13.17). Price $15.52 at the 2026-12-24 close, 25% above |
 | Risk / margin of safety | High / 40%. The 20%-a-year rule sets the price, not the margin |
 | ROE on start-of-year common equity | 39% / 36% / 38% in 2023 / 2024 / 2025, on a thin and shrinking equity base; ~20% normal |
 | $ earned per $1 retained (per share) | **$0.17** over 2016–25; $0.09 on normal profit. Fails the $0.20 test |

@@ -1,5 +1,7 @@
 # eBay Inc. (EBAY) — research
 
+> **Current buy price: $41.16** (2026-12-29: fair value $58.80 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: internet_platforms (tailwind) · Outcome: **Watch, buy price $31.07** (price $99.05, Webull close 2026-12-21)
 
 ## 1. The answer

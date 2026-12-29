@@ -1,12 +1,14 @@
 # FBP — First BanCorp.
 
+> **Current buy price: $14.92** (2026-12-29: fair value $21.31 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $21.31 (10% discount rate, normal-cycle ROE 15.0%) |
-| Buy price (USD/share) | **$13.05** (price $21.39 on 2026-12-19; 20%-a-year price $13.05) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.05** (price $21.39 on 2026-12-19; 20%-a-year price $13.05) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 18.6% |
 | $ earned per $1 retained (per share, last 5y) | 35.9% — per share 2020-25: EPS $0.46 (provision year) to $2.15 on ~$4.8 kept (~36c on paper); from 2019 ($0.76) ~$1.39 on ~$5.3 kept (~26c). Passes, helped by heavy buybacks and Puerto Rico's post-hurricane recovery. DPS 2018-19 approximate. |

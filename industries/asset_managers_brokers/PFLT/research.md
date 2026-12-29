@@ -1,5 +1,7 @@
 # PennantPark Floating Rate Capital Ltd. (PFLT) — research
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Too hard** (reference buy $3.81) · price $6.53 (Dec 22 close) · intrinsic $6.34 · expected 14.2%/yr at today's price · Industry: asset_managers_brokers
 
 Lean deep dive (Duet, consumer large lane, overflow from the mid/small financials queue). Numbers: Webull financial indicators FY2022-FY2026 (years end Sep 30) and Dec 22 snapshot.

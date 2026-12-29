@@ -159,6 +159,5 @@ assumptions:
   reinvestment_roic: 0.20         # [Inference] history: each $1 kept added ~18-19c of yearly profit; new stores pay back in <2 years (CEO, May 2026) but inventory and DCs also need money
   holding_years: 5
   exit_ev_oe: 15                  # [Guess] slower-growing specialty retailer in 5 years; today ~19x
-  target_return: 0.20
   margin_of_safety: 0.35          # fashion risk, comp slowdown, CEO since late 2024; offset by no debt and 10 years of profit
   buy_price_override:

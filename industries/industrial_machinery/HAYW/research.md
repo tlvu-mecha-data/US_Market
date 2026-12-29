@@ -1,5 +1,7 @@
 # HAYW — Hayward Holdings, Inc.
 
+> **Current buy price: $10.47** (2026-12-29: fair value $14.95 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (pool equipment) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $13.81 |
-| Buy price (USD/share) | **$8.14** (20%-a-year price; intrinsic less 30% is $9.66; close $14.92 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.14** (20%-a-year price; intrinsic less 30% is $9.66; close $14.92 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~14% 2022, ~6% 2023, ~9% 2024, ~10% 2025; equity years approximate |
 | $ earned per $1 retained | ~4 cents (EPS $0.59 in 2021 to $0.68 in 2025 on ~$2.37/share kept, no dividend). Fails |

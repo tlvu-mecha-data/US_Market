@@ -45,5 +45,4 @@ history:
 assumptions:
   normalized_owner_earnings:
   discount_rate: 0.10
-  target_return: 0.20
   margin_of_safety: 0.40

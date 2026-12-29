@@ -1,5 +1,7 @@
 # Carlyle Secured Lending, Inc. (CGBD) — research
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Too hard** (reference buy $5.87) · price $11.03 (Dec 22 close) · intrinsic $9.78 · expected 11.8%/yr at today's price · Industry: asset_managers_brokers
 
 Lean deep dive (Duet, consumer large lane, overflow from the mid/small financials queue). Numbers: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.

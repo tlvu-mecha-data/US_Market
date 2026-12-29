@@ -1,5 +1,7 @@
 # HCA — HCA Healthcare, Inc.
 
+> **Current buy price: $170.41** (2026-12-29: fair value $262.17 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (acute-care hospitals, surgery centers, urgent care) |

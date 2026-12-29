@@ -1,5 +1,7 @@
 # ONTO — Onto Innovation Inc.
 
+> **Current buy price: $118.81** (2026-12-29: fair value $169.73 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (inspection, measurement and lithography tools used to make chips, especially advanced packaging for AI chips) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $169.73 |
-| Buy price (USD/share) | **$103.61** (price $168.945 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$103.61** (price $168.945 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~10% on $1.98B equity, a third of it goodwill [Inference from Webull] |
 | $ earned per $1 retained | Passes: profitable every year 2022-2025 (net income $121-223M) and revenue now growing fast |

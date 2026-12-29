@@ -1,12 +1,14 @@
 # GILD — Gilead Sciences, Inc.
 
+> **Current buy price: $75.10** (2026-12-29: fair value $107.28 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $107.28 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$55.72** (price $156.56 on 2026-12-18; 20%-a-year price $55.72) |
+| Old buy price, before 2026-12-29 (USD/share) | **$55.72** (price $156.56 on 2026-12-18; 20%-a-year price $55.72) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 25.8%  |
 | $ earned per $1 retained | n/a (company, 2020–2025); per share large but from the 2020 trough ($0.10 EPS), not meaningful |

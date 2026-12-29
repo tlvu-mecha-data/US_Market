@@ -1,5 +1,7 @@
 # AVT — Avnet, Inc.
 
+> **Current buy price: $45.52** (2026-12-29: fair value $70.03 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (electronic components distribution) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $70.03 |
-| Buy price (USD/share) | **$12.72** (price $76.01, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.72** (price $76.01, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~11.5% average on start equity FY2022-26; 5-18% through the cycle [Fact: Webull, via valuation.py] |
 | $ earned per $1 retained | Fails: ~14c of extra yearly profit per $1 kept, FY2021-26 [Fact: Webull, via valuation.py] |

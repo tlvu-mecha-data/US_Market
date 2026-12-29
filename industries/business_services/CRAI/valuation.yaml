@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.85               # [Fact-based] dividends + buybacks ~= 110% of profit 2021-25, recently with new debt
   holding_years: 5
   exit_ev_oe: 16                   # [Inference] quality consultant; ~32x today
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

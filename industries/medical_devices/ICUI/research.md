@@ -1,12 +1,14 @@
 # ICUI — ICU Medical, Inc.
 
+> **Current buy price: $58.20** (2026-12-29: fair value $83.14 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices (IV pumps, IV sets, critical care products) |
 | Exchange | Nasdaq (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$38.37** (20%-a-year price; intrinsic $83.14) vs $168.50 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$38.37** (20%-a-year price; intrinsic $83.14) vs $168.50 (Webull close 2026-12-21) |
 | Expected return at today's price | about −4%/yr on our numbers |
 | Risk | Medium |
 

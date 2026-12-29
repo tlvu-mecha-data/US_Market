@@ -1,5 +1,7 @@
 # WAY — Waystar Holding Corp.
 
+> **Current buy price: $18.81** (2026-12-29: fair value $26.88 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (billing, claims and payment software for US hospitals and clinics) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $27 |
-| Buy price (USD/share) | **$15** (price $27.73 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15** (price $27.73 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~3% (equity is almost all goodwill from the buyout) [Inference from Webull] |
 | $ earned per $1 retained | Not testable: losses until 2024 because of buyout interest |

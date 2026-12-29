@@ -183,6 +183,5 @@ assumptions:
   payout_ratio: 0.90            # [Inference] OE already deducts capex and acquisitions; SPGI returned >100% of FCF 2023–2026
   holding_years: 5
   exit_ev_oe: 20                # [Guess] same as Moody's; SPGI's P/E low was ~25x in late 2022 and 2023 (GAAP EPS hit by deal amortisation)
-  target_return: 0.20
   margin_of_safety:             # blank → 30% (medium risk)
   buy_price_override:

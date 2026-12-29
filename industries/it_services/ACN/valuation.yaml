@@ -151,6 +151,5 @@ assumptions:
   payout_ratio: 1.0                # purchases already taken out above
   holding_years: 5
   exit_ev_oe: 24.23                # = 14x owner earnings BEFORE purchases (9,000 x 14 / 5,200); today 15.9x. Was 16x before purchases.
-  target_return: 0.2
   margin_of_safety: 0.3
   buy_price_override: null

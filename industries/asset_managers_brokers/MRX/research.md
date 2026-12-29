@@ -1,12 +1,14 @@
 # MRX — Marex Group Ltd
 
+> **Current buy price: $34.51** (2026-12-29: fair value $49.30 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $49.30 (10% discount rate, normal-cycle ROE 20.0%) |
-| Buy price (USD/share) | **$30.58** (price $60.74 on 2026-12-23; 20%-a-year price $30.58) |
+| Old buy price, before 2026-12-29 (USD/share) | **$30.58** (price $60.74 on 2026-12-23; 20%-a-year price $30.58) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 23.3% |
 | $ earned per $1 retained (per share, last 5y) | 46.5% — passes on a short record: EPS $0.80 (2021) to $3.87 (2025) while book per share (including the $500m other equity) rose $6.75 to $16.40. Webull shows no dividend for years without a figure (2021-24). |

@@ -1,5 +1,7 @@
 # COKE — Coca-Cola Consolidated, Inc.
 
+> **Current buy price: $103.37** (2026-12-29: fair value $147.67 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | beverages (largest US Coca-Cola bottler: makes, sells and delivers Coca-Cola drinks in 14 states and DC) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$148 (tool DCF, growth 5% then 4%, 9% discount) |
-| Buy price (USD/share) | **$68.65** (highest price for 20%/yr; intrinsic less 30% = $103.37). Price $218.85 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$68.65** (highest price for 20%/yr; intrinsic less 30% = $103.37). Price $218.85 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 2021-2024 avg ~42%; 2025 not meaningful (equity went negative after the $2.4B buyback) |
 | $ earned per $1 retained | **~22c → passes** (2020-2025 kept ~$2.06B after dividends; net income $172m → ~$620m adjusted TTM); per share ~$1.84 → ~$9.30 helped by $3.2B of buybacks |

@@ -1,12 +1,14 @@
 # FDBC — Fidelity D & D Bancorp, Inc.
 
+> **Current buy price: $38.72** (2026-12-29: fair value $51.63 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $51.63 (10% discount rate, normal-cycle ROE 11.5%) |
-| Buy price (USD/share) | **$32.73** (price $58.40 on 2026-12-23; 20%-a-year price $32.73) |
+| Old buy price, before 2026-12-29 (USD/share) | **$32.73** (price $58.40 on 2026-12-23; 20%-a-year price $32.73) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 12.6% |
 | $ earned per $1 retained (per share, last 5y) | 18.0% — passes: EPS $2.08 (2016) to $4.86 (2025) and book per share nearly doubled, partly with share-funded deals in 2020-21; book fell in 2022 on bond losses. DPS from Webull's annual income statements. |

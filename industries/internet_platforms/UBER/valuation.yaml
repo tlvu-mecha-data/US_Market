@@ -51,7 +51,7 @@ assumptions:
   payout_ratio: 0.5
   holding_years: 5
   exit_ev_oe: 15
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 39.29        # data/value_model.py: 20% a year with Delivery Hero, ezCater, UK VAT, driverless spending and $800M a year of other purchases paid year by year
+  intrinsic_value_override: 68.5   # research.md: base case; value less 40% is $41.10
+  buy_price_override:
   expected_return_override: 0.09   # same model at $61.67

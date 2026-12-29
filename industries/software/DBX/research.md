@@ -1,5 +1,7 @@
 # DBX — Dropbox, Inc.
 
+> **Current buy price: $8.56** (2026-12-29: fair value $13.16 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (cloud file storage, sharing and e-signature) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $13.16 |
-| Buy price (USD/share) | **$6.04** (price $35.45 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.04** (price $35.45 on 2026-12-22) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | not meaningful: equity is -$2.19B after debt-funded buybacks [Fact; Webull] |
 | $ earned per $1 retained | Not meaningful: it has paid out more than it earned (buybacks of $4.5B over 2023-2025 against ~$1.4B of net income), funded partly by $1.2B of new debt; revenue flat since 2023 |

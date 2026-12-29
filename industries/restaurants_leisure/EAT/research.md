@@ -1,5 +1,7 @@
 # EAT — Brinker International, Inc.
 
+> **Current buy price: $79.23** (2026-12-29: fair value $132.06 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (casual dining: Chili's ~1,600 and Maggiano's ~50 restaurants, mostly company-owned [Reference]) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $132.06 (10% discount rate) |
-| Buy price (USD/share) | **$77.71** (20%/yr price; intrinsic less 40% is $79.23; price $219.67, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$77.71** (20%/yr price; intrinsic less 40% is $79.23; price $219.67, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not usable: equity negative FY2019–23 (buybacks), $0.04–0.44B since |
 | $ earned per $1 retained | Per share ~23c (EPS $3.96 FY2019 → $10.87 FY2026 on ~$30 kept per share), but almost all from the 2024–26 margin jump. Passes, with doubt |

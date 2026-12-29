@@ -1,12 +1,14 @@
 # GABC — German American Bancorp, Inc.
 
+> **Current buy price: $29.61** (2026-12-29: fair value $39.48 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $39.48 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$25.95** (price $41.55 on 2026-12-22; 20%-a-year price $25.95) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.95** (price $41.55 on 2026-12-22; 20%-a-year price $25.95) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 13.0% |
 | $ earned per $1 retained (per share, last 5y) | 7.6% — fails: EPS $1.57 (2016) to $3.06 (2025), +$1.49 on ~$15.6 kept (~10c), and much of the growth came with share-funded bank purchases. DPS from Webull's annual income statements. |

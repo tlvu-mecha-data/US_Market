@@ -44,5 +44,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 0.8              # [Inference] trades at ~0.63x book now; ~10x year-5 EPS
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35    # high risk (cyclical orders, lease-fleet debt)

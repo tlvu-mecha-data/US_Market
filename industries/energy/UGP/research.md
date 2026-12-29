@@ -1,5 +1,7 @@
 # UGP — Ultrapar Participacoes S.A.
 
+> **Current buy price: $3.58** (2026-12-29: fair value $5.12 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (fuel and LPG distribution, terminals; Brazil) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/ADS) | $5.12 |
-| Buy price (USD/ADS) | **$2.15** (20%-a-year price; close $5.67 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$2.15** (20%-a-year price; close $5.67 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~13-15% 2023-2025 (in BRL, equity approximate) |
 | $ earned per $1 retained | ~32 cents (EPS BRL 0.72 in 2021 to 2.43 in 2025 on ~BRL 5.30/share kept). Passes |

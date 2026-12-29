@@ -1,5 +1,7 @@
 # CCL — Carnival Corporation & plc
 
+> **Current buy price: $16.47** (2026-12-29: fair value $27.44 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (cruise lines: Carnival, Princess, Holland America, Costa, AIDA, P&O and others; ~half of world cruise passengers [Reference]) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $27.44 (10% discount rate) |
-| Buy price (USD/share) | **$10.85** (20%/yr price; intrinsic less 40% is $16.47; price $31.09, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.85** (20%/yr price; intrinsic less 40% is $16.47; price $31.09, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~27% (FY2025), 24% (FY2026) — high because 2020–23 losses shrank equity |
 | $ earned per $1 retained | Fails badly: EPS $4.32 (FY2019) → $2.16 (FY2026); shares 692M → 1,374M diluted after 2020–22 rescue financing |

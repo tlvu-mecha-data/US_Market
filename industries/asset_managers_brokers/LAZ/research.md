@@ -1,12 +1,14 @@
 # LAZ — Lazard, Inc.
 
+> **Current buy price: $28.39** (2026-12-29: fair value $40.56 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $40.56 (10% discount rate, owner earnings $380m, exit 14x EV/OE) |
-| Buy price (USD/share) | **$20.67** (price $34.02 on 2026-12-19; 20%-a-year price $20.67) |
+| Old buy price, before 2026-12-29 (USD/share) | **$20.67** (price $34.02 on 2026-12-19; 20%-a-year price $20.67) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 32.3% |
 | $ earned per $1 retained (per share, last 5y) | -36.4% — not meaningful: pays out more than it earns some years and buys back shares; book per share is small (high ROE on a thin book). |

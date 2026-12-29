@@ -1,5 +1,7 @@
 # AGO — Assured Guaranty Ltd.
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance (guarantees bonds: US towns, states and hospitals, UK water and other utilities, projects) |

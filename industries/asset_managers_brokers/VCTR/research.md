@@ -1,12 +1,14 @@
 # VCTR — Victory Capital Holdings, Inc.
 
+> **Current buy price: $60.99** (2026-12-29: fair value $87.12 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $87.12 (10% discount rate, owner earnings $540m, exit 15x EV/OE) |
-| Buy price (USD/share) | **$53.50** (price $109.60 on 2026-12-19; 20%-a-year price $53.50) |
+| Old buy price, before 2026-12-29 (USD/share) | **$53.50** (price $109.60 on 2026-12-19; 20%-a-year price $53.50) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 26.7% |
 | $ earned per $1 retained (per share, last 5y) | 9.2% — fails per share 2020-25 (EPS $2.88 to $4.07 on ~$13 kept, ~9c); growth comes from debt- and share-funded acquisitions. DPS approximate. |

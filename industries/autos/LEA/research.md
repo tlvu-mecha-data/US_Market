@@ -1,5 +1,7 @@
 # LEA — Lear Corporation
 
+> **Current buy price: $73.93** (2026-12-29: fair value $123.22 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (car seats ~3/4 of sales; E-Systems wiring, connectors and electronics; ~$23B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**~178% above the buy price**) |
 | Intrinsic value (USD/share) | $123.22 (10% discount rate) |
-| Buy price (USD/share) | **$35.27** (20%/yr price; intrinsic less 40% is $73.93; price $98.11, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$35.27** (20%/yr price; intrinsic less 40% is $73.93; price $98.11, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 9.6% avg 2021–25 (below the 15% bar) |
 | $ earned per $1 retained | **Fails**: net income $1.15B (2018) → $437M (2025); EPS $17.38 → $8.15. The tool's 2020–25 window (115c) starts at the COVID low and is not a fair test |

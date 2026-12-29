@@ -1,5 +1,7 @@
 # GE HealthCare (GEHC) — research
 
+> **Current buy price: $54.32** (2026-12-29: fair value $77.60 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/71y7qBUsQz44PgXEBzTSz1
 
 ## 1. The answer

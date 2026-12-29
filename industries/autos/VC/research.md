@@ -1,5 +1,7 @@
 # VC — Visteon Corporation
 
+> **Current buy price: $45.48** (2026-12-29: fair value $75.80 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (car cockpit electronics: digital instrument clusters, displays, infotainment, battery management; ~$3.8B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~2.1x the buy price**) |
 | Intrinsic value (USD/share) | $75.80 (10% discount rate) |
-| Buy price (USD/share) | **$39.49** (20%/yr price; intrinsic less 40% is $45.48; price $84.79, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$39.49** (20%/yr price; intrinsic less 40% is $45.48; price $84.79, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 32.5% avg 2021–25, but 2023 includes a ~$330M tax benefit; ~15% in 2025 |
 | $ earned per $1 retained | **Fails** [Inference]: from 2019 (net income $70M) to 2025 ($201M) about $0.9B was kept for ~$131M more profit (~14 cents). The tool's 2020–25 window starts in a loss year. |

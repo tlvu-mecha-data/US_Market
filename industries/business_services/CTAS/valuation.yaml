@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.9                # [Fact-based] 6M FY27 dividends $390M + buybacks $841M = 139% of FCF; FY26 82% of OCF-capex
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] far below ~41x today; same exit as WM, RSG
-  target_return: 0.20
   margin_of_safety: 0.25           # low business risk
   buy_price_override:

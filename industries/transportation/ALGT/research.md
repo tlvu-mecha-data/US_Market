@@ -1,5 +1,7 @@
 # ALGT — Allegiant Travel
 
+> **Current buy price: $30.64** (2026-12-29: fair value $51.07 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (low-cost leisure airline, now with Sun Country) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (no buy price for now) |
 | Intrinsic value (USD/share) | $51.07 |
-| Buy price (USD/share) | **$0.00** (price $86.60, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$0.00** (price $86.60, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Swings from ~-15% to ~+20% (2019-25) [Inference from Webull] |
 | $ earned per $1 retained | Fails: EPS $14.26 (2019) vs a loss in 2024-25 while profit was kept and spent on aircraft and the Sunseeker resort [Fact: Webull] |

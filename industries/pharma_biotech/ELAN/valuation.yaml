@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.80                # no dividend; free cash pays down debt
   holding_years: 5
   exit_ev_oe: 18                    # [Inference] below Zoetis
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

@@ -1,5 +1,7 @@
 # LMT — Lockheed Martin Corporation
 
+> **Current buy price: $305.52** (2026-12-29: fair value $436.45 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense (F-35 and other aircraft, missiles and fire control incl. PAC-3, helicopters, space) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $436.45 (10% discount rate) |
-| Buy price (USD/share) | **$285.32** (20%-a-year price; intrinsic less 30% is $305.52; price $609.81, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$285.32** (20%-a-year price; intrinsic less 30% is $305.52; price $609.81, Webull close 2026-12-21) |
 | Risk / margin of safety | Low-medium / 30% |
 | ROE on start-of-year equity | ~78% avg 2021–25, inflated by buybacks and pension losses in equity; not a fair measure |
 | $ earned per $1 retained | n/a by the tool (paid out more than it earned 2020–25). Per share: EPS $21.95 (2019) → ~$30.5 (2026E) on ~$80 retained per share ≈ 10c. Weak |

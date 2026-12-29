@@ -1,12 +1,14 @@
 # RDDT — Reddit, Inc.
 
+> **Current buy price: $75.98** (2026-12-29: fair value $126.63 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms (online communities, paid by advertising) |
 | Exchange | NYSE, listed March 21, 2024 at $34 |
 | Updated | 2026-12-24 (full deep dive, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait.** Close to Too hard |
-| Buy price (USD/share) | **$74.90** (was $106.01). Price $115.27 on Dec 24, 54% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$74.90** (was $106.01). Price $115.27 on Dec 24, 54% above |
 | Intrinsic value (USD/share) | **~$127** · weak ~$62 · good ~$201 |
 | Expected return at $115.27 | ~9% a year (growth halved −2%, weak −9%, good 23%) |
 | Risk / margin of safety | high / 40% |

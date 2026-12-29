@@ -1,5 +1,7 @@
 # UTI — Universal Technical Institute, Inc.
 
+> **Current buy price: $13.03** (2026-12-29: fair value $21.71 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (for-profit career schools: automotive, diesel, welding, electrical, HVAC trades (UTI) and healthcare (Concorde)) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $21.71 (10% discount rate) |
-| Buy price (USD/share) | **$11.40** (20%/yr price; intrinsic less 40% is $13.03; price $26.13, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$11.40** (20%/yr price; intrinsic less 40% is $13.03; price $26.13, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 14.5% avg FY2022–26 (5.6% FY2023 → 24.2% FY2025 → 10.4% FY2026) |
 | $ earned per $1 retained | Tool 14.5c (FY2020–26). Per share ~16c (EPS $0.09 → $0.60). Fails |

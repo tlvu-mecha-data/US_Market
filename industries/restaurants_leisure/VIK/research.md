@@ -1,5 +1,7 @@
 # VIK — Viking Holdings Ltd
 
+> **Current buy price: $51.55** (2026-12-29: fair value $79.31 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (travel and leisure part) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $79 (does not charge for growth ships) |
-| Buy price (USD/share) | **$41.58** (20%-a-year price; close $96.44 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$41.58** (20%-a-year price; close $96.44 on 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | Not meaningful (equity negative before the 2024 IPO). ROA ~10%, ROIC ~40% |
 | $ earned per $1 retained (per share) | Not meaningful yet (listed 2024; pre-IPO charges) |

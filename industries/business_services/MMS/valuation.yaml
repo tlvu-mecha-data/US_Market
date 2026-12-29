@@ -56,6 +56,5 @@ assumptions:
   payout_ratio: 0.70               # [Fact-based] dividend $1.29/share + buybacks; some cash to reduce debt
   holding_years: 5
   exit_ev_oe: 10                   # [Inference] government services; ~11.3x today
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

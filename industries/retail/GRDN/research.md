@@ -1,12 +1,14 @@
 # GRDN — Guardian Pharmacy Services, Inc.
 
+> **Current buy price: $16.60** (2026-12-29: fair value $23.71 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $23.71 |
-| Buy price (USD/share) | **$15.83** (price $53.05 on 2026-12-23; 20%-a-year price $15.83; $16.60 after 30% margin of safety) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.83** (price $53.05 on 2026-12-23; 20%-a-year price $15.83; $16.60 after 30% margin of safety) |
 | Risk / margin of safety | medium, 30% |
 | Expected return at today's price | -8.6% |
 

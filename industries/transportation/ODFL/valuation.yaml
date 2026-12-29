@@ -57,6 +57,5 @@ assumptions:
   payout_ratio:
   holding_years: 5
   exit_ev_oe: 24                   # [Guess] below today's ~29x; ODFL's P/E ranged ~20-35x over 2016-2025
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

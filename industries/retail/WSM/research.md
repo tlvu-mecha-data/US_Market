@@ -1,5 +1,7 @@
 # WSM — Williams-Sonoma, Inc.
 
+> **Current buy price: $90.33** (2026-12-29: fair value $129.04 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (specialty: home furnishings; retail study row 62g) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $129 |
-| Buy price (USD/share) | **$87** (price $180.30, Webull close 2026-12-17; ~$184.87 intraday 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$87** (price $180.30, Webull close 2026-12-17; ~$184.87 intraday 2026-12-18) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 59% (FY2022–26: 68%, 68%, 56%, 53%, 51%); inflated by buybacks |
 | $ earned per $1 retained (5y) | 46c FY2021–26 (pass) |

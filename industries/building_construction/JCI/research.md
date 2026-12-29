@@ -1,5 +1,7 @@
 # JCI — Johnson Controls International plc
 
+> **Current buy price: $76.11** (2026-12-29: fair value $108.73 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (commercial HVAC incl. data-center cooling, building controls, fire and security; services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $108.73 (10% discount rate) |
-| Buy price (USD/share) | **$71.29** (20%-a-year price; intrinsic less 30% is $76.11; price $141.57, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$71.29** (20%-a-year price; intrinsic less 30% is $76.11; price $141.57, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~11% FY2021–25 (GAAP, goodwill-heavy), ~21% FY2026 on adjusted profit [Inference] |
 | $ earned per $1 retained | Passes per share: EPS from continuing ops $0.84 (FY2020) → $4.71 (FY2026) on ~$7 a share retained ≈ 55c (45c on adjusted EPS), helped by selling weaker units |

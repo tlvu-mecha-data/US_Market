@@ -1,12 +1,14 @@
 # SBRA — Sabra Health Care REIT, Inc.
 
+> **Current buy price: $11.93** (2026-12-29: fair value $18.36 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $18.36 (10% discount rate, owner earnings $490m, exit 14x EV/OE) |
-| Buy price (USD/share) | **$8.49** (price $21.91 on 2026-12-19; 20%-a-year price $8.49) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.49** (price $21.91 on 2026-12-19; 20%-a-year price $8.49) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg, per share) | 1.0% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: the dividend exceeds GAAP profit; book per share fell every year since 2017. DPS approximate (cut in 2020). |

@@ -1,5 +1,7 @@
 # CPA — Copa Holdings, S.A.
 
+> **Current buy price: $115.76** (2026-12-29: fair value $178.09 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (airline, Panama hub) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $174.40 |
-| Buy price (USD/share) | **$86.83** (20%-a-year price; close $156.43 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$86.83** (20%-a-year price; close $156.43 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~25-28% 2023-2025 (equity approximate) |
 | $ earned per $1 retained | ~39 cents from 2021 to 2025, flattered by the recovery after 2020. Passes, with that caveat |

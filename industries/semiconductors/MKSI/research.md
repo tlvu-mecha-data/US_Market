@@ -1,5 +1,7 @@
 # MKSI — MKS Inc.
 
+> **Current buy price: $82.05** (2026-12-29: fair value $136.75 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (vacuum, power and laser parts for chip-making machines, plus Atotech plating chemicals) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $136.75 |
-| Buy price (USD/share) | **$55.36** (price $195.13 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$55.36** (price $195.13 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~9% in 2025 on $3.3B equity; negative in 2023 after the Atotech write-down [Fact; Webull] |
 | $ earned per $1 retained | Fails over 2021-2025: the $1.94B Atotech write-down wiped out the retained earnings; TTM profit is far higher than 2021, but on ~$4.4B of acquired assets |

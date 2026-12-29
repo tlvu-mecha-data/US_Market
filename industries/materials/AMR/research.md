@@ -1,5 +1,7 @@
 # AMR — Alpha Metallurgical Resources
 
+> **Current buy price: $107.88** (2026-12-29: fair value $179.80 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (metallurgical coal mining for steelmaking) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $199.17 |
-| Buy price (USD/share) | **$111.24** (price $142.33, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$111.24** (price $142.33, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% (met coal cycle) |
 | ROE on start-of-year equity | Swings from losses (2020, 2025) to ~100%+ (2022) [Inference from Webull] |
 | $ earned per $1 retained | Passes on capital use: paid off debt and bought back about a third of its shares (2022-25) [Fact: Webull] |

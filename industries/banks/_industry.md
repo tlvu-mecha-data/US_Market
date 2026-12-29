@@ -1,5 +1,7 @@
 # Industry: Banks
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Wind: neutral  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
 Updated: 2026-12-29 (ROA review; study 2026-12-19)
 Valuation type: Financial (P/B tied to sustainable ROE, two-stage earnings model). Gates in `methodology/06_banks.md`.

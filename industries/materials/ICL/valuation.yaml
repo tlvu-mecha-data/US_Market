@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.5                # pays ~50% of adjusted profit as dividends
   holding_years: 5
   exit_ev_oe: 11                   # [Guess] ~14.5x today on normal earnings
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk
   buy_price_override:

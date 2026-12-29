@@ -1,5 +1,7 @@
 # Central Pacific Financial Corp. (CPF) — research
 
+> **Current buy price: $19.94** (2026-12-29: fair value $28.49 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Watch**, buy price **$19.24** · price $32.35 (Dec 22 close) · intrinsic $28.49 · expected 7.3%/yr at today's price · Industry: banks
 
 Lean deep dive (Duet, consumer large lane, overflow from the mid/small financials queue). Numbers: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.

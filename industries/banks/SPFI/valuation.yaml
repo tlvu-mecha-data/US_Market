@@ -17,7 +17,7 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Normal ROE 10.7% = 3.52 / 33.04. Retention 80% ($0.72 dividend).
   Exit P/B 1.1x = 10.3 times normal profit (peers about 10; own year-ends 8 to 12).
   Margin of safety 35% (was 25%): City Bank lost $12.6M in 2010 and wrote off 5.6% of its 2008 loans in six years, stress test fails on one year of profit,
-  39% of deposits uninsured, building loans 75% of capital. The 20% rule sets the buy price; the margin gives $24.57.'
+  39% of deposits uninsured, building loans 75% of capital.'
 market:
   price: 36.85  # USD per share
   price_date: "2026-12-28"
@@ -107,5 +107,4 @@ financial:
   discount_rate: 0.1
   exit_pb: 1.1
   holding_years: 5
-  target_return: 0.2
   margin_of_safety: 0.35

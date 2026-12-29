@@ -50,5 +50,4 @@ financial:
                            # history 9.6% a year FY2016-FY2026, but helped by tax reform, Texas deferrals and pipeline spreads
   growth_6_10: 0.05
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.30

@@ -1,5 +1,7 @@
 # NDAQ — Nasdaq, Inc.
 
+> **Current buy price: $34.75** (2026-12-29: fair value $49.64 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | financial_data_exchanges (exchanges, index licensing, financial software) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | **Watch** — good, mostly recurring business, but bought much of its growth with debt and new shares; price far above our buy price |
 | Intrinsic value (USD/share) | **$50** base case (range $32 bear – $67 bull, section 6) |
-| Buy price (USD/share) | **$34** (price on 2026-12-17: $110.45) |
+| Old buy price, before 2026-12-29 (USD/share) | **$34** (price on 2026-12-17: $110.45) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 15.6% (2022–TTM Q3 2026; 10.3% in 2024, the first full year after the Adenza purchase; 17.3% TTM). Tangible equity is **negative** (−$8.4B): goodwill and intangibles of $20.4B exceed equity of $12.0B |
 | $ earned per $1 retained | **Fails per share.** Company basis 42¢ (2021–TTM) looks fine, but it ignores the $4.2B of new shares issued for Adenza. Per share: GAAP 17¢ (2020–2025), 18¢ (2020–TTM); non-GAAP 14¢ (2020–2025); 10 years GAAP 21¢ (2015–2025) ⚠️ |

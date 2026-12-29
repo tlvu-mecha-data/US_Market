@@ -58,6 +58,5 @@ assumptions:
   payout_ratio: 0.80               # the rest: a few new stores a year, and cash rent running ~$5M above booked rent
   holding_years: 5
   exit_ev_oe: 7
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

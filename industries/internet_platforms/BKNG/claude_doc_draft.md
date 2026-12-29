@@ -1,6 +1,8 @@
 <!-- Text of the Claude Doc made 2026-12-29: https://claude.ai/artifact/NfSPq8wzQTgJHBbf6Kdpqa . Update that Doc, do not make another. -->
 # Booking Holdings (BKNG): 10-year deep dive
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Dec 29, 2026
 
 **Wait. Our buy price is $103.26** (it was $112.77). The shares closed at $151.58 on Dec 28, 2026, 47% above. At that price we expect about 11% a year, and the goal is 20%. All per-share figures are after the 25-for-1 split of April 2026.

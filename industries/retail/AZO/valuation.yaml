@@ -63,6 +63,5 @@ assumptions:
   payout_ratio: 0.70               # [Inference] ~30% of OE goes to new stores/hubs; the rest (plus new debt) to buybacks
   holding_years: 5
   exit_ev_oe: 16                   # [Guess] AZO's EV/OE is ~18x today; it traded at ~13-20x earnings over the decade
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

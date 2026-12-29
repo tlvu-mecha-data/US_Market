@@ -1,5 +1,7 @@
 # PWR — Quanta Services, Inc.
 
+> **Current buy price: $277.05** (2026-12-29: fair value $395.79 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (specialty contractor: electric transmission and distribution, substations, data-center power, gas pipelines, renewables) |

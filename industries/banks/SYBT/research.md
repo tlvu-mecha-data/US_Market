@@ -1,12 +1,14 @@
 # SYBT — Stock Yards Bancorp, Inc.
 
+> **Current buy price: $43.70** (2026-12-29: fair value $58.27 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $58.27 (10% discount rate, normal-cycle ROE 13.0%) |
-| Buy price (USD/share) | **$41.08** (price $65.24 on 2026-12-22; 20%-a-year price $41.08) |
+| Old buy price, before 2026-12-29 (USD/share) | **$41.08** (price $65.24 on 2026-12-22; 20%-a-year price $41.08) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 14.0% |
 | $ earned per $1 retained (per share, last 5y) | 20.9% — close to passing: EPS $1.80 (2016) to $4.75 (2025), +$2.95 on ~$18.1 kept (~16c), though part of the gain came with share-funded deals. DPS from Webull's annual income statements. |

@@ -1,5 +1,7 @@
 # AEIS — Advanced Energy Industries, Inc.
 
+> **Current buy price: $107.57** (2026-12-29: fair value $153.68 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (precision power conversion for chip tools, data centres, industrial and medical) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $154 |
-| Buy price (USD/share) | **$101** (close $231.38 before 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$101** (close $231.38 before 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 13.7% (FY2021-25: 16.5%, 22.9%, 12.0%, 4.7%, 12.3%); TTM ~28% |
 | $ earned per $1 retained | 4c (FY2020-25): fails, because FY2024-25 were a trough; TTM EPS ~$7.0 vs $3.49 in FY2020 |

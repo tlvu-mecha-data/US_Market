@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.75       # [Guess] a quarter stays in the ventures, goes to tax or sits idle; no dividend has ever been paid
   holding_years: 5
   exit_ev_oe: 10           # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

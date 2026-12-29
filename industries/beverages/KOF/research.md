@@ -1,12 +1,14 @@
 # KOF — Coca-Cola FEMSA, S.A.B. de C.V. (ADR, 1 ADR = 10 units = 80 shares)
 
+> **Current buy price: $51.03** (2026-12-29: fair value $72.90 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | beverages (Coca-Cola bottler: Mexico, Brazil, Colombia, Argentina, Guatemala and others) |
 | Listing | NYSE ADR; main listing Mexico City |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$44.10** (20%-a-year price; intrinsic $72.90) vs $112.10 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$44.10** (20%-a-year price; intrinsic $72.90) vs $112.10 (Webull close 2026-12-21) |
 | Expected return at today's price | about 0.6%/yr |
 | Risk | Medium |
 

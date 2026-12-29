@@ -1,5 +1,7 @@
 # OSPN — OneSpan Inc.
 
+> **Current buy price: $8.70** (2026-12-29: fair value $13.38 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (sign-in security, e-signature and hardware security tokens for banks) |

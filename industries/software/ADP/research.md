@@ -1,12 +1,14 @@
 # ADP — Automatic Data Processing, Inc.
 
+> **Current buy price: $149.26** (2026-12-29: fair value $199.01 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $199.01 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$143.99** (price $306.51 on 2026-12-17; 20%-a-year price $143.99) |
+| Old buy price, before 2026-12-29 (USD/share) | **$143.99** (price $306.51 on 2026-12-17; 20%-a-year price $143.99) |
 | Risk / margin of safety | Low / 25% |
 | ROE on start-of-year equity (5y avg) | 85.2%  |
 | $ earned per $1 retained | n/a (company, 2021–2026); per share 10y 0.27 (passes) |

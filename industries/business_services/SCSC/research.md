@@ -1,5 +1,7 @@
 # SCSC — ScanSource, Inc.
 
+> **Current buy price: $23.39** (2026-12-29: fair value $33.41 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "ScanSource (SCSC) deep dive"): https://claude.ai/artifact/UKWJ9vBHtKJMWLAPTz4yiZ
 
 | | |
@@ -7,7 +9,7 @@
 | Industry | business_services (specialty technology distribution) |
 | Updated | 2026-12-23 |
 | Status | **Watch** |
-| Buy price | **$11.89** (intrinsic $33.41) vs $45.64 (Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 | **$11.89** (intrinsic $33.41) vs $45.64 (Webull close 2026-12-22) |
 | Expected return at today's price | about 0%/yr |
 | Risk | Medium |
 

@@ -1,12 +1,14 @@
 # FHB — First Hawaiian, Inc.
 
+> **Current buy price: $17.37** (2026-12-29: fair value $23.16 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $23.16 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$15.70** (price $21.24 on 2026-12-22; 20%-a-year price $15.70) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.70** (price $21.24 on 2026-12-22; 20%-a-year price $15.70) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 10.0% |
 | $ earned per $1 retained (per share, last 5y) | 19.3% — fails: EPS $2.13 (2019) to $2.20 (2025) on ~$5 kept; pays out about half and buys back shares. DPS from Webull's annual income statements. |

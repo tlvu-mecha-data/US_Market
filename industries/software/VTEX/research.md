@@ -1,5 +1,7 @@
 # VTEX: VTEX
 
+> **Current buy price: $1.69** (2026-12-29: fair value $2.82 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (runs the online stores of brands and retailers, mostly in Brazil and the rest of Latin America) |

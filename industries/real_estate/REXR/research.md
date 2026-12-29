@@ -1,12 +1,14 @@
 # REXR — Rexford Industrial Realty, Inc.
 
+> **Current buy price: $20.70** (2026-12-29: fair value $29.57 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $29.57 (10% discount rate, owner earnings $620m, exit 17x EV/OE) |
-| Buy price (USD/share) | **$17.93** (price $36.06 on 2026-12-19; 20%-a-year price $17.93) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.93** (price $36.06 on 2026-12-19; 20%-a-year price $17.93) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 3.0% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: the dividend is above GAAP profit; growth was funded with new shares (share count roughly tripled 2018-24). DPS approximate. |

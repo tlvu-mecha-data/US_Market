@@ -1,5 +1,7 @@
 # PLAB — Photronics, Inc.
 
+> **Current buy price: $11.33** (2026-12-29: fair value $18.89 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (photomasks: the stencils used to print chips and display panels) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the Dec 22 short note) |
 | Status | **Watch: wait**, close to Too hard |
 | Intrinsic value (USD/share) | **about $18.90** base at a 10% discount rate |
-| Buy price (USD/share) | **$10.49** (was $15.53; price $19.02 at the Dec 24, 2026 close, 81% above) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.49** (was $15.53; price $19.02 at the Dec 24, 2026 close, 81% above) |
 | Expected return at $19.02 | about **3% a year** over five years if sold at 10 times owner cash |
 | Risk / margin of safety | high / 40% (was medium-high / 35%) |
 | ROE on start-of-year equity | ten-year average **8.8%**: 4.5% in FY2017-21, 13.1% in FY2022-26 |

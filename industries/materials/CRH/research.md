@@ -1,5 +1,7 @@
 # CRH — CRH plc
 
+> **Current buy price: $60.91** (2026-12-29: fair value $87.01 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (aggregates, cement, building materials) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $87.01 |
-| Buy price (USD/share) | **$38.63** (close $87.12 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.63** (close $87.12 on 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 14.8% (2021-25): just under the 15% bar |
 | $ earned per $1 retained | tool: n/a (kept only 9%); per share (before one-off gains) EPS $1.79 (2018) → $5.54 (2025) on ~$17.4 kept ≈ **22c**: passes, helped by buybacks and debt-funded purchases |

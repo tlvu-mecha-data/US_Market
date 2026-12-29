@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 1.0                # [Fact-based] almost no capex; all free cash goes to buybacks (no dividend) and debt
   holding_years: 5
   exit_ev_oe: 14                   # [Guess] below ~21x today; housing-linked, claims-cost swings
-  target_return: 0.20
   margin_of_safety: 0.35           # medium-high risk
   buy_price_override:

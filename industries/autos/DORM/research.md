@@ -1,5 +1,7 @@
 # DORM — Dorman Products, Inc.
 
+> **Current buy price: $104.01** (2026-12-29: fair value $148.59 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (aftermarket replacement parts for cars, heavy trucks and powersports; sold through AutoZone, Advance, O'Reilly, NAPA and others) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $148.59 (10% discount rate) |
-| Buy price (USD/share) | **$74.22** (20%/yr price; intrinsic less 30% is $104.01; price $128.40, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$74.22** (20%/yr price; intrinsic less 30% is $104.01; price $128.40, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 12.3–16.1% 2021–25, average ~14.5% |
 | $ earned per $1 retained | ~8.5c per share 2019–25 (from the 2018 peak); ~15c from 2019 through 2026E; 20.5c company level after buybacks (tool). Borderline fail |

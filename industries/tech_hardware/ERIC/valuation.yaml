@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.9        # [Guess]
   holding_years: 5
   exit_ev_oe: 12           # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.35   # 40% is the rule for high risk; 35% because of net cash and because job cuts are already taken off every year
   buy_price_override:

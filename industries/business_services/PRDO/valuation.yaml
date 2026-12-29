@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.80               # [Fact-based] dividend ~$0.68/share + buybacks; cash also builds up
   holding_years: 5
   exit_ev_oe: 8                    # [Inference] for-profit college multiples are low; ~6.6x today
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

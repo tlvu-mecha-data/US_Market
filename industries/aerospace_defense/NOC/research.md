@@ -1,5 +1,7 @@
 # NOC — Northrop Grumman Corporation
 
+> **Current buy price: $283.68** (2026-12-29: fair value $405.25 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense (B-21 bomber, Sentinel ICBM, space systems, mission systems, solid rocket motors) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $405.25 (10% discount rate) |
-| Buy price (USD/share) | **$259.96** (20%-a-year price; intrinsic less 30% is $283.68; price $566.83, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$259.96** (20%-a-year price; intrinsic less 30% is $283.68; price $566.83, Webull close 2026-12-21) |
 | Risk / margin of safety | Low-medium / 30% |
 | ROE on start-of-year equity | ~25% avg 2021–25 (GAAP, with pension mark-to-market swings) |
 | $ earned per $1 retained | Fails: per share 2019–25 ~9–13c (EPS $13.22 → $29.08; ~$122 a share retained) |

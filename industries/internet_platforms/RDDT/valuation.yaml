@@ -52,8 +52,7 @@ assumptions:
   payout_ratio: 0.85
   holding_years: 5
   exit_ev_oe: 17                 # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 74.90      # 20% a year if only the $660M left in the buyback plan reaches holders soon and the other ~$2.2B sits at ~3% for five years.
+  buy_price_override:
                                  # With all cash on day one: $80.7. 60% of value: $76.0. The lowest is used. Script: data/model_2026-12-24.py
   expected_return_override: 0.088

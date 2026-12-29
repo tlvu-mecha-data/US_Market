@@ -10,7 +10,7 @@ risk: high                 # own estimates set every value; debt went from ~0.7x
 tailwind: neutral
 updated: '2026-12-24'
 source: 'SEC filings: 10-K FY2016-FY2026 and FY2011 (parts), 10-Q Sept 30 2026, 2026 proxy; Q2 FY2027 call (Motley Fool copy); Dec 2026 releases; Webull prices'
-notes: 'Full 10-year deep dive 2026-12-24 (Duet), replaces the Dec 23 look ($11.93). Asset value $16.43 is already after the $74.2m fee set aside on paper gains, so that fee is not taken off again. The special payout expected from the SFEG sale is not in the base: it lowers asset value by the same amount ($2 a share would add ~$0.50 to the 20% price). Success fees not yet booked ($68.7m, $1.72 a share) are left out because they depend on sales. Cases and checks in data/value_model.py.'
+notes: 'Full 10-year deep dive 2026-12-24 (Duet), replaces the Dec 23 look ($11.93). Asset value $16.43 is already after the $74.2m fee set aside on paper gains, so that fee is not taken off again. The special payout expected from the SFEG sale is not in the base: it lowers asset value by the same amount. Success fees not yet booked ($68.7m, $1.72 a share) are left out because they depend on sales. Cases and checks in data/value_model.py.'
 market:
   price: 13.89  # USD per share
   price_date: "2026-12-28"
@@ -36,5 +36,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 0.90            # [Fact] average fiscal year-end price / asset value 2012-2026 is 0.92x; today 0.84x; was 1.0x
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.40

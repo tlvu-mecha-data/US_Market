@@ -1,12 +1,14 @@
 # ELS — Equity LifeStyle Properties, Inc.
 
+> **Current buy price: $31.47** (2026-12-29: fair value $41.96 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $41.96 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$30.77** (price $61.98 on 2026-12-21; 20%-a-year price $30.77) |
+| Old buy price, before 2026-12-29 (USD/share) | **$30.77** (price $61.98 on 2026-12-21; 20%-a-year price $30.77) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 23.3%  |
 | $ earned per $1 retained | 29.8% per $1 retained (company, 2020–2025); n/a (REIT) |

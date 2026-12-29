@@ -1,5 +1,7 @@
 # TCMD — Tactile Systems Technology, Inc.
 
+> **Current buy price: $17.99** (2026-12-29: fair value $25.70 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "Tactile Systems Technology (TCMD) deep dive"): https://claude.ai/artifact/5yMY2WwLKNogD91JASRUQY
 
 | | |
@@ -8,7 +10,7 @@
 | Exchange | Nasdaq |
 | Updated | 2026-12-23 |
 | Status | **Watch** |
-| Buy price | **$15.43** (20%-a-year price; intrinsic $25.70) vs $28.93 (Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 | **$15.43** (20%-a-year price; intrinsic $25.70) vs $28.93 (Webull close 2026-12-22) |
 | Expected return at today's price | about 2.6%/yr |
 | Risk | Medium |
 

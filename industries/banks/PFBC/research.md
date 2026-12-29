@@ -1,5 +1,7 @@
 # PFBC — Preferred Bank
 
+> **Current buy price: $78.96** (2026-12-29: fair value $121.47 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (business bank, Los Angeles; 17 branches: 14 California, 2 New York, 1 Texas; 324 staff) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$121** base (bear $74, bull $157), for someone happy with 10% a year |
-| Buy price (USD/share) | **$67.16** (was $77.09). Price $89.27 at the 2026-12-24 close, 33% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$67.16** (was $77.09). Price $89.27 at the 2026-12-24 close, 33% above |
 | Risk / margin of safety | Medium, high end / 35% (was 25%). The buy price is set by the 20%-a-year rule, not by the margin |
 | ROE on start-of-year equity | 23.8% / 18.8% / 17.5% in 2023 / 2024 / 2025; 10-year average 18.2%; **20-year average 10.1%** with the 2008–2010 losses |
 | $ earned per $1 retained (per share) | **$0.17** over 2016–25. Fails the $0.20 test |

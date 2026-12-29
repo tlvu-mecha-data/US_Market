@@ -1,12 +1,14 @@
 # OMC — Omnicom Group Inc.
 
+> **Current buy price: $64.71** (2026-12-29: fair value $107.85 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $107.85 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$34.86** (price $87.50 on 2026-12-21; 20%-a-year price $34.86) |
+| Old buy price, before 2026-12-29 (USD/share) | **$34.86** (price $87.50 on 2026-12-21; 20%-a-year price $34.86) |
 | Risk / margin of safety | high, 40% MOS |
 | ROE on start-of-year equity (5y avg) | 33.7%  |
 | $ earned per $1 retained | -72.0% per $1 retained (company, 2020–2025); per share fails: 2025 merger charges (loss) [Fact, SEC data] |

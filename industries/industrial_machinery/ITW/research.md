@@ -1,12 +1,14 @@
 # ITW — Illinois Tool Works Inc.
 
+> **Current buy price: $103.70** (2026-12-29: fair value $148.14 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $148.14 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$98.63** (price $271.24 on 2026-12-17; 20%-a-year price $98.63) |
+| Old buy price, before 2026-12-29 (USD/share) | **$98.63** (price $271.24 on 2026-12-17; 20%-a-year price $98.63) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ROE meaningless (buybacks); ROIC 28% (5y) |
 | $ earned per $1 retained | n/a company (pays out ~100%); 0.14 per share 10y |

@@ -1,5 +1,7 @@
 # IBCP — Independent Bank Corporation (Michigan)
 
+> **Current buy price: $25.39** (2026-12-29: fair value $36.28 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Grand Rapids, Michigan; $6.3B of assets; branches across Michigan's Lower Peninsula, loan offices in Michigan and Ohio) |
@@ -9,7 +11,7 @@
 | Claude Doc | https://claude.ai/artifact/2CC9FLJgDSbdWHsnpTR6CY |
 | Status | **Watch**: wait |
 | Value (USD/share) | $36.28 base (bear $23.96, bull $44.41), for someone happy with 10% a year |
-| **Buy price (USD/share)** | **$21.44** (the old buy price was $23.81). Price $31.94 at the 2026-12-28 close, 49% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.44** (the old buy price was $23.81). Price $31.94 at the 2026-12-28 close, 49% above |
 | Risk / margin of safety | Medium / 30% (was low / 25%). The 20%-a-year rule sets the price; the margin alone gives $25.39 |
 | **ROA** | **1.22% a year over 2016–25** as reported (company), ~1.15% without one-time items; normal now ~1.12%. **−1.17% a year in 2008–12** (bank) |
 | ROE on start-of-year book (side figure) | 14.1% a year over 2016–25; normal now ~12% |

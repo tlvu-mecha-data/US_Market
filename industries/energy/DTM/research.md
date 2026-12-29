@@ -1,5 +1,7 @@
 # DTM — DT Midstream, Inc.
 
+> **Current buy price: $39.64** (2026-12-29: fair value $56.63 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (natural gas pipelines, storage and gathering) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $56.63 |
-| Buy price (USD/share) | **$26.02** (20%-a-year price; close $124.10 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.02** (20%-a-year price; close $124.10 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 9.0% |
 | $ earned per $1 retained | 12.5c (2020-25, tool): fails; EPS $3.22 (2020) → $4.30 (2025) |

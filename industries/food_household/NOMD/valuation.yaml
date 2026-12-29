@@ -7,7 +7,7 @@ name: "Nomad Foods Limited"
 industry: "food_household"
 type: operating
 status: too_hard
-too_hard_reason: "Debt: about $2.4B of net debt (~4x EBITDA) on a business with flat sales; the price that returns 20% a year is below zero, though intrinsic value ($12.30) is near the price"
+too_hard_reason: "Debt: about $2.4B of net debt (~4x EBITDA) on a business with flat sales; there is too much debt for a dependable price, though intrinsic value ($12.30) is near the price"
 risk: high                 # net debt ~4x EBITDA; sales flat since 2022; restructuring charges every year
 tailwind: neutral
 updated: "2026-12-22"
@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.70
   holding_years: 5
   exit_ev_oe: 10
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

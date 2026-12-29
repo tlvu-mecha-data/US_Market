@@ -1,5 +1,7 @@
 # CBSH — Commerce Bancshares, Inc.
 
+> **Current buy price: $35.37** (2026-12-29: fair value $47.15 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Kansas City and St. Louis; about 140 branches in the Midwest, plus 13 FineMark offices in Florida, Arizona and South Carolina; 4,969 staff) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$47** base (bear $35, bull $57), for someone happy with 10% a year |
-| Buy price (USD/share) | **$33.82** (was $36.36). Price $45.22 at the 2026-12-24 close, 34% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$33.82** (was $36.36). Price $45.22 at the 2026-12-24 close, 34% above |
 | Risk / margin of safety | Low / 25%. The buy price is set by the 20%-a-year rule, not by the margin |
 | ROE on start-of-year equity | 19.4% / 17.9% / 17.1% in 2023 / 2024 / 2025 as reported; **13.5% / 13.8% / 14.0%** with the bond losses added back |
 | $ earned per $1 retained | **$0.13** per share over 2015–25 ($0.17 on company totals after buybacks). Fails the $0.20 test |

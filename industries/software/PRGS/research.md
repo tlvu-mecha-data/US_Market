@@ -1,5 +1,7 @@
 # PRGS — Progress Software Corporation
 
+> **Current buy price: $21.79** (2026-12-29: fair value $33.52 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (buys and runs mature business software: data, file transfer, app tools) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $34 |
-| Buy price (USD/share) | **$7.13** (price $30.14 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.13** (price $30.14 on 2026-12-22) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~15% FY2025 on ~$480M equity [Inference from Webull] |
 | $ earned per $1 retained | n/a (growth bought with debt, not retained profit) |

@@ -1,5 +1,7 @@
 # Super Micro Computer (SMCI) — research
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: tech hardware (tailwind) · Outcome: **Too hard** (reference buy price $5.79; price $26.45, Webull close 2026-12-21)
 
 ## 1. The answer

@@ -56,7 +56,6 @@ assumptions:
   payout_ratio: 0.85
   holding_years: 5
   exit_ev_oe: 11
-  target_return: 0.20
   margin_of_safety: 0.35
   expected_return_override: 0.035  # data/cases.py: whole purchase, cash stays inside the company, market keeps pricing it in full
   buy_price_override:

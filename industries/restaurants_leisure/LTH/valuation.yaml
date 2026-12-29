@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.0                # no dividend; all cash goes into new clubs
   holding_years: 5
   exit_ev_oe: 15                   # [Inference] capital-heavy leisure; ~22x today
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

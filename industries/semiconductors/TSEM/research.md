@@ -1,5 +1,7 @@
 # Tower Semiconductor (TSEM) — research
 
+> **Current buy price: $62.33** (2026-12-29: fair value $95.90 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: semiconductors (tailwind) · Outcome: **Watch, buy price $62.33** (price $146.41, Nasdaq close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/R6hZhAp4EMbDKJ6497eSBt
 

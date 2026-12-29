@@ -1,5 +1,7 @@
 # ACU — Acme United Corp
 
+> **Current buy price: $22.39** (2026-12-29: fair value $31.98 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (first-aid kits and cutting tools) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $31.98 |
-| Buy price (USD/share) | **$15.91** (20%-a-year price; close $63.68 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.91** (20%-a-year price; close $63.68 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~8-9% 2024-25 (approximate) |
 | $ earned per $1 retained | Low: profit about flat ($10M) apart from a 2023 one-off gain |

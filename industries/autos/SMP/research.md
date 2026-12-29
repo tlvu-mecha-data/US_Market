@@ -1,5 +1,7 @@
 # SMP — Standard Motor Products, Inc.
 
+> **Current buy price: $27.18** (2026-12-29: fair value $38.83 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (replacement car parts) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $38.83 |
-| Buy price (USD/share) | **$14.54** (20%/yr price; 30% margin of safety gives $27.18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$14.54** (20%/yr price; 30% margin of safety gives $27.18) |
 | Price | $39.86 (Webull close 2026-12-21), ~3.6x the buy price, ~2.9%/yr expected |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 8.5% |

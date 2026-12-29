@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.40               # dividends ~18% of NI + buybacks ($127M TTM) before the deals; 2027-28 cash goes to paying down the new debt
   holding_years: 5
   exit_ev_oe: 22                   # [Guess] trades 30-45x earnings since 2019; 22x is a calmer middle ground, same as HWKN
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

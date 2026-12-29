@@ -1,12 +1,14 @@
 # BWFG — Bankwell Financial Group, Inc.
 
+> **Current buy price: $37.72** (2026-12-29: fair value $53.88 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $53.88 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$35.52** (price $61.70 on 2026-12-23; 20%-a-year price $35.52) |
+| Old buy price, before 2026-12-29 (USD/share) | **$35.52** (price $61.70 on 2026-12-23; 20%-a-year price $35.52) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 13.1% |
 | $ earned per $1 retained (per share, last 5y) | 33.0% — close to passing: EPS $1.62 (2016) to $4.45 (2025), +$2.83 on about $19.9 a share kept (~14c per $1), lumpy because of the 2020 and 2024 credit hits. DPS from Webull's annual income statements. |

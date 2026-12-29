@@ -1,5 +1,7 @@
 # SIMO — Silicon Motion Technology Corporation
 
+> **Current buy price: $88.63** (2026-12-29: fair value $147.71 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (controller chips that run NAND flash storage in SSDs, phones and data centers, designed in Taiwan) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $147.71 |
-| Buy price (USD/share) | **$68.82** (price $154.555 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$68.82** (price $154.555 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~20% TTM on $1.13B equity, but ~8-15% over a cycle [Inference from Webull] |
 | $ earned per $1 retained | Passes: profitable every year 2022-2025 even at the 2023 memory bottom ($53M net income) |

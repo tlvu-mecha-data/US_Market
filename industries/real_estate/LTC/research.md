@@ -1,12 +1,14 @@
 # LTC — LTC Properties, Inc.
 
+> **Current buy price: $25.15** (2026-12-29: fair value $35.93 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $35.93 (10% discount rate) |
-| Buy price (USD/share) | **$17.10** (price $44.37 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.10** (price $44.37 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | ~7% on GAAP equity before 2026 [Inference: FY2025 $118M on ~$1.0B]; 2026 GAAP inflated by a $324M sale gain |
 | $ earned per $1 retained | Not meaningful: a REIT pays out most earnings; EPS $2.48 (FY2022) to $2.52 (FY2025) flat while shares rose 40M to 55M [Fact, Webull] |

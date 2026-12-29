@@ -1,5 +1,7 @@
 # HALO — Halozyme Therapeutics, Inc.
 
+> **Current buy price: $50.92** (2026-12-29: fair value $78.34 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (ENHANZE drug-delivery royalties; Antares auto-injectors) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (high risk) |
 | Intrinsic value (USD/share) | ~$78 (tool DCF, growth 8% for 5 years then −3% as patents expire, 10% discount) |
-| Buy price (USD/share) | **$31.81** (highest price for 20%/yr with exit at 10x; intrinsic less 35% = $50.92). Price $101.73 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$31.81** (highest price for 20%/yr with exit at 10x; intrinsic less 35% = $50.92). Price $101.73 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | not meaningful (equity negative after buybacks) |
 | $ earned per $1 retained | **~38c → passes** (kept ~$1.78B 2020-2025, ~$1.55B spent on buybacks; adjusted profit ~$130m (2020) → ~$800m TTM [Inference]) |

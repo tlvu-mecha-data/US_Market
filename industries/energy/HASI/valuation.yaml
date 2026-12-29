@@ -37,5 +37,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.1              # [Inference] for a ~8-9% ROE lender
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35

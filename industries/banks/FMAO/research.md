@@ -1,5 +1,7 @@
 # FMAO — Farmers & Merchants Bancorp, Inc.
 
+> **Current buy price: $18.30** (2026-12-29: fair value $26.15 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "Farmers & Merchants Bancorp (FMAO) deep dive"): https://claude.ai/artifact/Fy8mwA9KngWd3WGGvLPY2J
 
 | | |

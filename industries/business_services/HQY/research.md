@@ -1,5 +1,7 @@
 # HealthEquity, Inc. (HQY) — research
 
+> **Current buy price: $58.68** (2026-12-29: fair value $83.83 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Watch**, buy price **$49.16** · price $100.86 (Dec 22 close) · intrinsic $83.83 · 4.9% a year at today's price · Industry: business_services
 
 Lean deep dive (Duet, from the gap queue, over-$300M industrials/business services). Numbers: Webull annual statements FY2022-FY2026 (years end Jan 31), quarterly Q4 FY2026-Q3 FY2027, balance sheet 31 Oct 2026, cash flow FY2024-26, Dec 22 snapshot. Filings not read (SEC site blocked).

@@ -1,5 +1,7 @@
 # EXPO — Exponent, Inc.
 
+> **Current buy price: $36.81** (2026-12-29: fair value $49.08 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (engineering and scientific consulting: failure analysis, product testing and user research, litigation support, environmental and health) |

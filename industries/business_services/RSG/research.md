@@ -1,5 +1,7 @@
 # RSG — Republic Services, Inc.
 
+> **Current buy price: $110.91** (2026-12-29: fair value $147.88 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (solid waste, landfills, recycling, environmental solutions) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $148 (10% discount rate; 20%-return price $67–135 across the sensitivity table) |
-| Buy price (USD/share) | **$101** (price $240.87, Webull close 2026-12-17; $242.76 on 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$101** (price $240.87, Webull close 2026-12-17; $242.76 on 2026-12-18) |
 | Risk / margin of safety | Low / 25% |
 | ROE on start-of-year equity | 12–19% 2017–25, rising; 18.8% in 2025, 18.6% TTM Q3 2026 (goodwill $17.3B is bigger than all equity $12.2B) |
 | $ earned per $1 retained | ~21c per share 2016–25 and ~19.5c 2020–25 on normalized EPS (right at the hurdle); ~10–12c counting the ~$5.9B of debt added (fails) |

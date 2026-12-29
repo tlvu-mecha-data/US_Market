@@ -1,5 +1,7 @@
 # MGY — Magnolia Oil & Gas Corporation
 
+> **Current buy price: $11.86** (2026-12-29: fair value $19.77 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (oil and gas production, South Texas) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $19.77 (mid-cycle, no growth) |
-| Buy price (USD/share) | **$7.65** (20%-a-year price; intrinsic less 40% is $11.86; close $21.82 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.65** (20%-a-year price; intrinsic less 40% is $11.86; close $21.82 on 2026-12-19) |
 | Risk / margin of safety | High (oil price, new deal not yet seen in full) / 40% |
 | ROE on start-of-year equity | ~12-15% in 2023-25 (equity years approximate) |
 | $ earned per $1 retained | Fails: net income $894M (2022 oil spike) to $325M (2025); profit follows oil prices |

@@ -1,5 +1,7 @@
 # SNDR — Schneider National, Inc.
 
+> **Current buy price: $15.18** (2026-12-29: fair value $21.68 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (truckload, intermodal, logistics, US) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $21.68 |
-| Buy price (USD/share) | **$13.50** (20%-a-year price; close $27.67 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.50** (20%-a-year price; close $27.67 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~17% 2022, ~8% 2023, ~4% 2024, ~3% 2025 (equity approximate) |
 | $ earned per $1 retained | Negative: EPS $1.19 (2020) to $0.59 (2025) while ~$4.40/share was kept. Fails |

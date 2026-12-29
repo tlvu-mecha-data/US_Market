@@ -56,6 +56,5 @@ assumptions:
   payout_ratio: 0.90               # [Fact-based] buybacks ~$450M in FY2025, more in 2026; no dividend since 2020
   holding_years: 5
   exit_ev_oe: 11                   # [Inference] fashion retail through the cycle
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

@@ -1,12 +1,14 @@
 # TKO — TKO Group Holdings, Inc.
 
+> **Current buy price: $82.71** (2026-12-29: fair value $118.16 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $118.16 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$81.15** (price $220.40 on 2026-12-21; 20%-a-year price $81.15) |
+| Old buy price, before 2026-12-29 (USD/share) | **$81.15** (price $220.40 on 2026-12-21; 20%-a-year price $81.15) |
 | Risk / margin of safety | medium, 30% MOS |
 | ROE on start-of-year equity (5y avg) | n/a  |
 | $ earned per $1 retained | -21.0% per $1 retained (company, 2021–2025); n/a (formed 2023) |

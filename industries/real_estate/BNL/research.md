@@ -1,12 +1,14 @@
 # BNL — Broadstone Net Lease, Inc.
 
+> **Current buy price: $10.19** (2026-12-29: fair value $13.58 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $13.58 (10% discount rate, owner earnings $404m, exit 15x EV/OE) |
-| Buy price (USD/share) | **$3.34** (price $18.27 on 2026-12-23; 20%-a-year price $3.34) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.34** (price $18.27 on 2026-12-23; 20%-a-year price $3.34) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 4.4% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful for a REIT on GAAP EPS (depreciation); operating cash flow per share grew from $0.43 (2016) to $1.56 (2025) while book per share has drifted down from $16.62 (2022) to $15.16 (2025). Webull shows dps 0 for 2016-19, when it was a non-listed REIT (distributions then are not shown). DPS from Webull's annual income statements. |

@@ -1,5 +1,7 @@
 # STRW — Strawberry Fields REIT, Inc.
 
+> **Current buy price: $11.07** (2026-12-29: fair value $18.45 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (REIT owning about 100 skilled-nursing and long-term care homes, leased to operators) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $18.45 |
-| Buy price (USD/share) | **$3.21** (price $12.29 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.21** (price $12.29 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | high on very thin equity (~$47M incl. partnership units) [Fact; Webull] |
 | $ earned per $1 retained | Passes on cash: cash from operations up from $51M (2022) to $90M (2025) while it bought ~$330M of homes |

@@ -1,6 +1,8 @@
 <!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Ally Financial (ALLY) deep dive
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 **Verdict: wait.** Buy price **$28.93**, against $38.25 on December 24, 2026. At today's price we expect about **13% a year**. We think a share is worth about $48. The buy price is the one that should earn 20% a year.
 
 This is the full study: all ten annual reports from 2016 to 2025 were opened and their main parts read.

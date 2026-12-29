@@ -1,5 +1,7 @@
 # DKL — Delek Logistics Partners, LP
 
+> **Current buy price: $39.82** (2026-12-29: fair value $61.26 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (pipelines, terminals, storage, gas and water handling) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/unit) | $61.26 |
-| Buy price (USD/unit) | **$21.59** (20%-a-year price; close $51.33 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/unit) | **$21.59** (20%-a-year price; close $51.33 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | Not usable: equity near zero or negative 2021-25 because payouts exceed profit |
 | $ earned per $1 retained | Fails: nothing retained (payouts above profit every year); EPS $4.18 (2020) to $3.30 (2025); units 34M to 58M |

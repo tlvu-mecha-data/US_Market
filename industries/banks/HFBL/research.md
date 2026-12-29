@@ -1,5 +1,7 @@
 # HFBL — Home Federal Bancorp, Inc. of Louisiana
 
+> **Current buy price: $12.03** (2026-12-29: fair value $20.05 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/4tMe6hzEeifJsKfuzXvQ7c
 
 | | |

@@ -1,12 +1,14 @@
 # FUSB — First US Bancshares, Inc. (Birmingham, Alabama; parent of First US Bank)
 
+> **Current buy price: $7.67** (2026-12-29: fair value $12.78 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $12.78 (10% discount rate) |
-| Buy price (USD/share) | **$6.54** (price $16.53 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.54** (price $16.53 on 2026-12-23) |
 | Market cap | $84M (micro-cap) |
 | Risk / margin of safety | high, 40% |
 | Expected return at today's price | -1.6% a year |

@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.75               # [Inference] capex runs ~$150-350M above D&A (new hospitals); the rest goes to buybacks / debt
   holding_years: 5
   exit_ev_oe: 12                   # [Guess] hospital operators usually trade ~7-9x EBITDA, ~11-14x owner earnings
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk
   buy_price_override:

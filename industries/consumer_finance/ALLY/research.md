@@ -1,5 +1,7 @@
 # ALLY — Ally Financial Inc.
 
+> **Current buy price: $31.09** (2026-12-29: fair value $47.83 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance (car loans, funded by an online bank; $148B of loans) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study of Dec 21) |
 | Status | **Watch** (wait) |
 | Value (USD/share) | $47.83 base (bear $22.07, bull $69.15), for someone happy with 10% a year |
-| Buy price (USD/share) | **$28.93** (was $32.29). Price $38.25 at the 2026-12-24 close, 32% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$28.93** (was $32.29). Price $38.25 at the 2026-12-24 close, 32% above |
 | Risk / margin of safety | Medium-high / 35%. The 20%-a-year rule sets the price, not the margin |
 | ROE on start-of-year common equity | 8.0% / 4.9% / 6.4% in 2023 / 2024 / 2025; ten-year average 9.6%, or 8.7% without the used-car boom. ~11% normal from here |
 | $ earned per $1 retained (per share) | **$0.01** to reported 2025, $0.09 to the last 12 months, $0.10 on normal profit. Fails the $0.20 test |

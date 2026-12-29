@@ -1,12 +1,14 @@
 # SENEA — Seneca Foods Corporation
 
+> **Current buy price: $14.80** (2026-12-29: fair value $21.14 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (canned vegetables and fruit) |
 | Exchange | Nasdaq |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$9.53** (20%-a-year price; intrinsic $21.14) vs $35.94 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$9.53** (20%-a-year price; intrinsic $21.14) vs $35.94 (Webull close 2026-12-21) |
 | Expected return at today's price | about −5%/yr on average profit |
 | Risk | Medium |
 

@@ -6,7 +6,7 @@ name: "Collegium Pharmaceutical, Inc."
 industry: "pharma_biotech"
 type: operating
 status: too_hard
-too_hard_reason: "Shrinking pain-drug sales funded by $1.2B of debt; with sales falling a few percent a year the tool leaves almost nothing for shareholders (negative 20%-a-year price), and the next drug purchase decides the future"
+too_hard_reason: "Shrinking pain-drug sales funded by $1.2B of debt; with sales falling a few percent a year the tool leaves almost nothing for shareholders (too much debt for a dependable price), and the next drug purchase decides the future"
 risk: high
 tailwind: headwind
 updated: "2026-12-22"
@@ -51,6 +51,5 @@ assumptions:
   reinvestment_roic: 0.10
   holding_years: 5
   exit_ev_oe: 7
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

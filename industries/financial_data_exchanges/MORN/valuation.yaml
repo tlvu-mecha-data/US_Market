@@ -81,6 +81,5 @@ assumptions:
   payout_ratio: 0.90            # [Inference] organic growth needs little capital (capex is already in OE)
   holding_years: 5
   exit_ev_oe: 18                # [Guess] same as BR (OE before acquisitions); MORN's P/E ranged ~19x (now) to 60x+ (2022-23 on depressed EPS)
-  target_return: 0.20
   margin_of_safety: 0.35        # [Guess] between medium (30%) and high (40%): AI threat to desktop research and PitchBook's slowdown
   buy_price_override:

@@ -34,5 +34,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 0.65            # ~ Gordon fair P/B at 7.5% ROE; history 0.6-0.9x
   holding_years: 5
-  target_return: 0.2
   margin_of_safety: 0.40

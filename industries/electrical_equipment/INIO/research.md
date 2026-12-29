@@ -1,5 +1,7 @@
 # INNIO N.V. (INIO) — research
 
+> **Current buy price: $8.42** (2026-12-29: fair value $12.95 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Watch**, buy price **$5.33** · price $15.19 (Dec 22 close) · intrinsic $12.95 · 1.1% a year at today's price · Industry: electrical_equipment
 
 Lean deep dive (Duet, from the gap queue, over-$300M industrials/business services). Numbers: Webull quarterly income statements Q4 2025-Q3 2026, balance sheet 30 Sep 2026, Dec 23 snapshot, Barclays initiation (Dec 11, Benzinga). Filings/prospectus not read.

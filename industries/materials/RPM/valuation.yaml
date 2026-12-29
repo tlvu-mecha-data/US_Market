@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.55               # [Fact pattern] dividends ~40% of NI + buybacks ~12%; the rest goes to acquisitions and growth capex
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] P/E ranged ~17-30x over the decade (~19x now); 18x EV/levered OE is below the median
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

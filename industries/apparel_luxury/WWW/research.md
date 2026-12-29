@@ -1,5 +1,7 @@
 # WWW — Wolverine World Wide, Inc.
 
+> **Current buy price: $13.19** (2026-12-29: fair value $20.30 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | apparel_luxury (footwear brands) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $20.30 |
-| Buy price (USD/share) | **$9.67** (20%/yr price; 35% margin of safety gives $13.19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.67** (20%/yr price; 35% margin of safety gives $13.19) |
 | Price | $23.26 (Webull close 2026-12-21), ~2.4x the buy price, ~4.2%/yr expected |
 | Risk / margin of safety | High / 35% |
 | ROE / retained earnings | TODO: need yearly equity (only Oct 2026 read); losses in 2020, 2022 and 2023 make both tests fail on any window |

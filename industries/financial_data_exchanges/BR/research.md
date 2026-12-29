@@ -1,5 +1,7 @@
 # BR — Broadridge Financial Solutions, Inc.
 
+> **Current buy price: $97.07** (2026-12-29: fair value $138.67 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | financial_data_exchanges (financial data and processing: proxy and investor communications, trade processing) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-17 |
 | Status | **Watch** — good, sticky business with a near-monopoly core; price about twice our buy price |
 | Intrinsic value (USD/share) | **$139** base case (range $83 bear – $159 bull, section 6) |
-| Buy price (USD/share) | **$94** (price on 2026-12-17: $190.98) |
+| Old buy price, before 2026-12-29 (USD/share) | **$94** (price on 2026-12-17: $190.98) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 35% GAAP, 34% with the FY2026 crypto gain removed (FY2022–FY2026). Equity is small because of buybacks and $3.8B of goodwill; tangible equity is negative |
 | $ earned per $1 retained | **Per share $0.24–0.31** (FY2016/19/21 → FY2026, crypto removed) ✅ · company basis $0.40–0.53 ✅ |

@@ -1,5 +1,7 @@
 # FDX — FedEx Corporation
 
+> **Current buy price: $126.06** (2026-12-29: fair value $180.09 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (express air, ground parcel delivery, logistics; FedEx Freight spun off June 2026) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $180.09 (10% discount rate) |
-| Buy price (USD/share) | **$69.07** (the 20%-a-year price; intrinsic less 30% is ~$126.06; price $303.07, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$69.07** (the 20%-a-year price; intrinsic less 30% is ~$126.06; price $303.07, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~15% (FY2023–26) [Fact: Webull; Inference] |
 | $ earned per $1 retained | Fails: EPS $18.44 (FY2021) → $18.52 (FY2026) on ~$74 a share kept ≈ 0c [Inference] |

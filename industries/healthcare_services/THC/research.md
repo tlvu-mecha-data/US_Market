@@ -1,5 +1,7 @@
 # THC — Tenet Healthcare Corporation
 
+> **Current buy price: $230.74** (2026-12-29: fair value $354.99 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (USPI ambulatory surgery centers + ~50 acute-care hospitals + Conifer billing services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$355 (tool DCF, growth 4%, 10% discount) |
-| Buy price (USD/share) | **$98.04** (highest price for 20%/yr; intrinsic less 35% = $231). Price $304.07 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$98.04** (highest price for 20%/yr; intrinsic less 35% = $231). Price $304.07 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | Not meaningful: common equity was −$0.4B (2019) to $1.6B (2023); 2025 34% on $4.2B |
 | $ earned per $1 retained | **~23c → passes** (retained earnings −$2.5B → +$4.4B 2019-2025; net income to common +$1.0B, tool) |

@@ -1,5 +1,7 @@
 # PHIN — PHINIA Inc.
 
+> **Current buy price: $29.18** (2026-12-29: fair value $48.63 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (fuel injection systems for petrol and diesel engines, starters and alternators; ~40% aftermarket parts; ~$3.4B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~3.1x the buy price**) |
 | Intrinsic value (USD/share) | $48.63 (10% discount rate, no long-term growth) |
-| Buy price (USD/share) | **$22.55** (20%/yr price; intrinsic less 40% is $29.18; price $69.64, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$22.55** (20%/yr price; intrinsic less 40% is $29.18; price $69.64, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 8.5% avg 2022–25 |
 | $ earned per $1 retained | **Fails**: −7.5 cents (2021–25; net income $152M → $130M) |

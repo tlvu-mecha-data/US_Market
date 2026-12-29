@@ -1,12 +1,14 @@
 # NTST — NETSTREIT Corp.
 
+> **Current buy price: $9.80** (2026-12-29: fair value $13.07 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $13.07 (10% discount rate, owner earnings $180m, exit 16x EV/OE) |
-| Buy price (USD/share) | **$5.74** (price $19.11 on 2026-12-22; 20%-a-year price $5.74) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.74** (price $19.11 on 2026-12-22; 20%-a-year price $5.74) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 0.3% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful for a REIT that pays out most cash flow; book per share has drifted down with depreciation and share issues. DPS from Webull's annual income statements. |

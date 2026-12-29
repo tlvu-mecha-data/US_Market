@@ -1,5 +1,7 @@
 # CSR — Centerspace
 
+> **Current buy price: $21.04** (2026-12-29: fair value $32.36 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (apartment REIT with about 65 communities in the Midwest and Mountain West) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $32.36 |
-| Buy price (USD/share) | **$11.94** (price $58.53 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$11.94** (price $58.53 on 2026-12-22) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | low single digits before 2026 property-sale gains [Fact; Webull] |
 | $ earned per $1 retained | Fails: cash from operations flat at ~$90-98M a year since 2022 |

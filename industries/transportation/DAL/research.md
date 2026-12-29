@@ -1,5 +1,7 @@
 # DAL — Delta Air Lines, Inc.
 
+> **Current buy price: $46.83** (2026-12-29: fair value $72.05 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (airline: largest US carrier by revenue; hubs Atlanta, Detroit, Minneapolis, Salt Lake, NYC, LA, Seattle; SkyMiles/Amex card deal) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $72.05 (10% discount rate, mid-cycle) |
-| Buy price (USD/share) | **$24.59** (20%-a-year price; intrinsic less 35% is $46.83; price $82.21, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$24.59** (20%-a-year price; intrinsic less 35% is $46.83; price $82.21, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~25–30% 2023–25 on rebuilt equity; deep losses 2020–21 [Inference] |
 | $ earned per $1 retained | Fails: EPS $7.30 (2019) → $7.65 (2025) with the 2020 loss of $12.4B in between; shares flat ~654M [Fact: Webull] |

@@ -1,5 +1,7 @@
 # Autodesk, Inc. (ADSK) — research
 
+> **Current buy price: $115.72** (2026-12-29: fair value $165.31 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $106.95** (price $215.97, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/74Y4okkLJMwvdSmp8iP3He
 

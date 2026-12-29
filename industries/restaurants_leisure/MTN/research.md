@@ -1,5 +1,7 @@
 # MTN — Vail Resorts, Inc.
 
+> **Current buy price: $27.23** (2026-12-29: fair value $45.39 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (ski resorts: ~40 mountains incl. Vail, Beaver Creek, Breckenridge, Park City, Whistler Blackcomb; Epic Pass; lodging and retail) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price far above both the buy price and intrinsic value**) |
 | Intrinsic value (USD/share) | $45.39 (10% discount rate) |
-| Buy price (USD/share) | **$1.40** (20%/yr price; intrinsic less 40% is $27.23; price $125.97, Webull close 2026-12-21). Debt ($3.1B) and minority stakes take almost all of the future value at today's earnings. |
+| Old buy price, before 2026-12-29 (USD/share) | **$1.40** (20%/yr price; intrinsic less 40% is $27.23; price $125.97, Webull close 2026-12-21). Debt ($3.1B) and minority stakes take almost all of the future value at today's earnings. |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not meaningful: shareholders' equity has shrunk to below zero after paying out more than earned |
 | $ earned per $1 retained | Not testable: dividends + buybacks exceeded profit in most years since 2023. EPS $7.32 (FY2019) → $4.12 (FY2026) |

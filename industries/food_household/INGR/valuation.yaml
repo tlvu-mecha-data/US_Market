@@ -162,6 +162,5 @@ assumptions:
   payout_ratio: 0.70               # [Inference] dividends ~$210m + buybacks $100-240m = 45-65% of net income; buybacks likely pause after the deal
   holding_years: 5
   exit_ev_oe: 11                   # [Inference] near today's ~11x; below would be harsh for a steady ingredients maker
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk (deal debt, plant problems)
   buy_price_override:

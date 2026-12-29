@@ -1,12 +1,14 @@
 # RDY — Dr. Reddy's Laboratories Limited (ADR, 1 ADR = 1 share)
 
+> **Current buy price: $5.61** (2026-12-29: fair value $8.01 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (generic medicines for the US, India, Russia and Europe; ingredients) |
 | Listing | NYSE ADR; main listing Mumbai |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$4.06** (20%-a-year price; intrinsic $8.01) vs $14.61 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$4.06** (20%-a-year price; intrinsic $8.01) vs $14.61 (Webull close 2026-12-21) |
 | Expected return at today's price | about -8%/yr on our earnings view |
 | Risk | Medium |
 

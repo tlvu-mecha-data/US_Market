@@ -1,12 +1,14 @@
 # GOOGL — Alphabet Inc.
 
+> **Current buy price: $146.57** (2026-12-29: fair value $209.39 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $209.39 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$136.20** (price $279.92 on 2026-12-17; 20%-a-year price $136.20) |
+| Old buy price, before 2026-12-29 (USD/share) | **$136.20** (price $279.92 on 2026-12-17; 20%-a-year price $136.20) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 32.6%  |
 | $ earned per $1 retained | 117.3% per $1 retained (company, 2020–2025); per share 5y 0.24 (passes) |

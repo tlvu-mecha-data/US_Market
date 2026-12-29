@@ -1,5 +1,7 @@
 # GRBK — Green Brick Partners, Inc.
 
+> **Current buy price: $27.22** (2026-12-29: fair value $38.89 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | homebuilders (builds homes and develops its own land in Dallas-Fort Worth, Atlanta, Austin, Houston and Florida's Treasure Coast) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-26 (full 10-year deep dive from the annual reports; replaces the lean study of 21 December) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | **$38.89** base case (range $20 weak – $70 good, section 7) |
-| Buy price (USD/share) | **$23.49** (was $36.48). Price on 2026-12-24: $49.00, about twice the buy price |
+| Old buy price, before 2026-12-29 (USD/share) | **$23.49** (was $36.48). Price on 2026-12-24: $49.00, about twice the buy price |
 | Expected return at $49.00 | about 5% a year base; −10% weak; 18% good |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 19.7% in FY2025, about 15% on the last 12 months; 12.5% in 2018–19 before the boom |

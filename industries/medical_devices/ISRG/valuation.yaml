@@ -142,6 +142,5 @@ assumptions:
   payout_ratio: 0.6                # [Inference] free cash after SBC and working capital (leased robots, inventory) ~60% of earnings in 2025
   holding_years: 5
   exit_ev_oe: 28                   # [Guess] still a dominant, 13%-growth franchise in 5 years; below today's ~42x
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

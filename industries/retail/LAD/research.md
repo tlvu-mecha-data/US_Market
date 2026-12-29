@@ -1,5 +1,7 @@
 # LAD — Lithia Motors, Inc. (Lithia & Driveway)
 
+> **Current buy price: $239.58** (2026-12-29: fair value $399.29 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (largest US new and used car dealer group, ~$40B revenue; also UK dealers and an in-house auto lender, Driveway Finance) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**~114% above the buy price**) |
 | Intrinsic value (USD/share) | $399.29 (10% discount rate) |
-| Buy price (USD/share) | **$136.58** (20%/yr price; intrinsic less 40% is $239.58; price $292.71, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$136.58** (20%/yr price; intrinsic less 40% is $239.58; price $292.71, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 22.2% avg 2021–25, falling: 40% (2021) → 12.3% (2025) |
 | $ earned per $1 retained | **Fails**: company level 7 cents (2020–25); per share EPS $11.60 (2019) → $32.27 (2025) on ~$187 retained = ~11 cents |

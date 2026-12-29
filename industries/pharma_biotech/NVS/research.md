@@ -1,12 +1,14 @@
 # NVS — Novartis AG (ADR, 1 ADR = 1 share)
 
+> **Current buy price: $88.39** (2026-12-29: fair value $117.85 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (patented medicines only since the 2023 Sandoz spin-off) |
 | Listing | NYSE ADR; main listing SIX Swiss Exchange |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$59.98** (20%-a-year price; intrinsic $117.85) vs $146.82 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$59.98** (20%-a-year price; intrinsic $117.85) vs $146.82 (Webull close 2026-12-21) |
 | Expected return at today's price | about 2.3%/yr |
 | Risk | Low |
 

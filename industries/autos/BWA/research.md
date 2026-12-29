@@ -1,5 +1,7 @@
 # BWA — BorgWarner Inc.
 
+> **Current buy price: $27.10** (2026-12-29: fair value $45.16 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (powertrain parts: turbochargers, transmission and drivetrain systems, hybrid and EV components; fuel systems spun off as PHINIA in 2023) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $45.16 (10% discount rate) |
-| Buy price (USD/share) | **$22.34** (20%/yr price; intrinsic less 40% is $27.10; price $49.49, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$22.34** (20%/yr price; intrinsic less 40% is $27.10; price $49.49, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~10% (2023) → ~5% (2024–25) GAAP; ~13% TTM on ~$5.7B equity before the Q4 2025 charge [Inference from Webull] |
 | $ earned per $1 retained | Fails: GAAP EPS $4.44 (2018) → $1.28 (2025); 9M 2026 $3.58 |

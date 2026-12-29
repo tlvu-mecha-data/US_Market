@@ -1,5 +1,7 @@
 # CCK — Crown Holdings Inc
 
+> **Current buy price: $55.15** (2026-12-29: fair value $78.79 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: aluminium beverage cans and ends (~73% of sales), transit packaging (Signode strapping and protective packaging), food cans and closures in Asia/other |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$79 (unlevered owner earnings to Crown ~$1,060M growing 4%/yr then 3.5%, 10% discount rate; minority stakes valued at ~$1.8B) |
-| Buy price (USD/share) | **$22.48** (highest price for 20% a year, exit 15x; intrinsic less 30% is $55.15; price $118.41, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$22.48** (highest price for 20% a year, exit 15x; intrinsic less 30% is $55.15; price $118.41, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 55, 34, −26, 37, 24, 18, 27% (FY2019–FY2025); 5-year average 15.9% (2021 loss on the tinplate sale) |
 | $ earned per $1 retained | **Fails.** ~11–13c per share FY2016→FY2025/26E on GAAP EPS (dividends only); ~9c on Webull's normalized EPS; tool n/a (paid out more than it earned 2020–25 through buybacks) |

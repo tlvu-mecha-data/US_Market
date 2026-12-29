@@ -1,5 +1,7 @@
 # ARHS — Arhaus, Inc.
 
+> **Current buy price: $4.99** (2026-12-29: fair value $7.13 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (premium home furniture; ~100 showrooms plus online; ~$1.4B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~2.4x the buy price**) |
 | Intrinsic value (USD/share) | $7.13 (10% discount rate) |
-| Buy price (USD/share) | **$4.64** (20%/yr price; intrinsic less 30% is $4.99; price $11.17, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$4.64** (20%/yr price; intrinsic less 30% is $4.99; price $11.17, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 139% avg 2021–25 (equity was near zero before the 2021 IPO); 20% in 2024, 19.6% in 2025 |
 | $ earned per $1 retained | **Fails**: 15.1 cents (2020–25; $364M kept, net income +$55M) |

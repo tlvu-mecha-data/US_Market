@@ -1,5 +1,7 @@
 # Zoetis (ZTS) deep dive
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 **Watch: wait.** Buy price $36.76 (was $63.42). Price $84.35 on Dec 24, 2026. Full 10-year study, Dec 25, 2026. Every source is in the US_Market repo: industries/pharma_biotech/ZTS/research.md.
 
 ## Summary

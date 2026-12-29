@@ -1,5 +1,7 @@
 # KAI — Kadant Inc.
 
+> **Current buy price: $159.15** (2026-12-29: fair value $227.36 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (parts and systems for paper, packaging, recycling and wood processing) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $208.54 |
-| Buy price (USD/share) | **$141.58** (20%-a-year price; intrinsic less 30% is $145.98; close $275.55 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$141.58** (20%-a-year price; intrinsic less 30% is $145.98; close $275.55 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~20% in 2022, ~17% in 2023, ~14% in 2024, ~12% in 2025; equity years approximate |
 | $ earned per $1 retained | ~10 cents (EPS $4.77 in 2020 to $8.65 in 2025 on ~$39.5/share kept); ~13 cents on TTM EPS $9.91. Fails the 20-cent test |

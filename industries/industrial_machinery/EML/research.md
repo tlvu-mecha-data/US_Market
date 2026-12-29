@@ -1,5 +1,7 @@
 # EML — Eastern Co
 
+> **Current buy price: $12.24** (2026-12-29: fair value $17.49 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (vehicle hardware, locks and packaging) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $17.49 |
-| Buy price (USD/share) | **$7.77** (20%-a-year price; close $34.02 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.77** (20%-a-year price; close $34.02 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~7-9% on equity (approximate) |
 | $ earned per $1 retained | Low: profit $9-12M in 2021-23, a loss in 2024 from a unit sale, $7M in 2025 |

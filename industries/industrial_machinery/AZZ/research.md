@@ -1,5 +1,7 @@
 # AZZ — AZZ Inc.
 
+> **Current buy price: $87.07** (2026-12-29: fair value $124.39 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (steel galvanizing and coil coating) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $118.47 |
-| Buy price (USD/share) | **$69.77** (20%-a-year price; intrinsic less 30% is $82.93; close $126.71 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$69.77** (20%-a-year price; intrinsic less 30% is $82.93; close $126.71 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~13% on TTM profit before the JV sale gain (~$167M on ~$1.3B); lower in FY2023-2025 with heavy interest; equity years approximate |
 | $ earned per $1 retained | Not meaningful: the 2022 Precoat purchase and the FY2026 sale of the AVAIL stake reshaped the company. Per-share profit before one-offs rose from ~$2.74 (FY2023) to ~$5.55 TTM as debt was repaid |

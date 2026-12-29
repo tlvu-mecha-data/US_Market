@@ -1,5 +1,7 @@
 # TGLS — Tecnoglass Inc.
 
+> **Current buy price: $28.93** (2026-12-29: fair value $44.51 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (windows, glass and aluminium facades) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $43.32 |
-| Buy price (USD/share) | **$24.85** (20%-a-year price; close $55.94 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$24.85** (20%-a-year price; close $55.94 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~35-47% 2022-23, ~23% 2024-25 (equity approximate); ~13% on the last four quarters |
 | $ earned per $1 retained | ~16 cents (EPS $1.43 in 2021 to $3.42 in 2025 on ~$12.25/share kept). Fails |

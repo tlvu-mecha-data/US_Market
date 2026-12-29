@@ -1,5 +1,7 @@
 # NGVC — Natural Grocers by Vitamin Cottage, Inc.
 
+> **Current buy price: $19.34** (2026-12-29: fair value $27.63 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "Natural Grocers (NGVC) deep dive"): https://claude.ai/artifact/QGJSbZpAQK2HgL9RoHeAsr
 
 | | |
@@ -8,7 +10,7 @@
 | Exchange | NYSE (small cap) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$16.07** (20%-a-year price; intrinsic $27.63) vs $27.88 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$16.07** (20%-a-year price; intrinsic $27.63) vs $27.88 (Webull close 2026-12-21) |
 | Expected return at today's price | about 6.9%/yr |
 | Risk | Medium |
 

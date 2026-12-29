@@ -1,12 +1,14 @@
 # SOLS — Solstice Advanced Materials Inc.
 
+> **Current buy price: $30.77** (2026-12-29: fair value $51.29 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $51.29 |
-| Buy price (USD/share) | **$21.35** (price $71.80 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.35** (price $71.80 on 2026-12-23) |
 | Risk / margin of safety | high, 40% |
 | ROE on start-of-year equity | 7.3% |
 | $ earned per $1 retained | -31.6% |

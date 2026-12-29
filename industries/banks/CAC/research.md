@@ -1,12 +1,14 @@
 # CAC — Camden National Corporation
 
+> **Current buy price: $38.84** (2026-12-29: fair value $51.79 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $51.79 (10% discount rate, normal-cycle ROE 11.5%) |
-| Buy price (USD/share) | **$32.81** (price $52.97 on 2026-12-23; 20%-a-year price $32.81) |
+| Old buy price, before 2026-12-29 (USD/share) | **$32.81** (price $52.97 on 2026-12-23; 20%-a-year price $32.81) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.0% |
 | $ earned per $1 retained (per share, last 5y) | -1.0% — weak: EPS $2.57 (2016) to $3.84 (2025), +$1.27 on ~$19.0 kept per share (~7c); on TTM EPS $5.31 it is +$2.74 (~14c), helped by the 2025 deal. Book per share rose from $25.30 to $41.16 even after a 2022 bond-loss dip. DPS from Webull's annual income statements. |

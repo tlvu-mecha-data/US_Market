@@ -1,5 +1,7 @@
 # GNTX — Gentex Corporation
 
+> **Current buy price: $17.81** (2026-12-29: fair value $25.45 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (auto-dimming mirrors, Full Display Mirror, HomeLink, cameras and sensors; plus premium audio from VOXX, aerospace dimmable windows, fire protection) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-24 (full 10-year deep dive; replaces the lean pass of 2026-12-21) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | $25.45 (10% discount rate); range about $22–30 |
-| Buy price (USD/share) | **$15.08** (20%/yr price; intrinsic less 30% is $17.81). Was $18.98 |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.08** (20%/yr price; intrinsic less 30% is $17.81). Was $18.98 |
 | Price | $19.86 close 2026-12-23; $20.13 on the morning of 2026-12-24, about 33% above the buy price |
 | Expected return at today's price | ~12% a year |
 | Risk / margin of safety | Medium / 30% |

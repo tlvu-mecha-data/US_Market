@@ -158,6 +158,5 @@ assumptions:
   payout_ratio: 0.95              # paid out 105% of profit over ten years; ~5% kept for new stores
   holding_years: 5
   exit_ev_oe: 9                   # price less cash was 5 to 12 times profit each spring 2017-2026, ~8 on average
-  target_return: 0.20
   margin_of_safety: 0.35          # fashion, malls, two leaders aged 84 and 76; offset by no debt and high margins
   buy_price_override:

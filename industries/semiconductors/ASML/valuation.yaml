@@ -117,6 +117,5 @@ assumptions:
   payout_ratio: 0.85               # [Inference] ASML returned more than its net income in 2021-25 (dividends + buybacks EUR 31.4B vs net income EUR 36.5B incl. a debt-free balance sheet); capex rising
   holding_years: 5
   exit_ev_oe: 25                   # [Guess] still a monopoly growing ~8-10% in 5 years; below today's ~45x
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

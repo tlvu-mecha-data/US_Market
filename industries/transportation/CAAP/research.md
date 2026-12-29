@@ -1,5 +1,7 @@
 # CAAP — Corporacion America Airports S.A.
 
+> **Current buy price: $13.64** (2026-12-29: fair value $22.73 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (airport concessions, mostly Argentina) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $22.73 |
-| Buy price (USD/share) | **$13.57** (20%-a-year price; close $24.69 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.57** (20%-a-year price; close $24.69 on 2026-12-19) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~18-25% 2024-2025 (equity approximate; 2024 includes a financial gain) |
 | $ earned per $1 retained | Not reliable: Argentine inflation accounting and currency moves distort per-share history |

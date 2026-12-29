@@ -1,12 +1,14 @@
 # HOMB — Home BancShares, Inc. (Conway, AR)
 
+> **Current buy price: $19.49** (2026-12-29: fair value $25.99 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $25.99 (10% discount rate, normal-cycle ROE 11.0%) |
-| Buy price (USD/share) | **$18.44** (price $25.44 on 2026-12-19; 20%-a-year price $18.44) |
+| Old buy price, before 2026-12-29 (USD/share) | **$18.44** (price $25.44 on 2026-12-19; 20%-a-year price $18.44) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.1% |
 | $ earned per $1 retained (per share, last 5y) | 20.0% — ~20c per share 2020-25 (borderline pass), but 2020 was a provision year; from 2019 ($1.73) the gain is ~$0.68 on ~$7.3 kept (~9c). The high ROA shows up in efficiency more than in growth per share. |

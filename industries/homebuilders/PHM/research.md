@@ -1,12 +1,14 @@
 # PHM — PulteGroup, Inc.
 
+> **Current buy price: $102.76** (2026-12-29: fair value $146.79 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | homebuilders |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $147 (EV / normal owner earnings, 10% discount) |
-| Buy price (USD/share) | **$82** (price $112.00 on 2026-12-21; after 30% MOS $103; 20%-a-year price $81.98) |
+| Old buy price, before 2026-12-29 (USD/share) | **$82** (price $112.00 on 2026-12-21; after 30% MOS $103; 20%-a-year price $81.98) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | ~27% (2021-25) |
 | $ earned per $1 retained | ~13c per share 2019→2025 (24c to the 2024 peak); fails |

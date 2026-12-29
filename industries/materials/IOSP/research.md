@@ -1,5 +1,7 @@
 # IOSP — Innospec Inc.
 
+> **Current buy price: $45.19** (2026-12-29: fair value $64.55 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (specialty chemicals: fuel additives, personal and home care ingredients, oilfield chemicals) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive from the annual reports; replaces the lean study of 22 December) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | **$64.55** base case (range $42.65 bear – $85.74 bull, section 6) |
-| Buy price (USD/share) | **$39.32** (was $58.32). Price on 2026-12-24: $75.88, 93% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$39.32** (was $58.32). Price on 2026-12-24: $75.88, 93% above |
 | Expected return at $75.88 | about 1% a year base if it is sold at 11 times owner earnings, about 8% if today's 16 times holds; −12% bear; 10% bull |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 9.6% in FY2025, 10.5% on the last 12 months; 9.9% average FY2016–25 |

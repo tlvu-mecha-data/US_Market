@@ -1,5 +1,7 @@
 # RYAAY — Ryanair Holdings plc (ADR)
 
+> **Current buy price: $43.01** (2026-12-29: fair value $61.44 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (low-cost airline: Ryanair, Buzz, Malta Air, Lauda) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADR) | $61.44 (10% discount rate) |
-| Buy price (USD/ADR) | **$32.74** (the 20%-a-year price; intrinsic less 30% is ~$43.01; price $58.31, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADR) | **$32.74** (the 20%-a-year price; intrinsic less 30% is ~$43.01; price $58.31, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~17–22% in FY2024–26 [Inference: Webull] |
 | $ earned per $1 retained | n/a (COVID losses FY2021–22); since FY2023 earnings up while most cash went to fleet and buybacks [Inference] |

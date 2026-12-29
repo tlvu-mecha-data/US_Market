@@ -1,5 +1,7 @@
 # GIII — G-III Apparel Group, Ltd.
 
+> **Current buy price: $18.35** (2026-12-29: fair value $28.23 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | apparel_luxury (clothing brands and licenses) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $28.23 |
-| Buy price (USD/share) | **$18.22** (20%/yr price; 35% margin of safety gives $18.35) |
+| Old buy price, before 2026-12-29 (USD/share) | **$18.22** (20%/yr price; 35% margin of safety gives $18.35) |
 | Price | $26.39 (Webull close 2026-12-21), ~45% above buy price, ~6.3%/yr expected |
 | Risk / margin of safety | High / 35% |
 | ROE / retained earnings | TODO: need yearly equity (only Oct 2026 read); profit now well below FY2022-25, so the retained earnings test fails |

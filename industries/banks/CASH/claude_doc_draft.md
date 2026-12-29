@@ -1,6 +1,8 @@
 <!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # Pathward Financial (CASH): 10-year deep dive
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Dec 25, 2026
 
 **Too hard for now.** The reference buy price is **$47.77** (the old buy price was $50.36). The shares closed at $64.39 on Dec 24, 2026, 35% above. At that price we expect about 12% a year if things go normally, and the goal is 20%.

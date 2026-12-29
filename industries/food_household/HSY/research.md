@@ -1,5 +1,7 @@
 # Hershey (HSY) — research
 
+> **Current buy price: $96.17** (2026-12-29: fair value $137.38 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/KCRmQt9UEELAHA3tRG1Kqc
 
 ## 1. The answer

@@ -55,7 +55,6 @@ assumptions:
   payout_ratio: 0.85             # nothing is paid out today; part of yearly cash treated as lost to poor uses
   holding_years: 5
   exit_ev_oe: 9                  # [Guess] tiny franchisor with a shrinking count
-  target_return: 0.20
   margin_of_safety: 0.40
   expected_return_override: 0.056 # data/cases.py: cash is not received on day one
   buy_price_override:

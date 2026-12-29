@@ -1,5 +1,7 @@
 # HubSpot (HUBS) — research
 
+> **Current buy price: $76.27** (2026-12-29: fair value $117.34 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: software (headwind) · Outcome: **Watch, buy price $76.27** (price $160.94, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/Lx2M1usSeR8vG5Vyg4Zrdv
 

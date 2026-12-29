@@ -1,12 +1,14 @@
 # ING — ING Groep N.V. (ADR)
 
+> **Current buy price: $18.46** (2026-12-29: fair value $26.38 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $26.38 (10% discount rate) |
-| Buy price (USD/share) | **$16.80** (price $28.875 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.80** (price $28.875 on 2026-12-22) |
 | Risk / margin of safety | medium, 30 |
 | ROE on start-of-year equity | ROE (Webull, EUR): 2020 4.5%, 2021 8.7%, 2022 7.0%, 2023 14.2%, 2024 12.4%, 2025 12.4%; 5-year average 11.3%. |
 | $ earned per $1 retained | Passes narrowly: 2020-2025 book per share rose about EUR 3.1 and EPS rose EUR 1.48, about 21 cents per euro kept by this rough measure (2020 was a weak COVID year, which flatters it) [Inference]. |

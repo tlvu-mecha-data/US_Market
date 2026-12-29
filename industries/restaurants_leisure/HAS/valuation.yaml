@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.85                # [Fact] dividend $2.80/share (~$395m) + 2026 buyback target $400m
   holding_years: 5
   exit_ev_oe: 15                    # [Guess] strong brand IP but hit-driven, low-growth toys and $2B net debt
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

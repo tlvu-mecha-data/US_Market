@@ -1,5 +1,7 @@
 # ACEL — Accel Entertainment, Inc.
 
+> **Current buy price: $5.29** (2026-12-29: fair value $8.14 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (largest US route operator of video gaming terminals in bars, restaurants and truck stops; ~$1.4B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~5x the buy price**) |
 | Intrinsic value (USD/share) | $8.14 (10% discount rate) |
-| Buy price (USD/share) | **$2.45** (20%/yr price; intrinsic less 35% is $5.29; price $13.09, Webull close 2026-12-21). Debt takes much of the future value, so the 20%-a-year price is very low. |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.45** (20%/yr price; intrinsic less 35% is $5.29; price $13.09, Webull close 2026-12-21). Debt takes much of the future value, so the 20%-a-year price is very low. |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | 27% avg 2021–25 (equity is small after the 2019 SPAC listing and buybacks) |
 | $ earned per $1 retained | **n/a**: window starts in a loss year. Net income $32M (2021) → $51M (2025) on ~$170M kept [Inference: roughly 11 cents, a fail]. |

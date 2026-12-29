@@ -64,6 +64,5 @@ assumptions:
   payout_ratio: 0.85              # growth capex ~$185m/yr above D&A; the rest goes to dividends (~$730m) and buybacks
   holding_years: 5
   exit_ev_oe: 17                  # [Guess] mature casual dining operator; below today's ~23x
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

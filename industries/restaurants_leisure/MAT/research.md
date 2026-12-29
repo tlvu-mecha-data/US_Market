@@ -1,5 +1,7 @@
 # MAT — Mattel, Inc.
 
+> **Current buy price: $7.99** (2026-12-29: fair value $12.30 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (travel and leisure part) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $12.30 |
-| Buy price (USD/share) | **$4.58** (20%-a-year price; close $13.67 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$4.58** (20%-a-year price; close $13.67 on 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | -44% to +148% (2017-2019 losses, 2021 tax benefit); 10-25% in normal recent years |
 | $ earned per $1 retained (per share) | ~11 cents (2016 to 2026 guide); company-wide 16.9c 2020-2025. Fails |

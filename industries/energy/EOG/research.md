@@ -1,12 +1,14 @@
 # EOG — EOG Resources, Inc.
 
+> **Current buy price: $90.70** (2026-12-29: fair value $139.54 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $139.54 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$68.38** (price $143.57 on 2026-12-21; 20%-a-year price $68.38) |
+| Old buy price, before 2026-12-29 (USD/share) | **$68.38** (price $143.57 on 2026-12-21; 20%-a-year price $68.38) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg) | 25.7%  |
 | $ earned per $1 retained | n/a (company, 2020–2025); per share 37c (2020-25; ~51c over 10 years) |

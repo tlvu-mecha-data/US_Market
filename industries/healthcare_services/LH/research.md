@@ -1,5 +1,7 @@
 # Labcorp Holdings Inc. (LH) — research
 
+> **Current buy price: $186.37** (2026-12-29: fair value $266.24 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-21 · Industry: healthcare_services (neutral) · Outcome: **Watch, buy price $132** (price $380.49, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/UkvgAY8jo3m8yi6nYash6Q
 

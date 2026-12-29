@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.70             # small dividend + buybacks; part kept for growth
   holding_years: 5
   exit_ev_oe: 15                 # [Guess] small growing fintech/telecom mix; today ~19x
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

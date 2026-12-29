@@ -1,12 +1,14 @@
 # CINF — Cincinnati Financial Corporation
 
+> **Current buy price: $109.75** (2026-12-29: fair value $146.33 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance (P&C through independent agents; large stock portfolio) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $146.33 (10% discount rate, normal ROE 12%) |
-| Buy price (USD/share) | **$107.01** (price $177.13 on 2026-12-22; 20%-a-year price; intrinsic less 25% $109.75) |
+| Old buy price, before 2026-12-29 (USD/share) | **$107.01** (price $177.13 on 2026-12-22; 20%-a-year price; intrinsic less 25% $109.75) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 15.5% (10-yr 14.3%, worst -3.8% in 2022 on stock losses) |
 | $ earned per $1 retained | 20.7c (2020-2025, passes narrowly) |

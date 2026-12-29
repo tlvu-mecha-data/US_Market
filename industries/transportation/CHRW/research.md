@@ -1,5 +1,7 @@
 # CHRW — C.H. Robinson Worldwide, Inc.
 
+> **Current buy price: $66.89** (2026-12-29: fair value $95.56 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (truck freight brokerage in North America; global ocean and air forwarding) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $95.56 (10% discount rate) |
-| Buy price (USD/share) | **$64.91** (the 20%-a-year price; intrinsic less 30% is ~$66.89; price $144.15, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$64.91** (the 20%-a-year price; intrinsic less 30% is ~$66.89; price $144.15, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~25–40% (asset-light; equity small after buybacks) [Fact: Webull; Inference] |
 | $ earned per $1 retained | Fails: EPS $4.19 (2019) → $4.83 (2025) on ~$17 a share kept ≈ 4c [Inference] |

@@ -1,12 +1,14 @@
 # CDW — CDW Corporation
 
+> **Current buy price: $92.04** (2026-12-29: fair value $131.48 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $131.48 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$66.85** (price $180.30 on 2026-12-17; 20%-a-year price $66.85) |
+| Old buy price, before 2026-12-29 (USD/share) | **$66.85** (price $180.30 on 2026-12-17; 20%-a-year price $66.85) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 80.2%  |
 | $ earned per $1 retained | 25.6% per $1 retained (company, 2020–2025); company basis 26c (passes) |

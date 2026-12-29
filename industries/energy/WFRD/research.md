@@ -1,5 +1,7 @@
 # WFRD — Weatherford International
 
+> **Current buy price: $50.14** (2026-12-29: fair value $77.14 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (oilfield services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $77.14 |
-| Buy price (USD/share) | **$35.00** (20%-a-year price; close $82.47 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$35.00** (20%-a-year price; close $82.47 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~20-25% 2023-25 on rebuilt equity (approximate) |
 | $ earned per $1 retained | Not meaningful: equity was reset by the 2019 bankruptcy |

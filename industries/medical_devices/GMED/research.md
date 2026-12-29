@@ -1,5 +1,7 @@
 # GMED — Globus Medical, Inc.
 
+> **Current buy price: $64.83** (2026-12-29: fair value $92.62 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices (spine and orthopedic implants, surgical robots and navigation) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$91 (tool DCF, growth 7% then 5%, 10% discount) |
-| Buy price (USD/share) | **$53.76** (highest price for 20%/yr; intrinsic less 30% = $63.59). Price $79.20 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$53.76** (highest price for 20%/yr; intrinsic less 30% = $63.59). Price $79.20 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 5-yr avg 8.6%; 2025 12.9% |
 | $ earned per $1 retained | **~12c on all capital → fails** (equity $1.40B → $4.57B 2019-2025, mostly $2.2B of shares issued for NuVasive; net income $155m → $538m) |

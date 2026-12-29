@@ -1,5 +1,7 @@
 # THRM — Gentherm Incorporated
 
+> **Current buy price: $14.35** (2026-12-29: fair value $22.08 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (car seat comfort systems) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $22.08 |
-| Buy price (USD/share) | **$10.38** (20%/yr price; 35% margin of safety gives $14.35) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.38** (20%/yr price; 35% margin of safety gives $14.35) |
 | Price | $28.16 (Webull close 2026-12-21), ~2.7x the buy price, ~0.4%/yr expected |
 | Risk / margin of safety | High / 35% |
 | ROE / retained earnings | TODO: need yearly equity (only Sep 2026 read); net income fell from $93M (2021) to $18M (2025), so the retained earnings test fails |

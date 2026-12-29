@@ -50,7 +50,6 @@ assumptions:
   payout_ratio: 0.6
   holding_years: 5
   exit_ev_oe: 18
-  target_return: 0.2
   margin_of_safety: 0.25
   buy_price_override: null
 financial:
@@ -64,5 +63,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.7              # [Inference] ~17-18x year-5 EPS at ~9.5% ROE; trades at P/B 1.86 now
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.25    # low risk (regulated water)

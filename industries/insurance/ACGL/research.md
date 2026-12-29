@@ -1,5 +1,7 @@
 # ACGL — Arch Capital Group Ltd.
 
+> **Current buy price: $65.34** (2026-12-29: fair value $93.34 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance (specialty insurance, reinsurance, US mortgage insurance) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study of Dec 18) |
 | Status | **Watch** (wait) |
 | Value (USD/share) | $93.34 base (bear $63.90, bull $126.10), for someone happy with 10% a year |
-| Buy price (USD/share) | **$63.97** (was $85.89). Price $103.32 at the 2026-12-24 close, 62% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$63.97** (was $85.89). Price $103.32 at the 2026-12-24 close, 62% above |
 | Risk / margin of safety | Medium / 30%. The 20%-a-year rule ($63.97) and the margin ($65.34) give almost the same price |
 | ROE on start-of-year common equity | 35.6% / 23.8% / 21.8% in 2023 / 2024 / 2025; ten-year average 16.8%, or 15.8% without the 2023 tax credit; 12.3% in 2016–22. **13% normal from here** |
 | $ earned per $1 retained (per share) | $0.20 to 2025's peak profit, **$0.14** on normal profit. Fails the $0.20 test on normal profit |

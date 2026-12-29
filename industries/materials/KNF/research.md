@@ -1,5 +1,7 @@
 # KNF — Knife River Corporation
 
+> **Current buy price: $32.69** (2026-12-29: fair value $46.71 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (aggregates, ready-mix concrete, asphalt and road building) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $46.71 |
-| Buy price (USD/share) | **$17.63** (20%-a-year price; intrinsic less 30% is $32.69; close $51.56 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.63** (20%-a-year price; intrinsic less 30% is $32.69; close $51.56 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (4y avg) | 13.0% (equity years approximate) |
 | $ earned per $1 retained | 4c (2021-25, tool): fails; the 2025 Strata deal has not yet lifted profit |

@@ -1,5 +1,7 @@
 # MHK — Mohawk Industries, Inc.
 
+> **Current buy price: $102.24** (2026-12-29: fair value $146.06 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (flooring: carpet, rugs, ceramic tile, laminate, wood, vinyl; GICS household durables) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $146.06 (10% discount rate) |
-| Buy price (USD/share) | **$71.24** (20%/yr price; intrinsic less 30% is $102.24; price $134.43, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$71.24** (20%/yr price; intrinsic less 30% is $102.24; price $134.43, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~6.5% TTM, ~4–6% 2024–25, 13% at the 2021 peak [Inference from Webull net income, equity ~$8B]. Below our 15% bar |
 | $ earned per $1 retained | Fails: no dividend, so all profit kept; EPS $11.47 (2018) → ~$8.55 TTM |

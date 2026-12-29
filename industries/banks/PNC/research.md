@@ -1,12 +1,14 @@
 # PNC — The PNC Financial Services Group, Inc.
 
+> **Current buy price: $138.86** (2026-12-29: fair value $198.37 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-19 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $198.37 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$137.62** (price $199.09 on 2026-12-18; 20%-a-year price $137.62) |
+| Old buy price, before 2026-12-29 (USD/share) | **$137.62** (price $199.09 on 2026-12-18; 20%-a-year price $137.62) |
 | Risk / margin of safety | medium, 30% |
 | **ROA, the main test for a bank** | 1.18% in a middle year, 1.26% average 2016–25, worst 1.01% (2023), at least 1% in 10 of 10 years, 1.31% so far in 2026. No. 6 of 14 banks in its group (US over $100B). **Average: every year above 1%, but 2020 was lifted by selling BlackRock** ([comparison](../roa_comparison.md), 2026-12-29) |
 | ROE on start-of-year equity (5y avg) | 10.9%  |

@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.75               # dividend ~$1.40-2.10 + buybacks ~$600-800M a year ($2.5B authorized to end-2029)
   holding_years: 5
   exit_ev_oe: 15                   # [Guess] can makers trade ~9-10x EBITDA in normal times
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

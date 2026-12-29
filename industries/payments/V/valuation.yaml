@@ -172,6 +172,5 @@ assumptions:
   payout_ratio: 0.95            # [Inference] OE already deducts maintenance capex and acquisitions; Visa paid out 100–110% of net income FY2022–26
   holding_years: 5
   exit_ev_oe: 22                # [Guess] below Visa's lowest year-end P/E since 2019 (~25x in FY2022; low ~24x Oct 2022)
-  target_return: 0.20
   margin_of_safety:             # blank → 30% (medium risk)
   buy_price_override:

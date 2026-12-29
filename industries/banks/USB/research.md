@@ -1,5 +1,7 @@
 # USB — U.S. Bancorp
 
+> **Current buy price: $47.94** (2026-12-29: fair value $68.49 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Minneapolis; about $703B of assets, fifth-largest US bank; 2,075 branches in 26 states; a large payments business) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study of Dec 19) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$68.49** base (bear $48.95, bull $82.43), for someone happy with 10% a year. The simpler one-step formula gives $62.52 |
-| Buy price (USD/share) | **$40.85** (was $40.99). Price $53.56 at the 2026-12-24 close, 31% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$40.85** (was $40.99). Price $53.56 at the 2026-12-24 close, 31% above |
 | Risk / margin of safety | Medium / 30%. The margin gives $47.94, the 20%-a-year rule gives $40.85, and the lower one counts |
 | ROE on start-of-year common book | 11.4% / 12.2% / 13.9% in 2023 / 2024 / 2025; **13.4%** a year over 2016–25; normal now **~14%** on reported book |
 | $ earned per $1 retained | **$0.07** per share over 2015–25, $0.09 on our normal profit. Fails the $0.20 test |

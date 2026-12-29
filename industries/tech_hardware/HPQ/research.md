@@ -1,5 +1,7 @@
 # HP Inc. (HPQ) — research
 
+> **Current buy price: $20.80** (2026-12-29: fair value $29.72 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: tech hardware (headwind) · Outcome: **Watch, buy price $12.20** (price $31.09, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/2U4XzjFYNkhsBV8w2PFfx7
 

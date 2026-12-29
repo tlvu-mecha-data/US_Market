@@ -1,12 +1,14 @@
 # TPB — Turning Point Brands, Inc.
 
+> **Current buy price: $39.73** (2026-12-29: fair value $61.13 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (rolling papers, chewing tobacco, nicotine pouches) |
 | Exchange | NYSE (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$30.00** (20%-a-year price; intrinsic $61.13) vs $55.27 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$30.00** (20%-a-year price; intrinsic $61.13) vs $55.27 (Webull close 2026-12-21) |
 | Expected return at today's price | about 6.6%/yr |
 | Risk | High |
 

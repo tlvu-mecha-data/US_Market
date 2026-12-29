@@ -1,12 +1,14 @@
 # PLD — Prologis, Inc.
 
+> **Current buy price: $50.68** (2026-12-29: fair value $67.58 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $67.58 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$47.72** (price $128.76 on 2026-12-21; 20%-a-year price $47.72) |
+| Old buy price, before 2026-12-29 (USD/share) | **$47.72** (price $128.76 on 2026-12-21; 20%-a-year price $47.72) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 7.6%  |
 | $ earned per $1 retained | 111.7% per $1 retained (company, 2020–2025); n/a for REITs (pay out ~all taxable income); FFO-proxy per share +9%/yr over 5 yrs |

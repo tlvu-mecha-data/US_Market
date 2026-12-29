@@ -1,5 +1,7 @@
 # ServiceNow (NOW) — research
 
+> **Current buy price: $54.35** (2026-12-29: fair value $83.62 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $50.91** (price $78.59, Webull close 2026-12-21, after a 5-for-1 split)
 Claude Doc: https://claude.ai/artifact/SnDFdUEA95vRasJX9UnHno
 

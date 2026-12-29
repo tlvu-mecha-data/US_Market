@@ -162,6 +162,5 @@ assumptions:
   payout_ratio: 0.55               # [Fact] free cash flow was 56% of net income over 10 years (55% over 5); capex to rise 2026-28
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] TSMC traded at 15-25x earnings over the decade; Taiwan risk keeps it below great US compounders
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk: Taiwan
   buy_price_override:

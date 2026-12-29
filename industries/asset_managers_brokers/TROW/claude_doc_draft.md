@@ -2,6 +2,8 @@
      Make it after 2026-12-25 00:00 UTC, put its link in research.md, then delete this file. -->
 # T. Rowe Price (TROW) deep dive
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 December 24, 2026 · Duet research, asset managers list · full 10-year deep dive
 
 ## Verdict

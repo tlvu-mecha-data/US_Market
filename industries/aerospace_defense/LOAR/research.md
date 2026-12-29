@@ -1,5 +1,7 @@
 # LOAR — Loar Holdings Inc.
 
+> **Current buy price: $33.22** (2026-12-29: fair value $47.45 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense (niche aircraft parts) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $40.45 |
-| Buy price (USD/share) | **$26.68** (20%-a-year price; intrinsic less 30% is $28.32; close $80.80 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.68** (20%-a-year price; intrinsic less 30% is $28.32; close $80.80 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~2% (2024), ~7% (2025): equity is mostly IPO cash spent on deals |
 | $ earned per $1 retained | not meaningful: growth comes from new shares (2024 IPO) and debt, not retained profit |

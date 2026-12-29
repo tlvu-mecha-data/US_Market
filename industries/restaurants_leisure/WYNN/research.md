@@ -1,5 +1,7 @@
 # WYNN — Wynn Resorts, Limited
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (luxury casino resorts: Wynn Palace and Wynn Macau via ~72%-owned Wynn Macau Ltd, Wynn Las Vegas, Encore Boston Harbor; Wynn Al Marjan Island, UAE, under construction) |

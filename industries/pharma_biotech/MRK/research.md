@@ -1,12 +1,14 @@
 # MRK — Merck & Co., Inc.
 
+> **Current buy price: $43.21** (2026-12-29: fair value $72.01 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $72.01 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$32.67** (price $136.02 on 2026-12-18; 20%-a-year price $32.67) |
+| Old buy price, before 2026-12-29 (USD/share) | **$32.67** (price $136.02 on 2026-12-18; 20%-a-year price $32.67) |
 | Risk / margin of safety | high, 40% |
 | ROE on start-of-year equity (5y avg) | 35.1%  |
 | $ earned per $1 retained | 84.8% per $1 retained (company, 2020–2025); per share 44c (2020-25, from a deal-hit 2020-21 base) |

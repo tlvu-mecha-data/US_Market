@@ -1,5 +1,7 @@
 # ULTA — Ulta Beauty, Inc.
 
+> **Current buy price: $364.41** (2026-12-29: fair value $520.59 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (specialty: beauty; retail study row 62f) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $521 |
-| Buy price (USD/share) | **$362** (price $620.21, Webull close 2026-12-17; ~$638.55 intraday 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$362** (price $620.21, Webull close 2026-12-17; ~$638.55 intraday 2026-12-18) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 36–81% every normal year FY2018–26 (9% in FY2021, COVID); 46% FY2026 |
 | $ earned per $1 retained | 75c FY2017–26 (pass); 66c FY2020–26; negative FY2023–26 (profit fell) |

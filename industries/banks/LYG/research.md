@@ -1,12 +1,14 @@
 # LYG — Lloyds Banking Group plc (ADR)
 
+> **Current buy price: $3.40** (2026-12-29: fair value $4.86 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $4.62 (10% discount rate) |
-| Buy price (USD/share) | **$3.14** (price $4.705 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.14** (price $4.705 on 2026-12-22) |
 | Risk / margin of safety | medium, 30 |
 | ROE on start-of-year equity | ROE (Webull, GBP): 2020 2.7%, 2021 11.5%, 2022 8.1%, 2023 12.0%, 2024 9.5%, 2025 9.9%; 5-year average 9.3%. |
 | $ earned per $1 retained | Passes on paper (21 cents) only because 2020 was a COVID loss-provision year; 2021-2025 EPS fell slightly while book rose [Inference]. Real test: fail. |

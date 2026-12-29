@@ -46,5 +46,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 2.0              # [Inference] ~13x year-5 EPS at 15% ROE; trades at 3.5x book now
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35    # high: used-truck prices and freight cycle, $7.2B debt

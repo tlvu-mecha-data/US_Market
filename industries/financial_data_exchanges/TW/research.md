@@ -1,5 +1,7 @@
 # TW — Tradeweb Markets Inc.
 
+> **Current buy price: $47.40** (2026-12-29: fair value $67.71 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | financial_data_exchanges (electronic bond, swap and money-market trading venues) |

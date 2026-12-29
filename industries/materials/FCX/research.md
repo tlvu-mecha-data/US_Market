@@ -1,5 +1,7 @@
 # FCX — Freeport-McMoRan Inc.
 
+> **Current buy price: $14.05** (2026-12-29: fair value $23.41 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (copper mining) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $23.41 |
-| Buy price (USD/share) | **$12.63** (close $51.53 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.63** (close $51.53 on 2026-12-21) |
 | Risk / margin of safety | High / 40% (copper price taker, Indonesia) |
 | ROE on start-of-year equity (5y avg) | 20.5% (42% in 2021 boom; 11-12% in 2023-25): passes only because of 2021 |
 | $ earned per $1 retained | 21c from the 2020 low (tool); ~3c per share from 2017 or 2018: fails on a whole cycle |

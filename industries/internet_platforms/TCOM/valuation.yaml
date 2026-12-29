@@ -58,7 +58,7 @@ assumptions:
   payout_ratio: 1.0
   holding_years: 5
   exit_ev_oe: 12                   # same as EDU, TAL and YMM
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 29.63        # data/value_model.py: 20% a year with $1.2B a year paid out and the rest of the cash staying inside
+  intrinsic_value_override: 51.78   # research.md: base case; value less 40% is $31.07
+  buy_price_override:
   expected_return_override: 0.10   # same model at $43.20; the tool counts spare cash as received on day one

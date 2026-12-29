@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.85              # 15% goes to small purchases, as it always has
   holding_years: 5
   exit_ev_oe: 9                   # [Guess] small middleman with large rivals
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

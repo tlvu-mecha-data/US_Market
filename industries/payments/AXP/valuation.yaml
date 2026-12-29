@@ -53,5 +53,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 4.5              # [Guess] ≈ 13x year-5 earnings; AXP's year-end P/B 2016-2026 ranged 3.1-7.9x (median ~4.5x), P/E 11-24x
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35    # [Guess] 30% default + 5 points: a lender (credit cycle, 9x leverage), open regulatory orders, 10% rate-cap bill in Congress

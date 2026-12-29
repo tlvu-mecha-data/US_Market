@@ -1,5 +1,7 @@
 # UNP — Union Pacific
 
+> **Current buy price: $88.33** (2026-12-29: fair value $135.89 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $136 standalone (bull ~$180 with 26x exit and full merger synergies) |
-| Buy price (USD/share) | **$87** (price $278.78, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$87** (price $278.78, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium, raised to 35% for the Norfolk Southern purchase |
 | ROE on start-of-year equity | 24–52% 2017–25; 42.3% in 2025 (inflated: debt-funded buybacks shrank equity) |
 | $ earned per $1 retained | 9c company totals 2016–25, 15c per share (fails 20c); 4c / 9c for 2021–25 |

@@ -1,5 +1,7 @@
 # ESE — ESCO Technologies Inc.
 
+> **Current buy price: $121.21** (2026-12-29: fair value $173.16 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (aerospace and Navy parts, test and shielding equipment, utility grid test tools) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $173 |
-| Buy price (USD/share) | **$112** (price $225.25 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$112** (price $225.25 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~9% average (much goodwill from buying businesses) [Fact via Webull] |
 | $ earned per $1 retained | ~20 cents FY2022-2026, right at the hurdle |

@@ -1,5 +1,7 @@
 # H World Group (HTHT, ADS) — research
 
+> **Current buy price: $34.34** (2026-12-29: fair value $57.24 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Outcome: **Watch**, buy price **$32.43** per ADS (price $52.57, Dec 21 close) · Risk: high (MOS 40%) · Industry: hotels
 
 Lean deep dive (Duet, consumer discretionary lane). Numbers: Webull statements (RMB). 1 ADS = 10 shares. FX ~RMB7.10/USD [Inference].

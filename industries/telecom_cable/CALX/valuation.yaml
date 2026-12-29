@@ -6,7 +6,7 @@ name: "Calix, Inc."
 industry: "telecom_cable"
 type: operating
 status: too_hard
-too_hard_reason: "unpredictable cash flow: revenue fell 20% in 2024 ($1,040M -> $832M) when small internet providers paused buying, then rose 20%+; demand tied to government rural broadband money (BEAD); GAAP ROE ~2% (2022-25), retained earnings test negative; heavy stock pay. Reference 20%-a-year price $16 vs $36.05."
+too_hard_reason: "unpredictable cash flow: revenue fell 20% in 2024 ($1,040M -> $832M) when small internet providers paused buying, then rose 20%+; demand tied to government rural broadband money (BEAD); GAAP ROE ~2% (2022-25), retained earnings test negative; heavy stock pay. Reference price $16.00 (fair value less margin) vs $36.05."
 risk: high                 # broadband equipment + cloud software for small/rural internet providers; customers' spending is cyclical
                            # and tied to government rural broadband money; thin GAAP profit; heavy stock pay
 tailwind: headwind
@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.80
   holding_years: 5
   exit_ev_oe: 20                 # [Guess] growing software-like mix; today ~39x
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

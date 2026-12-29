@@ -1,5 +1,7 @@
 # SFM — Sprouts Farmers Market
 
+> **Current buy price: $40.25** (2026-12-29: fair value $61.92 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (food retail; consumer staples study row 60h) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $62 (bear ~$48, bull ~$75) |
-| Buy price (USD/share) | **$35.50** (price $47.36, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$35.50** (price $47.36, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | 23–50% every year 2017–25; 39.6% in 2025; ~24% on normal earnings |
 | $ earned per $1 retained | 37c company totals 2020–25 (pass); ~34c from 2019 to normal earnings (pass) |

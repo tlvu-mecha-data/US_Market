@@ -1,5 +1,7 @@
 # ATI — ATI Inc.
 
+> **Current buy price: $33.44** (2026-12-29: fair value $55.73 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (titanium and nickel alloys, forgings for aerospace and defense) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $55.73 (mid-cycle) |
-| Buy price (USD/share) | **$26.73** (20%-a-year price; close $216.01 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.73** (20%-a-year price; close $216.01 on 2026-12-19) |
 | Risk / margin of safety | High / 40% (cyclical; $1.57B loss in 2020) |
 | ROE on start-of-year equity (5y avg) | 30.4%, inflated by equity shrunk by the 2020 write-downs; ~21% in 2024-25 |
 | $ earned per $1 retained | n/a (window starts in a loss year); EPS $1.85 (2019) → $2.85 (2025) while buying back shares |

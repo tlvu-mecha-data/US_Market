@@ -1,5 +1,7 @@
 # ATS — ATS Corporation
 
+> **Current buy price: $11.30** (2026-12-29: fair value $17.39 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (factory automation systems) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $15.09 |
-| Buy price (USD/share) | **$6.58** (20%-a-year price; close $18.28 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.58** (20%-a-year price; close $18.28 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~12% FY2023-24, negative FY2025, ~4% FY2026 (equity approximate) |
 | $ earned per $1 retained | Fails: EPS CAD 1.97 in FY2024 vs 0.73 in FY2026 and losses since |

@@ -1,5 +1,7 @@
 # PLNT — Planet Fitness, Inc.
 
+> **Current buy price: $41.37** (2026-12-29: fair value $63.64 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (travel and leisure part) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $64 |
-| Buy price (USD/share) | **$30.50** (20%-a-year price; close $53.76 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$30.50** (20%-a-year price; close $53.76 on 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | Not meaningful (equity negative). ROA 7.1% |
 | $ earned per $1 retained (per share) | ~16 cents 2019→2025 (~19 on TTM); ~7 cents counting ~$0.8B new debt. Fails |

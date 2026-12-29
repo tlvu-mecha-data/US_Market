@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.50               # [Guess] half of owner earnings needed for growth capex in a capital-heavy business
   holding_years: 5
   exit_ev_oe: 10                   # [Guess] memory makers trade low on normal earnings
-  target_return: 0.20
   margin_of_safety: 0.45           # high risk: commodity peak, legal, China
   buy_price_override:

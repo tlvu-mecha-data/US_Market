@@ -1,12 +1,14 @@
 # RHHBY — Roche Holding AG (ADR, 1 ADR = 1/8 share)
 
+> **Current buy price: $27.23** (2026-12-29: fair value $36.31 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (medicines ~75%, diagnostics ~25%) |
 | Listing | US over-the-counter ADR; main listing SIX Swiss Exchange |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$20.79** per ADR (20%-a-year price; intrinsic $36.31) vs $58.27 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$20.79** per ADR (20%-a-year price; intrinsic $36.31) vs $58.27 (Webull close 2026-12-21) |
 | Expected return at today's price | about -2%/yr |
 | Risk | Low |
 

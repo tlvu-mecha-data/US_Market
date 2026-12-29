@@ -1,5 +1,7 @@
 # UAL — United Airlines Holdings, Inc.
 
+> **Current buy price: $48.56** (2026-12-29: fair value $74.71 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (airline: hubs Chicago, Denver, Houston, Newark, San Francisco, Washington Dulles, LA; largest US international network) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $74.71 (10% discount rate, mid-cycle) |
-| Buy price (USD/share) | **$8.80** (20%-a-year price; intrinsic less 35% is $48.56; price $106.51, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.80** (20%-a-year price; intrinsic less 35% is $48.56; price $106.51, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~20–25% 2023–25; losses 2020–21 [Inference] |
 | $ earned per $1 retained | Fails: EPS $11.58 (2019) → $10.21 (2025); $9B of losses 2020–21; shares 260M → 329M (sold in 2020) [Fact: Webull] |

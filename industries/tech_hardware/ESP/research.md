@@ -1,5 +1,7 @@
 # ESP — Espey Mfg. & Electronics Corp.
 
+> **Current buy price: $29.62** (2026-12-29: fair value $49.37 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (rugged power supplies and transformers for military and industrial equipment) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $49.37 |
-| Buy price (USD/share) | **$26.93** (price $41.55 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.93** (price $41.55 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~18% on $0.06B equity [Inference from Webull] |
 | $ earned per $1 retained | Passes: net income rose every year from $3.7M (FY2023) to $11.2M (FY2026) with no debt |

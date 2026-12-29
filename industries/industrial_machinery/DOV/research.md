@@ -1,5 +1,7 @@
 # DOV — Dover Corporation
 
+> **Current buy price: $131.28** (2026-12-29: fair value $187.54 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (five segments: engineered products, clean energy and fueling, imaging and marking, pumps and process solutions incl. biopharma connectors, climate and sustainability tech incl. CO2 refrigeration and heat exchangers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $187.54 (10% discount rate) |
-| Buy price (USD/share) | **$121.60** (20%-a-year price; intrinsic less 30% is $131.28; price $197.36, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$121.60** (20%-a-year price; intrinsic less 30% is $131.28; price $197.36, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~14–20% GAAP continuing [Inference] |
 | $ earned per $1 retained | Fails: EPS $4.61 (2019) → $7.97 (2025, continuing) on ~$32 a share retained ≈ 11c; ~14c on adjusted EPS [Inference] |

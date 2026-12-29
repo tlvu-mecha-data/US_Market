@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.9                # dividend $1.88/share (~$37M) is above normal earnings; buybacks $25M authorized
   holding_years: 5
   exit_ev_oe: 16                   # [Guess] ~25x today; foodservice distributors ~15-20x
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

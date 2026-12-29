@@ -1,12 +1,14 @@
 # ZTS — Zoetis Inc.
 
+> **Current buy price: $37.40** (2026-12-29: fair value $62.33 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (medicines, vaccines and tests for pets and farm animals) |
 | Exchange | NYSE |
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the Dec 21 lean note) |
 | Status | **Watch: wait** |
-| Buy price (USD/share) | **$36.76** (was $63.42). Price $84.35 on Dec 24, more than twice as high |
+| Old buy price, before 2026-12-29 (USD/share) | **$36.76** (was $63.42). Price $84.35 on Dec 24, more than twice as high |
 | Intrinsic value (USD/share) | **~$62** base · ~$25 weak case · ~$93 good case |
 | Expected return at $84.35 | ~4% a year (~9% if today's multiple holds; about −10% in the weak case, 15% in the good one) |
 | Risk / margin of safety | high / 40%. The 20%-a-year rule sets the price |

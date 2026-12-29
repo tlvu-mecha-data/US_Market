@@ -1,12 +1,14 @@
 # AON — Aon plc
 
+> **Current buy price: $159.25** (2026-12-29: fair value $212.34 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance (broker and consulting) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $212.34 (10% discount rate) |
-| Buy price (USD/share) | **$138.17** (price $319.74 on 2026-12-22; 20%-a-year price; intrinsic less 25% $159.25) |
+| Old buy price, before 2026-12-29 (USD/share) | **$138.17** (price $319.74 on 2026-12-22; 20%-a-year price; intrinsic less 25% $159.25) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | not meaningful (equity negative in 2022-23 after buybacks) |
 | $ earned per $1 retained | n/a (paid out more than it earned for years; growth now bought with debt, e.g. NFP 2024) |

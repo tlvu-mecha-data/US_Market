@@ -6,7 +6,7 @@ name: "RH"
 industry: "retail"
 type: operating
 status: too_hard
-too_hard_reason: "Debt-funded buybacks left $3.28B of debt and $116M of equity; owner earnings ~$180M cannot carry the ~$4.3B enterprise value; 20%-a-year price below zero"
+too_hard_reason: "Debt-funded buybacks left $3.28B of debt and $116M of equity; owner earnings ~$180M cannot carry the ~$4.3B enterprise value; too much debt for a dependable price"
 risk: high                 # luxury home furniture sold through large "Galleries" with restaurants, catalogs (Sourcebooks) and online;
                            # founder-CEO Gary Friedman controls strategy; expanding into Europe and hospitality [Reference]
 tailwind: negative         # high-end furniture tied to home sales, weak since 2022; tariffs on imports [Inference]
@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.50               # no dividend; cash to new Galleries and debt
   holding_years: 5
   exit_ev_oe: 14
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

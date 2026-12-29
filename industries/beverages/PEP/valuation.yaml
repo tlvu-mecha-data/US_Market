@@ -120,6 +120,5 @@ assumptions:
   payout_ratio: 0.85               # [Inference] dividends ~$7.9B + buybacks ~$1.0B vs free cash ~$9-10B
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] PEP's usual range ~18-24x; below today's ~22x
-  target_return: 0.20
   margin_of_safety: 0.35           # medium-high risk
   buy_price_override:

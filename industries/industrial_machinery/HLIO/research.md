@@ -1,5 +1,7 @@
 # HLIO — Helios Technologies, Inc.
 
+> **Current buy price: $33.55** (2026-12-29: fair value $47.93 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (hydraulic valves and electronic controls) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $47.64 |
-| Buy price (USD/share) | **$26.88** (20%-a-year price; close $45.95 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.88** (20%-a-year price; close $45.95 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~12% 2022, ~4% 2023, ~4% 2024, ~5% 2025 (equity approximate) |
 | $ earned per $1 retained | ~12 cents: EPS $0.44 (2020) to $1.45 (2025) on ~$8.3/share kept. Fails |

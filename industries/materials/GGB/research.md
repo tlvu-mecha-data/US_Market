@@ -1,5 +1,7 @@
 # GGB — Gerdau S.A. (ADS)
 
+> **Current buy price: $3.52** (2026-12-29: fair value $5.87 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (long steel: rebar, beams, special bar for cars; Brazil, US/Canada, South America) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADS) | $5.83 |
-| Buy price (USD/ADS) | **$2.86** (the 20%-a-year price; intrinsic less 40% is $3.50; price $4.33, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$2.86** (the 20%-a-year price; intrinsic less 40% is $3.50; price $4.33, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not computed (annual equity not pulled); ~0.8x book at BRL 54.7B equity [Fact: Webull Sep 2026] |
 | $ earned per $1 retained | Fails on our reading: profit fell from BRL 15.5B (2021) to 1.4B (2025) while equity grew [Inference] |

@@ -1,12 +1,14 @@
 # KTB — Kontoor Brands, Inc.
 
+> **Current buy price: $41.38** (2026-12-29: fair value $63.66 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | apparel_luxury |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $63.66 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$27.14** (price $72.56 on 2026-12-18; 20%-a-year price $27.14) |
+| Old buy price, before 2026-12-29 (USD/share) | **$27.14** (price $72.56 on 2026-12-18; 20%-a-year price $27.14) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg) | 122.4%  |
 | $ earned per $1 retained | 64.4% per $1 retained (company, 2020–2025); per share 27c (2020-25; passes) |

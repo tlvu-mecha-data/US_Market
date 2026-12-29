@@ -1,5 +1,7 @@
 # VMC — Vulcan Materials Company
 
+> **Current buy price: $101.54** (2026-12-29: fair value $145.05 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (aggregates) |

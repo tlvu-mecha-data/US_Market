@@ -1,5 +1,7 @@
 # EZPW — EZCORP, Inc.
 
+> **Current buy price: $22.69** (2026-12-29: fair value $34.90 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $35 |
-| Buy price (USD/share) | **$13.69** (20%-a-year price; close $23.38 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.69** (20%-a-year price; close $23.38 on 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE | 11-15% FY2024-26; below 8% FY2017-23 |
 | $ earned per $1 retained (per share) | ~27 cents FY2017-FY2026 (no dividends). Passes, late |

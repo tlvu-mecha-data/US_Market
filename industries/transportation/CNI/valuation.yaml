@@ -64,6 +64,5 @@ assumptions:
   payout_ratio: 0.85               # [Fact-based] dividends + buybacks ~ 100% of net income FY2021-25, partly debt-funded
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] railroads usually ~18-25x unlevered owner earnings
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

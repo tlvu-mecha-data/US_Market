@@ -1,12 +1,14 @@
 # CNOB — ConnectOne Bancorp, Inc.
 
+> **Current buy price: $17.49** (2026-12-29: fair value $24.99 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $24.99 (10% discount rate, normal-cycle ROE 8.5%) |
-| Buy price (USD/share) | **$17.31** (price $26.20 on 2026-12-22; 20%-a-year price $17.31) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.31** (price $26.20 on 2026-12-22; 20%-a-year price $17.31) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 8.4% |
 | $ earned per $1 retained (per share, last 5y) | -1.8% per $1 retained |

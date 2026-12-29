@@ -1,5 +1,7 @@
 # ARCO — Arcos Dorados Holdings Inc.
 
+> **Current buy price: $5.03** (2026-12-29: fair value $8.39 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (McDonald's master franchisee, Latin America and the Caribbean) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $8.39 (11% discount rate, owner earnings ~$175m growing 6%/yr in dollars) |
-| Buy price (USD/share) | **$2.23** (the 20%-a-year price; intrinsic less 40% is $5.03). Price $6.39, Webull close 2026-12-17 ($6.46 intraday 12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.23** (the 20%-a-year price; intrinsic less 40% is $5.03). Price $6.39, Webull close 2026-12-17 ($6.46 intraday 12-18) |
 | Risk / margin of safety | High / 40% |
 | Expected return at today's price | ~7% a year in US dollars |
 | ROE on start-of-year equity | 23% (2021), 64% (2022), 56% (2023), 29% (2024), 42% (2025; ~25% without the Brazil tax credit); TTM ~18%. Equity is small and shrinks with currencies, which flatters ROE |

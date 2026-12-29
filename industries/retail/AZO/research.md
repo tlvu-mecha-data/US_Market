@@ -1,5 +1,7 @@
 # AZO — AutoZone
 
+> **Current buy price: $2,084.44** (2026-12-29: fair value $2,977.78 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (auto parts; retail study row 62c) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $2,978 |
-| Buy price (USD/share) | **$1,634** (price $2,962.94, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$1,634** (price $2,962.94, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium / 30% (business low risk; debt-funded buybacks, falling return on new capital) |
 | ROE on start-of-year equity | Not usable: equity negative every year FY2017–26 (−$2.5B at 29 Aug 2026). Return on capital used instead |
 | Return on capital (start of year) | 41–105% every year FY2018–26; 53% in FY2026 (after-tax EBIT ÷ debt + equity − cash, leases excluded) |

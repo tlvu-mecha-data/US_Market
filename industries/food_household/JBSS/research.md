@@ -1,12 +1,14 @@
 # JBSS — John B. Sanfilippo & Son, Inc.
 
+> **Current buy price: $37.70** (2026-12-29: fair value $53.86 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (nuts and snack mixes) |
 | Exchange | Nasdaq (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$26.80** (20%-a-year price; intrinsic $53.86) vs $57.58 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$26.80** (20%-a-year price; intrinsic $53.86) vs $57.58 (Webull close 2026-12-21) |
 | Expected return at today's price | about 4%/yr |
 | Risk | Medium |
 

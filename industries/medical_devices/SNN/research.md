@@ -1,12 +1,14 @@
 # SNN — Smith & Nephew plc (ADR, 1 ADR = 2 shares)
 
+> **Current buy price: $22.20** (2026-12-29: fair value $31.71 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices (hip and knee implants, sports medicine, wound care) |
 | Listing | NYSE ADR; main listing London |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$12.15** (20%-a-year price; intrinsic $31.71) vs $31.60 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$12.15** (20%-a-year price; intrinsic $31.71) vs $31.60 (Webull close 2026-12-21) |
 | Expected return at today's price | about 2.8%/yr |
 | Risk | Medium |
 

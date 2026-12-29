@@ -6,7 +6,7 @@ name: "Norwegian Cruise Line Holdings Ltd."
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "leverage: debt $15.1B is ~5.5x EBITDA and ~64% of enterprise value; on normal owner earnings (~$1.6B) and an 11x exit, no positive share price returns 20% a year. Shares doubled in 2020-22 and a big newbuild order book keeps debt high. Intrinsic (10% discount) ~$18 vs $19.24."
+too_hard_reason: "leverage: debt $15.1B is ~5.5x EBITDA and ~64% of enterprise value; on normal owner earnings (~$1.6B) and an 11x exit, there is too much debt for a dependable price. Shares doubled in 2020-22 and a big newbuild order book keeps debt high. Intrinsic (10% discount) ~$18 vs $19.24."
 risk: high                 # #3 cruise operator, $15.1B debt (~5.5x EBITDA), shares 2x since 2019, big newbuild order book; MOS 40%
 tailwind: neutral
 updated: "2026-12-22"
@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.6                # [Inference] free cash goes to debt paydown; newbuilds take the rest
   holding_years: 5
   exit_ev_oe: 11
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

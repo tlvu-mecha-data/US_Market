@@ -6,7 +6,7 @@ name: "Post Holdings, Inc."
 industry: "food_household"
 type: operating
 status: too_hard
-too_hard_reason: "Leverage: net debt ~$7.3B (~5.3x EBITDA) against a ~$3.2B share value; at a 20%-a-year target the tool price is below zero. Cereal volumes shrinking; growth comes from debt-funded deals and buybacks"
+too_hard_reason: "Leverage: net debt ~$7.3B (~5.3x EBITDA) against a ~$3.2B share value; there is too much debt for a dependable price. Cereal volumes shrinking; growth comes from debt-funded deals and buybacks"
 risk: high                 # cereal (Post, Weetabix), pet food, eggs and potatoes for foodservice (Michael Foods), refrigerated
                            # sides; run as a deal-maker holding company with high debt; cereal volumes shrinking [Inference]
 tailwind: headwind
@@ -55,6 +55,5 @@ assumptions:
   reinvestment_roic: 0.08
   holding_years: 5
   exit_ev_oe: 11                   # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

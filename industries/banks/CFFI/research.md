@@ -1,5 +1,7 @@
 # CFFI — C&F Financial Corporation
 
+> **Current buy price: $68.88** (2026-12-29: fair value $98.39 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/9Fnf3wfTgSHJjRQeQoptAL
 
 | | |
@@ -8,7 +10,7 @@ Claude Doc: https://claude.ai/artifact/9Fnf3wfTgSHJjRQeQoptAL
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $98.39 (10% discount rate) |
-| Buy price (USD/share) | **$62.21** (price $93.5 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$62.21** (price $93.5 on 2026-12-23) |
 | Market cap | about $304M (small-cap) |
 | Risk / margin of safety | medium, 30% |
 | Expected return at today's price | about 10.0% a year |

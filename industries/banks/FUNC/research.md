@@ -1,12 +1,14 @@
 # FUNC — First United Corporation
 
+> **Current buy price: $28.28** (2026-12-29: fair value $47.14 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $47.14 (10% discount rate) |
-| Buy price (USD/share) | **$26.35** (price $38.6 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.35** (price $38.6 on 2026-12-23) |
 | Market cap | $249M (micro-cap) |
 | Risk / margin of safety | high, 40% |
 | Expected return at today's price | 10.7% a year |

@@ -1,5 +1,7 @@
 # OXY — Occidental Petroleum Corporation
 
+> **Current buy price: $20.99** (2026-12-29: fair value $32.30 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (oil and gas production: Permian, Rockies, Gulf of America, Oman, UAE, Algeria; midstream and marketing; carbon capture projects. OxyChem chemicals sold to Berkshire in 2026) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $32.30 (10% discount rate, mid-cycle ~$70 oil) |
-| Buy price (USD/share) | **$10.40** (20%-a-year price; intrinsic less 35% is $20.99; price $50.98, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.40** (20%-a-year price; intrinsic less 35% is $20.99; price $50.98, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% (same as COP) |
 | ROE on start-of-year equity | Swings from deep losses (2020) to ~40% (2022); ~5% in 2025 [Inference] |
 | $ earned per $1 retained | Fails: the 2019 Anadarko deal ($38B, with Berkshire preferred and warrants) destroyed value; shares 809M → 1,000M; share price ~$41 (end 2019) → $51 [Inference] |

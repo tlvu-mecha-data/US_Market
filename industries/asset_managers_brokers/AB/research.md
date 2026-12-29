@@ -1,12 +1,14 @@
 # AB — AllianceBernstein Holding L.P.
 
+> **Current buy price: $30.85** (2026-12-29: fair value $44.07 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Exchange | NYSE (a partnership unit, not a share: holders get a Schedule K-1) |
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 23 look) |
 | Status | **Watch: wait** |
-| Buy price (USD/unit) | **$24.34** (was $28.31). Price $31.29 on Dec 24, 29% above |
+| Old buy price, before 2026-12-29 (USD/unit) | **$24.34** (was $28.31). Price $31.29 on Dec 24, 29% above |
 | Intrinsic value (USD/unit) | **~$44** · weak case ~$26 · good case ~$54 |
 | Expected return at $31.29 | ~14% a year before the holder's tax (weak ~2%, good ~21%) |
 | Risk / margin of safety | medium / 30% |

@@ -1,12 +1,14 @@
 # CVBF — CVB Financial Corp.
 
+> **Current buy price: $14.34** (2026-12-29: fair value $19.11 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $19.11 (10% discount rate, normal-cycle ROE 10.5%) |
-| Buy price (USD/share) | **$13.70** (price $19.54 on 2026-12-19; 20%-a-year price $13.70) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.70** (price $19.54 on 2026-12-19; 20%-a-year price $13.70) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 10.4% |
 | $ earned per $1 retained (per share, last 5y) | 6.2% — fails per share 2020-25: EPS $1.30 to $1.52 on ~$3.9 kept (~6c); EPS flat since 2021. DPS 2023 includes a special (approximate). |

@@ -1,12 +1,14 @@
 # BFST — Business First Bancshares, Inc.
 
+> **Current buy price: $21.58** (2026-12-29: fair value $28.77 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $28.77 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$19.03** (price $27.90 on 2026-12-23; 20%-a-year price $19.03) |
+| Old buy price, before 2026-12-29 (USD/share) | **$19.03** (price $27.90 on 2026-12-23; 20%-a-year price $19.03) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 10.8% |
 | $ earned per $1 retained (per share, last 5y) | 12.9% — mixed: EPS $0.70 (2016) to $2.79 (2025), +$2.09 on ~$14.0 kept per share (~15c), but shares grew about 4x through acquisitions, so much of the gain was bought with stock. Webull shows no dividend for years without a figure (2016-17). DPS from Webull's annual income statements. |

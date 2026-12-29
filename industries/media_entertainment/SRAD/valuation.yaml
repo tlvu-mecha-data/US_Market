@@ -51,6 +51,5 @@ assumptions:
   payout_ratio: 0.3
   holding_years: 5
   exit_ev_oe: 15
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

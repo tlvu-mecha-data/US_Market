@@ -1,5 +1,7 @@
 # LOW — Lowe's Companies, Inc.
 
+> **Current buy price: $112.37** (2026-12-29: fair value $160.52 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (home improvement stores, ~1,750 US stores; Pro building-materials distribution since FBM and ADG, 2025) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $160.52 (10% discount rate) |
-| Buy price (USD/share) | **$98.49** (20%/yr price; intrinsic less 30% is $112.37; price $215.68, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$98.49** (20%/yr price; intrinsic less 30% is $112.37; price $215.68, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | n/a: equity negative since FY2021 (−$6.4B at 30 Oct 2026) from debt-funded buybacks. After-tax return on capital ~28% [Inference] |
 | $ earned per $1 retained | Company level n/a (paid out more than it earned). Per share: ~$44 kept FY2020–25 (EPS − DPS), EPS $5.49 → $11.85 = ~14c, mostly from buybacks funded with debt. Fails |

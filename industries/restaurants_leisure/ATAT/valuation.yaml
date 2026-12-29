@@ -55,7 +55,6 @@ assumptions:
   payout_ratio: 1.0
   holding_years: 5
   exit_ev_oe: 12                   # same as TCOM, EDU, TAL and YMM
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 22.42        # data/value_model.py: 20% a year with each year's profit paid out and the spare cash staying inside
+  buy_price_override:
   expected_return_override: 0.07   # same model at $38.13; the tool counts spare cash as received on day one

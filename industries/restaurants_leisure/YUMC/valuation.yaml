@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.90               # [Fact] plans to return ~100% of free cash flow 2027-28 ($0.9B to >$1B a year)
   holding_years: 5
   exit_ev_oe: 13                   # [Inference] China discount; ~17x today
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk: China and US-listing risk
   buy_price_override:

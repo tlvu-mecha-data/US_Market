@@ -1,5 +1,7 @@
 # OTIS — Otis Worldwide Corporation
 
+> **Current buy price: $37.97** (2026-12-29: fair value $54.25 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (elevators and escalators: new installations, and service/maintenance/modernization of ~2.4M units) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $54.25 (10% discount rate) |
-| Buy price (USD/share) | **$32.77** (20%-a-year price; intrinsic less 30% is $37.97; price $69.71, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$32.77** (20%-a-year price; intrinsic less 30% is $37.97; price $69.71, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | Not meaningful: equity is negative (−$5.2B) after spin-off debt and buybacks [Fact: Webull] |
 | $ earned per $1 retained | Fails: EPS $2.08 (2020) → $3.50 (2025) on ~$9.9 a share retained ≈ 14c (~15c on adjusted EPS); retained cash went mostly into buybacks at ~25x earnings [Inference] |

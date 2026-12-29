@@ -1,5 +1,7 @@
 # AXP — American Express Company
 
+> **Current buy price: $186.00** (2026-12-29: fair value $286.15 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | payments (closed-loop card network + card issuer + lender) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-17 |
 | Status | **Watch** — wonderful business at a full price. Murphy chose Watch (2026-12-17) although it fails bank gate 1: open anti-money-laundering orders from the Fed and OCC (October 2026). |
 | Intrinsic value (USD/share) | **$286** base case (range ~$200–$340 by assumption, section 6) |
-| Buy price (USD/share) | **$164** (price on 2026-12-17: $298.17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$164** (price on 2026-12-17: $298.17) |
 | Risk / margin of safety | Medium-high / 35% (30% default + 5 points: lender, open orders, rate-cap bill) |
 | ROE on start-of-year equity (5y avg) | **37%** (2022–TTM Q3 2026, common equity); 10-year average 32% incl. 14% in 2017 and 2020 |
 | $ earned per $1 retained (5y) | Company basis **$0.46** ✅ · per share **$0.16** ❌ (buybacks at 15–24× earnings drag it; section 4.2) |

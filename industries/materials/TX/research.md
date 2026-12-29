@@ -1,5 +1,7 @@
 # TX — Ternium S.A. (ADS)
 
+> **Current buy price: $33.72** (2026-12-29: fair value $56.21 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (flat steel: Mexico, Argentina, Brazil via Usiminas, US/Colombia service centers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADS) | $56.21 |
-| Buy price (USD/ADS) | **$29.56** (the 20%-a-year price; intrinsic less 40% is $33.72; price $51.96, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$29.56** (the 20%-a-year price; intrinsic less 40% is $33.72; price $51.96, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~15.6% average 2021–25, but driven by the 2021 boom; −0.4% in 2024, 3.6% in 2025 [tool, Webull] |
 | $ earned per $1 retained | Fails: kept $4.7B in 2020–25 while profit fell (−7.5c) [tool] |

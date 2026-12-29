@@ -1,5 +1,7 @@
 # SMTC — Semtech Corporation
 
+> **Current buy price: $41.14** (2026-12-29: fair value $68.57 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (analog and mixed-signal chips for data-centre optics, LoRa radios and IoT modules) |

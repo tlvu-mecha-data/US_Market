@@ -1,5 +1,7 @@
 # UNTY — Unity Bancorp, Inc.
 
+> **Current buy price: $46.20** (2026-12-29: fair value $71.07 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (community bank, Clinton, New Jersey; 22 branches in New Jersey and one Pennsylvania county) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the lean study) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$71.07** base (bear $45, bull $91) |
-| Buy price (USD/share) | **$40.88** (was $46.77). Price $53.40 at the 2026-12-24 close, 31% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$40.88** (was $46.77). Price $53.40 at the 2026-12-24 close, 31% above |
 | Risk / margin of safety | Medium, high end / 35% (was 30%). The buy price is set by the 20%-a-year rule, not by the margin |
 | ROE on start-of-year equity | 16.6% / 15.9% / 19.6% in 2023 / 2024 / 2025 (17.5% in 2025 without one-time gains); 10-year average 17.1% |
 | $ earned per $1 retained (per share) | **$0.15–0.18** (2016–25, one-time gains taken out). Just fails the $0.20 test |

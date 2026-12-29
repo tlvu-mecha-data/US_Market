@@ -1,12 +1,14 @@
 # NVR — NVR, Inc.
 
+> **Current buy price: $3,751.06** (2026-12-29: fair value $5,358.65 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | homebuilders |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $5,360 (EV / normal owner earnings, 10% discount) |
-| Buy price (USD/share) | **$3,455** (price $4,834.72 on 2026-12-21; after 30% MOS $3,751; 20%-a-year price $3,455) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3,455** (price $4,834.72 on 2026-12-21; after 30% MOS $3,751; 20%-a-year price $3,455) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | ~39% (2021-25); 33-53% every year 2018-25 (Webull) |
 | $ earned per $1 retained | ~9c per share 2019→2025 (all retained profit spent on buybacks at 3-4x book); fails on the formula |

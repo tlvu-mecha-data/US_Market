@@ -1,12 +1,14 @@
 # NATR — Nature's Sunshine Products, Inc.
 
+> **Current buy price: $6.87** (2026-12-29: fair value $11.45 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (vitamins and herbal supplements, sold person to person) |
 | Exchange | Nasdaq |
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait.** Close to Too hard |
-| Buy price (USD/share) | **$6.45** (was $9.50). Price $10.39 on Dec 24, about 61% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.45** (was $9.50). Price $10.39 on Dec 24, about 61% above |
 | Intrinsic value (USD/share) | **~$11.45** · weak ~$5 · good ~$19 |
 | Expected return at $10.39 | ~3% a year (weak −18%, good 23%) |
 | Risk / margin of safety | high / 40% |

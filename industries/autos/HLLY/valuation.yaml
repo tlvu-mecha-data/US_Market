@@ -6,7 +6,7 @@ name: "Holley Inc."
 industry: "autos"
 type: operating
 status: too_hard
-too_hard_reason: "~$500M debt against ~$85M operating profit and ~$47M a year of interest; profit no higher than 2020; no price returns 20% a year"
+too_hard_reason: "~$500M debt against ~$85M operating profit and ~$47M a year of interest; profit no higher than 2020; too much debt for a dependable price"
 risk: high                 # ~$500M debt vs ~$85M operating profit; enthusiast spending is cyclical; private-equity (Sentinel) controlled [Reference]
 tailwind: neutral
 updated: "2026-12-22"
@@ -54,6 +54,5 @@ assumptions:
   payout_ratio: 0.80
   holding_years: 5
   exit_ev_oe: 10
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

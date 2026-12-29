@@ -56,6 +56,5 @@ assumptions:
   payout_ratio: 0.95             # all spare cash to buybacks
   holding_years: 5
   exit_ev_oe: 20                 # [Guess] steady security software, ~8% growth
-  target_return: 0.20
   margin_of_safety: 0.25
   buy_price_override:

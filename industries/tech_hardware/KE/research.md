@@ -1,5 +1,7 @@
 # KE — Kimball Electronics, Inc.
 
+> **Current buy price: $9.71** (2026-12-29: fair value $14.95 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (contract electronics manufacturing for car, medical and industrial customers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $14.95 |
-| Buy price (USD/share) | **$1.48** (price $18.37 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$1.48** (price $18.37 on 2026-12-22) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~3-10% on ~$0.58B equity [Inference from Webull] |
 | $ earned per $1 retained | Fails: profit fell from $56M (FY2023) to $28M (FY2026) while earnings were retained |

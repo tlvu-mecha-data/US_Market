@@ -1,12 +1,14 @@
 # CATY — Cathay General Bancorp
 
+> **Current buy price: $42.13** (2026-12-29: fair value $56.17 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $56.17 (10% discount rate, normal-cycle ROE 11.5%) |
-| Buy price (USD/share) | **$38.31** (price $53.81 on 2026-12-22; 20%-a-year price $38.31) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.31** (price $53.81 on 2026-12-22; 20%-a-year price $38.31) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 12.7% |
 | $ earned per $1 retained (per share, last 5y) | 12.2% — per share 2020-25: EPS $2.87 to $4.54 on ~$15.6 kept (~11c); fails the 20c bar. DPS approximate. |

@@ -1,5 +1,7 @@
 # EXP — Eagle Materials Inc.
 
+> **Current buy price: $130.06** (2026-12-29: fair value $185.80 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (cement, wallboard) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $187.92 |
-| Buy price (USD/share) | **$94.47** (close $168.24 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$94.47** (close $168.24 on 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 34.9% (FY2022-26): passes |
 | $ earned per $1 retained | 20.4c (FY2021-26, tool, borderline pass); ~12c per share FY2017-26 (counting only dividends as paid out): mixed |

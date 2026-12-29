@@ -1,5 +1,7 @@
 # DAR — Darling Ingredients Inc.
 
+> **Current buy price: $18.90** (2026-12-29: fair value $31.50 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (renders animal by-products and used cooking oil into feed, collagen/gelatin and fats for renewable diesel) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (high risk) |
 | Intrinsic value (USD/share) | ~$31.50 (tool DCF, growth 4% then 3%, 10% discount) |
-| Buy price (USD/share) | **$8.00** (highest price for 20%/yr; intrinsic less 40% = $18.90). Price $48.22 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.00** (highest price for 20%/yr; intrinsic less 40% = $18.90). Price $48.22 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 2021-2023 17-23%; 2024 6%; 2025 1.4%; TTM ~19% |
 | $ earned per $1 retained | **~7c → fails** (kept ~$2.7B 2020-2025, no dividend; normal profit ~$0.5B vs $0.31B in 2019 [Inference]; debt $1.65B → $3.49B) |

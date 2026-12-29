@@ -36,5 +36,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 0.75            # [Inference] year-end average 0.88x (11 years), 0.83x (last four), 0.63x now; lenders with outside managers mostly 0.6-0.85x; was 0.85
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35

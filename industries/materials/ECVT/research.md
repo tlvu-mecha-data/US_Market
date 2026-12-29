@@ -1,5 +1,7 @@
 # ECVT — Ecovyst
 
+> **Current buy price: $4.84** (2026-12-29: fair value $6.91 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (sulfuric acid regeneration for refineries) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $6.91 |
-| Buy price (USD/share) | **$2.84** (price $9.98, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.84** (price $9.98, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~8% on start equity for continuing operations (2023-24) [Inference from Webull] |
 | $ earned per $1 retained | Not meaningful: a string of business sales and write-offs since 2020; book value shrank [Fact: Webull] |

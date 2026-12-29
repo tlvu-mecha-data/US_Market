@@ -1,5 +1,7 @@
 # CBT — Cabot Corporation
 
+> **Current buy price: $42.14** (2026-12-29: fair value $64.84 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (carbon black and performance carbons) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $59.95 |
-| Buy price (USD/share) | **$25.33** (20%-a-year price; intrinsic less 35% is $38.97; close $62.87 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.33** (20%-a-year price; intrinsic less 35% is $38.97; close $62.87 on 2026-12-19) |
 | Risk / margin of safety | Medium (cyclical) / 35% |
 | ROE on start-of-year equity | ~29% FY2023, ~24% FY2024, ~21% FY2025, ~13% FY2026; equity years approximate |
 | $ earned per $1 retained | ~0 cents: EPS $4.31 in FY2021 and $4.02 in FY2026 on ~$19/share kept (normalized EPS $4.86 to $4.92). Fails the 20-cent test |

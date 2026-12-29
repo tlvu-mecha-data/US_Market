@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 1.0                # dividends and buybacks took all free cash
   holding_years: 5
   exit_ev_oe: 10                   # 10.9x today; AI, free filing and a new administration in January 2029 fall inside the five years
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

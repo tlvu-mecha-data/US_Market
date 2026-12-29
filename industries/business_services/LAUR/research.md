@@ -1,5 +1,7 @@
 # LAUR — Laureate Education, Inc.
 
+> **Current buy price: $23.60** (2026-12-29: fair value $39.34 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (private universities in Mexico and Peru) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $39.34 (10% discount rate) |
-| Buy price (USD/share) | **$22.51** (20%/yr price; intrinsic less 40% is $23.60; price $34.17, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$22.51** (20%/yr price; intrinsic less 40% is $23.60; price $34.17, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 17.8% avg 2021–25 (6–14% 2021–23 → ~30% 2024–25) |
 | $ earned per $1 retained | n/a: since 2021 it paid out far more than it earned (asset-sale cash: $1.7B dividends, $1.0B buybacks), so the test doesn't apply |

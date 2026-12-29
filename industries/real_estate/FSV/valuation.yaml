@@ -54,6 +54,5 @@ assumptions:
   payout_ratio: 0.3
   holding_years: 5
   exit_ev_oe: 20                 # [Guess] steady service compounder
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

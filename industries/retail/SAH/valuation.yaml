@@ -6,7 +6,7 @@ name: "Sonic Automotive, Inc."
 industry: "retail"
 type: operating
 status: too_hard
-too_hard_reason: "leverage: ~$2.2B non-vehicle debt (plus $2.3B floor plan) against ~$285M owner earnings; the 20%-a-year price is below zero"
+too_hard_reason: "leverage: ~$2.2B non-vehicle debt (plus $2.3B floor plan) against ~$285M owner earnings; too much debt for a dependable price"
 risk: high                 # US car dealer group (franchised dealerships, EchoPark used-car stores, RideNow powersports) [Reference];
                            # Smith family controls the vote through Class B shares [Reference]
 tailwind: neutral          # parts and service steady; new-car margins normalising; EchoPark still small profit [Inference]
@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.70               # dividend ~$1.64/yr (~2.8%) plus buybacks
   holding_years: 5
   exit_ev_oe: 10
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

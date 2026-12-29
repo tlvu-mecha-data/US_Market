@@ -1,12 +1,14 @@
 # IX — ORIX Corporation (ADR)
 
+> **Current buy price: $19.71** (2026-12-29: fair value $28.16 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | conglomerates |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $28.16 (10% discount rate) |
-| Buy price (USD/share) | **$18.41** (price $32.87 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$18.41** (price $32.87 on 2026-12-22) |
 | Risk / margin of safety | medium, 30 |
 | ROE on start-of-year equity | ROE (Webull, JPY): FY2021 6.2%, FY2022 9.6%, FY2023 8.3%, FY2024 9.1%, FY2025 8.6%, FY2026 10.2% (fiscal years end March). |
 | $ earned per $1 retained | n/a: Webull's per-share basis changed in FY2025, so the multi-year test is not reliable. ORIX pays out about 33-40% of profit and buys back stock [Reference]. |

@@ -51,7 +51,6 @@ assumptions:
   payout_ratio: 0.80             # a fifth of yearly cash treated as lost on side ventures
   holding_years: 5
   exit_ev_oe: 9                  # [Guess] shrinking customer count, political risk, controlled company
-  target_return: 0.20
   margin_of_safety: 0.40
   expected_return_override: -0.063 # data/cases.py: spare cash is not received on day one
   buy_price_override:

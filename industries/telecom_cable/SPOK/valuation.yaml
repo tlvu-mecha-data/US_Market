@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 1.0              # pays all free cash as dividends ($1.25 a share)
   holding_years: 5
   exit_ev_oe: 7                  # [Guess] shrinking business; today ~8.7x
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

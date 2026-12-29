@@ -1,5 +1,7 @@
 # FICO — Fair Isaac Corporation
 
+> **Current buy price: $245.97** (2026-12-29: fair value $409.95 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | financial_data_exchanges (credit scores + decision software; filed under `software` in the industry map) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | **Watch**: wonderful scoring franchise, but half the profit (mortgage scores) is now a fight with a regulator and a $0.99 rival |
 | Intrinsic value (USD/share) | **$410** base case (bear $261, severe $126, bull $572; section 6) |
-| Buy price (USD/share) | **$209** (price on 2026-12-17: $633.13) |
+| Old buy price, before 2026-12-29 (USD/share) | **$209** (price on 2026-12-17: $633.13) |
 | Risk / margin of safety | **High / 40%** |
 | ROE on start-of-year equity (5y avg) | **Not meaningful**: equity negative since FY2021 (−$3.9B on 30 Sep 2026) because buybacks were paid with debt. While equity was positive: 25–28% (FY2016–18), 67–82% (FY2019–20). Stand-in, return on invested capital (debt + equity − cash, start of year, after tax): **31% (FY2021) → 65% (FY2025) → 88% (FY2026)** |
 | $ earned per $1 retained (5y) | Per share **$0.19–0.23** (✅ just, 2020–2026 windows; FICO pays no dividend, so all EPS counts as kept). On all capital, owners' plus **$4.6B of new net debt: $0.11–0.12** ❌. The gains came from raising mortgage score prices, not from capital put to work |

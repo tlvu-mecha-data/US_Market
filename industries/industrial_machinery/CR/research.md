@@ -1,5 +1,7 @@
 # CR — Crane Company
 
+> **Current buy price: $89.51** (2026-12-29: fair value $127.88 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (aerospace and electronics parts, process flow valves and pumps) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $119.49 |
-| Buy price (USD/share) | **$81.97** (20%-a-year price; close $227.12 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$81.97** (20%-a-year price; close $227.12 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~16-18% in 2024-25 [Inference: continuing net income $268-332M on ~$1.7-2.0B equity] |
 | $ earned per $1 retained | 23.6c (2021-25, tool, continuing operations): passes |

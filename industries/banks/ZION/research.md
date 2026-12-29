@@ -1,12 +1,14 @@
 # ZION — Zions Bancorporation, N.A.
 
+> **Current buy price: $45.84** (2026-12-29: fair value $70.52 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $70.52 (10% discount rate) |
-| Buy price (USD/share) | **$41.96** (price $55.61 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$41.96** (price $55.61 on 2026-12-22) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity | GAAP (Webull): 7.1% (FY2020), 14.7%, 14.7%, 12.9%, 13.3%, 13.5% (FY2025); ROTCE 16.2% in Q3 2026 [Reference] |
 | $ earned per $1 retained | Mixed: EPS $3.03 (FY2020) to $6.01 (FY2025) and book per share back to $48.63 after the 2022 bond-loss drop; per-share earnings growth on retained capital roughly 20 cents a dollar over 2021-25 [Inference] |

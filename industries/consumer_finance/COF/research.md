@@ -1,5 +1,7 @@
 # COF — Capital One Financial Corporation
 
+> **Current buy price: $135.09** (2026-12-29: fair value $207.84 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $208 |
-| Buy price (USD/share) | **$116.35** (20%-a-year price on tangible book; close $170.37 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$116.35** (20%-a-year price on tangible book; close $170.37 on 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROTCE (start-of-year tangible equity) | ~15% average 2017-2024 (6% to 30%); ROE on full book 9.2% |
 | $ earned per $1 retained (per share) | ~10-14 cents 2016 to TTM. Fails |

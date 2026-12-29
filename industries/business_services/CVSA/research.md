@@ -1,5 +1,7 @@
 # Covista Inc. (formerly Adtalem Global Education) (CVSA) — research
 
+> **Current buy price: $90.85** (2026-12-29: fair value $129.79 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Watch**, buy price **$65.20** · price $117.91 (Dec 22 close) · intrinsic $129.79 · 6.3% a year at today's price · Industry: business_services
 
 Lean deep dive (Duet, from the gap queue, over-$300M industrials/business services). Numbers: Webull annual statements FY2022-FY2026 (years end Jun 30), cash flow FY2025-26, balance sheet 30 Sep 2026, company profile, Dec 23 snapshot. Filings not read.

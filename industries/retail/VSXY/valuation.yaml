@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.50               # no dividend; buybacks paused since 2023, debt paydown
   holding_years: 5
   exit_ev_oe: 11
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

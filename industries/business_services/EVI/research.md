@@ -1,5 +1,7 @@
 # EVI — EVI Industries
 
+> **Current buy price: $5.95** (2026-12-29: fair value $9.15 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (commercial laundry equipment distribution) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $9.15 |
-| Buy price (USD/share) | **$4.00** (20%-a-year price; close $17.44 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$4.00** (20%-a-year price; close $17.44 on 2026-12-19) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~3-5% FY2024-26 (approximate) |
 | $ earned per $1 retained | Low: profit $4-9M a year while buying distributors with shares and debt |

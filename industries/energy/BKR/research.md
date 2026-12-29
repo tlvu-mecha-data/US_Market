@@ -1,5 +1,7 @@
 # BKR — Baker Hughes Company
 
+> **Current buy price: $28.29** (2026-12-29: fair value $40.41 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (Oilfield Services & Equipment; Industrial & Energy Technology: gas turbines, LNG compressors, power gear; Chart Industries cryogenic equipment since July 2026) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $40.41 (10% discount rate) |
-| Buy price (USD/share) | **$20.33** (20%-a-year price; intrinsic less 30% is $28.29; price $48.08, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$20.33** (20%-a-year price; intrinsic less 30% is $28.29; price $48.08, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~10–15% 2023–25 GAAP; losses 2019–22 (GE era, $15B goodwill write-off in 2020) [Inference] |
 | $ earned per $1 retained | GAAP not meaningful (2020 write-off). On adjusted EPS: $0.84 (2019) → $2.92 (2025) on ~$5.8 a share retained ≈ 36c, helped by cost cuts after GE left [Inference] |

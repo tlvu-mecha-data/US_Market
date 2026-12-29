@@ -1,5 +1,7 @@
 # VSXY — Victoria's Secret & Co.
 
+> **Current buy price: $27.94** (2026-12-29: fair value $46.56 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (lingerie, PINK, beauty; ~1,460 stores, online, and fast-growing international partners) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~4x the buy price**) |
 | Intrinsic value (USD/share) | $46.56 (10% discount rate) |
-| Buy price (USD/share) | **$17.76** (20%/yr price; intrinsic less 40% is $27.94; price $77.94, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.76** (20%/yr price; intrinsic less 40% is $27.94; price $77.94, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 25–40% in FY2023–25 (equity small after the 2021 spin-off from L Brands) |
 | $ earned per $1 retained | **Fails**: EPS $7.18 (FY2021) → $1.93 (FY2025) |

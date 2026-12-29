@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 1.0                # [Fact] dividends exceeded net income in 9 of the last 10 years; NVE keeps nothing
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] NVE's P/E was mostly ~17-30 over the decade
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

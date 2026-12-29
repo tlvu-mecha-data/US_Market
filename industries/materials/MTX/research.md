@@ -1,5 +1,7 @@
 # MTX — Minerals Technologies
 
+> **Current buy price: $27.83** (2026-12-29: fair value $42.81 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (bentonite, calcium carbonate, talc and refractory minerals) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $42.81 |
-| Buy price (USD/share) | **$11.97** (price $55.03, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$11.97** (price $55.03, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% (talc injury claims) |
 | ROE on start-of-year equity | ~6-11% on start equity (2020-24) [Inference from Webull] |
 | $ earned per $1 retained | Weak: EPS $3.29 (2020) vs $5.17 (2024) and a 2025 loss, with ~$260M of buybacks [Fact: Webull] |

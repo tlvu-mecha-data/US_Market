@@ -1,12 +1,14 @@
 # FRAF — Franklin Financial Services Corporation (F&M Trust)
 
+> **Current buy price: $28.16** (2026-12-29: fair value $46.93 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $46.93 (10% discount rate) |
-| Buy price (USD/share) | **$25.18** (price $63.95 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.18** (price $63.95 on 2026-12-23) |
 | Market cap | $288M (micro-cap) |
 | Risk / margin of safety | high, 40% |
 | Expected return at today's price | -1.4% a year |

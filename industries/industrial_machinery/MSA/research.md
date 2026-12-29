@@ -1,5 +1,7 @@
 # MSA — MSA Safety Incorporated
 
+> **Current buy price: $119.19** (2026-12-29: fair value $158.92 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (safety equipment: breathing apparatus for firefighters, gas detection, head protection) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $158.92 |
-| Buy price (USD/share) | **$88.07** (the 20%-a-year price; intrinsic less 25% is $119.19; price $183.06, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$88.07** (the 20%-a-year price; intrinsic less 25% is $119.19; price $183.06, Webull close 2026-12-21) |
 | Risk / margin of safety | Low / 25% |
 | ROE on start-of-year equity | ~17% average 2021–25, ~24% in 2025 [tool, Webull] |
 | $ earned per $1 retained | Passes: 68c per $1 kept in 2020–25 [tool] |

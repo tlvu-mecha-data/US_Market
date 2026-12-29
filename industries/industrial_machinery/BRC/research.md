@@ -1,5 +1,7 @@
 # BRC — Brady Corporation
 
+> **Current buy price: $50.52** (2026-12-29: fair value $77.72 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (safety and ID labels, label printers; since Aug 2026 mobile computers and scanners) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $72.32 |
-| Buy price (USD/share) | **$42.82** (20%-a-year price; intrinsic less 35% is $47.01; close $76.66 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$42.82** (20%-a-year price; intrinsic less 35% is $47.01; close $76.66 on 2026-12-19) |
 | Risk / margin of safety | Medium (new large purchase) / 35% |
 | ROE on start-of-year equity | ~16-18% in FY2023-2026 (before the purchase); equity years approximate |
 | $ earned per $1 retained | ~13 cents (EPS $2.46 in FY2021 to $4.29 in FY2026 on ~$13.9/share kept); ~17 cents on Webull normalized EPS. Fails narrowly |

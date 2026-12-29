@@ -1,12 +1,14 @@
 # YMM — Full Truck Alliance (ADS)
 
+> **Current buy price: $6.92** (2026-12-29: fair value $11.53 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (online freight matching, China) |
 | Exchange | NYSE, 1 ADS = 20 ordinary shares |
 | Updated | 2026-12-24 (full deep dive since the 2021 listing, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait** |
-| Buy price (USD/ADS) | **$6.34** (was $8.41). Price $9.10 on Dec 24, about 44% above |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$6.34** (was $8.41). Price $9.10 on Dec 24, about 44% above |
 | Intrinsic value (USD/ADS) | **~$11.50** base · ~$5 weak case · ~$17 good case |
 | Expected return at $9.10 | ~11% a year before US tax |
 | Risk / margin of safety | high / 40% |

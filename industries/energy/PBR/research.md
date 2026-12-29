@@ -1,5 +1,7 @@
 # PBR — Petróleo Brasileiro S.A. - Petrobras (ADR)
 
+> **Current buy price: $10.62** (2026-12-29: fair value $17.69 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (deepwater pre-salt oil and gas, Brazilian refining and fuels, gas) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADR) | $17.69 (12% discount rate) |
-| Buy price (USD/ADR) | **$7.92** (the 20%-a-year price; intrinsic less 40% is ~$10.62; price $16.41, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADR) | **$7.92** (the 20%-a-year price; intrinsic less 40% is ~$10.62; price $16.41, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Very high in 2021–23 (~25–40%), ~8% in 2024, ~22% in 2025 [Inference: Webull, BRL] |
 | $ earned per $1 retained | Not tested: high payouts in 2021–23 then cut; dividends history TODO [Fact: Webull] |

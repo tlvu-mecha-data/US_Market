@@ -4,7 +4,7 @@ name: "Keurig Dr Pepper Inc."
 industry: "beverages"
 type: operating
 status: too_hard
-too_hard_reason: "Leverage and a business in flux: JDE Peet's bought Apr 2026 with debt and $4.5B convertible preferred (net debt 4.1x EBITDA), and a planned split into Beverage Co and Global Coffee Co with no date. Equity is a thin slice of EV, so the 20%-a-year price is below zero at a 14x exit. We cannot say within a reasonable range what each new company earns"
+too_hard_reason: "Leverage and a business in flux: JDE Peet's bought Apr 2026 with debt and $4.5B convertible preferred (net debt 4.1x EBITDA), and a planned split into Beverage Co and Global Coffee Co with no date. Equity is a thin slice of EV, so too much debt for a dependable price. We cannot say within a reasonable range what each new company earns"
 risk: high                 # JDE Peet's bought Apr 2026 with debt and preferred stock (leverage 4.1x), planned split into two companies, coffee costs; MOS 40%
 tailwind: neutral
 updated: "2026-12-22"
@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.60                # dividend ~$1.25B; rest to pay down debt
   holding_years: 5
   exit_ev_oe: 14                    # [Inference] staples with high debt; now ~21x
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

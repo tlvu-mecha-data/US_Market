@@ -1,5 +1,7 @@
 # SBUX — Starbucks Corporation
 
+> **Current buy price: $39.95** (2026-12-29: fair value $57.07 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (coffeehouses: 41,607 stores, 32% company-operated, 68% licensed; packaged coffee via Nestlé) |

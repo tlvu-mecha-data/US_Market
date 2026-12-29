@@ -1,5 +1,7 @@
 # MTRN — Materion Corporation
 
+> **Current buy price: $67.08** (2026-12-29: fair value $95.83 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (specialty metals and materials) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $84.68 |
-| Buy price (USD/share) | **$54.44** (20%-a-year price; close $214.74 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$54.44** (20%-a-year price; close $214.74 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~10-12% 2021-23, ~1% 2024, ~8% 2025 (equity approximate); ~11% on the last four quarters |
 | $ earned per $1 retained | Near zero: EPS $3.50 in 2021 vs $3.58 in 2025. Fails |

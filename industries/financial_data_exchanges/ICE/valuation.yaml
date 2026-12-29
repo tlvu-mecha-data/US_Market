@@ -77,6 +77,5 @@ assumptions:
   payout_ratio: 0.90              # [Inference] OE already deducts capex and a deal budget; the rest goes to dividends, buybacks and paying down MarketAxess debt
   holding_years: 5
   exit_ev_oe: 18                  # [Guess] below CME/Cboe (20x): more debt, mortgage drag; ICE's P/E low was ~20x (2022) on adjusted EPS
-  target_return: 0.20
   margin_of_safety: 0.35          # [Guess] between medium (30%) and high (40%): core franchises are as safe as CME's, the capital allocation is not
   buy_price_override:

@@ -1,5 +1,7 @@
 # ASRV — AmeriServ Financial, Inc. (Johnstown, Pennsylvania; parent of AmeriServ Financial Bank)
 
+> **Current buy price: $2.02** (2026-12-29: fair value $3.37 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |

@@ -35,5 +35,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 0.75            # [Inference] 0.74 to 0.97 at year ends 2019-25, 0.755 now; was 0.90
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35

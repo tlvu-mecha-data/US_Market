@@ -1,5 +1,7 @@
 # Solventum (SOLV) — research
 
+> **Current buy price: $56.68** (2026-12-29: fair value $80.98 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/9ewJ8rmhs1kpAY4Qja1ZyC
 
 ## 1. The answer

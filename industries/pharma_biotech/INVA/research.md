@@ -1,12 +1,14 @@
 # INVA — Innoviva, Inc.
 
+> **Current buy price: $10.05** (2026-12-29: fair value $16.75 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (GSK inhaler royalties, hospital drugs, stakes in drug developers) |
 | Exchange | Nasdaq |
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait.** Close to Too hard |
-| Buy price (USD/share) | **$9.76** (was $17.37). Price $18.69 on Dec 24, about 91% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.76** (was $17.37). Price $18.69 on Dec 24, about 91% above |
 | Intrinsic value (USD/share) | **~$16.75** · weak ~$8 · good ~$28 · with the company's own view of royalties and today's marks ~$23 |
 | Expected return at $18.69 | ~3% a year (weak −14%, company's view 10%, good 17%) |
 | Risk / margin of safety | high / 40% |

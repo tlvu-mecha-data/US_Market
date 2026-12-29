@@ -1,5 +1,7 @@
 # CSX — CSX Corporation
 
+> **Current buy price: $11.33** (2026-12-29: fair value $16.18 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $16 base (generous case ~$29: owner earnings = net income, 9% growth, 26x exit) |
-| Buy price (USD/share) | **$8** (price $47.20, Webull close 2026-12-17; intraday $48.11 on 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8** (price $47.20, Webull close 2026-12-17; intraday $48.11 on 2026-12-18) |
 | Risk / margin of safety | Medium, 30% |
 | ROE on start-of-year equity | 17–31% 2017–25; 23.1% in 2025 (inflated: debt-funded buybacks kept equity flat) |
 | $ earned per $1 retained | 6c company 2016–25, 10c per share (fails 20c); 8c / 12c to TTM Q3 2026; 2c / 6c for 2020–25 |

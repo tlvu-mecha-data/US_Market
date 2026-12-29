@@ -57,7 +57,6 @@ assumptions:
   payout_ratio: 1.0
   holding_years: 5
   exit_ev_oe: 7                     # today's price is ~6.4x with cash counted at 85%
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 8.87          # the tool treats the cash as received on day one. Here ~$90M a year is paid out and the rest stays inside earning 3%. See data/cases.py
+  buy_price_override:
   expected_return_override: 0.104   # same model, at $12.22, before US tax

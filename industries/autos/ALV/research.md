@@ -1,5 +1,7 @@
 # ALV — Autoliv, Inc.
 
+> **Current buy price: $101.97** (2026-12-29: fair value $145.68 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (car safety: airbags, seatbelts, steering wheels, pedestrian protection) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $145.68 (10% discount rate) |
-| Buy price (USD/share) | **$68.43** (20%/yr price; intrinsic less 30% is $101.97; price $117.09, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$68.43** (20%/yr price; intrinsic less 30% is $101.97; price $117.09, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 16–32% 2021–25, average ~22% (8% in 2020) |
 | $ earned per $1 retained | ~21c per share 2019–25 (buybacks counted as kept). Tool's 196% starts from the 2020 COVID low and overstates. Borderline pass |

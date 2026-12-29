@@ -1,5 +1,7 @@
 # URI — United Rentals, Inc.
 
+> **Current buy price: $563.07** (2026-12-29: fair value $804.39 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (equipment rental: general construction and industrial equipment, plus specialty power, fluid, trench and climate gear) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $804.39 (10% discount rate) |
-| Buy price (USD/share) | **$399.63** (20%-a-year price; intrinsic less 30% is $563.07; price $1,107.24, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$399.63** (20%-a-year price; intrinsic less 30% is $563.07; price $1,107.24, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~28–35% 2022–25 (GAAP), helped by debt and buybacks [Inference] |
 | $ earned per $1 retained | Fails on EPS: $15.11 (2019) → $38.60 (2025) on ~$154 a share retained ≈ 15c (buybacks counted inside retained). Market value passes: share price ~$167 → $1,107 [Inference] |

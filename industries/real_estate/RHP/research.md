@@ -1,12 +1,14 @@
 # RHP — Ryman Hospitality Properties, Inc.
 
+> **Current buy price: $66.43** (2026-12-29: fair value $102.20 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $102.20 (10% discount rate, owner earnings $760m, exit 15x EV/OE) |
-| Buy price (USD/share) | **$38.66** (price $127.32 on 2026-12-19; 20%-a-year price $38.66) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.66** (price $127.32 on 2026-12-19; 20%-a-year price $38.66) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg, per share) | 48.2% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: a REIT pays out more than GAAP profit; book per share went negative in 2021 after COVID losses. DPS approximate (suspended 2020-22). |

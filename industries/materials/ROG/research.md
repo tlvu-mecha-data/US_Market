@@ -1,5 +1,7 @@
 # ROG — Rogers Corporation
 
+> **Current buy price: $52.35** (2026-12-29: fair value $74.78 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (engineered materials) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $74.78 |
-| Buy price (USD/share) | **$46.47** (price $119.74, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$46.47** (price $119.74, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~4.6% average on start equity 2021-25 [Fact: Webull, via valuation.py] |
 | $ earned per $1 retained | Fails: profit fell from $50M (2020) to a $62M loss (2025) after keeping ~$319M [Fact: Webull, via valuation.py] |

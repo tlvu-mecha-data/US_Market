@@ -1,5 +1,7 @@
 # DKS — Dick's Sporting Goods, Inc.
 
+> **Current buy price: $96.30** (2026-12-29: fair value $137.57 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (largest US sporting goods chain: Dick's, House of Sport, Golf Galaxy; Foot Locker since Sept 2025 [Reference]) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $137.57 (10% discount rate) |
-| Buy price (USD/share) | **$67.00** (20%/yr price; intrinsic less 30% is $96.30; price $129.50, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$67.00** (20%/yr price; intrinsic less 30% is $96.30; price $129.50, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 45% avg 2021–25 (FY2025 27% after shares issued for Foot Locker) |
 | $ earned per $1 retained | Tool 22c (2020–25). Per share: EPS $3.34 (FY2019) → ~$10.4 TTM. Passes |

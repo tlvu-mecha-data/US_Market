@@ -1,5 +1,7 @@
 # Capitol Federal Financial, Inc. (CFFN) — research
 
+> **Current buy price: $4.18** (2026-12-29: fair value $5.57 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Watch**, buy price **$4.18** · price $6.86 (Dec 22 close) · intrinsic $5.57 · expected 8.2%/yr at today's price · Industry: banks
 
 Lean deep dive (Duet, consumer large lane, overflow from the mid/small financials queue). Numbers: Webull financial indicators FY2022-FY2026 (years end Sep 30) and Dec 22 snapshot.

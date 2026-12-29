@@ -65,6 +65,5 @@ assumptions:
   payout_ratio: 0.85               # dividends ~20% of profit + C$3.4B buybacks 9M 2026, partly debt-funded
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] railroads usually ~18-25x unlevered owner earnings (same as CNI/UNP)
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

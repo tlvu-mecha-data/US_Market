@@ -1,12 +1,14 @@
 # TUYA — Tuya Inc.
 
+> **Current buy price: $1.19** (2026-12-29: fair value $1.99 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (cloud platform and wireless modules for smart-home device makers) |
 | Exchange | NYSE, 1 ADS = 1 Class A share (also Hong Kong 2391) |
 | Updated | 2026-12-24 (full deep dive since the March 2021 listing, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait.** Close to Too hard |
-| Buy price (USD/share) | **$0.98** (was $1.40). Price $1.49 on Dec 24, about 52% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$0.98** (was $1.40). Price $1.49 on Dec 24, about 52% above |
 | Intrinsic value (USD/share) | **~$1.99** base · ~$1.17 weak case · ~$2.69 good case |
 | Expected return at $1.49 | ~8% a year before US tax |
 | Risk / margin of safety | high / 40% |

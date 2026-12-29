@@ -1,5 +1,7 @@
 # NetApp (NTAP) — research
 
+> **Current buy price: $104.19** (2026-12-29: fair value $148.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: tech hardware (tailwind) · Outcome: **Watch, buy price $97.49** (price $198.40, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/3b2cpu6RVvm5MaBgBrB8CD
 

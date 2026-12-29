@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 0.6                # [Inference] FY2021-25 buybacks ~ free cash flow; at 6% growth ~40% of OE goes to new stores
   holding_years: 5
   exit_ev_oe: 14                   # [Guess] grocers ~12-16x; SFM P/E mid-teens before 2024
-  target_return: 0.20
   margin_of_safety: 0.35           # medium-high risk
   buy_price_override:

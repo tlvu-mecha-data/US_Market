@@ -1,5 +1,7 @@
 # AROC — Archrock, Inc.
 
+> **Current buy price: $16.76** (2026-12-29: fair value $25.78 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (natural gas compression rental) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $25.78 |
-| Buy price (USD/share) | **$8.30** (20%-a-year price; intrinsic less 35% is $16.76; close $27.93 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.30** (20%-a-year price; intrinsic less 35% is $16.76; close $27.93 on 2026-12-19) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~29% in 2025, low single digits before 2023 (equity years approximate) |
 | $ earned per $1 retained | n/a (tool): window starts with a 2020 loss; profit grew mostly from higher prices on a fuller fleet and the 2024 TOPS deal |

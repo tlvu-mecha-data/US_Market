@@ -1,5 +1,7 @@
 # ENTG — Entegris, Inc.
 
+> **Current buy price: $51.96** (2026-12-29: fair value $74.23 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (materials and consumables for chip making) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $74 |
-| Buy price (USD/share) | **$45** (close $156.83 before 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$45** (close $156.83 before 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 25-30% before the 2022 CMC deal (FY2019-21); 5.6-8.6% after (FY2023-25); TTM ~10% |
 | $ earned per $1 retained | Fails: −5c (FY2020-25); EPS $3.00 (FY2021) → $1.55 (FY2025) → ~$2.56 TTM Q3 2026 |

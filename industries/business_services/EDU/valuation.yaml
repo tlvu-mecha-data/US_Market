@@ -57,7 +57,6 @@ assumptions:
   payout_ratio: 1.0       # growth spending already taken off
   holding_years: 5
   exit_ev_oe: 12
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 34.63          # data/value_model.py: 20% a year with $500M a year paid out and the rest of the cash staying inside
+  buy_price_override:
   expected_return_override: 0.13     # same model at $44.81; the tool counts spare cash as received on day one

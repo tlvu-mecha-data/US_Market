@@ -1,5 +1,7 @@
 # GMAB — Genmab A/S (ADS)
 
+> **Current buy price: $12.51** (2026-12-29: fair value $19.24 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "Genmab (GMAB) deep dive"): https://claude.ai/artifact/5DgvGT3vQcYYs6a4yn3XTH
 
 | | |
@@ -8,7 +10,7 @@
 | Exchange | Nasdaq ADS (10 ADS = 1 share); main listing Copenhagen |
 | Updated | 2026-12-23 |
 | Status | **Watch** |
-| Buy price | **$10.40** (20%-a-year price; intrinsic $19.24) vs $52.56 (Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 | **$10.40** (20%-a-year price; intrinsic $19.24) vs $52.56 (Webull close 2026-12-22) |
 | Expected return at today's price | about -8%/yr on today's earnings; the price rests on the pipeline |
 | Risk | High |
 

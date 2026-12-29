@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 0.90               # paid out 92% of profit in dividends and buybacks, fiscal 2016-2025
   holding_years: 5
   exit_ev_oe: 9                    # price to earnings was about 10-14 in good years, on margins above today's
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk, see above
   buy_price_override:

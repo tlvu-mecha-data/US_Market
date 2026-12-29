@@ -1,12 +1,14 @@
 # EPD — Enterprise Products Partners L.P.
 
+> **Current buy price: $26.96** (2026-12-29: fair value $35.95 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $35.95 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$15.03** (price $37.10 on 2026-12-21; 20%-a-year price $15.03) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.03** (price $37.10 on 2026-12-21; 20%-a-year price $15.03) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | n/a  |
 | $ earned per $1 retained | 8.4% per $1 retained (company, 2020–2025); n/a (partnership units; net income per unit rose ~5%/yr 2016-25) |

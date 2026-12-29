@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 0.80               # no dividend; ~70-90% of profit goes to buybacks, rest to new stores and Space NK
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] ULTA traded ~15-30x earnings over the decade; 18x is the low-middle
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

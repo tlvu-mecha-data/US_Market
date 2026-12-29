@@ -1,12 +1,14 @@
 # TME — Tencent Music Entertainment Group (ADS)
 
+> **Current buy price: $7.49** (2026-12-29: fair value $12.48 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment (music apps, China) |
 | Exchange | NYSE TME and Hong Kong 1698, 1 ADS = 2 Class A shares |
 | Updated | 2026-12-24 (full deep dive since the December 2018 listing, Duet; replaces the Dec 22-23 looks) |
 | Status | **Watch: wait, close to Too hard** |
-| Buy price (USD/ADS) | **$6.82** (was $9.38). Price $10.60 on Dec 24, about 55% above |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$6.82** (was $9.38). Price $10.60 on Dec 24, about 55% above |
 | Intrinsic value (USD/ADS) | **~$12.50** base · ~$6.70 weak case · ~$18.20 good case |
 | Expected return at $10.60 | ~9% a year before US tax |
 | Risk / margin of safety | high / 40% |

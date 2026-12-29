@@ -1,12 +1,14 @@
 # FCCO — First Community Corporation
 
+> **Current buy price: $18.36** (2026-12-29: fair value $30.61 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $30.61 (10% discount rate) |
-| Buy price (USD/share) | **$16.76** (price $28.6 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.76** (price $28.6 on 2026-12-23) |
 | Market cap | $269M (micro-cap) |
 | Risk / margin of safety | high, 40% |
 | Expected return at today's price | 7.2% a year |

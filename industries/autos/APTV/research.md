@@ -1,5 +1,7 @@
 # APTV — Aptiv PLC
 
+> **Current buy price: $34.12** (2026-12-29: fair value $56.87 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (car electronics: advanced safety and user experience software/hardware; signal and power solutions — connectors, also for data centres and industry) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $56.87 (10% discount rate) |
-| Buy price (USD/share) | **$19.95** (20%/yr price; intrinsic less 40% is $34.12; price $37.59, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$19.95** (20%/yr price; intrinsic less 40% is $34.12; price $37.59, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Distorted by one-offs (2020 JV gain, 2023 tax benefit, 2025 charges) and the 2026 spin-off; TODO on continuing business |
 | $ earned per $1 retained | Fails on history: GAAP EPS $4.02 (2018) → $0.75 (2025); adjusted ~$7.5 in 2025 for the old company [Reference]. Too mixed to rely on |

@@ -1,12 +1,14 @@
 # JCAP — Jefferson Capital, Inc.
 
+> **Current buy price: $14.24** (2026-12-29: fair value $21.91 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $21.91 (10% discount rate, normal-cycle ROE 20.0%) |
-| Buy price (USD/share) | **$12.36** (price $18.89 on 2026-12-23; 20%-a-year price $12.36) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.36** (price $18.89 on 2026-12-23; 20%-a-year price $12.36) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg, per share) | 69.1% |
 | $ earned per $1 retained (per share, last 5y) | 105.7% — not meaningful: book per share only from 2023 and Webull's per-share EPS uses inconsistent share counts around the 2025 IPO; net income grew every year from $22.4m (2019) to $188.0m (2025). Webull shows no dividend for years without a figure (2023-24). 2019-22 left out because Webull shows no book figures for them. |

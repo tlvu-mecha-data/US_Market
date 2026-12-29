@@ -1,12 +1,14 @@
 # BUD — Anheuser-Busch InBev SA/NV (ADR, 1 ADR = 1 share)
 
+> **Current buy price: $35.97** (2026-12-29: fair value $51.39 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | beverages (beer: Budweiser, Stella Artois, Corona outside the US, Michelob Ultra) |
 | Listing | NYSE ADR; main listing Brussels |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$15.46** (20%-a-year price; intrinsic $51.39) vs $75.06 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$15.46** (20%-a-year price; intrinsic $51.39) vs $75.06 (Webull close 2026-12-21) |
 | Expected return at today's price | about 0%/yr |
 | Risk | Medium |
 

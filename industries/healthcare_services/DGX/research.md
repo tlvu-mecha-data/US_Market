@@ -1,5 +1,7 @@
 # DGX — Quest Diagnostics Incorporated
 
+> **Current buy price: $130.02** (2026-12-29: fair value $185.75 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (clinical laboratory testing; folder note: listed under life_science_tools in `_companies.md`) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$186 (tool DCF, owner earnings growth 6% then 5%, 10% discount) |
-| Buy price (USD/share) | **$94** (highest price for 20%/yr; close $271.81 on 2026-12-18, so ~65% fall needed). Intrinsic less 30% = $130 |
+| Old buy price, before 2026-12-29 (USD/share) | **$94** (highest price for 20%/yr; close $271.81 on 2026-12-18, so ~65% fall needed). Intrinsic less 30% = $130 |
 | Risk / margin of safety | Medium / 30% (steady demand, debt ~2.5x EBITDA; Medicare lab fee cuts only delayed, price per test falling, Oct 2026 data breach) |
 | ROE on start-of-year equity | 16.4% (2019), 25-29% (2020-21, COVID), 14.6% (2022), 14.4% (2023), 13.7% (2024), 14.6% (2025); 2026E ~16% |
 | $ earned per $1 retained | **Fails.** ~19c (2018-2025, classic, buybacks as payout); ~10c per share (EPS $5.27 → 2026E ~$10.26); ~14c on all capital used (2019 → 2026E). Tool window 2020-2025 is negative because of the COVID peak |

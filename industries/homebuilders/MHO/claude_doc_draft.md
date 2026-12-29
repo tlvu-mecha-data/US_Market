@@ -1,6 +1,8 @@
 <!-- This text went into the Claude Doc on Dec 25, 2026 (small wording changes there). The full study is in research.md. -->
 # M/I Homes (MHO): plain-English summary
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 **Verdict: wait.** Buy price **$72.28**, against $115.21 on December 24, 2026. At today's price we expect about **9% a year**. We think a share is worth about $113. The buy price is the one that should earn 20% a year.
 
 This is the full study: every annual report from 2015 to 2025 was opened and its main parts read, plus four from the 2006–2012 housing slump.

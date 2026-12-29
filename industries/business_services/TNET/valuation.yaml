@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.95               # [Fact-based] dividends + buybacks > 100% of profit 2022-25; $1.1B tender in 2023 with debt
   holding_years: 5
   exit_ev_oe: 13                   # [Inference] PEO, capital-light but insurance-exposed
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

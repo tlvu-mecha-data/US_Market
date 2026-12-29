@@ -1,12 +1,14 @@
 # NBTB — NBT Bancorp Inc.
 
+> **Current buy price: $30.05** (2026-12-29: fair value $40.07 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $40.07 (10% discount rate, normal-cycle ROE 10.5%) |
-| Buy price (USD/share) | **$29.69** (price $44.22 on 2026-12-22; 20%-a-year price $29.69) |
+| Old buy price, before 2026-12-29 (USD/share) | **$29.69** (price $44.22 on 2026-12-22; 20%-a-year price $29.69) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.0% |
 | $ earned per $1 retained (per share, last 5y) | 10.5% — per share 2020-25: EPS $2.37 to $3.33 on ~$9.8 kept 2021-25 (~10c); fails, but ROE never fell below 8.7%. DPS from Webull's annual income statements. |

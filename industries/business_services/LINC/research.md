@@ -1,5 +1,7 @@
 # LINC — Lincoln Educational Services Corporation (Lincoln Tech)
 
+> **Current buy price: $12.99** (2026-12-29: fair value $21.65 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (for-profit trade schools: automotive, HVAC, electrical, welding; nursing and health) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $21.65 (10% discount rate) |
-| Buy price (USD/share) | **$10.04** (20%/yr price; intrinsic less 40% is $12.99; price $26.61, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.04** (20%/yr price; intrinsic less 40% is $12.99; price $26.61, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 15.7% avg 2021–25, flattered by a tax benefit and property-sale gains; ~11% in 2025 |
 | $ earned per $1 retained | Tool −24c (2020–25, start year had a tax benefit). Per share EPS sum 2020–25 $4.70, EPS $0.08 → $0.64 → ~12c (~15c on 2026E). Fails |

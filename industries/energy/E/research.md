@@ -1,5 +1,7 @@
 # E — Eni S.p.A. (ADR)
 
+> **Current buy price: $22.96** (2026-12-29: fair value $32.80 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (integrated: exploration and production, gas and LNG, refining and biofuels, renewables and retail) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADR) | $32.80 (10% discount rate) |
-| Buy price (USD/ADR) | **$12.97** (the 20%-a-year price; intrinsic less 30% is ~$22.96; price $51.75, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADR) | **$12.97** (the 20%-a-year price; intrinsic less 30% is ~$22.96; price $51.75, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~5–6% reported in 2024–25; ~28% in 2022 [Inference: Webull] |
 | $ earned per $1 retained | n/a (2020 loss year); reported profit 2025 (EUR 2.6B) below 2021 (EUR 5.8B) [Fact: Webull] |

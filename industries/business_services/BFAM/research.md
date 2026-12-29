@@ -1,5 +1,7 @@
 # BFAM — Bright Horizons Family Solutions Inc.
 
+> **Current buy price: $47.02** (2026-12-29: fair value $72.34 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (employer-sponsored child care centres, back-up child and elder care, education advising; US, UK, Netherlands, Australia) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $72.34 (10% discount rate) |
-| Buy price (USD/share) | **$31.08** (20%/yr price; intrinsic less 35% is $47.02; price $48.08, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$31.08** (20%/yr price; intrinsic less 35% is $47.02; price $48.08, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | 9.2% avg 2021–25 (2.8% in 2020 → 15.1% in 2025); large goodwill |
 | $ earned per $1 retained | Tool 64.8c 2020–25 (from the COVID low, misleading); per share 2019–25 ~3c (EPS $3.06 → $3.36). Fails on the honest view |

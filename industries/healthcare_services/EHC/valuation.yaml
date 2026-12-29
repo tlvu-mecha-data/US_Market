@@ -58,6 +58,5 @@ assumptions:
   payout_ratio: 0.40               # [Inference] ~60% of owner earnings goes to new hospitals beyond maintenance; ~$80M dividends, $200-250M buybacks
   holding_years: 5
   exit_ev_oe: 16                   # [Guess] now ~21x; hospital operators usually ~11-14x owner earnings, EHC deserves more for growth
-  target_return: 0.20
   margin_of_safety: 0.35           # medium-high risk: government payer and audit exposure
   buy_price_override:

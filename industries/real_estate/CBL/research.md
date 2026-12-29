@@ -1,5 +1,7 @@
 # CBL — CBL & Associates Properties, Inc.
 
+> **Current buy price: $11.88** (2026-12-29: fair value $19.80 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (owner of about 90 malls, outlet centers and open-air shopping centers in mid-size US towns) |

@@ -1,5 +1,7 @@
 # Telefonica Brasil / Vivo (VIV) — research
 
+> **Current buy price: $8.12** (2026-12-29: fair value $12.50 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: telecom and cable (neutral) · Outcome: **Watch, buy price $6.84** (ADR price $12.69, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/W78ZLL2yz11NpkJAz7sopy
 

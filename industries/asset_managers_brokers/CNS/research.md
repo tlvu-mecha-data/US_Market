@@ -1,12 +1,14 @@
 # CNS — Cohen & Steers, Inc.
 
+> **Current buy price: $36.48** (2026-12-29: fair value $52.12 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $52.12 (10% discount rate, owner earnings $150m, exit 16x EV/OE) |
-| Buy price (USD/share) | **$36.30** (price $62.39 on 2026-12-19; 20%-a-year price $36.30) |
+| Old buy price, before 2026-12-29 (USD/share) | **$36.30** (price $62.39 on 2026-12-19; 20%-a-year price $36.30) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 57.8% |
 | $ earned per $1 retained (per share, last 5y) | 29.7% — not meaningful: pays out nearly all profit as regular and special dividends (specials not shown); ROE 25-74% because it needs almost no capital. EPS grew ~4% a year 2016-25. |

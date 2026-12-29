@@ -1,5 +1,7 @@
 # CRAI — CRA International, Inc. (Charles River Associates)
 
+> **Current buy price: $76.82** (2026-12-29: fair value $109.74 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (economic, financial and management consulting; expert testimony in antitrust, litigation and regulation) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $109.74 (10% discount rate) |
-| Buy price (USD/share) | **$71.02** (20%/yr price; intrinsic less 30% is $76.82; price $230.56, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$71.02** (20%/yr price; intrinsic less 30% is $76.82; price $230.56, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 21.4% avg 2021–25 (12.3% 2020 → 25.8% 2025) |
 | $ earned per $1 retained | Pays out ~all (tool n/a: 2% kept). Per share 2020–25 ~22c on money not paid as dividends (spent on buybacks). Passes |

@@ -102,6 +102,5 @@ assumptions:
   payout_ratio: 0.97  # 2020-25 payouts were ~98% covered by cash
   holding_years: 5
   exit_ev_oe: 10.57  # = 10x payout per unit plus debt. Own average ~11x (2016-25), T. Rowe 9.6x, Artisan 7.5x. Was 12x
-  target_return: 0.2
   margin_of_safety: 0.3
   buy_price_override: null

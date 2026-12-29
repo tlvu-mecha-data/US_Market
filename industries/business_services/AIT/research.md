@@ -1,5 +1,7 @@
 # AIT — Applied Industrial Technologies: research
 
+> **Current buy price: $165.90** (2026-12-29: fair value $237.00 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Lean deep dive, 2026-12-21 (Duet thread). Numbers in USD; fiscal years end June 30. Plain-English doc:
 https://claude.ai/artifact/PUsXzSodZcDK6SgmKkZzWN
 

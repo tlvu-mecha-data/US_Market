@@ -1,12 +1,14 @@
 # MCBS — MetroCity Bankshares, Inc.
 
+> **Current buy price: $23.91** (2026-12-29: fair value $31.88 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $31.88 (10% discount rate, normal-cycle ROE 14.0%) |
-| Buy price (USD/share) | **$19.80** (price $29.64 on 2026-12-23; 20%-a-year price $19.80) |
+| Old buy price, before 2026-12-29 (USD/share) | **$19.80** (price $29.64 on 2026-12-23; 20%-a-year price $19.80) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 18.7% |
 | $ earned per $1 retained (per share, last 5y) | 15.8% — passes: EPS $0.80 (2016) to $2.64 (2025), +$1.84 on ~$13.2 kept per share (~14c), and book per share rose from $4.24 to $18.88 with a flat share count until the 2025 deal. 2017 DPS of $0.075 is as Webull shows (pre-IPO year). DPS from Webull's annual income statements. |

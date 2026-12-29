@@ -1,5 +1,7 @@
 # BBWI — Bath & Body Works, Inc.
 
+> **Current buy price: $16.55** (2026-12-29: fair value $25.46 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (body care and home fragrance stores) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $25.46 |
-| Buy price (USD/share) | **$6.43** (20%/yr price; 35% margin of safety gives $16.55) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.43** (20%/yr price; 35% margin of safety gives $16.55) |
 | Price | $13.92 (Webull close 2026-12-21), ~2.2x the buy price, ~11.7%/yr expected |
 | Risk / margin of safety | Medium / 35% |
 | ROE | not meaningful: equity about -$1.1B (spin-off of Victoria's Secret in 2021 and buybacks) |

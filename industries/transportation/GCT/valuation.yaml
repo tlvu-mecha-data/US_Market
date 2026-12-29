@@ -96,7 +96,6 @@ assumptions:
   payout_ratio: 0.6             # [Guess] buybacks $67M of $178M OE in FY2025; $60M in 9M 2026
   holding_years: 5
   exit_ev_oe: 12                # the owner's 12× trigger multiple
-  target_return: 0.20
   margin_of_safety:             # blank → by risk
   buy_price_override:           # optional manual buy price; warns if above the rule
 

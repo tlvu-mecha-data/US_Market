@@ -1,5 +1,7 @@
 # CTVA — Corteva Inc (crop protection, after the Oct 1, 2026 split)
 
+> **Current buy price: $4.78** (2026-12-29: fair value $7.96 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: farm inputs — crop protection (herbicides, insecticides, fungicides, biologicals, seed treatments); seeds went to Vylor (VYLR) on Oct 1, 2026 |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$8 (normal unlevered owner earnings ~$0.6B growing 5%/yr then 3%, 10% discount rate) |
-| Buy price (USD/share) | **$1.18** (highest price for 20% a year at an 11x exit; intrinsic less 40% is $4.78; price $7.76, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$1.18** (highest price for 20% a year at an 11x exit; intrinsic less 40% is $4.78; price $7.76, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Crop-protection proxy ~1–5% (FY2023–FY2025, GAAP after restructuring and legacy charges) [Inference] |
 | $ earned per $1 retained | **Not measurable** (new company; history is a carve-out proxy; the old company returned more than it earned) |

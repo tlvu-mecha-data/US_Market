@@ -1,5 +1,7 @@
 # ADMA — ADMA Biologics, Inc.
 
+> **Current buy price: $8.52** (2026-12-29: fair value $13.10 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "ADMA Biologics (ADMA) deep dive"): https://claude.ai/artifact/4oAPPCVY87hGZvS2njtRAb
 
 | | |
@@ -9,7 +11,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (high risk) |
 | Intrinsic value (USD/share) | ~$13.10 (tool DCF, growth 12% then 6%, 11% discount) |
-| Buy price (USD/share) | **$7.15** (highest price for 20%/yr; intrinsic less 35% = $8.52). Price $12.91 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.15** (highest price for 20%/yr; intrinsic less 35% = $8.52). Price $12.91 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | not meaningful before 2024 (losses); TTM ~45% on ~$0.4B equity [Inference] |
 | $ earned per $1 retained | **n/a → fails by default** (losses 2020-2023; growth paid for with shares, ~86m → ~226m shares) |

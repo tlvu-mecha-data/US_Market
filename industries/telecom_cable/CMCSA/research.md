@@ -1,5 +1,7 @@
 # CMCSA — Comcast Corporation
 
+> **Current buy price: $24.76** (2026-12-29: fair value $35.37 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | telecom_cable |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $35 |
-| Buy price (USD/share) | **$13** on the EV method (close $26.23 on 2026-12-21); shareholder cross-check ~$22-23 |
+| Old buy price, before 2026-12-29 (USD/share) | **$13** on the EV method (close $26.23 on 2026-12-21); shareholder cross-check ~$22-23 |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 16.6% (2021-25: 15.7%, 5.6%, 19.0%, 19.6%, 23.4%; 2025 lifted by ~$8.9B of gains) |
 | Return on capital | ~9% after tax (2025 operating profit ex-gains ~$21.2B × 76% ÷ start-of-year equity + debt − cash ≈ $177B) |

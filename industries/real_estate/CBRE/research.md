@@ -1,12 +1,14 @@
 # CBRE — CBRE Group, Inc.
 
+> **Current buy price: $78.40** (2026-12-29: fair value $112.00 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (commercial real estate services; not a REIT) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $112.00 (10% discount rate) |
-| Buy price (USD/share) | **$59.97** (price $135.37 on 2026-12-22; 20%-a-year price; intrinsic less 30% $78.40) |
+| Old buy price, before 2026-12-29 (USD/share) | **$59.97** (price $135.37 on 2026-12-22; 20%-a-year price; intrinsic less 30% $78.40) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | ~13-14% GAAP 2024-25 [Inference: net income $1.16B on ~$8.5B equity] |
 | $ earned per $1 retained | TODO: need SEC equity history; EPS $5.41 (2021) → $3.85 (2025) GAAP, flat-to-down per share despite buybacks |

@@ -1,12 +1,14 @@
 # BBT — Beacon Financial Corporation
 
+> **Current buy price: $19.21** (2026-12-29: fair value $25.61 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $25.61 (10% discount rate, normal-cycle ROE 9.0%) |
-| Buy price (USD/share) | **$17.69** (price $26.89 on 2026-12-23; 20%-a-year price $17.69) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.69** (price $26.89 on 2026-12-23; 20%-a-year price $17.69) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 6.7% |
 | $ earned per $1 retained (per share, last 5y) | n/a — fails: EPS $1.88 (2016) to $1.03 (2025) and book per share $30.65 to $29.70, with a 2020 write-down and a history that mixes two banks. DPS from Webull's annual income statements. |

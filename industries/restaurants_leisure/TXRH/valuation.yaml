@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.60              # growth capex ~$150-180m/yr (TTM capex $410m vs D&A $230m) plus franchise buy-ins; rest paid out
   holding_years: 5
   exit_ev_oe: 20                  # [Guess] mature company-owned steakhouse; below today's ~29x
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

@@ -1,5 +1,7 @@
 # ENB — Enbridge Inc.
 
+> **Current buy price: $16.48** (2026-12-29: fair value $23.54 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (midstream: crude oil pipelines, gas transmission, gas utilities, renewables) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (not buyable on our rules) |
 | Intrinsic value (USD/share) | $23.54 (9% discount rate) |
-| Buy price (USD/share) | **$0** (rule gives −$0.41: no price returns 20%/yr after ~US$79B of net debt and preferreds; intrinsic less 30% is ~$16.48; price $48.26, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$0** (rule gives −$0.41: no price returns 20%/yr after ~US$79B of net debt and preferreds; intrinsic less 30% is ~$16.48; price $48.26, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~6–9% on common equity [Inference: Webull; equity includes C$6.8B preferreds] |
 | $ earned per $1 retained | n/a: dividends exceed earnings every year (2025 dividend C$3.77 vs EPS C$3.24); growth funded by debt and new shares [Fact: Webull] |

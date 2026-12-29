@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.35              # [Fact pattern] dividend $0.28/yr (~$59m) on ~$150m; rest goes to new restaurants
   holding_years: 5
   exit_ev_oe: 11                  # [Guess] a little below today's ~12.2x EV/OE; P/E on normal profit ~9x, typical for Latin American consumer names
-  target_return: 0.20
   margin_of_safety: 0.40          # high risk
   buy_price_override:

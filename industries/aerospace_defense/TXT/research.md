@@ -1,5 +1,7 @@
 # TXT — Textron Inc.
 
+> **Current buy price: $55.32** (2026-12-29: fair value $79.02 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense (Cessna and Beechcraft business aircraft, Bell helicopters incl. Army MV-75, Textron Systems; Industrial segment reportedly being sold) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $79.02 (10% discount rate) |
-| Buy price (USD/share) | **$42.40** (the 20%-a-year price; intrinsic less 30% is ~$55.31; price $80.27, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$42.40** (the 20%-a-year price; intrinsic less 30% is ~$55.31; price $80.27, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~11–13% (2022–25) [Fact: Webull; Inference] |
 | $ earned per $1 retained | Fails: pays almost no dividend; EPS rose ~$1.6 on ~$22 a share kept since 2020, mostly via buybacks ≈ 7c [Inference] |

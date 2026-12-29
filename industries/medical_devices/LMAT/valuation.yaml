@@ -150,6 +150,5 @@ assumptions:
   payout_ratio: 0.60              # [Inference] dividends ~31% of NI; the rest goes to cash and small product-line purchases
   holding_years: 5
   exit_ev_oe: 20                  # [Guess] niche leader, net cash, ~10% grower; below today's ~27x
-  target_return: 0.20
   margin_of_safety: 0.30          # medium risk
   buy_price_override:

@@ -1,5 +1,7 @@
 # WOR — Worthington Enterprises, Inc.
 
+> **Current buy price: $42.49** (2026-12-29: fair value $60.69 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (building and consumer products; queue lists it under materials) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $53.98 |
-| Buy price (USD/share) | **$33.36** (20%-a-year price; close $66.61 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$33.36** (20%-a-year price; close $66.61 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~10% FY2025, ~16% FY2026 (equity approximate) |
 | $ earned per $1 retained | Not meaningful: the steel business was split off in Dec 2023, so earlier EPS is not comparable |

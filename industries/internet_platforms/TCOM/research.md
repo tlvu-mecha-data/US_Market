@@ -1,12 +1,14 @@
 # TCOM — Trip.com Group (ADS)
 
+> **Current buy price: $31.07** (2026-12-29: fair value $51.78 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms (online travel, China and Asia) |
 | Exchange | Nasdaq TCOM and Hong Kong 9961, 1 ADS = 1 share |
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait** |
-| Buy price (USD/ADS) | **$29.63** (was $38.89). Price $43.20 on Dec 24, about 46% above |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$29.63** (was $38.89). Price $43.20 on Dec 24, about 46% above |
 | Intrinsic value (USD/ADS) | **~$52** base · ~$32 weak case · ~$72 good case |
 | Expected return at $43.20 | ~10% a year before US tax |
 | Risk / margin of safety | high / 40% |

@@ -1,5 +1,7 @@
 # Travel and leisure: industry study
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Wind: neutral  <!-- part of restaurants_leisure -->
 Updated: 2026-12-21 (Duet). Plain-English doc: https://claude.ai/artifact/1EU1NxZtaQjC4AfYqwc4FF
 Valuation type: Operating (EV / owner earnings). For negative-equity brand owners and franchisors use ROA, ROIC and the per-share 20-cent test.

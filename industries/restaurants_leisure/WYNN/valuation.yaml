@@ -6,7 +6,7 @@ name: "Wynn Resorts, Limited"
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "leverage: debt $10.7B is ~6x EBITDA (~$1.7B), equity is negative, ~28% of the Macau profits belong to Wynn Macau minority holders, and a UAE resort is being built with more debt. Intrinsic (10% discount) ~$78 vs $81.34, but the 20%-a-year price is only ~$3. Macau also carries China policy risk (concessions renewed to 2032)."
+too_hard_reason: "leverage: debt $10.7B is ~6x EBITDA (~$1.7B), equity is negative, ~28% of the Macau profits belong to Wynn Macau minority holders, and a UAE resort is being built with more debt. Intrinsic (10% discount) ~$78 vs $81.34, but reference price $46.86 (fair value less margin). Macau also carries China policy risk (concessions renewed to 2032)."
 risk: high                 # luxury casinos in Macau (~72% owned via Wynn Macau) and Las Vegas; $10.7B debt, negative equity, UAE project under construction; MOS 40%
 tailwind: neutral
 updated: "2026-12-22"
@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.6
   holding_years: 5
   exit_ev_oe: 12
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

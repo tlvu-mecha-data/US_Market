@@ -1,5 +1,7 @@
 # ICE — Intercontinental Exchange, Inc.
 
+> **Current buy price: $56.80** (2026-12-29: fair value $87.38 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | financial_data_exchanges (futures exchanges, NYSE, bond data and indices, mortgage software) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | **Watch** — great exchange franchises, but a serial buyer of growth with debt; price far above our buy price |
 | Intrinsic value (USD/share) | **$87** base case (range $47 bear – $119 bull, section 6) |
-| Buy price (USD/share) | **$52** (price on 2026-12-17: $173.97) |
+| Old buy price, before 2026-12-29 (USD/share) | **$52** (price on 2026-12-17: $173.97) |
 | Risk / margin of safety | High-ish / 35% (between medium 30% and high 40%) |
 | ROE on start-of-year equity (5y avg) | 10.8% (2022–TTM Q3 2026, GAAP). Low because ~$45B of goodwill and intangibles (NYSE, IDC, Ellie Mae, Black Knight) sit in equity; tangible equity is about −$15B |
 | $ earned per $1 retained | **12–13 cents per share** (2018–2025, 2020–2025, 2021–TTM, on adjusted EPS) ❌ below the 20-cent hurdle. Company basis on adjusted profit 19 cents (2020–TTM), also just under |

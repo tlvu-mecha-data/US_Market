@@ -1,5 +1,7 @@
 # REX — REX American Resources Corporation
 
+> **Current buy price: $20.64** (2026-12-29: fair value $31.75 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (ethanol and distillers grains) |

@@ -1,5 +1,7 @@
 # WEX Inc. (WEX) — research
 
+> **Current buy price: $149.71** (2026-12-29: fair value $213.87 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Watch**, buy price **$121.59** · price $177.04 (Dec 22 close) · intrinsic $213.87 · 10.2% a year at today's price · Industry: business_services
 
 Lean deep dive (Duet, from the gap queue, over-$300M industrials/business services). Numbers: Webull annual statements FY2021-FY2025, cash flow FY2023-25, balance sheet 30 Sep 2026, Dec 23 snapshot. Filings not read.

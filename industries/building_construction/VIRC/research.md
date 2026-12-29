@@ -1,5 +1,7 @@
 # VIRC — Virco Mfg Corp
 
+> **Current buy price: $4.12** (2026-12-29: fair value $5.88 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (school furniture) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $5.88 |
-| Buy price (USD/share) | **$3.31** (20%-a-year price; close $4.74 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.31** (20%-a-year price; close $4.74 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~15-20% on equity FY2024-25, ~2% FY2026 |
 | $ earned per $1 retained | Fair: equity grew with profit and little was paid out, but profit has fallen back |

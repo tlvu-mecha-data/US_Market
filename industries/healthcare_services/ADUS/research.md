@@ -1,5 +1,7 @@
 # ADUS — Addus HomeCare Corporation
 
+> **Current buy price: $91.79** (2026-12-29: fair value $141.22 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (home and community care: personal care, hospice, home health) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$141 (tool DCF, growth 9% then 6%, 10% discount) |
-| Buy price (USD/share) | **$74.64** (highest price for 20%/yr; intrinsic less 35% = $92). Price $119.77 (Webull close 2026-12-18), ~38% fall needed |
+| Old buy price, before 2026-12-29 (USD/share) | **$74.64** (highest price for 20%/yr; intrinsic less 35% = $92). Price $119.77 (Webull close 2026-12-18), ~38% fall needed |
 | Risk / margin of safety | Medium-high / 35% (Medicaid-funded, Illinois 18% of revenue, 2025 federal law squeezes state budgets, AccentCare integration) |
 | ROE on start-of-year equity | 7.0% (2020), 8.7%, 8.0%, 9.9%, 10.4%, 9.9% (2025); TTM ~10% |
 | $ earned per $1 retained | **~19c on retained profits 2020-2025 → fails narrowly**; tool 14c (counts $176m equity raised in 2024); ~15c on all capital used (equity + debt − cash) 2020 → Q3 2026, ~13c from 2019 |

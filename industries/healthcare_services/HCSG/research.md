@@ -1,12 +1,14 @@
 # HCSG — Healthcare Services Group, Inc.
 
+> **Current buy price: $14.37** (2026-12-29: fair value $20.53 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (cleaning and dining services for nursing homes) |
 | Exchange | Nasdaq (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$12.09** (20%-a-year price; intrinsic $20.53) vs $25.40 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$12.09** (20%-a-year price; intrinsic $20.53) vs $25.40 (Webull close 2026-12-21) |
 | Expected return at today's price | about 0%/yr |
 | Risk | Medium |
 

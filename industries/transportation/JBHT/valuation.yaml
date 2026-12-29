@@ -57,6 +57,5 @@ assumptions:
   payout_ratio:
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] JBHT's P/E ranged ~15-37x over 2016-2025; 20x is a normal mid-cycle multiple
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

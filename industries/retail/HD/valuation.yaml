@@ -63,6 +63,5 @@ assumptions:
   payout_ratio: 0.85               # [Fact] dividends 65% of net income FY2025; buybacks paused while debt comes down
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] HD's EV traded at roughly 17-25x unlevered earnings over the decade
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

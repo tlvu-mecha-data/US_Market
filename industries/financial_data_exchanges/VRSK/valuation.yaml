@@ -188,6 +188,5 @@ assumptions:
   payout_ratio: 0.95            # [Inference] OE already deducts capex and acquisitions; Verisk pays out >100% of profit
   holding_years: 5
   exit_ev_oe: 20                # [Guess] same as Moody's/S&P Global: very recurring (84% subscriptions) but slower growth, AI questions
-  target_return: 0.20
   margin_of_safety: 0.35        # [Guess] medium risk + 5 points: AccuLynx $2.35B court-ordered purchase, retained test fails, AI
   buy_price_override:

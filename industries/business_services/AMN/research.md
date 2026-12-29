@@ -1,5 +1,7 @@
 # AMN — AMN Healthcare Services, Inc.
 
+> **Current buy price: $16.96** (2026-12-29: fair value $28.27 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (healthcare staffing: travel nurses and allied staff, locum doctors, interim leaders; workforce software (VMS)) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $28.27 (10% discount rate, on normalized earnings) |
-| Buy price (USD/share) | **$6.38** (20%/yr price; intrinsic less 40% is $16.96; price $31.91, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.38** (20%/yr price; intrinsic less 40% is $16.96; price $31.91, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 13.4% avg 2021–25 (~40% 2021–22 → losses 2024–25) |
 | $ earned per $1 retained | n/a: losses in 2024–25. EPS $2.40 (2019) → −$2.48 (2025), ~$2.9 in 2026 only thanks to strike work. Fails |

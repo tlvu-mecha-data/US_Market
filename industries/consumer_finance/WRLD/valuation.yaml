@@ -44,5 +44,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.2             # ~9x normalized earnings [Guess]; today 1.68x tangible book, 12.3x TTM EPS
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.40

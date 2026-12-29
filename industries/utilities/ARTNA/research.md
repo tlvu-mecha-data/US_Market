@@ -1,5 +1,7 @@
 # ARTNA — Artesian Resources
 
+> **Current buy price: $15.71** (2026-12-29: fair value $20.94 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | utilities (regulated water, Delaware) |

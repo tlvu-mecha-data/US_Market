@@ -1,12 +1,14 @@
 # BAP — Credicorp Ltd.
 
+> **Current buy price: $201.82** (2026-12-29: fair value $310.49 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $310.49 (10% discount rate) |
-| Buy price (USD/share) | **$177.13** (price $345.07 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$177.13** (price $345.07 on 2026-12-22) |
 | Risk / margin of safety | high, 35 |
 | ROE on start-of-year equity | ROE (Webull, PEN): 2020 1.3% (COVID provisions), 2021 13.7%, 2022 16.4%, 2023 15.5%, 2024 16.2%, 2025 18.7%; average 17.1% since 2021. |
 | $ earned per $1 retained | Passes (35 cents per sol kept), helped by the weak 2020 start; from 2021 EPS rose PEN 42 on PEN 150 of book growth, about 28 cents [Inference]. |

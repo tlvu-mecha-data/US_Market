@@ -1,5 +1,7 @@
 # NBIX — Neurocrine Biosciences, Inc.
 
+> **Current buy price: $97.93** (2026-12-29: fair value $139.90 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (neuroscience and hormone drugs: Ingrezza, Crenessity) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$140 (tool DCF, growth 10% then 5%, 10% discount) |
-| Buy price (USD/share) | **$86.43** (highest price for 20%/yr; intrinsic less 30% = $97.93). Price $162.92 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$86.43** (highest price for 20%/yr; intrinsic less 30% = $97.93). Price $162.92 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 5-yr avg 13.5%; 2025 18.5% |
 | $ earned per $1 retained | **~28c from 2019 → passes** (retained earnings −$1.13B → +$0.45B; net income $37m → $479m); tool 6c starts at 2020, which had a $300m one-off tax gain |

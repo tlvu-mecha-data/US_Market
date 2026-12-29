@@ -1,12 +1,14 @@
 # RTO — Rentokil Initial plc
 
+> **Current buy price: $9.93** (2026-12-29: fair value $14.18 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $14.18 |
-| Buy price (USD/share) | **$6.05** (price $24.44 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.05** (price $24.44 on 2026-12-23) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | 8.9% |
 | $ earned per $1 retained | -1.2% |

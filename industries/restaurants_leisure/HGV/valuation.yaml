@@ -6,7 +6,7 @@ name: "Hilton Grand Vacations Inc."
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "Timeshare seller and lender: $4.9B of corporate debt after the Bluegreen purchase (plus $2.9B loan-backed), free cash flow well below profit, buybacks larger than free cash flow; the 20% price is below zero even on the debt split"
+too_hard_reason: "Timeshare seller and lender: $4.9B of corporate debt after the Bluegreen purchase (plus $2.9B loan-backed), free cash flow well below profit, buybacks larger than free cash flow; too much debt for a dependable price"
 risk: high                 # timeshares under Hilton, Diamond and Bluegreen brands, with loans to buyers [Reference]
 tailwind: neutral          # [Inference]
 updated: "2026-12-22"
@@ -54,6 +54,5 @@ assumptions:
   payout_ratio: 0.90
   holding_years: 5
   exit_ev_oe: 14
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

@@ -1,5 +1,7 @@
 # PPG — PPG Industries, Inc.
 
+> **Current buy price: $64.72** (2026-12-29: fair value $92.46 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: paints and coatings (aerospace, auto refinish, protective/marine, auto makers, packaging, industrial, architectural outside US/Canada) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$92 (owner earnings $1.70B growing 5%/yr then 4%, 10% discount rate) |
-| Buy price (USD/share) | **$56** (highest price for 20% a year, exit 16x; intrinsic less 30% is $65; price $115.92, Webull close 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$56** (highest price for 20% a year, exit 16x; intrinsic less 30% is $65; price $115.92, Webull close 2026-12-18) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 25, 16, 19, 17, 23% (2021–2025); ~20% TTM; equity kept low by ~$15B of buybacks over the years |
 | $ earned per $1 retained | **Fails.** Per share 2021→2025: ~8.5c (GAAP), ~0c (adjusted EPS $7.59 → $7.58). On capital added 2020→2025: ~10c. Tool's 2020→2025 test shows ~25c, flattered by the COVID 2020 base (16c per share on the same base) |

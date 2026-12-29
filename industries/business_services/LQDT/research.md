@@ -1,5 +1,7 @@
 # LQDT — Liquidity Services, Inc.
 
+> **Current buy price: $17.34** (2026-12-29: fair value $24.77 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "Liquidity Services (LQDT) deep dive"): https://claude.ai/artifact/RvQF9cE1gdY7yJVGsduzUd
 
 | | |
@@ -7,7 +9,7 @@
 | Industry | business_services (online surplus and salvage auctions) |
 | Updated | 2026-12-23 |
 | Status | **Watch** |
-| Buy price | **$14.34** (intrinsic $24.77) vs $34.68 (Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 | **$14.34** (intrinsic $24.77) vs $34.68 (Webull close 2026-12-22) |
 | Expected return at today's price | about -3%/yr |
 | Risk | Medium |
 

@@ -1,5 +1,7 @@
 # SCL — Stepan
 
+> **Current buy price: $23.15** (2026-12-29: fair value $35.61 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (surfactants, polyols and specialty ingredients) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $35.61 |
-| Buy price (USD/share) | **$9.17** (price $61.90, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.17** (price $61.90, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~13-15% (2020-22), ~3.5-4.5% (2023-25) on start equity [Inference from Webull] |
 | $ earned per $1 retained | Fails: EPS $5.45 (2020) vs $2.05 (2025) after ~$1.1B of capex in 2020-25 [Fact: Webull] |

@@ -1,5 +1,7 @@
 # BMRN — BioMarin Pharmaceutical Inc.
 
+> **Current buy price: $36.01** (2026-12-29: fair value $55.40 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (rare genetic disease drugs: enzyme therapies, Voxzogo for achondroplasia) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$55 (tool DCF, growth 8% then 5%, 10% discount) |
-| Buy price (USD/share) | **$20.55** (highest price for 20%/yr; intrinsic less 35% = $36.01). Price $64.76 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$20.55** (highest price for 20%/yr; intrinsic less 35% = $36.01). Price $64.76 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | 5-yr avg 4% (2025 6%) |
 | $ earned per $1 retained | ~38c from 2021 (net income −$64m → $349m on ~$1.1B kept), but on ~$6B of equity mostly raised from shareholders; overall return on capital low |

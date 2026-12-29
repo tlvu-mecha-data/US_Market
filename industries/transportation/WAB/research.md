@@ -1,5 +1,7 @@
 # WAB — Westinghouse Air Brake Technologies Corporation (Wabtec)
 
+> **Current buy price: $134.36** (2026-12-29: fair value $191.94 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (freight locomotives and their service, rail brakes and parts, digital rail systems; transit equipment) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $191.94 (10% discount rate) |
-| Buy price (USD/share) | **$118.97** (20%-a-year price; intrinsic less 30% is $134.36; price $284.15, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$118.97** (20%-a-year price; intrinsic less 30% is $134.36; price $284.15, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~6–11% GAAP (goodwill-heavy after GE Transportation) [Inference] |
 | $ earned per $1 retained | Passes: EPS $1.84 (2019, deal costs) → $6.84 (2025) on ~$22 a share retained ≈ 23c (24c on adjusted EPS) [Inference] |

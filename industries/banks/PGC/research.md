@@ -1,12 +1,14 @@
 # PGC — Peapack-Gladstone Financial Corporation
 
+> **Current buy price: $23.20** (2026-12-29: fair value $33.15 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $33.15 (10% discount rate, normal-cycle ROE 9.0%) |
-| Buy price (USD/share) | **$21.74** (price $36.73 on 2026-12-23; 20%-a-year price $21.74) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.74** (price $36.73 on 2026-12-23; 20%-a-year price $21.74) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 9.0% |
 | $ earned per $1 retained (per share, last 5y) | 6.2% — fails on this test: EPS $1.60 (2016) to $2.10 (2025), +$0.50 on ~$20 kept (~3c), though book per share doubled from $18.79 to $37.49 and Q3 2026 earnings run at about $3.9 a year. DPS from Webull's annual income statements. |

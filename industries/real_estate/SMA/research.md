@@ -1,12 +1,14 @@
 # SMA — SmartStop Self Storage REIT, Inc.
 
+> **Current buy price: $12.11** (2026-12-29: fair value $16.15 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $16.15 (10% discount rate, owner earnings $135m, exit 17x EV/OE) |
-| Buy price (USD/share) | **$5.68** (price $39.23 on 2026-12-23; 20%-a-year price $5.68) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.68** (price $39.23 on 2026-12-23; 20%-a-year price $5.68) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | -2.1% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: per-share rows before 2025 are on the old share count, and REIT earnings are after heavy depreciation. Webull shows no dividend for years without a figure (2019-24), although the cash flow statement shows $38-62m paid each year. DPS from Webull's annual income statements. |

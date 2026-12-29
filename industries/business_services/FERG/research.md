@@ -1,5 +1,7 @@
 # FERG — Ferguson Enterprises: research
 
+> **Current buy price: $122.39** (2026-12-29: fair value $174.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Lean deep dive, 2026-12-21 (Duet thread). Numbers in USD. Plain-English doc: https://claude.ai/artifact/U7iN3tzhfv7acch4F3VM4a
 
 ## Decision

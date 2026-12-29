@@ -1,5 +1,7 @@
 # BSX — Boston Scientific Corporation
 
+> **Current buy price: $28.11** (2026-12-29: fair value $43.25 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $43 (about today's price) |
-| Buy price (USD/share) | **$21** (price $45.34, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21** (price $45.34, Webull close 2026-12-17) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | 8.4% avg FY2021–25 (6.4%, 3.9%, 8.9%, 9.6%, 13.3%); ~14.5% last 12 months. Fails the 15% bar. Equity is mostly goodwill and intangibles from deals |
 | $ earned per $1 retained | 24 cents on equity (adjusted EPS +$1.96 on $8.22 kept, 2016→2025), but only 12–14 cents on all money put in (equity + new debt). Warning |

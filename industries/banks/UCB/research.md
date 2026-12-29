@@ -1,12 +1,14 @@
 # UCB — United Community Banks, Inc.
 
+> **Current buy price: $21.95** (2026-12-29: fair value $29.27 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $29.27 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$21.18** (price $30.05 on 2026-12-19; 20%-a-year price $21.18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.18** (price $30.05 on 2026-12-19; 20%-a-year price $21.18) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 9.1% |
 | $ earned per $1 retained (per share, last 5y) | 10.5% — per share 2020-25: EPS $1.91 to $2.62 on ~$7.3 kept (~10c); fails the 20c bar. DPS approximate. |

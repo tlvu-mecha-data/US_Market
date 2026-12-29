@@ -1,12 +1,14 @@
 # PECO — Phillips Edison & Company, Inc.
 
+> **Current buy price: $21.27** (2026-12-29: fair value $28.35 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $28.35 (10% discount rate, owner earnings $420m, exit 16x EV/OE) |
-| Buy price (USD/share) | **$12.78** (price $39.49 on 2026-12-19; 20%-a-year price $12.78) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.78** (price $39.49 on 2026-12-19; 20%-a-year price $12.78) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 2.6% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: a REIT pays out most profit; dividend was cut in 2019-20 before the 2021 listing (2019 DPS shown as 0 in Webull; approximate). |

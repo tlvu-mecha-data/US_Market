@@ -1,12 +1,14 @@
 # NP — Neptune Insurance Holdings Inc.
 
+> **Current buy price: $8.07** (2026-12-29: fair value $11.53 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $11.53 (10% discount rate, owner earnings $61m, exit 20x EV/OE) |
-| Buy price (USD/share) | **$7.26** (price $29.47 on 2026-12-23; 20%-a-year price $7.26) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.26** (price $29.47 on 2026-12-23; 20%-a-year price $7.26) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | n/a |
 | $ earned per $1 retained (per share, last 5y) | -183.3% — not meaningful: only three years of history and negative book after a debt-funded payout. Revenue roughly doubled 2023 to trailing. DPS from Webull's annual income statements (0 every year). |

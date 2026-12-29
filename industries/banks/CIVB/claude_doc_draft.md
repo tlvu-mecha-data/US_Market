@@ -1,6 +1,8 @@
 <!-- Text of the Claude Doc https://claude.ai/artifact/Bz6vuEi11B5DmyVWnyhgWD. The full study is in research.md. -->
 # Civista Bancshares (CIVB): 10-year deep dive
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Dec 29, 2026
 
 **Verdict: Watch, wait. Buy price $16.74** (it was $18.47). The shares closed at $24.53 on Dec 28, 2026, 47% above that. At this price we expect about 11% a year, and the goal is 20%.

@@ -1,12 +1,14 @@
 # BBVA — Banco Bilbao Vizcaya Argentaria (ADR)
 
+> **Current buy price: $13.08** (2026-12-29: fair value $20.12 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $20.12 (10% discount rate) |
-| Buy price (USD/share) | **$12.15** (price $22.945 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.15** (price $22.945 on 2026-12-22) |
 | Risk / margin of safety | high, 35 |
 | ROE on start-of-year equity | ROE (net income / start-year book, Webull): 2021 9.4%, 2022 12.8%, 2023 15.2%, 2024 17.4%, 2025 17.3%; 5-year average 15.7%. |
 | $ earned per $1 retained | Passes: 2020-2025 retained about EUR 5 a share and EPS rose about EUR 1.56, so 32 cents of yearly earnings per dollar kept (rough; dividends not in data, and 2020 was a weak COVID year). |

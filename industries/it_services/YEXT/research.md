@@ -1,5 +1,7 @@
 # YEXT — Yext, Inc.
 
+> **Current buy price: $2.81** (2026-12-29: fair value $4.69 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (software that keeps business listings, reviews and pages accurate across search, maps and AI answers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $4.69 |
-| Buy price (USD/share) | **$2.30** (price $7.27 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.30** (price $7.27 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | not meaningful: equity only $47M after buybacks; accumulated deficit $642M [Fact; Webull] |
 | $ earned per $1 retained | Fails: losses until FY2026 and flat revenue |

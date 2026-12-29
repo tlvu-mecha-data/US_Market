@@ -1,12 +1,14 @@
 # NWSA — News Corp
 
+> **Current buy price: $14.48** (2026-12-29: fair value $20.69 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $20.69 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$13.70** (price $26.42 on 2026-12-21; 20%-a-year price $13.70) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.70** (price $26.42 on 2026-12-21; 20%-a-year price $13.70) |
 | Risk / margin of safety | medium, 30% MOS |
 | ROE on start-of-year equity (5y avg) | 6.8%  |
 | $ earned per $1 retained | 24.5% per $1 retained (company, 2021–2026); per share 14c (5y) fails [Fact, SEC data] |

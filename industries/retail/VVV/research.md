@@ -1,5 +1,7 @@
 # VVV — Valvoline Inc.
 
+> **Current buy price: $17.50** (2026-12-29: fair value $25.00 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (automotive quick-lube and preventive maintenance shops: Valvoline Instant Oil Change and Breeze Autocare, company-run and franchised) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~4.4x the buy price**) |
 | Intrinsic value (USD/share) | $25.00 (10% discount rate) |
-| Buy price (USD/share) | **$8.62** (20%/yr price; intrinsic less 30% is $17.50; price $37.76, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$8.62** (20%/yr price; intrinsic less 30% is $17.50; price $37.76, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | Not meaningful: equity small ($0.2–0.4B) after large buybacks |
 | $ earned per $1 retained | Not a fair test: the business changed in FY2023 (lubricants sold, ~$1.5B returned). Continuing EPS $1.09 (FY2021) → $1.67 (FY2025) → $0.69 (FY2026 after one-offs) |

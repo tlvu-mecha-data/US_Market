@@ -1,5 +1,7 @@
 # KALU — Kaiser Aluminum Corporation
 
+> **Current buy price: $36.68** (2026-12-29: fair value $56.43 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (aluminum plate, sheet, extrusions and can stock) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $56.43 |
-| Buy price (USD/share) | **$13.06** (20%-a-year price; close $107.60 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.06** (20%-a-year price; close $107.60 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | Losses 2021-22, ~10% 2023, ~10% 2024, ~16% 2025 (equity approximate) |
 | $ earned per $1 retained | Fails: EPS $1.81 (2020) to $6.77 (2025), but dividends were above profit over 2020-25, so nothing was kept; the gain came from a $670M debt-funded purchase |

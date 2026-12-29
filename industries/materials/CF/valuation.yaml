@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.8                # dividend $2.40/share + large buybacks
   holding_years: 5
   exit_ev_oe: 11                   # [Guess] ~10.8x today on mid-cycle; nitrogen peers 8-12x
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

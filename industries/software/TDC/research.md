@@ -1,5 +1,7 @@
 # TDC — Teradata Corporation
 
+> **Current buy price: $11.06** (2026-12-29: fair value $18.43 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (data-warehouse and analytics software for large companies) |

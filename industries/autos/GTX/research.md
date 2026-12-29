@@ -1,5 +1,7 @@
 # GTX — Garrett Motion Inc.
 
+> **Current buy price: $8.98** (2026-12-29: fair value $14.97 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (turbochargers for light and commercial vehicles; aftermarket parts; new electric compressors, motors and software) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**~235% above the buy price**) |
 | Intrinsic value (USD/share) | $14.97 (10% discount rate, assuming flat then slowly shrinking earnings) |
-| Buy price (USD/share) | **$6.80** (20%/yr price; intrinsic less 40% is $8.98; price $22.80, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.80** (20%/yr price; intrinsic less 40% is $8.98; price $22.80, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not meaningful: shareholders' equity negative (−$618M) |
 | $ earned per $1 retained | Not testable: negative equity; profit paid out in buybacks since 2022 |

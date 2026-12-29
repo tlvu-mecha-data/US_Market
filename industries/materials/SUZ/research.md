@@ -1,5 +1,7 @@
 # SUZ — Suzano S.A. (ADS)
 
+> **Current buy price: $5.25** (2026-12-29: fair value $8.75 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (eucalyptus pulp, paper and tissue, Brazil) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (no buyable price) |
 | Intrinsic value (USD/ADS) | $8.75 |
-| Buy price (USD/ADS) | **$0** (the 20%-a-year price is below zero because of debt; intrinsic less 40% is $5.25; price $8.44, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$0** (the 20%-a-year price is below zero because of debt; intrinsic less 40% is $5.25; price $8.44, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Meaningless: swings with FX on dollar debt (losses 2019–20 and 2024) [Fact: Webull] |
 | $ earned per $1 retained | n/a (window starts in a loss year) [tool] |

@@ -63,6 +63,5 @@ assumptions:
   payout_ratio: 0.95               # dividends + buybacks were ~107% of profit FY2026, 97% FY2025
   holding_years: 5
   exit_ev_oe: 15                   # [Guess] WSM traded ~10-20x earnings over the decade; 15x is the middle
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

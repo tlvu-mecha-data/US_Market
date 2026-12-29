@@ -1,12 +1,14 @@
 # RRBI — Red River Bancshares, Inc.
 
+> **Current buy price: $55.98** (2026-12-29: fair value $74.64 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $74.64 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$49.20** (price $89.97 on 2026-12-23; 20%-a-year price $49.20) |
+| Old buy price, before 2026-12-29 (USD/share) | **$49.20** (price $89.97 on 2026-12-23; 20%-a-year price $49.20) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 12.4% |
 | $ earned per $1 retained (per share, last 5y) | 11.7% — below 20c on EPS: $2.09 (2016) to $6.38 (2025), +$4.28 on ~$36.3 kept (~12c), but ROE held 10-13% almost every year and book per share rose 2.6x with no share-funded deals. Webull shows no dividend for years without a figure (2016-19). |

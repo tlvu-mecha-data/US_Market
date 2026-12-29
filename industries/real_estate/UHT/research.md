@@ -1,5 +1,7 @@
 # UHT — Universal Health Realty Income Trust
 
+> **Current buy price: $15.01** (2026-12-29: fair value $23.09 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (REIT owning about 75 medical office buildings, hospitals and clinics, several leased to Universal Health Services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $23.09 |
-| Buy price (USD/share) | **$6.40** (price $37.11 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.40** (price $37.11 on 2026-12-22) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~13% on thin equity of ~$0.14B [Fact; Webull] |
 | $ earned per $1 retained | Fails: cash from operations flat at $43-49M a year since 2022 |

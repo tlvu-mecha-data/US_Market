@@ -1,5 +1,7 @@
 # FND — Floor & Decor Holdings, Inc.
 
+> **Current buy price: $29.46** (2026-12-29: fair value $42.09 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (warehouse-format hard-surface flooring stores: tile, wood, laminate, vinyl, natural stone; ~260+ stores [Reference]) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**~90% above the buy price**) |
 | Intrinsic value (USD/share) | $42.09 (10% discount rate) |
-| Buy price (USD/share) | **$22.66** (20%/yr price; intrinsic less 30% is $29.46; price $43.17, Webull close 2026-12-21, near the 52-week low) |
+| Old buy price, before 2026-12-29 (USD/share) | **$22.66** (20%/yr price; intrinsic less 30% is $29.46; price $43.17, Webull close 2026-12-21, near the 52-week low) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 17.2% avg 2021–25, falling from 28% (2021) to 9.6% (2025) |
 | $ earned per $1 retained | **Fails**: ~1 cent (2020–25: $1.3B kept, net income flat at ~$200M); EPS $1.11 (2018) → $1.92 (2025) |

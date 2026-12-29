@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.8                # dividend $2.64/share (~$155M) + debt paydown
   holding_years: 5
   exit_ev_oe: 13                   # [Guess] ~16x today; branded consumer 12-16x
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk (leverage, negative equity)
   buy_price_override:

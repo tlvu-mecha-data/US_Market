@@ -1,5 +1,7 @@
 # CWT — California Water Service Group (Watermark Utilities)
 
+> **Current buy price: $15.83** (2026-12-29: fair value $21.11 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | utilities (regulated water) |

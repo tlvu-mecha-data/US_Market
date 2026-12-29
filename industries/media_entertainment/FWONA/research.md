@@ -1,12 +1,14 @@
 # FWONA — Formula One Group (Liberty Media)
 
+> **Current buy price: $37.10** (2026-12-29: fair value $53.00 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $53.00 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$35.50** (price $106.96 on 2026-12-21; 20%-a-year price $35.50) |
+| Old buy price, before 2026-12-29 (USD/share) | **$35.50** (price $106.96 on 2026-12-21; 20%-a-year price $35.50) |
 | Risk / margin of safety | medium, 30% MOS |
 | ROE on start-of-year equity (5y avg) | 3.0%  |
 | $ earned per $1 retained | n/a (company, 2020–2025); n/a (tracking stock; profits reinvested in MotoGP) |

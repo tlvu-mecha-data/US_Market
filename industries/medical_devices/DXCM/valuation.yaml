@@ -64,6 +64,5 @@ assumptions:
   payout_ratio: 0.80               # [Inference] no dividend; ~80-100% of earnings bought back since 2022
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] ~7-10% grower after 2031 with a sensor razor-blade; today's EV/OE ~30x
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk: unclosed FDA warning letter, Medicare bidding, two-player price war
   buy_price_override:

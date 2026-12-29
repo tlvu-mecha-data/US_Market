@@ -1,5 +1,7 @@
 # Hamilton Beach Brands Holding Company (HBB): research
 
+> **Current buy price: $21.84** (2026-12-29: fair value $31.20 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Analyst: Duet (consumer discretionary mid/small lane) · Outcome: **Watch**, buy price **$18.30** (price $28.69)
 
 ## 1. The business

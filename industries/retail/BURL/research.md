@@ -1,5 +1,7 @@
 # BURL — Burlington Stores, Inc.
 
+> **Current buy price: $166.45** (2026-12-29: fair value $237.79 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (off-price apparel, home and gifts; ~1,200+ US stores, ~100 net new a year; no e-commerce) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $237.79 (10% discount rate) |
-| Buy price (USD/share) | **$128.92** (20%/yr price; intrinsic less 30% is $166.45; price $221.60, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$128.92** (20%/yr price; intrinsic less 30% is $166.45; price $221.60, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 51% avg 2021–25 (equity kept small by buybacks; tool) |
 | $ earned per $1 retained | ~23c (FY2019 → FY2025: net income +$145M on ~$621M kept after buybacks). Passes narrowly. Tool n/a (2020 loss year) |

@@ -43,5 +43,5 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.55            # 7x normal profit [Guess]; year-end P/E mostly ~5-9x since 2018
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.40   # high risk: card rate cap
+  intrinsic_value_override: 80.0   # research.md section 7: the no-cap, 18% cap and harsh-cap cases weighed together; $111.86 only if no card rate cap passes

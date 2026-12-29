@@ -1,12 +1,14 @@
 # CWBC — Community West Bancshares
 
+> **Current buy price: $16.64** (2026-12-29: fair value $22.19 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $22.19 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$13.99** (price $21.77 on 2026-12-23; 20%-a-year price $13.99) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.99** (price $21.77 on 2026-12-23; 20%-a-year price $13.99) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 10.1% |
 | $ earned per $1 retained (per share, last 5y) | 5.9% — fails: EPS $1.33 (2016) to $2.00 (2025), +$0.67 on ~$11.2 kept (~6c); mergers and the 2024 merger costs weigh on it, and book per share fell in 2022 on bond losses. DPS from Webull's annual income statements. |

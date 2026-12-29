@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.8                # dividend $2.60/share (~$1.2B) + debt paydown
   holding_years: 5
   exit_ev_oe: 13                   # [Guess] ~17x EV/OE today; plastic packaging ~8-10x EBITDA
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk: leverage, integration, plastic regulation
   buy_price_override:

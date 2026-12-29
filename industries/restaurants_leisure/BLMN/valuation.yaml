@@ -6,7 +6,7 @@ name: "Bloomin' Brands, Inc."
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "Profit before one-offs down ~65% since 2021, $777M debt plus ~$1.1B leases on ~$110M owner earnings; no price returns 20% a year"
+too_hard_reason: "Profit before one-offs down ~65% since 2021, $777M debt plus ~$1.1B leases on ~$110M owner earnings; too much debt for a dependable price"
 risk: high                 # casual dining: Outback Steakhouse, Carrabba's, Bonefish Grill, Fleming's; mostly company-owned US
                            # restaurants [Reference]; traffic falling; dividend suspended in 2026 (Webull dps)
 tailwind: negative         # casual dining losing share to fast-casual [Inference]
@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.80               # dividend suspended; debt paydown
   holding_years: 5
   exit_ev_oe: 10
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

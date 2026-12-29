@@ -1,5 +1,7 @@
 # NCNO — nCino, Inc.
 
+> **Current buy price: $4.32** (2026-12-29: fair value $7.19 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (cloud loan and account-opening software for banks) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $7.19 |
-| Buy price (USD/share) | **$2.90** (price $17.83 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.90** (price $17.83 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | not meaningful yet: GAAP profit is recent and small [Fact; Webull] |
 | $ earned per $1 retained | Fails or too early: accumulated losses and a short GAAP profit record |

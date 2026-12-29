@@ -1,5 +1,7 @@
 # HII — Huntington Ingalls Industries, Inc.
 
+> **Current buy price: $192.65** (2026-12-29: fair value $275.21 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense (Navy shipbuilding: aircraft carriers, nuclear submarines, destroyers, amphibious ships; Mission Technologies) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $275.21 (10% discount rate) |
-| Buy price (USD/share) | **$143.13** (the 20%-a-year price; intrinsic less 30% is ~$192.65; price $317.98, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$143.13** (the 20%-a-year price; intrinsic less 30% is ~$192.65; price $317.98, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~11–15% GAAP, helped by pension income [Fact: Webull; Inference] |
 | $ earned per $1 retained | Fails: EPS $13.26 (2019) → $15.39 (2025) on ~$72 a share kept ≈ 3c [Inference] |

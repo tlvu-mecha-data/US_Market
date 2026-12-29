@@ -1,5 +1,7 @@
 # BSY — Bentley Systems, Incorporated
 
+> **Current buy price: $18.70** (2026-12-29: fair value $24.94 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (design, engineering and operations software for infrastructure) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $25 |
-| Buy price (USD/share) | **$18** (close $37.51 before 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$18** (close $37.51 before 2026-12-22) |
 | Risk / margin of safety | Low / 25% |
 | ROE on start-of-year equity (5y avg) | 36.1% (FY2021-25), on a small equity base after a 2020 special buyback and debt-funded deals |
 | $ earned per $1 retained | 15c (FY2020-25), fails narrowly; EPS $0.42 (FY2020) → $0.85 (FY2025) → ~$1.02 TTM |

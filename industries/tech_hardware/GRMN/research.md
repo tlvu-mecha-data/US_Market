@@ -1,12 +1,14 @@
 # GRMN — Garmin Ltd.
 
+> **Current buy price: $124.81** (2026-12-29: fair value $166.41 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $166.41 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$121.22** (price $273.16 on 2026-12-17; 20%-a-year price $121.22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$121.22** (price $273.16 on 2026-12-17; 20%-a-year price $121.22) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 19.5%  |
 | $ earned per $1 retained | 22.4% per $1 retained (company, 2020–2025); company basis 22c (passes, barely); per share 23c over 10 years |

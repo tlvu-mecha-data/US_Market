@@ -1,5 +1,7 @@
 # CALM — Cal-Maine Foods, Inc.
 
+> **Current buy price: $48.48** (2026-12-29: fair value $74.58 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (largest US egg producer; some prepared foods) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (high risk) |
 | Intrinsic value (USD/share) | ~$74.58 (tool DCF on mid-cycle owner earnings, growth 3%, 9% discount) |
-| Buy price (USD/share) | **$40.78** (highest price for 20%/yr; intrinsic less 35% = $48.48). Price $63.44 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$40.78** (highest price for 20%/yr; intrinsic less 35% = $48.48). Price $63.44 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | swings from ~0% (FY2021) to ~60% (FY2025) [Inference] |
 | $ earned per $1 retained | **~10c on mid-cycle profit → fails** (kept ~$1.79B FY2021-FY2026 after dividends; mostly piled up as cash and new farms) |

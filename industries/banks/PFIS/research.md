@@ -1,12 +1,14 @@
 # PFIS — Peoples Financial Services Corp.
 
+> **Current buy price: $45.32** (2026-12-29: fair value $60.42 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $60.42 (10% discount rate, normal-cycle ROE 11.0%) |
-| Buy price (USD/share) | **$39.94** (price $58.35 on 2026-12-23; 20%-a-year price $39.94) |
+| Old buy price, before 2026-12-29 (USD/share) | **$39.94** (price $58.35 on 2026-12-23; 20%-a-year price $39.94) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 9.6% |
 | $ earned per $1 retained (per share, last 5y) | 15.8% — below 20c: EPS $2.65 (2016) to $5.88 (2025), +$3.23 on ~$20.7 kept (~16c), with a share-funded merger in 2024. DPS from Webull's annual income statements. |

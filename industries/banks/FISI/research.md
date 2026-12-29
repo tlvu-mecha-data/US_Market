@@ -1,12 +1,14 @@
 # FISI — Financial Institutions, Inc.
 
+> **Current buy price: $28.07** (2026-12-29: fair value $37.42 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $37.42 (10% discount rate, normal-cycle ROE 11.5%) |
-| Buy price (USD/share) | **$23.71** (price $35.03 on 2026-12-23; 20%-a-year price $23.71) |
+| Old buy price, before 2026-12-29 (USD/share) | **$23.71** (price $35.03 on 2026-12-23; 20%-a-year price $23.71) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 8.6% |
 | $ earned per $1 retained (per share, last 5y) | 25.8% — weak on this test: EPS $2.10 (2016) to $3.61 (2025), +$1.51 on ~$12.2 kept (~12c), held down by the 2024 loss and share issue; book per share $22.02 to $31.76. DPS from Webull's annual income statements. |

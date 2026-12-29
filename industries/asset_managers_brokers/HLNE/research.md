@@ -1,5 +1,7 @@
 # HLNE — Hamilton Lane Incorporated
 
+> **Current buy price: $67.17** (2026-12-29: fair value $103.33 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers (puts clients' money into private companies, private loans and stakes in other firms' funds) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-24 (full deep dive since the listing; replaces the lean pass of 2026-12-22) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | $103.33 (10% discount rate); range about $53–153 |
-| Buy price (USD/share) | **$59.76** (the 20%-a-year price; intrinsic less 35% is $67.17). Was $66.01 |
+| Old buy price, before 2026-12-29 (USD/share) | **$59.76** (the 20%-a-year price; intrinsic less 35% is $67.17). Was $66.01 |
 | Price | $76.21 close 2026-12-24, 28% above the buy price |
 | Expected return at today's price | ~12.5% a year in the base case, about -6% in the weak one |
 | Risk / margin of safety | Medium, above normal / 35% |

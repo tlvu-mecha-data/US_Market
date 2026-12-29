@@ -1,5 +1,7 @@
 # EHC — Encompass Health Corporation
 
+> **Current buy price: $78.13** (2026-12-29: fair value $120.20 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (inpatient rehabilitation hospitals) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$120 (tool DCF, owner earnings growth 8% then 6%, 10% discount) |
-| Buy price (USD/share) | **$54** (highest price for 20%/yr; price $126.56, Webull close 2026-12-17, so ~57% fall needed). Intrinsic less 35% = $78 |
+| Old buy price, before 2026-12-29 (USD/share) | **$54** (highest price for 20%/yr; price $126.56, Webull close 2026-12-17, so ~57% fall needed). Intrinsic less 35% = $78 |
 | Risk / margin of safety | Medium-high / 35% (~82% of revenue from Medicare and Medicare Advantage; MedPAC wants a 7% rate cut; audit and False Claims Act history) |
 | ROE on start-of-year equity | 27.8% (2023), 27.8% (2024), 27.4% (2025); 2026E ~26%. 2022 13.5% (spin-off year) |
 | $ earned per $1 retained | **~26c (2021-2025, tool) → passes**; ~19-22c counting buybacks as retained (per share); ~20c on all capital used |

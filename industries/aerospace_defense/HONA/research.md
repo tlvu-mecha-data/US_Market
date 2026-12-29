@@ -1,5 +1,7 @@
 # HONA — Honeywell Aerospace
 
+> **Current buy price: $97.96** (2026-12-29: fair value $139.95 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense (aircraft engines, avionics and defense electronics) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $139.95 |
-| Buy price (USD/share) | **$80.13** (price $169.71, Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$80.13** (price $169.71, Webull close 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | n/a (equity negative, -$2.5B, after the spin-off debt) |
 | $ earned per $1 retained | not meaningful: carve-out years sent cash to the parent, so the test reads -6c |

@@ -1,5 +1,7 @@
 # F — Ford Motor Company
 
+> **Current buy price: $6.61** (2026-12-29: fair value $11.02 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (Ford Blue: gas and hybrid cars/trucks; Ford Pro: commercial vehicles and services; Model e: EVs; Ford Credit: auto loans) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $12.28 (10% discount rate) |
-| Buy price (USD/share) | **$5.16** (20%/yr price; intrinsic less 40% is $7.37; price $12.50, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.16** (20%/yr price; intrinsic less 40% is $7.37; price $12.50, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~14% (2024), negative (2025); 2018–25 average low single digits [Inference from Webull net income and book value] |
 | $ earned per $1 retained | Fails: GAAP EPS $0.92 (2018) → $1.46 (2024) → −$2.06 (2025); 9M 2026 $0.80 |

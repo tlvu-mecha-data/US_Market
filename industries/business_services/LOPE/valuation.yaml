@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 1.0       # all free cash goes to buybacks
   holding_years: 5
   exit_ev_oe: 11          # about today's 11.4x; a new administration in January 2029 falls inside the five years
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

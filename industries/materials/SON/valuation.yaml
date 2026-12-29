@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.7                # dividend $2.16/share (~$215M) + debt paydown
   holding_years: 5
   exit_ev_oe: 11                   # [Guess] ~13.7x EV/OE today; paper and can packagers ~7-8x EBITDA
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk
   buy_price_override:

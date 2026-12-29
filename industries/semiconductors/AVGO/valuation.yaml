@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 0.80                 # [Fact] dividends + net buybacks were 49-100%+ of net income FY2022-26; also pays down debt
   holding_years: 5
   exit_ev_oe: 18                     # [Guess] one-third software, sticky contracts; still a cyclical chip business
-  target_return: 0.20
   margin_of_safety: 0.40             # high risk: AI boom, 5 customers ~50% of revenue, $57B debt, EU VMware probe
   buy_price_override:

@@ -1,5 +1,7 @@
 # Strattec Security Corporation (STRT) — research
 
+> **Current buy price: $39.77** (2026-12-29: fair value $66.28 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-21 · Industry: autos (headwind) · Outcome: **Watch, buy price $39.77** (price $57.78, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/Dtfb1ou5kbcK6YXPvEy4WE
 

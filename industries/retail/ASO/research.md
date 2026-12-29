@@ -1,5 +1,7 @@
 # ASO — Academy Sports and Outdoors, Inc.
 
+> **Current buy price: $49.66** (2026-12-29: fair value $76.39 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (big-box sporting goods and outdoor stores, ~300+ in the South and Midwest; ~$6.1B revenue) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~51% above the buy price**) |
 | Intrinsic value (USD/share) | $76.39 (10% discount rate) |
-| Buy price (USD/share) | **$37.86** (20%/yr price; intrinsic less 35% is $49.66; price $57.24, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$37.86** (20%/yr price; intrinsic less 35% is $49.66; price $57.24, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | 35.0% avg 2021–25, falling from 60% (FY2021) to 19% (FY2025) |
 | $ earned per $1 retained | **Fails**: 5.2 cents (2020–25; $1.3B kept, net income +$68M). The window ends near the bottom after the 2021 sporting-goods boom. |

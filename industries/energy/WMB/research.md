@@ -1,12 +1,14 @@
 # WMB — The Williams Companies, Inc.
 
+> **Current buy price: $20.68** (2026-12-29: fair value $27.58 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $27.58 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$10.32** (price $73.68 on 2026-12-21; 20%-a-year price $10.32) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.32** (price $73.68 on 2026-12-21; 20%-a-year price $10.32) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 19.5%  |
 | $ earned per $1 retained | n/a (company, 2020–2025); per share large (from a near-zero 2020 base); not meaningful |

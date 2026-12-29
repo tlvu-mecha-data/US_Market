@@ -1,5 +1,7 @@
 # BELFA / BELFB — Bel Fuse Inc.
 
+> **Current buy price: $102.34** (2026-12-29: fair value $146.20 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (power supplies, connectors and magnetics for data centers, defense, rail and networks) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share, either class) | $146 |
-| Buy price (USD/share) | **$89** (Class A $164.46 / Class B $202.53 on 2026-12-22; blended $196.60) |
+| Old buy price, before 2026-12-29 (USD/share) | **$89** (Class A $164.46 / Class B $202.53 on 2026-12-22; blended $196.60) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~7-10% [Inference from Webull] |
 | $ earned per $1 retained | Profit $25M (2021) → $62M (2025) on ~$200M kept: passes, helped by buying Enercon |

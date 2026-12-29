@@ -1,5 +1,7 @@
 # MCRI — Monarch Casino & Resort, Inc.
 
+> **Current buy price: $66.20** (2026-12-29: fair value $94.58 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (travel and leisure part) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $95 |
-| Buy price (USD/share) | **$62.19** (20%-a-year price; close $104.15 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$62.19** (20%-a-year price; close $104.15 on 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 17.4% average 2021-2025, no debt (7-13% in build years 2017-2020) |
 | $ earned per $1 retained (per share) | ~19.6 cents 2016 to TTM; ~16.6 counting the PCL liability; ~25 from 2019. Borderline |

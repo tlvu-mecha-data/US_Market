@@ -1,5 +1,7 @@
 # USFD — US Foods Holding Corp.
 
+> **Current buy price: $54.39** (2026-12-29: fair value $77.70 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (foodservice distribution to restaurants, hospitals, schools; consumer staples by GICS) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$78 (tool DCF, growth 9% then 6%, 10% discount) |
-| Buy price (USD/share) | **$37.48** (highest price for 20%/yr; intrinsic less 30% = $54.39). Price $109.36 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$37.48** (highest price for 20%/yr; intrinsic less 30% = $54.39). Price $109.36 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 5-yr avg 9%; 2025 15% (goodwill $5.8B of $13.9B assets from the 2007 buyout era and deals) |
 | $ earned per $1 retained | **~16.5c → fails** (retained earnings $916m (2019) → $2,679m (2025); net income $385m → $676m) |

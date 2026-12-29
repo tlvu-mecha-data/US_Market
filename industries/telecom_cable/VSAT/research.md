@@ -1,5 +1,7 @@
 # Viasat (VSAT) — research
 
+> **Current buy price: $34.44** (2026-12-29: fair value $57.39 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: telecom and cable (neutral) · Outcome: **Watch, buy price $14.70** (price $64.20, Nasdaq close 2026-12-21)
 
 ## 1. The answer

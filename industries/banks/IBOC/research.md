@@ -1,5 +1,7 @@
 # IBOC — International Bancshares Corporation
 
+> **Current buy price: $50.03** (2026-12-29: fair value $71.48 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (five banks: Laredo, Brownsville, Zapata, Commerce Bank and Oklahoma; 165 branches in South, Central and Southeast Texas and Oklahoma) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study of Dec 22) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$71** base (bear $60, bull $81), for someone happy with 10% a year |
-| Buy price (USD/share) | **$40.65** (was $44.71). Price $58.72 at the 2026-12-24 close, 44% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$40.65** (was $44.71). Price $58.72 at the 2026-12-24 close, 44% above |
 | Risk / margin of safety | Medium / 30% (was 25%). The buy price is set by the 20%-a-year rule; the margin gives $50.03 |
 | ROE on start-of-year equity | 20.1% / 16.7% / 14.7% in 2023 / 2024 / 2025; **~11.8%** normal profit on today's book |
 | $ earned per $1 retained | **~$0.14** per share over 2016–25, **about nothing since 2023**. Fails the $0.20 test |

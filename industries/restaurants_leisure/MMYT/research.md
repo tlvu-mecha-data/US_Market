@@ -1,5 +1,7 @@
 # MakeMyTrip (MMYT) — research
 
+> **Current buy price: $22.22** (2026-12-29: fair value $31.74 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Outcome: **Watch**, buy price **$14.33** (intrinsic $31.74; price $56.13, Dec 22 close, ~47x EV/owner earnings, ~−3%/yr) · Industry: travel and leisure (tailwind)
 
 Lean deep dive (Duet, consumer discretionary lane, foreign names $2-15B). Numbers: Webull statements (USD); Q2 FY2027 figures from an Entrackr summary of the results [Reference].

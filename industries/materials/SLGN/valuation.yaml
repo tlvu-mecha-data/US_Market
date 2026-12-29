@@ -58,6 +58,5 @@ assumptions:
   payout_ratio: 0.5                # dividend $0.84 (~$90M) + some buybacks; rest into bolt-on deals and debt paydown
   holding_years: 5
   exit_ev_oe: 13                   # [Guess] ~16x EV/OE today; packaging ~8-10x EBITDA
-  target_return: 0.20
   margin_of_safety: 0.30
-  buy_price_override: 21.89       # intrinsic $31.27 x (1 - 30%). The 20%-a-year price is below zero at a 13x exit (net claims ~$4.1B vs exit EV ~$8.0B); same approach as HCA when the 20% price is not usable [Inference]
+  buy_price_override:

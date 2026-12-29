@@ -1,5 +1,7 @@
 # GCT — GigaCloud Technology Inc. (Class A)
 
+> **Current buy price: $56.65** (2026-12-29: fair value $94.41 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (logistics) [Guess: 95% of service revenue is logistics; see below] |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-17 |
 | Status | **Hold** (101 shares, cost ~$36.41; short 1× $55 call to 2028-01-21; see `portfolio/holdings.md`) |
 | Intrinsic value (USD/share) | $94 (this repo's tool, base case) · owner's 12× trigger range $53–72 (2026-11-05) |
-| Buy price (USD/share) | **$51** (20%-a-year price; the 40% MOS price is $57) |
+| Old buy price, before 2026-12-29 (USD/share) | **$51** (20%-a-year price; the 40% MOS price is $57) |
 | Risk / margin of safety | high / 40% (founder holds 71.1% of votes; China-linked supply chain; tariffs; HFCAA) |
 | ROE on start-of-year equity (3y avg) | 41.8% |
 | $ earned per $1 retained (2022–2025) | $0.52 (passes $0.20; starts from a weak FY2022, so flattered) |

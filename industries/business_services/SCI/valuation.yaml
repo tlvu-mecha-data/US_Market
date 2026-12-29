@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.9                # [Fact-based] FY2021-25 dividends + net buybacks ~ 100%+ of net income; debt funds part
   holding_years: 5
   exit_ev_oe: 17                   # [Guess] SCI's usual range ~15-20x
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

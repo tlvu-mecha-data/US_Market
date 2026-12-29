@@ -1,5 +1,7 @@
 # ABT — Abbott Laboratories
 
+> **Current buy price: $68.49** (2026-12-29: fair value $97.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $98 (bear ~$75 if owner earnings $9B growing 5%; bull ~$120 at $10.5B growing 9% then 7%) |
-| Buy price (USD/share) | **$51** (the 20%-a-year price; price $103.69, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$51** (the 20%-a-year price; price $103.69, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium / 30% (30% off intrinsic gives $68; the 20% return test is lower and sets the price) |
 | ROE on start-of-year equity | GAAP 2021–25: 21.4%, 19.2%, 15.5%, 34.5%*, 13.6%; ~15–17% in normal years (*2024 one-off tax gain; 15.5% without it). 2026 TTM GAAP 8.9% (Exact Sciences costs), adjusted ~18% |
 | $ earned per $1 retained | **15 cents** (2020→2025, company total). Fails the 20c hurdle |

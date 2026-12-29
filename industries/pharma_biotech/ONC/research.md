@@ -1,5 +1,7 @@
 # ONC — BeOne Medicines Ltd. (formerly BeiGene)
 
+> **Current buy price: $285.74** (2026-12-29: fair value $439.59 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (cancer drugs: Brukinsa for blood cancers, Tevimbra) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADS) | ~$440 (tool DCF, growth 20% then 10%, 10% discount) |
-| Buy price (USD/ADS) | **$262.27** (highest price for 20%/yr; intrinsic less 35% = $286). Price $447.76 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$262.27** (highest price for 20%/yr; intrinsic less 35% = $286). Price $447.76 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | 9% (2025, first profitable year); TTM ~21% ($916m on $4.36B) |
 | $ earned per $1 retained | **n/a**: losses every year to 2024; accumulated deficit −$8.3B (2025), −$7.5B (Q3 2026) |

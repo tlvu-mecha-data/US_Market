@@ -1,5 +1,7 @@
 # HNGE — Hinge Health, Inc.
 
+> **Current buy price: $37.53** (2026-12-29: fair value $62.55 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (digital physical therapy for employer health plans) |

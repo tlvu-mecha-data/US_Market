@@ -1,12 +1,14 @@
 # HTGC — Hercules Capital, Inc.
 
+> **Current buy price: $11.82** (2026-12-29: fair value $16.88 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $16.88 (10% discount rate) |
-| Buy price (USD/share) | **$10.71** (price $15.95 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.71** (price $15.95 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | 7.0% (FY2022), 21.9%, 14.1%, 15.9% (FY2025) on start-of-year NAV per share [Inference from Webull EPS and NAV per share] |
 | $ earned per $1 retained | Not a clean test: a BDC pays out ~90% of taxable income. NAV per share still rose $11.22 to $12.73 (FY2021 to Sep 2026) [Fact, Webull] |

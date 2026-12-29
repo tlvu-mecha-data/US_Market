@@ -1,5 +1,7 @@
 # GILT — Gilat Satellite Networks Ltd.
 
+> **Current buy price: $3.90** (2026-12-29: fair value $6.50 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (satellite ground networks, in-flight connectivity terminals and defence satellite communications) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $6.50 |
-| Buy price (USD/share) | **$3.54** (price $5.17 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.54** (price $5.17 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~5-6% on ~$0.55B equity TTM [Fact; Webull] |
 | $ earned per $1 retained | Fails: accumulated deficit $593M; profits small and lumpy |

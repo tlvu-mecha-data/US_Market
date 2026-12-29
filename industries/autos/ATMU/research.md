@@ -1,5 +1,7 @@
 # ATMU — Atmus Filtration Technologies Inc.
 
+> **Current buy price: $32.91** (2026-12-29: fair value $47.02 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (Fleetguard filters, coolants and fuel additives for trucks, buses and off-highway engines; since 2026 industrial filtration via Koch Filter) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $47.02 (10% discount rate) |
-| Buy price (USD/share) | **$24.00** (20%/yr price; intrinsic less 30% is $32.91; price $51.95, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$24.00** (20%/yr price; intrinsic less 30% is $32.91; price $51.95, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | Not meaningful: equity was ~$80M after the 2023 spin-off debt went to Cummins (ROE 100%+) |
 | $ earned per $1 retained | ~10c per share 2023–25 as a public company, ~11c through 2026E (short history). Fails |

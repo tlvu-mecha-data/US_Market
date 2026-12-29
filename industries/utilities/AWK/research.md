@@ -1,5 +1,7 @@
 # AWK — American Water Works Company, Inc.
 
+> **Current buy price: $46.09** (2026-12-29: fair value $65.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | utilities (regulated water and wastewater in ~14 states, largest US investor-owned water utility; merging with Essential Utilities) |

@@ -18,7 +18,7 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Normal ROE 11.5%: 11.8% now, drifting down as unused capital (~$24 a share, a guess) piles up. Retention 78% ($1.46 dividend).
   Exit P/B 1.1x = 10.6 times normal profit (peers about 10; own year-ends about 8 to 14).
   Margin of safety 30% (was 25%): one unnamed borrower group is ~5.7% of equity and stopped paying in 2026, no named successor to an 83-year-old chief,
-  32% of deposits from Mexico. The 20% rule sets the buy price; the margin gives $50.03.'
+  32% of deposits from Mexico.'
 market:
   price: 58.88  # USD per share
   price_date: "2026-12-28"
@@ -102,5 +102,4 @@ financial:
   discount_rate: 0.1
   exit_pb: 1.1
   holding_years: 5
-  target_return: 0.2
   margin_of_safety: 0.3

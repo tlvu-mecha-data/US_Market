@@ -1,5 +1,7 @@
 # UMBF — UMB Financial Corporation
 
+> **Current buy price: $98.56** (2026-12-29: fair value $151.62 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Kansas City; 192 offices in 14 states, 15 after January 2027; fund services, corporate trust, health accounts; about 5,200 staff) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$152** base (bear $101, bull $192), for someone happy with 10% a year. The simpler one-step formula gives $135 |
-| Buy price (USD/share) | **$88.04** (was $92.79). Price $115.79 at the 2026-12-24 close, 32% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$88.04** (was $92.79). Price $115.79 at the 2026-12-24 close, 32% above |
 | Risk / margin of safety | Medium / 35% (was 30%). The buy price is set by the 20%-a-year rule, not by the margin |
 | ROE on start-of-year equity | 13.0% / 14.1% / 13.1% in 2023 / 2024 / 2025 as reported; **~10–12%** with the bond losses added back |
 | $ earned per $1 retained | **$0.12** per share over 2017–25, ~$0.15 on normal profit. Fails the $0.20 test |

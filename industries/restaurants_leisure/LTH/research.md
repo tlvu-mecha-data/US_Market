@@ -1,5 +1,7 @@
 # LTH — Life Time Group Holdings, Inc.
 
+> **Current buy price: $29.52** (2026-12-29: fair value $49.20 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (premium "athletic country clubs" in the US and Canada: large gyms with pools, courts, spa, cafe; dues-based) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $49.20 (10% discount rate) |
-| Buy price (USD/share) | **$17.48** (20%/yr price; intrinsic less 40% is $29.52; price $43.48, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.48** (20%/yr price; intrinsic less 40% is $29.52; price $43.48, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | −2.9% avg 2021–25 (losses 2020–22); 14.3% in 2025, ~16% TTM |
 | $ earned per $1 retained | Not measurable (loss years, equity raised in the 2021 IPO); returns on new clubs not yet proven through a downturn |

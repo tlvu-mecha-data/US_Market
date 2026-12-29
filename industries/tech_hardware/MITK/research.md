@@ -1,5 +1,7 @@
 # MITK — Mitek Systems, Inc.
 
+> **Current buy price: $7.66** (2026-12-29: fair value $11.78 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware per our industry list (in practice software: mobile check deposit and identity checks) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $12 |
-| Buy price (USD/share) | **$7.41** (price $17.57 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.41** (price $17.57 on 2026-12-22) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~10% FY2026, low before [Inference from Webull] |
 | $ earned per $1 retained | Weak: profit flat $3-9M FY2022-25, then $25M in FY2026 |

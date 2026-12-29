@@ -1,5 +1,7 @@
 # RNGR — Ranger Energy Services
 
+> **Current buy price: $6.34** (2026-12-29: fair value $9.75 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (onshore oilfield services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $9.75 |
-| Buy price (USD/share) | **$4.11** (20%-a-year price; close $11.11 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$4.11** (20%-a-year price; close $11.11 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~5-8% 2022-25 (approximate) |
 | $ earned per $1 retained | Low: profit fell from $24M (2023) to $12M (2025) |

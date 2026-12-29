@@ -1,12 +1,14 @@
 # CACI — CACI International Inc
 
+> **Current buy price: $344.43** (2026-12-29: fair value $492.05 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $492.05 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$212.31** (price $696.85 on 2026-12-17; 20%-a-year price $212.31) |
+| Old buy price, before 2026-12-29 (USD/share) | **$212.31** (price $696.85 on 2026-12-17; 20%-a-year price $212.31) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 13.5%  |
 | $ earned per $1 retained | 7.8% per $1 retained (company, 2021–2026); company basis 8c (fails, acquisitions) |

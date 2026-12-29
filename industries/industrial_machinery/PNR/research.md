@@ -1,5 +1,7 @@
 # PNR — Pentair plc
 
+> **Current buy price: $49.67** (2026-12-29: fair value $70.95 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (pool pumps, heaters and cleaners; water treatment and filters; commercial pumps; Taco hydronics from Oct 2026) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $70.95 (10% discount rate) |
-| Buy price (USD/share) | **$40.92** (the 20%-a-year price; intrinsic less 30% is ~$49.67; price $65.63, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$40.92** (the 20%-a-year price; intrinsic less 30% is ~$49.67; price $65.63, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~17–19% (2023–25) [Fact: Webull; Inference] |
 | $ earned per $1 retained | Borderline fail: EPS $2.09 (2019) → $3.95 (2025) on ~$16 a share earned less dividends ≈ 12c GAAP, ~15c adjusted; part of what was kept went to buybacks and the $1.6B Manitowoc Ice deal (2022) [Inference] |

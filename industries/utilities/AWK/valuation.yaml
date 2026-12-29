@@ -37,5 +37,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 2.0              # [Inference] ~19x year-5 EPS (water utilities trade richer); trades ~2.53x book, ~24.8x 2026 EPS
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.30

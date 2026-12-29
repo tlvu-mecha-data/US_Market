@@ -1,12 +1,14 @@
 # O — Realty Income Corporation
 
+> **Current buy price: $28.51** (2026-12-29: fair value $38.01 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $38.01 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$14.05** (price $58.23 on 2026-12-21; 20%-a-year price $14.05) |
+| Old buy price, before 2026-12-29 (USD/share) | **$14.05** (price $58.23 on 2026-12-21; 20%-a-year price $14.05) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 3.0%  |
 | $ earned per $1 retained | 5.3% per $1 retained (company, 2020–2025); n/a (REIT); shares +78% in 5 yrs |

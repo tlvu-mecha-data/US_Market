@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.55             # dividend ~$60M + debt paydown; growth capex takes the rest
   holding_years: 5
   exit_ev_oe: 20                 # [Guess] pre-deal the stock traded ~25-35x; a cyclical with debt deserves less
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

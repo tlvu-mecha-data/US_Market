@@ -1,12 +1,14 @@
 # VALU — Value Line, Inc.
 
+> **Current buy price: $25.06** (2026-12-29: fair value $35.81 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $35.81 (10% discount rate, owner earnings $19m, exit 13x EV/OE) |
-| Buy price (USD/share) | **$24.75** (price $39.75 on 2026-12-23; 20%-a-year price $24.75) |
+| Old buy price, before 2026-12-29 (USD/share) | **$24.75** (price $39.75 on 2026-12-23; 20%-a-year price $24.75) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 25.2% |
 | $ earned per $1 retained (per share, last 5y) | -2.3% — fails over the last five years: EPS was $2.43-2.50 in FY2021-22 and $2.30 in FY2026 while book per share rose by about $3, so recent retained profit (mostly cash) earned little; over ten years EPS rose from $1.07 to $2.30. DPS from Webull's annual income statements (FY ends April 30). |

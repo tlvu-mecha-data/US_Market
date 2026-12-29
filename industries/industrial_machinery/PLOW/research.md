@@ -1,5 +1,7 @@
 # PLOW — Douglas Dynamics, Inc.
 
+> **Current buy price: $17.11** (2026-12-29: fair value $24.44 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (snowplows, spreaders, work-truck bodies) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $24.44 |
-| Buy price (USD/share) | **$12.93** (20%-a-year price; close $36.41 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.93** (20%-a-year price; close $36.41 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~16% 2022, ~9% 2023, ~22% 2024 (sale gain), ~16% 2025 (equity approximate) |
 | $ earned per $1 retained | ~25 cents from 2021 (EPS $1.34 to $1.96 on ~$2.5/share kept, most profit paid out); fails from 2019. Borderline |

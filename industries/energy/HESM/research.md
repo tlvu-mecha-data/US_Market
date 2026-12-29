@@ -1,5 +1,7 @@
 # HESM — Hess Midstream LP
 
+> **Current buy price: $22.02** (2026-12-29: fair value $33.87 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (pipelines and gas processing in the Bakken) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $33.87 |
-| Buy price (USD/share) | **$12.47** (20%-a-year price; intrinsic less 35% is $22.02; close $30.10 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.47** (20%-a-year price; intrinsic less 35% is $22.02; close $30.10 on 2026-12-19) |
 | Risk / margin of safety | Medium (one customer, one basin) / 35% |
 | ROE | Not meaningful: equity near zero after ~$2.6B of debt-funded unit buybacks since 2021 |
 | $ earned per $1 retained | Not meaningful (pays out about all it earns); whole-company profit $485M (2020) → ~$690M TTM |

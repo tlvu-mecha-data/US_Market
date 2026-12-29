@@ -1,12 +1,14 @@
 # DHR — Danaher Corporation
 
+> **Current buy price: $48.89** (2026-12-29: fair value $69.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | life_science_tools |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $69.84 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$47.64** (price $233.17 on 2026-12-18; 20%-a-year price $47.64) |
+| Old buy price, before 2026-12-29 (USD/share) | **$47.64** (price $233.17 on 2026-12-18; 20%-a-year price $47.64) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 11.2%  |
 | $ earned per $1 retained | -0.2% per $1 retained (company, 2020–2025); per share 1c (2020-25; fails - COVID peak, Veralto spin-off 2023 and deals) |

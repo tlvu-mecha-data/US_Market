@@ -1,5 +1,7 @@
 # Deep dive order: Watch names by distance to buy price
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. The order below was made with the old prices. <!-- buy-price-rule-2026-12-29 -->
+
 Owner of the full deep dives on this list: **Duet** (Murphy, Dec 24: one list, no double work). The first 40 are claimed in the research queue as DD- rows. US_Market: skip these.
 
 Updated: 2026-12-29 (Webull close 2026-12-28 for 1,855 Watch names; CPAC not found, Dec 24 price kept). Smallest gap first; none is at or below its buy price.

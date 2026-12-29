@@ -1,12 +1,14 @@
 # EPRT — Essential Properties Realty Trust, Inc.
 
+> **Current buy price: $20.23** (2026-12-29: fair value $26.97 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $26.97 (10% discount rate, owner earnings $540m, exit 16x EV/OE) |
-| Buy price (USD/share) | **$12.84** (price $28.48 on 2026-12-19; 20%-a-year price $12.84) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.84** (price $28.48 on 2026-12-19; 20%-a-year price $12.84) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 6.4% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: a REIT pays out most profit; growth funded with new shares (diluted shares 62m in 2018 to 198m in 2025) and debt. IPO June 2018. |

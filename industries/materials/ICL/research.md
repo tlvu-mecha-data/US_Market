@@ -1,5 +1,7 @@
 # ICL — ICL Group Ltd
 
+> **Current buy price: $2.35** (2026-12-29: fair value $3.92 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: farm inputs and specialty minerals — Dead Sea potash and bromine (Israel), Spanish potash, phosphate and specialty phosphates, specialty crop nutrition |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$3.90 (normal unlevered owner earnings ~$0.62B consolidated, growing 3%/yr, 10% discount rate) |
-| Buy price (USD/share) | **$0.77** (highest price for 20% a year at an 11x exit; intrinsic less 40% is $2.35; price $4.52, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$0.77** (highest price for 20% a year at an 11x exit; intrinsic less 40% is $2.35; price $4.52, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 20, 48, 12, 7, 4% (FY2021–FY2025); tool average 18.1% |
 | $ earned per $1 retained | **Fails.** Tool 2020–25: 12.5c (and that window starts in the 2020 trough); per share FY2018→FY2025 profit fell (2019 $0.37 → 2025 $0.18). |

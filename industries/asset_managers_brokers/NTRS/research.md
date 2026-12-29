@@ -1,12 +1,14 @@
 # NTRS — Northern Trust Corporation
 
+> **Current buy price: $83.44** (2026-12-29: fair value $119.20 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers (custody bank + wealth management) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $119.20 (10% discount rate) |
-| Buy price (USD/share) | **$76.49** (price $153.96 on 2026-12-22; 20%-a-year price; intrinsic less 30% $83.44) |
+| Old buy price, before 2026-12-29 (USD/share) | **$76.49** (price $153.96 on 2026-12-22; 20%-a-year price; intrinsic less 30% $83.44) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 13.0% (10-yr 13.0%, worst 9.8%) |
 | $ earned per $1 retained | 12.9c (2020-2025, fails); 8.2c per share 10y (fails) |

@@ -1,5 +1,7 @@
 # STRA — Strategic Education, Inc.
 
+> **Current buy price: $46.00** (2026-12-29: fair value $76.67 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (online universities for working adults: Strayer and Capella in the US, Torrens in Australia; Sophia courses and employer education benefits) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive; replaces the lean passes of 2026-12-22 and 23) |
 | Status | **Watch: wait** (close to Too hard) |
 | Intrinsic value (USD/share) | $76.67 (10% discount rate); weak about $42, good about $110 |
-| Buy price (USD/share) | **$40.16** (the 20%-a-year price; value less 40% is $46.00). Was $43.69 |
+| Old buy price, before 2026-12-29 (USD/share) | **$40.16** (the 20%-a-year price; value less 40% is $46.00). Was $43.69 |
 | Price | $50.85 close 2026-12-24, 27% above the buy price |
 | Expected return at today's price | ~13% a year in the base case; about -3% in the weak case |
 | Risk / margin of safety | High / 40% (was medium / 35%) |

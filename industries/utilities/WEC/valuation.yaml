@@ -11,7 +11,7 @@ risk: medium               # regulated, A-/Baa1 rated, but ~6x net debt/EBITDA, 
 tailwind: tailwind
 updated: "2026-12-18"
 source: "SEC EDGAR companyfacts (industries/utilities/data/yearly_2026-12-18.csv); WEC 10-K FY2025; 8-K earnings releases FY2016-FY2025 and Q3 2026 (2026-10-29); 8-K December 2026 investor update; PSCW VLC tariff order (2026-05-21); Webull for price and common equity"
-notes: "Deep dive 2026-12-18. Adjusted ROE on start-of-year common equity rose from 11% (2016) to 14% (2025). Retained test per share 2016-2025 about 19% (narrow fail); return on new common equity about 20%. Price for 20% a year $67-70; buy price $48 (value after 30% margin of safety). Watch."
+notes: "Deep dive 2026-12-18. Adjusted ROE on start-of-year common equity rose from 11% (2016) to 14% (2025). Retained test per share 2016-2025 about 19% (narrow fail); return on new common equity about 20%. Buy price $48 (value after 30% margin of safety). Watch."
 
 market:
   price: 117.90  # USD per share
@@ -51,5 +51,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 2.5              # [Guess] ≈ 17x year-5 EPS. WEC traded at P/B 2.6 and 20-24x earnings in 2025-2026; peers 1.8-2.8x book. 17x allows for higher rates and dilution
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.30    # medium risk

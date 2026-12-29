@@ -53,7 +53,7 @@ assumptions:
   payout_ratio: 0.9
   holding_years: 5
   exit_ev_oe: 5                  # on top of the cash; last four year ends averaged ~$171M above cash
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 0.98       # the tool treats the cash as received on day one. Here ~$70M a year is paid out and the rest stays inside earning 3%. See data/value_model.py
+  intrinsic_value_override: 1.99   # research.md and data/value_model.py: base case, cash paid out over time
+  buy_price_override:
   expected_return_override: 0.083  # same model, at $1.49, before US tax

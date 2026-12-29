@@ -48,5 +48,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.4              # [Inference] ~10x year-5 EPS at 14% ROE; mix of utility (~1.8x) and gas producer (~1.1x)
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35    # medium-high risk: half the profit follows gas prices

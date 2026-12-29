@@ -1,5 +1,7 @@
 # AER — AerCap Holdings N.V.
 
+> **Current buy price: $113.68** (2026-12-29: fair value $162.40 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (aircraft, engine and helicopter leasing) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $162.40 |
-| Buy price (USD/share) | **$103.42** (the 20%-a-year price at a 1.2x book exit; intrinsic less 30% is $113.68; price $172.04, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$103.42** (the 20%-a-year price at a 1.2x book exit; intrinsic less 30% is $113.68; price $172.04, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~12–13% normalized in 2026; reported 19–22% in 2023/2025 includes insurance recoveries [Inference; Fact: Webull] |
 | $ earned per $1 retained | Passes on a per-share basis: book per share ~$71 (2019) → ~$123 (Sep 2026) while buying back shares [Inference from Webull] |

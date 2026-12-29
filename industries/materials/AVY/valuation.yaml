@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 0.6                # dividend $4.00/share run rate (~$305M) + buybacks; deals take the rest
   holding_years: 5
   exit_ev_oe: 16                   # [Guess] ~19.6x EV/OE today; P/E 17-25x over the past decade
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

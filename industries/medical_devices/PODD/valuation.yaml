@@ -54,6 +54,5 @@ assumptions:
   reinvestment_roic: 0.25          # [Inference] ~25c per $1 retained 2020-2025
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] still growing ~10% at year 5
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

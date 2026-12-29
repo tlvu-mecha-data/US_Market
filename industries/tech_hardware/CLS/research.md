@@ -1,5 +1,7 @@
 # CLS — Celestica Inc.
 
+> **Current buy price: $104.23** (2026-12-29: fair value $173.72 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (contract maker of network switches, AI servers and industrial/aerospace electronics) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $174 |
-| Buy price (USD/share) | **$99.70** (price $224.70 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$99.70** (price $224.70 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | rose from ~8% (2021) to ~25% (2025) [Inference from Webull] |
 | $ earned per $1 retained | Passes strongly 2021-2025 (profit $104M → $833M), helped by the AI boom |

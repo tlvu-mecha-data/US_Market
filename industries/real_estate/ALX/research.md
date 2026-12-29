@@ -1,5 +1,7 @@
 # ALX — Alexander's, Inc.
 
+> **Current buy price: $57.93** (2026-12-29: fair value $96.54 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (owner of a few New York City properties led by 731 Lexington Avenue, Bloomberg's head office) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $96.54 |
-| Buy price (USD/share) | **$50.08** (price $241.90 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$50.08** (price $241.90 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~12-20% on small equity of ~$0.23B, but helped by property-sale gains [Fact; Webull] |
 | $ earned per $1 retained | Fails: pays out more than it earns; cash from operations fell from $109M (2023) to $73M (2025) |

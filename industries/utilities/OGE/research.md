@@ -1,5 +1,7 @@
 # OGE — OGE Energy Corp.
 
+> **Current buy price: $19.08** (2026-12-29: fair value $25.44 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | utilities (regulated electric) |

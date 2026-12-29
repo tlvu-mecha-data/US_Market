@@ -1,5 +1,7 @@
 # CTO — CTO Realty Growth, Inc.
 
+> **Current buy price: $6.86** (2026-12-29: fair value $11.44 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (REIT owning about 25 Sunbelt shopping centers plus property loans and a stake in Alpine Income) |

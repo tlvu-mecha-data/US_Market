@@ -52,6 +52,5 @@ assumptions:
   payout_ratio: 0.6              # dividends ($0.61-0.82 a share a year)
   holding_years: 5
   exit_ev_oe: 5                  # [Guess] shrinking Chinese ad business
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

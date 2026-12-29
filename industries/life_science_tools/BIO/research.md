@@ -1,5 +1,7 @@
 # BIO — Bio-Rad Laboratories, Inc. (Class A)
 
+> **Current buy price: $236.53** (2026-12-29: fair value $337.90 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | life_science_tools (lab instruments and reagents; clinical diagnostics such as blood-typing and quality controls) |

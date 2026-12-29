@@ -1,12 +1,14 @@
 # UDR — UDR, Inc.
 
+> **Current buy price: $15.58** (2026-12-29: fair value $20.77 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (apartment REIT, coastal + Sun Belt) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $20.77 (10% discount rate; 3.5% growth) |
-| Buy price (USD/share) | **$9.68** (price $37.19 on 2026-12-22; 20%-a-year price; intrinsic less 25% $15.58) |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.68** (price $37.19 on 2026-12-22; 20%-a-year price; intrinsic less 25% $15.58) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity | ~3% GAAP excluding sale gains [Inference] |
 | $ earned per $1 retained | n/a (REIT) |

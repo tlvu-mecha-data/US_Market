@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.70               # [Fact-based] dividends + buybacks ~100% of profit 2019-24; dividend halved in 2025
   holding_years: 5
   exit_ev_oe: 10                   # [Inference] low-margin cyclical staffing
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

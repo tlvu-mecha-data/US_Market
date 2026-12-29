@@ -1,5 +1,7 @@
 # CHMG — Chemung Financial Corporation
 
+> **Current buy price: $46.93** (2026-12-29: fair value $67.04 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/JbHmrmEk6h9g617EuiEMau
 
 | | |
@@ -8,7 +10,7 @@ Claude Doc: https://claude.ai/artifact/JbHmrmEk6h9g617EuiEMau
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $67.04 (10% discount rate) |
-| Buy price (USD/share) | **$42.53** (price $68.515 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$42.53** (price $68.515 on 2026-12-23) |
 | Market cap | about $330M (small-cap) |
 | Risk / margin of safety | medium, 30% |
 | Expected return at today's price | about 8.5% a year |

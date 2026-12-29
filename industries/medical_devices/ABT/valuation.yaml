@@ -66,6 +66,5 @@ assumptions:
   payout_ratio: 0.65               # [Inference] dividends ~$4.4B (~46% of adjusted NI) + buybacks once debt falls
   holding_years: 5
   exit_ev_oe: 17                   # [Guess] 6-7% grower; below today's ~20x EV/OE
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

@@ -1,5 +1,7 @@
 # BTU — Peabody Energy
 
+> **Current buy price: $10.25** (2026-12-29: fair value $17.08 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (thermal and metallurgical coal mining (US and Australia)) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $19.45 |
-| Buy price (USD/share) | **$10.66** (price $16.36, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.66** (price $16.36, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% (coal cycle, closing-cost liabilities) |
 | ROE on start-of-year equity | Swings from deep losses (2020) to ~40%+ (2022) [Inference from Webull] |
 | $ earned per $1 retained | Mixed: paid down ~$1.2B of debt and bought back stock in 2021-24; 2025 loss [Fact: Webull] |

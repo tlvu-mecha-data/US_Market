@@ -1,5 +1,7 @@
 # MAS — Masco Corporation
 
+> **Current buy price: $42.11** (2026-12-29: fair value $60.16 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (Delta, Hansgrohe and other faucets and showers; Behr paint and Kilz primers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $60.16 (10% discount rate) |
-| Buy price (USD/share) | **$34.35** (the 20%-a-year price; intrinsic less 30% is ~$42.11; price $77.24, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$34.35** (the 20%-a-year price; intrinsic less 30% is ~$42.11; price $77.24, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | Not meaningful: book equity negative after buybacks; return on capital high [Fact: Webull; Inference] |
 | $ earned per $1 retained | Fails per share: EPS $2.20 (2019, continuing) → $3.86 (2025) on ~$15.6 a share kept ≈ 11c; nearly all kept money went to buybacks (shares 288M → 210M) [Inference] |

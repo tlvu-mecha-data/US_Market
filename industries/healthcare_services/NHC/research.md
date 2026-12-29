@@ -1,12 +1,14 @@
 # NHC — National HealthCare Corporation
 
+> **Current buy price: $68.08** (2026-12-29: fair value $97.26 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (nursing homes, senior living, home health) |
 | Exchange | NYSE American |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$50.01** (20%-a-year price; intrinsic $97.26) vs $185.00 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$50.01** (20%-a-year price; intrinsic $97.26) vs $185.00 (Webull close 2026-12-21) |
 | Expected return at today's price | about −5%/yr on our numbers |
 | Risk | Medium |
 

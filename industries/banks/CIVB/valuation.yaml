@@ -15,7 +15,7 @@ notes: 'Full 10-year deep dive 2026-12-29 (Duet). Edited by hand; do not regener
   Normal EPS $2.60 against $2.79 reported in the last 12 months (about $2.95 without merger costs): Q3 2026 at a yearly rate, less FSB purchase income ($1.7M a year), less the higher rate on the $75M notes since 1 Dec 2026 ($2.2M a year), costs at the level management guided, loan losses 0.20% plus reserves for 4% growth, tax 18.5%.
   Normal ROE 9.7% (reported average 10.3% a year on start-of-year common book 2016-25). Retention 72% (dividend $0.72).
   Exit P/B 0.95x = 9.8 times normal profit; its own year-ends 2019-25 averaged about 0.93x.
-  Margin of safety 30% (was 25%): weak loans up from $85M to $147M since 2024, stress test fails before the reserve, new CEO, another purchase coming. The 20%-a-year rule sets the price.
+  Margin of safety 30% (was 25%): weak loans up from $85M to $147M since 2024, stress test fails before the reserve, new CEO, another purchase coming.
   The $33.75M cash purchase of Farmers Financial (Kentucky), announced 14 Dec 2026, is not in the base case.'
 market:
   price: 24.53  # USD per share
@@ -100,5 +100,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 0.95
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.30

@@ -1,5 +1,7 @@
 # FANG — Diamondback Energy, Inc.
 
+> **Current buy price: $100.50** (2026-12-29: fair value $154.61 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (Permian Basin oil and gas producer; owns most of Viper Energy, a mineral-royalty company) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $154.61 (10% discount rate, mid-cycle ~$70 oil) |
-| Buy price (USD/share) | **$58.44** (20%-a-year price; intrinsic less 35% is $100.50; price $171.13, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$58.44** (20%-a-year price; intrinsic less 35% is $100.50; price $171.13, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% (same as COP) |
 | ROE on start-of-year equity | ~8–25% 2021–24; ~4% 2025 after impairments; equity tripled with the Endeavor deal [Inference] |
 | $ earned per $1 retained | Borderline: Webull adjusted EPS $5.96 (2019) → $15.82 (2025) on ~$52 a share retained ≈ 19c; shares 164M → 279M from share-paid deals [Inference] |

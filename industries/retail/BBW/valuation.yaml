@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.90               # dividend $0.92 a year plus buybacks
   holding_years: 5
   exit_ev_oe: 7.5                  # price less cash was 6.2 to 8.6 times profit each spring 2022-2026
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:              # reference only while Too hard

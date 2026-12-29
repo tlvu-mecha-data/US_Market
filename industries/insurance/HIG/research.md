@@ -1,12 +1,14 @@
 # HIG — The Hartford Insurance Group, Inc.
 
+> **Current buy price: $108.36** (2026-12-29: fair value $154.80 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance (commercial and personal P&C, group benefits) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $154.80 (10% discount rate, normal ROE 17%) |
-| Buy price (USD/share) | **$86.01** (price $125.59 on 2026-12-22; 20%-a-year price; intrinsic less 30% $108.36) |
+| Old buy price, before 2026-12-29 (USD/share) | **$86.01** (price $125.59 on 2026-12-22; 20%-a-year price; intrinsic less 30% $108.36) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 17.0% (10-yr 11.1%; 23% in 2025) |
 | $ earned per $1 retained | 23.3c (2020-2025, passes) |

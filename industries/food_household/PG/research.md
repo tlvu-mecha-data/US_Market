@@ -1,5 +1,7 @@
 # PG — Procter & Gamble Co
 
+> **Current buy price: $94.75** (2026-12-29: fair value $126.33 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (household and personal care) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | ~$126 |
-| Buy price (USD/share) | **$81** (20%-a-year price; after 25% MOS $95) |
+| Old buy price, before 2026-12-29 (USD/share) | **$81** (20%-a-year price; after 25% MOS $95) |
 | Price | $171.90 (Webull close 2026-12-17) |
 | Risk / margin of safety | Low / 25% |
 | ROE on start-of-year equity (5y avg) | 31.5% (31–32% every year FY2021–26) |

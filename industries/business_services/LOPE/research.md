@@ -1,12 +1,14 @@
 # LOPE — Grand Canyon Education, Inc.
 
+> **Current buy price: $90.94** (2026-12-29: fair value $139.91 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (education services: runs the online and campus programs of Grand Canyon University, and nursing sites for ~20 schools) |
 | Exchange | Nasdaq |
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the Dec 21 look) |
 | Status | **Watch: wait** |
-| Buy price (USD/share) | **$86.37** (was $96.36). Price $112.23 on Dec 24, about 30% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$86.37** (was $96.36). Price $112.23 on Dec 24, about 30% above |
 | Intrinsic value (USD/share) | **~$140** base · ~$85 weak case · ~$171 good case |
 | Expected return at $112.23 | ~12.5% a year |
 | Risk / margin of safety | medium-high / 35% |

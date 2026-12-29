@@ -1,5 +1,7 @@
 # PROG Holdings, Inc. (PRG) — research
 
+> **Current buy price: $33.30** (2026-12-29: fair value $51.22 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Watch**, buy price **$25.51** · price $45.54 (Dec 22 close) · intrinsic $51.22 · 4.5% a year at today's price · Industry: business_services
 
 Lean deep dive (Duet, from the gap queue, over-$300M industrials/business services). Numbers: Webull financial indicators FY2021-FY2025, balance sheet 30 Sep 2026, Dec 23 snapshot. Filings not read.

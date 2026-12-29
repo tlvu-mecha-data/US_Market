@@ -1,5 +1,7 @@
 # BDC — Belden Inc.
 
+> **Current buy price: $89.10** (2026-12-29: fair value $137.08 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (industrial networking, cable and connectivity; since Jul 2026 Ruckus Wi-Fi) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $123.89 |
-| Buy price (USD/share) | **$44.01** (20%-a-year price; intrinsic less 35% is $80.53; close $105.56 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$44.01** (20%-a-year price; intrinsic less 35% is $80.53; close $105.56 on 2026-12-19) |
 | Risk / margin of safety | Medium (new large purchase, debt) / 35% |
 | ROE on start-of-year equity | ~18-22% in 2022-2025; equity years approximate |
 | $ earned per $1 retained | ~17 cents (continuing EPS $1.58 in 2020 to $5.91 in 2025 on ~$25.7/share kept, much of it spent on buybacks); ~18 cents normalized. Fails narrowly |

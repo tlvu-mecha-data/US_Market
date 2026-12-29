@@ -1,12 +1,14 @@
 # FSBC — Five Star Bancorp
 
+> **Current buy price: $26.95** (2026-12-29: fair value $35.93 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $35.93 (10% discount rate, normal-cycle ROE 13.0%) |
-| Buy price (USD/share) | **$23.72** (price $37.12 on 2026-12-23; 20%-a-year price $23.72) |
+| Old buy price, before 2026-12-29 (USD/share) | **$23.72** (price $37.12 on 2026-12-23; 20%-a-year price $23.72) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 20.3% |
 | $ earned per $1 retained (per share, last 5y) | 6.8% — weak on paper: EPS $1.80 (2019) to $2.90 (2025), +$1.09 on ~$12.1 kept per share (~9c), but 2019-20 were untaxed S-corp years; on taxed years EPS rose from $2.61 (2022) to $3.53 TTM while shares were sold at well above book. Webull shows no dividend for years without a figure. DPS from Webull's annual income statements. |

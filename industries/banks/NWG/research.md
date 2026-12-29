@@ -1,5 +1,7 @@
 # NWG — NatWest Group plc (ADR)
 
+> **Current buy price: $12.99** (2026-12-29: fair value $19.99 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Edinburgh; the largest UK bank for businesses; Royal Bank of Scotland Group, ticker RBS, until July 2020) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study of Dec 22) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$19.99** base (bear $13.04, bull $28.67), for someone happy with 10% a year |
-| Buy price (USD/share) | **$11.08** (was $12.02). Price $15.33 at the 2026-12-24 close, 38% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$11.08** (was $12.02). Price $15.33 at the 2026-12-24 close, 38% above |
 | Risk / margin of safety | Medium / 35% (was 30%). The margin gives $12.99; the 20%-a-year rule gives $11.08 and decides |
 | ROE on start-of-year common book | 16.1% in 2025; **5.6%** a year over 2016–25, 8.7% over 2018–25, 12.0% over 2021–25; normal now **~14%** |
 | Earned per £1 retained | **Cannot be tested.** It lost money at the start, and has paid out ~82% of its profit since 2021 |

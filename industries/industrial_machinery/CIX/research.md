@@ -1,5 +1,7 @@
 # CIX — CompX International
 
+> **Current buy price: $18.50** (2026-12-29: fair value $24.67 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (locks and boat parts) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $24.67 |
-| Buy price (USD/share) | **$17.90** (20%-a-year price; close $36.86 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.90** (20%-a-year price; close $36.86 on 2026-12-19) |
 | Risk / margin of safety | Low / 25% |
 | ROE on start-of-year equity | ~10-15% 2021-25 (equity approximate) |
 | $ earned per $1 retained | Not meaningful: pays out all its profit, plus specials |

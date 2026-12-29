@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.5                # dividend $2.00/share run rate (~$127M) + buybacks ($346M 2025, $180M 9M 2026); rest into capacity and bolt-ons
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] premium for pharma devices; ~23x EV/OE today
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

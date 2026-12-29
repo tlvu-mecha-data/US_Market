@@ -6,7 +6,7 @@ name: "United Parks & Resorts Inc."
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "leverage: $2.26B debt, negative equity, ~$230M owner earnings after the capex rides need; the 20%-a-year price is below zero"
+too_hard_reason: "leverage: $2.26B debt, negative equity, ~$230M owner earnings after the capex rides need; too much debt for a dependable price"
 risk: high                 # theme parks: SeaWorld, Busch Gardens, Sesame Place, Aquatica [Reference]; weather, tourism and animal-welfare
                            # controversy; Hill Path Capital is the largest holder [Reference]
 tailwind: neutral          # attendance flat to down; new rides and price increases [Inference]
@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.90
   holding_years: 5
   exit_ev_oe: 10
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

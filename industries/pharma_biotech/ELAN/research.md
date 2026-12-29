@@ -1,5 +1,7 @@
 # Elanco Animal Health (ELAN) — research
 
+> **Current buy price: $9.89** (2026-12-29: fair value $16.48 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/HzDvx5HY3odY9jSxYJBYuk
 
 Claude Doc: https://claude.ai/artifact/HzDvx5HY3odY9jSxYJBYuk

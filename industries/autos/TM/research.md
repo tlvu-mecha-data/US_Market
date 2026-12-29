@@ -1,5 +1,7 @@
 # TM — Toyota Motor Corporation (ADR; 1 ADR = 10 shares)
 
+> **Current buy price: $195.24** (2026-12-29: fair value $278.91 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (cars and light trucks: Toyota, Lexus, Daihatsu, Hino; Toyota Financial Services car loans and leases) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/ADR) | $278.91 (10% discount rate) |
-| Buy price (USD/ADR) | **$137.61** (20%/yr price; intrinsic less 30% is $195.24; price $217.56, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADR) | **$137.61** (20%/yr price; intrinsic less 30% is $195.24; price $217.56, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 9.3–17.4% FY2021–26, average ~12.7% |
 | $ earned per $1 retained | ~14c company level FY2021–26 (tool); ~13c per share FY2020–26 (19c on TTM EPS). Fails |

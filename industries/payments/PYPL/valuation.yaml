@@ -171,6 +171,5 @@ assumptions:
   payout_ratio: 0.95            # [Inference] pays out >100% of profit in buybacks; OE already net of acquisitions
   holding_years: 5
   exit_ev_oe: 10                # [Guess] P/E 9-15x since 2024; a business losing share does not re-rate
-  target_return: 0.20
   margin_of_safety:             # blank -> 40% (high risk)
   buy_price_override:

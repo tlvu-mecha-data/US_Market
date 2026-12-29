@@ -1,12 +1,14 @@
 # CCI — Crown Castle Inc.
 
+> **Current buy price: $32.49** (2026-12-29: fair value $46.41 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (tower REIT) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $46.41 (10% discount rate; 3% growth) |
-| Buy price (USD/share) | **$28.08** (price $89.96 on 2026-12-22; 20%-a-year price; intrinsic less 30% $32.49) |
+| Old buy price, before 2026-12-29 (USD/share) | **$28.08** (price $89.96 on 2026-12-22; 20%-a-year price; intrinsic less 30% $32.49) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | not meaningful (equity -$3.4B at Sep 30 2026) |
 | $ earned per $1 retained | n/a (paid out more than it earned; fiber/small-cell spending earned little, then was sold) |

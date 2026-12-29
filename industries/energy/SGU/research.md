@@ -1,5 +1,7 @@
 # SGU — Star Group LP
 
+> **Current buy price: $10.03** (2026-12-29: fair value $15.43 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (home heating oil and propane delivery) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $16.86 |
-| Buy price (USD/share) | **$6.48** (20%-a-year price; close $12.84 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.48** (20%-a-year price; close $12.84 on 2026-12-19) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~9% FY2022 to ~30% FY2026 (swings with weather; equity approximate) |
 | $ earned per $1 retained | Not meaningful: profit set by winters and hedges |

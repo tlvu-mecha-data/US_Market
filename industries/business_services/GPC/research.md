@@ -1,5 +1,7 @@
 # GPC — Genuine Parts Company
 
+> **Current buy price: $50.26** (2026-12-29: fair value $71.80 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (distribution: NAPA auto parts in North America, auto parts in Europe/Australasia, Motion industrial parts) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $71.80 (10% discount rate) |
-| Buy price (USD/share) | **$37.21** (20%/yr price; intrinsic less 30% is $50.26; price $116.81, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$37.21** (20%/yr price; intrinsic less 30% is $50.26; price $116.81, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~25–30% in 2022–23 [Reference], ~20% 2024, ~1.5% 2025 (charges); TODO exact equity history |
 | $ earned per $1 retained | ~7c per share: ~$13.50 kept 2019–24 (EPS − DPS), GAAP EPS $5.50 (2018) → $6.47 (2024). Fails |

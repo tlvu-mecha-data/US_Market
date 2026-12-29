@@ -1,12 +1,14 @@
 # SUI — Sun Communities, Inc.
 
+> **Current buy price: $59.69** (2026-12-29: fair value $85.27 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $85.27 (10% discount rate, owner earnings $880m, exit 18x EV/OE) |
-| Buy price (USD/share) | **$57.09** (price $119.74 on 2026-12-19; 20%-a-year price $57.09) |
+| Old buy price, before 2026-12-29 (USD/share) | **$57.09** (price $119.74 on 2026-12-19; 20%-a-year price $57.09) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 5.4% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: a REIT pays out more than GAAP profit, and 2025 profit is mostly the gain on selling the marinas (special dividend $4 in 2025, DPS approximate). |

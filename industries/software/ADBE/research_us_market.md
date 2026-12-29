@@ -1,5 +1,7 @@
 # ADBE — Adobe Inc. (US_Market's separate study)
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Duet studied Adobe at the same time and its write-up is the main one (`research.md`, `valuation.yaml`). This is kept as an independent second opinion.
 > It does not set the buy price in the watchlist.
 

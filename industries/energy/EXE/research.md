@@ -1,5 +1,7 @@
 # EXE — Expand Energy Corporation
 
+> **Current buy price: $65.56** (2026-12-29: fair value $100.86 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (natural gas producer) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | Watch (moved from Too hard) |
 | Intrinsic value (USD/share) | $100.86 |
-| Buy price (USD/share) | **$48.78** (price $85.89, Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$48.78** (price $85.89, Webull close 2026-12-22) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~29% average on start equity 2022-25, but swings with gas prices and the 2024 merger [Fact: Webull, via valuation.py] |
 | $ earned per $1 retained | fails on paper (2021 profit holds a one-off bankruptcy exit gain of ~$5.5B), so the test says little here [Fact: Webull; Inference] |

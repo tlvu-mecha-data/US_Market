@@ -1,5 +1,7 @@
 # PR — Permian Resources Corporation
 
+> **Current buy price: $11.83** (2026-12-29: fair value $19.72 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (Delaware Basin oil and gas producer) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $19.72 (mid-cycle oil) |
-| Buy price (USD/share) | **$10.70** (20%-a-year price; close $19.99 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.70** (20%-a-year price; close $19.99 on 2026-12-19) |
 | Risk / margin of safety | High / 40% (commodity price taker) |
 | ROE on start-of-year equity | ~8-9% in 2024-25 [Inference from net income $0.94-0.99B on ~$11-12B equity] |
 | $ earned per $1 retained | n/a (loss in 2020; share count tripled through deals); EPS $0.45 (2021) → $1.28 (2025) |

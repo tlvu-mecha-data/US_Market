@@ -1,5 +1,7 @@
 # AXTA — Axalta Coating Systems Ltd.
 
+> **Current buy price: $23.61** (2026-12-29: fair value $33.72 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (car refinish, new-car and industrial coatings) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** (merging with AkzoNobel) |
 | Intrinsic value (USD/share) | $31.69 (stand-alone) |
-| Buy price (USD/share) | **$16.12** (20%-a-year price; intrinsic less 30% is $22.18; close $37.24 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.12** (20%-a-year price; intrinsic less 30% is $22.18; close $37.24 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 17.3% |
 | $ earned per $1 retained | 40c (2020-25, tool): passes, helped by a 2020 COVID low base |

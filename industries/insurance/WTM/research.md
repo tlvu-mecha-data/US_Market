@@ -1,12 +1,14 @@
 # WTM — White Mountains Insurance Group, Ltd.
 
+> **Current buy price: $1,682.08** (2026-12-29: fair value $2,242.77 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $2,242.77 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$1,308.40** (price $1,986.07 on 2026-12-19; 20%-a-year price $1,308.40) |
+| Old buy price, before 2026-12-29 (USD/share) | **$1,308.40** (price $1,986.07 on 2026-12-19; 20%-a-year price $1,308.40) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 12.1% |
 | $ earned per $1 retained (per share, last 5y) | 29.0% — test on book value instead of EPS (EPS swings with investment marks and sale gains): book per share grew ~$929 2020-25 on ~$929 kept, i.e. ~$1 of value for each $1 kept; passes on that basis. Shares outstanding fell from ~3.2m (2016) to ~2.4m. |

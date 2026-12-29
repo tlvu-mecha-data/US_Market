@@ -1,5 +1,7 @@
 # SCHL — Scholastic Corporation
 
+> **Current buy price: $13.12** (2026-12-29: fair value $20.18 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment (children's books, school book fairs, education materials, kids' TV) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $20 |
-| Buy price (USD/share) | **$9.42** (price $34.39 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.42** (price $34.39 on 2026-12-22) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~9% FY2022-23, ~0-2% FY2024-25 [Inference from Webull] |
 | $ earned per $1 retained | Fails: operating profit fell from ~$100M (FY2022-23) to ~$15M (FY2024-26) |

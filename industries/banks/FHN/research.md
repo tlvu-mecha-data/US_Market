@@ -1,12 +1,14 @@
 # FHN — First Horizon Corporation
 
+> **Current buy price: $12.90** (2026-12-29: fair value $18.43 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $18.43 (10% discount rate, normal-cycle ROE 10.5%) |
-| Buy price (USD/share) | **$12.76** (price $20.23 on 2026-12-19; 20%-a-year price $12.76) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.76** (price $20.23 on 2026-12-19; 20%-a-year price $12.76) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 10.3% |
 | $ earned per $1 retained (per share, last 5y) | -0.4% — fails per share 2020-25 (EPS $1.89 to $1.87: nothing gained on ~$5 kept per share). DPS approximate. |

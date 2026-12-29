@@ -1,5 +1,7 @@
 # APD — Air Products and Chemicals, Inc.
 
+> **Current buy price: $120.17** (2026-12-29: fair value $184.87 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: industrial gases |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$185 (6% growth yrs 1–5, 5% yrs 6–10, 3% after, 10% discount) |
-| Buy price (USD/share) | **$100** ($100.23 = 20%-a-year price; intrinsic less 35% = $120; price $289.32, Webull close 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$100** ($100.23 = 20%-a-year price; intrinsic less 35% = $120; price $289.32, Webull close 2026-12-18) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | 17, 17, 17, 17, 27, −2, 3.5% (FY2020–26, GAAP); adjusted ~19% (FY2024), ~16% (FY2025), ~20% (FY2026) |
 | $ earned per $1 retained | **Fails.** ~17c per share on adjusted EPS FY2020–26, before ~$24.60/share of after-tax write-offs; ~7–11c on all capital added (equity + ~$15.5B net debt) |

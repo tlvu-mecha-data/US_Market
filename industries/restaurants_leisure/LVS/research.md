@@ -1,5 +1,7 @@
 # LVS — Las Vegas Sands Corp.
 
+> **Current buy price: $14.99** (2026-12-29: fair value $24.98 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (travel and leisure part) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $25 |
-| Buy price (USD/share) | **$4.53** (20%-a-year price; ~$10 on generous owner earnings; close $35.58 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$4.53** (20%-a-year price; ~$10 on generous owner earnings; close $35.58 on 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not meaningful (equity about zero). ROA 7.6% |
 | $ earned per $1 retained (per share) | Negative: EPS from continuing operations fell from $3.32 (2019) to $2.35 (2025). Fails |

@@ -1,12 +1,14 @@
 # RF — Regions Financial Corporation
 
+> **Current buy price: $20.82** (2026-12-29: fair value $29.74 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (regional, Southeast: Alabama, Florida, Tennessee, Georgia) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $29.74 (10% discount rate; tangible book basis) |
-| Buy price (USD/share) | **$17.49** (price $24.09 on 2026-12-22; 20%-a-year price; intrinsic less 30% $20.82) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.49** (price $24.09 on 2026-12-22; 20%-a-year price; intrinsic less 30% $20.82) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 12.4% (10-yr 11.4%, worst 7.3%) |
 | $ earned per $1 retained | 16.9c (2020-2025, fails); 11.9c per share 10y (fails) |

@@ -1,5 +1,7 @@
 # PBH — Prestige Consumer Healthcare Inc.
 
+> **Current buy price: $22.20** (2026-12-29: fair value $31.72 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (over-the-counter health brands: eye and ear care, cough and cold, women's health, dental, skin) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$31.72 (tool DCF, growth 2%, 9% discount) |
-| Buy price (USD/share) | **$1.45** (highest price for 20%/yr; debt of ~$2.1B leaves little for shares at that target; intrinsic less 30% = $22.20). Price $49.17 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$1.45** (highest price for 20%/yr; debt of ~$2.1B leaves little for shares at that target; intrinsic less 30% = $22.20). Price $49.17 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~11% FY2024-FY2026 [Inference, equity ~$1.8-1.9B] |
 | $ earned per $1 retained | **~9c → fails** (no dividend; ~$0.9B kept FY2021-FY2026 went to debt paydown and buybacks; net income $142m → ~$155m TTM) |

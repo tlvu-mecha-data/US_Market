@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.95                # [Fact pattern] dividends + buybacks > free cash flow, topped up with new debt
   holding_years: 5
   exit_ev_oe: 22                    # [Guess] well below today's ~36x; best unit growth among big brands, but cyclical
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

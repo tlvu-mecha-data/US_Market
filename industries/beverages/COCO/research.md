@@ -1,12 +1,14 @@
 # COCO — The Vita Coco Company, Inc.
 
+> **Current buy price: $27.10** (2026-12-29: fair value $38.72 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | beverages (coconut water, Vita Coco brand) |
 | Exchange | Nasdaq (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$24.19** (20%-a-year price; intrinsic $38.72) vs $55.22 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$24.19** (20%-a-year price; intrinsic $38.72) vs $55.22 (Webull close 2026-12-21) |
 | Expected return at today's price | about 0%/yr on normalized profit |
 | Risk | Medium |
 

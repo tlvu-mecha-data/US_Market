@@ -1,5 +1,7 @@
 # HWKN — Hawkins, Inc.
 
+> **Current buy price: $59.27** (2026-12-29: fair value $84.67 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: water-treatment chemicals and services, food/pharma ingredients, industrial chemicals (distributor, blender and small manufacturer) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$85 (owner earnings $97M growing 9%/yr then 6%, 10% discount rate) |
-| Buy price (USD/share) | **$57** (highest price for 20% a year, exit 22x; intrinsic less 30% is $59; price $143.14, Webull close 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$57** (highest price for 20% a year, exit 22x; intrinsic less 30% is $59; price $143.14, Webull close 2026-12-18) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 19, 20, 22, 21, 18% (FY2022–FY2026); ~17–18% TTM; modest debt (1.2x EBITDA) |
 | $ earned per $1 retained | **Fails narrowly.** ~19c (tool, net income FY2021→FY2026); ~15c per share (EPS $1.93 → $3.91); ~12–14c on capital added (equity + debt); ~19c over nine years (FY2017→TTM). FY2026 is held down by deal amortization and interest |

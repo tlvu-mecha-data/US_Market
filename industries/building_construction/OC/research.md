@@ -1,5 +1,7 @@
 # OC — Owens Corning
 
+> **Current buy price: $80.21** (2026-12-29: fair value $133.68 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (roofing, insulation and doors) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (moved from Too hard after a revisit) |
 | Intrinsic value (USD/share) | $133.68 |
-| Buy price (USD/share) | **$50.82** (price $128.92, Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$50.82** (price $128.92, Webull close 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~16.6% average 2021-25 on start equity, but -10% in 2025 after charges [Fact: Webull, via valuation.py] |
 | $ earned per $1 retained | n/a: the 2020-25 window starts in a loss year; per share, EPS before charges rose from ~$4 (2019) to ~$13 (2024) while shares fell 30% [Fact: Webull; Inference] |

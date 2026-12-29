@@ -1,5 +1,7 @@
 # TNC — Tennant Company
 
+> **Current buy price: $46.10** (2026-12-29: fair value $65.85 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (floor cleaning machines) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $67.55 |
-| Buy price (USD/share) | **$38.76** (20%-a-year price; close $71.82 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.76** (20%-a-year price; close $71.82 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~12% 2022, ~20% 2023, ~13% 2024, ~7% 2025 (equity approximate) |
 | $ earned per $1 retained | ~4 cents on 2025 EPS ($1.81 in 2020 to $2.36), ~17 cents on 2024 EPS $4.38, on ~$14.8/share kept. Fails |

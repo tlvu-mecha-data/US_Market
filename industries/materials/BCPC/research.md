@@ -1,5 +1,7 @@
 # BCPC — Balchem Corporation
 
+> **Current buy price: $78.41** (2026-12-29: fair value $112.02 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: specialty nutrients and ingredients (choline, chelated minerals, encapsulates, vitamin K2), animal feed nutrients, small-volume specialty gases |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$112 (unlevered owner earnings ~$228M pro forma for the Dec 2026 deals, growing 8%/yr then 6%, 10% discount rate) |
-| Buy price (USD/share) | **$72.75** (highest price for 20% a year, exit 22x; intrinsic less 30% is $78; price $162.51, Webull close 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$72.75** (highest price for 20% a year, exit 22x; intrinsic less 30% is $78; price $162.51, Webull close 2026-12-18) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 11.5–13.5% every year 2017–2025, ~13.6% TTM (held down by ~$980M of goodwill and bought intangibles) |
 | $ earned per $1 retained | **Fails.** ~19c (tool, 2020→2025, buybacks counted as paid out); ~15c per share (EPS $2.60 → $4.75 on $14.25 kept); ~18c on capital added; ~14c per share over nine years (2016→2025) |

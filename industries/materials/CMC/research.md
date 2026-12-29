@@ -1,5 +1,7 @@
 # CMC — Commercial Metals Company
 
+> **Current buy price: $32.80** (2026-12-29: fair value $54.67 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (steel rebar mini-mills, now also precast concrete) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $54.67 (mid-cycle) |
-| Buy price (USD/share) | **$22.70** (20%-a-year price; intrinsic less 40% is $32.80; close $58.21 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$22.70** (20%-a-year price; intrinsic less 40% is $32.80; close $58.21 on 2026-12-19) |
 | Risk / margin of safety | High (cyclical) / 40% |
 | ROE on start-of-year equity (5y avg) | 21.3% (range 2% to 52%) |
 | $ earned per $1 retained | 12c (FY2021-26, tool): fails |

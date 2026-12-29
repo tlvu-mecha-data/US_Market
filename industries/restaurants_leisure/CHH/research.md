@@ -1,5 +1,7 @@
 # CHH — Choice Hotels International, Inc.
 
+> **Current buy price: $51.50** (2026-12-29: fair value $73.57 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (hotel franchising: Comfort, Quality, Sleep Inn, Econo Lodge, Cambria, WoodSpring, Radisson Americas [Reference]) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~3x the buy price**) |
 | Intrinsic value (USD/share) | $73.57 (10% discount rate) |
-| Buy price (USD/share) | **$37.04** (20%/yr price; intrinsic less 30% is $51.50; price $114.87, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$37.04** (20%/yr price; intrinsic less 30% is $51.50; price $114.87, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | Not meaningful: equity near zero or negative after $2.7B of buybacks |
 | $ earned per $1 retained | Not a fair test: kept only ~$0.2B since 2018 while debt rose ~$1.4B. EPS $3.80 (2018) → ~$6.2 (2025 without a one-off gain) |

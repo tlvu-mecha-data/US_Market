@@ -1,5 +1,7 @@
 # VVX — V2X, Inc.
 
+> **Current buy price: $61.89** (2026-12-29: fair value $88.41 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (base operations, aircraft upkeep and logistics for governments) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $87.85 |
-| Buy price (USD/share) | **$38.06** (20%-a-year price; close $77.92 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.06** (20%-a-year price; close $77.92 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | Loss 2023, ~3.5% 2024, ~7% 2025 (equity approximate) |
 | $ earned per $1 retained | Not meaningful: the 2022 merger tripled the shares (12M to 32M); GAAP EPS $3.86 (2021) to $2.45 (2025). Fails |

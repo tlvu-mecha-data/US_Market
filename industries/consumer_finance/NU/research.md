@@ -1,12 +1,14 @@
 # NU — Nu Holdings Ltd.
 
+> **Current buy price: $10.38** (2026-12-29: fair value $17.30 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $17.30 (10% discount rate) |
-| Buy price (USD/share) | **$6.88** (price $12.9714 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.88** (price $12.9714 on 2026-12-22) |
 | Risk / margin of safety | high, 40 |
 | ROE on start-of-year equity | ROE (Webull): 2021 -6.8%, 2022 -7.8%, 2023 18.2%, 2024 28.1%, 2025 30.3%. |
 | $ earned per $1 retained | n/a: losses until 2022. Since 2023 book per share rose $1.29 and EPS rose $0.37, about 29 cents per dollar kept; profit has grown much faster than equity [Inference]. |

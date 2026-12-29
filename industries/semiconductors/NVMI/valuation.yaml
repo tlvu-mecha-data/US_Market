@@ -60,6 +60,5 @@ assumptions:
   payout_ratio:
   holding_years: 5
   exit_ev_oe: 22                   # [Guess] small high-growth equipment maker; traded ~20-60x earnings 2021-26
-  target_return: 0.20
   margin_of_safety: 0.35           # medium-high risk: Israel, China export rules, few customers, cyclical
   buy_price_override:

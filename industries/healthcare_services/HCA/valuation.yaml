@@ -12,7 +12,7 @@ risk: medium-high          # ACA subsidy loss (uninsured 8.5% -> 10.5% of admiss
 tailwind: neutral
 updated: "2026-12-21"
 source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked for scripts); checked against HCA Q3 2026 release (Oct 2026: revenue $19.849B, net income $1.579B, EPS $7.27, debt $50.493B, cash $908M, 7.230m shares bought for $2.970B), 2025 10-K (supplemental program revenue $6.2B/$5.5B/$4.4B 2025/24/23; payer mix), Q2 2026 10-Q on sec.gov, Q4 2025 call (2026 guide), July 14 2026 guide cut, Q3 2026 call via Fierce Healthcare; Webull price"
-notes: "Deep dive 2026-12-21 (Duet thread). Book equity negative (HCA holders -$8.1B at Q3 2026) after ~$37B of buybacks 2021-25, so ROE is n/a; judge on return on capital used. Webull net income is after the partners' (noncontrolling interests) share; partners' ~$1.0B a year is taken out of owner earnings, so minority_interest is 0 here. Buy price by override: intrinsic $262 less 35% = $170 (the 20%-a-year shareholder price, $218, is higher). See research.md section 6."
+notes: "Deep dive 2026-12-21 (Duet thread). Book equity negative (HCA holders -$8.1B at Q3 2026) after ~$37B of buybacks 2021-25, so ROE is n/a; judge on return on capital used. Webull net income is after the partners' (noncontrolling interests) share; partners' ~$1.0B a year is taken out of owner earnings, so minority_interest is 0 here. Buy price: intrinsic $262 less 35% = $170. See research.md section 6."
 
 market:
   price: 513.82  # USD per share
@@ -64,6 +64,5 @@ assumptions:
   payout_ratio: 0.85               # [Inference] ~$1B/yr growth capex above upkeep; rest to buybacks/dividends
   holding_years: 5
   exit_ev_oe: 17                   # [Guess] hospital operators ~8-9x EBITDA; today ~9.7x on 2026 EBITDA
-  target_return: 0.20
   margin_of_safety: 0.35           # medium-high risk: policy and 3x leverage
-  buy_price_override: 170
+  buy_price_override:

@@ -1,5 +1,7 @@
 # GXO — GXO Logistics, Inc.
 
+> **Current buy price: $25.56** (2026-12-29: fair value $36.52 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (contract logistics: runs warehouses for other companies) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $27.18 |
-| Buy price (USD/share) | **$6.51** (20%-a-year price; intrinsic less 30% is $19.02; close $56.15 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.51** (20%-a-year price; intrinsic less 30% is $19.02; close $56.15 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~1-8% (2022-25, equity before 2025 approximate) |
 | $ earned per $1 retained | Fails: net income fell from $229M (2023) to $32M (2025) while revenue grew by buying Wincanton with debt |

@@ -1,5 +1,7 @@
 # CMT — Core Molding Technologies
 
+> **Current buy price: $10.31** (2026-12-29: fair value $14.72 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (molded composite truck parts) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $14.72 |
-| Buy price (USD/share) | **$7.66** (20%-a-year price; close $19.62 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.66** (20%-a-year price; close $19.62 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~7-12% on equity 2022-25 (approximate) |
 | $ earned per $1 retained | Low: profit $4-20M a year, $11M in 2025 |

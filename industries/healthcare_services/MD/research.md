@@ -1,12 +1,14 @@
 # MD — Pediatrix Medical Group, Inc.
 
+> **Current buy price: $17.40** (2026-12-29: fair value $24.86 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (newborn and maternal doctor groups) |
 | Exchange | NYSE (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$13.32** (20%-a-year price; intrinsic $24.86) vs $28.49 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$13.32** (20%-a-year price; intrinsic $24.86) vs $28.49 (Webull close 2026-12-21) |
 | Expected return at today's price | about 3%/yr |
 | Risk | Medium |
 

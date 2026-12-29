@@ -1,12 +1,14 @@
 # AJG — Arthur J. Gallagher & Co.
 
+> **Current buy price: $75.34** (2026-12-29: fair value $107.63 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $107.63 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$56.33** (price $275.30 on 2026-12-17; 20%-a-year price $56.33) |
+| Old buy price, before 2026-12-29 (USD/share) | **$56.33** (price $275.30 on 2026-12-17; 20%-a-year price $56.33) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 11.9%  |
 | $ earned per $1 retained | 5.0% per $1 retained (company, 2020–2025); company basis 5c (fails: growth bought with new shares and debt) |

@@ -1,5 +1,7 @@
 # PAA — Plains All American Pipeline, L.P.
 
+> **Current buy price: $13.78** (2026-12-29: fair value $21.20 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (crude oil pipelines, terminals and storage) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/unit) | $21.20 |
-| Buy price (USD/unit) | **$5.01** (20%-a-year price; intrinsic less 35% is $13.78; close $24.01 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/unit) | **$5.01** (20%-a-year price; intrinsic less 35% is $13.78; close $24.01 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~5-11% in 2021-25 (loss in 2020) |
 | $ earned per $1 retained | not meaningful: it pays out more than it earns (MLP) |

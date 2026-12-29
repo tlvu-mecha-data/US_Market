@@ -1,5 +1,7 @@
 # BBSI — Barrett Business Services, Inc.
 
+> **Current buy price: $20.47** (2026-12-29: fair value $29.24 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (professional employer organization (PEO) and staffing for small businesses, mostly in the western US; self-insures workers' compensation) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $29.24 (10% discount rate) |
-| Buy price (USD/share) | **$19.37** (20%/yr price; intrinsic less 30% is $20.47; price $28.42, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$19.37** (20%/yr price; intrinsic less 30% is $20.47; price $28.42, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 24.3% avg 2021–25 |
 | $ earned per $1 retained | Tool 51c (2020–25, from the COVID-year low). Per share 2019–25 ~6c (EPS $1.57 → $2.08 split-adjusted). Mixed; fails per share |

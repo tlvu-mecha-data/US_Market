@@ -1,5 +1,7 @@
 # DAKT — Daktronics, Inc.
 
+> **Current buy price: $10.41** (2026-12-29: fair value $14.87 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (LED video displays and scoreboards) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $14.66 |
-| Buy price (USD/share) | **$10.04** (20%-a-year price; close $14.16 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.04** (20%-a-year price; close $14.16 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~0% FY2022, ~3% FY2023, ~17% FY2024, loss FY2025, ~17% FY2026 (equity approximate) |
 | $ earned per $1 retained | ~38 cents from FY2021 (EPS $0.24 to $0.92, all kept) but from a thin year. Borderline |

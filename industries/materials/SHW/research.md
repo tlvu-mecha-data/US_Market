@@ -1,5 +1,7 @@
 # SHW — The Sherwin-Williams Company
 
+> **Current buy price: $120.28** (2026-12-29: fair value $171.82 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: paints and coatings (architectural paint through own stores; industrial coatings) |

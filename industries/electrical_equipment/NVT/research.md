@@ -1,5 +1,7 @@
 # NVT — nVent Electric plc
 
+> **Current buy price: $56.46** (2026-12-29: fair value $80.65 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | electrical_equipment (enclosures, connection and protection, data-centre liquid cooling) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $77.45 |
-| Buy price (USD/share) | **$52.31** (20%-a-year price; close $121.46 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$52.31** (20%-a-year price; close $121.46 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 12.0% (continuing operations) |
 | $ earned per $1 retained | n/a (2020 base year was a loss from impairments); continuing EPS $1.61 (2021) → $2.60 (2025) |

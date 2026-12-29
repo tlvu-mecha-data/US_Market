@@ -1,12 +1,14 @@
 # ANIP — ANI Pharmaceuticals, Inc.
 
+> **Current buy price: $88.12** (2026-12-29: fair value $135.58 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (rare-disease brands and generics) |
 | Exchange | Nasdaq (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** (closest in this lane so far) |
-| Buy price | **$52.83** (20%-a-year price; intrinsic $135.58) vs $76.60 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$52.83** (20%-a-year price; intrinsic $135.58) vs $76.60 (Webull close 2026-12-21) |
 | Expected return at today's price | about 12%/yr on our numbers |
 | Risk | High |
 

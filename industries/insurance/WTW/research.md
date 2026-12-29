@@ -1,12 +1,14 @@
 # WTW — Willis Towers Watson Public Limited Company
 
+> **Current buy price: $223.75** (2026-12-29: fair value $298.34 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance (broker + HR/benefits consulting) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $298.34 (10% discount rate) |
-| Buy price (USD/share) | **$203.69** (price $348.54 on 2026-12-22; 20%-a-year price; intrinsic less 25% $223.75) |
+| Old buy price, before 2026-12-29 (USD/share) | **$203.69** (price $348.54 on 2026-12-22; 20%-a-year price; intrinsic less 25% $223.75) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 15.3% (10-yr 12.8%; -1% in 2024 on the TRANZACT write-down) |
 | $ earned per $1 retained | 11.3c company 2020-25 (fails; buybacks not netted in this data, so retained is overstated) |

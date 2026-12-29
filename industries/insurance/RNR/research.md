@@ -1,12 +1,14 @@
 # RNR — RenaissanceRe Holdings Ltd.
 
+> **Current buy price: $216.95** (2026-12-29: fair value $333.77 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $333.77 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$211.53** (price $320.48 on 2026-12-19; 20%-a-year price $211.53) |
+| Old buy price, before 2026-12-29 (USD/share) | **$211.53** (price $320.48 on 2026-12-19; 20%-a-year price $211.53) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg, per share) | 14.2% |
 | $ earned per $1 retained (per share, last 5y) | 59.6% — passes per share 2020-25 (EPS $15 to $56) but only thanks to the current hard market; over 2016-25 EPS rose ~$45 on ~$146 of book kept per share (~31c) with very lumpy years. DPS approximate. |

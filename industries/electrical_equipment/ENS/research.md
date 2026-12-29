@@ -1,5 +1,7 @@
 # ENS — EnerSys
 
+> **Current buy price: $106.02** (2026-12-29: fair value $151.46 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | electrical_equipment (industrial batteries and backup power) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $159.05 |
-| Buy price (USD/share) | **$81.09** (20%-a-year price; intrinsic less 30% is $111.34; close $136.43 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$81.09** (20%-a-year price; intrinsic less 30% is $111.34; close $136.43 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 13.9% (equity years approximate) |
 | $ earned per $1 retained | 28c (FY2021-26, tool): passes, though part of the gain is US factory tax credits that step down from 2030 |

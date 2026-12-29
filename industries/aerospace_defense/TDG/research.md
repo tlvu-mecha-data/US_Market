@@ -1,5 +1,7 @@
 # TDG — TransDigm Group
 
+> **Current buy price: $503.60** (2026-12-29: fair value $839.34 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $839 (hopeful case ~$680 for the 20%-return price with 11% growth and a 25× exit) |
-| Buy price (USD/share) | **$478** (price $1,251.89, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$478** (price $1,251.89, Webull close 2026-12-17) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | Not meaningful: equity negative every year FY2017–26 (−$10.0B at FY2026) after $19.2B of debt-funded special dividends |
 | Return used instead | After-tax return on start-of-year invested capital (net debt + equity) 21% (FY2026), 26% (FY2025), 19% (FY2024); 11–17% FY2018–23 |

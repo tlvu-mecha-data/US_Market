@@ -1,5 +1,7 @@
 # EMN — Eastman Chemical Company
 
+> **Current buy price: $40.94** (2026-12-29: fair value $62.99 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (specialty plastics and copolyesters, car-window interlayers, coatings additives, acetate tow for cigarette filters, chemical intermediates) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $62.99 (10% discount rate) |
-| Buy price (USD/share) | **$17.21** (the 20%-a-year price; intrinsic less 35% is ~$40.94; price $55.48, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.21** (the 20%-a-year price; intrinsic less 35% is ~$40.94; price $55.48, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~13–15% (2021–24), ~7% (2025) [Fact: Webull; Inference] |
 | $ earned per $1 retained | Fails: EPS $5.48 (2019) → $3.81 (2025, continuing) [Fact: Webull] |

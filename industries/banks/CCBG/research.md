@@ -1,12 +1,14 @@
 # CCBG — Capital City Bank Group, Inc.
 
+> **Current buy price: $28.74** (2026-12-29: fair value $38.32 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $38.32 (10% discount rate, normal-cycle ROE 11.0%) |
-| Buy price (USD/share) | **$25.24** (price $44.25 on 2026-12-23; 20%-a-year price $25.24) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.24** (price $44.25 on 2026-12-23; 20%-a-year price $25.24) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.1% |
 | $ earned per $1 retained (per share, last 5y) | 20.2% — passes: EPS $0.69 (2016) to $3.60 (2025), +$2.91 on about $15 kept per share, without share issuance; part of the gain is from higher rates after 2022. DPS from Webull's annual income statements. |

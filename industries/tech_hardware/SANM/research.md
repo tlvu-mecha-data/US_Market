@@ -1,5 +1,7 @@
 # SANM — Sanmina Corporation
 
+> **Current buy price: $111.88** (2026-12-29: fair value $159.83 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (electronics contract manufacturing, now incl. AI server racks) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $160 |
-| Buy price (USD/share) | **$79** (close $183.08 before 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$79** (close $183.08 before 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 13.5% (FY2022-26: 12.8%, 17.0%, 10.3%, 11.2%, 16.1%) |
 | $ earned per $1 retained | 31c (FY2021-26): passes; EPS $1.97 (FY2020) → $6.85 (FY2026) as shares fell 71M → 55M |

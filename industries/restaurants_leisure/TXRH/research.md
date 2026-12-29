@@ -1,5 +1,7 @@
 # TXRH — Texas Roadhouse, Inc.
 
+> **Current buy price: $96.34** (2026-12-29: fair value $137.62 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $138 |
-| Buy price (USD/share) | **$94** (close $182.68 on 2026-12-18; $180.31 intraday 12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$94** (close $182.68 on 2026-12-18; $180.31 intraday 12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 30.0% (2021-25: 26.4%, 25.5%, 30.1%, 38.0%, 29.9%) |
 | $ earned per $1 retained | ~25 cents per share 2019→2025 (passes 20c); ~22c pre-tax / ~19c after tax on new operating capital (borderline) |

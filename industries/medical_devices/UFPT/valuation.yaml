@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.40              # [Inference] no dividends/buybacks; cash goes to debt paydown and acquisitions (which drive the growth above), so only part counts as value kept
   holding_years: 5
   exit_ev_oe: 18                  # [Guess] small contract maker with two big customers; below today's ~31x
-  target_return: 0.20
   margin_of_safety: 0.40          # high risk: customer concentration
   buy_price_override:

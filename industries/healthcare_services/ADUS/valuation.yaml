@@ -137,6 +137,5 @@ assumptions:
   reinvestment_roic: 0.12          # [Inference] ~13-15c per $1 of capital used 2020-2026 (research.md section 3); AccentCare ~5-7% at first
   holding_years: 5
   exit_ev_oe: 16                   # [Guess] today ~18x; still growing ~6-8%
-  target_return: 0.20
   margin_of_safety: 0.35           # medium-high risk
   buy_price_override:

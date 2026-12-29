@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.75             # nothing is paid out; a quarter of yearly cash treated as lost to poor deals
   holding_years: 5
   exit_ev_oe: 9                  # [Guess] small, one-country middleman; larger distributors trade at 12x or more
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

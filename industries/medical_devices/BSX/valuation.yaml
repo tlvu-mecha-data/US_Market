@@ -178,6 +178,5 @@ assumptions:
   payout_ratio: 0.5                # [Inference] about half of owner earnings goes to deals, as in 2016-2025
   holding_years: 5
   exit_ev_oe: 16                   # [Guess] a 5-7% grower with a damaged growth story; below SYK's 18
-  target_return: 0.20
   margin_of_safety: 0.35           # high risk
   buy_price_override:

@@ -1,5 +1,7 @@
 # CPAC — Cementos Pacasmayo (ADR)
 
+> **Current buy price: $5.08** (2026-12-29: fair value $7.82 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (cement in northern Peru) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $7.82 |
-| Buy price (USD/share) | **$2.64** (20%-a-year price; close $8.33 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.64** (20%-a-year price; close $8.33 on 2026-12-19) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~12-14% 2022-25 (equity approximate, in soles) |
 | $ earned per $1 retained | Low: pays out most of its profit as dividends |

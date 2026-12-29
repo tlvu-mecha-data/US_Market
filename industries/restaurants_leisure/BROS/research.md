@@ -1,5 +1,7 @@
 # BROS — Dutch Bros Inc.
 
+> **Current buy price: $15.78** (2026-12-29: fair value $26.30 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (drive-through coffee and drinks; mostly company-operated, some franchised) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $26.30 (10% discount rate, owner earnings ~$150m growing 18%/yr for 5 years, then 10%, then 3%) |
-| Buy price (USD/share) | **$14.51** (the 20%-a-year price; intrinsic less 40% is $15.78). Price $32.51, Webull close 2026-12-17 ($33.40 intraday 12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$14.51** (the 20%-a-year price; intrinsic less 40% is $15.78). Price $32.51, Webull close 2026-12-17 ($33.40 intraday 12-18) |
 | Risk / margin of safety | High / 40% |
 | Expected return at today's price | ~4% a year |
 | ROE on start-of-year equity (all owners, 25% tax) | 5.0% (2023), 9.4% (2024), 13.3% (2025), ~15% TTM. Below the 15% bar but rising |

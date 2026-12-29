@@ -141,6 +141,5 @@ assumptions:
   payout_ratio: 0.90               # it returns 85-90%; the rest goes into adviser loans and the bank
   holding_years: 5
   exit_ev_oe: 11                   # its own buybacks cost a median 11.4x adjusted earnings over 2015-26. Was 12x
-  target_return: 0.2
   margin_of_safety: 0.3
   buy_price_override: null

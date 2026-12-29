@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.85                # [Fact pattern] buybacks ~$0.7-0.8B a year + $0.80 dividend
   holding_years: 5
   exit_ev_oe: 11                    # [Guess] regional casinos, mature
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

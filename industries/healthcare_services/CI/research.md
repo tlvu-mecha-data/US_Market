@@ -1,5 +1,7 @@
 # CI — The Cigna Group
 
+> **Current buy price: $224.69** (2026-12-29: fair value $374.49 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Industry: healthcare_services (neutral) · Decision: **Watch** · Buy price **$167** · Close $253.76 (2026-12-17, Webull) · Risk: high (40% MOS)
 Updated 2026-12-18 (Duet thread). Plain-English doc: https://claude.ai/artifact/Tv1xbcYYZHS8NMwFpmK4M9
 

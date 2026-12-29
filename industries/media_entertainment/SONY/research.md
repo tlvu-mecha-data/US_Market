@@ -1,5 +1,7 @@
 # SONY — Sony Group Corporation (ADS)
 
+> **Current buy price: $15.45** (2026-12-29: fair value $22.07 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment (game & network services — PlayStation; music; pictures and anime — Crunchyroll; entertainment technology — TVs, cameras; imaging & sensing — image sensors) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADS) | $22.07 (10% discount rate) |
-| Buy price (USD/ADS) | **$13.97** (20%/yr price; intrinsic less 30% is $15.45; price $26.23, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADS) | **$13.97** (20%/yr price; intrinsic less 30% is $15.45; price $26.23, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~12–15% on continuing profit [Inference from Webull; equity JPY8.55T] |
 | $ earned per $1 retained | ~Passes on a per-share basis: EPS JPY165 (FY2021, incl. finance) → ~JPY212 TTM continuing, with buybacks; TODO precise test after the spin-off restatement |

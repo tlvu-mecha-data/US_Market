@@ -1,12 +1,14 @@
 # FITB — Fifth Third Bancorp
 
+> **Current buy price: $37.92** (2026-12-29: fair value $54.18 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (regional, Midwest/Southeast/Texas after Comerica) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $54.18 (10% discount rate; tangible book basis) |
-| Buy price (USD/share) | **$27.18** (price $46.69 on 2026-12-22; 20%-a-year price; intrinsic less 30% $37.92) |
+| Old buy price, before 2026-12-29 (USD/share) | **$27.18** (price $46.69 on 2026-12-22; 20%-a-year price; intrinsic less 30% $37.92) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 12.3% (10-yr 13.3%, worst 7.3%) |
 | $ earned per $1 retained | 17.1c (2020-2025, fails); 5.8c per share 10y (fails) |

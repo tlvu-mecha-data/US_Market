@@ -1,5 +1,7 @@
 # HD — The Home Depot
 
+> **Current buy price: $182.72** (2026-12-29: fair value $261.03 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (home improvement stores + SRS/GMS building-products distribution) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value | $261 |
-| Buy price | **$179** (price $330.11, Webull close 2026-12-17; 2026-12-18 intraday $331.91) |
+| Old buy price, before 2026-12-29 | **$179** (price $330.11, Webull close 2026-12-17; 2026-12-18 intraday $331.91) |
 | Risk / margin of safety | Medium / 30% (housing cycle, ~$52B debt after two big purchases, CEO change) |
 | ROE on start-of-year equity | Not meaningful: buybacks left book equity tiny or negative (−$3.1B to $12.8B in 2016–25), so ROE reads 112–1,418%. Used return on invested capital (equity + net debt) instead: 39–53% FY2016–24, **27% in FY2025** |
 | $ earned per $1 retained | Paid out more than it earned over 10 years (retained −$1.6B), so the classic test has nothing to test. On all new capital (kept profit + new debt): **13 cents per $1 FY2016→25 (fails)**; 39 cents FY2016→23 before the SRS/GMS purchases (passes) |

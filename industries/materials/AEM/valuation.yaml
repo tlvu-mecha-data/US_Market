@@ -6,7 +6,7 @@ name: "Agnico Eagle Mines Limited"
 industry: "materials"
 type: operating
 status: too_hard
-too_hard_reason: "unpredictable cash flow: profit set by the gold price (EPS $1.53 in 2022, $8.86 in 2025 as gold rose); 5-year ROE ~10% before 2025; share count nearly doubled for Kirkland Lake (2022). Reference 20%-a-year price at ~$2,800 gold $46.89 vs $168.13."
+too_hard_reason: "unpredictable cash flow: profit set by the gold price (EPS $1.53 in 2022, $8.86 in 2025 as gold rose); 5-year ROE ~10% before 2025; share count nearly doubled for Kirkland Lake (2022). Reference price $46.89 (fair value less margin) vs $168.13."
 risk: high                 # gold price taker; mines in Canada, Finland, Australia, Mexico (safer countries than most peers)
 tailwind: headwind
 updated: "2026-12-21"
@@ -58,6 +58,5 @@ assumptions:
   payout_ratio: 0.80
   holding_years: 5
   exit_ev_oe: 12                  # [Guess] same as NEM
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

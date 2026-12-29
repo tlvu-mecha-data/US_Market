@@ -58,7 +58,6 @@ assumptions:
   payout_ratio: 0.9
   holding_years: 5
   exit_ev_oe: 6
-  target_return: 0.20
   margin_of_safety: 0.45
-  buy_price_override: 2.10         # reference only while Too hard. The tool treats the pile as received on day one; the model pays it out at $0.30 a share a year and lets the market pay 50 cents per $1 of what is left. See data/value_model.py
+  buy_price_override:
   expected_return_override: 0.10   # same model, at $2.97, before US tax

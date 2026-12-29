@@ -1,5 +1,7 @@
 # KFRC — Kforce Inc.
 
+> **Current buy price: $21.63** (2026-12-29: fair value $36.05 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (technology staffing and consulting (~93%), finance and accounting staffing) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $36.05 (10% discount rate, on normalized earnings) |
-| Buy price (USD/share) | **$20.59** (20%/yr price; intrinsic less 40% is $21.63; price $51.76, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$20.59** (20%/yr price; intrinsic less 40% is $21.63; price $51.76, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 33.8% avg 2021–25 (equity kept small by buybacks; 22.5% in 2025) |
 | $ earned per $1 retained | n/a: paid out more than it earned 2020–25. Continuing EPS $2.30 (2019) → $1.96 (2025). Fails |

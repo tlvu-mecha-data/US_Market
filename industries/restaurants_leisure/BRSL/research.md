@@ -1,5 +1,7 @@
 # Brightstar Lottery (BRSL): research
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 (Duet, mid/small consumer lane). Outcome: **Too hard** (debt and outside partners leave nothing for common holders at a 20% return).
 
 ## 1. The business

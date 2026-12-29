@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.6                # dividend $0.88/share (~$280M) + debt paydown
   holding_years: 5
   exit_ev_oe: 11                   # [Guess] ~16.5x today on mid-cycle; fertilizer 10-12x
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk
-  buy_price_override: 7.91      # 20%-a-year price is below zero (net claims ~$5.4B vs exit EV ~$9.1B); use intrinsic less 40%, as for HCA and SLGN
+  buy_price_override:

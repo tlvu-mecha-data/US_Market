@@ -1,5 +1,7 @@
 # RCMT — RCM Technologies
 
+> **Current buy price: $23.48** (2026-12-29: fair value $33.55 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (engineering, IT and staffing services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $33.55 |
-| Buy price (USD/share) | **$16.46** (20%-a-year price; close $31.49 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.46** (20%-a-year price; close $31.49 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~30% on equity (equity is small after buybacks) |
 | $ earned per $1 retained | Good: profit grew from $11M (2021) to $16M (2025) while shares were cut by ~37% |

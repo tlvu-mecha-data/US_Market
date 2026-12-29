@@ -63,6 +63,5 @@ assumptions:
   payout_ratio: 0.85               # [Fact] dividends + buybacks were 103% of net income FY2017-26 (Webull); capex now rising
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] traded ~15-30x earnings over the decade; cyclical with heavy China and memory exposure
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

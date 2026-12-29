@@ -1,5 +1,7 @@
 # LNG — Cheniere Energy, Inc.
 
+> **Current buy price: $252.62** (2026-12-29: fair value $360.88 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (largest US exporter of liquefied natural gas: Sabine Pass via ~49% of Cheniere Partners, and Corpus Christi) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $360.88 (10% discount rate) |
-| Buy price (USD/share) | **$215.34** (20%-a-year price; intrinsic less 30% is $252.62; price $315.28, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$215.34** (20%-a-year price; intrinsic less 30% is $252.62; price $315.28, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | Not meaningful: GAAP swings with derivative marks; equity shrunk by buybacks |
 | $ earned per $1 retained | Passes on cash: DCF per share up sharply since 2019 while shares fell from ~258M to ~205M; GAAP too noisy for the tool |

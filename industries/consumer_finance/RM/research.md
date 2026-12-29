@@ -1,12 +1,14 @@
 # RM — Regional Management Corp.
 
+> **Current buy price: $30.01** (2026-12-29: fair value $50.01 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance (installment loans to people with weaker credit) |
 | Exchange | NYSE |
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 21 look) |
 | Status | **Watch: wait** |
-| Buy price (USD/share) | **$24.98** (was $26.73). Price $29.27 on Dec 24, 17% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$24.98** (was $26.73). Price $29.27 on Dec 24, 17% above |
 | Intrinsic value (USD/share) | **~$50** · weak case ~$28 · good case ~$76 |
 | Expected return at ~$29 | ~16% a year (weak case ~4%, good case ~25%) |
 | Risk / margin of safety | high / 40% |

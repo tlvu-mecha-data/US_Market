@@ -1,5 +1,7 @@
 # RVLV — Revolve Group, Inc.
 
+> **Current buy price: $10.14** (2026-12-29: fair value $14.49 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | apparel_luxury (online fashion for young women: REVOLVE and FWRD luxury; ~$1.2B revenue; about half own brands) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~2x the buy price**) |
 | Intrinsic value (USD/share) | $14.49 (10% discount rate) |
-| Buy price (USD/share) | **$9.87** (20%/yr price; intrinsic less 30% is $10.14; price $19.88, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.87** (20%/yr price; intrinsic less 30% is $10.14; price $19.88, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 20.6% avg 2021–25 (50% in 2021, 7% in 2023, 14% in 2025) |
 | $ earned per $1 retained | **Fails**: 1.8 cents (2020–25; $282M kept, mostly as cash, net income $57M → $62M) |

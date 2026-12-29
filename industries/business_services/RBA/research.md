@@ -1,5 +1,7 @@
 # RBA — RB Global, Inc.
 
+> **Current buy price: $43.08** (2026-12-29: fair value $61.54 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (auctions of used trucks, equipment and damaged cars) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $61.54 |
-| Buy price (USD/share) | **$37.06** (close $90.56 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$37.06** (close $90.56 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 14.4% (tool); ~7% in 2024-25 after the IAA deal |
 | $ earned per $1 retained | 22.5c company level 2020-25 (tool, passes); per share ~2c (EPS $1.54 → $2.04 while book per share went $9.17 → $32.56 from shares issued for IAA): fails |

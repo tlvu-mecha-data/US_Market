@@ -1,12 +1,14 @@
 # VICI — VICI Properties Inc.
 
+> **Current buy price: $20.21** (2026-12-29: fair value $31.09 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (casino and experiential net-lease REIT) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $31.09 (10% discount rate; 3.5% growth) |
-| Buy price (USD/share) | **$13.76** (price $23.52 on 2026-12-22; 20%-a-year price; intrinsic less 35% $20.21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.76** (price $23.52 on 2026-12-22; 20%-a-year price; intrinsic less 35% $20.21) |
 | Risk / margin of safety | high, 35% (two tenants pay most of the rent) |
 | ROE on start-of-year equity | ~7-9% GAAP (low leverage for a REIT; book $26.35/share, price 0.89x book) |
 | $ earned per $1 retained | n/a (REIT; grows with new shares and debt) |

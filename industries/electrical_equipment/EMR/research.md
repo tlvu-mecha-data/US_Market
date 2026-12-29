@@ -1,5 +1,7 @@
 # EMR — Emerson Electric Co.
 
+> **Current buy price: $74.70** (2026-12-29: fair value $106.72 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | electrical_equipment (process automation: valves, measurement, control systems; AspenTech software; NI test and measurement) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $106.72 (10% discount rate) |
-| Buy price (USD/share) | **$71.73** (20%-a-year price; intrinsic less 30% is $74.70; price $162.60, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$71.73** (20%-a-year price; intrinsic less 30% is $74.70; price $162.60, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~13% FY2026 (GAAP, $26.5B of goodwill and intangibles in $20.7B equity) |
 | $ earned per $1 retained | Mixed: per share FY2020–26 GAAP EPS (cont.) $3.24 → $4.79 on ~$8.3 retained ≈ 19c; adjusted ~37c. Borderline fail |

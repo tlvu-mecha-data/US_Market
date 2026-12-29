@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.85               # [Fact-based] dividend $2.49/share (~$2.8B) alone exceeded FY2026 GAAP profit
   holding_years: 5
   exit_ev_oe: 20                   # [Inference] restaurant brand; trades ~33x today, 20-25x in normal times [Reference]
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

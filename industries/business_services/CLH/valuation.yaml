@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.9
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] a notch below WM/RSG/WCN's 20x: more cyclical, commodity exposure in SKSS
-  target_return: 0.20
   margin_of_safety: 0.35           # medium-high risk: industrial/oil cycle, base oil prices, environmental liabilities
   buy_price_override:

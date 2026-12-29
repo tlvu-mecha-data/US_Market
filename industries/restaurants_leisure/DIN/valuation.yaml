@@ -6,7 +6,7 @@ name: "Dine Brands Global, Inc."
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "~$1.22B debt against ~$125M profit before interest and falling; intrinsic value below zero on our numbers; no price returns 20% a year"
+too_hard_reason: "~$1.22B debt against ~$125M profit before interest and falling; intrinsic value below zero on our numbers; too much debt for a dependable price"
 risk: high                 # ~$1.22B securitised debt, negative equity, Applebee's traffic weak, profit falling since 2022
 tailwind: neutral
 updated: "2026-12-22"
@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.80
   holding_years: 5
   exit_ev_oe: 12
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

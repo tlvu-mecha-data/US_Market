@@ -1,5 +1,7 @@
 # FC — Franklin Covey
 
+> **Current buy price: $9.01** (2026-12-29: fair value $12.87 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (leadership training subscriptions) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $12.87 |
-| Buy price (USD/share) | **$7.79** (20%-a-year price; close $11.72 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.79** (20%-a-year price; close $11.72 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | High on book (equity is small after buybacks) |
 | $ earned per $1 retained | Fair: shares cut by ~20% since FY2022, but operating profit fell from $33M to $7M |

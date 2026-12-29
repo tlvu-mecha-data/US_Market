@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.75               # [Fact] dividends + buybacks were 75% of net income FY2017-26; FCF/NI fell to 61% in FY2026 on building capex
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] AMAT traded at ~12-25x earnings over the decade
-  target_return: 0.20
   margin_of_safety: 0.35           # medium-high risk: China export rules, cyclical peak, export penalty history
   buy_price_override:

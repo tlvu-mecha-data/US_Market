@@ -5,7 +5,7 @@ name: "Empire State Realty Trust, Inc."
 industry: "real_estate"
 type: operating
 status: too_hard
-too_hard_reason: "leverage: net debt ~$2.1B is 6.7x adjusted EBITDA and about 60% of enterprise value, so on our rough owner earnings (~$240M unlevered, TODO AFFO) the shares are worth about $2 and no price returns 20% a year; Manhattan office demand and falling observatory visits (Q3 2026 observatory NOI $15.6M vs $26.5M) make the cash flow hard to forecast."
+too_hard_reason: "leverage: net debt ~$2.1B is 6.7x adjusted EBITDA and about 60% of enterprise value, so on our rough owner earnings (~$240M unlevered, TODO AFFO) the shares are worth about $2 and too much debt for a dependable price; Manhattan office demand and falling observatory visits (Q3 2026 observatory NOI $15.6M vs $26.5M) make the cash flow hard to forecast."
 risk: high                 # NYC office REIT, net debt 6.7x EBITDA, observatory income falling; MOS 40%
 tailwind: headwind
 updated: "2026-12-23"
@@ -50,6 +50,5 @@ assumptions:
   payout_ratio: 0.9
   holding_years: 5
   exit_ev_oe: 13
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

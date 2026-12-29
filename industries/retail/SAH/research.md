@@ -1,5 +1,7 @@
 # SAH — Sonic Automotive, Inc.
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (US car dealer group: franchised dealerships, EchoPark used-car stores, RideNow powersports; ~$15.2B revenue) |

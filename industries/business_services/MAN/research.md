@@ -1,5 +1,7 @@
 # MAN — ManpowerGroup Inc.
 
+> **Current buy price: $32.68** (2026-12-29: fair value $54.47 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (global staffing: Manpower, Experis (IT), Talent Solutions (RPO, MSP, Right Management)) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $54.47 (10% discount rate, on normalized earnings) |
-| Buy price (USD/share) | **$17.93** (20%/yr price; intrinsic less 40% is $32.68; price $44.89, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.93** (20%/yr price; intrinsic less 40% is $32.68; price $44.89, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 8.0% avg 2021–25 (15.6% 2021 → −0.6% 2025) |
 | $ earned per $1 retained | n/a: paid out more than it earned 2020–25. EPS fell $7.72 (2019) → −$0.29 (2025). Fails |

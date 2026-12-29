@@ -1,12 +1,14 @@
 # AMPH — Amphastar Pharmaceuticals, Inc.
 
+> **Current buy price: $22.81** (2026-12-29: fair value $35.09 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (injectable and inhaled medicines) |
 | Exchange | Nasdaq (S&P 600) |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$14.46** (20%-a-year price; intrinsic $35.09) vs $29.46 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$14.46** (20%-a-year price; intrinsic $35.09) vs $29.46 (Webull close 2026-12-21) |
 | Expected return at today's price | about 7.5%/yr |
 | Risk | High |
 

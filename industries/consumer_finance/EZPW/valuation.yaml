@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.30                # [Fact] no dividend; small buybacks ($11m FY2026); profits go to stores and deals
   holding_years: 5
   exit_ev_oe: 12                    # [Guess] below FirstCash: smaller, weaker record, controlled company
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

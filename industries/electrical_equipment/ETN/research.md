@@ -1,5 +1,7 @@
 # ETN — Eaton Corporation plc
 
+> **Current buy price: $116.99** (2026-12-29: fair value $179.98 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | electrical_equipment (power distribution, data-centre power and cooling, utility gear; plus aerospace; Mobility leaving in 2027) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | **Watch**: a great electrical franchise with a real tailwind, priced as if record margins last forever |
 | Intrinsic value (USD/share) | **$180** base case (bear $125, record margins kept $223, bull $257; section 6) |
-| Buy price (USD/share) | **$115** (price on 2026-12-17: $331.68) |
+| Old buy price, before 2026-12-29 (USD/share) | **$115** (price on 2026-12-17: $331.68) |
 | Risk / margin of safety | **Medium, raised to 35%** (cyclical at record margins; debt more than doubled in 2026 for $11.1B of acquisitions) |
 | ROE on start-of-year equity | **18.1% (5y avg 2021–25)**; 12–14% in 2016–19, 8.8% in 2020, rising to **22.1% in 2025**. Equity is mostly goodwill from old deals; return on tangible capital is 50–65% |
 | $ earned per $1 retained | Per share: **$0.19–0.20 over 10 years** (2015/16 → 2025, just under the bar), **$0.23** from 2019, $0.32 from the 2020 trough. 2026 adds $11.1B of debt-funded deals whose first returns are far below 20 cents |

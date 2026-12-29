@@ -62,25 +62,24 @@ Normalized owner earnings: **2,060.6** (manual override).
 - Owner earnings growth: years 1–5 0.0%, years 6–10 3.0%, terminal 2.0%
 - Discount rate for intrinsic value: 10.0%
 - Hold 5 years, exit EV/OE 15.6x, share of OE paid out or kept as cash 100%
-- Target return 20% a year, margin of safety 35% (risk: high)
+- Margin of safety 35% (risk: high)
 
 ## Result
 
 | Item | Value |
 |---|---|
-| Intrinsic value per share | $1.60 |
-| After 35% margin of safety | $1.04 |
-| Highest price for 20% a year | $1.23 |
-| **Buy price** | **$1.04** |
-| Price now | $2.59: price is 148.4% above the buy price |
-| Expected return at today's price | 1.2% |
+| Intrinsic (fair) value per share | $1.60 |
+| Margin of safety | 35% |
+| **Buy price** (fair value less the margin) | **$1.04** |
+| Price now | $2.59: price is 148.4% above the buy price; 61.4% above fair value |
+| Expected return at today's price (information only) | 1.2% |
 
-## Sensitivity: highest price for 20% a year
+## Sensitivity: fair value per share before the margin of safety
 
-| g1 \ exit EV/OE | 10x | 13x | 16x | 19x | 22x |
+| Growth yrs 1–5 \ discount rate | 8.0% | 9.0% | 10.0% | 11.0% | 12.0% |
 |---|---|---|---|---|---|
-| -4% | $0.77 | $0.91 | $1.04 | $1.17 | $1.30 |
-| -2% | $0.84 | $0.98 | $1.13 | $1.27 | $1.42 |
-| 0% | $0.91 | $1.07 | $1.23 | $1.39 | $1.55 |
-| 2% | $0.98 | $1.16 | $1.34 | $1.52 | $1.69 |
-| 4% | $1.06 | $1.26 | $1.45 | $1.65 | $1.85 |
+| -4.0% | $1.79 | $1.54 | $1.35 | $1.20 | $1.08 |
+| -2.0% | $1.96 | $1.68 | $1.47 | $1.31 | $1.18 |
+| 0.0% | $2.14 | $1.83 | $1.60 | $1.43 | $1.28 |
+| 2.0% | $2.34 | $2.00 | $1.75 | $1.55 | $1.39 |
+| 4.0% | $2.55 | $2.18 | $1.90 | $1.69 | $1.51 |

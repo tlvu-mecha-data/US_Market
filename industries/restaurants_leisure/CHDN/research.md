@@ -1,5 +1,7 @@
 # CHDN — Churchill Downs Incorporated
 
+> **Current buy price: $76.82** (2026-12-29: fair value $118.18 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (travel and leisure part) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $118 |
-| Buy price (USD/share) | **$41.13** (20%-a-year price; close $93.29 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$41.13** (20%-a-year price; close $93.29 on 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~35% (2025), on small equity after debt-funded buybacks. ROA 5.2% |
 | $ earned per $1 retained (per share) | ~15 cents 2019→2025; ~5 cents counting ~$3.7B of new debt. Fails the 20c hurdle |

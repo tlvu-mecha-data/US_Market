@@ -1,5 +1,7 @@
 # Palantir Technologies Inc. (PLTR) — research
 
+> **Current buy price: $37.74** (2026-12-29: fair value $62.90 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $37.74** (price $207.04, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/X1LqiKSbiw9cRw19gJqCUx
 

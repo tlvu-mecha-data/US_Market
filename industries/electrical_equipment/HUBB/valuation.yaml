@@ -77,6 +77,5 @@ assumptions:
   payout_ratio: 0.80            # [Inference] organic growth needs working capital and some capacity capex
   holding_years: 5
   exit_ev_oe: 16                # [Guess] normal-cycle multiple for a quality electrical-parts maker; HUBB traded at ~18-20× P/E in 2015-19
-  target_return: 0.20
   margin_of_safety: 0.35        # [Guess] between medium (30%) and high (40%): cyclical, record margins, new debt
   buy_price_override:

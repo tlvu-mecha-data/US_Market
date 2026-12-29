@@ -1,5 +1,7 @@
 # ARGX — argenx SE (ADS)
 
+> **Current buy price: $752.90** (2026-12-29: fair value $1,075.57 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "argenx (ARGX) deep dive"): https://claude.ai/artifact/NZPVL8q9oiLMkVgg4YvXpE
 
 | | |
@@ -8,7 +10,7 @@
 | Exchange | Nasdaq ADS; main listing Euronext Brussels |
 | Updated | 2026-12-23 |
 | Status | **Watch** |
-| Buy price | **$564.67** (20%-a-year price; intrinsic $1,075.57) vs $1,144.78 (Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 | **$564.67** (20%-a-year price; intrinsic $1,075.57) vs $1,144.78 (Webull close 2026-12-22) |
 | Expected return at today's price | about 2.3%/yr |
 | Risk | Medium |
 

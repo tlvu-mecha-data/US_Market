@@ -1,12 +1,14 @@
 # WCCB — West Coast Community Bancorp
 
+> **Current buy price: $40.98** (2026-12-29: fair value $54.64 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $54.64 (10% discount rate, normal-cycle ROE 13.0%) |
-| Buy price (USD/share) | **$33.77** (price $56.09 on 2026-12-23; 20%-a-year price $33.77) |
+| Old buy price, before 2026-12-29 (USD/share) | **$33.77** (price $56.09 on 2026-12-23; 20%-a-year price $33.77) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 14.8% |
 | $ earned per $1 retained (per share, last 5y) | 19.8% — passes: EPS $0.55 (2016) to $4.76 (2025), +$4.21 on ~$20.1 kept (~21c), though Webull's early per-share figures look inconsistent. DPS from Webull's annual income statements. |

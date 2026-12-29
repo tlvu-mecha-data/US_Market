@@ -1,5 +1,7 @@
 # CON — Concentra Group Holdings Parent, Inc.
 
+> **Current buy price: $19.00** (2026-12-29: fair value $27.15 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (occupational health: work injury care, drug and alcohol tests, physicals for employers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$27.15 (tool DCF, growth 6% then 4%, 9.5% discount) |
-| Buy price (USD/share) | **$10.90** (highest price for 20%/yr; intrinsic less 30% = $19.00). Price $44.54 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.90** (highest price for 20%/yr; intrinsic less 30% = $19.00). Price $44.54 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | high on a thin ~$0.5B equity after the spin-off debt [Inference] |
 | $ earned per $1 retained | **n/a** (stand-alone only since 2024) |

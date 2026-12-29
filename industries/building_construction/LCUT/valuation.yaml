@@ -6,7 +6,7 @@ name: "Lifetime Brands, Inc."
 industry: "building_construction"
 type: operating
 status: too_hard
-too_hard_reason: "Net losses five of the last six years; ~$148M debt takes most operating profit; sales falling; highest price for 20% a year only $0.09"
+too_hard_reason: "Net losses five of the last six years; ~$148M debt takes most operating profit; sales falling; too much debt for a dependable price"
 risk: high                 # net losses five of the last six years; ~$148M debt; imports from China and tariffs; big-box customers
 tailwind: neutral
 updated: "2026-12-22"
@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.80
   holding_years: 5
   exit_ev_oe: 9
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

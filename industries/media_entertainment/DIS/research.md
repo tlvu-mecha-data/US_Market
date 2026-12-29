@@ -1,12 +1,14 @@
 # DIS — The Walt Disney Company
 
+> **Current buy price: $76.61** (2026-12-29: fair value $109.44 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $109.44 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$58.18** (price $130.73 on 2026-12-21; 20%-a-year price $58.18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$58.18** (price $130.73 on 2026-12-21; 20%-a-year price $58.18) |
 | Risk / margin of safety | medium, 30% MOS |
 | ROE on start-of-year equity (5y avg) | 6.5%  |
 | $ earned per $1 retained | 49.0% per $1 retained (company, 2021–2026); per share 30c (5y, from a COVID low) [Fact, SEC data] |

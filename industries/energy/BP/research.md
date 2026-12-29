@@ -1,5 +1,7 @@
 # BP — BP p.l.c. (ADR)
 
+> **Current buy price: $22.68** (2026-12-29: fair value $34.89 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (integrated oil and gas, LNG and gas trading, refining and fuels marketing, low-carbon) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/ADR) | $34.89 (10% discount rate) |
-| Buy price (USD/ADR) | **$12.70** (the 20%-a-year price; intrinsic less 35% is ~$22.68; price $42.65, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/ADR) | **$12.70** (the 20%-a-year price; intrinsic less 35% is ~$22.68; price $42.65, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | Low: reported net income near zero in 2024 ($0.4B) and 2025 ($0.1B) after write-downs; 2023 ~$15B [Fact: Webull] |
 | $ earned per $1 retained | n/a: BP paid out more than it earned in 2020–25 (dividends + buybacks ~$70B vs net income ~$0.5B); buybacks were funded by debt and asset sales [Fact: Webull; Inference] |

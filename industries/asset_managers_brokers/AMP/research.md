@@ -1,5 +1,7 @@
 # AMP — Ameriprise Financial, Inc.
 
+> **Current buy price: $404.64** (2026-12-29: fair value $578.06 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers (financial advisers, a fund manager, annuities and life insurance, a bank for clients' cash) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive; replaces the lean pass of 2026-12-22) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | $578 (10% discount rate); weak case ~$361, good case ~$828 |
-| Buy price (USD/share) | **$298.28** (the 20%-a-year price; intrinsic less 30% is $404.64). Was $383.45. With debt charged only at its own interest cost: ~$324 |
+| Old buy price, before 2026-12-29 (USD/share) | **$298.28** (the 20%-a-year price; intrinsic less 30% is $404.64). Was $383.45. With debt charged only at its own interest cost: ~$324 |
 | Price | $484.98 close 2026-12-24, 63% above the buy price |
 | Expected return at today's price | ~8% a year (~15% if today's profit level lasts) |
 | Risk / margin of safety | Medium / 30% |

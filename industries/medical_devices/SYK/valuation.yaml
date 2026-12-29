@@ -179,6 +179,5 @@ assumptions:
   payout_ratio: 0.5                # [Inference] ~half of owner earnings goes to dividends and buybacks; the rest to deals (~$2B a year on average 2016-2025)
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] steady 6-8% grower; below today's ~22x and its 2021-2025 range
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

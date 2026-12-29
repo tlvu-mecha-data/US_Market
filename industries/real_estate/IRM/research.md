@@ -1,12 +1,14 @@
 # IRM — Iron Mountain Incorporated
 
+> **Current buy price: $70.75** (2026-12-29: fair value $108.84 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (storage REIT: records + data centres) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $108.84 (10% discount rate; 10% growth) |
-| Buy price (USD/share) | **$48.30** (price $112.17 on 2026-12-22; 20%-a-year price; intrinsic less 35% $70.75) |
+| Old buy price, before 2026-12-29 (USD/share) | **$48.30** (price $112.17 on 2026-12-22; 20%-a-year price; intrinsic less 35% $70.75) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity | not meaningful (equity -$1.39B at Sep 30 2026) |
 | $ earned per $1 retained | n/a (pays out more than GAAP profit; growth funded by debt) |

@@ -1,5 +1,7 @@
 # HUBB — Hubbell Incorporated
 
+> **Current buy price: $152.79** (2026-12-29: fair value $235.07 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | electrical_equipment (grid parts for utilities; electrical parts for data centres, factories, buildings) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | **Watch** — the best business in the folder, but priced for record margins that will not last through the cycle |
 | Intrinsic value (USD/share) | **$235** on normal margins (section 6) |
-| Buy price (USD/share) | **$120** (price on 2026-12-17: $428.01) |
+| Old buy price, before 2026-12-29 (USD/share) | **$120** (price on 2026-12-17: $428.01) |
 | Risk / margin of safety | Medium-high (cyclical, record margins, new debt) / 35% |
 | ROE on start-of-year equity | ≥15% in 11 of 12 years (2015: 14.4%); 2021–2025: 19%, 25%, 32%, 27%, 26%; TTM 24% |
 | $ earned per $1 retained | **Passes.** Per share 22¢ (2015–2025), 23¢ (2015–2022, before the margin jump), 26¢ (2020–2025); company basis 31¢ (2021–TTM) |

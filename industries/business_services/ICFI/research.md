@@ -1,5 +1,7 @@
 # ICFI — ICF International, Inc.
 
+> **Current buy price: $65.06** (2026-12-29: fair value $92.94 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (consulting and technology for US federal, state and local, and foreign governments; utility energy-efficiency programs) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $92.94 (10% discount rate) |
-| Buy price (USD/share) | **$36.41** (20%/yr price; intrinsic less 30% is $65.06; price $78.35, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$36.41** (20%/yr price; intrinsic less 30% is $65.06; price $78.35, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 9.7% avg 2021–25 (goodwill-heavy from acquisitions) |
 | $ earned per $1 retained | Tool 21.5c (2020–25, total net income). Per share ~6–9c (EPS $3.59 2019 → $4.95 2025 / ~$5.95 2026E). Fails per share |

@@ -1,12 +1,14 @@
 # JPM — JPMorgan Chase & Co.
 
+> **Current buy price: $195.55** (2026-12-29: fair value $260.74 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-19 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $260.74 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$184.94** (price $304.23 on 2026-12-18; 20%-a-year price $184.94) |
+| Old buy price, before 2026-12-29 (USD/share) | **$184.94** (price $304.23 on 2026-12-18; 20%-a-year price $184.94) |
 | Risk / margin of safety | low, 25% |
 | **ROA, the main test for a bank** | 1.29% in a middle year, 1.21% average 2016–25, worst 0.96% (2020), at least 1% in 8 of 10 years, 1.49% so far in 2026. No. 2 of 14 banks in its group (US over $100B). **Strong: second of the giants, and rising** ([comparison](../roa_comparison.md), 2026-12-29) |
 | ROE on start-of-year equity (5y avg) | 16.3%  |

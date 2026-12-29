@@ -1,5 +1,7 @@
 # WSC — WillScot Holdings Corporation
 
+> **Current buy price: $8.86** (2026-12-29: fair value $14.77 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (mobile office and portable storage rental) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $14.77 |
-| Buy price (USD/share) | **$1.49** (price $17.21, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$1.49** (price $17.21, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~10% average on start equity, but equity shrank from $2.06B to $0.86B because of buybacks [Fact: Webull, via valuation.py] |
 | $ earned per $1 retained | n/a: it paid out more than it earned 2020-25 (buybacks funded with debt) [Fact: Webull, via valuation.py] |

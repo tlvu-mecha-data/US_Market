@@ -1,5 +1,7 @@
 # Dollar Tree (DLTR) — research
 
+> **Current buy price: $102.04** (2026-12-29: fair value $145.77 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/Wre3vREFZ9ACA44uyze5Zf
 
 ## 1. The answer

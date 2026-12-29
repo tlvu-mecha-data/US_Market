@@ -1,5 +1,7 @@
 # CAE — CAE Inc.
 
+> **Current buy price: $9.09** (2026-12-29: fair value $13.98 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (flight simulators and pilot and military training) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $13.98 |
-| Buy price (USD/share) | **$5.77** (price $29.69 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$5.77** (price $29.69 on 2026-12-22) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | ~5-7% on ~CAD 5.4B equity [Inference from Webull] |
 | $ earned per $1 retained | Fails: profit has not grown in line with retained earnings and new shares since FY2022 |

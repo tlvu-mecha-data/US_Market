@@ -1,6 +1,8 @@
 <!-- Text for the Claude Doc (none existed on Dec 25, 2026). The full study is in research.md. -->
 # Johnson Outdoors (JOUT): plain-English summary
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 **Verdict: too hard for now.** There is no buy price. Our reference price is **$10.36** (the old buy price was $19.92), against $25.94 on December 24, 2026. Our middle case puts a share at about $17 and loses about 7% a year from today's price. But the answer runs from about $6 to about $42, depending on one thing we can't judge: how much the fishing business will earn in a normal year.
 
 This is the full study: every annual report from 2015 to 2026 was opened and its main parts read. The company's years end around October 1.

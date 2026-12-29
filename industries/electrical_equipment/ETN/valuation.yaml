@@ -180,6 +180,5 @@ assumptions:
   payout_ratio: 0.6               # [Inference] capex ~1.0-1.1B/yr incl. growth capacity, bolt-on deals; ~60% of OE free for dividends, buybacks, debt paydown
   holding_years: 5
   exit_ev_oe: 20                  # [Guess] on normal-cycle OE; below today's ~30x and around Eaton's own long-run P/E of ~20 [Inference]
-  target_return: 0.20
   margin_of_safety: 0.35          # medium risk +5 pts: record margins, AI data-centre concentration, debt doubled, $11B of deals at full prices
   buy_price_override:

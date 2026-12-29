@@ -1,5 +1,7 @@
 # LZB — La-Z-Boy Incorporated
 
+> **Current buy price: $22.17** (2026-12-29: fair value $31.67 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (furniture maker and retailer) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-24 (full 10-year deep dive from the annual reports; replaces the shorter studies of 22–23 December) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | **$31.67** base case (range $19.50 bear – $41.96 bull, section 6) |
-| Buy price (USD/share) | **$18.22** (was $21.40). Price on 2026-12-23: $22.46, 23% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$18.22** (was $21.40). Price on 2026-12-23: $22.46, 23% above |
 | Expected return at $22.46 | about 13% a year base; −3% bear; 23% bull |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 13.8% average FY2017–26; 10.0% in FY2026; about 7% on the last 12 months |

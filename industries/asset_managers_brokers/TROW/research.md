@@ -1,5 +1,7 @@
 # TROW — T. Rowe Price Group, Inc.
 
+> **Current buy price: $72.46** (2026-12-29: fair value $103.52 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers (runs mutual funds and retirement funds for a yearly fee) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-24 (full 10-year deep dive; replaces the lean pass of 2026-12-19) |
 | Status | **Watch: wait** |
 | Intrinsic value (USD/share) | $103.52 (10% discount rate); range about $67–156 |
-| Buy price (USD/share) | **$69.61** (the 20%-a-year price; intrinsic less 30% is $72.46). Was $84.74 |
+| Old buy price, before 2026-12-29 (USD/share) | **$69.61** (the 20%-a-year price; intrinsic less 30% is $72.46). Was $84.74 |
 | Price | $95.12 close 2026-12-24, 37% above the buy price |
 | Expected return at today's price | ~9% a year |
 | Risk / margin of safety | Medium / 30% |

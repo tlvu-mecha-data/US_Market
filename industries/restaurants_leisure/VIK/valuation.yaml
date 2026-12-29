@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.30                # [Inference] most cash goes to new ships; $350m buyback in Q3 2026
   holding_years: 5
   exit_ev_oe: 18                    # [Guess] faster growth and higher prices than mass-market lines, but still capital heavy
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

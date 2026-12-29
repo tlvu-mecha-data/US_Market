@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.65               # [Fact-based] dividends ~35-40% + buybacks ~10-20%; rest buys dealerships
   holding_years: 5
   exit_ev_oe: 13                   # [Inference] dealers trade ~10-15x through the cycle
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

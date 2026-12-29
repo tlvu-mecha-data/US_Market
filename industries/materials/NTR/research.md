@@ -1,5 +1,7 @@
 # NTR — Nutrien Ltd
 
+> **Current buy price: $46.17** (2026-12-29: fair value $65.95 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: farm inputs — potash (world's largest producer, Saskatchewan), nitrogen, phosphate, and the largest US farm-retail network |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$66 (mid-cycle unlevered owner earnings ~$3.3B growing 3%/yr, 10% discount rate) |
-| Buy price (USD/share) | **$25.55** (highest price for 20% a year at a 12x exit; intrinsic less 30% is $46.17; price $66.78, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.55** (highest price for 20% a year at a 12x exit; intrinsic less 30% is $46.17; price $66.78, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 14, 33, 5, 3, 9% (FY2021–FY2025); tool average 12.4% after adding back impairments |
 | $ earned per $1 retained | **Fails over the cycle:** per share FY2018→FY2025 normal EPS ~$2.0 → ~$4.4–4.9 on ~$17 kept ≈ 14–17c. The tool's 2020–25 window passes (122c) only because 2020 was a trough. [Inference] |

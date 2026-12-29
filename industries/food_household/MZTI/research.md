@@ -1,5 +1,7 @@
 # MZTI — The Marzetti Company (formerly Lancaster Colony)
 
+> **Current buy price: $74.69** (2026-12-29: fair value $99.59 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (dressings, dips, frozen garlic bread and rolls, licensed restaurant sauces; foodservice dressings and buns) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$99.59 (tool DCF, growth 4% then 3%, 8.5% discount) |
-| Buy price (USD/share) | **$53.45** (highest price for 20%/yr; intrinsic less 25% = $74.69). Price $108.93 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$53.45** (highest price for 20%/yr; intrinsic less 25% = $74.69). Price $108.93 (Webull close 2026-12-21) |
 | Risk / margin of safety | Low / 25% |
 | ROE on start-of-year equity | ~11-19% FY2021-FY2026 [Inference, equity ~$0.9-1.05B] |
 | $ earned per $1 retained | **~19c → fails narrowly** (kept ~$289m FY2021-FY2026 after dividends; net income $137m → $192m; FY2022-FY2023 dip from plant and cost problems) |

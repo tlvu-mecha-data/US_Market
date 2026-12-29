@@ -1,5 +1,7 @@
 # HNI — HNI Corporation
 
+> **Current buy price: $37.29** (2026-12-29: fair value $53.27 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (office furniture and home fireplaces) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $50.76 |
-| Buy price (USD/share) | **$26.91** (20%-a-year price; close $49.98 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$26.91** (20%-a-year price; close $49.98 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~8-20% 2021-2024 (equity and history D&A/capex approximate); low in 2025-26 because of deal costs |
 | $ earned per $1 retained | Fails: EPS $1.36 in 2021 vs $1.11 in 2025 (deal charges); the dividend takes most of the profit |

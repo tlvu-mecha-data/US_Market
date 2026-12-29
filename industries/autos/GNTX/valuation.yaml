@@ -58,6 +58,5 @@ assumptions:
   payout_ratio: 0.90               # [Fact-based] dividends ~$100M + buybacks ~$300M a year ~= owner earnings
   holding_years: 5
   exit_ev_oe: 10                   # [Inference] was 11x. About today's multiple: no help assumed from a re-rating while share is being lost
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

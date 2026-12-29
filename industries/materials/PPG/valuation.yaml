@@ -64,6 +64,5 @@ assumptions:
   payout_ratio: 0.85               # [Fact pattern] dividends ~40% of NI + buybacks ~45-50% (2024-25); little left after that
   holding_years: 5
   exit_ev_oe: 16                   # [Guess] P/E mostly 15-25x over the decade, 16x now
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

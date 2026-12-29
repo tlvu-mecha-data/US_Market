@@ -1,5 +1,7 @@
 # Tyler Technologies (TYL) — research
 
+> **Current buy price: $182.44** (2026-12-29: fair value $243.25 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: software (tailwind) · Outcome: **Watch, buy price $168.23** (price $404.27, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/NbQ69WrZ8YxjSCh6NLopxF
 

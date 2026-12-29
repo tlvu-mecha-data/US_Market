@@ -54,6 +54,5 @@ assumptions:
   payout_ratio: 0.90               # [Fact-based] dividends ~55% of profit plus buybacks
   holding_years: 5
   exit_ev_oe: 25                   # [Inference] best-in-class consultant; ~37x today
-  target_return: 0.20
   margin_of_safety: 0.25
   buy_price_override:

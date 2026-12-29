@@ -1,5 +1,7 @@
 # VNT — Vontier Corporation
 
+> **Current buy price: $28.70** (2026-12-29: fair value $41.00 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (fuel dispensers, mechanics' tools, car-wash and fleet software) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $37.73 |
-| Buy price (USD/share) | **$17.94** (20%-a-year price; intrinsic less 30% is $26.41; close $42.95 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.94** (20%-a-year price; intrinsic less 30% is $26.41; close $42.95 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~48% (small equity after the 2020 debt-funded spin-off payout; equity years approximate) |
 | $ earned per $1 retained | Fails: net income flat at ~$400M since 2021; EPS grew only through buybacks |

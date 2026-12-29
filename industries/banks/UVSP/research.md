@@ -1,12 +1,14 @@
 # UVSP — Univest Financial Corporation
 
+> **Current buy price: $26.07** (2026-12-29: fair value $34.76 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $34.76 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$23.09** (price $34.69 on 2026-12-23; 20%-a-year price $23.09) |
+| Old buy price, before 2026-12-29 (USD/share) | **$23.09** (price $34.69 on 2026-12-23; 20%-a-year price $23.09) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 10.3% |
 | $ earned per $1 retained (per share, last 5y) | 18.6% — passes on the sober base: 2016 EPS $0.84 was cut by deal costs; from 2017 EPS $1.64 to $3.13 in 2025, +$1.50 on about $12.7 kept per share (~12c), with share count up only modestly after 2017. DPS from Webull's annual income statements. |

@@ -1,12 +1,14 @@
 # CNO — CNO Financial Group, Inc.
 
+> **Current buy price: $31.45** (2026-12-29: fair value $44.93 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $44.93 (10% discount rate, normal-cycle ROE 11.5%) |
-| Buy price (USD/share) | **$28.76** (price $51.00 on 2026-12-19; 20%-a-year price $28.76) |
+| Old buy price, before 2026-12-29 (USD/share) | **$28.76** (price $51.00 on 2026-12-19; 20%-a-year price $28.76) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 13.4% |
 | $ earned per $1 retained (per share, last 5y) | 1.2% — not meaningful on GAAP book (2022 accounting and rate swings); per share 2020-25 EPS $2.11 to $2.30 GAAP ($3.55 normalized in 2025) on ~$15 kept, and most of that 'kept' went into buybacks, which lifted EPS per share. Weak on a strict reading. |

@@ -58,6 +58,5 @@ assumptions:
   payout_ratio: 0.80                # about $12M a year of extra stock and unpaid bills at 3% growth, and about $10M for purchases (ten-year average $28M, last five years $7M)
   holding_years: 5
   exit_ev_oe: 11                    # [Inference] a little under the 11.8x that 3% growth with 80% paid out is worth at a 10% cost of capital, because the lead additive ends around then
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override: null

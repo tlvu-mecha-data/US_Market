@@ -1,5 +1,7 @@
 # Cencora, Inc. (COR) — research
 
+> **Current buy price: $237.68** (2026-12-29: fair value $339.54 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: healthcare_services (neutral) · Outcome: **Watch, buy price $176.12** (price $350.14, Webull close 2026-12-21)
 
 Filing check 2026-12-22: buy price $176.12 (was $181.48) after taking out interest on spare cash that was counted twice; intrinsic about $339.54; about 5.9% a year at the Dec 21 price.

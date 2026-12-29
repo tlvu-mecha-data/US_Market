@@ -1,5 +1,7 @@
 # HBAN — Huntington Bancshares Incorporated
 
+> **Current buy price: $10.75** (2026-12-29: fair value $16.54 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Columbus, Ohio; about $288B of assets; full offices in 21 states after two purchases in Texas and the South) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study of Dec 22) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$16.54** base (bear $11.63, bull $22.53), for someone happy with 10% a year. The simpler one-step formula gives $15.60 |
-| Buy price (USD/share) | **$10.69** (was $10.81). Price $13.59 at the 2026-12-24 close, 27% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.69** (was $10.81). Price $13.59 at the 2026-12-24 close, 27% above |
 | Risk / margin of safety | Medium / 35% (was 30%). The margin gives $10.75 and the 20%-a-year rule $10.69, so both agree |
 | ROE on start-of-year common book | 11.5% / 10.4% / 11.4% in 2023 / 2024 / 2025; **10.8%** a year over 2016–25; normal now **~11%** |
 | $ earned per $1 retained | **$0.11** per share over 2015–25. Fails the $0.20 test |

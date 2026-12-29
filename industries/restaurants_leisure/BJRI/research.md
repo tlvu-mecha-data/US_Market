@@ -1,5 +1,7 @@
 # BJRI — BJ's Restaurants, Inc.
 
+> **Current buy price: $18.03** (2026-12-29: fair value $27.74 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (~220 company-owned casual dining restaurants and brewhouses; ~$1.4B revenue) |

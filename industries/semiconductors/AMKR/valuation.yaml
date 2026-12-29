@@ -56,6 +56,5 @@ assumptions:
   payout_ratio: 0.40             # growth capex (Arizona, Vietnam) takes most of the cash
   holding_years: 5
   exit_ev_oe: 11                 # [Guess] capital-heavy cyclical
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

@@ -1,5 +1,7 @@
 # UPS — United Parcel Service, Inc.
 
+> **Current buy price: $53.13** (2026-12-29: fair value $75.90 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (US and international parcel delivery, freight forwarding, health-care and supply-chain logistics) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $75.90 (10% discount rate) |
-| Buy price (USD/share) | **$41.90** (20%-a-year price; intrinsic less 30% is $53.13; price $112.34, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$41.90** (20%-a-year price; intrinsic less 30% is $53.13; price $112.34, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~35–40% 2023–25 (equity ~$15–17B after pension losses and buybacks) |
 | $ earned per $1 retained | Fails: EPS $5.11 (2019) → $13.20 (2022 peak) → $6.56 (2025); 2026E adjusted ~$7.28 |

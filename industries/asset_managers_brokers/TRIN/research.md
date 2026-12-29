@@ -1,12 +1,14 @@
 # TRIN — Trinity Capital Inc.
 
+> **Current buy price: $12.25** (2026-12-29: fair value $17.50 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $17.50 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$10.29** (price $16.29 on 2026-12-23; 20%-a-year price $10.29) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.29** (price $16.29 on 2026-12-23; 20%-a-year price $10.29) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 17.6% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful for a BDC that pays out nearly all income; NAV per share has held at $13.15-13.61 since 2022 while paying 12-15% a year. Webull shows no dividend for years without a figure (2020). DPS from Webull's annual income statements. |

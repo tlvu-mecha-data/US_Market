@@ -1,12 +1,14 @@
 # SAN — Banco Santander, S.A. (ADR)
 
+> **Current buy price: $6.89** (2026-12-29: fair value $10.60 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $10.60 (10% discount rate) |
-| Buy price (USD/share) | **$6.75** (price $11.225 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$6.75** (price $11.225 on 2026-12-22) |
 | Risk / margin of safety | high, 35 |
 | ROE on start-of-year equity | ROE (net income / start-year book, Webull): 2021 8.6%, 2022 9.9%, 2023 11.0%, 2024 11.9%, 2025 12.8%; 5-year average 12.3%, below the 15% bar. 2020 was a loss (-8.7%) from goodwill write-downs. |
 | $ earned per $1 retained | n/a: the 2020-2025 window starts in a loss year, so the gain in earnings overstates the test. Book per share rose from EUR 4.71 to EUR 7.03 while EPS went from a loss to EUR 0.94 [Fact, Webull]. |

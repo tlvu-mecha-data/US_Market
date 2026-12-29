@@ -1,5 +1,7 @@
 # AMAT — Applied Materials, Inc.
 
+> **Current buy price: $163.89** (2026-12-29: fair value $252.14 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | semiconductors (equipment: deposition, etch, implant, polishing, inspection; plus services and display) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value | $252 |
-| Buy price | **$149** (close 2026-12-17 $326.57, Webull; 2026-12-18 intraday $311.68) |
+| Old buy price, before 2026-12-29 | **$149** (close 2026-12-17 $326.57, Webull; 2026-12-18 intraday $311.68) |
 | Risk / margin of safety | Medium-high / 35% (China 27% of sales, chip capex near a peak, 2026 export penalty) |
 | ROE on start-of-year equity (5y avg) | 48% (FY2022–26: 53%, 56%, 44%, 37%, 49%); 37–56% every year FY2018–26 |
 | $ earned per $1 retained (5y) | 49 cents (tool, FY2021→FY2026); only ~16 cents FY2021→FY2025, before the 2026 jump |

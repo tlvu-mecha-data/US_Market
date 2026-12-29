@@ -1,12 +1,14 @@
 # LOB — Live Oak Bancshares, Inc.
 
+> **Current buy price: $18.29** (2026-12-29: fair value $26.13 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $26.13 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$16.99** (price $27.82 on 2026-12-23; 20%-a-year price $16.99) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.99** (price $27.82 on 2026-12-23; 20%-a-year price $16.99) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 15.8% |
 | $ earned per $1 retained (per share, last 5y) | 6.9% — close to passing: EPS $0.39 (2016) to $2.23 (2025), +$1.84 on ~$18.2 kept (~10c), but yearly EPS swings with gains and loan losses. Book per share for 2025 is Webull's figure and includes the preferred stock. DPS from Webull's annual income statements. |

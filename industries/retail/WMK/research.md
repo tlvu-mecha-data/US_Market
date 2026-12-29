@@ -1,12 +1,14 @@
 # WMK — Weis Markets, Inc.
 
+> **Current buy price: $40.95** (2026-12-29: fair value $54.60 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (supermarkets, Mid-Atlantic) |
 | Exchange | NYSE |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$32.31** (20%-a-year price; intrinsic $54.60) vs $70.82 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$32.31** (20%-a-year price; intrinsic $54.60) vs $70.82 (Webull close 2026-12-21) |
 | Expected return at today's price | about −3%/yr on our numbers |
 | Risk | Low |
 

@@ -1,5 +1,7 @@
 # AVY — Avery Dennison Corp
 
+> **Current buy price: $96.06** (2026-12-29: fair value $137.22 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: pressure-sensitive label materials, graphics films, tapes (Materials Group ~69% of sales); RFID inlays, apparel branding and ticketing, shelf-edge labels (Solutions Group ~31%) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$137 (unlevered owner earnings ~$860M growing 5%/yr then 4%, 10% discount rate) |
-| Buy price (USD/share) | **$66.23** (highest price for 20% a year, exit 16x; intrinsic less 30% is $96.06; price $172.46, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$66.23** (highest price for 20% a year, exit 16x; intrinsic less 30% is $96.06; price $172.46, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 30, 45, 49, 39, 24, 33, 29% (FY2019–FY2025); 5-year average 34.9% (equity kept small by buybacks) |
 | $ earned per $1 retained | **Fails.** ~15c per share FY2016→FY2025 (dividends only, GAAP and adjusted alike); ~6c from FY2019; tool 13c (2020–25, buybacks counted as paid out) |

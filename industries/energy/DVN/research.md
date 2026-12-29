@@ -1,5 +1,7 @@
 # DVN — Devon Energy Corporation
 
+> **Current buy price: $34.07** (2026-12-29: fair value $52.42 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (oil and gas producer: Delaware Basin, Anadarko, Williston, Powder River, Eagle Ford (being sold), plus Coterra's Marcellus gas and Permian since the 2026 merger) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $52.42 (10% discount rate, mid-cycle ~$70 oil and ~$3.50 gas) |
-| Buy price (USD/share) | **$25.81** (20%-a-year price; intrinsic less 35% is $34.07; price $42.06, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.81** (20%-a-year price; intrinsic less 35% is $34.07; price $42.06, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% (same as COP) |
 | ROE on start-of-year equity | Swings: loss 2020, ~50% 2022, ~11% 2025 (Devon alone) [Inference] |
 | $ earned per $1 retained | Not meaningful: profits swing with prices and the company has merged twice in shares (WPX 2021, Coterra 2026) [Inference] |

@@ -67,6 +67,5 @@ assumptions:
   payout_ratio: 0.95            # [Inference] OE already deducts capex and acquisitions; CME paid out 96-103% of net income 2020-2025
   holding_years: 5
   exit_ev_oe: 20                # [Guess] P/E ranged ~19x (2022 low) to ~27x (2019) over 2016-2026; we pick near the low end
-  target_return: 0.20
   margin_of_safety:             # blank → 30% (medium risk)
   buy_price_override:

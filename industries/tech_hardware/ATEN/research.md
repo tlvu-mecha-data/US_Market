@@ -1,5 +1,7 @@
 # ATEN — A10 Networks, Inc.
 
+> **Current buy price: $11.45** (2026-12-29: fair value $16.36 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | tech_hardware (load balancers, DDoS protection and network security for telecoms, cloud and AI data centers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $16 |
-| Buy price (USD/share) | **$11.38** (price $45.55 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$11.38** (price $45.55 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~18-20% (net income ~$42-50M on ~$230-250M equity) [Inference from Webull] |
 | $ earned per $1 retained | Not testable: pays out most profit (dividend + buybacks) |

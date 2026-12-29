@@ -1,5 +1,7 @@
 # MGRC — McGrath RentCorp
 
+> **Current buy price: $68.01** (2026-12-29: fair value $97.16 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (rental: modular classrooms and offices, portable storage, electronic test equipment; Enviroplex builds classrooms) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $97.16 (10% discount rate) |
-| Buy price (USD/share) | **$41.18** (20%/yr price; intrinsic less 30% is $68.01; price $123.83, Webull 2026-12-21; $122.98 close 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$41.18** (20%/yr price; intrinsic less 30% is $68.01; price $123.83, Webull 2026-12-21; $122.98 close 2026-12-18) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 10.4–16.1% 2020–25, average ~13% (2024 without the WillScot fee) |
 | $ earned per $1 retained | ~15c per share 2020–25; ~16c company level (continuing, ex-fee); ~12c counting the fee and Adler sale as kept. Fails |

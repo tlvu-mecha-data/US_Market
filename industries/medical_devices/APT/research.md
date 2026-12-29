@@ -1,5 +1,7 @@
 # APT — Alpha Pro Tech, Ltd.
 
+> **Current buy price: $3.46** (2026-12-29: fair value $5.33 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices by SEC code; really two small businesses: housewrap and roof underlay (58% of sales), and throw-away protective clothing (42%) |

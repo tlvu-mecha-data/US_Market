@@ -1,12 +1,14 @@
 # CBNA — Chain Bridge Bancorp, Inc.
 
+> **Current buy price: $29.24** (2026-12-29: fair value $41.77 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $41.77 (10% discount rate, normal-cycle ROE 13.0%) |
-| Buy price (USD/share) | **$25.98** (price $51.20 on 2026-12-23; 20%-a-year price $25.98) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.98** (price $51.20 on 2026-12-23; 20%-a-year price $25.98) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 17.1% |
 | $ earned per $1 retained (per share, last 5y) | 30.5% — not meaningful: only four years and book per share raised by the 2024 listing. Webull shows no dividend for years without a figure (none paid). |

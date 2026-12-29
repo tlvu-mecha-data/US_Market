@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 1.0                # distributes available cash each quarter
   holding_years: 5
   exit_ev_oe: 9                    # [Guess] small single-product nitrogen MLP
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk
   buy_price_override:

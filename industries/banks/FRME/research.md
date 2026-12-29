@@ -1,5 +1,7 @@
 # FRME — First Merchants Corporation
 
+> **Current buy price: $26.73** (2026-12-29: fair value $38.18 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (First Merchants Bank, Muncie, Indiana; branches in Indiana, Ohio and Michigan) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive, Duet; replaces the lean study). Fiscal years end December 31 |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$38** base (bear $22, bull $50), for someone happy with 10% a year |
-| Buy price (USD/share) | **$24.85** (was $25.20). Price $33.32 at the 2026-12-24 close, 34% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$24.85** (was $25.20). Price $33.32 at the 2026-12-24 close, 34% above |
 | Risk / margin of safety | Medium / 30%. The 20%-a-year rule sets the price ($24.85); the margin alone would give $26.73 |
 | ROE on start-of-year equity | 11.0% / 9.1% / 9.9% in 2023 / 2024 / 2025; 10.2% average over ten years; **8.8%** on normal profit |
 | $ earned per $1 retained | **$0.10** per share over 2016–25, $0.09 on normal profit. Fails the $0.20 test |

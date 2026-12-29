@@ -1,5 +1,7 @@
 # EG — Everest Group, Ltd.
 
+> **Current buy price: $255.93** (2026-12-29: fair value $393.74 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance (reinsurance) |

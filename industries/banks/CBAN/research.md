@@ -1,12 +1,14 @@
 # CBAN — Colony Bankcorp, Inc.
 
+> **Current buy price: $11.87** (2026-12-29: fair value $15.82 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $15.82 (10% discount rate, normal-cycle ROE 9.0%) |
-| Buy price (USD/share) | **$10.67** (price $16.88 on 2026-12-23; 20%-a-year price $10.67) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.67** (price $16.88 on 2026-12-23; 20%-a-year price $10.67) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 9.4% |
 | $ earned per $1 retained (per share, last 5y) | 8.0% — middling: EPS $0.84 (2016) to $1.59 (2025), +$0.75 on ~$9.15 kept (~8c), with share-funded deals doubling the share count. DPS from Webull's annual income statements (2016 shows $0). |

@@ -54,6 +54,5 @@ assumptions:
   payout_ratio: 0.95                # dividends ~$1.8B + buybacks ~$1.1B of ~$3.1B
   holding_years: 5
   exit_ev_oe: 18                    # [Inference] best-in-class staples; now ~27x
-  target_return: 0.20
   margin_of_safety: 0.25
   buy_price_override:

@@ -29,5 +29,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 0.70            # 7% return on book is worth 0.70x at a 10% rate; 0.66x now; was 0.90
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35   # was 0.30

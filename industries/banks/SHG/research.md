@@ -1,12 +1,14 @@
 # SHG — Shinhan Financial Group Co., Ltd. (ADR)
 
+> **Current buy price: $50.98** (2026-12-29: fair value $72.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $72.84 (10% discount rate) |
-| Buy price (USD/share) | **$43.46** (price $62.075 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$43.46** (price $62.075 on 2026-12-22) |
 | Risk / margin of safety | medium, 30 |
 | ROE on start-of-year equity | ROE (Webull, KRW): 2020 7.7%, 2021 8.4%, 2022 9.1%, 2023 8.0%, 2024 7.7%, 2025 8.3%; average 8.5%. |
 | $ earned per $1 retained | Fails: book per share rose KRW 36,000 since 2020 while EPS rose KRW 3,200, about 8 cents per won kept (dividends not in this rough measure) [Inference]. |

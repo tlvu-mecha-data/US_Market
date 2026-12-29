@@ -1,5 +1,7 @@
 # IPI — Intrepid Potash Inc
 
+> **Current buy price: $19.50** (2026-12-29: fair value $32.50 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: farm inputs — potash from solar evaporation and solution mining in New Mexico and Utah, and Trio (langbeinite: potassium, sulfur and magnesium) from Carlsbad; also water and land sales in the Permian Basin |

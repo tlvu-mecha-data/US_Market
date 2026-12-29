@@ -1,12 +1,14 @@
 # ESS — Essex Property Trust, Inc.
 
+> **Current buy price: $123.96** (2026-12-29: fair value $165.28 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (apartment REIT, West Coast) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $165.28 (10% discount rate; 3.5% growth) |
-| Buy price (USD/share) | **$100.79** (price $271.48 on 2026-12-22; 20%-a-year price; intrinsic less 25% $123.96) |
+| Old buy price, before 2026-12-29 (USD/share) | **$100.79** (price $271.48 on 2026-12-22; 20%-a-year price; intrinsic less 25% $123.96) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 9.6% GAAP (includes property-sale gains) |
 | $ earned per $1 retained | n/a (REIT pays out ~all) |

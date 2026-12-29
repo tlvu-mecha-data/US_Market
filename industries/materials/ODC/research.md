@@ -1,5 +1,7 @@
 # ODC — Oil-Dri Corporation of America
 
+> **Current buy price: $37.25** (2026-12-29: fair value $53.22 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: absorbent clay products from its own mines (cat litter, industrial floor absorbents, oil/fluid purification clays, agricultural carriers, animal-health feed additives) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$53 (owner earnings $46M growing 5%/yr then 4%, 10% discount rate) |
-| Buy price (USD/share) | **$31.66** (highest price for 20% a year, exit 16x; intrinsic less 30% is $37.25; price $68.96, Webull close 2026-12-21; $65.79 on 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$31.66** (highest price for 20% a year, exit 16x; intrinsic less 30% is $37.25; price $68.96, Webull close 2026-12-21; $65.79 on 2026-12-18) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 3.5, 19.6, 22.2, 25.6, 22.0% (FY2022–FY2026); 6–14% in FY2017–2021; net cash |
 | $ earned per $1 retained | **Passes.** ~32c (dividends only, FY2021→FY2026); ~26c from the better FY2020 base; ~21–23c on normalized profit; tool 57c (counts buybacks, depressed FY2021 base). Much of the gain is price and margin recovery, not new capital |

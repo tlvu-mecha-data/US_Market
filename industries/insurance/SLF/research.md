@@ -1,12 +1,14 @@
 # SLF — Sun Life Financial Inc.
 
+> **Current buy price: $41.82** (2026-12-29: fair value $55.76 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $55.76 (10% discount rate) |
-| Buy price (USD/share) | **$38.67** (price $67.715 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.67** (price $67.715 on 2026-12-22) |
 | Risk / margin of safety | low, 25 |
 | ROE on start-of-year equity | ROE (Webull, CAD, IFRS): 2020 11.0%, 2021 18.2%, 2022 13.4%, 2023 14.2%, 2024 12.6%, 2025 14.5%; 5-year average 13.6%. |
 | $ earned per $1 retained | Fails by this rough per-share measure (8 cents): EPS rose CAD 2.05 since 2020, but the IFRS 17 restatement in 2021-22 moved book around, so the test is unreliable [Inference]. |

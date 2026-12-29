@@ -1,12 +1,14 @@
 # OPY — Oppenheimer Holdings Inc.
 
+> **Current buy price: $55.52** (2026-12-29: fair value $79.31 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $79.31 (10% discount rate, normal-cycle ROE 9.0%) |
-| Buy price (USD/share) | **$52.25** (price $81.06 on 2026-12-23; 20%-a-year price $52.25) |
+| Old buy price, before 2026-12-29 (USD/share) | **$52.25** (price $81.06 on 2026-12-23; 20%-a-year price $52.25) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 10.6% |
 | $ earned per $1 retained (per share, last 5y) | 12.7% — passes on paper: EPS -$0.09 (2016) to $13.04 (2025) and book per share $38.22 to $93.81 with buybacks, ~27c per $1 kept, but earnings swing so much that the end year matters; on TTM $7.40 it is still ~15c. DPS from Webull's annual income statements. |

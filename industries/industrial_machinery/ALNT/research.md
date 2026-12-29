@@ -1,5 +1,7 @@
 # ALNT — Allient Inc.
 
+> **Current buy price: $39.53** (2026-12-29: fair value $56.47 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (precision motors, drives and motion controls) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $56.47 |
-| Buy price (USD/share) | **$35.00** (20%-a-year price; close $84.23 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$35.00** (20%-a-year price; close $84.23 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~7% 2022, ~10% 2023, ~5% 2024, ~8% 2025 (equity approximate) |
 | $ earned per $1 retained | ~5 cents on 2025 EPS ($0.95 in 2020 to $1.32), ~18 cents on TTM EPS $2.22. Fails |

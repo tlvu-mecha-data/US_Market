@@ -1,5 +1,7 @@
 # CELH — Celsius Holdings, Inc.
 
+> **Current buy price: $22.92** (2026-12-29: fair value $35.27 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | beverages (energy drinks: Celsius, Alani Nu, Rockstar in the US) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$35 (tool DCF, growth 10% then 6%, 10% discount) |
-| Buy price (USD/share) | **$16.81** (highest price for 20%/yr; intrinsic less 35% = $22.92). Price $34.06 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.81** (highest price for 20%/yr; intrinsic less 35% = $22.92). Price $34.06 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity | Erratic: 2022 loss (distributor switch to PepsiCo), 2023 21%, 2024 10%, 2025 5% |
 | $ earned per $1 retained | n/a: young profit record; growth now bought (Alani Nu, 2025) with shares and preferred |

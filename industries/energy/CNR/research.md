@@ -1,5 +1,7 @@
 # CNR — Core Natural Resources
 
+> **Current buy price: $38.36** (2026-12-29: fair value $63.93 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (coal mining (met and thermal) and the Baltimore coal terminal) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $63.93 |
-| Buy price (USD/share) | **$34.19** (price $77.17, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$34.19** (price $77.17, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% (coal cycle, mine fire, closing-cost liabilities) |
 | ROE on start-of-year equity | CONSOL before the merger: ~2% (2021), ~35-45% (2022-23), ~15% (2024); 2025 loss [Inference from Webull] |
 | $ earned per $1 retained | Not meaningful across the merger; CONSOL mostly paid out cash and bought back stock (shares ~35M to ~30M before the deal) [Fact: Webull] |

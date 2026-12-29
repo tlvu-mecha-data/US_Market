@@ -58,6 +58,5 @@ assumptions:
   payout_ratio: 0.85                # dividend ~$9.8B a year is most of free cash
   holding_years: 5
   exit_ev_oe: 10                    # [Inference] big pharma facing patent losses; now ~13x
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

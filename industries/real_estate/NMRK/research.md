@@ -1,5 +1,7 @@
 # NMRK — Newmark Group, Inc.
 
+> **Current buy price: $6.02** (2026-12-29: fair value $10.03 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (commercial real estate broker, loan adviser, agency lender and property manager) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $10.03 |
-| Buy price (USD/share) | **$4.03** (price $10.57 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$4.03** (price $10.57 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~8-9% on equity of ~$1.46B (2025 GAAP) [Fact; Webull] |
 | $ earned per $1 retained | Passes weakly: profits recovering from 2023 low, but much of the cash goes to buybacks that only offset stock pay |

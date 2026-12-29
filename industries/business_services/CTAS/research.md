@@ -1,5 +1,7 @@
 # CTAS — Cintas Corporation
 
+> **Current buy price: $96.39** (2026-12-29: fair value $128.52 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (uniform rental, facility services, first aid and safety, fire protection) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $129 (10% discount rate; 20%-return price $56–133 across the sensitivity table) |
-| Buy price (USD/share) | **$89** (price $223.62, Webull 2026-12-21; $224.49 close 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$89** (price $223.62, Webull 2026-12-21; $224.49 close 2026-12-18) |
 | Risk / margin of safety | Low / 25% |
 | ROE on start-of-year equity | 29–43% FY2020–26, rising every year since FY2022; 42.7% in FY2026 (fiscal year ends 31 May) |
 | $ earned per $1 retained | ~21c per share FY2017–26 and FY2020–26, ~19c FY2021–26 (right at the hurdle); kept money mostly goes into buybacks at 30–45x earnings |

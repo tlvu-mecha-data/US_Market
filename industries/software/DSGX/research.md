@@ -1,5 +1,7 @@
 # DSGX — Descartes Systems Group Inc.
 
+> **Current buy price: $45.36** (2026-12-29: fair value $64.81 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (logistics, shipping and customs software) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $64.81 |
-| Buy price (USD/share) | **$44.21** (price $88.86 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$44.21** (price $88.86 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~10% on ~$1.7B equity, most of it goodwill from purchases [Inference from Webull] |
 | $ earned per $1 retained | Passes: net income doubled from $86M (FY2022) to $164M (FY2026) with no debt |

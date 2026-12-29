@@ -6,7 +6,7 @@ name: "Newmont Corporation"
 industry: "materials"
 type: operating
 status: too_hard
-too_hard_reason: "unpredictable cash flow: profit set by the gold price (losses in 2022-23, record profit 2025-26); 5-year ROE 5.1%; growth came from two large share-funded purchases (Goldcorp 2019, Newcrest 2023) followed by write-offs. Reference 20%-a-year price $28.80 at ~$2,800 gold vs $106.69."
+too_hard_reason: "unpredictable cash flow: profit set by the gold price (losses in 2022-23, record profit 2025-26); 5-year ROE 5.1%; growth came from two large share-funded purchases (Goldcorp 2019, Newcrest 2023) followed by write-offs. Reference price $28.80 (fair value less margin) at ~$2,800 gold vs $106.69."
 risk: high                 # gold price taker; mines in Ghana, Peru, PNG, Suriname, Argentina, Australia, Canada, Nevada JV
 tailwind: headwind
 updated: "2026-12-21"
@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.90
   holding_years: 5
   exit_ev_oe: 12                  # [Guess] mid-cycle multiple for a gold miner
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

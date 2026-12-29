@@ -56,6 +56,5 @@ assumptions:
   payout_ratio: 0.70                # dividends ~$7.5B + buybacks ~$8B of ~$22B profit
   holding_years: 5
   exit_ev_oe: 25                    # [Inference] premium for the best US retailer; now ~48x
-  target_return: 0.20
   margin_of_safety: 0.25
   buy_price_override:

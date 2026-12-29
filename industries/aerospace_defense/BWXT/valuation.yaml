@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 0.6                # [Fact-based] dividends ~25-30% of NI, small buybacks; rest went to capex and deals
   holding_years: 5
   exit_ev_oe: 22                   # [Guess] BWXT usually traded ~20-30x earnings; 22x unlevered OE is the middle-low end
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

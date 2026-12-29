@@ -1,5 +1,7 @@
 # UFPT — UFP Technologies, Inc.
 
+> **Current buy price: $136.66** (2026-12-29: fair value $227.77 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $228 |
-| Buy price (USD/share) | **$129** (20%-a-year price; after 40% margin $137) |
+| Old buy price, before 2026-12-29 (USD/share) | **$129** (20%-a-year price; after 40% margin $137) |
 | Risk / margin of safety | High / 40% (two customers = 46% of sales) |
 | ROE on start-of-year equity (5y avg) | 18.0% (2021–25); 19–21% since 2022 |
 | $ earned per $1 retained | 21c (2016→TTM Sep 2026); 31c (2020–25, from a COVID low) |

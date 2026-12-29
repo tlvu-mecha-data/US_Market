@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.7              # buybacks (shares 54M -> 43M since 2021)
   holding_years: 5
   exit_ev_oe: 13                 # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.40         # high risk: margins broken by Chinese competition
   buy_price_override:

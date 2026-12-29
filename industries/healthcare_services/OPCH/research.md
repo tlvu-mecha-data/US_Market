@@ -1,5 +1,7 @@
 # OPCH — Option Care Health, Inc.
 
+> **Current buy price: $16.39** (2026-12-29: fair value $23.41 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | healthcare_services (home and alternate-site infusion: IV drugs and nursing at home or in its infusion suites) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$23.41 (tool DCF, growth 6% then 4%, 10% discount) |
-| Buy price (USD/share) | **$10.59** (highest price for 20%/yr; intrinsic less 30% = $16.39). Price $31.49 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$10.59** (highest price for 20%/yr; intrinsic less 30% = $16.39). Price $31.49 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 2022-2025 13-19% |
 | $ earned per $1 retained | **~22c from 2021 → borderline pass** (kept ~$970m 2020-2025, no dividend, mostly spent on ~$840m of buybacks; net income $140m (2021) → $215m TTM) |

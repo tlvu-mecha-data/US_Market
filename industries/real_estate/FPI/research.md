@@ -1,5 +1,7 @@
 # FPI — Farmland Partners Inc.
 
+> **Current buy price: $1.45** (2026-12-29: fair value $2.23 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (REIT owning US farmland leased to farmers) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $2.23 |
-| Buy price (USD/share) | **$1.40** (price $9.78 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$1.40** (price $9.78 on 2026-12-22) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~5-14% on equity of ~$0.43B, almost all from farm-sale gains [Fact; Webull] |
 | $ earned per $1 retained | Fails on cash: cash from operations only $13-18M a year; gains come from selling land |

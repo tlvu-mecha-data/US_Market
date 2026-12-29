@@ -1,12 +1,14 @@
 # TFC — Truist Financial Corporation
 
+> **Current buy price: $32.68** (2026-12-29: fair value $46.68 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $46.68 (10% discount rate) |
-| Buy price (USD/share) | **$30.12** (price $42.19 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$30.12** (price $42.19 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | GAAP (Webull, on book incl. goodwill and preferred): 6.5% (FY2020), 9.2%, 9.7%, -1.8%, 7.8%, 8.2% (FY2025). On tangible common book ROE is higher: adjusted ROTCE 14.6% in Q3 2026 [Reference, Quartr] |
 | $ earned per $1 retained | Fails on GAAP: EPS $3.08 (FY2020) to $3.82 (FY2025) while book per share fell; the 2023 goodwill write-off ($6.1B, Reference) wiped out years of retained earnings |

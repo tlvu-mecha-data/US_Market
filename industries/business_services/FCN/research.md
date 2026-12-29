@@ -1,5 +1,7 @@
 # FCN — FTI Consulting, Inc.
 
+> **Current buy price: $83.19** (2026-12-29: fair value $118.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (restructuring, forensic and litigation, economic consulting, technology/e-discovery, strategic communications) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $118.84 (10% discount rate) |
-| Buy price (USD/share) | **$78.37** (20%/yr price; intrinsic less 30% is $83.19; price $206.66, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$78.37** (20%/yr price; intrinsic less 30% is $83.19; price $206.66, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 14.8% avg 2021–25 (12.0–16.8% since 2019) |
 | $ earned per $1 retained | ~6c per share 2020–25; tool 8c. Fails |

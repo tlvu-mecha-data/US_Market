@@ -1,5 +1,7 @@
 # VLTO — Veralto Corporation
 
+> **Current buy price: $58.64** (2026-12-29: fair value $83.77 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (Water Quality: Hach analyzers, Trojan UV, ChemTreat; Product Quality & Innovation: Videojet coding/marking, X-Rite and Esko packaging tools) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $83.77 (10% discount rate) |
-| Buy price (USD/share) | **$55.21** (20%-a-year price; intrinsic less 30% is $58.64; price $115.68, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$55.21** (20%-a-year price; intrinsic less 30% is $58.64; price $115.68, Webull close 2026-12-21) |
 | Risk / margin of safety | Low / 30% |
 | ROE on start-of-year equity | ~30–40% GAAP (small equity after the Danaher spin-off debt) [Inference] |
 | $ earned per $1 retained | Too short to judge: spun off from Danaher in Oct 2023; EPS $3.40 (2023) → $3.76 (2025) while retained cash mostly sat as cash until the 2026 deals [Inference] |

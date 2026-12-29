@@ -1,12 +1,14 @@
 # FMNB — Farmers National Banc Corp.
 
+> **Current buy price: $10.36** (2026-12-29: fair value $13.82 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $13.82 (10% discount rate, normal-cycle ROE 11.0%) |
-| Buy price (USD/share) | **$9.16** (price $12.57 on 2026-12-23; 20%-a-year price $9.16) |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.16** (price $12.57 on 2026-12-23; 20%-a-year price $9.16) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 13.5% |
 | $ earned per $1 retained (per share, last 5y) | -0.5% — weak recently: EPS $0.76 (2016) to $1.45 (2025), but EPS has not grown since 2021 ($1.77) despite retained profit and stock-funded deals; book per share hit by bond losses in 2022. DPS from Webull's annual income statements. |

@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.6                # small dividend ($0.16/share) plus buybacks
   holding_years: 5
   exit_ev_oe: 14                   # [Guess] ~13.5x EV/OE today ex the cash
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

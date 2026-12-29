@@ -107,6 +107,5 @@ assumptions:
   payout_ratio: 1.0                 # growth spending is already taken out
   holding_years: 5
   exit_ev_oe: 20.28                 # = 15 times after-tax profit in 2031
-  target_return: 0.2
   margin_of_safety: 0.35
   buy_price_override: null

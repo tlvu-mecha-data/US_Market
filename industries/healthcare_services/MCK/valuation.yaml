@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.90               # [Inference] suppliers fund inventory; nearly all owner earnings go to buybacks, dividends, deals
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] now ~25x; distributors traded ~12-16x for most of the last 10 years, re-rated since 2023
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

@@ -1,5 +1,7 @@
 # INOD — Innodata Inc.
 
+> **Current buy price: $17.83** (2026-12-29: fair value $29.72 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (training data, data labelling and model testing for AI companies) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $29.72 |
-| Buy price (USD/share) | **$16.44** (price $32.22 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.44** (price $32.22 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~25-30% on ~$0.1-0.18B equity in 2024-2025 [Fact; Webull] |
 | $ earned per $1 retained | Passes: operating profit went from a loss in 2022 to ~$56M TTM on little retained capital, though new shares added ~30% to the count |

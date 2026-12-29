@@ -1,12 +1,14 @@
 # BRO — Brown & Brown, Inc.
 
+> **Current buy price: $34.97** (2026-12-29: fair value $49.95 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $49.95 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$25.38** (price $71.37 on 2026-12-17; 20%-a-year price $25.38) |
+| Old buy price, before 2026-12-29 (USD/share) | **$25.38** (price $71.37 on 2026-12-17; 20%-a-year price $25.38) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 16.9%  |
 | $ earned per $1 retained | 19.9% per $1 retained (company, 2020–2025); company basis 20c (borderline) |

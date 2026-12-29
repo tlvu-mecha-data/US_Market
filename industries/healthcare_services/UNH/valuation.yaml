@@ -61,5 +61,4 @@ assumptions:
   payout_ratio: 0.75               # [Fact] dividends + buybacks 68% of net income 2020-2025; rest went to acquisitions
   holding_years: 5
   exit_ev_oe: 15                   # [Inference] ~17x unlevered OE today; UNH traded ~18-20x earnings before 2024
-  target_return: 0.20
   margin_of_safety:                # blank -> 40% (high risk)

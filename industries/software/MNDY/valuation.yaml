@@ -52,6 +52,5 @@ assumptions:
   payout_ratio: 1.0
   holding_years: 5
   exit_ev_oe: 16                 # [Guess] was 20x
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:            # the tool's own $51.24 is used; the year-by-year script gives $51.55

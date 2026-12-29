@@ -1,5 +1,7 @@
 # RACE — Ferrari N.V.
 
+> **Current buy price: $176.50** (2026-12-29: fair value $235.33 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (luxury sports cars; also sponsorship, brand licensing, Formula 1 team, client car financing) |

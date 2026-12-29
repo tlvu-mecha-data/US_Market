@@ -172,6 +172,5 @@ assumptions:
   payout_ratio: 0.80              # [Inference] little capital needed (capex 1.5% of revenue); most cash can be paid out or kept as cash
   holding_years: 5
   exit_ev_oe: 14                  # [Guess] a cyclical project business; below HUBB/ETN
-  target_return: 0.20
   margin_of_safety: 0.40          # high risk (methodology default for high)
   buy_price_override:

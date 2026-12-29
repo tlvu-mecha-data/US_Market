@@ -1,5 +1,7 @@
 # AVNT — Avient Corporation
 
+> **Current buy price: $28.40** (2026-12-29: fair value $40.58 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (color and additive concentrates, specialty compounds, Dyneema fiber) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $37.20 |
-| Buy price (USD/share) | **$15.90** (20%-a-year price; intrinsic less 30% is $26.04; close $41.37 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.90** (20%-a-year price; intrinsic less 30% is $26.04; close $41.37 on 2026-12-19) |
 | Risk / margin of safety | Medium (debt) / 30% |
 | ROE on start-of-year equity | ~3-7% reported in 2022-2025 (heavy amortisation and one-offs); equity years approximate |
 | $ earned per $1 retained | Not meaningful: it pays out about all reported profit, and the 2022 Dyneema purchase was funded with debt and a business sale |

@@ -1,6 +1,8 @@
 <!-- This text went into the Claude Doc on Dec 29, 2026. The full study is in research.md. -->
 # JD.com (JD): full 10-year deep dive
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Dec 25, 2026
 
 **Too hard for now.** The reference price is $20.23 (the old buy price was $20.66). The shares closed at $27.32 on Dec 24, 2026, 35% above. If the losses of the new businesses shrink as we assume, that price gives about 12% a year. If they stay as they are, it loses about 3% a year. The goal is 20%.

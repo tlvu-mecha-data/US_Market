@@ -58,7 +58,7 @@ assumptions:
   payout_ratio: 0.5
   holding_years: 5
   exit_ev_oe: 2                    # = 1.45x operating profit on top of the cash. Year-ends 2016-2025: median 2.3x operating profit, last four years 0.1x, 1.0x, 1.0x, -0.5x
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 43.36        # the tool treats the cash as received on day one. Here it stays inside for five years earning 2% after tax, half of profit is paid out, 16.5% Korean tax is withheld. See research.md section 7
+  intrinsic_value_override: 76.0   # research.md: value if the cash is worth half to owners, since the parent controls it; $105 only if owners could use it all
+  buy_price_override:
   expected_return_override: 0.071  # same model, at $73.25, before US tax

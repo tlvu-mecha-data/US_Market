@@ -1,5 +1,7 @@
 # DHX — DHI Group, Inc.
 
+> **Current buy price: $1.64** (2026-12-29: fair value $2.74 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (Dice and ClearanceJobs job sites) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-23 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $2.74 |
-| Buy price (USD/share) | **$0.90** (price $4.15 on 2026-12-23) |
+| Old buy price, before 2026-12-29 (USD/share) | **$0.90** (price $4.15 on 2026-12-23) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | low: TTM net income ~$7.9M on ~$94M equity (~8%), mostly goodwill [Fact; Webull] |
 | $ earned per $1 retained | Fails: retained earnings are small and revenue has shrunk since 2023 |

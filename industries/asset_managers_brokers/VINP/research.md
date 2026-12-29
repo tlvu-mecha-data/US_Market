@@ -1,12 +1,14 @@
 # VINP — Vinci Compass Investments Ltd.
 
+> **Current buy price: $5.81** (2026-12-29: fair value $8.93 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $8.93 (10% discount rate, owner earnings $45m, exit 12x EV/OE) |
-| Buy price (USD/share) | **$3.33** (price $8.86 on 2026-12-23; 20%-a-year price $3.33) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.33** (price $8.86 on 2026-12-23; 20%-a-year price $3.33) |
 | Risk / margin of safety | high, 35% |
 | ROE on start-of-year equity (5y avg, per share) | 233.1% |
 | $ earned per $1 retained (per share, last 5y) | 1.8% — not meaningful: book before the 2021 IPO was tiny, and later book growth came from shares issued for Compass; EPS in reais was flat at R$3.77 (2021) vs R$3.21 (2025). Per-share figures in reais; Webull shows no data before 2018. Webull shows no dividend for 2018-23 although the cash flow statement shows dividends paid in 2022-23. |

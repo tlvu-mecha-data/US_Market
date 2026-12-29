@@ -1,5 +1,7 @@
 # MATX — Matson, Inc.
 
+> **Current buy price: $89.26** (2026-12-29: fair value $148.76 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (Jones Act ocean shipping + China–US expedited) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $149 (on ~$340m normal owner earnings) |
-| Buy price (USD/share) | **$83** (price $194.88, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$83** (price $194.88, Webull close 2026-12-17) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 11–24% in normal years (2017–20, 2023–25); 97% / 64% in the 2021–22 boom; ~21% 2026E |
 | $ earned per $1 retained | 2016–25: ~19c (borderline fail); 2020–25: 14c (fail) |

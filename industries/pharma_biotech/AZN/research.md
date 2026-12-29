@@ -1,12 +1,14 @@
 # AZN — AstraZeneca PLC
 
+> **Current buy price: $112.19** (2026-12-29: fair value $149.59 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (cancer, heart/kidney/diabetes, rare disease, respiratory, vaccines) |
 | Listing | Nasdaq / NYSE; main listing London |
 | Updated | 2026-12-22 |
 | Status | **Watch** |
-| Buy price | **$69.53** (20%-a-year price; intrinsic $149.59) vs $173.85 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 | **$69.53** (20%-a-year price; intrinsic $149.59) vs $173.85 (Webull close 2026-12-21) |
 | Expected return at today's price | about 1.6%/yr |
 | Risk | Low |
 

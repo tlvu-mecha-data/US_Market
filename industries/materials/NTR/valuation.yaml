@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.7                # dividend $2.20/share (~$1.05B) + buybacks
   holding_years: 5
   exit_ev_oe: 12                   # [Guess] ~13.8x today; fertilizer mid-cycle 10-13x
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

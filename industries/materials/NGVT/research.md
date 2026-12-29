@@ -1,5 +1,7 @@
 # NGVT — Ingevity
 
+> **Current buy price: $21.49** (2026-12-29: fair value $33.06 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (automotive activated carbon and pine-based chemicals) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $33.06 |
-| Buy price (USD/share) | **$16.60** (price $55.33, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.60** (price $55.33, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | Not meaningful: equity only $63M after write-offs and buybacks (Sep 2026) [Fact: Webull] |
 | $ earned per $1 retained | Fails: three years of losses (2023-25) after write-offs; EPS $4.37 (2020) vs a loss in 2025 [Fact: Webull] |

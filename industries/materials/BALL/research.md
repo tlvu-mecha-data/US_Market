@@ -1,5 +1,7 @@
 # BALL — Ball Corp
 
+> **Current buy price: $31.73** (2026-12-29: fair value $45.33 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: aluminium beverage cans and ends (North & Central America ~50% of sales, EMEA ~31%, South America ~16%); aluminium cups and aerosol in "other" |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$45 (unlevered owner earnings ~$1,220M growing 4.5%/yr then 3.5%, 10% discount rate) |
-| Buy price (USD/share) | **$17.94** (highest price for 20% a year, exit 15x; intrinsic less 30% is $31.73; price $62.71, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.94** (highest price for 20% a year, exit 15x; intrinsic less 30% is $31.73; price $62.71, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 26, 19, 20, 11*, 15% (FY2021–FY2025; *2024 without the aerospace sale gain, 106% with it) |
 | $ earned per $1 retained | **Borderline, fails.** ~14–19c per share FY2019→FY2026E (continuing business, aerospace gain excluded); tool 12.6c (2020–25) |

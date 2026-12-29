@@ -1,5 +1,7 @@
 # IR — Ingersoll Rand Inc.
 
+> **Current buy price: $47.50** (2026-12-29: fair value $67.86 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (air compressors, vacuum pumps, blowers, liquid pumps and fluid handling; lots of aftermarket parts and service) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $67.86 (10% discount rate) |
-| Buy price (USD/share) | **$43.08** (20%-a-year price; intrinsic less 30% is $47.50; price $85.04, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$43.08** (20%-a-year price; intrinsic less 30% is $47.50; price $85.04, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~6–8% GAAP (goodwill-heavy after the 2020 merger) [Inference] |
 | $ earned per $1 retained | Fails: EPS $1.34 (2021) → $1.45 (2025, after the ILC Dover loss) on ~$6.6 a share retained ≈ 2c GAAP, ~10c on adjusted EPS; 2019 not comparable (shares doubled in the 2020 merger) [Inference] |

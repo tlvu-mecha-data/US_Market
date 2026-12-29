@@ -1,12 +1,14 @@
 # KMI — Kinder Morgan, Inc.
 
+> **Current buy price: $11.65** (2026-12-29: fair value $15.53 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $15.53 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$3.56** (price $33.10 on 2026-12-21; 20%-a-year price $3.56) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.56** (price $33.10 on 2026-12-21; 20%-a-year price $3.56) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg) | 8.1%  |
 | $ earned per $1 retained | n/a (company, 2020–2025); n/a |

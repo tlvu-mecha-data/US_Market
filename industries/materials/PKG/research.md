@@ -1,5 +1,7 @@
 # PKG — Packaging Corp of America
 
+> **Current buy price: $78.23** (2026-12-29: fair value $111.75 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: containerboard (linerboard and medium) and corrugated boxes; small white-paper business |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$112 (unlevered owner earnings ~$890M growing 4%/yr then 3.5%, 10% discount rate) |
-| Buy price (USD/share) | **$55.69** (highest price for 20% a year, exit 16x; intrinsic less 30% is $78.23; price $227.71, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$55.69** (highest price for 20% a year, exit 16x; intrinsic less 30% is $78.23; price $227.71, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 38, 34, 26, 15, 26, 29, 21, 20, 18% (FY2017–FY2025); 5-year average 22.6% |
 | $ earned per $1 retained | **Borderline, fails over a full cycle.** ~13c per share on adjusted EPS FY2016→FY2025 (dividends only); ~10c from FY2019; ~19c from the FY2020 trough; tool 27c (counts buybacks as paid out, 2020 base) |

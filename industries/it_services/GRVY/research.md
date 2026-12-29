@@ -1,12 +1,14 @@
 # GRVY — Gravity Co., Ltd.
 
+> **Current buy price: $45.60** (2026-12-29: fair value $76.00 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (Korean publisher of the Ragnarok online and phone games) |
 | Exchange | Nasdaq, 1 ADS = 1 share |
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 22 look) |
 | Status | **Watch: wait.** Close to Too hard |
-| Buy price (USD/share) | **$43.36** (was $68.99). Price $73.25 on Dec 24, about 69% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$43.36** (was $68.99). Price $73.25 on Dec 24, about 69% above |
 | Intrinsic value (USD/share) | **~$105** if owners could use all the cash · ~$76 if the cash is worth half to them · ~$72 weak case · ~$141 good case |
 | Expected return at $73.25 | ~7% a year before US tax |
 | Risk / margin of safety | high / 40% |

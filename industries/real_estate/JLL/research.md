@@ -1,12 +1,14 @@
 # JLL — Jones Lang LaSalle Incorporated
 
+> **Current buy price: $230.82** (2026-12-29: fair value $329.75 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $329.75 (10% discount rate, owner earnings $990m, exit 14x EV/OE) |
-| Buy price (USD/share) | **$177.93** (price $347.44 on 2026-12-19; 20%-a-year price $177.93) |
+| Old buy price, before 2026-12-29 (USD/share) | **$177.93** (price $347.44 on 2026-12-19; 20%-a-year price $177.93) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 10.3% |
 | $ earned per $1 retained (per share, last 5y) | 15.7% — fails per share 2020-25 (~16c) and over 2016-25 (EPS up ~$9 on ~$95 of book kept per share, ~10c). Dividends before 2020 approximate. |

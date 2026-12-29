@@ -56,6 +56,5 @@ assumptions:
   payout_ratio: 0.9                # [Inference] free cash goes to debt paydown, dividends and buybacks (all count for owners)
   holding_years: 5
   exit_ev_oe: 12                   # [Inference] capital-heavy, cyclical; pre-2020 EV/EBIT ~12-14x [Reference]
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

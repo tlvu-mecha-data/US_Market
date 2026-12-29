@@ -1,12 +1,14 @@
 # ALL — The Allstate Corporation
 
+> **Current buy price: $184.52** (2026-12-29: fair value $263.60 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance (personal auto and home) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $263.60 (10% discount rate, normal ROE 16%) |
-| Buy price (USD/share) | **$153.82** (price $257.79 on 2026-12-22; 20%-a-year price; intrinsic less 30% $184.52) |
+| Old buy price, before 2026-12-29 (USD/share) | **$153.82** (price $257.79 on 2026-12-22; 20%-a-year price; intrinsic less 30% $184.52) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg) | 14.7% (5%, -5%, -1%, 26%, 48% for 2021-2025) |
 | $ earned per $1 retained | 78c (2020-2025, passes; flattered by record 2025) |

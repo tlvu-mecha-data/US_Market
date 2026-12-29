@@ -1,5 +1,7 @@
 # Honda Motor (HMC, ADS) — research
 
+> **Current buy price: $27.98** (2026-12-29: fair value $46.63 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Outcome: **Watch**, buy price **$22.87** per ADS (price $34.96, Dec 21 close) · Risk: high (MOS 40%) · Industry: autos (headwind)
 
 Lean deep dive (Duet, consumer discretionary lane). Numbers: Webull statements (JPY), checked against Honda's H1 FY2027 results as reported by Just Auto. 1 ADS = 3 ordinary shares [Inference from ADS count 1.30B vs 3,893M shares]. FX ~JPY155/USD [Inference].

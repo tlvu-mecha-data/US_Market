@@ -1,12 +1,14 @@
 # DFIN — Donnelley Financial Solutions, Inc.
 
+> **Current buy price: $44.65** (2026-12-29: fair value $63.78 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers (financial compliance software and services) |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $63.78 |
-| Buy price (USD/share) | **$36.13** (price $58.32 on 2026-12-22; 20%-a-year price $36.13, $44.65 after 30% margin of safety) |
+| Old buy price, before 2026-12-29 (USD/share) | **$36.13** (price $58.32 on 2026-12-22; 20%-a-year price $36.13, $44.65 after 30% margin of safety) |
 | Risk / margin of safety | medium, 30% |
 | EV / owner earnings | ~$1.56B / ~$120M = ~13x |
 | Expected return at today's price | 8.7% a year |

@@ -1,12 +1,14 @@
 # WY — Weyerhaeuser Company
 
+> **Current buy price: $12.75** (2026-12-29: fair value $18.22 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (timber REIT + wood products) |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $18.22 (10% discount rate; mid-cycle earnings) |
-| Buy price (USD/share) | **$9.35** (price $18.72 on 2026-12-22; 20%-a-year price; intrinsic less 30% $12.75) |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.35** (price $18.72 on 2026-12-22; 20%-a-year price; intrinsic less 30% $12.75) |
 | Risk / margin of safety | medium, 30% (cyclical) |
 | ROE on start-of-year equity | ~3.5% in 2025 (trough), ~25% in 2021 (peak) [Inference from net income vs ~$9-10B equity] |
 | $ earned per $1 retained | n/a (REIT pays out; net income fell 2021-25 with lumber prices) |

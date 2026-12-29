@@ -57,6 +57,5 @@ assumptions:
   payout_ratio: 0.55                # dividends ~$0.5B + buybacks ~$1B; rest to practice deals and debt
   holding_years: 5
   exit_ev_oe: 16                    # [Inference] same as CAH; MCK used 18x; now ~20x
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

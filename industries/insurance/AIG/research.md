@@ -1,12 +1,14 @@
 # AIG — American International Group, Inc.
 
+> **Current buy price: $64.80** (2026-12-29: fair value $92.57 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $92.57 (10% discount rate) |
-| Buy price (USD/share) | **$56.94** (price $75.87 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$56.94** (price $75.87 on 2026-12-22) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity | GAAP (Webull): -8.8% (FY2020), 15.2%, 18.2%, 7.7%, -3.0%, 7.4% (FY2025), swollen and cut by Corebridge gains and losses; core operating ROE 11.4% for nine months 2026 and 11.1% in Q3 [Fact, release] |
 | $ earned per $1 retained | Fails on the 10-year record (ROE ~3% average per the industry study); per share, the share count fell from ~860M in 2020 to 519M in Sep 2026 [Inference from Webull and release], so value went back to owners rather than being retained |

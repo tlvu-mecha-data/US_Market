@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.95               # [Fact] dividends + buybacks were 100-170% of net income 2022-2025; business needs almost no capital
   holding_years: 5
   exit_ev_oe: 20                   # [Guess] EXPD's P/E mostly 18-28x 2016-2025 on normal earnings; 34x on 2025 EPS today
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

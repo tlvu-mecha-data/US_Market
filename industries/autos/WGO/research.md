@@ -1,5 +1,7 @@
 # WGO — Winnebago Industries, Inc.
 
+> **Current buy price: $24.51** (2026-12-29: fair value $40.85 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (recreational vehicles and boats) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $40.85 (normalized over the cycle) |
-| Buy price (USD/share) | **$16.00** (20%/yr price; 40% margin of safety gives $24.51) |
+| Old buy price, before 2026-12-29 (USD/share) | **$16.00** (20%/yr price; 40% margin of safety gives $24.51) |
 | Price | $22.61 (Webull close 2026-12-21), ~75% above buy price, ~11.6%/yr expected |
 | Risk / margin of safety | High (cyclical) / 40% |
 | ROE on start-of-year equity | 34% at the FY2022 peak, 1-3% in FY2024-26; 5y avg 12.0% |

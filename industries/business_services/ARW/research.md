@@ -1,5 +1,7 @@
 # ARW — Arrow Electronics, Inc.
 
+> **Current buy price: $148.13** (2026-12-29: fair value $227.89 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (electronic components and IT distribution) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $227.89 |
-| Buy price (USD/share) | **$90.85** (price $172.88, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$90.85** (price $172.88, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~16% average on start equity 2021-25, but 7-27% through the chip cycle [Fact: Webull, via valuation.py] |
 | $ earned per $1 retained | Fails: profit in 2025 ($571M) was about the same as in 2020 ($584M) after keeping ~$1.0B [Fact: Webull, via valuation.py] |

@@ -1,5 +1,7 @@
 # PNFP — Pinnacle Financial Partners, Inc.
 
+> **Current buy price: $73.55** (2026-12-29: fair value $113.16 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (head office Atlanta, bank based in Nashville; the Southeast from Tennessee to Florida; ~8,600 staff). **Old Pinnacle and Synovus merged on 1 Jan 2026** |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-25 (full 10-year deep dive of both banks, Duet; replaces the lean study) |
 | Status | **Watch** (wait) |
 | Intrinsic value (USD/share) | **$113** base (bear $66, bull $138), for someone happy with 10% a year |
-| Buy price (USD/share) | **$68.41** (was $67.71). Price $87.26 at the 2026-12-24 close, 28% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$68.41** (was $67.71). Price $87.26 at the 2026-12-24 close, 28% above |
 | Risk / margin of safety | Medium / 35% (was 30%). The 20%-a-year rule sets the buy price; the margin alone gives $73.55 |
 | ROE on start-of-year equity | Old Pinnacle **9.6% a year on average 2016–25** (7.1% to 10.9%). Normal for the merged bank ~11.4% [Guess] |
 | $ earned per $1 retained | Pinnacle **~$0.12**, Synovus **~$0.16** per share 2016–25. Both fail the $0.20 test |

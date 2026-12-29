@@ -1,5 +1,7 @@
 # VALE — Vale S.A. (ADR)
 
+> **Current buy price: $5.38** (2026-12-29: fair value $8.96 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (iron ore and pellets, copper and nickel via Vale Base Metals) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $8.96 (11% discount rate) |
-| Buy price (USD/share) | **$3.35** (the 20%-a-year price; intrinsic less 40% is ~$5.38; price $9.81, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$3.35** (the 20%-a-year price; intrinsic less 40% is ~$5.38; price $9.81, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~7% (2025) to ~60% (2021), swinging with iron ore and dam charges [Inference: Webull, BRL] |
 | $ earned per $1 retained | Fails: net income fell 2020→2025 while ~BRL 65B was kept [Fact: Webull; tool] |

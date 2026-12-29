@@ -45,5 +45,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.6              # [Guess] ~15x year-5 EPS; GATX traded at 1.5-2.4x book over the past decade, 2.2x today
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35    # high risk: leverage, guarantee, cyclical lease rates

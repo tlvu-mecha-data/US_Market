@@ -1,5 +1,7 @@
 # AME — AMETEK, Inc.
 
+> **Current buy price: $111.04** (2026-12-29: fair value $158.63 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (electronic test and measurement instruments, sensors, specialty motors and engineered parts; many niche units) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $158.63 (10% discount rate) |
-| Buy price (USD/share) | **$99.08** (20%-a-year price; intrinsic less 30% is $111.04; price $241.49, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$99.08** (20%-a-year price; intrinsic less 30% is $111.04; price $241.49, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~13–15% GAAP 2021–25 (goodwill-heavy) [Inference] |
 | $ earned per $1 retained | Fails on EPS: $3.75 (2019) → $6.40 (2025) on ~$25 a share retained ≈ 10.5c (most retained cash went into acquisitions at full prices). Market value passes: share price ~$100 → $241 [Inference] |

@@ -52,6 +52,5 @@ assumptions:
   payout_ratio: 0.5
   holding_years: 5
   exit_ev_oe: 9                   # [Inference] contract manufacturer with one big customer
-  target_return: 0.20
   margin_of_safety: 0.40          # micro-cap, one customer over half of sales
   buy_price_override:

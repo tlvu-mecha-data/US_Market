@@ -1,5 +1,7 @@
 # FLS — Flowserve Corporation
 
+> **Current buy price: $45.71** (2026-12-29: fair value $65.29 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (pumps, valves and seals) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $61.19 |
-| Buy price (USD/share) | **$37.12** (20%-a-year price; intrinsic less 30% is $42.83; close $82.75 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$37.12** (20%-a-year price; intrinsic less 30% is $42.83; close $82.75 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 11.2% (equity before 2026 approximate) |
 | $ earned per $1 retained | 68c (2020-25, tool) but flattered: 2025 net income includes a ~$250M one-off gain; on 2024 profit it is ~49c, still a pass |

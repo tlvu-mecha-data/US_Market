@@ -1,12 +1,14 @@
 # SYF — Synchrony Financial
 
+> **Current buy price: $48.00** (2026-12-29: fair value $80.00 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | consumer_finance (store cards, co-brand cards, health-care card; funded by an online bank) |
 | Exchange | NYSE |
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; replaces the Dec 21 look) |
 | Status | **Watch: wait.** Not before Congress settles the card rate cap |
-| Buy price (USD/share) | **$52.11** (was $59.15), and **only if no harsh cap is coming**. Price $63.49 on Dec 23 close, 22% above |
+| Old buy price, before 2026-12-29 (USD/share) | **$52.11** (was $59.15), and **only if no harsh cap is coming**. Price $63.49 on Dec 23 close, 22% above |
 | Intrinsic value (USD/share) | **~$112** with no cap · ~$65 with an 18% cap · **$39 or less** with a lasting 10-15% cap |
 | Expected return at ~$64 | ~14% a year with no cap; a loss with a lasting 10-15% cap |
 | Risk / margin of safety | high / 40% |

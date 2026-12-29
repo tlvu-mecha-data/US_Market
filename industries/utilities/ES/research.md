@@ -1,5 +1,7 @@
 # ES — Eversource Energy
 
+> **Current buy price: $33.82** (2026-12-29: fair value $48.31 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | utilities (electric and gas delivery and transmission in Connecticut, Massachusetts and New Hampshire; Aquarion water sold 2026; exited offshore wind) |

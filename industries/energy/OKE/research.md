@@ -1,5 +1,7 @@
 # OKE — ONEOK, Inc.
 
+> **Current buy price: $39.09** (2026-12-29: fair value $55.84 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (midstream: natural gas liquids gathering, fractionation and pipelines; gas gathering and processing; refined products and crude pipelines) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $55.84 (10% discount rate) |
-| Buy price (USD/share) | **$15.91** (20%-a-year price; intrinsic less 30% is $39.09; price $91.18, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.91** (20%-a-year price; intrinsic less 30% is $39.09; price $91.18, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~15% (2025 GAAP on ~$22B equity) |
 | $ earned per $1 retained | n/a: dividends took ~all profit 2020–25 (EPS $24.7 vs DPS ~$24.2 per share); growth bought with new shares (415M → 630M) and debt |

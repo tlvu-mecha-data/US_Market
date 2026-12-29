@@ -1,5 +1,7 @@
 # ONON — On Holding AG
 
+> **Current buy price: $17.23** (2026-12-29: fair value $26.51 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | apparel_luxury (premium running shoes, 93% of sales; clothes and accessories the rest) |

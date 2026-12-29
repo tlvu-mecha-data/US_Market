@@ -1,5 +1,7 @@
 # CCC — CCC Intelligent Solutions Holdings Inc.
 
+> **Current buy price: $4.01** (2026-12-29: fair value $5.73 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | software (car-insurance claims software network) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $5.73 |
-| Buy price (USD/share) | **$2.82** (price $7.75 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.82** (price $7.75 on 2026-12-22) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~1-2% on GAAP profit; equity mostly goodwill from the buyout [Inference] |
 | $ earned per $1 retained | n/a (GAAP profit near zero 2022-2025) |

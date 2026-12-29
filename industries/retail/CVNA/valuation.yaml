@@ -6,7 +6,7 @@ name: "Carvana Co."
 industry: "retail"
 type: operating
 status: too_hard
-too_hard_reason: "management/governance and unpredictable cash flow: the founding Garcia family controls the company through high-vote Class B units; Carvana sells most of its car loans, partly to and through parties linked to the family (DriveTime/Bridgecrest), and a 2025 short-seller report alleged loan-quality and related-party problems [Reference, unverified]; it nearly failed in 2022 and restructured its debt in 2023. Profit depends heavily on gains from selling loans. Even on a generous growth case the price is far above a 20%-a-year price."
+too_hard_reason: "management/governance and unpredictable cash flow: the founding Garcia family controls the company through high-vote Class B units; Carvana sells most of its car loans, partly to and through parties linked to the family (DriveTime/Bridgecrest), and a 2025 short-seller report alleged loan-quality and related-party problems [Reference, unverified]; it nearly failed in 2022 and restructured its debt in 2023. Profit depends heavily on gains from selling loans. Even on a generous growth case the price is far above any price we can support."
 risk: high
 tailwind: neutral
 updated: "2026-12-22"
@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.3
   holding_years: 5
   exit_ev_oe: 25
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

@@ -6,7 +6,7 @@ name: "Petco Health and Wellness Company, Inc."
 industry: "retail"
 type: operating
 status: too_hard
-too_hard_reason: "Debt: $1.4B of debt (~4x EBITDA) takes almost all operating profit in interest; intrinsic ~$0.50 vs $1.35 and the 20%-a-year price is below zero; sales shrinking"
+too_hard_reason: "Debt: $1.4B of debt (~4x EBITDA) takes almost all operating profit in interest; intrinsic ~$0.50 vs $1.35 and too much debt for a dependable price; sales shrinking"
 risk: high                 # debt $1.4B (~4x EBITDA), interest uses almost all operating profit, sales shrinking, competition from Chewy and mass retailers
 tailwind: neutral
 updated: "2026-12-22"
@@ -52,6 +52,5 @@ assumptions:
   payout_ratio: 0.50
   holding_years: 5
   exit_ev_oe: 9
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

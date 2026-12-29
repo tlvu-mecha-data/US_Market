@@ -1,12 +1,14 @@
 # NIC — Nicolet Bankshares, Inc.
 
+> **Current buy price: $91.87** (2026-12-29: fair value $122.49 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $122.49 (10% discount rate, normal-cycle ROE 11.0%) |
-| Buy price (USD/share) | **$86.98** (price $142.89 on 2026-12-23; 20%-a-year price $86.98) |
+| Old buy price, before 2026-12-29 (USD/share) | **$86.98** (price $142.89 on 2026-12-23; 20%-a-year price $86.98) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 10.2% |
 | $ earned per $1 retained (per share, last 5y) | 14.6% — close to passing: EPS $2.37 (2016) to $9.78 (2025), +$7.41 on ~$51.9 kept (~14c), helped by share-funded acquisitions. Webull shows no dividend for years without a figure (2016-22); DPS 2023-25 from Webull's annual income statements. |

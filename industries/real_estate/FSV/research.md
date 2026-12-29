@@ -1,5 +1,7 @@
 # FSV — FirstService Corporation
 
+> **Current buy price: $72.56** (2026-12-29: fair value $111.63 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (largest North American manager of condo and homeowner associations plus home-service brands) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $111.63 |
-| Buy price (USD/share) | **$53.94** (price $152.73 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$53.94** (price $152.73 on 2026-12-22) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~15% on equity of ~$0.94B [Fact; Webull] |
 | $ earned per $1 retained | Passes: revenue up from $3.25B (2021) to $5.50B (2025) and operating profit from $214M to $338M |

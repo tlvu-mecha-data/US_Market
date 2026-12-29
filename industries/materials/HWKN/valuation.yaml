@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.35               # dividends ~19% of NI + buybacks ~$19M/yr recently; the rest goes to bolt-on deals and plants
   holding_years: 5
   exit_ev_oe: 22                   # [Guess] P/E ~15-20x before 2021, 25-37x since; 22x middle ground
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

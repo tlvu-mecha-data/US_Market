@@ -61,6 +61,5 @@ assumptions:
   payout_ratio: 0.90                # [Fact] no dividend; buybacks $394m (2024), $590m (2025), $308m 9M 2026; $1.2B authorization left
   holding_years: 5
   exit_ev_oe: 11                    # [Guess] no-growth toy maker with debt
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

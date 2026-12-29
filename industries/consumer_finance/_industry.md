@@ -1,5 +1,7 @@
 # Consumer finance: industry study
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Wind: headwind  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
 Updated: 2026-12-21 (Duet). Plain-English doc: https://claude.ai/artifact/UEVGMvFtJb8B7AwVRkKSa2
 Valuation type: Financial (P/B tied to through-the-cycle ROE, as for banks; `methodology/06_banks.md`). Pawn lenders can also be checked on EV/owner earnings.

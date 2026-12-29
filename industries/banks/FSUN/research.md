@@ -1,5 +1,7 @@
 # FSUN — FirstSun Capital Bancorp
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Reference prices below that rest on it are history; the verdict has not been reviewed again. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (Denver, Colorado; owner of Sunflower Bank; 99 branches in Texas, Kansas, California, New Mexico, Colorado, Florida, Arizona, Nevada, Washington and Hawaii; $15.3B of assets) |

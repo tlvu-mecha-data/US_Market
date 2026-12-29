@@ -60,6 +60,5 @@ assumptions:
   payout_ratio: 0.90               # [Inference] almost all cash goes to buybacks; capex is small
   holding_years: 5
   exit_ev_oe: 28                   # [Guess] MNST has traded ~30-45x for a decade; we assume it settles lower
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

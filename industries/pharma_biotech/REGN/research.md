@@ -1,5 +1,7 @@
 # Regeneron Pharmaceuticals, Inc. (REGN) — research
 
+> **Current buy price: $766.46** (2026-12-29: fair value $1,094.94 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: pharma_biotech (neutral) · Outcome: **Watch, buy price $748.04** (price $1,029.86, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/KtsKN8RoBz2Dk92bv5MxMK
 

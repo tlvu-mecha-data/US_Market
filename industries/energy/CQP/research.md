@@ -1,5 +1,7 @@
 # CQP — Cheniere Energy Partners, L.P.
 
+> **Current buy price: $31.68** (2026-12-29: fair value $48.73 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (LNG export terminal, midstream) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/unit) | $48.73 |
-| Buy price (USD/unit) | **$20.77** (20%-a-year price; intrinsic less 35% is $31.68; close $61.13 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/unit) | **$20.77** (20%-a-year price; intrinsic less 35% is $31.68; close $61.13 on 2026-12-19) |
 | Risk / margin of safety | Medium (debt, controlled partnership) / 35% |
 | ROE on start-of-year equity | Not meaningful: book equity only ~$0.9B after years of payouts |
 | $ earned per $1 retained | Not meaningful: pays out about all cash |

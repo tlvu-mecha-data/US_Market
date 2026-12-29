@@ -1,12 +1,14 @@
 # HG — Hamilton Insurance Group, Ltd.
 
+> **Current buy price: $26.82** (2026-12-29: fair value $38.31 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $38.31 (10% discount rate, normal-cycle ROE 12.0%) |
-| Buy price (USD/share) | **$23.37** (price $36.16 on 2026-12-23; 20%-a-year price $23.37) |
+| Old buy price, before 2026-12-29 (USD/share) | **$23.37** (price $36.16 on 2026-12-23; 20%-a-year price $23.37) |
 | Risk / margin of safety | high, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 13.6% |
 | $ earned per $1 retained (per share, last 5y) | 55.4% — passes on the short record: EPS $1.71 (2021) to $5.55 (2025) and book per share $16.25 to $28.50 with no dividends, but gains came mostly from the Two Sigma fund in strong years; 2020 left out (no book figure on Webull). Webull shows no dividend for years without a figure; the 2026 special dividend is after this history. |

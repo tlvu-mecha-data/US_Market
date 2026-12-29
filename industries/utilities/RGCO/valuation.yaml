@@ -41,5 +41,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 1.6              # [Inference] small gas utilities ~1.5-2x book; now ~2.0x
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.30    # medium risk (single small gas utility, thin trading)

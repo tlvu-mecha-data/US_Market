@@ -1,5 +1,7 @@
 # JBHT — J.B. Hunt Transport Services
 
+> **Current buy price: $95.10** (2026-12-29: fair value $135.86 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (intermodal, dedicated trucking) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $136 |
-| Buy price (USD/share) | **$86** (price $219.34, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$86** (price $219.34, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium, 30% |
 | ROE on start-of-year equity | 14–31% 2017–25; 21.8% average 2021–25; 13.9% (2024) and 14.9% (2025) in the slump |
 | $ earned per $1 retained | **~7c** on the repo formula 2020–25 (fails); ~6c per share 2017–25 (fails) |

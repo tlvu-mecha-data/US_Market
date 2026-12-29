@@ -1,5 +1,7 @@
 # Becton, Dickinson and Company (BDX) — research
 
+> **Current buy price: $117.98** (2026-12-29: fair value $168.55 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: medical_devices (tailwind) · Outcome: **Watch, buy price $77.76** (price $207.25, Webull close 2026-12-21)
 Claude Doc: https://claude.ai/artifact/BpLvESgwVZmeSyg3ffRVw3
 

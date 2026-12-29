@@ -1,5 +1,7 @@
 # ST — Sensata Technologies Holding plc
 
+> **Current buy price: $24.49** (2026-12-29: fair value $34.99 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (sensors and electrical protection for vehicles and industry) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $32.69 |
-| Buy price (USD/share) | **$15.54** (20%-a-year price; intrinsic less 30% is $22.88; close $37.70 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.54** (20%-a-year price; intrinsic less 30% is $22.88; close $37.70 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~0-10% (2020-25; equity years approximate) |
 | $ earned per $1 retained | Fails: ~$960M of write-downs in 2023-25 on deals that disappointed; net income $364M (2021) vs ~$367M TTM |

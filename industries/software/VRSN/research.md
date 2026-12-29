@@ -1,5 +1,7 @@
 # VeriSign (VRSN) — research
 
+> **Current buy price: $103.28** (2026-12-29: fair value $137.71 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-22 · Industry: software / internet infrastructure (neutral) · Outcome: **Watch, buy price $102.10** (price $332.69, Webull close 2026-12-21)
 
 ## 1. The answer

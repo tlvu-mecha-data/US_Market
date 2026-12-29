@@ -6,7 +6,7 @@ name: "The Wendy's Company"
 industry: "restaurants_leisure"
 type: operating
 status: too_hard
-too_hard_reason: "leverage: ~$2.8B securitized debt against ~$260M owner earnings and falling profit; the 20%-a-year price is below zero"
+too_hard_reason: "leverage: ~$2.8B securitized debt against ~$260M owner earnings and falling profit; too much debt for a dependable price"
 risk: high                 # ~7,000+ burger restaurants, ~95% franchised [Reference]; earns royalties, rent from franchisees and company-store sales;
                            # heavy securitized debt
 tailwind: negative         # US same-store sales falling, value price war among burger chains [Inference]
@@ -55,6 +55,5 @@ assumptions:
   payout_ratio: 0.90
   holding_years: 5
   exit_ev_oe: 11
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

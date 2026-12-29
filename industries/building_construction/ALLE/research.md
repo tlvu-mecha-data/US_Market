@@ -1,5 +1,7 @@
 # ALLE — Allegion plc
 
+> **Current buy price: $100.59** (2026-12-29: fair value $143.70 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction (Schlage locks, Von Duprin exit devices, LCN closers, electronic access control) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $143.70 (10% discount rate) |
-| Buy price (USD/share) | **$94.77** (the 20%-a-year price; intrinsic less 30% is ~$100.59; price $180.44, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$94.77** (the 20%-a-year price; intrinsic less 30% is ~$100.59; price $180.44, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~35–40% (2023–25) [Fact: Webull; Inference] |
 | $ earned per $1 retained | Fails narrowly: EPS $4.26 (2019) → $7.43 (2025) on ~$27 a share kept ≈ 12c; kept money went to buybacks and bolt-on deals [Inference] |

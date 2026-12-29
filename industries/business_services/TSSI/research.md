@@ -1,5 +1,7 @@
 # TSSI — TSS, Inc.
 
+> **Current buy price: $3.13** (2026-12-29: fair value $5.22 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "TSS Inc (TSSI) deep dive"): https://claude.ai/artifact/E5EcVo5Xvdpw9R3yG7nxYT
 
 | | |
@@ -7,7 +9,7 @@
 | Industry | business_services (data center rack integration) |
 | Updated | 2026-12-23 |
 | Status | **Watch** |
-| Buy price | **$2.85** (intrinsic $5.22) vs $5.43 (Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 | **$2.85** (intrinsic $5.22) vs $5.43 (Webull close 2026-12-22) |
 | Expected return at today's price | about 0%/yr |
 | Risk | High |
 

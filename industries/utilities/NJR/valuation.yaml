@@ -48,5 +48,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 2.1             # [Guess] about 16-17x year-5 earnings (utilities' long-run average)
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.3

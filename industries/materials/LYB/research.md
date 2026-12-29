@@ -1,5 +1,7 @@
 # LYB — LyondellBasell Industries N.V.
 
+> **Current buy price: $33.01** (2026-12-29: fair value $55.01 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (commodity plastics and chemicals: polyethylene, polypropylene, propylene oxide, oxyfuels; licensing; recycling) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $55.01 (10% discount rate) |
-| Buy price (USD/share) | **$15.69** (the 20%-a-year price; intrinsic less 40% is ~$33.01; price $47.30, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$15.69** (the 20%-a-year price; intrinsic less 40% is ~$33.01; price $47.30, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~40% (2021) to negative (2025) [Fact: Webull; Inference] |
 | $ earned per $1 retained | Fails: EPS $9.60 (2019) → −$2.34 (2025); most profit paid out as dividends [Fact: Webull] |

@@ -1,5 +1,7 @@
 # WLKP — Westlake Chemical Partners LP
 
+> **Current buy price: $10.94** (2026-12-29: fair value $15.62 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials (ethylene, sold mostly to its sponsor Westlake) |

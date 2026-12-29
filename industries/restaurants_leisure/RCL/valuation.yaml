@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.60                # [Inference] dividends + buybacks ~$2.8B in 2026 vs ~$4.8B profit; rest goes to new ships
   holding_years: 5
   exit_ev_oe: 15                    # [Guess] capital-heavy, cyclical, debt-heavy; below today's ~22x
-  target_return: 0.20
   margin_of_safety: 0.40
   buy_price_override:

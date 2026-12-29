@@ -1,5 +1,7 @@
 # BBY — Best Buy Co., Inc.
 
+> **Current buy price: $54.93** (2026-12-29: fair value $78.47 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (consumer electronics, appliances, services; ~1,000 US stores plus Canada) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $78.47 (10% discount rate) |
-| Buy price (USD/share) | **$51.09** (20%/yr price; intrinsic less 30% is $54.93; price $91.88, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$51.09** (20%/yr price; intrinsic less 30% is $54.93; price $91.88, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~33–45% in recent years on thin equity ($3.2B) after buybacks [Inference from Webull]; TODO exact |
 | $ earned per $1 retained | Fails: EPS $5.20 (FY2018) → ~$7.02 TTM while ~$25 a share was kept (EPS − DPS) FY2019–25 → ~7c; growth came from buybacks |

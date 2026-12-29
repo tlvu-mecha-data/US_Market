@@ -66,6 +66,5 @@ assumptions:
   payout_ratio: 0.95                # dividends + buybacks ~ all free cash flow (+ debt growth)
   holding_years: 5
   exit_ev_oe: 20                    # [Guess] below today's ~29x; same as MCD/QSR for a mature franchisor
-  target_return: 0.20
   margin_of_safety: 0.30            # medium risk: leverage, IRS claim, Taco Bell food safety, emerging-market FX
   buy_price_override:

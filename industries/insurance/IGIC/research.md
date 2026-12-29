@@ -1,12 +1,14 @@
 # IGIC — International General Insurance Holdings Ltd.
 
+> **Current buy price: $16.79** (2026-12-29: fair value $22.39 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | insurance |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $22.39 (10% discount rate, normal-cycle ROE 13.0%) |
-| Buy price (USD/share) | **$13.82** (price $23.55 on 2026-12-23; 20%-a-year price $13.82) |
+| Old buy price, before 2026-12-29 (USD/share) | **$13.82** (price $23.55 on 2026-12-23; 20%-a-year price $13.82) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 21.7% |
 | $ earned per $1 retained (per share, last 5y) | 28.2% — passes roughly from 2020: EPS $0.59 (2020) to $2.89 (2025) while book per share rose from $7.84 to $16.58; over 2017-25, +$2.51 on ~$10.2 kept (about 25c), but pre-2020 per-share rows use a different share base. Webull shows no dividend for years without a figure (2016-17); 2016 left out because Webull shows no book per share for it. DPS from Webull's annual income statements; Webull's 2025-26 DPS may not include special dividends. |

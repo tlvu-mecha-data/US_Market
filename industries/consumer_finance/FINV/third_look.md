@@ -1,5 +1,7 @@
 # FINV (FinVolution Group): third look (Dec 23, 2026)
 
+> **Rule change 2026-12-29:** the owner dropped the old 20%-a-year return test. Buy price is now fair value less the margin of safety, so buy prices here that rest on the old test are history. Current ones: `portfolio/watchlist.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Price $2.96 (Webull snapshot, Dec 23, 2026). Book value is $10.31 per ADS (0.29x book), and one ADS is five Class A shares. Figures are in RMB unless marked.
 
 ## 1. Q3 2026 results and guidance

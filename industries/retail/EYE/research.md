@@ -1,5 +1,7 @@
 # EYE — National Vision Holdings, Inc.
 
+> **Current buy price: $10.54** (2026-12-29: fair value $15.06 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (low-price eyeglass stores) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $15.06 |
-| Buy price (USD/share) | **$7.48** (20%/yr price; 30% margin of safety gives $10.54) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.48** (20%/yr price; 30% margin of safety gives $10.54) |
 | Price | $18.55 (Webull close 2026-12-21), ~2.5x the buy price, ~1.8%/yr expected |
 | Risk / margin of safety | Medium / 30% |
 | ROE / retained earnings | TODO: need yearly equity (only Oct 2026 read); net income fell from $128M (2021) to $30M (2025), so the retained earnings test fails |

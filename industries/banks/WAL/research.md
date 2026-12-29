@@ -1,5 +1,7 @@
 # WAL — Western Alliance Bancorporation
 
+> **Current buy price: $53.29** (2026-12-29: fair value $88.81 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks (regional, national niche lines; Phoenix, Arizona) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-24 (full 10-year deep dive, Duet; same day: the 2016–2019 and 2021–2024 annual reports added, section 4.6) |
 | Status | **Watch** (wait). Close to Too hard: see gate 1 and section 7 |
 | Intrinsic value (USD/share) | **$88.81** base (bear $56, bull $112) |
-| Buy price (USD/share) | **$52.36** (was $60.18). Price $62.76 at the 2026-12-23 close, 20% above; $63.54 at 10:23 AM ET on 2026-12-24 |
+| Old buy price, before 2026-12-29 (USD/share) | **$52.36** (was $60.18). Price $62.76 at the 2026-12-23 close, 20% above; $63.54 at 10:23 AM ET on 2026-12-24 |
 | Risk / margin of safety | High / 40% (was 35%) |
 | ROE on start-of-year common equity | 14.1% / 13.4% / 15.0% in 2023 / 2024 / 2025; 5-year average 18.1% (lifted by 2021–22) |
 | $ earned per $1 retained (per share) | **$0.12** (2020–25), $0.14 (2016–25). Fails the $0.20 test |

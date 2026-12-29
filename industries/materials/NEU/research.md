@@ -1,5 +1,7 @@
 # NEU — NewMarket Corporation
 
+> **Current buy price: $481.73** (2026-12-29: fair value $688.18 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: specialty chemicals (petroleum additives) + specialty materials (AMPAC) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$688 (bear ~$530 if petroleum-additive margins slip back toward the 2016–21 level; bull ~$800 if AMPAC keeps growing 15%+ and margins hold) |
-| Buy price (USD/share) | **$445** ($445.21 = highest price for 20% a year; intrinsic less 30% is $481.73; price $691.28, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$445** ($445.21 = highest price for 20% a year; intrinsic less 30% is $481.73; price $691.28, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 39, 39, 52, 40, 25, 37, 51, 43, 29, ~27% (2017–2026E); 5-year average 37% |
 | $ earned per $1 retained | **Mixed.** Standard window 2021→2026E: **~39c** (passes, but 2021 was a raw-material squeeze year). Ten years, per share, 2016→2025: EPS $20.54 → $44.44 on ~$189 kept per share = **~13c** (fails). AMPAC ($700M) earns ~$70M pre-tax ≈ **~8c** after tax so far |

@@ -1,12 +1,14 @@
 # MCHB — Mechanics Bancorp
 
+> **Current buy price: $8.11** (2026-12-29: fair value $11.59 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $11.59 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$7.95** (price $12.46 on 2026-12-23; 20%-a-year price $7.95) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.95** (price $12.46 on 2026-12-23; 20%-a-year price $7.95) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 0.2% |
 | $ earned per $1 retained (per share, last 5y) | n/a — not meaningful: 2016-24 are HomeStreet before the 2025 merger, and per-share figures break at the merger. Webull shows no dividend for years without a figure (2016-19, 2024-25), though its quarterly statement shows $0.21 for Q4 2025. |

@@ -1,5 +1,7 @@
 # CHRD — Chord Energy Corporation
 
+> **Current buy price: $79.59** (2026-12-29: fair value $132.64 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (oil and gas production, Bakken) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $132.64 (mid-cycle oil, ~$65 WTI) |
-| Buy price (USD/share) | **$66.51** (20%-a-year price; intrinsic less 40% is $79.59; close $121.99 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$66.51** (20%-a-year price; intrinsic less 40% is $79.59; close $121.99 on 2026-12-19) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~10-15% in 2023-24, ~0.5% in 2025 (write-down) |
 | $ earned per $1 retained | not meaningful: growth came from all-stock mergers |

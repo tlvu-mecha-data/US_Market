@@ -11,7 +11,7 @@ risk: high                 # shoe retail in decline, tariffs, $793M spent on buy
 tailwind: negative         # family shoe stores losing shoppers; closest peer Shoe Station down as much; tariffs on imported shoes
 updated: "2026-12-25"
 source: "10-Ks fiscal 2015-2025 (key parts), 10-Q for 31 Oct 2026, Q1-Q3 2026 releases, Nov 19 2026 8-K, 2026 proxy (key parts), Q3 2026 call; Webull balance sheets and price"
-notes: "Full 10-year deep dive 2026-12-25 (Duet); replaces the Dec 22 look (Watch $7.47). Year labels are the company's: 2025 = year ended 2026-01-31. The one-time tariff refund of 2026 ($55.6M in cost of goods, $57.4M with interest) is left out. Leases of $625M are rent already taken out of profit, so not added as debt. The tool charges debt at the full 20% goal; with debt at its own cost the 20% price is about $6.60. Cases and bridge: data/cases.py."
+notes: "Full 10-year deep dive 2026-12-25 (Duet); replaces the Dec 22 look (Watch $7.47). Year labels are the company's: 2025 = year ended 2026-01-31. The one-time tariff refund of 2026 ($55.6M in cost of goods, $57.4M with interest) is left out. Leases of $625M are rent already taken out of profit, so not added as debt.  Cases and bridge: data/cases.py."
 
 market:
   price: 9.22  # USD per share
@@ -59,6 +59,5 @@ assumptions:
   payout_ratio: 0.90               # what is left after a little growth in stock; goes to debt, dividend, buybacks
   holding_years: 5
   exit_ev_oe: 8
-  target_return: 0.20
   margin_of_safety: 0.40           # high risk, see above
   buy_price_override:

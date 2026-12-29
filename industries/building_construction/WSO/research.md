@@ -1,12 +1,14 @@
 # WSO — Watsco, Inc.
 
+> **Current buy price: $148.82** (2026-12-29: fair value $198.42 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | building_construction |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $198.42 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$139.42** (price $276.32 on 2026-12-17; 20%-a-year price $139.42) |
+| Old buy price, before 2026-12-29 (USD/share) | **$139.42** (price $276.32 on 2026-12-17; 20%-a-year price $139.42) |
 | Risk / margin of safety | Low / 25% |
 | ROE on start-of-year equity (5y avg) | 27.1%  |
 | $ earned per $1 retained | 31.4% per $1 retained (company, 2020–2025); per share 10y 0.47 (passes) |

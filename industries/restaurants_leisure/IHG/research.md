@@ -1,5 +1,7 @@
 # InterContinental Hotels Group (IHG, ADS) — research
 
+> **Current buy price: $70.05** (2026-12-29: fair value $100.07 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Updated: 2026-12-23 · Outcome: **Watch**, buy price **$70.05** per ADS (intrinsic $100.07; price $172.53, Dec 22 close, ~34x EV/owner earnings, ~3.4%/yr) · Risk: medium (MOS 30%) · Industry: hotels (neutral)
 
 Lean deep dive (Duet, consumer discretionary lane, large names outside the S&P 500). Numbers: Webull statements (USD) and IHG's H1 2026 results release (ihgplc.com, Aug 11, 2026). 1 ADS = 1 ordinary share.

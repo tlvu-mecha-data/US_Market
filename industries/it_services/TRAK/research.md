@@ -1,5 +1,7 @@
 # TRAK — ReposiTrak, Inc.
 
+> **Current buy price: $3.83** (2026-12-29: fair value $6.38 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | it_services (subscription software that grocers and food suppliers use for food-safety compliance and product tracing) |

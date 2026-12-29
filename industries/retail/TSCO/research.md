@@ -1,5 +1,7 @@
 # TSCO — Tractor Supply Company
 
+> **Current buy price: $22.76** (2026-12-29: fair value $32.52 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (rural lifestyle / farm and pet supplies; retail study row 62h) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $32.52 |
-| Buy price (USD/share) | **$18.91** (price $35.70, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$18.91** (price $35.70, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 52% (2021–25); ~37% expected for 2026. Flattered by buybacks (treasury stock $6.7B) |
 | Return on capital (start of year) | 64% (2021, Covid cash) → 30% (2025); leases excluded |

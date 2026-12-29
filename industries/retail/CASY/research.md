@@ -1,5 +1,7 @@
 # CASY — Casey's General Stores
 
+> **Current buy price: $248.64** (2026-12-29: fair value $355.19 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | retail (convenience stores; consumer staples study row 60g) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $355 |
-| Buy price (USD/share) | **$237** (price $752.97, Webull close 2026-12-17; $780.99 intraday 2026-12-18) |
+| Old buy price, before 2026-12-29 (USD/share) | **$237** (price $752.97, Webull close 2026-12-17; $780.99 intraday 2026-12-18) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 18–20% every year FY2020–26 (FY2026 20.3%); FY2018 12% (ex tax one-off) |
 | $ earned per $1 retained | 23c FY2021–26 (pass, repo tool); ~17c if FY2026 fuel margin is normalised (borderline) |

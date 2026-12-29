@@ -1,5 +1,7 @@
 # SMG — Scotts Miracle-Gro Co
 
+> **Current buy price: $21.51** (2026-12-29: fair value $35.85 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: farm inputs (consumer) — lawn fertilizer, grass seed, soils, plant food and pest control (Scotts, Miracle-Gro, Ortho, Black Kow) sold mostly through Home Depot, Lowe's and Walmart |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$36 (normal unlevered owner earnings ~$330M growing 3%/yr, 10% discount rate) |
-| Buy price (USD/share) | **$9.86** (highest price for 20% a year at a 13x exit; intrinsic less 40% is $21.51; price $52.57, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$9.86** (highest price for 20% a year at a 13x exit; intrinsic less 40% is $21.51; price $52.57, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | n/m (equity negative since FY2023) |
 | $ earned per $1 retained | **Fails.** FY2020–FY2026 it paid out ~$18 a share in dividends against ~$4.7 of EPS, funding the gap with debt; profit per share fell from ~$7.8 (FY2019) to ~$3.3 GAAP / $4.48 adjusted (FY2026) after the Hawthorne cannabis losses. [Fact: Webull; Inference] |

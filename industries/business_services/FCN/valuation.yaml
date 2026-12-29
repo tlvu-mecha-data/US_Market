@@ -56,6 +56,5 @@ assumptions:
   payout_ratio: 0.85               # [Fact-based] no dividend; buybacks $857M (2025) + $605M (9M 2026), partly with new debt
   holding_years: 5
   exit_ev_oe: 16                   # [Inference] quality consultant; ~24.6x today
-  target_return: 0.20
   margin_of_safety: 0.30
   buy_price_override:

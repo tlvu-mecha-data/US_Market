@@ -1,5 +1,7 @@
 # WB — Weibo Corporation
 
+> **Current buy price: $3.72** (2026-12-29: fair value $6.20 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | internet_platforms (China's Twitter-like social media site) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch (price under buy price only if its investments hold value)** |
 | Intrinsic value (USD/share) | $6.20 |
-| Buy price (USD/share) | **$2.72** (price $5.27 on 2026-12-22; revised from $5.51 the same day) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.72** (price $5.27 on 2026-12-22; revised from $5.51 the same day) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~8-11% on ~$4.1B equity [Inference from Webull] |
 | $ earned per $1 retained | Weak: net income $86M (2022) to $449M (2025) but revenue shrinking and 2026 profit much lower |

@@ -1,5 +1,7 @@
 # SON — Sonoco Products Co
 
+> **Current buy price: $24.16** (2026-12-29: fair value $40.26 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | materials: metal food cans and ends (US and, since Eviosys, Europe), rigid paper cans (Pringles-type), paper tubes and cores, recycled paperboard (URB) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$40 (unlevered owner earnings ~$650M growing 2.5%/yr, 10% discount rate) |
-| Buy price (USD/share) | **$1.21** (highest price for 20% a year, exit 11x; intrinsic less 40% is $24.16; price $43.75, Webull close 2026-12-21). With ~$4.6B of net claims, 20% a year is out of reach at any normal price |
+| Old buy price, before 2026-12-29 (USD/share) | **$1.21** (highest price for 20% a year, exit 11x; intrinsic less 40% is $24.16; price $43.75, Webull close 2026-12-21). With ~$4.6B of net claims, 20% a year is out of reach at any normal price |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | GAAP swings: −5, 25, 23, 7, 44% (FY2021–FY2025, incl. write-offs and sale gains); underlying ~15–18% [Inference] |
 | $ earned per $1 retained | **Fails.** ~8–11c per share FY2016→FY2025 (dividends only); the 2026 write-down of $856M shows recent capital was overpaid; tool n/a (kept only 3%) |

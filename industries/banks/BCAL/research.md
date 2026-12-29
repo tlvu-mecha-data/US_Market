@@ -1,12 +1,14 @@
 # BCAL — California BanCorp
 
+> **Current buy price: $13.64** (2026-12-29: fair value $18.19 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $18.19 (10% discount rate, normal-cycle ROE 10.0%) |
-| Buy price (USD/share) | **$12.05** (price $19.71 on 2026-12-23; 20%-a-year price $12.05) |
+| Old buy price, before 2026-12-29 (USD/share) | **$12.05** (price $19.71 on 2026-12-23; 20%-a-year price $12.05) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 7.4% |
 | $ earned per $1 retained (per share, last 5y) | 43.0% — short record: EPS $0.60 (2021) to $1.93 (2025) on ~$4.4 kept, but the gain came with a share-funded merger and 2024 was hit by merger costs. Webull shows no dividend for years without a figure (annual rows show none; quarterly rows show $0.10 from Q4 2025). |

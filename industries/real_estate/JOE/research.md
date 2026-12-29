@@ -1,12 +1,14 @@
 # JOE — The St. Joe Company
 
+> **Current buy price: $29.18** (2026-12-29: fair value $41.69 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $41.69 (10% discount rate, owner earnings $142m, exit 20x EV/OE) |
-| Buy price (USD/share) | **$24.77** (price $62.16 on 2026-12-19; 20%-a-year price $24.77) |
+| Old buy price, before 2026-12-29 (USD/share) | **$24.77** (price $62.16 on 2026-12-19; 20%-a-year price $24.77) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 12.9% |
 | $ earned per $1 retained (per share, last 5y) | 32.0% — per share 2020-25: EPS $0.77 to $1.99 on ~$5.0 kept (~24c); passes the 20c bar. DPS approximate (started 2020). |

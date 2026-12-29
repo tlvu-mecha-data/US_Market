@@ -1,5 +1,7 @@
 # SFD — Smithfield Foods, Inc.
 
+> **Current buy price: $11.97** (2026-12-29: fair value $18.41 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 > Plain-English write-up for Murphy (Claude Doc "Smithfield Foods (SFD) deep dive"): https://claude.ai/artifact/LwQjxQBUKomhacMXTN6Gty
 
 | | |
@@ -8,7 +10,7 @@
 | Exchange | Nasdaq |
 | Updated | 2026-12-23 |
 | Status | **Watch** |
-| Buy price | **$7.68** (20%-a-year price; intrinsic $18.41) vs $18.40 (Webull close 2026-12-22) |
+| Old buy price, before 2026-12-29 | **$7.68** (20%-a-year price; intrinsic $18.41) vs $18.40 (Webull close 2026-12-22) |
 | Expected return at today's price | about 2.5%/yr on mid-cycle earnings, plus a high dividend |
 | Risk | High (cyclical, controlled by a foreign parent) |
 

@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.85               # [Fact pattern] dividends ~30% of NI + buybacks ~55-60% (2026: ~$2.4B buybacks in 9 months, partly debt-funded)
   holding_years: 5
   exit_ev_oe: 24                   # [Guess] P/E ~25-35x over the decade (31x now); 24x EV/levered OE is below that range
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk (debt rising, housing cycle)
   buy_price_override:

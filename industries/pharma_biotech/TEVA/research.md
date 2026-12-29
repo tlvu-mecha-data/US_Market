@@ -1,5 +1,7 @@
 # TEVA — Teva Pharmaceutical Industries Limited
 
+> **Current buy price: $13.37** (2026-12-29: fair value $22.29 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | pharma_biotech (generic drugs + branded neuroscience drugs; biosimilars) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$22 (tool DCF on free-cash-flow owner earnings, growth 4% then 3%, 10% discount); generous case ~$34 |
-| Buy price (USD/share) | **$7.08** (highest price for 20%/yr; intrinsic less 40% = $13.37). Generous case (OE $3.5B, 6% growth, 14x exit) $14.89. Price $39.70 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$7.08** (highest price for 20%/yr; intrinsic less 40% = $13.37). Generous case (OE $3.5B, 6% growth, 14x exit) $14.89. Price $39.70 (Webull close 2026-12-21) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | 2019-2025 mostly negative (GAAP losses 6 of 7 years); 2025 26% on a shrunken $5.4B base; 5-yr avg −4.5% |
 | $ earned per $1 retained | **n/a, fails**: retained earnings fell from −$7.0B (2019) to −$13.8B (2025); nothing kept to test |

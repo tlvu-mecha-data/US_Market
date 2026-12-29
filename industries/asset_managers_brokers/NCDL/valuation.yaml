@@ -32,5 +32,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 0.75            # [Inference] 0.92x end 2024, 0.75x end 2025, 0.66x now; lenders with outside managers mostly 0.6-0.85x; was 0.90
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.35

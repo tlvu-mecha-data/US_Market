@@ -1,5 +1,7 @@
 # WH — Wyndham Hotels & Resorts, Inc.
 
+> **Current buy price: $35.26** (2026-12-29: fair value $50.38 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | restaurants_leisure (hotel franchising: Super 8, Days Inn, La Quinta, Microtel, Wyndham and others; mostly economy and midscale) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch (**price ~3x the buy price**) |
 | Intrinsic value (USD/share) | $50.38 (10% discount rate) |
-| Buy price (USD/share) | **$24.70** (20%/yr price; intrinsic less 30% is $35.26; price $75.54, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$24.70** (20%/yr price; intrinsic less 30% is $35.26; price $75.54, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 31.3% avg 2021–25 (equity small after ~$1.9B of buybacks) |
 | $ earned per $1 retained | Not testable: paid out ~150% of profit since 2020 (buybacks partly debt-funded). EPS $1.62 (2018) → $2.50 (2025); Webull "normalised" EPS $2.39 → $3.82 |

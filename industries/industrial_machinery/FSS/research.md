@@ -1,12 +1,14 @@
 # FSS — Federal Signal Corporation
 
+> **Current buy price: $47.68** (2026-12-29: fair value $68.11 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery |
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $68.11 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$38.99** (price $121.83 on 2026-12-17; 20%-a-year price $38.99) |
+| Old buy price, before 2026-12-29 (USD/share) | **$38.99** (price $121.83 on 2026-12-17; 20%-a-year price $38.99) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 17% (10y avg); worst 11% |
 | $ earned per $1 retained | 0.24 company 2020–25; 0.18 per share 10y |

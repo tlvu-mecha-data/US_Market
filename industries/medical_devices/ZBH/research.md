@@ -1,5 +1,7 @@
 # Zimmer Biomet (ZBH) — research
 
+> **Current buy price: $64.15** (2026-12-29: fair value $91.64 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 Claude Doc: https://claude.ai/artifact/8FnHZxqTN4ayM3QxRGc23t
 
 ## 1. The answer

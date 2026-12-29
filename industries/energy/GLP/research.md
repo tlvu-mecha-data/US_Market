@@ -1,5 +1,7 @@
 # GLP — Global Partners LP
 
+> **Current buy price: $24.36** (2026-12-29: fair value $34.79 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | energy (fuel distribution, terminals and gas stations) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/unit) | $33.05 |
-| Buy price (USD/unit) | **$5.08** (20%-a-year price; close $43.42 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/unit) | **$5.08** (20%-a-year price; close $43.42 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~10-15% in normal years, ~60% in 2022 (fuel margin spike); equity approximate |
 | $ earned per $1 retained | Not meaningful: it pays out more than it earns (distribution $3.01 vs EPS $2.11 in 2025). Fails |

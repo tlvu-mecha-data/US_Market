@@ -1,5 +1,7 @@
 # RMD — ResMed Inc.
 
+> **Current buy price: $152.03** (2026-12-29: fair value $217.18 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $223 (bear ~$167 if owner earnings $1.4B growing 4%; bull ~$274 at $1.7B growing 9% then 7%) |
-| Buy price (USD/share) | **$148** (the 20%-a-year price; price $237.10, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$148** (the 20%-a-year price; price $237.10, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium / 30% (30% off intrinsic gives $156; the 20% return test is lower and sets the price) |
 | ROE on start-of-year equity (5y avg) | 26.6% (FY2022–26: 27.0%, 26.7%, 24.7%, 28.8%, 25.5%); never below 16% in 10 years |
 | $ earned per $1 retained | ~23 cents per share over FY2017→FY2026 (34 cents company total FY2021→26, flattered by FY2021's tax charge; ~20 cents from FY2020). Passes the 20c hurdle |

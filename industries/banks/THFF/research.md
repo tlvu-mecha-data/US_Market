@@ -1,12 +1,14 @@
 # THFF — First Financial Corporation (Indiana)
 
+> **Current buy price: $47.61** (2026-12-29: fair value $63.47 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $63.47 (10% discount rate, normal-cycle ROE 11.0%) |
-| Buy price (USD/share) | **$41.80** (price $64.90 on 2026-12-23; 20%-a-year price $41.80) |
+| Old buy price, before 2026-12-29 (USD/share) | **$41.80** (price $64.90 on 2026-12-23; 20%-a-year price $41.80) |
 | Risk / margin of safety | low, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 11.6% |
 | $ earned per $1 retained (per share, last 5y) | 16.9% — below passing: EPS $3.12 (2016) to $6.68 (2025), +$3.56 on ~$27.8 kept 2017-25 (~13c), with book per share up from $33.92 to $54.78 while share count fell; 2017 EPS hit by a $6.3m extraordinary item (likely the tax-reform write-down [Inference]). DPS from Webull's annual income statements. |

@@ -1,5 +1,7 @@
 # LMAT — LeMaitre Vascular, Inc.
 
+> **Current buy price: $47.85** (2026-12-29: fair value $68.36 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | medical_devices |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $68 (bear ~$53 if owner earnings $55m growing 6%; bull ~$85 at $62m growing 13% then 9%) |
-| Buy price (USD/share) | **$47** (the 20%-a-year price; price $78.37, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$47** (the 20%-a-year price; price $78.37, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium / 30% (30% off intrinsic gives $48; the 20% return test is a touch lower and sets the price) |
 | ROE on start-of-year equity | GAAP 2021–25: 15.6%, 8.1%, 11.2%, 14.8%, 17.1% (5y avg 13.4%); 2026E ~16.4%. Held down by ~$390m of cash and bonds (59% of assets). On the operating business alone (after-tax operating profit ÷ equity + debt − cash) **~25% in 2025, ~29% in 2026E** |
 | $ earned per $1 retained | **22 cents** (company total 2020→2025), **25 cents** per share (2016→2025). Passes the 20c hurdle; ~18 cents if the 2021 share sale (~$60m) is counted as kept money too |

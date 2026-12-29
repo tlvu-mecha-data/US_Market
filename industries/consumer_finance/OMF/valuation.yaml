@@ -43,5 +43,4 @@ financial:
   discount_rate: 0.10
   exit_pb: 3.0             # on tangible book, ~8x normalized earnings [Guess]
   holding_years: 5
-  target_return: 0.20
   margin_of_safety: 0.40

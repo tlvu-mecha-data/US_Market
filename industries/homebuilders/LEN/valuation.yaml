@@ -66,6 +66,5 @@ assumptions:
   payout_ratio: 0.75              # ~25% of earnings must go back into homesites and homes to grow 3%
   holding_years: 5
   exit_ev_oe: 9                   # [Guess] homebuilders trade ~8-12x normal earnings; Lennar's 10y range is lower than peers
-  target_return: 0.20
   margin_of_safety: 0.40          # high risk
   buy_price_override:

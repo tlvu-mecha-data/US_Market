@@ -37,5 +37,4 @@ financial:
   terminal_growth: 0.03
   discount_rate: 0.1
   holding_years: 5
-  target_return: 0.2
   margin_of_safety: 0.4    # too hard: reference price only

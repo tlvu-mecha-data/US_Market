@@ -1,5 +1,7 @@
 # CRTO — Criteo S.A.
 
+> **Current buy price: $17.69** (2026-12-29: fair value $29.49 less a 40% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment (ad tech: retargeting and retail-media ads) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch — pending takeover at $27.50 cash** |
 | Intrinsic value (USD/share) | $29 |
-| Buy price (USD/share) | **$17.56** (price $26.58 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$17.56** (price $26.58 on 2026-12-22) |
 | Risk / margin of safety | High / 40% |
 | ROE on start-of-year equity | ~5-13% 2023-2025 [Inference from Webull] |
 | $ earned per $1 retained | n/a (profit mostly returned through buybacks; earnings uneven) |

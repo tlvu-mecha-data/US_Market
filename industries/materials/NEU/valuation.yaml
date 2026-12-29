@@ -62,6 +62,5 @@ assumptions:
   payout_ratio: 0.75               # [Fact pattern] dividends ~25% of NI + buybacks; rest repays AMPAC debt / small deals
   holding_years: 5
   exit_ev_oe: 15                   # [Guess] traded ~13-20x earnings over the decade, ~14x now
-  target_return: 0.20
   margin_of_safety: 0.30           # medium risk
   buy_price_override:

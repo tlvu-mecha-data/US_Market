@@ -1,5 +1,7 @@
 # ZWS — Zurn Elkay Water Solutions Corporation
 
+> **Current buy price: $24.97** (2026-12-29: fair value $35.68 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (commercial plumbing and drinking-water products) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $33.07 |
-| Buy price (USD/share) | **$22.82** (20%-a-year price; intrinsic less 30% is $23.15; close $45.16 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$22.82** (20%-a-year price; intrinsic less 30% is $23.15; close $45.16 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (3y avg) | 9.7% (equity carries ~$1.7B of goodwill and intangibles from the Elkay merger) |
 | $ earned per $1 retained | too short a history since the 2021-22 reshaping to test |

@@ -1,5 +1,7 @@
 # UGI — UGI Corporation
 
+> **Current buy price: $21.81** (2026-12-29: fair value $33.55 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | utilities (gas utility, US propane, European LPG, gas gathering and storage) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $33.55 (P/B-ROE method) |
-| Buy price (USD/share) | **$20.67** (20%-a-year price; intrinsic less 35% is $21.81; close $31.53 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$20.67** (20%-a-year price; intrinsic less 35% is $21.81; close $31.53 on 2026-12-19) |
 | Risk / margin of safety | Medium-high / 35% |
 | ROE on start-of-year equity (5y avg) | 6.2% GAAP (FY2023 loss); ~14% on normal earnings in FY2025-26 |
 | $ earned per $1 retained | fails (GAAP profit fell from the FY2021 hedge-gain peak) |

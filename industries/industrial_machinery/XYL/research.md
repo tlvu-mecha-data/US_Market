@@ -1,5 +1,7 @@
 # XYL — Xylem Inc.
 
+> **Current buy price: $57.84** (2026-12-29: fair value $82.63 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (water technology: pumps, treatment and Evoqua water services, smart water meters and analytics) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $82.63 (10% discount rate) |
-| Buy price (USD/share) | **$51.76** (20%-a-year price; intrinsic less 30% is $57.84; price $96.11, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$51.76** (20%-a-year price; intrinsic less 30% is $57.84; price $96.11, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~9% GAAP 2024–25 (goodwill-heavy after Evoqua) [Inference] |
 | $ earned per $1 retained | Borderline/fails: EPS $2.21 (2019) → $3.92 (2025) on ~$8.4 a share retained ≈ 20c GAAP, ~13c on Webull adjusted EPS; Evoqua was paid in shares [Inference] |

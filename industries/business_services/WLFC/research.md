@@ -1,5 +1,7 @@
 # WLFC — Willis Lease Finance Corporation
 
+> **Current buy price: $24.30** (2026-12-29: fair value $37.38 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | business_services (jet engine and aircraft leasing, engine services) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $37.38 |
-| Buy price (USD/share) | **$21.95** (20%-a-year price; close $37.95 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$21.95** (20%-a-year price; close $37.95 on 2026-12-19) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | ~0% 2021-22, ~9% 2023, ~22% 2024, ~18% 2025, ~11% TTM (common equity approximate) |
 | $ earned per $1 retained | ~$1.50 per $1 from 2021 (EPS $0.00 to $5.13 on ~$12/share kept), but from a pandemic low and helped by the engine shortage. Passes on paper |

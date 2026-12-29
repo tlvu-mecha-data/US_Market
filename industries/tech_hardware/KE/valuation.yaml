@@ -53,6 +53,5 @@ assumptions:
   payout_ratio: 0.5              # debt paydown and some buybacks
   holding_years: 5
   exit_ev_oe: 9                  # [Guess]
-  target_return: 0.20
   margin_of_safety: 0.35
   buy_price_override:

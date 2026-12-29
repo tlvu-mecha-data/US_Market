@@ -1,5 +1,7 @@
 # GD — General Dynamics
 
+> **Current buy price: $213.44** (2026-12-29: fair value $304.91 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | aerospace_defense |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-18 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $305 (bear ~$270, bull ~$344) |
-| Buy price (USD/share) | **$200** (price $359.28, Webull close 2026-12-17) |
+| Old buy price, before 2026-12-29 (USD/share) | **$200** (price $359.28, Webull close 2026-12-17) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 18–30% every year 2017–25; 19.1% in 2025 |
 | $ earned per $1 retained | 23c company totals 2020–25 (pass); ~11c per share 2016–25 (buybacks at full prices, debt-funded CSRA) |

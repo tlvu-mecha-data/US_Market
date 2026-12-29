@@ -1,5 +1,7 @@
 # IDT — IDT Corporation
 
+> **Current buy price: $63.69** (2026-12-29: fair value $90.98 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | telecom_cable |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $91 |
-| Buy price (USD/share) | **$53** (close $79.14 on 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$53** (close $79.14 on 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity (5y avg) | 26.3% (FY2022-26: 16.2%, 23.5%, 32.9%, 30.7%, 28.3%) with no debt |
 | Return on capital | ~40% after tax on operating capital (operating profit $121M × 73% ÷ equity less ~$170M excess cash) [Inference] |

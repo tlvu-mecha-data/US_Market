@@ -1,12 +1,14 @@
 # NYT — The New York Times Company
 
+> **Current buy price: $35.80** (2026-12-29: fair value $47.74 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | media_entertainment |
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $47.74 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$35.38** (price $77.05 on 2026-12-21; 20%-a-year price $35.38) |
+| Old buy price, before 2026-12-29 (USD/share) | **$35.38** (price $77.05 on 2026-12-21; 20%-a-year price $35.38) |
 | Risk / margin of safety | low, 25% MOS |
 | ROE on start-of-year equity (5y avg) | 15.4%  |
 | $ earned per $1 retained | 48.7% per $1 retained (company, 2020–2025); per share 28c (5y) passes [Fact, SEC data] |

@@ -1,12 +1,14 @@
 # LPLA — LPL Financial Holdings Inc.
 
+> **Current buy price: $200.86** (2026-12-29: fair value $286.94 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | asset_managers_brokers |
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $286.94 (10% discount rate, normal-cycle ROE 24.0%) |
-| Buy price (USD/share) | **$178.96** (price $247.39 on 2026-12-19; 20%-a-year price $178.96) |
+| Old buy price, before 2026-12-29 (USD/share) | **$178.96** (price $247.39 on 2026-12-19; 20%-a-year price $178.96) |
 | Risk / margin of safety | medium, 30% |
 | ROE on start-of-year equity (5y avg, per share) | 42.4% |
 | $ earned per $1 retained (per share, last 5y) | 11.4% — fails per share 2020-25 (~11c, ~17c on Webull's normalised 2025 EPS); most growth came from buying adviser firms with new shares and debt. |

@@ -1,5 +1,7 @@
 # WERN — Werner Enterprises
 
+> **Current buy price: $12.02** (2026-12-29: fair value $17.17 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | transportation (truckload carrier and logistics) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $17.17 |
-| Buy price (USD/share) | **$2.60** (price $26.20, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$2.60** (price $26.20, Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% (freight cycle) |
 | ROE on start-of-year equity | ~17-20% (2021-22) down to a loss (2025) on start equity [Inference from Webull] |
 | $ earned per $1 retained | Fails: EPS $2.44 (2020) vs a loss in 2025 while ~$2B was spent on trucks and trailers [Fact: Webull] |

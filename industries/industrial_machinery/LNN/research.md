@@ -1,5 +1,7 @@
 # LNN — Lindsay Corporation
 
+> **Current buy price: $73.19** (2026-12-29: fair value $104.56 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (farm irrigation systems and road safety products) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** (close) |
 | Intrinsic value (USD/share) | $107.32 |
-| Buy price (USD/share) | **$69.30** (20%-a-year price; close $90.85 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$69.30** (20%-a-year price; close $90.85 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~18% FY2022, ~17% FY2023, ~14% FY2024, ~15% FY2025, ~10% FY2026 (equity approximate) |
 | $ earned per $1 retained | ~7 cents: EPS ~$3.4 (FY2020) to $5.33 (FY2026) on ~$26/share kept; ~13 cents to FY2025's $6.78. Fails |

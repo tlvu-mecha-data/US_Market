@@ -1,5 +1,7 @@
 # NPO — Enpro Inc.
 
+> **Current buy price: $138.70** (2026-12-29: fair value $198.14 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | industrial_machinery (seals and semiconductor equipment parts and coatings) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $184.36 |
-| Buy price (USD/share) | **$124.29** (20%-a-year price; intrinsic less 30% is $129.05; close $271.73 on 2026-12-19) |
+| Old buy price, before 2026-12-29 (USD/share) | **$124.29** (20%-a-year price; intrinsic less 30% is $129.05; close $271.73 on 2026-12-19) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~1-5% reported (heavy deal amortisation and write-downs); equity years approximate |
 | $ earned per $1 retained | Not meaningful: reported profit swung with business sales and write-downs |

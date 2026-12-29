@@ -51,7 +51,7 @@ assumptions:
   payout_ratio: 0.75
   holding_years: 5
   exit_ev_oe: 10                   # below the 12 used for TCOM, EDU, TAL, YMM and ATAT: short history, fashion risk
-  target_return: 0.20
   margin_of_safety: 0.40
-  buy_price_override: 8.43         # data/value_model.py: value $14.05 less 40%
+  intrinsic_value_override: 14.05   # research.md and data/value_model.py: base case
+  buy_price_override:
   expected_return_override: 0.09   # same model at $14.01 (8.7%)

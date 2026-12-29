@@ -1,12 +1,14 @@
 # NRIM — Northrim BanCorp, Inc.
 
+> **Current buy price: $17.15** (2026-12-29: fair value $22.87 less a 25% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | banks |
 | Updated | 2026-12-23 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $22.87 (10% discount rate, normal-cycle ROE 13.0%) |
-| Buy price (USD/share) | **$14.11** (price $20.82 on 2026-12-23; 20%-a-year price $14.11) |
+| Old buy price, before 2026-12-29 (USD/share) | **$14.11** (price $20.82 on 2026-12-23; 20%-a-year price $14.11) |
 | Risk / margin of safety | medium, 25% |
 | ROE on start-of-year equity (5y avg, per share) | 16.3% |
 | $ earned per $1 retained (per share, last 5y) | 35.4% — passes: EPS $0.76 (2019) to $2.87 (2025), +$2.11 on ~$6.3 kept (well above 20c), helped by buybacks and the strong 2025 year; years before 2019 left out because Webull's per-share figures are not on today's share basis. DPS from Webull's annual income statements. |

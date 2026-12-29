@@ -1,5 +1,7 @@
 # CIGI — Colliers International Group Inc.
 
+> **Current buy price: $47.08** (2026-12-29: fair value $72.43 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | real_estate (commercial real estate services, engineering and investment management) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | **Watch** |
 | Intrinsic value (USD/share) | $72.43 |
-| Buy price (USD/share) | **$1.80** (price $93.61 on 2026-12-22) |
+| Old buy price, before 2026-12-29 (USD/share) | **$1.80** (price $93.61 on 2026-12-22) |
 | Risk / margin of safety | Medium / 35% |
 | ROE on start-of-year equity | ~7-10% to common on ~$1.55B of equity, after large minority shares [Fact; Webull] |
 | $ earned per $1 retained | Passes weakly: revenue up from $4.09B (2021) to $5.56B (2025), but profit to common shareholders is small because partners keep a big share |

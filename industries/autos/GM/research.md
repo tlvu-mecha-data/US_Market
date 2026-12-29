@@ -1,5 +1,7 @@
 # GM — General Motors Company
 
+> **Current buy price: $81.24** (2026-12-29: fair value $124.99 less a 35% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | autos (Chevrolet, GMC, Buick, Cadillac; GM Financial car loans and leases) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-21 |
 | Status | Watch |
 | Intrinsic value (USD/share) | $124.99 (10% discount rate) |
-| Buy price (USD/share) | **$57.18** (20%/yr price; intrinsic less 35% is $81.24; price $91.43, Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$57.18** (20%/yr price; intrinsic less 35% is $81.24; price $91.43, Webull close 2026-12-21) |
 | Risk / margin of safety | High / 35% |
 | ROE on start-of-year equity | 4.3–22.2% 2020–25, average ~13.5% (2021–25) |
 | $ earned per $1 retained | Negative 2020–25 (EPS $4.57 in 2019, $3.27 in 2025); ~13c per share through 2026E. Fails |

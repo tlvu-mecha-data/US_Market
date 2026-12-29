@@ -1,5 +1,7 @@
 # CHEF — The Chefs' Warehouse, Inc.
 
+> **Current buy price: $43.29** (2026-12-29: fair value $61.85 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+
 | | |
 |---|---|
 | Industry | food_household (specialty food distribution to upscale restaurants, hotels, caterers and some retail) |
@@ -7,7 +9,7 @@
 | Updated | 2026-12-22 |
 | Status | Watch |
 | Intrinsic value (USD/share) | ~$61.85 (tool DCF, growth 8% then 5%, 10% discount) |
-| Buy price (USD/share) | **$28.64** (highest price for 20%/yr; intrinsic less 30% = $43.29). Price $117.86 (Webull close 2026-12-21) |
+| Old buy price, before 2026-12-29 (USD/share) | **$28.64** (highest price for 20%/yr; intrinsic less 30% = $43.29). Price $117.86 (Webull close 2026-12-21) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | ~11-15% 2024-TTM [Inference, equity ~$0.6-0.7B] |
 | $ earned per $1 retained | **n/a** (little profit kept 2020-2025; growth came from deals paid with shares and debt) |
