@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 35% average over ten years (36.5% in fiscal 2025, about 18% in fiscal 2026 without refunds) |
 | Earned per $1 kept | 38 cents by fiscal 2025, but only about **19 cents** on this year's profit without refunds |
 
-> Claude Doc: not made yet (text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/MyVvaUPrhEYoFRpSxVFwPg (made 2026-12-29 from `claude_doc_draft.md`)
 >
 > Labels: **[Fact]** company filing or release · **[Inference]** our reasoning · **[Reference]** third party or call notes, not verified · **[Guess]** our assumption.
 > USD millions unless noted. "Fiscal 2025" is the year ended Feb 1, 2026.
