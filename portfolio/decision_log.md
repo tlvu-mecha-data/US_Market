@@ -1,6 +1,19 @@
 
 
 
+## 2026-12-29 — LNN (Lindsay) — full study of FY2010-26 (Duet), small quality list: Watch, good business, buy $73.19 → $39.47, wait
+
+- Two verdicts: a good business, not a great one; at $92.11 (Dec 29 close) wait. Fair value $56.38 (long farm slump $37, average of 2010-26 $53, as good as 2020-26 $63, projects and software keep coming $82), MOS 30%.
+- Why it looks cheap: near its 52-week low, 17x profit, $190M of cash against $115M of notes, no loss year since at least FY2006, and a farm market below its middle.
+- Why it isn't: last year's $5.33 a share had about $0.70 of interest and a project customer worth 12% of sales in it. A normal year is about $5.60 before interest, and $92 needs an 18% operating margin for good; the best year was 15.5%.
+- Against rivals: irrigation margin 14.8% on average since 2013, Valley 14.1%. Valley held up better in the slump (14.6% against 10.4%), Lindsay did better in 2021-25, and Valley is ahead again this year.
+- Money: operating profit averaged $84M in FY2012-14 and $77M in FY2024-26, on twice the capital. About 8 cents per kept dollar. The company's own three-year return on capital, 9.9%, earned managers nothing.
+- Buybacks: $186M at ~$80 in FY2014-16, $115M at ~$120 in FY2024-26.
+- Why the number is lower: the old one took the best five years as normal, grew them 4% a year for free and counted most of the cash as spare.
+- Lesson: for a farm supplier, split a good stretch into price, one-off projects and interest before calling it normal.
+- To learn from: a year of 12% or more without a large project would show this was too careful; that is worth about $60.
+- Review: Q1 FY2027 results, January 7, 2027.
+
 ## 2026-12-29 — MCRI (Monarch Casino & Resort) — full ten-year study, small quality companies (Duet): Watch, good business, buy $66.20 → $60.06, wait
 
 - Two verdicts: a good business, not a very good one; at $106.25 (Dec 29 close) wait. Fair value $85.80 (bad $63, tax rise $73, no tax rise $90, good $105), MOS 30%.

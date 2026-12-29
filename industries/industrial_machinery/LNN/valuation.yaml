@@ -1,53 +1,63 @@
-# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
-# OE basis (to the whole firm, since EV is used): [Inference] net income FY2022-26 (August years): 65, 72, 66, 74, 56; normal ~65
-# + depreciation ~22 - upkeep capex ~22 (capex $40M in FY2025-26 includes plant upgrades) = ~65, + interest after tax ~3 =
-# ~68. Net cash: $190M cash vs $115M fixed-rate notes.
-ticker: LNN
-name: Lindsay Corporation
-industry: industrial_machinery
+# Input for tools/valuation.py
+# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+
+ticker: "LNN"
+name: "Lindsay Corporation"
+industry: "industrial_machinery"
 type: operating
 status: watch
-too_hard_reason: ''
-risk: medium
-tailwind: tailwind
-updated: '2026-12-22'
-source: Webull annual statements FY2021-26, Aug 2026 balance sheet, Webull price; checked 2026-12-22 against the FY2026 results release
-notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Center-pivot irrigation systems (Zimmatic) for
-  farms worldwide and road safety products (crash cushions, Road Zipper movable barriers) [Reference]. Profit follows farm
-  incomes and large one-off international irrigation orders [Inference]. Bought back $80M of shares in FY2026 [Fact].
+too_hard_reason: ""
+risk: medium               # more cash than debt and no loss year since FY2006, but irrigation profit fell by three quarters from FY2013 to FY2019
+tailwind: headwind         # US pivot demand below mid-cycle, no farm credit in Brazil, steel near its highest since 2022, no large project in FY2027
+updated: "2026-12-29"
+source: "10-Ks FY2010-FY2026, 2026 proxy, Q4 FY2026 call; Valmont 10-Ks, releases and Investor Day; Webull statements and price"
+notes: "Full study of FY2010-26, 2026-12-29 (Duet): good business, not great; wait. Fair value $56.38 from four weighted cases (data/cases_2026-12-29.py). Second to Valley among four US pivot makers. Operating profit averaged $84M in FY2012-14 and $77M in FY2024-26. One Middle East and North Africa customer was 12-13% of sales for two years; none large expected in FY2027. Normal year about $5.60 a share before interest on cash. About 8 cents per kept dollar. Guardrail suits (Missouri and two state claims) are not in the value."
+
 market:
-  price: 92.92  # USD per share
-  price_date: "2026-12-28"
+  price: 92.11  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 10.4
+  diluted_shares_m: 10.2
+
 balance_sheet:
+  period: "FY2026 (31 Aug 2026)"
   short_term_debt: 0
-  long_term_debt: 115
-  lease_liabilities: 18
-  cash: 190
+  long_term_debt: 115        # 3.82% notes, Feb 2030
+  lease_liabilities: 0       # about 18; rent is already a cost in operating profit
+  cash: 190                  # 124 of it abroad
   short_term_investments: 0
-  operating_cash_needed: 30
+  operating_cash_needed: 73  # 35 to run the business, 12 tax and currency on foreign cash [Guesses], 8 cleanup after tax, 17 plant work above wear in FY2027
   minority_interest: 0
   non_operating_assets: 0
+
 history:
-- {year: 2022, revenue: 771, net_income: 65, dividends: 15, buybacks_net: 0, equity_end: 420, d_and_a: 18, capex: 20, sbc: 0}
-- {year: 2023, revenue: 674, net_income: 72, dividends: 15, buybacks_net: 0, equity_end: 480, d_and_a: 19, capex: 19, sbc: 0}
-- {year: 2024, revenue: 607, net_income: 66, dividends: 15, buybacks_net: 22, equity_end: 505, d_and_a: 21, capex: 29, sbc: 0}
-- {year: 2025, revenue: 676, net_income: 74, dividends: 16, buybacks_net: 10, equity_end: 555, d_and_a: 21, capex: 42, sbc: 0}
-- {year: 2026, revenue: 636, net_income: 56, dividends: 15, buybacks_net: 80, equity_end: 506, d_and_a: 23, capex: 40, sbc: 0}
+  - {year: 2017, revenue: 518, net_income: 23, dividends: 13, buybacks_net: 0, equity_end: 270, d_and_a: 17, capex: 9, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 548, net_income: 20, dividends: 13, buybacks_net: 0, equity_end: 277, d_and_a: 17, capex: 11, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 444, net_income: 2, dividends: 13, buybacks_net: 0, equity_end: 268, d_and_a: 14, capex: 23, sbc: 4, interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 475, net_income: 39, dividends: 14, buybacks_net: 0, equity_end: 299, d_and_a: 19, capex: 21, sbc: 6, interest_expense: , other_adjustments: 0}
+  - {year: 2021, revenue: 568, net_income: 43, dividends: 14, buybacks_net: 0, equity_end: 338, d_and_a: 19, capex: 27, sbc: 6, interest_expense: , other_adjustments: 0}
+  - {year: 2022, revenue: 771, net_income: 65, dividends: 15, buybacks_net: 0, equity_end: 393, d_and_a: 20, capex: 16, sbc: 5, interest_expense: , other_adjustments: 0}
+  - {year: 2023, revenue: 674, net_income: 72, dividends: 15, buybacks_net: 0, equity_end: 456, d_and_a: 19, capex: 19, sbc: 6, interest_expense: , other_adjustments: 0}
+  - {year: 2024, revenue: 607, net_income: 66, dividends: 15, buybacks_net: 22, equity_end: 481, d_and_a: 21, capex: 29, sbc: 6, interest_expense: , other_adjustments: 0}
+  - {year: 2025, revenue: 676, net_income: 74, dividends: 16, buybacks_net: 11, equity_end: 533, d_and_a: 21, capex: 42, sbc: 8, interest_expense: , other_adjustments: 0}
+  - {year: 2026, revenue: 636, net_income: 56, dividends: 15, buybacks_net: 81, equity_end: 506, d_and_a: 23, capex: 40, sbc: 6, interest_expense: , other_adjustments: 0}
+
 assumptions:
-  normalized_owner_earnings: 68
+  normalized_owner_earnings: 57    # UNLEVERED [Inference]: weighted normal year, sales $664M x 11.4% = $76M, x 0.75; before interest on cash;
+                                   # equipment spending = depreciation; stock pay already a cost
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.25
-  growth_1_5: 0.04
-  growth_6_10: null
-  terminal_growth: 0.03
-  discount_rate: 0.1
-  reinvestment_roic: null
-  payout_ratio: 0.9
+  growth_1_5: 0.023
+  growth_6_10: 0.023
+  terminal_growth: 0.023
+  discount_rate: 0.10
+  reinvestment_roic:
+  payout_ratio: 0.83               # growth of 2.3% needs about 17% of profit at $0.60 per extra dollar of sales
   holding_years: 5
-  exit_ev_oe: 14
-  margin_of_safety: 0.3
-  buy_price_override: null
+  exit_ev_oe: 11
+  intrinsic_value_override: 56.38  # four weighted cases ($37, $53, $63, $82)
+  expected_return_override: -0.01  # weighted middle: -10%, -3%, +1%, +7% a year in the four cases
+  margin_of_safety: 0.30
+  buy_price_override:

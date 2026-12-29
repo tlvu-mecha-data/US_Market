@@ -133,7 +133,7 @@ cheapest, but its advantage is the least proven.
 | 1 | Birkenstock (BIRK) | $4.5B | $27.01 / $46.02 | **Full study done 2026-12-29: good, close to very good; wait. Fair value $29.50, buy price $20.65.** Added after the check below. Strong sandal brand; larger than the rest, US demand slowing |
 | 2 | Monarch Casino (MCRI) | $1.9B | $105.78 / $94.58 | **Full study done 2026-12-29: good, not very good; wait. Fair value $86, buy price $60.** Two strong casinos, no bank debt, steady buybacks; ~$80M builder lawsuit on appeal, possible Colorado casino tax rise |
 | 3 | Amerisafe (AMSF) | $0.33B | $17.69 / $18.29 | Insures dangerous jobs, 18% on equity for ten years; price war now, stock halved, dividend above last quarter's profit |
-| 4 | Lindsay (LNN) | $0.93B | $91.57 / $104.56 | Farm irrigation systems, net cash, near its low in a farm slump |
+| 4 | Lindsay (LNN) | $0.94B | $92.11 / $56.38 | **Full study done 2026-12-29: good, not great; wait. Fair value $56, buy price $39.47.** Second to Valley in US center pivots, more cash than debt; operating profit no higher than in FY2012-14, and one project customer was 12-13% of sales for two years |
 | 5 | SPS Commerce (SPSC) | $2.7B | $75.31 / $75.43 | Links suppliers to retailers, no debt; growth has slowed to ~6% |
 | 6 | Electromed (ELMD) | $0.2B | $24.97 / $27.66 | Lung-clearing vests, growing, no debt; new CEO Jan 1, depends on Medicare's price |
 | 7 | iRadimed (IRMD) | $1.1B | $87.89 / $54.15 | Only MRI-safe IV pump; superb business, expensive |
@@ -156,7 +156,7 @@ Dropping the yearly return target the same day raised most buy prices, and 17 na
 the list above. "Tested" values rerun `tools/valuation.py` with the plainer assumption named, everything else unchanged [Inference].
 
 **One earns a new full study: Birkenstock. Kaspi is an excellent business that already has one. The other 15 are cheap for a reason. None is called a buy here.**
-XPEL sits about 1% above its buy price. None of the next ten apart from Birkenstock is close; Lindsay is nearest, about 25% above.
+XPEL sits about 1% above its buy price. None of the next ten apart from Birkenstock is close; Lindsay looked nearest, about 25% above, until its full study the same day cut its buy price to $39.47.
 
 ### Good enough
 
