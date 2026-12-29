@@ -1,5 +1,19 @@
 
 
+## 2026-12-29 — BFAM (Bright Horizons) — full ten-year study (Duet), buy-price list: Watch, average business in two halves, buy $47.02 → $29.48, wait
+
+- Two verdicts: an average business overall (back-up care very good, child care centers weak); at $46.92 (Dec 29 close) wait. Fair value $45.36 (weak $22, slow $40, base $54, good $77), MOS 35% for floating debt, the UK regulator and open claims.
+- Why it looks cheap: down 54% this year, 9x its own adjusted profit, 95% of employers stay, back-up care sales up 13%.
+- Why it isn't: centers kept 9.9% of sales in 2019 and 3.2% in 2025. Occupancy is in the mid-60s percent, against 70-80% at mature centers in 2019. Each kept dollar earned about 5 cents since 2019. Normal profit is $240-265M, not $310M.
+- Why the number is lower: the old fair value let profit grow for ten years at no cost. Money added since 2014 earned about 14% after tax, since 2019 about 11%.
+- Against rivals: stronger than KinderCare (sales -1.7%, 3.5x debt) and G8 (57% full), and the only one with a large back-up business.
+- Missed on Dec 21: Ofsted found breaches at 69 of 172 UK nurseries and plans a condition on the registration. The company's August report doesn't mention the June notice.
+- Management: $558M of buybacks at ~$72 in nine months, mostly borrowed; bonuses leave out write-offs.
+- Lesson: when a company has a great part and a weak part, ask what each earns on new money. The average hides both.
+- Lesson: search the regulator's own news page for the company's name. The notice was public four months before the company spoke of it.
+- To learn from: if centers earn 5% or more in 2027 and the UK condition is light, this was too careful; the base case is $54.
+- Review: Q4 2026 results, about mid-February 2027.
+
 ## 2026-12-29 — SDHC (Smith Douglas Homes) — full study (Duet), buy price watch file: Watch at $6.67 → Too hard, reference price $4.09
 
 - Two verdicts: a below-average business now (it was very good in 2021–23); at $6.76 too hard, don't buy. Fair value $6.82 (weak $1.29, good $18.45), MOS 40%.
