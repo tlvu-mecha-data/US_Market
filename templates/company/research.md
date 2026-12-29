@@ -97,7 +97,6 @@
 - EV now: ... → EV/OE ...x (history: low ... / median ... / high ...; industry: ...)
 - Assumptions: growth ...%, reinvestment ROIC ...%, exit EV/OE ...x, discount rate ...%
 - Intrinsic value: ... USD/share; margin of safety ...% → ... USD/share
-- Highest price for 20% a year: ... USD/share
 - **Buy price: ... USD/share** (details: `valuation.md`)
 
 ## 7. Decision and what would change it

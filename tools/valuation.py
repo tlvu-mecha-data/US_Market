@@ -5,6 +5,9 @@ Usage:
     python3 tools/valuation.py industries/<industry>/<TICKER>/valuation.yaml           # print the report
     python3 tools/valuation.py industries/<industry>/<TICKER>/valuation.yaml --write   # also write valuation.md next to it
 
+Buy price = intrinsic (fair) value x (1 - margin of safety). There is no return target: the owner dropped the old
+20%-a-year test on 2026-12-29. An old `target_return` line in a valuation.yaml is ignored.
+
 Method: methodology/03_valuation.md. Quality tests (ROE on beginning equity, retained earnings test):
 methodology/08_buffett_letter_lessons.md.
 
@@ -23,7 +26,6 @@ import yaml
 # [Guess] low 25% / medium 30% / high 40%; floor 25% (warning below it). Confirm with the person.
 MOS_BY_RISK = {"low": 0.25, "medium": 0.30, "high": 0.40}
 MOS_FLOOR = 0.25
-TARGET_RETURN = 0.20          # expected annual return the person wants
 RETAINED_HURDLE = 0.20        # each $1 retained must add at least $0.20 of yearly earnings
 ROE_HURDLE = 0.15             # [Guess] warning level for average ROE on beginning equity
 
@@ -203,7 +205,8 @@ def intrinsic_ev(oe0: float, g1: float, g2: float, gt: float, r: float) -> float
 
 
 def ev_for_return(oe0: float, g1: float, payout: float, n: int, exit_mult: float, h: float) -> float:
-    """Highest EV to pay today to earn h a year: receive OE x payout yearly, sell at OE_n x exit multiple."""
+    """EV today that earns h a year: receive OE x payout yearly, sell at OE_n x exit multiple. Used only to work out
+    the expected return at today's price, which is shown for information and does not set the buy price."""
     pv, oe = 0.0, oe0
     for t in range(1, n + 1):
         oe *= 1 + g1
@@ -217,9 +220,26 @@ def distribution_ratio(a: dict, g1: float, warnings: list[str]) -> float:
         return max(0.0, min(1.0, 1 - g1 / roic))
     p = g(a, "payout_ratio")
     if p is None:
-        warnings.append("No reinvestment_roic or payout_ratio: using a 50% payout for the return test.")
+        warnings.append("No reinvestment_roic or payout_ratio: using a 50% payout for the expected return.")
         return 0.5
     return float(p)
+
+
+def fair_value(block: dict, computed: float, warnings: list[str]) -> float:
+    """The tool's own figure, unless a full study gave a more careful fair value (`intrinsic_value_override`)."""
+    fixed = g(block, "intrinsic_value_override")
+    if fixed is None:
+        return computed
+    warnings.append(f"Fair value set by hand to {usd(float(fixed))} from the full study (this tool's own figure is {usd(computed)}). "
+                    "The sensitivity table below uses the tool's own method.")
+    return float(fixed)
+
+
+def vs_value(price: float, iv: float) -> str:
+    if iv <= 0:
+        return "fair value ≤ 0"
+    d = price / iv - 1
+    return f"{pct(abs(d))} {'above' if d > 0 else 'below'} fair value"
 
 
 def margin_of_safety(data: dict, block: dict, warnings: list[str]) -> float:
@@ -259,18 +279,15 @@ def value_operating(data: dict) -> tuple[dict, str]:
     r = float(g(a, "discount_rate", 0.10))
     n = int(g(a, "holding_years", 5))
     exit_mult = float(g(a, "exit_ev_oe", 15))
-    h = float(g(a, "target_return", TARGET_RETURN))
     mos = margin_of_safety(data, a, warnings)
     payout = distribution_ratio(a, g1, warnings)
 
     def per_share(ev_val: float) -> float:
         return (ev_val - ev["claims"]) / ev["shares"]
 
-    iv = per_share(intrinsic_ev(oe0, g1, g2, gt, r))
+    iv = fair_value(a, per_share(intrinsic_ev(oe0, g1, g2, gt, r)), warnings)
     p_mos = iv * (1 - mos)
-    p_ret = per_share(ev_for_return(oe0, g1, payout, n, exit_mult, h))
-    buy = min(p_mos, p_ret)
-    buy_rule = buy
+    buy = buy_rule = p_mos
     fixed = g(a, "buy_price_override")
     if fixed is not None:
         fixed = float(fixed)
@@ -285,7 +302,7 @@ def value_operating(data: dict) -> tuple[dict, str]:
 
     res = {
         "ticker": data.get("ticker"), "type": "operating", "price": ev["price"], "intrinsic_value": iv,
-        "buy_price": buy, "price_after_mos": p_mos, "price_for_target_return": p_ret,
+        "buy_price": buy, "price_after_mos": p_mos,
         "expected_return_at_price": irr, "ev_oe": ev["ev"] / oe0 if oe0 > 0 else None, "owner_earnings": oe0,
         "margin_of_safety": mos, "roe_avg": q["roe_avg"], "payout": q["payout"],
         "retained_earnings_return": (q["retained_test"] or {}).get("return"),
@@ -318,27 +335,25 @@ def value_operating(data: dict) -> tuple[dict, str]:
     body.append(f"- Owner earnings growth: years 1–5 {pct(g1)}, years 6–10 {pct(g2)}, terminal {pct(gt)}")
     body.append(f"- Discount rate for intrinsic value: {pct(r)}")
     body.append(f"- Hold {n} years, exit EV/OE {exit_mult:.1f}x, share of OE paid out or kept as cash {pct(payout, 0)}")
-    body.append(f"- Target return {pct(h, 0)} a year, margin of safety {pct(mos, 0)} (risk: {data.get('risk')})\n")
+    body.append(f"- Margin of safety {pct(mos, 0)} (risk: {data.get('risk')})\n")
     body.append("## Result\n")
     body.append("| Item | Value |\n|---|---|")
-    body.append(f"| Intrinsic value per share | {usd(iv)} |")
-    body.append(f"| After {pct(mos, 0)} margin of safety | {usd(p_mos)} |")
-    body.append(f"| Highest price for {pct(h, 0)} a year | {usd(p_ret)} |")
+    body.append(f"| Intrinsic (fair) value per share | {usd(iv)} |")
+    body.append(f"| Margin of safety | {pct(mos, 0)} |")
     if fixed is not None:
         body.append(f"| Rule-based buy price | {usd(buy_rule)} |")
         body.append(f"| **Buy price (manual)** | **{usd(buy)}** |")
     else:
-        body.append(f"| **Buy price** | **{usd(buy)}** |")
-    body.append(f"| Price now | {usd(ev['price'])}: {gap(ev['price'], buy)} |")
-    body.append(f"| Expected return at today's price | {pct(irr)} |\n")
-    body.append(f"## Sensitivity: highest price for {pct(h, 0)} a year\n")
+        body.append(f"| **Buy price** (fair value less the margin) | **{usd(buy)}** |")
+    body.append(f"| Price now | {usd(ev['price'])}: {gap(ev['price'], buy)}; {vs_value(ev['price'], iv)} |")
+    body.append(f"| Expected return at today's price (information only) | {pct(irr)} |\n")
+    body.append("## Sensitivity: fair value per share before the margin of safety\n")
     gs = [g1 + d for d in (-0.04, -0.02, 0.0, 0.02, 0.04)]
-    ms = [max(1.0, exit_mult + d) for d in (-6, -3, 0, 3, 6)]
-    body.append("| g1 \\ exit EV/OE | " + " | ".join(f"{m:.0f}x" for m in ms) + " |")
-    body.append("|---|" + "---|" * len(ms))
+    rs = [x for x in (r - 0.02, r - 0.01, r, r + 0.01, r + 0.02) if x > gt + 0.02]
+    body.append("| Growth yrs 1–5 \\ discount rate | " + " | ".join(pct(x) for x in rs) + " |")
+    body.append("|---|" + "---|" * len(rs))
     for gg in gs:
-        pp = distribution_ratio(a, gg, []) if g(a, "reinvestment_roic") else payout
-        body.append(f"| {pct(gg, 0)} | " + " | ".join(usd(per_share(ev_for_return(oe0, gg, pp, n, m, h))) for m in ms) + " |")
+        body.append(f"| {pct(gg)} | " + " | ".join(usd(per_share(intrinsic_ev(oe0, gg, g2, gt, x))) for x in rs) + " |")
     body.append("")
     if warnings:
         L += ["> **Warnings:**"] + [f"> - {w}" for w in warnings] + [""]
@@ -358,7 +373,6 @@ def value_financial(data: dict) -> tuple[dict, str]:
     gt = float(g(f, "terminal_growth", 0.03))
     n = int(g(f, "holding_years", 5))
     exit_pb = float(g(f, "exit_pb", 1.2))
-    h = float(g(f, "target_return", TARGET_RETURN))
     mos = margin_of_safety(data, f, warnings)
     if r <= gt:
         raise ValueError("discount_rate must be above terminal_growth")
@@ -375,16 +389,22 @@ def value_financial(data: dict) -> tuple[dict, str]:
         g2 = float(g(f, "growth_6_10", (g1 + gt) / 2))
         if max(g1, g2, gt) >= roe:
             raise ValueError("growth must be below sustainable_roe")
-        iv, e = 0.0, eps0
+
+    def model_value(roe_: float, r_: float, eps_: float | None) -> float | None:
+        if not two_stage:
+            return bvps * (roe_ - gt) / (r_ - gt)
+        if max(g1, g2, gt) >= roe_:
+            return None
+        v, e = 0.0, eps_
         for t in range(1, 11):
             gr = g1 if t <= 5 else g2
             e *= 1 + gr
-            iv += e * (1 - gr / roe) / (1 + r) ** t
-        iv += e * (1 + gt) * (1 - gt / roe) / (r - gt) / (1 + r) ** 10
-        fair_pb = iv / bvps
-    else:
-        fair_pb = gordon_pb
-        iv = bvps * fair_pb
+            v += e * (1 - gr / roe_) / (1 + r_) ** t
+        return v + e * (1 + gt) * (1 - gt / roe_) / (r_ - gt) / (1 + r_) ** 10
+
+    iv = model_value(roe, r, eps0)
+    fair_pb = iv / bvps
+    iv = fair_value(f, iv, warnings)
     p_mos = iv * (1 - mos)
 
     def price_for(x: float, roe_=roe, pb_=exit_pb) -> float:
@@ -394,12 +414,11 @@ def value_financial(data: dict) -> tuple[dict, str]:
             bv *= 1 + roe_ * keep
         return pv + bv * pb_ / (1 + x) ** n
 
-    p_ret = price_for(h)
-    buy = min(p_mos, p_ret)
+    buy = p_mos
     irr = solve_decreasing(price_for, price)
     res = {
         "ticker": data.get("ticker"), "type": "financial", "price": price, "intrinsic_value": iv, "buy_price": buy,
-        "price_after_mos": p_mos, "price_for_target_return": p_ret, "expected_return_at_price": irr,
+        "price_after_mos": p_mos, "expected_return_at_price": irr,
         "pb": price / bvps, "bvps": bvps, "margin_of_safety": mos, "roe_avg": q["roe_avg"], "payout": q["payout"],
         "retained_earnings_return": (q["retained_test"] or {}).get("return"),
     }
@@ -420,18 +439,18 @@ def value_financial(data: dict) -> tuple[dict, str]:
         body.append(f"| Cross-check: one-stage P/B = (ROE − g) / (r − g) | {gordon_pb:.2f}x → {usd(bvps * gordon_pb)} |")
     else:
         body.append(f"| Fair P/B | {fair_pb:.2f}x |")
-    body.append(f"| Intrinsic value per share | {usd(iv)} |")
-    body.append(f"| After {pct(mos, 0)} margin of safety | {usd(p_mos)} |")
-    body.append(f"| Highest price for {pct(h, 0)} a year (hold {n} years, exit P/B {exit_pb:.2f}x) | {usd(p_ret)} |")
-    body.append(f"| **Buy price** | **{usd(buy)}** ({gap(price, buy)}) |")
-    body.append(f"| Expected return at today's price | {pct(irr)} |\n")
-    body.append(f"## Sensitivity: highest price for {pct(h, 0)} a year\n")
+    body.append(f"| Intrinsic (fair) value per share | {usd(iv)} |")
+    body.append(f"| Margin of safety | {pct(mos, 0)} |")
+    body.append(f"| **Buy price** (fair value less the margin) | **{usd(buy)}** ({gap(price, buy)}; {vs_value(price, iv)}) |")
+    body.append(f"| Expected return at today's price (information only; hold {n} years, exit P/B {exit_pb:.2f}x) | {pct(irr)} |\n")
+    body.append("## Sensitivity: fair value per share before the margin of safety\n")
     roes = [roe + d for d in (-0.04, -0.02, 0.0, 0.02, 0.04)]
-    pbs = [max(0.3, exit_pb + d) for d in (-0.4, -0.2, 0.0, 0.2, 0.4)]
-    body.append("| ROE \\ exit P/B | " + " | ".join(f"{p:.1f}x" for p in pbs) + " |")
-    body.append("|---|" + "---|" * len(pbs))
+    rs = [x for x in (r - 0.02, r - 0.01, r, r + 0.01, r + 0.02) if x > gt + 0.02]
+    body.append("| ROE \\ discount rate | " + " | ".join(pct(x) for x in rs) + " |")
+    body.append("|---|" + "---|" * len(rs))
     for rr in roes:
-        body.append(f"| {pct(rr, 0)} | " + " | ".join(usd(price_for(h, rr, p)) for p in pbs) + " |")
+        cells = [model_value(rr, x, eps0 * rr / roe if two_stage else None) for x in rs]
+        body.append(f"| {pct(rr)} | " + " | ".join(usd(c) for c in cells) + " |")
     body.append("")
     if warnings:
         L += ["> **Warnings:**"] + [f"> - {w}" for w in warnings] + [""]

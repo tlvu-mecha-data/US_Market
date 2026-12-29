@@ -16,7 +16,7 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from valuation import gap, load, pct, usd, value  # noqa: E402
+from valuation import gap, load, pct, usd, value, vs_value  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WATCHLIST_MD = ROOT / "portfolio" / "watchlist.md"
@@ -65,7 +65,7 @@ def table(items: list[dict], errors: list[str]) -> str:
             continue
         grp.sort(key=lambda x: x["price"] / x["buy_price"] if x["buy_price"] > 0 else 9e9)
         L.append(f"### {STATUS_NAMES[st]}\n")
-        L.append("| | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Expected return | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |")
+        L.append("| | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Price vs intrinsic value | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |")
         L.append("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
         for x in grp:
             flag = "✅" if x["price"] <= x["buy_price"] else ""
@@ -73,7 +73,7 @@ def table(items: list[dict], errors: list[str]) -> str:
             L.append(f"| {flag} | [{x['ticker']}](../{x['path']}/research.md) | {x['industry']} | {x['tailwind'] or '—'} | "
                      f"{usd(x['price'])} | {x.get('price_date') or '—'} | {usd(x['intrinsic_value'])} | **{usd(x['buy_price'])}** | "
                      f"{gap(x['price'], x['buy_price']).replace('price is ', '').replace(' the buy price', '')} | "
-                     f"{pct(x.get('expected_return_at_price'))} | {pct(x.get('roe_avg'))} | "
+                     f"{vs_value(x['price'], x['intrinsic_value']).replace(' fair value', '')} | {pct(x.get('roe_avg'))} | "
                      f"{pct(x.get('retained_earnings_return'))} | {mult} | {x.get('updated') or '—'} |")
         L.append("")
     nv = [x for x in items if x["status"] in ("hold", "watch", "researching") and x.get("not_valued")]

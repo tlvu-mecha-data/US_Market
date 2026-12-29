@@ -20,8 +20,10 @@ Read `methodology/` before researching any company. The rules that must not be b
 7. **Avoid companies with issues.** Dishonest management or a serious red flag → **Too hard**, however cheap.
 8. **Cyclicals** can be fine if they are low-cost producers and keep the balance sheet strong before downturns. Value them on
    owner earnings **normalised over the cycle**, never on peak earnings.
-9. **Margin of safety 30%** by default, adjusted by risk (low 25%, high 40%+). **Target return 20% a year.** Buy price is the
-   lower of (a) intrinsic value × (1 − margin of safety) and (b) the highest price that still returns 20% a year.
+9. **A good business at a good price.** First judge the business against its own industry; quality comes before cheapness. Then
+   **buy price = intrinsic (fair) value × (1 − margin of safety)**, margin **30%** by default, adjusted by risk (low 25%, high 40%+).
+   There is **no yearly return target**: the owner dropped the old "20% a year" test on 2026-12-29, because every industry is
+   different. Don't bring it back. (Rule 5, 20 cents per $1 kept, is a different test and stays.)
 10. **Valuation by EV / owner earnings.** Stock-based compensation is a cost: deduct it and use diluted shares.
 11. Banks, insurers, brokers: P/B tied to sustainable ROE; for a bank, first check that ROE against the ROA it has really kept (`methodology/03_valuation.md`, `06_banks.md`).
 

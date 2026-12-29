@@ -30,7 +30,7 @@ Score each line: ✅ pass · ⚠️ unsure · ❌ fail. One ❌ in A–C is a se
 14. **Simple** business, slow-changing industry?
 15. Is the trouble **temporary** (high uncertainty) rather than **permanent** decline (high risk)?
 16. **"Heads I win, tails I don't lose much"** — how much do we lose in the bad case vs the buy price?
-17. Big discount to intrinsic value? (Pabrai often wants ≤ ~50% of value; this repo needs ≥ 30% and 20% a year.)
+17. Big discount to intrinsic value? (Pabrai often wants ≤ ~50% of value; this repo needs about 30%, more for high risk.)
 18. Could value double in 2–3 years?
 
 ## E. Process and behaviour

@@ -27,7 +27,7 @@ for t, a in A.items():
            "assumptions": {"normalized_owner_earnings": a["oe"], "normalize_years": 2, "maintenance_capex_factor": 1.1,
                            "add_back_interest": False, "tax_rate": 0.22, "growth_1_5": a["g"], "growth_6_10": None,
                            "terminal_growth": 0.03, "discount_rate": 0.10, "reinvestment_roic": None, "payout_ratio": a["payout"],
-                           "holding_years": 5, "exit_ev_oe": a["exit"], "target_return": 0.20, "margin_of_safety": a["mos"],
+                           "holding_years": 5, "exit_ev_oe": a["exit"], "margin_of_safety": a["mos"],
                            "buy_price_override": None}}
     p = ROOT / "industries" / out["industry"] / t / "valuation.yaml"
     p.parent.mkdir(parents=True, exist_ok=True)

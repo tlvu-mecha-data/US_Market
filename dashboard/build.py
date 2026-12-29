@@ -43,7 +43,7 @@ NEAR_BAND = 0.10
 
 NUMERIC = [
     "roe_avg_5y", "bvps", "payout_ratio", "intrinsic_value", "buy_price",
-    "price", "margin_of_safety", "expected_return_at_price",
+    "price", "margin_of_safety",
     "retained_earnings_return",
 ]
 
@@ -115,6 +115,9 @@ def load_rows(csv_path: Path):
             else:
                 row["gap"] = None
                 row["drop_needed"] = None
+            row.pop("expected_return_at_price", None)  # kept in the CSV, not shown
+            value = row["intrinsic_value"]
+            row["value_gap"] = row["price"] / value - 1 if row["price"] and value and value > 0 else None
             row["is_guess"] = "guess" in (row.get("notes") or "").lower()
             row["zone"] = classify(row)
             rows.append(row)

@@ -1,7 +1,7 @@
 # US Stock Research — Value Investing
 
 Research, valuation and tracking of US stocks the **Buffett – Munger** way: buy part of a great, easy-to-understand business
-run by honest people, at a price with a **30% margin of safety** (adjusted by risk) and an expected **20% a year**.
+run by honest people, at a good price with a **30% margin of safety** (adjusted by risk).
 Same workflow as the owner's Vietnam market repo, adapted to US filings and SEC data.
 
 ## Rules in one screen
@@ -13,7 +13,7 @@ Same workflow as the owner's Vietnam market repo, adapted to US filings and SEC 
 - **Retained earnings** are only good if each $1 kept earns **at least $0.20 a year**.
 - **Tailwind industries first**, headwind industries later.
 - **Avoid companies with issues** (`methodology/04_red_flags.md`).
-- Buy price = min(intrinsic value × (1 − margin of safety), highest price for 20% a year).
+- Buy price = intrinsic (fair) value × (1 − margin of safety). No yearly return target (the old 20%-a-year test was dropped 2026-12-29).
 
 ## Quick start
 
@@ -60,7 +60,7 @@ Owner earnings = Net income + D&A − Maintenance capex − ΔWorking capital �
 EV             = Market cap + Debt + Leases − Excess cash + Minority interest − Non-operating assets
 ROE (year t)   = Net income(t) / Equity at end of year (t−1)
 $ per $1 kept  = (Net income last − Net income first) / Σ (Net income − Dividends − Net buybacks)   ≥ 0.20
-Buy price      = min( Intrinsic value × (1 − Margin of safety) ; Price for 20% a year )
+Buy price      = Intrinsic (fair) value × (1 − Margin of safety)
 ```
 
 ## Data

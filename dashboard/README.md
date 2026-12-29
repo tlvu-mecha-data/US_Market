@@ -21,11 +21,15 @@ The dashboard does not value companies. Buy prices come from the valuation engin
 | bvps, payout_ratio | book value per share, payout ratio |
 | risk | low / medium / high |
 | intrinsic_value | value per share from the engine |
-| buy_price | price for the 20% target return with margin of safety. If empty, derived as `intrinsic_value × (1 − margin_of_safety)` and flagged "derived" |
+| buy_price | intrinsic (fair) value less the margin of safety. If empty, derived as `intrinsic_value × (1 − margin_of_safety)` and flagged "derived" |
 | margin_of_safety | optional; defaults 25% low, 30% medium, 40% high risk (guess, change in `build.py`) |
 | price, price_date | latest price and its date |
 | status | watch / hold / too_hard / rejected |
-| expected_return_at_price, retained_earnings_return | optional, shown with a check when ≥ 20% |
+| retained_earnings_return | optional, shown with a check when each $1 kept earned ≥ 20 cents a year |
+| expected_return_at_price | in the CSV for information; the dashboard does not show it |
 | notes, too_hard_reason | free text; the word "guess" in notes adds a guess badge |
 
 Zones: **Buy zone** price ≤ buy price; **Near** within 10% above it; **Wait** otherwise.
+
+The page also shows **Price vs value** (today's price against fair value). There is no yearly return target: the owner dropped the
+20%-a-year rule on 2026-12-29.

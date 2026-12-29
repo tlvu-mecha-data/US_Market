@@ -60,10 +60,10 @@ EV = Market cap (price × diluted shares)
 - Cash held overseas or trapped by regulation (insurers, banks' subsidiaries) is not excess cash.
 
 **EV/OE** = EV / normalised owner earnings. The inverse **OE/EV** is the owner earnings yield, comparable to the 10-year
-Treasury yield and to the 20% target.
+Treasury yield.
 
-Rule of thumb for 20% a year: expected return ≈ **OE yield + growth of OE per share + change in the multiple**.
-Example: OE yield 6% + growth 10% + flat multiple ≈ 16% → not enough; wait for a lower price.
+Rule of thumb: expected return ≈ **OE yield + growth of OE per share + change in the multiple**. Useful to compare companies in the
+same industry; it is not a hurdle.
 
 ## 3. Intrinsic value
 
@@ -73,26 +73,39 @@ Discount 10 years of owner earnings in two stages plus a terminal value:
 - Years 6–10: `growth_6_10` (default: average of `growth_1_5` and `terminal_growth`).
 - Terminal value: Gordon growth with `terminal_growth` (default 3%).
 - Discount rate `discount_rate` default **10%** [Guess: US cost of equity, about the 10-year Treasury plus an equity premium].
-  **Do not** use 20% as the discount rate for intrinsic value. 20% is the return hurdle, checked separately in section 4.
+  Use a higher rate where the country or the business is riskier, and say why.
 
 Equity value = intrinsic EV − (debt − excess cash + minority interest − non-operating assets).
 
-## 4. 20% a year return test
+## 4. Expected return (information only)
+
+The tool still works out what a buyer at today's price might earn. It does **not** set the buy price.
 
 Buy today, hold N years (default 5):
 - Owner earnings grow at `growth_1_5`; each year the part **paid out or kept as cash** = OE × payout
   (with `reinvestment_roic`: payout = 1 − growth / ROIC; the rest is reinvested to create the growth).
 - Sell in year N at `exit_ev_oe` (conservative: ≤ the company's own 10-year median and the industry's).
-- The tool reports the expected return at today's price and the **highest price for 20% a year**.
+- The tool reports the expected return at today's price.
 
 ## 5. Buy price
 
 ```
-Buy price = min( Intrinsic value per share × (1 − margin of safety) ,  Highest price for 20% a year )
+Buy price = Intrinsic (fair) value per share × (1 − margin of safety)
 ```
 
 Margin of safety by `risk`: low 25%, medium 30% (default), high 40% [Guess: confirm with the person]. Override with
 `margin_of_safety`, never below 25% without writing why.
+
+**Changed 2026-12-29:** the owner dropped the old second test (the highest price that still returned 20% a year). It used to set the
+price for about three quarters of the list. Older write-ups, `cases*.py` files and Claude Docs still mention it; that is history. Don't
+copy it into new work, and leave `target_return` out of `valuation.yaml` (the tool ignores it).
+
+Fair value alone now sets the price, so check what the old test used to catch:
+- **Cash inside the company** is counted in full by the tool. If owners can't get it soon, count less.
+- **One-time gains, boom years, share pay, currency, money spent buying companies**: out of normal owner earnings.
+- **Heavy debt**: a small change in the value of the business moves the share value a lot. Raise the margin or use Too hard.
+- **Discount rate**: 10% is for a US business of normal risk.
+- If a full study's own model gives a more careful fair value than the tool, put it in `intrinsic_value_override` with the reason.
 
 ## 6. Financial companies (banks, insurers, brokers)
 
@@ -105,7 +118,7 @@ Intrinsic value per share = book value per share × fair P/B
 
 - Sustainable ROE must reflect **credit quality through the cycle** (normalised charge-offs, reserve adequacy, unrealised losses
   on held-to-maturity securities). Deduct missing reserves from book value.
-- Return test: book value grows at ROE × retention, dividends are received, sell at `exit_pb`.
+- Expected return (information only): book value grows at ROE × retention, dividends are received, sell at `exit_pb`.
 - The one-stage formula assumes the company grows only at `terminal_growth` from today. For a high-ROE financial that still
   grows fast (American Express), it undervalues the business. Then fill `eps_normalized` and `growth_1_5` (and optionally
   `growth_6_10`): the tool discounts 10 years of earnings in two stages plus a terminal value, paying out each year what

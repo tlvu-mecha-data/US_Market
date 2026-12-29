@@ -103,12 +103,12 @@ tr:last-child td { border-bottom: 0; }
         <th data-k="industry">Industry</th>
         <th data-k="price" class="num">Price</th>
         <th data-k="buy_price" class="num">Buy price</th>
-        <th data-k="intrinsic_value" class="num">Value</th>
+        <th data-k="intrinsic_value" class="num" title="Fair value per share">Fair value</th>
+        <th data-k="value_gap" class="num" title="Today's price against fair value">Price vs value</th>
         <th data-k="gap" class="num" title="How far the price is from the buy price">Gap</th>
         <th data-k="gap">Price vs buy price</th>
         <th data-k="roe_avg_5y" class="num" title="5-year average ROE on beginning-of-year equity">ROE</th>
-        <th data-k="retained_earnings_return" class="num" title="Earnings gained per $1 retained, per year (want 20%+)">Per $1 kept</th>
-        <th data-k="expected_return_at_price" class="num" title="Expected annual return if bought at today's price (target 20%)">Return now</th>
+        <th data-k="retained_earnings_return" class="num" title="Yearly earnings gained per $1 the company kept (want 20 cents or more)">Per $1 kept</th>
         <th data-k="risk">Risk</th>
       </tr></thead>
       <tbody></tbody>
@@ -117,7 +117,7 @@ tr:last-child td { border-bottom: 0; }
   </div>
   <div class="legend">
     <span><svg width="26" height="10"><rect width="26" height="10" rx="2" fill="var(--good-tint)"/></svg>Buy zone (price at or under buy price)</span>
-    <span><svg width="4" height="14"><rect width="2" height="14" x="1" fill="var(--value-mark)"/></svg>Intrinsic value</span>
+    <span><svg width="4" height="14"><rect width="2" height="14" x="1" fill="var(--value-mark)"/></svg>Fair value</span>
     <span><svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="var(--mark)" stroke="var(--surface-1)" stroke-width="2"/></svg>Current price</span>
     <span><span class="badge guess">guess</span> inputs marked as guesses, check before acting</span>
   </div>
@@ -133,11 +133,12 @@ tr:last-child td { border-bottom: 0; }
 
   <h2>How to read this</h2>
   <p class="method">
-    <b>Buy price</b> comes from each company's valuation file: the price that gives the 20% target annual return,
-    with the margin of safety for its risk level (30% by default; lower for low-risk, higher for high-risk).
-    <b>Buy zone</b> means today's price is at or below the buy price. <b>Near</b> means within <span id="band"></span> above it.
+    <b>Fair value</b> is what the business is worth per share in its valuation file.
+    <b>Buy price</b> is fair value less a margin of safety for its risk level (30% by default; lower for low-risk, higher for high-risk).
+    <b>Buy zone</b> means today's price is at or below the buy price. It is a list to look at again, not a list to buy: many files are
+    short first looks, so check the business and the numbers first. <b>Near</b> means within <span id="band"></span> above it.
     <b>ROE</b> uses equity at the start of the year. <b>Per $1 kept</b> is how much extra yearly profit each retained dollar produced; the bar is 20 cents.
-    <b>Return now</b> is the expected yearly return if bought at today's price. Tailwind industries are listed first. Hover a bar or company for its notes.
+    <b>Price vs value</b> is how far today's price is under or over fair value. Tailwind industries are listed first. Hover a bar or company for its notes.
   </p>
 <div id="tip" role="tooltip"></div>
 </div>
@@ -213,6 +214,11 @@ function gapText(r) {
   return `needs \u2212${pct(r.drop_needed)}`;
 }
 
+function valueText(r) {
+  if (r.value_gap == null) return "\u2014";
+  return `${pct(Math.abs(r.value_gap))} ${r.value_gap <= 0 ? "under" : "over"}`;
+}
+
 function sortRows(rows) {
   const k = state.sortKey;
   if (!k) {
@@ -238,7 +244,6 @@ function render() {
     && (!state.zone || r.zone === state.zone)));
   $("#watch tbody").innerHTML = rows.map((r, i) => {
     const z = ZONES[r.zone];
-    const ret = r.expected_return_at_price;
     const rer = r.retained_earnings_return;
     return `<tr data-i="${i}">
       <td><span class="status z-${r.zone}"><span class="dot"></span>${z.icon} ${z.label}</span>${r._holding ? '<span class="badge">held</span>' : ""}</td>
@@ -247,11 +252,11 @@ function render() {
       <td class="num">${money(r.price)}</td>
       <td class="num"><b>${money(r.buy_price)}</b>${r.buy_price_derived ? '<span class="badge" title="Derived as value \u00D7 (1 \u2212 margin of safety)">derived</span>' : ""}</td>
       <td class="num">${money(r.intrinsic_value)}</td>
+      <td class="num">${valueText(r)}</td>
       <td class="num">${gapText(r)}</td>
       <td class="bar">${bar(r)}</td>
       <td class="num">${pct(r.roe_avg_5y)}</td>
       <td class="num">${rer == null ? "\u2014" : (rer >= 0.2 ? "\u2714 " : "\u2716 ") + pct(rer)}</td>
-      <td class="num">${ret == null ? "\u2014" : (ret >= 0.2 ? "\u2714 " : "") + pct(ret, 1)}</td>
       <td>${esc(r.risk || "\u2014")}${r.margin_of_safety != null ? `<span class="badge" title="Margin of safety">${pct(r.margin_of_safety)} MoS</span>` : ""}</td>
     </tr>`;
   }).join("");
@@ -270,7 +275,7 @@ function render() {
 function showTip(e, r) {
   const t = $("#tip");
   t.innerHTML = `<b>${esc(r.ticker)} \u00B7 ${ZONES[r.zone].label}</b>
-    Price ${money(r.price)}<br>Buy price ${money(r.buy_price)}<br>Intrinsic value ${money(r.intrinsic_value)}<br>
+    Price ${money(r.price)}<br>Buy price ${money(r.buy_price)}<br>Fair value ${money(r.intrinsic_value)}<br>
     ${r.gap == null ? "" : r.gap <= 0 ? `${pct(-r.gap, 1)} below buy price` : `Price must fall ${pct(r.drop_needed, 1)}`}
     ${r.notes ? `<br><span style="color:var(--text-secondary);white-space:normal;display:inline-block;max-width:260px">${esc(r.notes)}</span>` : ""}
     ${r.price_date ? `<br><span style="color:var(--text-secondary)">price ${esc(r.price_date)}</span>` : ""}`;

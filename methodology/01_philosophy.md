@@ -55,9 +55,11 @@ Cyclicals (semiconductors, chemicals, energy, homebuilders, airlines…) can be 
 
 Value them with owner earnings **averaged over the cycle (5–10 years)**. Beware the lowest P/E at the peak of earnings.
 
-## 7. Margin of safety and target return
+## 7. A good business at a good price
 
-- **Target: 20% a year.** That is a high bar → be patient, trade rarely.
+- **The business comes first.** Compare it with others in its own industry: advantage, balance sheet, management that looks after shareholders.
+- **Then the price.** Fair value less a margin of safety. No yearly return target: the owner dropped the old 20%-a-year test on
+  2026-12-29, because every industry is different.
 - **Margin of safety: 30% preferred**, adjusted for risk:
 
 | Business risk | Typical traits | Margin of safety |
@@ -66,7 +68,7 @@ Value them with owner earnings **averaged over the cycle (5–10 years)**. Bewar
 | Medium | Good business with mild cycles or some customer concentration | 30% (default) |
 | High | Strongly cyclical, leveraged, commodity or policy dependent | 40%+ |
 
-- Buy price = **min**( intrinsic value × (1 − margin of safety) ; highest price that still returns 20% a year ).
+- Buy price = intrinsic (fair) value × (1 − margin of safety).
 
 ## 8. Avoid companies with issues
 
