@@ -6605,3 +6605,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a wholesale bank, search the borrower's own filings. Panama's report to the SEC gave the loan terms that the bank's papers left out.
 - To learn from: if the Panama loan is repaid on time and the lending margin holds above 2.1% with lower US rates, this was too careful; that is worth about $80-95.
 - Review: Q4 2026 results, February 2027.
+
+## 2026-12-29 — SPSC (SPS Commerce) — full ten-year study (Duet), small quality list: Watch, good business, buy $52.80 → $48.86, wait
+
+- Two verdicts: a good business, not a very good one; at $76.19 (close Dec 29) wait. Fair value $69.80 (weak $40, slow $68, base $81, good $100), MOS 30%.
+- Why it looks good: retailers' rules bring it suppliers, no customer above 1% of sales, profit every year since 2015, no debt, operating margin 20% last quarter against 14-16% in 2019-25.
+- Why not at fair value: supplier customers are flat (46,900 to 46,700 in nine months). Own growth fell from ~15% in 2024 to ~7%. It now rests on bigger bills while tools built with AI start at $149-189 a month.
+- Against rivals: Descartes also grows by buying, but its margin rose from 21% to 29% since FY2021 while SPS's stood still until 2025. OpenText is cheaper with $5.8B of debt. TrueCommerce, Cleo and Orderful publish no sales.
+- Money: ~$800M of purchases since 2016. SupplyPike and Carbon6 cost $416M; part of Carbon6 was sold for $9.5M after 16 months. ~11% on equity. 40 cents per kept dollar, but 17 once shares given for purchases count.
+- Buybacks: $115M at $119 in 2025, too dear; $150M at $64 in 2026, below fair value. Managers and directors own under 1%.
+- Why the number is lower: the old one gave growth away for free. Growth is now charged at 60 cents per added dollar of sales; the past really cost $1.29. Better margins won part of it back.
+- Not counted: GTCR was reported in talks in September; no deal since. At 12-14x cash profit a bid would be about $95-110.
+- Lesson: when a company says "underlying growth", check what it leaves out. SPS's 8-9% leaves out a weak business it still owns; counting it gives ~7%.
+- To learn from: if supplier customers grow again and paid AI helpers sell in 2027, this was too careful; that is worth about $100.
+- Review: October-December 2026 results, mid-February 2027.

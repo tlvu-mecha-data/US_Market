@@ -380,7 +380,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ESP](../industries/tech_hardware/ESP/research.md) | tech_hardware | tailwind | $42.50 | 2026-12-28 | $49.37 | **$29.62** | 43.5% above | 13.9% below | — | 56.8% | EV/OE 12.5x | 2026-12-22 |
 |  | [FBP](../industries/banks/FBP/research.md) | banks | neutral | $21.42 | 2026-12-28 | $21.31 | **$14.92** | 43.6% above | 0.5% above | 18.6% | 35.9% | P/B 1.72x | 2026-12-22 |
 |  | [BPOP](../industries/banks/BPOP/research.md) | banks | neutral | $131.46 | 2026-12-28 | $140.80 | **$91.52** | 43.6% above | 6.6% below | 15.2% | 17.1% | P/B 1.33x | 2026-12-22 |
-|  | [SPSC](../industries/software/SPSC/research.md) | software | neutral | $75.84 | 2026-12-28 | $75.43 | **$52.80** | 43.6% above | 0.5% above | 11.5% | 27.2% | EV/OE 20.1x | 2026-12-22 |
 |  | [CWK](../industries/real_estate/CWK/research.md) | real_estate | neutral | $13.90 | 2026-12-28 | $14.89 | **$9.68** | 43.6% above | 6.6% below | 9.2% | — | EV/OE 15.0x | 2026-12-22 |
 |  | [EPRT](../industries/real_estate/EPRT/research.md) | real_estate | neutral | $29.07 | 2026-12-28 | $26.97 | **$20.23** | 43.7% above | 7.8% above | 6.4% | — | EV/OE 17.4x | 2026-12-22 |
 |  | [TBBK](../industries/banks/TBBK/research.md) | banks | neutral | $45.97 | 2026-12-28 | $45.68 | **$31.98** | 43.8% above | 0.6% above | 24.9% | 26.7% | P/B 2.73x | 2026-12-22 |
@@ -551,6 +550,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HTHT](../industries/restaurants_leisure/HTHT/research.md) | restaurants_leisure | neutral | $53.49 | 2026-12-28 | $57.24 | **$34.34** | 55.8% above | 6.5% below | — | — | EV/OE 20.9x | 2026-12-22 |
 |  | [HSBC](../industries/banks/HSBC/research.md) | banks | neutral | $78.22 | 2026-12-28 | $71.73 | **$50.21** | 55.8% above | 9.0% above | 11.3% | 15.6% | P/B 1.55x | 2026-12-22 |
 |  | [PBR](../industries/energy/PBR/research.md) | energy | neutral | $16.54 | 2026-12-28 | $17.69 | **$10.62** | 55.8% above | 6.5% below | — | 22.2% | EV/OE 9.0x | 2026-12-22 |
+|  | [SPSC](../industries/software/SPSC/research.md) | software | neutral | $76.19 | 2026-12-29 | $69.80 | **$48.86** | 55.9% above | 9.2% above | 11.3% | 28.4% | EV/OE 18.0x | 2026-12-29 |
 |  | [OSK](../industries/autos/OSK/research.md) | autos | headwind | $141.50 | 2026-12-28 | $129.48 | **$90.64** | 56.1% above | 9.3% above | 14.8% | 18.8% | EV/OE 16.0x | 2026-12-21 |
 |  | [MKL](../industries/insurance/MKL/research.md) | insurance | neutral | $1,887.02 | 2026-12-28 | $1,726.67 | **$1,208.67** | 56.1% above | 9.3% above | 12.4% | 20.5% | P/B 1.25x | 2026-12-22 |
 |  | [LXU](../industries/materials/LXU/research.md) | materials | neutral | $10.00 | 2026-12-28 | $10.67 | **$6.40** | 56.2% above | 6.3% below | 13.5% | — | EV/OE 13.8x | 2026-12-21 |

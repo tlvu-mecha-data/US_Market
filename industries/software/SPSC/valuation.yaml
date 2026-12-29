@@ -1,5 +1,5 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full ten-year study 2026-12-29. Cases: data/cases_2026-12-29.py.
 
 ticker: "SPSC"
 name: "SPS Commerce, Inc."
@@ -7,51 +7,53 @@ industry: "software"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # cloud network that passes orders, invoices and shipping notices between retailers and their suppliers
-                           # (EDI); sticky; growth slowed in 2026; buys smaller rivals
+risk: medium               # no debt, no customer above 1% of sales; the doubt is flat customer numbers and cheaper AI-built tools, in a weak case with 25% weight
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2025, quarters Q4 2025-Q3 2026 and balance sheets (data.sec.gov blocked from Duet); Webull price"
-notes: "Deep dive 2026-12-22 (Duet thread, mid/small cap tech lane). Q2 2026 had a $23M one-off charge, excluded. Acquired-intangible amortization ~$40M/yr added back (several acquisitions 2023-25, e.g. Carbon6). No debt; buybacks ($150M in 2026)."
+updated: "2026-12-29"
+source: "10-Ks FY2014-FY2025 (by section), 10-Q Q3 2026, 2026 proxy, calls Feb to Oct 2026; Webull price. See research.md."
+notes: "Full study 2026-12-29 (Duet): buy price cut from $52.80. Good business, not very good: sticky supplier links, no debt, 20% operating margin last quarter, but supplier customers flat, own growth ~7%, ~11% on equity, $416M spent on SupplyPike and Carbon6 disappointed, managers own under 1%. Old value gave growth away for free. Press reported GTCR talks in Sept 2026, no deal; not counted."
 
 market:
-  price: 75.84  # USD per share
-  price_date: "2026-12-28"
+  price: 76.19  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 36.2   # diluted average Q3 2026
+  diluted_shares_m: 35.9   # 35.44M outstanding on Oct 22, 2026 plus stock awards
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
+  lease_liabilities: 0     # small; rent is already a cost in operating profit
   cash: 153.8
   short_term_investments: 29.7
-  operating_cash_needed: 50
+  operating_cash_needed: 60  # [Guess] customers pay partly in advance
   minority_interest: 0
   non_operating_assets: 0
 
-history:
-  - {year: 2021, revenue: 385.3, net_income: 44.6, dividends: 0, buybacks_net: 20.4, equity_end: 484.3, d_and_a: 10.1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 450.9, net_income: 55.1, dividends: 0, buybacks_net: 43.2, equity_end: 537.1, d_and_a: 11.8, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 536.9, net_income: 65.8, dividends: 0, buybacks_net: 0, equity_end: 667.5, d_and_a: 16.1, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 637.8, net_income: 77.1, dividends: 0, buybacks_net: 0, equity_end: 854.7, d_and_a: 23.5, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 751.5, net_income: 93.3, dividends: 0, buybacks_net: 78.2, equity_end: 973.9, d_and_a: 37.2, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
+history:   # 10-Ks and Webull. sbc is shown only; it is already inside net income. 2020-24: wear on equipment is taken as equal to capex,
+           # so d_and_a = write-off of bought intangibles + capex; 2025 as reported
+  - {year: 2020, revenue: 312.6, net_income: 45.6, dividends: 0, buybacks_net: 19.0, equity_end: 420.7, d_and_a: 22.0, capex: 16.5, sbc: 18.9, other_adjustments: 0}
+  - {year: 2021, revenue: 385.3, net_income: 44.6, dividends: 0, buybacks_net: 20.4, equity_end: 484.3, d_and_a: 29.7, capex: 19.6, sbc: 27.6, other_adjustments: 0}
+  - {year: 2022, revenue: 450.9, net_income: 55.1, dividends: 0, buybacks_net: 43.2, equity_end: 537.1, d_and_a: 31.7, capex: 19.9, sbc: 33.4, other_adjustments: 0}
+  - {year: 2023, revenue: 536.9, net_income: 65.8, dividends: 0, buybacks_net: 0, equity_end: 667.5, d_and_a: 35.9, capex: 19.8, sbc: 45.5, other_adjustments: 0}
+  - {year: 2024, revenue: 637.8, net_income: 77.1, dividends: 0, buybacks_net: 37.6, equity_end: 854.7, d_and_a: 43.5, capex: 20.0, sbc: 54.6, other_adjustments: 0}
+  - {year: 2025, revenue: 751.5, net_income: 93.3, dividends: 0, buybacks_net: 115.0, equity_end: 973.9, d_and_a: 58.3, capex: 26.5, sbc: 53.7, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 130 # UNLEVERED. Operating profit TTM $108M + $23M one-off = ~$131M + acquired amortization ~$40M = ~$171M
-                                 # x (1 - 24% tax) = ~$130M; capex + capitalized software ~ depreciation [Inference]
+  normalized_owner_earnings: 145   # [Inference] UNLEVERED, after tax and stock pay, before growth spending: sales 800 x 24.5% less 26% tax
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.24
-  growth_1_5: 0.08               # [Inference] revenue +19%/yr 2020-25 (part bought); ~+6% y/y Q3 2026
-  growth_6_10: 0.06
+  tax_rate: 0.26
+  growth_1_5: 0.065                # [Inference] as in the base case; growth is paid for there, not in this tool's own figure
+  growth_6_10: 0.045
   terminal_growth: 0.03
   discount_rate: 0.10
-  reinvestment_roic:
-  payout_ratio: 0.7              # buybacks; small acquisitions
+  reinvestment_roic: 0.16          # after-tax return on all money put in, purchases included [our sum]
+  payout_ratio:
   holding_years: 5
-  exit_ev_oe: 16                 # [Guess]
+  exit_ev_oe: 16                   # [Inference] ~18x today: a lower one, as growth slows
+  intrinsic_value_override: 69.80  # four weighted cases that charge 60 cents for each added dollar of sales
+  expected_return_override: 0.094  # rate at which the weighted cases equal the price
   margin_of_safety: 0.30
   buy_price_override:
