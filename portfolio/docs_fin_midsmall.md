@@ -4,7 +4,7 @@ Updated 2026-12-26 00:35 UTC. Murphy, Dec 24: Docs for Watch names only. The sha
 
 Docs use the latest verdicts and buy prices in data/watchlist.csv, closest to the buy price first; a deep dive's claude_doc_draft.md is used where one exists. No Docs for Too hard, Rejected or companies left out by the safety check. EWBC, SPFI, USB, FSUN and COFS are left to their deep-dive threads.
 
-## Made (27)
+## Made (28)
 
 - APAM: https://claude.ai/artifact/24f6yEMD4aiMSiNno3eCCM
 - WAL: https://claude.ai/artifact/SdLVFsFGREEGVaqmAGKA3d
@@ -33,10 +33,11 @@ Docs use the latest verdicts and buy prices in data/watchlist.csv, closest to th
 - AGM: https://claude.ai/artifact/PfHa5yRKWABt9MrCVX4MVy
 - FHB: https://claude.ai/artifact/WX1jmNwWPJqby2iY7TRvEx
 - PFBC: https://claude.ai/artifact/6QpFE3ik8PDJtRLjqozcgs
+- IBOC: https://claude.ai/artifact/KxA6ek6pmhiTLchkmWiMfp
 
-## Watch Docs still owed (162), next first
+## Watch Docs still owed (161), next first
 
-TCBX, FAF, CCAP, AMSF, FNF, HOMB, CUBI, ONB, PCB, CATY, FNLC, RDN, ESNT, LPLA, FBIZ, BPOP, WTFC, TSLX, AUB, UCB, FIBK, CVBF, IBOC, NMIH, GLAD, SNEX, ASB, PRI, WSBC, BKU, RNST, BANF, FULT, PFIS, OFG, COLB, NRIM, SRCE, INDB, WSFS, BUSE, ORI, NBTB, MTG, HAFC, FCNCA, BSVN, BSRR, TOWN, RGA, SHBI, WTM, AROW, NCDL, ISTR, MKL, RNR, CWBC, AXS, VALU, ABCB, TBBK, HTH, AVBH, BOKF, PB, PRK, SYBT, SFNC, MCY, FHN, CBAN, GABC, CBU, UBSI, CHCO, VOYA, PJT, BMRC, PFSI, FBP, BCAL, WCCB, LAZ, SFST, RYAN, BWB, HTB, GBCI, BHB, AFG, UNM, BWFG, SF, CNS, BOH, BANC, VLY, HMN, FDBC, ACNB, NNI, GCBC, CNO, VIRT, EVR, GLPI, RRBI, SIGI, NWBI, SKWD, EBC, JEF, SBCF, ECPG, CBNA, JLL, VCTR, LAMR, OHI, REXR, MSBI, THG, GSHD, CARE, SUI, AAMI, EPRT, TRNO, AMG, AVBC, NNN, FCBM, CUBE, FCPT, AMH, JOE, PIPR, FR, CURB, SBRA, VINP, ADC, RYN, STAG, PECO, APLE, RHP, NTST, VRSA, BGC, IVT, SKT, KRG, BRX, IRT, CRD-A, EPR, CDP, UE, CWK, CUZ
+TCBX, FAF, CCAP, AMSF, FNF, HOMB, CUBI, ONB, PCB, CATY, FNLC, RDN, ESNT, LPLA, FBIZ, BPOP, WTFC, TSLX, AUB, UCB, FIBK, CVBF, NMIH, GLAD, SNEX, ASB, PRI, WSBC, BKU, RNST, BANF, FULT, PFIS, OFG, COLB, NRIM, SRCE, INDB, WSFS, BUSE, ORI, NBTB, MTG, HAFC, FCNCA, BSVN, BSRR, TOWN, RGA, SHBI, WTM, AROW, NCDL, ISTR, MKL, RNR, CWBC, AXS, VALU, ABCB, TBBK, HTH, AVBH, BOKF, PB, PRK, SYBT, SFNC, MCY, FHN, CBAN, GABC, CBU, UBSI, CHCO, VOYA, PJT, BMRC, PFSI, FBP, BCAL, WCCB, LAZ, SFST, RYAN, BWB, HTB, GBCI, BHB, AFG, UNM, BWFG, SF, CNS, BOH, BANC, VLY, HMN, FDBC, ACNB, NNI, GCBC, CNO, VIRT, EVR, GLPI, RRBI, SIGI, NWBI, SKWD, EBC, JEF, SBCF, ECPG, CBNA, JLL, VCTR, LAMR, OHI, REXR, MSBI, THG, GSHD, CARE, SUI, AAMI, EPRT, TRNO, AMG, AVBC, NNN, FCBM, CUBE, FCPT, AMH, JOE, PIPR, FR, CURB, SBRA, VINP, ADC, RYN, STAG, PECO, APLE, RHP, NTST, VRSA, BGC, IVT, SKT, KRG, BRX, IRT, CRD-A, EPR, CDP, UE, CWK, CUZ
 
 ## Skipped
 
