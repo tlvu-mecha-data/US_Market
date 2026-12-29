@@ -71,6 +71,9 @@ cheapest, but its advantage is the least proven.
   20%. The stock is at its 52-week low ($34.65 against a $55.91 high). [Fact: call; Webull]
 - **Biggest doubt:** return on equity fell from 59% to 23% in four years. Is that only growth in equity, or are cheaper films closing in?
   Making its own film is also new to it.
+- **Price check (added 2026-12-29):** $34.89 is about 1% above its buy price ($34.44, fair value less 30%). But the $49.20 assumes 10% growth a year. Sales
+  rose 12.5% in nine months, while the company guides Q4 to only about +3% [Inference from its $125-127M guide]. At 6% then 4% growth the fair value is
+  about $38. So the bargain depends on growth coming back, and that is the first question for the full study.
 
 ## 3. LeMaitre Vascular (LMAT)
 
@@ -119,16 +122,17 @@ cheapest, but its advantage is the least proven.
 
 | # | Company | Market value | Price / fair value (quick) | In a few words |
 |---|---|---|---|---|
-| 1 | Monarch Casino (MCRI) | $1.9B | $105.78 / $94.58 | Two strong casinos, no bank debt, steady buybacks; ~$80M builder lawsuit on appeal |
-| 2 | Amerisafe (AMSF) | $0.33B | $17.69 / $18.29 | Insures dangerous jobs, 18% on equity for ten years; price war now, stock halved, dividend above last quarter's profit |
-| 3 | Lindsay (LNN) | $0.93B | $91.57 / $104.56 | Farm irrigation systems, net cash, near its low in a farm slump |
-| 4 | SPS Commerce (SPSC) | $2.7B | $75.31 / $75.43 | Links suppliers to retailers, no debt; growth has slowed to ~6% |
-| 5 | Electromed (ELMD) | $0.2B | $24.97 / $27.66 | Lung-clearing vests, growing, no debt; new CEO Jan 1, depends on Medicare's price |
-| 6 | iRadimed (IRMD) | $1.1B | $87.89 / $54.15 | Only MRI-safe IV pump; superb business, expensive |
-| 7 | Global Industrial (GIC) | $1.7B | $45.44 / $41.05 | Debt-free supplier to businesses, 25% on equity; profit barely grew until 2026 |
-| 8 | Oil-Dri (ODC) | $1.0B | $67.42 / $53.22 | Mines its own clay for cat litter and filters; margins slipping |
-| 9 | Napco Security (NSSC) | $1.1B | $31.25 / $23.47 | Alarm radios with monthly fees, no debt; had to correct its books for 2022 |
-| 10 | Espey (ESP) | $0.12B | $42.50 (Dec 28) / $49.37 | Military power supplies, no debt; lumpy orders |
+| 1 | Birkenstock (BIRK) | $4.5B | $27.01 / $46.02 | Added after the check below. Strong sandal brand; larger than the rest, US demand slowing |
+| 2 | Monarch Casino (MCRI) | $1.9B | $105.78 / $94.58 | Two strong casinos, no bank debt, steady buybacks; ~$80M builder lawsuit on appeal |
+| 3 | Amerisafe (AMSF) | $0.33B | $17.69 / $18.29 | Insures dangerous jobs, 18% on equity for ten years; price war now, stock halved, dividend above last quarter's profit |
+| 4 | Lindsay (LNN) | $0.93B | $91.57 / $104.56 | Farm irrigation systems, net cash, near its low in a farm slump |
+| 5 | SPS Commerce (SPSC) | $2.7B | $75.31 / $75.43 | Links suppliers to retailers, no debt; growth has slowed to ~6% |
+| 6 | Electromed (ELMD) | $0.2B | $24.97 / $27.66 | Lung-clearing vests, growing, no debt; new CEO Jan 1, depends on Medicare's price |
+| 7 | iRadimed (IRMD) | $1.1B | $87.89 / $54.15 | Only MRI-safe IV pump; superb business, expensive |
+| 8 | Global Industrial (GIC) | $1.7B | $45.44 / $41.05 | Debt-free supplier to businesses, 25% on equity; profit barely grew until 2026 |
+| 9 | Oil-Dri (ODC) | $1.0B | $67.42 / $53.22 | Mines its own clay for cat litter and filters; margins slipping |
+| 10 | Napco Security (NSSC) | $1.1B | $31.25 / $23.47 | Alarm radios with monthly fees, no debt; had to correct its books for 2022 |
+| spare | Espey (ESP) | $0.12B | $42.50 (Dec 28) / $49.37 | Military power supplies, no debt; lumpy orders |
 
 **Why Amerisafe isn't in the five:** ten-year returns beat Employers Holdings (18% against 8% on equity), but the lead now rests on releasing old
 reserves. In Q3 2026 this year's claims (72.0%) plus expenses (32.5%) already came to more than premiums; 9.4 points of old reserves brought the total to
@@ -138,7 +142,55 @@ reserves. In Q3 2026 this year's claims (72.0%) plus expenses (32.5%) already ca
 ~$472M purchase), National Beverage (flat volume), WD-40, UFP Technologies, NVE and Hawkins (excellent but far above fair value), Pro-Dex (one customer 75% of
 sales, spare cash in directors' companies), CompX (87% owned by one group, half above fair value).
 
+## The 17 names at or under their new buy price (added 2026-12-29)
+
+Dropping the yearly return target the same day raised most buy prices, and 17 names ended at or under theirs on the December 28 close. They were judged like
+the list above. "Tested" values rerun `tools/valuation.py` with the plainer assumption named, everything else unchanged [Inference].
+
+**One earns a new full study: Birkenstock. Kaspi is an excellent business that already has one. The other 15 are cheap for a reason. None is called a buy here.**
+XPEL sits about 1% above its buy price. None of the next ten apart from Birkenstock is close; Lindsay is nearest, about 25% above.
+
+### Good enough
+
+1. **Birkenstock (BIRK), $27.01, fair value $46.02, buy price $32.21.**
+   - Advantage: a long-established brand sold mostly at full price [Reference]. Operating margin 24% (FY2026), against ~22% for Crocs (its adjusted figure), 23% for Deckers and 8% for
+     Wolverine. Sales nearly doubled, EUR 1.24B to 2.35B in four years. [Fact: release, Webull; Crocs from its release]
+   - Fair value: a little high. It assumes 8% growth, but the company guides to 5-6% for FY2027, with the Americas flat. Tested at 5.5% then 4%: about $37. The price is 27% below that.
+   - Management: the main doubt. L Catterton sold ~25.5M shares in August at $39.35, and Birkenstock bought half of them for ~$500M. Net debt rose to 2.2x EBITDA. The
+     weak forecast came four months later. [Fact: release; Reference: press]
+   - Industry: bad time. US shoe sellers are discounting. At $4.5B it is not a small company.
+2. **Kaspi (KSPI), $88.64, fair value $165.22, buy price $99.13.** Full study done Dec 24, so a second look, not a new study.
+   - Advantage: the app most of Kazakhstan pays, shops and borrows with. Return on equity 71% in 2025, about 43% in 2026.
+   - Fair value: weak support. The study itself called the 10% discount rate "generous for Kazakhstan"; the old return target was what set its price. With the study's $8.68
+     dividend growing 5% a year, 13% gives about $109 and 14% about $96, close to today's price, before any margin of safety.
+   - Doubts: no profit growth in 2025-26, bad loans 6.9% and rising, chairman selling, an open US class action. Look again at Q4 results (late February or March). $17B, not small.
+
+### Cheap for a reason
+
+| Company | Price Dec 28 | Fair value | Why it is cheap, and what the fair value rests on |
+|---|---|---|---|
+| Optex Systems (OPXS) | $7.46 | $12.38 | Debt-free, 21% on equity, but backlog fell 36%, management expects lower sales in FY2027 and names periscope competition; the finance chief leaves Dec 31. Fair value uses a peak year; at $4M of profit, $9.52. Look again when orders return |
+| EZCORP (EZPW) | $22.43 | $34.90 | Record year on record gold prices; under 8% on equity in seven of ten years; half FirstCash's store count. On FY2025 profit, about $24 |
+| Sallie Mae (SLM) | $15.29 | $25.86 | Leads private student loans, but the full study found a narrow edge, loan losses twice the pre-2022 level and 37% of 2025 profit from selling loans. Weak case $12.10 |
+| Regional Management (RM) | $29.38 | $50.01 | The full study found no real advantage: loans tripled while profit per loan halved; debt 4.6x equity. Weak case ~$28 |
+| Bath & Body Works (BBWI) | $13.79 | $25.46 | Good brand, but sales have slipped every year since FY2022, equity is negative and debt is $3.4B. If profit shrinks 3% a year, about $17 |
+| ANI Pharmaceuticals (ANIP) | $78.40 | $135.58 | Leans on one drug and insurers' payment. Fair value adds back drug-purchase costs and assumes 10% growth; without both, about $65 |
+| Meritage Homes (MTH) | $56.58 | $85.00 | Earns ~6% of sales now; fair value assumes 8.5%. On today's profit, about $43-63. No edge over other builders found |
+| Forestar (FOR) | $19.67 | $34.59 | Sells ~86% of its lots to its parent, D.R. Horton, which has a big say in prices; 8% on equity; 8-10 cents earned per dollar kept |
+| Everforth (EFOR) | $36.85 | $54.46 | Profit down four years running, $1.4B debt, AI pressure on IT staffing. Fair value needs a recovery; at $200M of owner earnings, $40 |
+| CI&T (CINT) | $2.82 | $5.01 | Outsourced coding under AI pressure, $85M of debt due within a year. With no growth, $3.25 |
+| Betterware (BWMX) | $13.77 | $26.49 | Door-to-door selling is fading; the Tupperware purchase was paid with debt and shares. With 20% less profit and no growth, about $14 |
+| MasterBrand (MBC) | $5.13 | $9.32 | Four losing quarters, debt 4.3x EBITDA after a merger. With 20% less profit, about $6 |
+| Winnebago (WGO) | $23.75 | $40.85 | Fair value assumes twice today's operating margin. On last year's profit, about $11. Dividend is above profit |
+| Malibu Boats (MBUU) | $20.10 | $34.95 | Almost no profit in FY2026, new debt for a purchase. At a 5% margin, about $20 |
+| China Automotive (CAAS) | $4.19 | $7.94 | 3x profit, but a family-run Chinese company with cash held in China and a small float; ownership and customers unread |
+
+**What this shows:** most of these fair values lean on a recovery, a record year or growth the business isn't showing now, or sit under heavy debt. Without the old return target,
+the margin of safety is the only guard, so it only protects when the profit behind the fair value is realistic. For indebted companies a small cut in profit removes most of it.
+
 ## Not checked
+
+- The 17: only Birkenstock's and Optex's latest results were read outside this repo. Kaspi, Sallie Mae and Regional rest on their full studies of Dec 24-25.
 
 - SEC filings were read only through web copies, some cut short. USLM's and XPEL's related-party sections were not seen.
 - XPEL: share of the film market and its supply contract. LeMaitre: re-inspection result. Winmark: renewals after 2023 and the 2026 proxy.
@@ -148,4 +200,5 @@ sales, spare cash in directors' companies), CompX (87% owned by one group, half 
 - This repo: each company's `research.md` and `valuation.yaml`, industry `_industry.md` files, `industries/banks/roa_comparison.md`.
 - USLM: 10-K FY2025, proxy 2026, Q3 2026 results. Martin Marietta release on Lhoist North America (June 2026).
 - XPEL: 10-K FY2025, proxy 2026, Q3 2026 call. LeMaitre: proxy 2026, Q3 2026 results. City Holding: annual report FY2025, proxy 2026, Q3 2026 release.
+- Birkenstock: FY2026 results as reported by Finviz, FashionUnited on the August share sale [Reference]. Optex: 10-K and results release FY2026.
 - Winmark: 10-K FY2023, Q3 2026 release. Amerisafe: Q3 2026 release. Employers: Insurance Business article on Q3 2026 [Reference].
