@@ -5,52 +5,53 @@ ticker: "VEON"
 name: "VEON Ltd."
 industry: "telecom_cable"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # mobile phone and digital services in Pakistan, Kazakhstan, Ukraine, Bangladesh and Uzbekistan
-                           # [Reference]; earns in local currencies that often fall against the dollar; war in Ukraine
+status: too_hard
+too_hard_reason: "About two thirds of fair value is the Kyivstar stake, itself Too hard: Ukraine lets out about EUR 1M a month and sanctioned Russians sit behind the main owner. Outside Ukraine almost no cash is left after interest, so on $2.7B of net debt the value runs from nothing to about $104 a share"
+risk: high                 # five frontier countries, falling currencies, war in Ukraine
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2022-FY2025, cash flow FY2024-FY2025, quarters Q4 2025-Q3 2026 and Q3 2026 balance sheet (data.sec.gov blocked from Duet); Webull price"
-notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Reports in USD. Sold its Russian business in 2023 (a $2.83B loss on discontinued operations), so only 2023 onward is the current company. Revenue $3.70B (2023) -> $4.40B (2025), ~$4.95B TTM; GAAP operating profit TTM ~$1.38B. Capex ~$0.9-1.0B a year (~20-22% of revenue). Owner earnings = operating profit + D&A - capex - cash taxes - minority partners."
+updated: "2026-12-29"
+source: "VEON accounts to September 30, 2026, Q3 and Dec 29, 2026 releases, 20-F FY2025 (large parts), older 20-Fs by section; KYIV study; Webull price"
+notes: "REFERENCE PRICE ONLY while Too hard. Full study 2026-12-29 (Duet), see research.md and data/cases_2026-12-29.py; replaces the Dec 22 look (Watch, $71.73). Fair value 43.36 = halfway between owner cash (37.93: Kyivstar stake at its own study's $10.43 a share + Ukraine towers 185 + the rest at 12% a year + recent purchases 282 - net debt 2,662) and profit (48.79). Owner cash 313 = 92 outside Ukraine + 198 (83% of Kyivstar's 240) + 23 for Ukraine's towers. Rents are paid in owner cash, so not in debt. Cash 1,084 leaves out 532 of bank customers' money and 491 in or from Kyivstar and Ukraine, and adds 74 due from the tower sale. Debt includes 485 spent after September 30."
 
 market:
-  price: 73.92  # USD per share
-  price_date: "2026-12-28"
+  price: 75.31  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 68.0   # ~1,700M ordinary shares / 25
+  diluted_shares_m: 67.1   # ~65.6M outside treasury after the Dec 29, 2026 cancellation + ~1.5M promised
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 1244
-  long_term_debt: 4367
-  lease_liabilities: 0
-  cash: 2465
+  period: "Q3 2026 (30 Sep 2026), adjusted for what was spent since"
+  short_term_debt: 732     # due by the end of 2027
+  long_term_debt: 3014     # rest of 3,261 plus 485 spent after September 30
+  lease_liabilities: 0     # 1,876; owner cash already pays them
+  cash: 1084
   short_term_investments: 0
-  operating_cash_needed: 300
-  minority_interest: 398
+  operating_cash_needed: 0
+  minority_interest: 0     # partners' part already taken from owner cash
   non_operating_assets: 0
 
 history:
-  - {year: 2022, revenue: 3755, net_income: -162, dividends: 0, buybacks_net: 0, d_and_a: 778, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 3698, net_income: -2528, dividends: 0, buybacks_net: 0, d_and_a: 735, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 4004, net_income: 415, dividends: 0, buybacks_net: 8, d_and_a: 731, capex: 907, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 4399, net_income: 532, dividends: 0, buybacks_net: 105, d_and_a: 811, capex: 949, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 7980, net_income: -349, dividends: 259, buybacks_net: 0, equity_end: 163}
+  - {year: 2021, revenue: 7788, net_income: 674, dividends: 0, buybacks_net: 0, equity_end: 586}
+  - {year: 2022, revenue: 3755, net_income: -162, dividends: 0, buybacks_net: 0, equity_end: 569, capex: 1010, interest_expense: 489}
+  - {year: 2023, revenue: 3698, net_income: -2528, dividends: 0, buybacks_net: 0, equity_end: 858, capex: 766, interest_expense: 489}
+  - {year: 2024, revenue: 4004, net_income: 415, dividends: 0, buybacks_net: 8, equity_end: 1099, capex: 907, sbc: 18, interest_expense: 431}
+  - {year: 2025, revenue: 4399, net_income: 532, dividends: 0, buybacks_net: 105, equity_end: 1340, d_and_a: 802, capex: 949, interest_expense: 399}
 
 assumptions:
-  normalized_owner_earnings: 780 # UNLEVERED. TTM operating profit ~$1.38B + D&A ~$0.87B - maintenance capex ~$0.9B - cash taxes
-                                 # ~$0.38B - minority partners ~$0.10B ≈ $0.78B [Inference]
+  normalized_owner_earnings: 313   # [Inference] see notes. The tool counts Kyivstar's cash as free; the cases script does not
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.05               # [Inference] revenue +10% a year in dollars since 2023 despite currency falls
-  growth_6_10: 0.04
-  terminal_growth: 0.02
-  discount_rate: 0.10
+  tax_rate: 0.30
+  growth_1_5: 0.07                 # [Guess] dollars; ~5% a year outside Ukraine since 2020, the company says 12-15%
+  growth_6_10: 0.05
+  terminal_growth: 0.03
+  discount_rate: 0.12              # own dollar bonds pay 7-7.5%
   reinvestment_roic:
-  payout_ratio: 0.5              # debt paydown and buybacks
+  payout_ratio: 0.5
   holding_years: 5
-  exit_ev_oe: 7                  # [Guess] frontier-market telecom
-  margin_of_safety: 0.40
+  exit_ev_oe: 10
+  margin_of_safety: 0.45           # as Kyivstar
+  intrinsic_value_override: 43.36
   buy_price_override:

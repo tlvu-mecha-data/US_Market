@@ -142,7 +142,7 @@ Next Doc to make: **NTCT**. Order: closest to its buy price first (price / buy p
 | 135 | OLP | real_estate | 10.470 | watch |
 | 136 | KE | tech_hardware | 12.569 | watch |
 | 137 | RPD | software | 15.373 | watch |
-| 138 | VEON | telecom_cable | 18.060 | watch |
+| 138 | VEON | telecom_cable | 18.060 | done Dec 29: Too hard, Doc made |
 | 139 | CLDT | real_estate | 18.168 | watch |
 | 140 | CHCT | real_estate | 21.134 | watch |
 | 141 | CIGI | real_estate | 52.663 | watch |

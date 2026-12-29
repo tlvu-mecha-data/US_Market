@@ -1,5 +1,19 @@
 
 
+
+## 2026-12-29 — VEON (VEON Ltd.) — full study (Duet), buy price watch file: Watch at $71.73 → Too hard, reference price $23.85
+
+- Two verdicts: an average business; at $75.31 (Dec 29 close) too hard, don't buy. Fair value ~$43 (weak: nothing after debt, good ~$104), MOS 45%.
+- Why it looks cheap: ~13x clean profit, dollar sales +17% this year, 5.6M ADS bought back in two years, bond markets open again.
+- Why it isn't: ~72% of clean profit is Kyivstar's, and Ukraine lets out about €1M a month per company. Outside Ukraine free cash after interest was about −$80M in twelve months. The $306M of 2026 buybacks came from asset sales, Kyivstar shares and bonds.
+- Against rivals: in the middle. Airtel Africa grows twice as fast in dollars with a higher margin and less network spending. At rivals' prices VEON would be ~$69.
+- Missed on Dec 22: ~$480M of rents a year, $532M of bank customers' cash, ~$490M in or from Kyivstar and Ukraine, airwave bills (~$150M a year, Bangladesh next: ~$285–330M by our estimate) and $485M spent since September.
+- Money: ~8 cents per kept dollar since 2023. In dollars, after rents, the five countries earn a little less than in 2014.
+- Lesson: when a parent owns units in many countries, ask what reaches the parent each year and what the parent itself needs. Profit on the group's books can't pay the parent's bonds.
+- Lesson: take asset sales out of a company's own "free cash flow" figure; here they were 356 of 520.
+- To learn from: if Ukraine frees dividends or currencies stay calm and dollar growth holds above 10%, this was too careful.
+- Review: Q4 2026 results and annual report, about mid-March 2027.
+
 ## 2026-12-29 — CCS (Century Communities) — full study (Duet), buy price watch file: Watch, average business, buy $40.81 → $19.44, wait
 
 - Two verdicts: an average business, below average right now, with a lot of debt; at $42.86 (Dec 29 close) wait, close to Too hard. Fair value $32.40 (weak $14, good $85), MOS 40%.
