@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 8% (2025), 18% (2024), 11% (2023), 5% (2022), −2% (2021) |
 | $ earned per $1 kept | ~17 cents to the best year (2024), ~6 cents to the last 12 months. **Fails** |
 
-> Claude Doc: none yet. The text is ready in `claude_doc_draft.md`.
+> Claude Doc: https://claude.ai/artifact/R5cNqdaF46wtnNNWq4aRZ5 (made Dec 29, 2026 from this study)
 >
 > Labels: **[Fact]** company filings · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an assumption we chose.
 > RMB billions unless noted. 6.704 yuan per dollar (Dec 24, 2026). "Last 12 months" = to Sep 30, 2026.

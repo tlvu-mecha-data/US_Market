@@ -1,3 +1,4 @@
+<!-- This text went into the Claude Doc on Dec 29, 2026. The full study is in research.md. -->
 # JD.com (JD): full 10-year deep dive
 
 Dec 25, 2026
