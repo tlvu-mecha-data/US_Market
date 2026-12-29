@@ -189,7 +189,7 @@ XPEL sits about 1% above its buy price. None of the next ten apart from Birkenst
 | CI&T (CINT) | $2.90 | $2.65 | **Full study done 2026-12-29: Too hard.** Growing 13% a year while rivals stall, but profit is falling, a payroll tax rises to 2028, and AI could take the work away. Reference price $1.59 |
 | Betterware (BWMX) | $13.77 | $26.49 | **Full study done 2026-12-29: average, wait. Fair value $15.50, buy price $9.32.** Best earner of a shrinking trade; sellers keep leaving and the Tupperware purchase was paid with debt |
 | MasterBrand (MBC) | $4.96 | $6.11 | **Full study done 2026-12-29: Too hard for now.** Below-average business, debt 4.3x EBITDA, lenders eased its limits on Dec 10. Reference price $3.67 |
-| Winnebago (WGO) | $23.75 | $40.85 | Fair value assumes twice today's operating margin. On last year's profit, about $11. Dividend is above profit |
+| Winnebago (WGO) | $23.97 | $27.24 | **Full study done 2026-12-29: average, wait. Buy price $16.34.** Ten years of purchases left profit where it started; trailers lost money last quarter; debt 2.9x yearly cash profit; two open safety reviews. THOR costs the same with less debt |
 | Malibu Boats (MBUU) | $19.66 | $23 | **Full study done 2026-12-29: average, wait. Buy price $13.80.** Sells half the boats of 2023; last quarter's profit was an insurance gain; about half MasterCraft's margin now; $607M spent on purchases. Each margin point is worth about $5 a share |
 | China Automotive (CAAS) | $4.19 | $4.99 | **Full study done 2026-12-29: Too hard.** 2.2x profit, but outside owners got 11% of ten years' profit and the family sells the company its equipment. Reference price $3.00 |
 

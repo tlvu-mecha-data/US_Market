@@ -7,55 +7,57 @@ industry: "autos"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # recreational vehicles (Winnebago, Grand Design towables and motorhomes) and boats (Chris-Craft, Barletta)
-                           # sold through dealers [Reference]; very cyclical, demand fell by about half after the 2021-22 boom
-tailwind: negative         # RV demand weak since 2023 with high interest rates; dealers cutting stock [Inference]
-updated: "2026-12-22"
-source: "Webull annual statements FY2019-FY2026 (fiscal years end late August) and Q1 FY2027 (Nov 2026); Webull price. Q1 FY2027 results 8-K checked 2026-12-22"
-notes: "Deep dive 2026-12-22 (Duet, S&P 400 / small cap consumer lane), numbers-only lean pass. Cyclical: valued on owner earnings normalized over the cycle, not the FY2021-22 peak ($583M operating profit in FY2022) or the trough. FY2024 included $63M of one-off charges (Webull unusual; reason not read). Q1 FY2027 (reported Dec 18, 2026) was a $6M loss. Debt cut from $706M (FY2024) to $444M. Dividend $1.44/yr is more than the last year's profit."
+risk: high                 # campers and boats sold through dealers: sales fell 76% in FY2007-09; net debt 2.9x yearly cash profit
+tailwind: headwind         # shipments ~290k in 2026 against a 21-year average of ~357k; high prices and rates, tariffs
+updated: "2026-12-29"
+source: "10-Ks FY2007-FY2026, Q4 FY2026 and Q1 FY2027 releases, 2026 proxy, THOR presentations; Webull statements and price"
+notes: "Full ten-year study 2026-12-29 (Duet): average business, weaker than it was; wait, close to Too hard. Fair value $27.24 from four weighted cases (data/cases_2026-12-29.py). About $1.4B of purchases since 2016 and operating profit is the same $66M. Trailer margin 10.9% (FY2023) to 4.5% (FY2026), loss last quarter. Two open safety reviews at Grand Design, not in the value. $425M of buybacks at ~$59. THOR costs the same per dollar of cash profit with a third of the debt load."
 
 market:
-  price: 23.75  # USD per share
-  price_date: "2026-12-28"
-  price_source: "Webull close"
-  diluted_shares_m: 28.5   # Q1 FY2027 diluted average 28.5M
+  price: 23.97  # USD per share
+  price_date: "2026-12-29"
+  price_source: "Webull, during the day"
+  diluted_shares_m: 28.5
 
 balance_sheet:
-  period: "Q1 FY2027 (28 Nov 2026)"
+  period: "Q1 FY2027 (28 Nov 2026), before the ARCO purchase (price not disclosed)"
   short_term_debt: 0
-  long_term_debt: 444
+  long_term_debt: 450        # face value: 100 at 6.25% (Jul 2028), 350 convertible at 3.25% (Jan 2030, converts at $87.93)
   lease_liabilities: 0
-  cash: 102
+  cash: 142                  # average of August (181) and November (102): cash swings with the season
   short_term_investments: 0
-  operating_cash_needed: 50   # [Inference]
+  operating_cash_needed: 0
   minority_interest: 0
   non_operating_assets: 0
 
 history:
-  - {year: 2019, revenue: 1986, net_income: 112, dividends: 14, buybacks_net: 8, equity_end: 632, d_and_a: 23, capex: 41, sbc: , interest_expense: 18, other_adjustments: 0}
-  - {year: 2020, revenue: 2356, net_income: 61, dividends: 15, buybacks_net: -40, equity_end: 827, d_and_a: 38, capex: 32, sbc: , interest_expense: 37, other_adjustments: 11}
-  - {year: 2021, revenue: 3630, net_income: 282, dividends: 16, buybacks_net: 48, equity_end: 1057, d_and_a: 33, capex: 45, sbc: , interest_expense: 40, other_adjustments: 0}
-  - {year: 2022, revenue: 4958, net_income: 391, dividends: 24, buybacks_net: 214, equity_end: 1263, d_and_a: 54, capex: 88, sbc: , interest_expense: 41, other_adjustments: 0}
-  - {year: 2023, revenue: 3491, net_income: 216, dividends: 33, buybacks_net: 55, equity_end: 1368, d_and_a: 47, capex: 83, sbc: , interest_expense: 21, other_adjustments: 0}
-  - {year: 2024, revenue: 2974, net_income: 13, dividends: 37, buybacks_net: 43, equity_end: 1273, d_and_a: 59, capex: 45, sbc: , interest_expense: 21, other_adjustments: 63}
-  - {year: 2025, revenue: 2798, net_income: 26, dividends: 39, buybacks_net: 54, equity_end: 1225, d_and_a: 61, capex: 39, sbc: , interest_expense: 26, other_adjustments: 2}
-  - {year: 2026, revenue: 2704, net_income: 35, dividends: 40, buybacks_net: 2, equity_end: 1237, d_and_a: 60, capex: 24, sbc: , interest_expense: 21, other_adjustments: 1}
+  - {year: 2017, revenue: 1547, net_income: 71, dividends: 13, buybacks_net: 2, equity_end: 442, d_and_a: , capex: 14, sbc: 3, interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 2017, net_income: 102, dividends: 13, buybacks_net: 7, equity_end: 534, d_and_a: , capex: 29, sbc: 7, interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 1986, net_income: 112, dividends: 14, buybacks_net: 8, equity_end: 632, d_and_a: 23, capex: 41, sbc: 7, interest_expense: 18, other_adjustments: 0}
+  - {year: 2020, revenue: 2356, net_income: 61, dividends: 15, buybacks_net: 2, equity_end: 828, d_and_a: 38, capex: 32, sbc: 7, interest_expense: 37, other_adjustments: 11}
+  - {year: 2021, revenue: 3630, net_income: 282, dividends: 16, buybacks_net: 48, equity_end: 1057, d_and_a: 33, capex: 45, sbc: 15, interest_expense: 40, other_adjustments: 0}
+  - {year: 2022, revenue: 4958, net_income: 391, dividends: 24, buybacks_net: 214, equity_end: 1263, d_and_a: 54, capex: 88, sbc: 17, interest_expense: 41, other_adjustments: 0}
+  - {year: 2023, revenue: 3491, net_income: 216, dividends: 33, buybacks_net: 55, equity_end: 1368, d_and_a: 47, capex: 83, sbc: 11, interest_expense: 21, other_adjustments: 0}
+  - {year: 2024, revenue: 2974, net_income: 13, dividends: 37, buybacks_net: 75, equity_end: 1273, d_and_a: 59, capex: 45, sbc: 15, interest_expense: 21, other_adjustments: 63}   # Chris-Craft write-off 30.3, note buyback loss 32.7
+  - {year: 2025, revenue: 2798, net_income: 26, dividends: 39, buybacks_net: 54, equity_end: 1225, d_and_a: 61, capex: 39, sbc: 16, interest_expense: 26, other_adjustments: 2}
+  - {year: 2026, revenue: 2704, net_income: 35, dividends: 40, buybacks_net: 2, equity_end: 1237, d_and_a: 60, capex: 24, sbc: 15, interest_expense: 21, other_adjustments: 1}
 
 assumptions:
-  normalized_owner_earnings: 117   # UNLEVERED [Inference]. Mid-cycle sales ~$3.0B x ~5% operating margin = ~$150M (FY2019-FY2026 average
-                                   # before charges ~$228M, but inflated by the FY2021-22 boom; FY2025-26 ~$60M) x 0.76 = ~$114M
-                                   # + D&A ~$60M - capex ~$50M (SBC ~$12M already inside operating profit; was deducted twice, corrected 2026-12-22) - ~$7M cushion.
+  normalized_owner_earnings: 101   # UNLEVERED [Inference]: weighted normal year, sales $2.9B x 4.6% before the write-off of bought brands = $133M, x 0.76;
+                                   # equipment spending = depreciation; stock pay already a cost
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.24
-  growth_1_5: 0.03                 # [Inference] recovery from a low base
+  growth_1_5: 0.02
   growth_6_10: 0.02
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.80               # dividend $1.44/yr plus debt paydown
+  payout_ratio: 0.80
   holding_years: 5
   exit_ev_oe: 10
+  intrinsic_value_override: 27.24  # four weighted cases ($9, $19, $38, $69)
+  expected_return_override: 0.06   # "stays like the last three years" case; -7% if it keeps losing ground, +21% in a normal recovery
   margin_of_safety: 0.40
   buy_price_override:

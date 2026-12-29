@@ -1,5 +1,19 @@
 
 
+## 2026-12-29 — WGO (Winnebago Industries) — full ten-year study (Duet), buy-zone list: Watch, average business, buy $24.51 → $16.34, wait
+
+- Two verdicts: an average business, weaker than it was; at $23.97 (Dec 29, during the day) wait, close to Too hard. Fair value $27.24 (keeps losing ground $9, stays like the last three years $19, normal recovery $38, old margins return $69), MOS 40%.
+- Why it looks cheap: 0.55x book, down by half from its high, 6% dividend. But $920M of the $1,237M of equity is what it paid above asset value for purchases, and the dividend is above profit.
+- Ten years: about $1.4B of purchases, and operating profit was $66M in FY2016 and FY2026. EPS $1.68 to $1.21. Each kept dollar earns about 3 cents in a normal year.
+- Not only the industry: 2025 shipments were 96% of the 21-year average, and it made 2.0% on sales.
+- Against rivals: ahead of THOR on margin and return until FY2023, behind since. Last quarter THOR's trailer units fell 6% at a 6.2% margin; Winnebago's fell 27% at a loss. Same value per dollar of cash profit, a third of the debt load at THOR.
+- Management: Grand Design was a very good purchase, Chris-Craft a bad one. $425M of buybacks since FY2021 at ~$59, none near $30.
+- Missed on Dec 22: a safety review of frame flex on ~55,900 Grand Design trailers (open since Oct 2024), a second one on brakes (Dec 1, 2026), and that Grand Design's founders co-own a fast-growing rival, Brinkley.
+- Why the number is lower: the old $117M of yearly cash took a 5% margin as if earned today, then grew it.
+- Lesson: when a cyclical company looks cheap, check what it earned in a year when its industry was near average. If that year was poor too, the problem is the company.
+- To learn from: if shipments recover to 350,000 and trailer margin passes 8% by 2029, a share is worth ~$50 or more and this was too careful.
+- Review: Q2 FY2027 results, late March 2027.
+
 ## 2026-12-29 — MTH (Meritage Homes) — full study (Duet), buy-zone list: Watch, average business, buy $59.50 → $33.67, wait
 
 - Two verdicts: an average business, well run and safely financed but with no edge that is hard to copy; at $56.58 (Dec 28) wait. Fair value $48.10 (weak $28, good $81), MOS 30%.

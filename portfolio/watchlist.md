@@ -21,7 +21,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Price vs intrinsic value | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.20 | 2026-12-28 | $165.22 | **$99.13** | 10.0% below | 46.0% below | 99.5% | 73.9% | P/B 2.93x | 2026-12-24 |
-| ✅ | [WGO](../industries/autos/WGO/research.md) | autos | negative | $23.75 | 2026-12-28 | $40.85 | **$24.51** | 3.1% below | 41.9% below | 12.0% | -67.7% | EV/OE 9.1x | 2026-12-22 |
 | ✅ | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.38 | 2026-12-28 | $50.01 | **$30.01** | 2.1% below | 41.3% below | 16.2% | 24.2% | P/B 0.79x | 2026-12-24 |
 | ✅ | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.29 | 2026-12-28 | $25.86 | **$15.52** | 1.5% below | 40.9% below | 39.6% | 11.0% | P/B 1.44x | 2026-12-25 |
 | ✅ | [EZPW](../industries/consumer_finance/EZPW/research.md) | consumer_finance | headwind | $22.43 | 2026-12-28 | $34.90 | **$22.69** | 1.1% below | 35.7% below | — | 62.3% | EV/OE 12.0x | 2026-12-21 |
@@ -451,6 +450,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AZO](../industries/retail/AZO/research.md) | retail | neutral | $3,055.01 | 2026-12-28 | $2,977.78 | **$2,084.44** | 46.6% above | 2.6% above | — | — | EV/OE 19.0x | 2026-12-18 |
 |  | [HLI](../industries/asset_managers_brokers/HLI/research.md) | asset_managers_brokers | neutral | $128.69 | 2026-12-28 | $125.38 | **$87.77** | 46.6% above | 2.6% above | 21.6% | 16.6% | EV/OE 20.2x | 2026-12-19 |
 |  | [ITRN](../industries/business_services/ITRN/research.md) | business_services | neutral | $52.74 | 2026-12-28 | $51.37 | **$35.96** | 46.7% above | 2.7% above | — | — | EV/OE 17.0x | 2026-12-23 |
+|  | [WGO](../industries/autos/WGO/research.md) | autos | headwind | $23.97 | 2026-12-29 | $27.24 | **$16.34** | 46.7% above | 12.0% below | 12.0% | -74.2% | EV/OE 9.8x | 2026-12-29 |
 |  | [BANF](../industries/banks/BANF/research.md) | banks | neutral | $98.03 | 2026-12-28 | $89.10 | **$66.82** | 46.7% above | 10.0% above | 15.5% | 21.7% | P/B 1.65x | 2026-12-22 |
 |  | [CG](../industries/asset_managers_brokers/CG/research.md) | asset_managers_brokers | neutral | $37.15 | 2026-12-28 | $38.95 | **$25.32** | 46.7% above | 4.6% below | 31.6% | 25.1% | EV/OE 16.7x | 2026-12-25 |
 |  | [BWMX](../industries/retail/BWMX/research.md) | retail | headwind | $13.68 | 2026-12-29 | $15.53 | **$9.32** | 46.8% above | 11.9% below | 101.0% | — | EV/OE 8.1x | 2026-12-29 |
