@@ -5,7 +5,7 @@
 - Two verdicts: an average business at best, tied to one customer that also controls it; at $19.40 (Dec 29, during the day) wait. Fair value $24.64 (weak $13.48, base $22.66, good $37.60, land run off and paid out $35.45), MOS 40%.
 - Why it looks cheap: 0.52x book, 7x profit, net debt 7% of capital on September 30.
 - Why it is: a normal year earns ~6.7% after tax on the money in the business. FY2019-26 profit was $1,064M, cash from operations −$457M. No dividend or buyback since D.R. Horton took 75% in October 2017; the stock is up ~9% since.
-- D.R. Horton: buys 86% of the lots with ~10% down. Price per lot was level with others' in 2025-26 and 4-11% lower in 2022-24 (land bank left out); margins by customer aren't published, so fairness can't be proved. It can't buy out the rest without a yes from most other owners.
+- D.R. Horton: buys 86% of the lots with ~10% down. Price per lot was level with others' in 2025-26 and 5-11% lower in 2022-24 (land bank left out); margins by customer aren't published, so fairness can't be proved. It can't buy out the rest without a yes from most other owners.
 - Against rivals: 11.3% a year on equity in FY2019-26 against 23.5% at D.R. Horton, 11.2% at St. Joe, 10.1% at AMREP, 3.3% at Five Point and 0.5% at Howard Hughes.
 - Industry: lots went from scarce to about enough; Zonda's index has risen nine quarters in a row. New home sales −26% in a year.
 - Why the number is lower: the old $34.59 grew 3% a year without paying for the land, counted September's cash as spare (it was $212M in December 2025), and missed interest still sitting in land costs.

@@ -124,11 +124,11 @@ From FY2019 to FY2026 it kept $1,031M and yearly profit rose $110M: **10.6 cents
 | Average price per lot | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|---|
 | D.R. Horton | $81,700 | $82,600 | $89,400 | $95,800 | $108,700 | $111,100 |
-| Everyone else | $80,400 | $92,700 | $99,300 | $102,700 | $106,700 | $112,000 |
+| Everyone else | $80,400 | $92,700 | $99,300 | $101,300 | $106,700 | $112,000 |
 
-2022 and 2023 leave out lots sold to a land bank that resells to DHI; later years include a few.
+2022 to 2024 leave out lots sold to a land bank that resells to DHI; later years may include a few.
 
-- DHI paid less per lot in 2022-24 and about the same in 2021, 2025 and 2026. Lot sizes and cities differ, and **no margin by customer is published.** So we see no proof of underpaying, and no way to rule it out.
+- DHI paid 5-11% less per lot in 2022-24 and about the same in 2021, 2025 and 2026. Lot sizes and cities differ, and **no margin by customer is published.** So we see no proof of underpaying, and no way to rule it out.
 - **Side deals are small and disclosed.** Shared services cost $7.2M in FY2026. Land held for DHI ($143M) is sold to it at cost plus 12-16% a year, which is a fair rate.
 
 **Where outside owners really lose** [Inference]
@@ -224,7 +224,7 @@ We value what an outside owner can expect: the yearly profit after tax, before i
 
 **Not read or not checked**
 
-- No annual report was read cover to cover. For FY2019-FY2023 and FY2025 we read the discussion and lot tables, and for FY2026 also the debt, tax, land and DHI notes. For FY2024 we used the year-end release and the comparisons in later reports. FY2009, FY2015, FY2016, FY2017 and the nine months to September 2018 were read in part. FY2012's lot figures didn't open.
+- No annual report was read cover to cover. For FY2019-FY2025 we read the discussion and lot tables (FY2024 by word search only), and for FY2026 also the debt, tax, land and DHI notes. FY2009, FY2015, FY2016, FY2017 and the nine months to September 2018 were read in part. FY2012's lot figures didn't open.
 - Profit by customer or by city is not published, so fair pricing to DHI can't be proved.
 - The list of large holders in the proxy didn't load. The 62% comes from the 10-K.
 - Cash flows come from Webull and match the 10-K where we compared them.
@@ -232,7 +232,7 @@ We value what an outside owner can expect: the yearly profit after tax, before i
 
 ## Sources
 
-- Annual reports: [FY2026](https://www.sec.gov/Archives/edgar/data/0001406587/000162828026074699/for-20260930.htm), [FY2025](https://www.sec.gov/Archives/edgar/data/0001406587/000162828025053125/for-20250930.htm), [FY2023](https://www.sec.gov/Archives/edgar/data/1406587/000140658723000118/for-20230930.htm), [FY2022](https://www.sec.gov/Archives/edgar/data/1406587/000140658722000128/for-20220930.htm), [FY2021](https://www.sec.gov/Archives/edgar/data/1406587/000140658721000093/for-20210930.htm), [FY2020](https://www.sec.gov/Archives/edgar/data/1406587/000140658720000087/for-20200930.htm), [FY2019](https://www.sec.gov/Archives/edgar/data/1406587/000140658719000036/for930201910-k.htm), [nine months 2018](https://www.sec.gov/Archives/edgar/data/1406587/000140658718000012/for930201810-kt.htm), [2017](https://www.sec.gov/Archives/edgar/data/1406587/000140658718000002/for1231201710-k.htm), [2015](https://www.sec.gov/Archives/edgar/data/1406587/000140658716000077/for1231201510-k.htm), [2009](https://www.sec.gov/Archives/edgar/data/1406587/000095012310020621/d71236e10vk.htm)
+- Annual reports: [FY2026](https://www.sec.gov/Archives/edgar/data/0001406587/000162828026074699/for-20260930.htm), [FY2025](https://www.sec.gov/Archives/edgar/data/0001406587/000162828025053125/for-20250930.htm), [FY2024](https://www.sec.gov/Archives/edgar/data/1406587/000140658724000118/for-20240930.htm), [FY2023](https://www.sec.gov/Archives/edgar/data/1406587/000140658723000118/for-20230930.htm), [FY2022](https://www.sec.gov/Archives/edgar/data/1406587/000140658722000128/for-20220930.htm), [FY2021](https://www.sec.gov/Archives/edgar/data/1406587/000140658721000093/for-20210930.htm), [FY2020](https://www.sec.gov/Archives/edgar/data/1406587/000140658720000087/for-20200930.htm), [FY2019](https://www.sec.gov/Archives/edgar/data/1406587/000140658719000036/for930201910-k.htm), [nine months 2018](https://www.sec.gov/Archives/edgar/data/1406587/000140658718000012/for930201810-kt.htm), [2017](https://www.sec.gov/Archives/edgar/data/1406587/000140658718000002/for1231201710-k.htm), [2015](https://www.sec.gov/Archives/edgar/data/1406587/000140658716000077/for1231201510-k.htm), [2009](https://www.sec.gov/Archives/edgar/data/1406587/000095012310020621/d71236e10vk.htm)
 - [FY2024 results release](https://www.sec.gov/Archives/edgar/data/1406587/000140658724000096/a9302024exhibit991.htm); [June 2026 quarterly report](https://www.sec.gov/Archives/edgar/data/1406587/000162828026049174/for-20260630.htm); [December 2026 proxy](https://www.sec.gov/Archives/edgar/data/1406587/000162828026078531/for-20261211.htm)
 - Stockholder's Agreement: [2017](https://www.sec.gov/Archives/edgar/data/1406587/000110465917042361/a17-13230_13ex10d1.htm), [October 2024](https://www.sec.gov/Archives/edgar/data/882184/000119312524249844/d895415dex101.htm)
 - [Q4 FY2026 call](https://www.fool.com/earnings/call-transcripts/2026/10/29/forestar-for-q4-2026-earnings-call-transcript/); [DHI Q4 FY2026 release](https://www.sec.gov/Archives/edgar/data/882184/000088218426000119/a9302026exhibit991.htm); [Millrose Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0002017206/000119312526432747/ck0002017206-ex99_1.htm)
