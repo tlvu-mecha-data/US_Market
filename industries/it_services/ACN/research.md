@@ -10,6 +10,7 @@
 | Buy price (USD/share) | **$115.19** (value less 30%; the 20%-a-year price is $124.72). Was $169.43 |
 | Price | $225.76 close 2026-12-24, 96% above the buy price |
 | Expected return at today's price | ~6% a year (~9% if today's multiple holds) |
+| Claude Doc | [Accenture deep dive](https://claude.ai/artifact/BKfAKyT4tGT4uqPWeGohXa) |
 | Risk / margin of safety | Medium / 30% |
 | ROE on start-of-year equity | 46% (FY2019) → 26.8% (FY2026); 29.7% average over five years |
 | $ earned per $1 retained | ~16c per share, FY2016–26. **Fails** |

@@ -1,6 +1,6 @@
 # Text for the Claude Doc
 
-> The full study is in research.md.
+> Claude Doc made 2026-12-29: https://claude.ai/artifact/BKfAKyT4tGT4uqPWeGohXa. The full study is in research.md.
 
 # Accenture (ACN) deep dive
 
