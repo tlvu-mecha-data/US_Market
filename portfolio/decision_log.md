@@ -6318,3 +6318,14 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: after a buyout and listing, look for a tax receivable agreement in the notes. The company's own net debt figure leaves it out.
 - To learn from: if the Americas grow above 5% before currency for two quarters with gross margin near 57%, this was too careful.
 - Review: first-quarter results, about mid-February 2027. US tariff hearing January 25.
+
+## 2026-12-29 — CINT (CI&T) — full study (Duet), buy-zone list: Watch at $3.01 → Too hard, reference price $1.59
+
+- Two verdicts: an average business; at $2.90 (Dec 29, during the day) don't buy, too hard to judge. Fair value $2.65 (broken $0.14, weak $1.10, as now $2.60, base $4.00, good $5.90), MOS 40%.
+- Why Too hard: AI could lift this work or let clients do it themselves. Growth of 12% and shrinkage of 6% a year are both believable. Endava went from +21% to -8% in three years.
+- For it: sales +13% a year before currency in 2025 and 2026 without purchases, while EPAM, Globant and Endava stall; operating margin level with EPAM; Class A gets equal terms in a merger.
+- Against it: nine-month operating profit -14% on sales +20%; margin forecast cut from 17-19% to 15-17% within the year; largest client cut 43% in 2023, new largest is 12% of sales; about $380M of purchases added ~$16M of operating profit.
+- Why the number is lower: the old $5.01 had no payroll tax (0% to 20% of Brazilian pay, 2024-28, about $9M a year still to come by our guess), no own-software spending, no unpaid bills, and gave no weight to AI going wrong.
+- Lesson: for a foreign company, read the local tax section before trusting the last margin. A tax that steps up by law is a known future cost.
+- To learn from: if operating margin passes 12% for two quarters with sales per engineer rising before currency, this was too careful; the stock would be worth about $4.
+- Review: Q4 2026 results, about mid-March 2027.

@@ -1463,7 +1463,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | M172 | ~~GRVY~~ | it_services | see industry | Duet | done | Watch (close to buy price), buy $68.99 vs $72.98 (~33%/yr) Annual-report check 12-22: buy $68.99 held. | 2026-12-22 |
 | M173 | ~~ALLT~~ | tech_hardware | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
 | M174 | ~~GILT~~ | tech_hardware | see industry | Duet | done | Second look 2026-12-22: Watch, buy $3.54 vs $5.17 (~6%/yr). Was Too hard: business changing shape. | 2026-12-22 |
-| M175 | ~~CINT~~ | it_services | see industry | Duet | done | Watch, buy $1.84 vs $2.86 (~11%/yr) Annual-report check 12-22: buy $1.84 held. | 2026-12-22 |
+| M175 | ~~CINT~~ | it_services | see industry | Duet | done | Full study 2026-12-29 (buy-zone list; replaces the Dec 22 note): Watch at $3.01 → Too hard. Average business. Fair value $2.65 ($0.14 to $5.90), reference price $1.59 (40% off), price $2.90. Sales +13% a year before currency without purchases, operating profit -14% in nine months; payroll tax rising to 2028 missed before; ~$380M of purchases added ~$16M of profit; AI outcome can't be judged. Review Q4 results mid-March 2027. Doc: https://claude.ai/artifact/Y7eVYCAhruMtfm7nAxfWeY | 2026-12-29 |
 | M176 | ~~TRVG~~ | it_services | see industry | Duet | done | Too hard: thin margin, very high multiple | 2026-12-22 |
 | M177 | ~~API~~ | software | see industry | Duet | done | Too hard: core business loses money | 2026-12-22 |
 | M178 | ~~SOHU~~ | it_services | see industry | Duet | done | Too hard: profit from one-offs; core business loses money | 2026-12-22 |

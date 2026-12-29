@@ -186,7 +186,7 @@ XPEL sits about 1% above its buy price. None of the next ten apart from Birkenst
 | Meritage Homes (MTH) | $56.58 | $85.00 | Earns ~6% of sales now; fair value assumes 8.5%. On today's profit, about $43-63. No edge over other builders found |
 | Forestar (FOR) | $19.40 | $24.64 | **Full study done 2026-12-29: average, wait. Buy price $14.78.** Sells 86% of its lots to its owner, D.R. Horton; earns ~7% on its money in a normal year and has paid outside owners nothing since 2017 |
 | Everforth (EFOR) | $36.85 | $54.46 | Profit down four years running, $1.4B debt, AI pressure on IT staffing. Fair value needs a recovery; at $200M of owner earnings, $40 |
-| CI&T (CINT) | $2.82 | $5.01 | Outsourced coding under AI pressure, $85M of debt due within a year. With no growth, $3.25 |
+| CI&T (CINT) | $2.90 | $2.65 | **Full study done 2026-12-29: Too hard.** Growing 13% a year while rivals stall, but profit is falling, a payroll tax rises to 2028, and AI could take the work away. Reference price $1.59 |
 | Betterware (BWMX) | $13.77 | $26.49 | **Full study done 2026-12-29: average, wait. Fair value $15.50, buy price $9.32.** Best earner of a shrinking trade; sellers keep leaving and the Tupperware purchase was paid with debt |
 | MasterBrand (MBC) | $4.96 | $6.11 | **Full study done 2026-12-29: Too hard for now.** Below-average business, debt 4.3x EBITDA, lenders eased its limits on Dec 10. Reference price $3.67 |
 | Winnebago (WGO) | $23.75 | $40.85 | Fair value assumes twice today's operating margin. On last year's profit, about $11. Dividend is above profit |
