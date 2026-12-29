@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 33% (2025), 196% (2024, tiny equity). Last 12 months ~20% |
 | $ earned per $1 kept | ~28 cents on profit kept (2024 to Sep 2026), ~12 cents with the listing money counted. Mixed |
 
-> Claude Doc: owed (none exists yet)
+> Claude Doc: https://claude.ai/artifact/6WnDHrDsbKvtWCEcAwZNnA (made 2026-12-29 from this study)
 >
 > Labels: **[Fact]** company filings · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an assumption we chose.
 > RMB millions unless noted. 6.704 yuan per dollar (Dec 24, 2026). "Last 12 months" = to Sep 30, 2026. GMV = what customers paid at all shops, before Chagee's share.
