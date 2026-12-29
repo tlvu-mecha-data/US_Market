@@ -1,6 +1,6 @@
 # Text for the Claude Doc
 
-> No Doc yet (daily limit reached on Dec 25, 2026; it resets at 00:00 UTC). The full study is in research.md.
+> This text went into the Claude Doc on Dec 29, 2026: https://claude.ai/artifact/BjFUKVvLYb86hZNrPk4VuE. The full study is in research.md.
 
 # Adobe (ADBE) deep dive
 
@@ -54,7 +54,7 @@
 
 ## Buybacks, purchases and debt
 
-- **It spent about $54B on its own shares since 2016, at about $333 on average.** That is 59% above today's price. In 2026 it paid about $258.
+- **It spent about $54B on its own shares since 2016, at about $333 on average.** That is 59% above the Dec 24 price. In 2026 it paid about $258.
 - **About 30% of them only replaced shares given to staff.**
 - **Buybacks made three quarters of the 2026 growth per share.** Net profit rose 2%, profit per share 9%.
 - **Each kept dollar earned about 14 cents,** 16 cents per share. We want 20.
@@ -63,9 +63,9 @@
 
 ## Who runs it
 
-- **Anil Chakravarthy** became chief executive on December 1, 2026. He ran the marketing arm. Shantanu Narayen stays as executive chair.
+- **Anil Chakravarthy** became chief executive on December 1, 2026. Chakravarthy ran the marketing arm before. Shantanu Narayen stays as executive chair.
 - **The head of the creative business left** after not getting the job. The finance chief left in June and there is only an interim one.
-- **The bonus rests on sales and on profit before stock pay.** Nothing measures the price paid in buybacks. Narayen sold 300,000 shares in 2026, about two thirds of his holding, the last ones near $198. One director bought 10,000 shares at $194.51 in June.
+- **The bonus rests on sales and on profit before stock pay.** Nothing measures the price paid in buybacks. Narayen sold 300,000 shares in 2026, about two thirds of the holding, the last ones near $198. One director bought 10,000 shares at $194.51 in June.
 
 ## Courts
 

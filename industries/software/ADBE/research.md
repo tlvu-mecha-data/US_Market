@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 63% in FY2026, 43% five-year average, but buybacks shrank the equity. With buybacks put back, ~13% |
 | $ earned per $1 kept | ~14 cents in total, ~16 cents per share since 2015; 8 and 12 cents since 2021. Fails 20 cents |
 
-> Claude Doc: none yet. The daily limit on new Docs was reached on Dec 25, 2026; the text is ready in `claude_doc_draft.md`.
+> Claude Doc: https://claude.ai/artifact/BjFUKVvLYb86hZNrPk4VuE (made Dec 29, 2026 from the Dec 25 study)
 >
 > Labels: **[Fact]** company or government filings · **[Inference]** ours · **[Reference]** third party or a call transcript, not verified · **[Guess]** an assumption we chose.
 > USD millions unless noted. Adobe's year ends in late November.
@@ -215,7 +215,7 @@
 
 ## 10. Who runs it
 
-- **Anil Chakravarthy**, chief executive since December 1, 2026. Ran the marketing arm since January 2020, before that chief of Informatica. He knows large companies. The trouble is in the individual creative customers.
+- **Anil Chakravarthy**, chief executive since December 1, 2026. Ran the marketing arm since January 2020, before that chief of Informatica. The new chief knows large companies. The trouble is in the individual creative customers.
 - **Shantanu Narayen**, chief executive for 18 years, is now executive chair, with $1M salary, a bonus and $25M of stock over two years.
 - **David Wadhwani**, who ran creative and PDF, resigned on September 2, 2026 when passed over.
 - **Dan Durn**, finance chief, left in June 2026. Steve Day is interim, six months on.
@@ -280,8 +280,6 @@ The US_Market project studied Adobe on its own on the same day ([research_us_mar
 - **Raises the price:** creative sales grow 5% or more without a broad price rise; free users turn into paying ones, with numbers; the new chief buys with own money.
 - **Lowers it:** a purchase of Figma's size; more debt for buybacks above $255.
 - **We were too careful if** fiscal 2028 grows 6% or more with a steady margin.
-
-**Owner's holding:** 15 shares at $217.07. Nothing here says the business is broken. At $209.30 we expect about 12.5% a year, under the 20% wanted for new money.
 
 ## Sources and what was read
 

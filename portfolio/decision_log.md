@@ -5937,7 +5937,7 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Why not Too hard: small repeating payments, visible profit, PDF +15% and marketing +18%. It moves there if creative sales fall 3% in a year or the new lines of sales are dropped too.
 - Lesson: check the newest guide against the model before trusting a "12 times earnings" price, and count how often a company changes its own yardstick.
 - To learn from: if fiscal 2028 grows 6% or more with a steady margin, we were too careful.
-- Review: annual report mid-January 2027; Q1 fiscal 2027 in mid-March 2027. The owner holds 15 shares at $217.07.
+- Review: annual report mid-January 2027; Q1 fiscal 2027 in mid-March 2027.
 
 ## 2026-12-25 — FRME (First Merchants Corporation) — full 10-year deep dive (Duet): Watch, buy $25.20 → $24.85, wait
 
