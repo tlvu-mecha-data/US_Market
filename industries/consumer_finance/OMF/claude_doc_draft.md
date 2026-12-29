@@ -33,7 +33,7 @@ Mixed. US personal loan balances are a record and lending to the weakest borrowe
 | 2023 | $5.32 | 7.5% | 2.7% |
 | 2024 | $4.24 | 8.1% | 2.0% |
 | 2025 | $6.56 | 7.7% | 2.9% |
-| First nine months of 2026 | $4.85 | 7.9% | |
+| First nine months of 2026 | $4.85 | 7.9% | not a full year |
 
 In 2009 the same kind of loans lost 1.7 to 2 times the normal rate. Today profit would be gone at about 13% of loans. It should survive that, but without the dividend.
 
@@ -67,7 +67,7 @@ It has the lowest losses and running costs of the direct personal lenders, but t
 ## Other things to know
 
 - **Dividend:** $4.20 a year, 7.7%. Safe in an ordinary year, about half of the cash profit. Expect a cut in a deep recession.
-- **Debt:** unused bank lines cover every bond due through 2029. About $2.2B of old debt at 3.5-4.0% will cost near 6.8% when replaced.
+- **Debt:** unused bank lines cover every unsecured bond due through 2029. About $2.2B of old debt at 3.5-4.0% will cost near 6.8% when replaced.
 - **Rate caps:** a 10% or 15% card cap touches only 5% of its loans. A 36% cap with fees counted would cost about $0.80 a share. A 10% or 15% cap on all loans would end the business. None has passed.
 - **New lines:** cards lose about 14% a year and their profit is not published. Car loans are small.
 - **Own bank:** approved in November, about a year from opening. We count nothing for it yet.
