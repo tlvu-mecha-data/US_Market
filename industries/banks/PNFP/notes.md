@@ -12,4 +12,4 @@
   The FDIC order page shows "(0)" for a few seconds before the real result: wait. SEC pages open in a browser, not from the shell. New company's SEC number 2082866, old Pinnacle 1115055, Synovus 18349.
   Not found: Q3 2026 income from marked-down loans; outcome of BHG's North Dakota case.
   Next check: Q4 2026 results, second half of January 2027; 10-K about March 1; system move in March 2027.
-- Claude Doc: none yet. Text ready in `claude_doc_draft.md`.
+- Claude Doc: https://claude.ai/artifact/UWtfs119AUCrgowNg31Spu (made 2026-12-26 from `claude_doc_draft.md`, read back 2026-12-29).
