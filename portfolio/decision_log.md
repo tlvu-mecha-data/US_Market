@@ -6258,3 +6258,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a company in debt, read the newest loan amendment before valuing it. The old check missed one filed 12 days earlier.
 - To learn from: if EBITDA margin passes 12% by 2029 with no new shares sold, this was too careful; the stock would be worth $9 or more.
 - Review: Q4 2026 results, about mid-February 2027.
+
+## 2026-12-29 — BBWI (Bath & Body Works) — full ten-year study (Duet), first of the buy-zone list: Watch, was very good, now average and slipping, buy $16.55 → $11.70, wait
+
+- Two verdicts: the business was very good and is now average and slipping; at $13.50 (Dec 29) wait, close to Too hard. Fair value $18 (shoppers keep leaving $5, slow slide $13, holds $23, plan works $39), MOS 35% for the debt.
+- Why it only looks cheap: $3.66 a share in the last four quarters holds ~$0.95 of one-time gains. The company's adjusted figure still includes an $80M tariff refund; without it $2.39 this year, against $3.21 and a $4.51 peak.
+- Company, not industry: US beauty +5-7% and mass fragrance +15% in 2026; its own shops and website -3.5%, sales per square foot -6.2%. Yankee Candle is growing again.
+- Owners' money: $4.3B of buybacks at ~$49 since 2021, 1.6 times today's market value and more than all the debt. More than all profit was paid out, so the 20-cent test can't be run.
+- Debt: $3.4B at ~6.7%, first due Feb 2028 ($444M). Interest covered 3.9x now, 2.5x at an 8% margin; bonds trade at about face value.
+- Correction: the Dec 22 note took JPMorgan's 11.6% margin and $2.43 as this year's forecast; they are for the year to January 2028.
+- Lesson: read what "adjusted" leaves in, not only what it leaves out. Refunds of past costs can sit inside it.
+- To learn from: at a 9% rate the buy price would be $14.30, above the price. If its own shops and site grow for two quarters at a 12% margin without refunds, this was too careful.
+- Review: Q4 results, about early March 2027.

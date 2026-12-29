@@ -20,7 +20,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Price vs intrinsic value | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ✅ | [BBWI](../industries/retail/BBWI/research.md) | retail | neutral | $13.79 | 2026-12-28 | $25.46 | **$16.55** | 16.7% below | 45.8% below | — | — | EV/OE 8.8x | 2026-12-22 |
 | ✅ | [BIRK](../industries/apparel_luxury/BIRK/research.md) | apparel_luxury | neutral | $27.61 | 2026-12-28 | $46.02 | **$32.21** | 14.3% below | 40.0% below | — | 22.2% | EV/OE 13.6x | 2026-12-22 |
 | ✅ | [BWMX](../industries/retail/BWMX/research.md) | retail | neutral | $13.77 | 2026-12-28 | $26.49 | **$15.89** | 13.4% below | 48.0% below | 99.6% | — | EV/OE 8.9x | 2026-12-22 |
 | ✅ | [CAAS](../industries/autos/CAAS/research.md) | autos | neutral | $4.19 | 2026-12-28 | $7.94 | **$4.76** | 12.0% below | 47.2% below | 8.7% | — | EV/OE 9.2x | 2026-12-22 |
@@ -71,6 +70,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $5.96 | 2026-12-28 | $8.72 | **$5.23** | 13.9% above | 31.7% below | 26.2% | 39.7% | EV/OE 2.6x | 2026-12-24 |
 |  | [ATLC](../industries/consumer_finance/ATLC/research.md) | consumer_finance | neutral | $73.17 | 2026-12-28 | $98.45 | **$63.99** | 14.3% above | 25.7% below | 35.9% | 7.6% | P/B 1.38x | 2026-12-23 |
 |  | [OFG](../industries/banks/OFG/research.md) | banks | neutral | $43.08 | 2026-12-28 | $50.02 | **$37.51** | 14.8% above | 13.9% below | 16.0% | 26.5% | P/B 1.35x | 2026-12-22 |
+|  | [BBWI](../industries/retail/BBWI/research.md) | retail | neutral | $13.50 | 2026-12-29 | $18.00 | **$11.70** | 15.4% above | 25.0% below | — | — | EV/OE 8.7x | 2026-12-29 |
 |  | [UNTY](../industries/banks/UNTY/research.md) | banks | neutral | $53.37 | 2026-12-28 | $71.07 | **$46.20** | 15.5% above | 24.9% below | 17.7% | 19.2% | P/B 1.41x | 2026-12-24 |
 |  | [TCBX](../industries/banks/TCBX/research.md) | banks | neutral | $33.65 | 2026-12-28 | $41.53 | **$29.07** | 15.7% above | 19.0% below | 7.0% | 19.5% | P/B 0.93x | 2026-12-23 |
 |  | [AGM](../industries/consumer_finance/AGM/research.md) | consumer_finance | neutral | $170.03 | 2026-12-28 | $195.46 | **$146.60** | 16.0% above | 13.0% below | 12.3% | 17.5% | P/B 1.49x | 2026-12-22 |

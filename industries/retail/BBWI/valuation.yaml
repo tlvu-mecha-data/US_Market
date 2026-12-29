@@ -7,52 +7,52 @@ industry: "retail"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # ~1,800 US/Canada stores selling its own soaps, lotions, scented candles and home fragrance, plus
-                           # international partners [Reference]; makes most products through a US supplier campus [Reference]
-tailwind: neutral          # mall traffic weak; frequent promotions [Inference]
-updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2026 (fiscal years end ~Jan 31) and quarters to Q3 2026 (Oct 31, 2026); Webull news (Benzinga) Dec 7, 2026; Webull price. Q3 2026 results 8-K checked 2026-12-22"
-notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, next group). Year labels follow the calendar year the fiscal year ends in (FY2026 = year to Jan 31, 2026). Q1-Q2 2026 included $148M of one-off gains (Webull unusual). JPMorgan cut the stock to Underweight on Dec 7, 2026 and expects FY2027 (year to Jan 2027) EPS ~$2.43 and operating margin ~11.6% [Reference: Benzinga via Webull]. Negative equity from the 2021 spin-off of Victoria's Secret and ~$3.7B of buybacks FY2022-26 (Webull). GAAP operating profit is after stock-based pay."
+risk: medium               # simple business; the margin of safety is raised to 35% for the debt
+tailwind: neutral          # beauty is growing 5-7%, but this company loses share; mall traffic weak
+updated: "2026-12-29"
+source: "Ten annual reports (L Brands and Bath & Body Works, years to Jan 2016-Jan 2026), 10-Q Q3 2026, Q3 2026 release, proxy 2026; Webull statements and price"
+notes: "Full ten-year study 2026-12-29 (Duet): was very good, now average and slipping; wait, close to Too hard. Fair value $18 from four weighted cases (data/cases_2026-12-29.py). Year labels follow the calendar year the fiscal year ends in. This year's adjusted profit includes an $80M tariff refund; without it about $877M operating profit and $2.39 a share. $4.3B of buybacks at ~$49 since 2021. JPMorgan's $2.43 is for the year to Jan 2028, not Jan 2027."
 
 market:
-  price: 13.79  # USD per share
-  price_date: "2026-12-28"
-  price_source: "Webull close"
-  diluted_shares_m: 202    # Q3 2026 diluted average
+  price: 13.50  # USD per share
+  price_date: "2026-12-29"
+  price_source: "Webull, during the day"
+  diluted_shares_m: 200    # guidance ~199 for the holiday quarter; 197.8 outstanding
 
 balance_sheet:
-  period: "Q3 2026 (31 Oct 2026)"
+  period: "Jan 2027 estimate from Q3 2026 (31 Oct 2026): cash was 318 at the pre-holiday low"
   short_term_debt: 0
-  long_term_debt: 3367
-  lease_liabilities: 0
-  cash: 318
+  long_term_debt: 3382       # notes at face value
+  lease_liabilities: 0       # 1,112 of store leases left out: the rent is already in operating costs
+  cash: 700                  # [Inference] 318 + about 450 from the holiday quarter (guidance implies 504) - 70 dividend and buybacks
   short_term_investments: 0
-  operating_cash_needed: 150  # [Inference]
+  operating_cash_needed: 150  # [Guess]
   minority_interest: 2
-  non_operating_assets: 35
+  non_operating_assets: 80   # Easton land held for sale, at book
 
 history:
-  - {year: 2022, revenue: 7882, net_income: 1333, dividends: 120, buybacks_net: 1881, equity_end: , d_and_a: 363, capex: 270, sbc: , interest_expense: 388, other_adjustments: 195}
-  - {year: 2023, revenue: 7560, net_income: 800, dividends: 186, buybacks_net: 1306, equity_end: , d_and_a: 221, capex: 328, sbc: , interest_expense: 348, other_adjustments: 0}
-  - {year: 2024, revenue: 7429, net_income: 878, dividends: 182, buybacks_net: 144, equity_end: , d_and_a: 269, capex: 298, sbc: , interest_expense: 345, other_adjustments: -26}
-  - {year: 2025, revenue: 7307, net_income: 798, dividends: 177, buybacks_net: 401, equity_end: , d_and_a: 282, capex: 226, sbc: , interest_expense: 312, other_adjustments: -10}
-  - {year: 2026, revenue: 7291, net_income: 649, dividends: 167, buybacks_net: 401, equity_end: , d_and_a: 254, capex: 237, sbc: , interest_expense: 276, other_adjustments: 30}
+  - {year: 2022, revenue: 7882, net_income: 1075, dividends: 120, buybacks_net: 1964, equity_end: , d_and_a: 363, capex: 270, sbc: 31, interest_expense: 388, other_adjustments: 155}
+  - {year: 2023, revenue: 7560, net_income: 794, dividends: 186, buybacks_net: 1312, equity_end: , d_and_a: 221, capex: 328, sbc: 38, interest_expense: 348, other_adjustments: 0}
+  - {year: 2024, revenue: 7429, net_income: 878, dividends: 182, buybacks_net: 148, equity_end: , d_and_a: 269, capex: 298, sbc: 43, interest_expense: 345, other_adjustments: -131}
+  - {year: 2025, revenue: 7307, net_income: 798, dividends: 177, buybacks_net: 401, equity_end: , d_and_a: 282, capex: 226, sbc: 40, interest_expense: 312, other_adjustments: -69}
+  - {year: 2026, revenue: 7291, net_income: 649, dividends: 167, buybacks_net: 401, equity_end: , d_and_a: 254, capex: 237, sbc: , interest_expense: 276, other_adjustments: 20}
 
 assumptions:
-  normalized_owner_earnings: 680   # UNLEVERED [Inference]. Operating profit ~$900M (FY2026 $1,156M before charges; TTM ~$1,030M before
-                                   # $148M of gains; analyst view ~11.6% margin on ~$7.3B for the year to Jan 2027) x 0.76 = ~$684M
-                                   # + D&A ~$255M - capex ~$240M; already after stock-based pay; rounded down.
+  normalized_owner_earnings: 627   # UNLEVERED [Inference]: operating profit $877M (this year without the tariff refund) less $30M of plan costs, x 0.74;
+                                   # write-offs (~$236M) and equipment spending (~$215-240M) cancel out; after stock pay
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.24
-  growth_1_5: 0.01                 # [Inference] sales flat to slightly down since FY2022
-  growth_6_10: 0.02
-  terminal_growth: 0.02
+  tax_rate: 0.26
+  growth_1_5: 0.0
+  growth_6_10: 0.005
+  terminal_growth: 0.01
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.90               # dividend $0.80/yr (~5.7%) plus buybacks and debt paydown
+  payout_ratio: 0.95
   holding_years: 5
   exit_ev_oe: 9
+  intrinsic_value_override: 18    # four weighted cases ($5, $13, $23, $39)
+  expected_return_override: 0.12  # slow slide case, closest to what the price assumes; -4% if shoppers keep leaving, 24% if it holds
   margin_of_safety: 0.35
   buy_price_override:

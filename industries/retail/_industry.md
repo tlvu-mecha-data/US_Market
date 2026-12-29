@@ -205,7 +205,7 @@ normalise earnings and apply the 30% margin of safety; BKE is the most likely to
 | CVNA | Carvana: losses in 7 of 10 years, heavy debt history |
 | CHWY | Chewy: losses in 6 of 10 years, ~1% net margin |
 | RH | Very large swings, negative equity, debt/assets 0.99, shares −75% from high |
-| BBWI | Bath & Body Works: negative equity, debt/assets 1.25, EPS shrinking |
+| ~~BBWI~~ | Bath & Body Works: negative equity, debt/assets 1.25, EPS shrinking. On Watch since 2026-12-22; full ten-year study 2026-12-29: was very good, now average and slipping; own shops and site -3.5% in 2026 while US beauty grows 5-7%; fair value $18, buy $11.70 |
 
 Watch only, no deep dive planned: GAP, AEO, SIG (fashion and jewellery cyclicals with loss years); AN, PAG, LAD, KMX (car
 dealers: 2–4% margins, floor-plan and car-loan debt, 2021-23 peak earnings).

@@ -181,7 +181,7 @@ XPEL sits about 1% above its buy price. None of the next ten apart from Birkenst
 | EZCORP (EZPW) | $22.43 | $34.90 | Record year on record gold prices; under 8% on equity in seven of ten years; half FirstCash's store count. On FY2025 profit, about $24 |
 | Sallie Mae (SLM) | $15.29 | $25.86 | Leads private student loans, but the full study found a narrow edge, loan losses twice the pre-2022 level and 37% of 2025 profit from selling loans. Weak case $12.10 |
 | Regional Management (RM) | $29.38 | $50.01 | The full study found no real advantage: loans tripled while profit per loan halved; debt 4.6x equity. Weak case ~$28 |
-| Bath & Body Works (BBWI) | $13.79 | $25.46 | Good brand, but sales have slipped every year since FY2022, equity is negative and debt is $3.4B. If profit shrinks 3% a year, about $17 |
+| Bath & Body Works (BBWI) | $13.79 | $25.46 | **Full study done 2026-12-29: now average and slipping; wait. Fair value $18, buy price $11.70.** Good brand, but sales have slipped every year since FY2022, equity is negative and debt is $3.4B. If profit shrinks 3% a year, about $17 |
 | ANI Pharmaceuticals (ANIP) | $78.40 | $135.58 | Leans on one drug and insurers' payment. Fair value adds back drug-purchase costs and assumes 10% growth; without both, about $65 |
 | Meritage Homes (MTH) | $56.58 | $85.00 | Earns ~6% of sales now; fair value assumes 8.5%. On today's profit, about $43-63. No edge over other builders found |
 | Forestar (FOR) | $19.67 | $34.59 | Sells ~86% of its lots to its parent, D.R. Horton, which has a big say in prices; 8% on equity; 8-10 cents earned per dollar kept |

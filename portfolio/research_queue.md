@@ -2926,6 +2926,7 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 | DD-SE | SE | internet_platforms | tailwind | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md, Dec 28 close); US_Market: skip | 2026-12-29 |
 | DD-SFM | SFM | retail | neutral | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md, Dec 28 close); US_Market: skip | 2026-12-29 |
 | DD-LNN | LNN | industrial_machinery | tailwind | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md, Dec 28 close); US_Market: skip | 2026-12-29 |
+| DD-BBWI | ~~BBWI~~ | retail | neutral | Duet | done | Full ten-year study 2026-12-29 (buy-zone list): Watch, was very good, now average and slipping; wait, close to Too hard. Buy $16.55 → $11.70, fair value $18, price $13.50. $80M tariff refund inside adjusted profit; ~$2.39 a share without it; own shops and site -3.5% while US beauty grows 5-7%; $4.3B buybacks at ~$49; $3.4B debt, $444M due Feb 2028. Review Q4 results early Mar 2027. Doc: https://claude.ai/artifact/K1x3vQ9d9CfiBJBPQA4zR4 | 2026-12-29 |
 
 ## Claude Docs owed, tech & comm large lane (updated 2026-12-26 00:30 UTC)
 Watch names only (Murphy, Dec 24). Made: 16 on Dec 24, 11 on Dec 25 (BIDU ... SPOT), 11 on Dec 26 (NOK, TYL, SNDK, MRVL, CDNS, FFIV, HPQ, GEN, KT, ZBRA, MCHP); then the shared limit of 100 a day was reached. 29 Watch Docs still owed, closest to buy first; restart at LITE after 2026-12-27 00:00 UTC:
