@@ -16,6 +16,7 @@
 
 > Labels: **[Fact]** with a source · **[Inference]** ours · **[Reference]** third party, not verified.
 > Asked for by Murphy on 2026-12-24 (keep the full deep dives going, closest to buy price first). What was not read: section 12.
+> Claude Doc: https://claude.ai/artifact/FmpzD3FUjgaeewqEB7ZU2j (made Dec 29, 2026)
 
 ## 0. Thesis summary
 
