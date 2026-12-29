@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 56% in 2025, 52% five-year average, but buybacks shrank the equity. With buybacks put back, 21% in 2025 and ~16% in 2026 |
 | $ earned per $1 kept | ~13 cents per share since 2015, ~10 cents since 2020. Fails 20 cents |
 
-> Claude Doc: see `notes.md`.
+> Claude Doc: [Zoetis (ZTS) deep dive](https://claude.ai/artifact/SzCwiaczQrhb3gasubYgFh)
 >
 > Labels: **[Fact]** company or government filings · **[Inference]** ours · **[Reference]** third party or a call transcript, not verified · **[Guess]** an assumption we chose.
 > USD millions unless noted.
