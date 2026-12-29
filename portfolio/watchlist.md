@@ -20,11 +20,11 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Price vs intrinsic value | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.20 | 2026-12-28 | $165.22 | **$99.13** | 10.0% below | 46.0% below | 99.5% | 73.9% | P/B 2.93x | 2026-12-24 |
-| ✅ | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.38 | 2026-12-28 | $50.01 | **$30.01** | 2.1% below | 41.3% below | 16.2% | 24.2% | P/B 0.79x | 2026-12-24 |
-| ✅ | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.29 | 2026-12-28 | $25.86 | **$15.52** | 1.5% below | 40.9% below | 39.6% | 11.0% | P/B 1.44x | 2026-12-25 |
-|  | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.42 | 2026-12-28 | $31.67 | **$22.17** | 1.1% above | 29.2% below | 14.2% | -1.6% | EV/OE 9.2x | 2026-12-24 |
-|  | [BFAM](../industries/business_services/BFAM/research.md) | business_services | neutral | $47.75 | 2026-12-28 | $72.34 | **$47.02** | 1.6% above | 34.0% below | 9.2% | 64.8% | EV/OE 11.5x | 2026-12-21 |
+| ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $88.88 | 2026-12-29 | $165.22 | **$99.13** | 10.3% below | 46.2% below | 99.5% | 73.9% | P/B 2.92x | 2026-12-24 |
+| ✅ | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $14.90 | 2026-12-29 | $25.86 | **$15.52** | 4.0% below | 42.4% below | 39.6% | 11.0% | P/B 1.40x | 2026-12-25 |
+| ✅ | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $28.89 | 2026-12-29 | $50.01 | **$30.01** | 3.7% below | 42.2% below | 16.2% | 24.2% | P/B 0.77x | 2026-12-24 |
+| ✅ | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.12 | 2026-12-29 | $31.67 | **$22.17** | 0.2% below | 30.2% below | 14.2% | -1.6% | EV/OE 9.0x | 2026-12-24 |
+| ✅ | [BFAM](../industries/business_services/BFAM/research.md) | business_services | neutral | $46.92 | 2026-12-29 | $72.34 | **$47.02** | 0.2% below | 35.1% below | 9.2% | 64.8% | EV/OE 11.4x | 2026-12-21 |
 |  | [VEON](../industries/telecom_cable/VEON/research.md) | telecom_cable | neutral | $73.92 | 2026-12-28 | $119.55 | **$71.73** | 3.1% above | 38.2% below | — | — | EV/OE 11.4x | 2026-12-22 |
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.25 | 2026-12-28 | $71.03 | **$49.72** | 3.1% above | 27.8% below | 12.5% | — | P/B 1.00x | 2026-12-25 |
 |  | [FUL](../industries/materials/FUL/research.md) | materials | headwind | $46.25 | 2026-12-28 | $62.84 | **$43.99** | 5.1% above | 26.4% below | 8.3% | -1.7% | EV/OE 13.0x | 2026-12-22 |

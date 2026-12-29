@@ -26,8 +26,8 @@ Retained earnings test 2020–2025: retained 1,100, net income grew 812 → **73
 
 | Item | Value |
 |---|---|
-| Price | $89.20 |
-| Book value per share | $30.45 → P/B 2.93x |
+| Price | $88.88 |
+| Book value per share | $30.45 → P/B 2.92x |
 | Sustainable ROE / retention | 33.5% / 15% → book value growth 5.0% |
 | Discount rate / terminal growth | 10.0% / 3.0% |
 | Normalised EPS / growth yrs 1–5 / yrs 6–10 | $11.25 / 5.0% / 4.0% (payout each year = 1 − growth ÷ ROE) |
@@ -35,8 +35,8 @@ Retained earnings test 2020–2025: retained 1,100, net income grew 812 → **73
 | Cross-check: one-stage P/B = (ROE − g) / (r − g) | 4.36x → $132.70 |
 | Intrinsic (fair) value per share | $165.22 |
 | Margin of safety | 40% |
-| **Buy price** (fair value less the margin) | **$99.13** (price is 10.0% below the buy price; 46.0% below fair value) |
-| Expected return at today's price (information only; hold 5 years, exit P/B 2.96x) | 14.9% |
+| **Buy price** (fair value less the margin) | **$99.13** (price is 10.3% below the buy price; 46.2% below fair value) |
+| Expected return at today's price (information only; hold 5 years, exit P/B 2.96x) | 15.0% |
 
 ## Sensitivity: fair value per share before the margin of safety
 
