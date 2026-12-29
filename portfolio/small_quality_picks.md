@@ -106,6 +106,8 @@ cheapest, but its advantage is the least proven.
 
 ## 5. Winmark (WINA)
 
+> **Full study done 2026-12-29:** good business, wait. Fair value $176, buy price $123, price $238.22. See `industries/retail/WINA/research.md`; it replaces the notes below.
+
 - **Advantage:** franchisor of Plato's Closet, Once Upon A Child and Play It Again Sports, 1,398 stores. Store owners renewed over 99% of contracts
   in the three years to 2023. [Fact: 10-K FY2023] Buying used clothes over the counter is hard to copy online [Inference].
 - **Against other franchisors (2025 net margin):** Winmark 48%, McDonald's 32%, Wingstop 25%, Choice Hotels 23%, Yum 19%, Planet Fitness 17%.

@@ -9,22 +9,22 @@ status: watch
 too_hard_reason: ""
 risk: medium               # tiny royalty franchisor, ~no capital needed, modest debt; but growth slow, marketing push unproven, options dilution
 tailwind: neutral
-updated: "2026-12-18"
-source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked for scripts); FY2025 royalties, revenue, net income, EPS, debt checked against the 8-K year-end release 2026-02-18 (Business Wire); Q3 2026 against the 8-K release 2026-10-14; store counts and royalties by brand from the FY2023 10-K (sec.gov); Webull price"
-notes: "Deep dive 2026-12-18 (Duet thread). Fiscal year ends late December. Equity has been negative since 2020 because of buybacks and special dividends paid partly with borrowed money, so ROE on equity is meaningless; quality judged on operating capital (negative: franchisees prepay fees). Nov 2026: $1.02 regular + $4.00 special dividend, ex 2026-11-10, paid 2026-12-01 (~$17.9m), so cash after the payment ~$10m. Leasing business (pre-2021) wound down; small leasing income left (FY2025 $2.6m incl. a $2.2m litigation settlement)."
+updated: "2026-12-29"
+source: "10-K FY2015-FY2025 and FY2009, 10-Q Q2 and Q3 2026, proxy 2026, 8-K 2026-03-16 (sec.gov, read page by page 2026-12-29); rivals and price from Webull"
+notes: "Full ten-year study 2026-12-29 (Duet). Good business, price too high: wait. Equity negative since 2020 because everything earned, plus borrowed money, went to buybacks and special dividends, so return on equity means nothing; the business uses no money of its own. Leasing ended Dec 27, 2025, so today's profit is all franchising. Franchise profit grew 6.8% a year 2015-25 but only ~2% a year 2022-25, as costs caught up. Software fee (~$0.4m a month from Sep 2026) counted as no profit: company says costs rise to match. Buy price = value less 30%; no yearly return target."
 
 market:
-  price: 238.61  # USD per share
-  price_date: "2026-12-28"
-  price_source: "Webull close"
-  diluted_shares_m: 3.686  # Q3 2026 diluted weighted average (Webull); 3.559m shares outstanding
+  price: 238.22  # USD per share
+  price_date: "2026-12-29"
+  price_source: "Webull, during the day"
+  diluted_shares_m: 3.60  # 3.559m outstanding + ~0.04m for options worth exercising near $238 (325,646 options at an average $255.81; Q3 report counted 3.686m at a ~$300 price)
 
 balance_sheet:
-  period: "Q3 2026 (26 Sep 2026), cash reduced for the Dec 1 dividend"
+  period: "Q3 2026 (26 Sep 2026), cash reduced for the Dec 1 dividend and unpaid buybacks"
   short_term_debt: 0
   long_term_debt: 60.0     # $30m line of credit/term loan + $30m senior notes (8-K Q3 2026)
   lease_liabilities: 0     # office lease small; already a cost
-  cash: 10.1               # $28.0m at Q3 minus ~$17.9m dividend paid 2026-12-01
+  cash: 8.35               # $28.0m at Q3, less $17.9m dividend paid Dec 1 ($5.02 a share), less $1.75m owed for Q3 buybacks; Q4 cash earned not counted
   short_term_investments: 0
   operating_cash_needed: 2 # ~2% of revenue
   minority_interest: 0
@@ -83,7 +83,7 @@ history:
     equity_end: -59.156
     d_and_a: 0.773
     capex: 0.384
-    sbc:
+    sbc: 1.952
     interest_expense: 3.049
     other_adjustments: 0
   - year: 2024
@@ -94,7 +94,7 @@ history:
     equity_end: -51.046
     d_and_a: 0.799
     capex: 0.195
-    sbc:
+    sbc: 1.988
     interest_expense: 2.851
     other_adjustments: 0
   - year: 2025
@@ -105,25 +105,25 @@ history:
     equity_end: -53.682
     d_and_a: 0.747
     capex: 0.192
-    sbc:
+    sbc: 2.283
     interest_expense: 2.416
     other_adjustments: -1.7  # ~$2.2m pre-tax leasing litigation settlement in 2025, after tax
 
 assumptions:
-  normalized_owner_earnings: 41.5 # UNLEVERED. Operating income FY2025 $54.6m, TTM to Q3 2026 $54.8m; less ~$1.7m one-off leasing
-                                  # settlement -> ~$53m; D&A ~= capex (~$0.75m); 21.6% tax (FY2025) -> ~$41.5m.
+  normalized_owner_earnings: 41.5 # UNLEVERED. Franchise operating income, four quarters to Q3 2026: $54.6m (no leasing income left in it
+                                  # beyond ~$0.2m); 24% tax (21% federal + state; the lower reported rate came from option exercises that
+                                  # shrink with the share price); D&A ~= normal capex (~$0.75m). Option pay (~$2.5m) is already a cost.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.216
-  growth_1_5: 0.05                # [Guess] royalties +5.9%/yr 2021-25 (stores ~+2%/yr, rest price and same-store sales);
-                                  # 9 months 2026 +6.5%, but SG&A rising with the new marketing push; operating income only +1.6%/yr 2021-25
+  tax_rate: 0.24
+  growth_1_5: 0.05                # [Inference] royalties +6.2%/yr 2015-25, +4.4%/yr 2022-25; franchise profit +6.8% and +2.0%
   growth_6_10: 0.04
   terminal_growth: 0.03
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 1.0               # [Fact pattern] pays out ~100% (dividends + specials + buybacks), needs no capital
+  payout_ratio: 1.0               # [Fact] paid out more than all profit 2014-26; growth needs no money
   holding_years: 5
-  exit_ev_oe: 20                  # [Guess] traded ~30-40x in 2023-early 2026, ~23x now; assume no re-rating back up
+  exit_ev_oe: 20                  # [Inference] the company itself bought stock at 18-22x profit 2015-22; ~22x now, ~39x at the end of 2025
   margin_of_safety: 0.30
   buy_price_override:

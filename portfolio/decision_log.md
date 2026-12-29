@@ -1,5 +1,16 @@
 
 
+## 2026-12-29 — WINA (Winmark) — full ten-year study, small quality companies (Duet): Watch, buy $120.39 → $122.93, wait
+
+- Two verdicts: a very good business whose growth has slowed; at $238.22 (Dec 29) wait. Fair value $175.61 (bad $132, weak $148, good $216), MOS 30%, risk medium.
+- For it: 63% operating margin, no money needed, 97-100% of owners renew every year, debt 1.1x operating profit against 3-7x at five other franchisors, $318m of buybacks at ~$132 a share and none while the stock was dear.
+- Against it: franchise profit grew 6.8% a year in 2015-25 but ~2% a year in 2022-25; sales per store up only ~1-2% a year since 2022, less than prices; store owners now pay a software fee and a bigger ad share.
+- Why the stock halved: the multiple went from ~39x to ~21x profit while profit stayed flat. 18-22x is what the company itself paid in 2015-22, so this is the old normal, not a bargain.
+- Negative equity is the sum of payouts, not of losses; debt is not a problem.
+- Lesson: for a franchisor, split royalty growth into stores, sales per store and royalty rate, and split off side businesses for every year. Net income hid a 6% rise in franchise profit in 2026 because of last year's leasing settlement.
+- To learn from: if sales per store grow 4%+ in 2027 with renewals still ~99%, this was too careful; ~$150 would be a better buy price.
+- Review: Q4 2026 results, mid to late February 2027.
+
 ## 2026-12-29 — Rule change: the 20%-a-year return target is dropped
 
 - **Decision (owner, 2026-12-29):** no yearly return target any more. Every industry is different, and 20% a year is very hard to find. What we
