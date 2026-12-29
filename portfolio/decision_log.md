@@ -1,5 +1,17 @@
 
 
+## 2026-12-29 — BWMX (Betterware de Mexico) — full study (Duet), buy-zone list: Watch, average business, buy $15.89 → $9.32, wait
+
+- Two verdicts: an average business, the best earner of a shrinking trade; at $13.68 (Dec 29, during the day) wait, close to Too hard. Fair value $15.50 (severe $3.50, weak $8.10, as now $15.10, base $19.90, good $29.40), MOS 40%.
+- Why it looks cheap: about 6x next year's likely profit and a 9% dividend. Sellers fell from 1.23M (2020) to 655K (2025) and Betterware's EBITDA from 2,684M to 1,100M pesos (2021-25).
+- Against rivals: operating margin 15.9% against 9.5% at Herbalife and 6% at Nu Skin and Natura, but down from 26.3% in 2019, the biggest fall of the six.
+- Owners' money: 96% of eight years' profit paid out. Growth was bought with loans: about 2,760M pesos more capital since 2021 and 344M less operating profit. Jafra itself earns about 16% on its price.
+- Trust: control weaknesses reported every year since 2017, 2022-23 accounts materially corrected, three auditors since 2019.
+- Why the number is lower: the old $26.49 grew 3% a year in dollars, used 18.1 pesos (now 19.92) and had no case where sellers keep leaving. Its starting profit was about right.
+- Lesson: value a peso business in pesos, at a peso rate, and check growth against local inflation. Flat pesos is a shrinking business.
+- To learn from: if Betterware's sellers grow for three quarters and Jafra's profit turns up, this was too careful; the buy price would be about $14 on the base case at 30% off.
+- Review: Q4 2026 results, about late February 2027.
+
 ## 2026-12-29 — CAAS (China Automotive Systems) — full ten-year study (Duet), buy-zone list: Watch at $4.76 → Too hard, reference price $3.00
 
 - Two verdicts: a below-average business that has improved since 2023; at $4.19 (Dec 29, during the day) don't buy. Fair value about $5.00 for an outside owner, about $12 for someone in control. MOS 40%.

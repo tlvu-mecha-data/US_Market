@@ -2297,7 +2297,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-104 | ~~CPRI~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $3.81 | 2026-12-22 |
 | CDS-105 | ~~AFYA~~ | business_services | neutral | Duet | done | done 2026-12-22, Watch $10.28 | 2026-12-22 |
 | CDS-106 | ~~GOOS~~ | apparel_luxury | neutral | Duet | done | done 2026-12-22, Watch $1.32 | 2026-12-22 |
-| CDS-107 | ~~BWMX~~ | retail | neutral | Duet | done | done 2026-12-22, Watch $7.30 | 2026-12-22 |
+| CDS-107 | ~~BWMX~~ | retail | headwind | Duet | done | Full study 2026-12-29 (replaces the Dec 22 note): Watch, average business, wait, close to Too hard. Buy $15.89 → $9.32, fair value $15.50 ($3.50 to $29.40), price $13.68. Sellers 1.23M (2020) to 655K (2025); operating margin 26% to 16%; net debt 1.65x EBITDA after Tupperware; controls failed every year since 2017. Review Q4 results late Feb 2027 Doc: https://claude.ai/artifact/Gep9GxeAYuRm5SCgZTtZji | 2026-12-29 |
 | CDS-108 | ~~FNKO~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $1.16 | 2026-12-22 |
 | CDS-109 | ~~HBB~~ | building_construction | neutral | Duet | done | done 2026-12-22, Watch $18.30 | 2026-12-22 |
 | CDS-110 | ~~JAKK~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $17.79 | 2026-12-22 |

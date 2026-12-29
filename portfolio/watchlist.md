@@ -20,7 +20,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Price vs intrinsic value | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ✅ | [BWMX](../industries/retail/BWMX/research.md) | retail | neutral | $13.77 | 2026-12-28 | $26.49 | **$15.89** | 13.4% below | 48.0% below | 99.6% | — | EV/OE 8.9x | 2026-12-22 |
 | ✅ | [ANIP](../industries/pharma_biotech/ANIP/research.md) | pharma_biotech | neutral | $78.40 | 2026-12-28 | $135.58 | **$88.12** | 11.0% below | 42.2% below | — | — | EV/OE 11.8x | 2026-12-22 |
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.20 | 2026-12-28 | $165.22 | **$99.13** | 10.0% below | 46.0% below | 99.5% | 73.9% | P/B 2.93x | 2026-12-24 |
 | ✅ | [OPXS](../industries/aerospace_defense/OPXS/research.md) | aerospace_defense | neutral | $7.46 | 2026-12-28 | $12.38 | **$8.04** | 7.3% below | 39.7% below | 23.6% | 37.1% | EV/OE 8.9x | 2026-12-23 |
@@ -459,6 +458,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ITRN](../industries/business_services/ITRN/research.md) | business_services | neutral | $52.74 | 2026-12-28 | $51.37 | **$35.96** | 46.7% above | 2.7% above | — | — | EV/OE 17.0x | 2026-12-23 |
 |  | [BANF](../industries/banks/BANF/research.md) | banks | neutral | $98.03 | 2026-12-28 | $89.10 | **$66.82** | 46.7% above | 10.0% above | 15.5% | 21.7% | P/B 1.65x | 2026-12-22 |
 |  | [CG](../industries/asset_managers_brokers/CG/research.md) | asset_managers_brokers | neutral | $37.15 | 2026-12-28 | $38.95 | **$25.32** | 46.7% above | 4.6% below | 31.6% | 25.1% | EV/OE 16.7x | 2026-12-25 |
+|  | [BWMX](../industries/retail/BWMX/research.md) | retail | headwind | $13.68 | 2026-12-29 | $15.53 | **$9.32** | 46.8% above | 11.9% below | 101.0% | — | EV/OE 8.1x | 2026-12-29 |
 |  | [WRB](../industries/insurance/WRB/research.md) | insurance | neutral | $74.90 | 2026-12-28 | $67.98 | **$50.99** | 46.9% above | 10.2% above | 20.4% | 28.6% | P/B 2.90x | 2026-12-22 |
 |  | [UMC](../industries/semiconductors/UMC/research.md) | semiconductors | tailwind | $12.63 | 2026-12-28 | $13.21 | **$8.58** | 47.1% above | 4.4% below | 18.3% | -12.6% | EV/OE 15.1x | 2026-12-22 |
 |  | [ONTO](../industries/semiconductors/ONTO/research.md) | semiconductors | tailwind | $175.00 | 2026-12-28 | $169.73 | **$118.81** | 47.3% above | 3.1% above | — | -15.8% | EV/OE 24.3x | 2026-12-22 |
