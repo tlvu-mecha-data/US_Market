@@ -9,3 +9,4 @@
   Not found: FDIC order list, full Pennsylvania list, biggest borrowers, property loans to capital after 2022, ESSA's own profit since the merger, buyer of the $78M of deposits.
   Next check: Q4 2026 results, second half of January 2027: loans that stopped paying ($53.6M), purchase income, preferred stock.
 - `data/ten_years.csv`: yearly figures; year-end prices are approximate (dividend adjustment undone). `data/cases_2026-12-25.py`: normal profit, cases, stress, kept money.
+- Claude Doc: https://claude.ai/artifact/TLqbKv4K76DwuEqKWoZtwE made Dec 29, 2026 from `claude_doc_draft.md`.

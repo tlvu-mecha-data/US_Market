@@ -17,6 +17,7 @@
 
 > Labels: **[Fact]** company filings or court and regulator documents · **[Inference]** our reasoning · **[Reference]** third party, not verified ·
 > **[Guess]** an assumption we chose. USD millions unless stated. Per share = common shares only.
+> Claude Doc: https://claude.ai/artifact/TLqbKv4K76DwuEqKWoZtwE (made Dec 29, 2026)
 
 ## 0. Thesis summary
 
