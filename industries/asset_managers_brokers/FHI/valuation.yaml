@@ -15,8 +15,8 @@ notes: 'Full 10-year deep dive 2026-12-25. Owner earnings $375m [Inference]: ope
   Stock pay is already a cost. Net claims $347m = notes $350m + outside owners of FCP and Rivington $92m + likely extra payments on FCP $55m (in short_term_debt) - spare cash $100m (of $374m) - fund holdings $50m.
   Office leases left out because rent is already a cost. Shares 73.9m are all shares outstanding, including unvested staff shares.'
 market:
-  price: 59.71  # USD per share
-  price_date: "2026-12-24"
+  price: 59.53  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 73.9
 balance_sheet:

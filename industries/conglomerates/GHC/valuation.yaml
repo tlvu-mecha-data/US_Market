@@ -13,8 +13,8 @@ source: "10-Q Q3 2026, 10-K FY2025 (parts), results releases FY2015-FY2025, 8-K 
 notes: "Full deep dive 2026-12-24 (Duet): buy price cut from $985.07. Old study counted half the pension surplus as cash on top of cash flow that already gets the benefit, ignored tax on stock gains, and missed that Purdue Global ends the Kaplan contract on 31 Dec 2029 for a ~$680M ten-year note."
 
 market:
-  price: 1124.21  # USD per share
-  price_date: "2026-12-24"
+  price: 1128.54  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 4.243   # Q3 2026 diluted average
 

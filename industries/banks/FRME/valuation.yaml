@@ -18,8 +18,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Retention 60% (dividend $1.48 is 40% of $3.70). Exit P/B 1.0x on this book = 10 times normal profit, like peers (about 9-11 times).
   History is reported figures only: no estimated dividends.'
 market:
-  price: 33.32  # USD per share
-  price_date: "2026-12-24"
+  price: 33.25  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 62.21
 history:

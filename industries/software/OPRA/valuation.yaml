@@ -14,8 +14,8 @@ source: "Opera 20-Fs FY2018 to FY2025 by section, 6-K results to Q3 2026, Q3 202
 notes: "Full deep dive 2026-12-24 (Duet), every report since the 2018 IPO. Buy price $13.38 -> $10.72. Gross profit has been flat since Q4 2025 and Q4 2026 guidance implies about -2% on the year, because growth now comes from reselling other sites' ad space. Google 33% of 2025 revenue, 50% after resale costs. OPay stake ($301M in the books, 8.5%) counted at half: its New York IPO was pulled on Oct 30, 2026. Close to Too hard."
 
 market:
-  price: 14.48  # USD per share
-  price_date: "2026-12-24"
+  price: 14.37  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 89.0   # 86.95 out on Sep 30, 2026 less 0.29 bought but not settled, plus ~2.3 for staff shares
 

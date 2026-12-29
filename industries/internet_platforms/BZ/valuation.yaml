@@ -15,8 +15,8 @@ source: "424B4 June 2021, 20-Fs FY2021-FY2025 (key parts), Hong Kong listing doc
 notes: "Full deep dive since 2019 (listed 2021), 2026-12-25 (Duet). Buy price cut from $12.22 to $9.45: growth 6%/3% was 8%/5% as Q4 2026 guidance is +5-7%; cash counted at 70% after the dividend, money employers paid ahead and the new $495M convertible notes due Dec 2027, which the earlier look missed; tax 22% was 18%. ~7% a year expected at $15.45. Close to the PFIC line in 2026, and over it at our buy price."
 
 market:
-  price: 15.45  # USD per share
-  price_date: "2026-12-24"
+  price: 15.17  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 461.9    # 445.8M outstanding Dec 16, 2026 plus options and share awards at $15.45
 

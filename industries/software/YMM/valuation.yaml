@@ -15,8 +15,8 @@ source: "424B4 June 2021, 20-Fs FY2021-FY2025 (key parts), Q1-Q3 2026 releases, 
 notes: "Full deep dive since the 2021 listing 2026-12-24 (Duet). Buy price cut from $8.41 to $6.34: most of the 2026 profit jump is a wider margin on freight invoicing after tax and local grants, not matching; loan profit is ending; tax is rising to ~28%; cash counted at ~76% and as it is paid out, not on day one. ~11% a year expected at $9.10. Possible PFIC, not priced in."
 
 market:
-  price: 9.10  # USD per ADS
-  price_date: "2026-12-24"
+  price: 8.88  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 1042.1   # 20,842.5M diluted ordinary shares Q3 2026 / 20
 

@@ -14,8 +14,8 @@ updated: '2026-12-25'
 source: "IPO prospectus Sep 2021; 20-Fs fiscal 2021-2025 (key parts); Q1, Q2, Q3 2026 MD&A; investor day Sep 22 2026; AGM and CEO 6-Ks 2026; US Trade Representative notice Dec 3 2026; Webull price"
 notes: "Full deep dive 2026-12-25 (Duet); replaces the Dec 22 look ($22.46). Close to Too hard. The base case is a year-by-year model in data/cases.py; the inputs here are a fit of it (cash left after growth spending), so EV/OE looks high. Tariff refund of CHF 52.6M, currency gains and losses, and interest on cash are left out of normal profit. Leases of CHF 733M are rent already taken out of profit, so not added as debt."
 market:
-  price: 28.65  # USD per share
-  price_date: "2026-12-24"
+  price: 28.68  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 345.0  # Sep 30 2026: 302.03M Class A + 324.99M Class B / 10 + 2.05M staff awards = 336.6M; +8.4M because new shares run ahead of the stock pay charge
 balance_sheet:

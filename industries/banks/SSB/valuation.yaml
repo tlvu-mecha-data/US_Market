@@ -18,8 +18,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). No preferred stock.
   Exit P/B 1.0x on this book = 10.9 times normal profit (today 0.98x and 10.6).
   Margin of safety 35% (was 30%): stress test fails, a quarter of apartment loans are substandard with no published reason, property loans 282% of capital.'
 market:
-  price: 88.30  # USD per share
-  price_date: "2026-12-24"
+  price: 88.23  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 96.8
 history:

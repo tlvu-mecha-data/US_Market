@@ -15,8 +15,8 @@ source: "10-Ks FY2016-FY2025 (sec.gov), 10-Q and release Q3 2026 (26 Sep 2026), 
 notes: "Full 10-year deep dive 2026-12-24: buy price cut from $60.61 to $43.09. Normal operating profit is about $350M (5.5% of sales, the average without the 2021-23 lumber boom), not $450M. Since 2019 it put about $1.4B into bought companies and extra plants; units without purchases are 7% below 2019 and operating profit per unit is back at the 2019 level. Net cash; two home-improvement chains are 28% of sales."
 
 market:
-  price: 71.84  # USD per share
-  price_date: "2026-12-24"
+  price: 72.83  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 54.7   # 54.595M outstanding at 26 Sep 2026 (includes unvested staff shares) + a few performance units
 

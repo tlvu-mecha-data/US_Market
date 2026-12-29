@@ -20,8 +20,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Margin of safety 30% (was 25%): one unnamed borrower group is ~5.7% of equity and stopped paying in 2026, no named successor to an 83-year-old chief,
   32% of deposits from Mexico. The 20% rule sets the buy price; the margin gives $50.03.'
 market:
-  price: 58.72  # USD per share
-  price_date: "2026-12-24"
+  price: 58.88  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 62.2
 history:

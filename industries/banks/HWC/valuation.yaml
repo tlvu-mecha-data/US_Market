@@ -19,8 +19,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Valued ALONE, without the Trus
   Margin of safety 30% (was 25%): stress test narrowly fails, 44% of deposits uninsured and unsecured, two purchases at once.
   With Trustmark: normal EPS ~$5.8 with no savings, ~$6.8 with three quarters, ~$7.1 with all; same rule gives ~$37, ~$46, ~$49.'
 market:
-  price: 51.44  # USD per share
-  price_date: "2026-12-24"
+  price: 51.25  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 80.4
 history:

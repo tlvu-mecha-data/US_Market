@@ -15,8 +15,8 @@ source: "20-Fs FY2016-FY2025 (key parts), Q1-Q3 2026 releases, 6-K on the fine J
 notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $38.89 to $29.63: the old profit was earned with exclusive and lowest-price hotel deals that are now banned (RMB 2.2B taken off), growth 7%/4% was 8%/6%, exit 12x was 14x, tax 21% was 17%, cash counted at 70% and as it is paid out. ~10% a year expected at $43.20. 2025 profit was more than half one-time gains."
 
 market:
-  price: 43.20  # USD per ADS
-  price_date: "2026-12-24"
+  price: 42.71  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 655.4   # 618.4M basic (Q3 2026 average) + 84.26M options at $24.22 average, counted for their worth at $43.20 (37M)
 

@@ -12,8 +12,8 @@ updated: '2026-12-25'
 source: '10-Ks FY2015-FY2025 (all eleven opened, key parts), 10-Q Aug 2026, FY2026 results release and call Dec 9, 2026, proxy 2026 (part), Justice Department release; Webull price'
 notes: 'Full 10-year deep dive 2026-12-25 (Duet). Buy price $152.83 (was $158.49). Growth 2.5% not 4%, sale at 11x not 14x, profit $7.6B not $6.8B (FY2026 is in), 386M shares not 395.5M. FY2027 guide: yearly subscriptions about +3%, creative sales flat, no broad price rises. FY2026 ended 9.5% against its own 10.2% target. About 12.5% a year expected at $209.30. Close to Too hard. Weak case $112, good $360.'
 market:
-  price: 209.30  # USD per share
-  price_date: "2026-12-24"
+  price: 207.25  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 386.0   # 391 on Aug 28, 2026, less 8.2 bought in Q4, plus new and unvested staff shares [Inference]
 balance_sheet:

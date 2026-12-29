@@ -12,8 +12,8 @@ source: "10-Ks FY2015-FY2025 (all eleven opened, key parts), 10-Q Sept 2026, pro
 notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $82.97 to $60.58: growth 3.5% not 6% (company guides 2027 to low to mid single digits with no price rises), tax at the full 24% (it pays ~2% in cash), sale at 12x not 14x, patent verdict counted, saved tax losses counted once at ~$600M. Customers 20.7M (2021) to 20.5M (Sep 2026) while revenue per customer rose 35%. It lost ~1.0M .com names in 2025 while rivals gained. About 8.5% a year expected at $105.16 on the whole business, ~10% on the shares. With the debt at its own cost the 20% price is ~$76."
 
 market:
-  price: 105.16  # USD per share
-  price_date: "2026-12-24"
+  price: 104.37  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 123.0  # company's "fully diluted" count on Oct 26, 2026 (Q3 call); 121,274,701 basic on Oct 23
 

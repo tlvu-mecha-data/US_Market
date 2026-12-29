@@ -19,8 +19,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Margin of safety 35% (was 25%): City Bank lost $12.6M in 2010 and wrote off 5.6% of its 2008 loans in six years, stress test fails on one year of profit,
   39% of deposits uninsured, building loans 75% of capital. The 20% rule sets the buy price; the margin gives $24.57.'
 market:
-  price: 37.16  # USD per share
-  price_date: "2026-12-24"
+  price: 36.85  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 19.6
 history:

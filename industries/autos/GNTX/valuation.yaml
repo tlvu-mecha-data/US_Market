@@ -15,7 +15,7 @@ notes: "Full deep dive 2026-12-24 (Duet): buy price cut from $18.98 to $15.08. W
 
 market:
   price: 20.10  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 206    # 205.3M outstanding (10-Q, 23 Oct 2026) plus small dilution
 

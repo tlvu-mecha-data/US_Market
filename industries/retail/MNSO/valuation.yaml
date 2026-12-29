@@ -15,8 +15,8 @@ source: "20-Fs FY2021-FY2025 and the Jul-Dec 2023 report (key parts), October 20
 notes: "Full deep dive since the 2020 listing 2026-12-24 (Duet). Buy price cut from $8.46 to $6.74: since 2023 about RMB 13.5B more was put to work for only 0.3-0.45B more operating profit, 2026 profit is falling, and securities owed in full were booked low. Own stores abroad lost a little in H1 2026 (Reference). Yonghui stake counted at half its market value. ~13% a year expected at $9.62. Not a PFIC, the company says."
 
 market:
-  price: 9.62  # USD per ADS
-  price_date: "2026-12-24"
+  price: 9.22  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 299.0   # ~1,180M average shares Q3 2026 + ~15M options and stock units, / 4 [Inference]
 

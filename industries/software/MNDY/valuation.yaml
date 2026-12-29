@@ -14,8 +14,8 @@ source: "Prospectus (May 2021), 20-Fs FY2021-FY2025 by section, Q1-Q3 2026 relea
 notes: "Full deep dive 2026-12-25 (Duet), since the 2021 listing. Buy price $54.64 -> $51.24. Wait, close to Too hard. All of 2023-25 pre-tax profit was interest. Since 2024 most sales commissions go on the balance sheet: profit was lifted by $65M in 2025 and $41M in the first half of 2026. Customers with more than 10 users +5% a year; renewals 121% (2022) to 108%. 10.5M shares bought for $870M, 7.8M new ones issued since 2021. $451M of the $1.1B cash is customers' money paid ahead."
 
 market:
-  price: 67.58  # USD per share
-  price_date: "2026-12-24"
+  price: 66.78  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 43.75   # diluted average Q3 2026; 42.27M were outstanding on Jun 30, 2026
 

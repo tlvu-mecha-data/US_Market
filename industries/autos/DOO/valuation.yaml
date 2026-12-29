@@ -14,7 +14,7 @@ notes: "BRP (Ski-Doo, Sea-Doo, Can-Am) reports in Canadian dollars; converted at
 
 market:
   price: 60.18  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 73.9
 

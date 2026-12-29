@@ -16,7 +16,7 @@ notes: "Coca-Cola bottler in Chile, Brazil, Argentina and Paraguay. ROE on start
 
 market:
   price: 23.49  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 165.65 # Class A ADS equivalents: 78.88m A + 78.88m B x 1.10 (B dividends are 10% higher)
 

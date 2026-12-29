@@ -16,8 +16,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Close to Too hard. History in 
   dollars, of which 29% is book growth (4.3%) and 71% cash (10.6%). Book $8.64 = (R$26,200M owners equity on Sep 30, 2026, less the R$1,294M dividend paid
   Dec 17, 2026) / 510M diluted shares / R$5.65. Exit 1.6x book is 8 times next year''s profit. Webull book per share ($10.05) uses another exchange rate, do not use it.'
 market:
-  price: 16.78  # USD per share
-  price_date: "2026-12-24"
+  price: 16.48  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 510.0
 history:

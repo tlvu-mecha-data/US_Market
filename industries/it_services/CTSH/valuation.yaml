@@ -12,8 +12,8 @@ updated: '2026-12-24'
 source: "10-K FY2015-FY2025 (key parts), 10-Q Q3 2026, 2026 proxy, Q3 2026 call; SEC EDGAR companyfacts; Webull price. See research.md section 12 for what was and was not read."
 notes: "Full deep dive 2026-12-24 (Duet): buy price cut from $56.79. The old study left out ~$750M a year spent on buying companies. Own growth without deals and resold products ~1% in 9M 2026; weaker rupee explains most of 2026 profit growth; federal probe of its visa filings open."
 market:
-  price: 60.64  # USD per share
-  price_date: "2026-12-24"
+  price: 61.06  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 450   # 447.0M outstanding 23 Oct 2026 plus small dilution
 balance_sheet:

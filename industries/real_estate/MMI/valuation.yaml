@@ -11,8 +11,8 @@ updated: '2026-12-25'
 source: 'SEC filings: 10-K FY2013 and FY2015-FY2025, 10-Q June and Sept 2026, 2025 proxy, 2026 proxy (in part); Q4 2025 and Q3 2026 calls; Webull close 2026-12-24'
 notes: 'Full 10-year deep dive 2026-12-25. Owner earnings $33m [Inference]: normal operating profit $45m x (1 - 27% tax). $45m is the ten-year average without the 2021-22 boom ($44.9m), and about halfway between the ten-year average ($69m) and what the ten-year average number of deals would earn at today''s overhead ($25m). Last 12 months: about $11m. Stock pay and the forgiveness of loans to brokers are costs in it; no interest income is in it, because cash is counted apart. No debt. Cash and securities $371m, less $111m owed (mostly to brokers and staff) and $60m to run the firm = $199m free, counted at 85% ($169m) because it comes out slowly and management keeps it for acquisitions. Shares 39.7m = all unvested awards counted. Loans to brokers ($146m) are not counted: they turn into overhead. Growth 5% then 4%, exit 14x, margin of safety 40%.'
 market:
-  price: 21.74  # USD per share
-  price_date: "2026-12-24"
+  price: 21.96  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 39.7
 history:

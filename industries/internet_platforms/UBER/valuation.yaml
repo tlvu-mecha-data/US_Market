@@ -12,8 +12,8 @@ source: "IPO prospectus 2019, 10-Ks FY2019-FY2025 (key parts), 10-Qs Q1-Q3 2026,
 notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $52.63 to $39.29: the old study counted $8.8B set aside for insurance claims as if it were stakes, left out the $14.8B Delivery Hero purchase, ezCater ($2.3B), the UK VAT bill and over $10B promised for driverless cars. Close to Too hard: weak case ~$24, good case ~$105."
 
 market:
-  price: 61.67  # USD per share
-  price_date: "2026-12-24"
+  price: 60.86  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 2050.3   # Q3 2026 diluted
 

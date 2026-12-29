@@ -17,8 +17,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Normal ROE 14.7% = $9.85 / $66.85. Retention 65% (dividend $3.20). Exit P/B 1.3x (was 1.5x) = 8.8 times normal profit.
   Margin of safety 35% (was 25%): founder CEO is 85 with no published successor, late loans $213M, 21% of equity in one borrower group.'
 market:
-  price: 89.27  # USD per share
-  price_date: "2026-12-24"
+  price: 88.87  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 11.85
 history:

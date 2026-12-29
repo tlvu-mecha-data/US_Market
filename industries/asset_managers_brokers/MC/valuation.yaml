@@ -12,8 +12,8 @@ updated: '2026-12-24'
 source: 'SEC filings: 10-K FY2015-FY2025, 10-Q Sept 2026, 2026 proxy (read in part, see research.md section 11); company calls; Webull close 2026-12-24'
 notes: 'Full 10-year deep dive 2026-12-24. Owner earnings $193m [Inference]: normal revenue $1,550m x 18% operating margin x (1 - 31% tax). Margin was 20.6% over 2016-25 as a whole, 18.5% without 2021, 13.7% in 2022-25 and 16.9% in 9M 2026. Tax is 29% now and management expects a few points more from 2027. All stock pay is a cost in it, so ordinary dilution is not taken off again; no interest income and no one-time gains are in it. Profit is taxed in full, so the $270m tax agreement is covered by lower cash tax and is not taken off again. No debt. Spare cash $230m of $659m: the rest is staff pay owed ($302m), tax savings owed to insiders and money the business needs. MA Financial shares ~$40m at market in non_operating_assets. Shares 86.4m = average fully diluted count for 9M 2026 with all partnership units exchanged, so no minority interest is taken off. Growth 5% then 4%. Exit 16x. Margin of safety 35%: earnings swing from a 32% margin to a loss, and the assets can walk out.'
 market:
-  price: 45.38  # USD per share
-  price_date: "2026-12-24"
+  price: 45.16  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 86.4
 history:

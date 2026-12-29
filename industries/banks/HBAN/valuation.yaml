@@ -18,8 +18,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Exit P/B 1.15x on this book = 10.5 times normal profit (today 9.1; peers about 10 to 11).
   Margin of safety 35% (was 30%): stress test fails, loans to other lenders grew fast, 39% more shares for two purchases in under a year, problem loans rising.'
 market:
-  price: 13.59  # USD per share
-  price_date: "2026-12-24"
+  price: 13.48  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 2047
 history:

@@ -14,8 +14,8 @@ source: "Prospectus (Mar 2024), 10-Ks FY2024 and FY2025, Q3 2026 10-Q, 2026 prox
 notes: "Full deep dive 2026-12-24 (Duet), since the 2024 listing. Buy price $106.01 -> $74.90. US logged-in users flat at 23M for seven quarters while ad price rose 34%: growth comes from more money per user. Search visits falling by over 1M a week in October 2026; company is testing a login wall. Google data deal in its final 120 days from Jan 1, 2027. Close to Too hard."
 
 market:
-  price: 115.27  # USD per share
-  price_date: "2026-12-24"
+  price: 112.08  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 206.3  # 193.1 out on Oct 28, 2026 plus 9.6 options and 3.6 staff shares (all counted, no credit for option money)
 

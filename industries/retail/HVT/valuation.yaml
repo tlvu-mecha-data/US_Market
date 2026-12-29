@@ -14,8 +14,8 @@ source: "10-Ks FY2016-FY2025 (key parts), 10-Q and release Q3 2026, Q2/Q3 2026 a
 notes: "Full 10-year deep dive 2026-12-24 (Duet). Watch $19.49 -> $11.37, wait. Normal operating profit $31M (average of the seven years outside the 2020-23 boom), not $40M. $4.7M of 2026 profit is one-time tariff refunds. $46M of the $120M cash is customers' deposits. Sales are below 2007 and 2016; higher prices hide about 38% fewer sales tickets than 2019. Family holds the Class A shares that elect 8 of 11 directors."
 
 market:
-  price: 21.68  # USD per share
-  price_date: "2026-12-24"
+  price: 21.73  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 16.14   # Q3 2026 10-Q diluted average: 14.384 common + 1.210 Class A + 0.550 for unvested stock pay
 

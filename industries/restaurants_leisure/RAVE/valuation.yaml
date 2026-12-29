@@ -13,8 +13,8 @@ source: "Rave 10-Ks FY2015-FY2026 (FY2026 whole, others key parts), 10-Q Sep 27 
 notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $1.89 to $1.57, close to Too hard. Pizza Inn supplier payments rose 18% in FY2026 on 3.4% higher restaurant sales and gave all of the profit growth; no reason disclosed. Same-store sales -2.8% and -4.2% in the last two quarters after an $8 buffet offer passed its first year. Buffets 70 to 81 since 2021, all US Pizza Inns 182 to 86 since 2014, Pie Five 88 to 13. Losses of 2015-2020 came from company-owned Pie Five stores, all gone. Cash $14.8M, no debt, no payout plan, chairman's group 22.9%. Taxed in full; $12M of old losses counted once at $1.9M. About 6% a year expected at $2.45."
 
 market:
-  price: 2.45  # USD per share
-  price_date: "2026-12-24"
+  price: 2.30  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 14.42
 

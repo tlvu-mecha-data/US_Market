@@ -14,8 +14,8 @@ notes: "Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Normal EPS ~$2.13-2.17: net interest income $1,380M, other income $180M, gains $160M ($4.0B sold at 4%), costs $780M, net loan losses $400M, tax 24%, preferred dividends $14M, 183M shares. Without loan-sale gains ~$1.50.
   Retention 30% (management plans a flat to slowly growing balance sheet). Exit 1.3x tangible book = 6.5 times normal profit. Earlier file: retention 40%, exit 1.4x, equity_end included preferred."
 market:
-  price: 15.52  # USD per share
-  price_date: "2026-12-24"
+  price: 15.29  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 185.6  # Q3 2026 diluted average; 182.8M outstanding
 history:

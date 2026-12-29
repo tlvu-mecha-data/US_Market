@@ -14,8 +14,8 @@ source: "10-Ks FY2015-FY2025, 10-Qs Q1-Q3 2026, proxy April 2026 (key parts); GC
 notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $96.36 to $86.37: growth 4% not 5%, exit 11x, $50M of cash kept in the business. New GCU contract (July 2026) runs to June 2041 and GCU can no longer leave for convenience. Operating profit up only ~3% a year since the 2018 split; new students flat in fall 2026. GCU paid $1,019M in fees and kept $33M (FY June 2026), $1.17B debt. FTC case and $37.7M fine dropped in 2025; two student cases against GCE open. $727M of buybacks since 2024 at ~$160. ~12.5% a year expected at $112.23."
 
 market:
-  price: 112.23  # USD per share
-  price_date: "2026-12-24"
+  price: 111.47  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 25.5   # 25,510,517 outstanding on Nov 2, 2026 (10-Q Q3 2026)
 

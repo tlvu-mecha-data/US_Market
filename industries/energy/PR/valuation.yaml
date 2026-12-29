@@ -17,7 +17,7 @@ notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Delaware Basin oil a
   (share count tripled through deals, so ROE and the 20c test are not comparable year to year).
 market:
   price: 20.69  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 840
 balance_sheet:

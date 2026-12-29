@@ -16,8 +16,8 @@ notes: 'Full deep dive since the 2018 listing, 2026-12-24 (Duet). History in BRL
   (Sep 30, 2026, intangibles R$3,231M included) / 278.4M diluted shares / R$5.65. Exit 0.80x is close to today (0.82x). Buybacks
   below book are not added; the weak return on kept money (11-17c per real) is not taken off either.'
 market:
-  price: 7.95  # USD per share
-  price_date: "2026-12-24"
+  price: 7.79  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 278.4
 history:

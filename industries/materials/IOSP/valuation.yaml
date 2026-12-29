@@ -15,8 +15,8 @@ source: "10-Ks FY2015-FY2025 and 10-Q Q3 2026 (sec.gov), Q3 2026 release and cal
 notes: "Full 10-year deep dive 2026-12-25: buy price cut from $58.32 to $39.32. Fuel additives earn about 60% of the profit before head office costs. The 2023 oilfield boom was one Mexican customer ($265M of sales) that stopped buying in 2024. Normal operating profit ~$163M, the same as 2019 before inflation, although $327M was kept since then. No debt, $252M cash, over half of it abroad at the last count. Lead additive for piston planes ends by 2030-32."
 
 market:
-  price: 75.88  # USD per share
-  price_date: "2026-12-24"
+  price: 76.57  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 24.75   # Q3 2026 diluted average 24.743M; 24.632M outstanding on 31 Oct 2026
 

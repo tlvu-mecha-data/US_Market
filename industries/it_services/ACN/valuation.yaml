@@ -12,8 +12,8 @@ updated: '2026-12-25'
 source: "10-K FY2015-FY2026 (key parts), Q1 FY2027 release and 10-Q (30 Nov 2026), Q4 FY2026 and Q1 FY2027 calls, October 2026 investor day, December 2026 proxy (part); Webull price. See research.md section 12."
 notes: "Full deep dive 2026-12-25 (Duet): buy price cut from $169.43. The old study left out ~$3.8B a year spent on buying companies (5% of sales since FY2016; about $8B planned for FY2027). Own growth ~3% in FY2026, 0.5-3.5% guided for FY2027."
 market:
-  price: 225.76  # USD per share
-  price_date: "2026-12-24"
+  price: 227.42  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 600   # 590.7M outstanding 2 Oct 2026 plus staff share awards (601.6M diluted average in Q1 FY2027)
 balance_sheet:

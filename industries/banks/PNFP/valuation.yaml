@@ -19,8 +19,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet) of Pinnacle and Synovus, merged
   Exit P/B 1.1x on this book = 9.7 times normal profit (today 0.97x and 8.6).
   Margin of safety 35% (was 30%): stress test fails narrowly, 51% of deposits above the insured limit, integration not finished, BHG. The 20%-a-year rule sets the price, not the margin.'
 market:
-  price: 87.26  # USD per share
-  price_date: "2026-12-24"
+  price: 87.28  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 151.7
 history:

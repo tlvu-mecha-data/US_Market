@@ -17,8 +17,8 @@ notes: 'Full 10-year deep dive 2026-12-24 (Duet). Edited by hand; do not regener
   Exit P/B 1.3x (was 1.5x). Margin of safety 35% (was 25%): special mention loans $20.1M to $50.3M in nine months.
   2025 EPS in the history is the reported $4.54 ($5.37 without merger costs). Dividends corrected to the 10-Ks.'
 market:
-  price: 51.25  # USD per share
-  price_date: "2026-12-24"
+  price: 51.70  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 7.07
 history:

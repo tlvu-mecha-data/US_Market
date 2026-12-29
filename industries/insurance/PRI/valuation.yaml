@@ -18,8 +18,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet): buy price cut from $198.80.
   $600M of notes is matched by $600M of cash and bonds at the parent, so neither is added. Book holds a ~$550M reserve gain from interest rates and ~$220M of bond losses; the value rests on profit, not book.
   Earlier file had 2024 and 2025 dividends wrong ($3.00 and $3.60; they were $3.30 and $4.16).'
 market:
-  price: 261.79  # USD per share
-  price_date: "2026-12-24"
+  price: 262.53  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 30.5
 history:

@@ -15,8 +15,8 @@ source: "10-Ks fiscal 2015-2025 (key parts), 10-Q for 31 Oct 2026, 2026 proxy (k
 notes: "Full 10-year deep dive 2026-12-25 (Duet); replaces the Dec 22 look ($15.95). Year labels are fiscal years: 2025 = year ended 2026-01-31. One-time money in 2026 left out: $420M of tariff refunds and a $313M card-fee lawsuit gain (reported profit about double the real one). Leases of $4.28B are rent already taken out of profit, so not added as debt. Cases and bridge: data/cases.py."
 
 market:
-  price: 19.15  # USD per share
-  price_date: "2026-12-24"
+  price: 18.99  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 360    # 352M outstanding 17 Nov 2026 + staff stock; Q3 diluted average 360M
 

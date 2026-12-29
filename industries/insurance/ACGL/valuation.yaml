@@ -15,8 +15,8 @@ notes: "Full 10-year deep dive 2026-12-25 (Duet). Common book $67.90 (equity les
   2016-22 ROE averaged 12.3%; 2013-17 return before investment gains only 5.7-11.7%. Retention 40% (46% of profit returned 2021-Sep 2026, 94% in H1 2026). Exit 1.4x.
   2023 EPS includes a $3.11 one-time tax credit. Earlier file: book included preferred, ROE 15%, growth 7%, exit 1.6x."
 market:
-  price: 103.32  # USD per share
-  price_date: "2026-12-24"
+  price: 103.71  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 341.4  # Q3 2026 diluted average; 326.4M outstanding Sep 30, 325.5M Oct 29
 history:

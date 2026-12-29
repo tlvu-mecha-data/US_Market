@@ -14,8 +14,8 @@ source: "Prospectus (Jul 2021), 20-Fs FY2021-FY2025 by section, Q4 2025-Q3 2026 
 notes: "Full deep dive 2026-12-25 (Duet), since the 2021 listing. Buy price $2.43 -> $1.69. Wait, close to Too hard. Subscription growth without currency 15% (Q1 2025) to 0.2% (Q3 2026), Q4 guided to shrink; 2026 goal cut three times. The strong real made 2026's dollar growth and has reversed (5.13 in October, 5.65 on Dec 23). Old customers pay 99.5% of a year ago; customers 2,600 to 2,200 in two years. Operating profit after stock pay $33.9M (12 months), ~$28-29M at today's real. $54.5M of $185M cash is customers' money. Shares 191M to ~162M. Near the buy price it may become a PFIC."
 
 market:
-  price: 3.14  # USD per share
-  price_date: "2026-12-24"
+  price: 3.07  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 168.5   # 162.9M on Sep 30, 2026, less 1.1M bought in October, plus 6.7M stock grants; options at $4.54 are out of the money
 

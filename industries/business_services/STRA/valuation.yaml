@@ -13,8 +13,8 @@ source: "10-Ks FY2015-FY2025 (all opened, key parts read), 10-Q Q3 2026, 10-Q Q2
 notes: "Full deep dive 2026-12-25 (Duet): buy price cut from $43.69. Strayer lost 42% of its students since 2019; Capella stopped growing in 2025; Strayer at 87.98% against the 90% federal-money limit (89.64% in 2024). Torrens cost $658M, earned ~4% a year after tax, $134.1M written off. Profit split and program risk in research.md."
 
 market:
-  price: 50.85  # USD per share
-  price_date: "2026-12-24"
+  price: 50.53  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 21.461   # Q3 2026 adjusted diluted average (10-Q). The old 21.0 was the basic count of a loss quarter
 

@@ -16,7 +16,7 @@ notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $9.50 to $6
 
 market:
   price: 10.39  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 18.3   # 17.33 out on Oct 23, 2026 plus ~1.0 of 1.44 unvested stock awards (rest assumed kept for tax)
 

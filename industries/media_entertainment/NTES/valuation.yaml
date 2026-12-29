@@ -15,8 +15,8 @@ source: "20-Fs FY2015-FY2025 (key parts), Q4 2025 to Q3 2026 releases, Dec 2026 
 notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $88.90 to $71.24: the old look counted almost all cash in full and as received on day one, left out money players paid ahead ($3.0B) and the December dividend, and used 5%/3%/3% growth. Normal operating profit RMB 40B, between the last 12 months (42.5B) and Q3 2026 x4 (37.7B). ~9% a year expected at $112.54. Five games are 35% of revenue. Q3 2026 revenue fell 1.8%."
 
 market:
-  price: 112.54  # USD per ADS
-  price_date: "2026-12-24"
+  price: 111.00  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 649.1   # 640.1M outstanding Dec 23, 2026 plus ~9M share awards
 

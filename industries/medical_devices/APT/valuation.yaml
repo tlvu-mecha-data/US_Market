@@ -13,8 +13,8 @@ source: "10-Ks FY2015-FY2025 (key parts), 10-Q Q3 2026 (in full), Q1-Q2 2026 10-
 notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $5.57 to $3.46. Normal operating profit $4.6M, not the $7.3M pace of Q2-Q3 2026, which rests on clothing prices raised for a 50% India tariff that is now 10%. Spare cash counted at 80%, the Indian venture at half (only $77K of dividends since 2005), $2.3M of tariff refund still in liabilities. Growth ties up ~50 cents of stock and bills per new sales dollar. Goods bought from the venture fell from $5.7M to $0.09M in Q3 2026, not explained. Biggest customer 24% of sales, 53% of unpaid bills. Shares down 43% in ten years, but buybacks nearly stopped and the plan ended Dec 15, 2026. About 3% a year expected at $6.49."
 
 market:
-  price: 6.49  # USD per share
-  price_date: "2026-12-24"
+  price: 6.36  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 10.36   # 10.263 out on Oct 29, 2026 + ~0.09 net from unvested awards and options
 

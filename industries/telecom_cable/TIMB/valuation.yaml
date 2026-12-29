@@ -16,8 +16,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). History in BRL millions; buyba
   Debts (R$7,809M) = loans net of hedges 1,726, licences still to pay 1,551, unpaid regulator fee 5,066 less 1,732 tax, court cases net 303, payouts declared 895.
   Tower rents are NOT in debt because owner cash already pays them.'
 market:
-  price: 19.44  # USD per ADS (1 ADS = 5 shares)
-  price_date: "2026-12-24"
+  price: 19.16  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 475.4
 balance_sheet:

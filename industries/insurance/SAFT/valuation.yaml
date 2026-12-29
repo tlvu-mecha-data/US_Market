@@ -14,7 +14,7 @@ notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the m
   high), dividend yield ~3.5%.
 market:
   price: 104.32  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 14.7
 history:

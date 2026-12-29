@@ -13,7 +13,7 @@ notes: "Revenue (INR bn) FY22-26: 790.9, 904.9, 897.6, 890.9, 926.2; net income 
 
 market:
   price: 2.05  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 9894
 

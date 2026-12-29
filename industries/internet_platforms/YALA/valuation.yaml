@@ -14,8 +14,8 @@ source: "20-F FY2025 (key parts), 20-Fs FY2020-FY2024 and 2020 prospectus (extra
 notes: "Full deep dive since the 2020 listing, 2026-12-24 (Duet). Buy price cut from $5.42 to $4.00: the old one counted $720M of cash as received on day one and a 7x exit. Cash and investments are $912M, $5.15 a share, about 86% of the price, mostly dollars in Hong Kong at end-2025, but no dividend since listing and buybacks almost stopped in Q3 2026. Operating profit before stock pay was $127M in 2021 and $133M in 2025; interest did most of the growing. Expected return about 10% a year before US tax. Close to Too hard."
 
 market:
-  price: 5.98  # USD per share
-  price_date: "2026-12-24"
+  price: 5.96  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 177.0    # 149.5 in issue + 29.8 staff options at a $0.29 strike, net of what they pay in; reported diluted 173.6
 

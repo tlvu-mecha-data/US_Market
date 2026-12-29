@@ -17,8 +17,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Working in data/cases_2026-12-25.py. Normal ROE 16.3% = $10.33 / $63.28. Retention 60%: dividend 31% of profit, buybacks ~10%.
   Growth 6% (was 7%). Exit P/B 1.6x (was 1.8x): year-end average 2018-25 was ~1.57x; 1.6x is 9.8 times normal profit.'
 market:
-  price: 114.85  # USD per share
-  price_date: "2026-12-24"
+  price: 114.99  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 137.4
 history:

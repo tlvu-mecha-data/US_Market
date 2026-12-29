@@ -13,8 +13,8 @@ source: "10-Ks FY2015-FY2025 incl. 10-K/A No. 2 (May 2026), 10-Q Q3 2026, 2026 p
 notes: "Full 10-year deep dive 2026-12-26: buy price cut from $36.48. A normal year earns about $200M for common shares ($4.65), not $250M; home margin fell from 34.4% (2024) to 28.0% (Q3 2026) against about 22% before the boom. Growing 3% a year ties up a third of profit in land. Only 12% of ten-year profit came out as cash. Owned lots 6,419 (2019) to 40,869, about ten years of building, while Atlanta and Austin are rated significantly oversupplied with lots. Reports for 2023-25 restated in May 2026 (sales, not profit). Einhorn's Greenlight ~22%. Net debt to capital 9.6%."
 
 market:
-  price: 49.00  # USD per share
-  price_date: "2026-12-24"
+  price: 48.92  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 43.0    # 42.43M outstanding 22 Oct 2026 + ~0.5M staff stock awards
 

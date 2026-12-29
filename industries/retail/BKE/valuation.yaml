@@ -14,8 +14,8 @@ source: "10-Ks fiscal 2015-2025 and 10-Qs fiscal 2026 (key parts), 2020, 2022 an
 notes: "Full 10-year deep dive 2026-12-24 (Duet); replaces the Dec 18 look ($34.88). Year labels here: 2026 = year ended 2026-01-31 (Buckle calls it fiscal 2025). $19.1M card-fee settlement (Q1 fiscal 2026) and about $2.4M of tariff refunds are one-time and left out. Leases of $434M are rent already taken out of profit, so not added as debt. Cases and bridge: data/cases.py."
 
 market:
-  price: 39.66  # USD per share
-  price_date: "2026-12-24"
+  price: 39.95  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 51.51  # shares outstanding incl. unvested staff stock, which also gets dividends (diluted average is 51.04)
 

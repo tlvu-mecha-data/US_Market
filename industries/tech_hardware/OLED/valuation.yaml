@@ -14,8 +14,8 @@ notes: "Full 10-year deep dive 2026-12-25 (Duet). Owner cash 155.0 = normal oper
   operating_cash_needed 125.9 = running cash 60 + pension owed 57.4 less tax (45.9) + October 2026 buyback 20. non_operating_assets 36.5 = half of 73.0 of stakes in nine private start-ups.
   Not counted: Korean tax claim (57.5 receivable, 15.7 owed to the US if it is won)."
 market:
-  price: 75.89  # USD per share
-  price_date: "2026-12-24"
+  price: 76.81  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 45.5   # 45.02M on Oct 23, 2026 plus about 0.5M for unvested stock
 balance_sheet:

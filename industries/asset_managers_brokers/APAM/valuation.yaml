@@ -16,8 +16,8 @@ notes: 'Full 10-year deep dive 2026-12-24. Owner earnings $270m [Inference]: AUM
   cash $130m ($352m less accrued pay, the November dividend and working cash) - seed investments $70m (carried at $91m). Office leases left out because rent is already a cost. Money set aside for staff awards counts as zero.
   Shares 81.7m include the partnership units, so no minority interest. Growth 0%: markets about +6.5% a year, clients -5.5%, payouts -1%.'
 market:
-  price: 31.74  # USD per share
-  price_date: "2026-12-24"
+  price: 31.88  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 81.7
 history:

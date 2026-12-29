@@ -13,8 +13,8 @@ source: "20-F FY2018, FY2021, FY2023, FY2025 (key parts), Q1-Q3 2026 releases an
 notes: "Full deep dive 2026-12-24 (Duet): buy price cut from $78.20. Old study left out ~$200M a year (average since 2017) spent buying companies. Cloud growth, renewals and the 2026 cash goal all slipped this year; Genesys grows twice as fast. Actimize sale (~$2B, press) not signed."
 
 market:
-  price: 89.83  # USD per share
-  price_date: "2026-12-24"
+  price: 86.66  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 58.6   # ~57.4M outstanding plus ~1.2M staff shares and options
 

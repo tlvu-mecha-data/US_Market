@@ -15,7 +15,7 @@ notes: 'TTM EPS $2.89 (8.8x), book $25.62/share (1.0x), dividend $1.44 (6% yield
   (~11% ROE annualized); no preferred stock.'
 market:
   price: 25.84  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 275
 history:

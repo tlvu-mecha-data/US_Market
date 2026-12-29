@@ -15,8 +15,8 @@ source: "424B4 Dec 2018, 20-Fs FY2018-FY2025 (parts), year-end releases, Q1-Q3 2
 notes: "Full deep dive since the 2018 listing 2026-12-24 (Duet). Buy price cut from $9.38 to $6.82: ~RMB 1B of interest income was counted in profit and again as cash; revenue without Ximalaya fell ~4% in Q3 2026 (our estimate); growth 3% was 4%, exit 11x was 13x, tax 22% was 15%, cash counted at 75% and as it is paid out. ~9% a year expected at $10.60. Member numbers no longer published. Likely PFIC for 2026. Close to Too hard."
 
 market:
-  price: 10.60  # USD per ADS
-  price_date: "2026-12-24"
+  price: 10.33  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 1579.9   # Q3 2026 release
 

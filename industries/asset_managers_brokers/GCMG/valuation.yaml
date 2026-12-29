@@ -21,7 +21,7 @@ notes: 'Up-C structure: Webull''s 202.88m shares (Sept 30, 2026) include the fou
   volume beyond today''s 26,555 shares (~$0.3m).'
 market:
   price: 12.44  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 202.88
 history:

@@ -21,7 +21,7 @@ notes: 'Not an insurer: Crawford is a claims-management and loss-adjusting servi
   but legal proceedings and pension funding were not read.'
 market:
   price: 12.06  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 47.66
 history:

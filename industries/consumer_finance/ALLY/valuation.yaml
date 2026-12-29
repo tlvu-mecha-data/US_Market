@@ -14,8 +14,8 @@ notes: "Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Normal EPS ~$4.56-4.58: net interest income $6,850M, other income $2,200M, costs $5,100M, loan losses $1,980M, tax 22%, preferred dividends $140M, 305M shares. Ten-year ROE on common 9.6%, 8.7% without the 2021-22 used-car boom.
   Retention 45% (about 4% growth at 10% capital). Exit 1.0x: year-end price to common book averaged ~0.87x 2016-2025, and 1.0x on this book is ~0.93x common book. Earlier file: book 41.00, ROE 12%, retention 60%, exit 1.1x."
 market:
-  price: 38.25  # USD per share
-  price_date: "2026-12-24"
+  price: 38.36  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 308.1  # Q3 2026 diluted average; 300.5M outstanding
 history:

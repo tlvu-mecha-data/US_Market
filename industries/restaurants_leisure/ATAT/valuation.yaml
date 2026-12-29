@@ -15,8 +15,8 @@ source: "Prospectus Nov 2022, 20-Fs FY2022-FY2025 (key parts), Q4 2025 to Q3 202
 notes: "Full deep dive since the 2022 listing, 2026-12-25 (Duet). Buy price cut from $28.95 to $22.42: RMB 290M of subsidies and tax relief taken out of profit, growth 10%/5% was 12%/7%, exit 12x was 14x, tax 32.5% with the 10% on money leaving China, cash counted at 70% and as it is paid out. ~7% a year expected at $38.13. Same-hotel room revenue -4.2% in Q3 2026; bedding is 41% of sales but keeps ~14% after selling costs."
 
 market:
-  price: 38.13  # USD per ADS
-  price_date: "2026-12-24"
+  price: 37.69  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 136.5   # 404M basic (Q3 2026 average) + ~6M for options in the money, / 3
 

@@ -13,7 +13,7 @@ notes: "EPS 2020-25 $0.63, 0.91, 1.24, 2.26, 2.02, 2.38; TTM $2.94. Revenue ~fla
 
 market:
   price: 43.28  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 228.5
 

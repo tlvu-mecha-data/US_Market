@@ -17,8 +17,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Kept: 7.6 percent of book paid as dividends, the rest kept or used for buybacks. Exit 1.2x book = 9 times normal profit, same as today.
   Margin of safety 35 percent (was 30): fails the 10 x 30 stress, half of profit comes from higher rates. The 20 percent rule sets the price.'
 market:
-  price: 15.33  # USD per share
-  price_date: "2026-12-24"
+  price: 15.28  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 3965.5
 history:

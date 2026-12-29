@@ -14,7 +14,7 @@ notes: 'TTM EPS $5.72 (12.0x), book $61.46/share (1.12x; no preferred stock), di
   tangible returns higher. EPS $2.08 (2016) to $6.00 (2025). Credit losses: provision $154m in 2023 (equipment finance and office loans) fell to $47m in 2025.'
 market:
   price: 69.58  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 67.0
 history:

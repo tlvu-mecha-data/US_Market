@@ -13,7 +13,7 @@ notes: 'Micro-cap deep dive 2026-12-23 (Duet). Book basis: book per share (80% i
   intangibles).'
 market:
   price: 10.05  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 8.011
 history:

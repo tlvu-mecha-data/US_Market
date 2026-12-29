@@ -16,7 +16,7 @@ notes: "Deep dive 2026-12-22 (Duet thread, US tech/comm under $1B; filed under m
 
 market:
   price: 4.84  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 96.0
 

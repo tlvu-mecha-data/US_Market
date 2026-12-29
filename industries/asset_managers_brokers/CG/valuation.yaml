@@ -12,8 +12,8 @@ updated: '2026-12-25'
 source: 'SEC filings: 10-K FY2015-FY2025, 10-Q Sept 2026, 2026 proxy, year-end and Sept 2026 releases (read in part, see research.md section 12); Webull close 2026-12-24'
 notes: 'Full 10-year deep dive 2026-12-25. Owner earnings $782m [Inference]: fee profit $1,220m (last 12 months $1,241m less ~$20m of catch-up fees) less ALL stock pay $420m plus the company''s part of realised gains $300m less net interest $84m = $1,016m; 23% tax. Gains: ten-year average is $407m at today''s split with staff and $296m without 2021-22. Profit on own investments ($154m) is left out because the investments are counted apart. Debt $2,649m corporate notes (CLO loans $368m are already taken off the investments; leases left out because rent is in costs). Spare cash $850m = $1,500m less accrued bonuses 193, staff gains not yet paid 210, one dividend 125, giveback 69, tax agreement 64. Own investments $3,348m (Fortitude 743 included) at 65% = $2,200m: locked up, partly held for its own funds until they raise money. Interest is taken off profit and debt off value (repo default); counting debt once adds $1.84. Shares 362m = 353.9m + about a third of 21.5m unvested. Growth 6% = $28bn of promised money not yet paying fees, individuals'' funds and insurance, less runoff. Exit 14x = fee part at 17x, gains part at 7x.'
 market:
-  price: 37.11  # USD per share
-  price_date: "2026-12-24"
+  price: 37.15  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 362
 history:

@@ -20,8 +20,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Margin of safety 35% (was 25%): problem loans doubled in a year with no cause given, stress test fails on one year of profit, one state, bond losses.
   Close to Too hard: see section 8 of research.md for the limits.'
 market:
-  price: 31.01  # USD per share
-  price_date: "2026-12-24"
+  price: 30.97  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 14.97
 history:

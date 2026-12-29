@@ -15,8 +15,8 @@ source: "2019 prospectus and 20-Fs FY2019-FY2025 (key parts of each), 2026 relea
 notes: "Full deep dive since the 2019 listing, 2026-12-25 (Duet). Buy price cut from $10.51 to $8.87: the old one counted $473M of cash as received on day one. Cash is $8.81 a share, 72% of the price, no debt. Operating profit after stock pay: $196M in 2023, $85M in 2025, about $57M likely in 2026; sales flat near $370M, 77% from machines sold once. $596M of buybacks at ~$18.70 on average. Bids of $16.20 (CEO group) and $16.75 (Steel Partners) in 2026 ended with no deal. The CEO bid $1.3B for Hugel and $800M for Prollenium. May be a PFIC by our arithmetic. About 10% a year expected at $12.22."
 
 market:
-  price: 12.22  # USD per share
-  price_date: "2026-12-24"
+  price: 12.15  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 58.2   # 57.54 in issue + options and share awards
 

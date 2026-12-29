@@ -13,8 +13,8 @@ updated: '2026-12-25'
 source: "10-Ks fiscal 2015-2025 (key parts), 10-Qs May 3, Aug 2 and Nov 1 2026, 2026 proxy (key parts), settlement and CEO 8-Ks 2026, Q3 2026 call notes; Webull price"
 notes: "Full 10-year deep dive 2026-12-25 (Duet); replaces the Dec 21 look ($76.38). Close to Too hard. Year labels are fiscal years: 2025 = year ended 2026-02-01. Tariff refunds of $220M in nine months of 2026 left out. Leases of $2.18B are rent already taken out of profit, so not added as debt. Cases and bridge: data/cases.py."
 market:
-  price: 96.18  # USD per share
-  price_date: "2026-12-24"
+  price: 99.08  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 109.0  # 102.80M common + 5.12M exchangeable on Dec 2 2026 + 1.1M staff stock; options are far above the price
 balance_sheet:

@@ -12,8 +12,8 @@ updated: '2026-12-25'
 source: 'SEC filings: 10-K FY2020-FY2025 (key parts), 10-Q March, June and Sept 2026, 2026 proxy, 8-K June 2026; 2024 presentations; 2026 calls (summaries); Webull prices'
 notes: 'Full deep dive 2026-12-25 (Duet), replaces the Dec 23 look ($9.43), whose 2021-23 per-share figures were wrong (flat share count). Normal return 7.5%: Q3 2026 loan income before the profit fee, less one-time items, thinner margins and losses of 1.17% a year (2023 to Sept 2026), less a full 15% fee. Q3 loan income of $0.46 is about $0.40 at the full fee. Growth 0 because nothing is kept. Cases and checks in data/value_model.py.'
 market:
-  price: 12.12  # USD per share
-  price_date: "2026-12-24"
+  price: 12.21  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 65.80
 history:

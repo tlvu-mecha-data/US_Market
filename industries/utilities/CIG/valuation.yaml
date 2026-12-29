@@ -16,8 +16,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Wait, close to Too hard. Histo
   rise from 50% to about 68% once the spending plan ends. Debt is NOT added because profit is already after interest. The 146 of claims is the wait: 2026 payouts
   already went ex, and each payout arrives a year after the profit. Net debt BRL 19,706m (Sep 30, 2026) plus BRL 3,686m of payouts declared and not yet paid.'
 market:
-  price: 1.90  # USD per ADS (1 ADS = 1 preferred share)
-  price_date: "2026-12-24"
+  price: 1.88  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 2860.7
 balance_sheet:

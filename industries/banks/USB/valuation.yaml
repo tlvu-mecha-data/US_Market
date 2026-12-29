@@ -18,8 +18,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Growth 5%: company profit grew about 3.7% a year since 2015 at a similar payout, plus about 1.5% a year as old low-yield bonds are replaced.
   Exit P/B 1.76x on this book = 10.5 times normal profit.'
 market:
-  price: 53.56  # USD per share
-  price_date: "2026-12-24"
+  price: 53.47  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 1559
 history:

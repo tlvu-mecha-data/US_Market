@@ -15,8 +15,8 @@ notes: 'Full 10-year deep dive 2026-12-24 (Duet). Edited by hand; do not regener
   (now 0.35% in 9M 2026, 0.18% average charge-offs), tax 20% (now 18%). Exit P/B 1.8x (was 2.2x). Margin of safety 35% (was 30%).
   Per-share figures are after the 2-for-1 split of August 2026.'
 market:
-  price: 35.71  # USD per share
-  price_date: "2026-12-24"
+  price: 35.75  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 109.4
 history:

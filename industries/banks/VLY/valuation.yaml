@@ -15,7 +15,7 @@ notes: 'TTM EPS $1.27 (9.6x), book $14.34/share (0.84x). ROE on start-of-year bo
   bonds $3.7bn; ~8m shares bought back in 2026; Providence and Bluevine deals pending (early 2027).'
 market:
   price: 12.35  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 550.6
 history:

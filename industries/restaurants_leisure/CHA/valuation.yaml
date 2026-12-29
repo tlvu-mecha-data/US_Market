@@ -15,8 +15,8 @@ source: "Prospectus Apr 2025 and 20-F FY2025 (key parts), Q4 2025 to Q3 2026 rel
 notes: "Full deep dive since the 2025 listing, 2026-12-25 (Duet). Wait, close to Too hard. Buy price cut from $10.63 to $8.43: spare cash counted at 70% after the December dividend and money owed, 10% tax on money leaving China added. ~9% a year expected at $14.01. Same-shop sales fell seven quarters in a row (to -28%) before +1.9% in Q3 2026; owners reportedly need ~2 years to earn back a shop, was ~6-12 months; franchised shops shrinking, growth from own shops. PFIC risk: company gives no view for 2026."
 
 market:
-  price: 14.01  # USD per ADS
-  price_date: "2026-12-24"
+  price: 14.30  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 190.8  # Q3 2026 diluted average
 

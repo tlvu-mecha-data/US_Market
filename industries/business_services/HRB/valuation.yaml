@@ -14,8 +14,8 @@ source: "10-Ks FY2015-FY2026 (key parts), 10-Q Sept 2026, proxy Sept 2026, Inves
 notes: "Full 10-year deep dive 2026-12-25 (Duet). Buy price cut from $39.77 to $31.51: owner earnings $686M not $750M (franchise purchases, winter interest and extra building counted), no cash counted because the business borrows ~$0.9B more each winter, growth 3% not 4%. US office returns fell from 13.0M (FY15) to 11.3M (FY26); price did all the growing. Of the rise in EPS since FY15 about 72% came from fewer shares, 14% from lower tax, 13% from pretax profit. TurboTax has 650+ locations and a $150 flat full-service price for simple returns this season. Company aims for $8.20-8.95 adj. EPS in FY2029. ~11% a year expected at $48.21 on the whole business, ~13% on the shares."
 
 market:
-  price: 48.21  # USD per share
-  price_date: "2026-12-24"
+  price: 47.46  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 123.7  # 121,553,093 on Oct 30, 2026 (10-Q cover) + 2.1M staff share units
 

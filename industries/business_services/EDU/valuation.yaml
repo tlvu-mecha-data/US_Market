@@ -14,8 +14,8 @@ source: "20-Fs FY2015-FY2026 (key parts), 6-K Oct 28, 2026 (Q1 FY2027), East Buy
 notes: "Full 10-year deep dive 2026-12-24 (Duet). Buy price cut from $40.99 to $34.63: cash counted at 80% and as it is paid out, not on day one; exit 12x. In yuan, Q1 sales grew ~16%, not 23%. $480M of cash was outside China in May 2026. The company believes it was a PFIC in FY2026 (extra tax for US holders, not priced in). ~13% a year expected at $44.81."
 
 market:
-  price: 44.81  # USD per ADS
-  price_date: "2026-12-24"
+  price: 44.81  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 156.9   # 6-K Q1 FY2027: 1,568.8m diluted common shares / 10
 

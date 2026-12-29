@@ -12,8 +12,8 @@ updated: '2026-12-25'
 source: '10-Ks FY2015-FY2025 (all eleven opened, key parts), 10-Q Sep 30, 2026, results calls, proxy 2026 (part), FDA patent list; Webull price'
 notes: 'Full 10-year deep dive 2026-12-25 (Duet). Buy price $36.76 (was $63.42). Profit $2.5B not $2.7B, growth 2.5%/1.5%/2.5% not 6%/4.5%/3%, sale at 13x not 18x. US pet sales -10% in nine months of 2026, itch drugs -16% in Q3, own prices down for the first time in ten years while Elanco raised 5%. About 4% a year at $84.35 (9% if today''s multiple holds). Weak case $25, good $93. Model: data/value_model.py.'
 market:
-  price: 84.35  # USD per share
-  price_date: "2026-12-24"
+  price: 84.33  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 406.8   # 406.3 outstanding Oct 30, 2026, plus ~0.5 for staff awards [Inference]
 balance_sheet:

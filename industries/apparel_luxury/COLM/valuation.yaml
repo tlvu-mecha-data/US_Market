@@ -13,8 +13,8 @@ updated: '2026-12-25'
 source: "10-Ks 2015-2025 (key parts), 10-Q Sep 30 2026, Q3 2026 release and call, Q1 2026 and Q3 2025 call notes, 2026 proxy; Webull price"
 notes: "Full 10-year deep dive 2026-12-25 (Duet); replaces the Dec 21 look ($50.23). 2026 profit holds about $62M of tariff refunds, left out. Leases of $458M are rent already taken out of profit, so not added as debt. Cases and bridge: data/cases.py."
 market:
-  price: 66.76  # USD per share
-  price_date: "2026-12-24"
+  price: 67.08  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 50.8  # 50.37M on Oct 23 2026 + about 0.4M unvested staff shares
 balance_sheet:

@@ -13,8 +13,8 @@ notes: "Full 10-year deep dive 2026-12-25 (Duet). Owner cash 1,930 = SEK 18.1bn 
   Balance sheet at 10.508 (ECB, Dec 24, 2026). operating_cash_needed = running cash and stock 15.0 + pension after tax 11.4 + October dividend 4.9 + Q4 buybacks 2.5 + booked job cuts after tax 2.8 (SEK bn). Leases (8.1) are paid through costs and not added as debt.
   History is turned into dollars at ONE rate (9.39) so that ROE is right; these are not the dollars of each year (see research.md). 2016-17 revenue restated for IFRS 15."
 market:
-  price: 10.77  # USD per share
-  price_date: "2026-12-24"
+  price: 10.69  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 3243   # 3,371.4 issued less 138.2 own shares on Dec 18, 2026, plus about 10 for unvested stock
 balance_sheet:

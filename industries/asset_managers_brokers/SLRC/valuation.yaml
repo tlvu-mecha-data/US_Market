@@ -12,8 +12,8 @@ updated: '2026-12-25'
 source: 'SEC filings: 10-K FY2015-FY2025 (key parts), 10-Q March, June and Sept 2026, 2026 proxy; 2026 calls (summaries); December 2026 8-K; Webull prices'
 notes: 'Full 10-year deep dive 2026-12-25 (Duet), replaces the Dec 23 look ($9.42). Growth is 0, not 2%, because nothing is kept: ten years paid out $16.32 a share against $14.07 of profit. Normal return 6.5% sits between the ten-year average (7.0%) and today''s loan income less dearer notes and usual losses (5.8%). Cases and checks in data/value_model.py.'
 market:
-  price: 11.22  # USD per share
-  price_date: "2026-12-24"
+  price: 11.19  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 53.67
 history:

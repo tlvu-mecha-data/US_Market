@@ -15,7 +15,7 @@ notes: "Deep dive 2026-12-18 (Duet). 2017 NI excludes the $155m tax-reform gain 
 
 market:
   price: 197.43  # USD per share
-  price_date: "2026-12-24"
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 30.1   # Q3 2026 diluted weighted average (Webull); 29.6m outstanding
 

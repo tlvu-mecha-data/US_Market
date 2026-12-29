@@ -13,8 +13,8 @@ source: "10-Ks FY2015-FY2025 and FY2006/08/10/12, 10-Q Q3 2026, 2026 proxy (sec.
 notes: "Full 10-year deep dive 2026-12-25: buy price cut from $96.61. A normal year earns about $302M ($11.80 a share), not $360M, and about a third of it must go back into land and houses to grow 3% a year. Buyer help rose from $14,500 a home (2024) to $32,700 (Q3 2026); lots under contract cost $68,000 each against $37,000 in 2019. Net debt ~2% of capital; $400M of notes due February 2028. Contracts: July +15%, August -6%, September -16%."
 
 market:
-  price: 115.21  # USD per share
-  price_date: "2026-12-24"
+  price: 114.85  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 25.6    # 25.03M outstanding 30 Sep 2026 + ~0.5M options and staff shares (10-Q note 9)
 

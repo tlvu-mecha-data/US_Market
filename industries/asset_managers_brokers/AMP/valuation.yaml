@@ -12,8 +12,8 @@ updated: '2026-12-25'
 source: "10-K FY2014-FY2025 and FY2008-09 (key parts), 10-Q Q3 2026, Q3 2026 release, 2026 proxy (SEC); Q2 and Q3 2026 calls; Webull price. See research.md section 13."
 notes: "Full deep dive 2026-12-25 (Duet): buy price cut from $383.45. Profit is at a high set by share prices and interest rates; normal owner earnings ~$3.5B vs $4.16B in the last four quarters. Debt of $3.3B was left out before. Wrap money coming in slowed to ~3.5% a year (5.4% in 2025, 10.6% in 2021) and big adviser teams left in 2026; loans to advisers $1.3B (2024) to $2.0B."
 market:
-  price: 484.98  # USD per share
-  price_date: "2026-12-24"
+  price: 482.46  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 90.4   # 87.0M outstanding Sep 30 2026 + 2.4M staff units + 1.0M options
 balance_sheet:
