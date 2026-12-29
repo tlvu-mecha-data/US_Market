@@ -6,4 +6,4 @@
   The lean study used reported ROE; bond losses taken off equity since 2022 lift it by ~3-6 points.
   Not read: CEO pay table (cut off), notes of the FY2015-24 reports, FDIC orders site, 2011-14 charge-offs, 2009 share sale (not confirmed either way), cause of the $12M Q2 2026 lawsuit charge.
   Next check: Q4 2026 results, second half of January 2027: substandard loans ($441.2M), bond loss ($847M), free deposits (30%), debit-cap rehearing at the Eighth Circuit.
-- Claude Doc: none exists (artifact list searched to its end for "CBSH" and "Commerce Bancshares" on 2026-12-25). Daily limit on new Docs, resets 2026-12-26 00:00 UTC. Text ready in `claude_doc_draft.md`.
+- Claude Doc: https://claude.ai/artifact/Gk82AMWRHXheGa8bYYhHwh, made 2026-12-29 from `claude_doc_draft.md`.

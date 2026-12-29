@@ -17,7 +17,7 @@
 > Labels: **[Fact]** company filings or regulator documents · **[Inference]** our reasoning · **[Reference]** third party, not verified ·
 > **[Guess]** an assumption we chose. USD millions unless stated.
 > **Share count:** the company pays a 5% stock dividend every December, the last on 22 Dec 2026. Every per-share figure here is on today's count unless marked "as printed".
-> Claude Doc: none exists yet, the daily limit on new Docs was reached; the text is ready in `claude_doc_draft.md`
+> Claude Doc: https://claude.ai/artifact/Gk82AMWRHXheGa8bYYhHwh (made Dec 29, 2026 from the full study)
 
 ## 0. Thesis summary
 
