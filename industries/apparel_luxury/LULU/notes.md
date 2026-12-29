@@ -1,5 +1,7 @@
 # LULU — reading log
 
+- 2026-12-29: Claude Doc made: https://claude.ai/artifact/MyVvaUPrhEYoFRpSxVFwPg
+
 - 2026-12-25 (Duet, full 10-year deep dive): 10-Ks fiscal 2015–2025, three 2026 10-Qs, 2026 proxy, founder settlement and chief executive
   8-Ks, call notes (key parts). $220M of nine-month 2026 operating profit is tariff refunds; without them it is down 44%. Americas same-store
   −19% in Q3; about 10 points of US share lost in a year [Reference]. 2027 is a "reset year", growth from 2028. Normal profit $1,200M

@@ -1,4 +1,4 @@
-<!-- Text for the Claude Doc. No Doc existed on Dec 25, 2026. The full study is in research.md. -->
+<!-- This text went into the Claude Doc on Dec 29, 2026: https://claude.ai/artifact/TLqbKv4K76DwuEqKWoZtwE . The full study is in research.md. -->
 # CNB Financial (CCNE): 10-year deep dive
 
 Dec 25, 2026

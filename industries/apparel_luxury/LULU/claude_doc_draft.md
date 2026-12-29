@@ -1,5 +1,4 @@
-<!-- Text for the Claude Doc. On 2026-12-25 the shared daily limit on new Docs was used up; it resets 2026-12-26 00:00 UTC (5 PM Denver, Dec 25).
-     Make one Doc from the text below if none exists, then put its link in research.md and notes.md. -->
+<!-- Text of the Claude Doc https://claude.ai/artifact/MyVvaUPrhEYoFRpSxVFwPg (made 2026-12-29). -->
 # lululemon (LULU): 10-year deep dive
 
 Dec 25, 2026
@@ -21,7 +20,7 @@ In $ million. Return is on equity at the start of the year.
 
 | Year | Sales | Same stores | Operating profit | Margin | Net profit | Return on equity |
 |---|---|---|---|---|---|---|
-| 2015 | 2,061 | +5% | 369 | 17.9% | 266 | |
+| 2015 | 2,061 | +5% | 369 | 17.9% | 266 | not shown |
 | 2016 | 2,344 | +6% | 421 | 18.0% | 303 | 29.5% |
 | 2017 | 2,649 | +7% | 456 | 17.2% | 259 | 19.0% |
 | 2018 | 3,288 | +18% | 706 | 21.5% | 484 | 30.3% |
@@ -66,7 +65,7 @@ China earns 40% of sales before head-office costs, on 178 stores. Growth has slo
 ## Where the money went
 
 - **Mirror,** the home gym bought for $453 million in 2020, cost $569 million in charges.
-- **Buybacks:** $4.35 billion since 2023 at about $227 a share, 2.4 times today's price.
+- **Buybacks:** $4.35 billion since 2023 at about $227 a share, 2.4 times the Dec 24 price.
 - **Kept profit:** each dollar kept added 38 cents of yearly profit by 2025, but only 19 cents on this year's real profit. Our test is 20.
 
 ## Cash and leases

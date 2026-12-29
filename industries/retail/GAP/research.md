@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 16% average over ten years (25% in fiscal 2025, −20% in 2020, −7% in 2022) |
 | Earned per $1 kept | fails: it kept $357M over ten years and operating profit is $409M lower than in fiscal 2015 |
 
-> Claude Doc: not made yet (text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/CaW8AX2BNXzyH8YhReSs5s
 >
 > Labels: **[Fact]** company filing or release · **[Inference]** our reasoning · **[Reference]** third party, not verified · **[Guess]** our assumption.
 > USD millions unless noted. "Fiscal 2025" is the year ended Jan 31, 2026.

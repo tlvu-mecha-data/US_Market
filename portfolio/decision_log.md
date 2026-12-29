@@ -6032,3 +6032,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 ## 2026-12-26 — Claude Docs, Watch names only, HC large lane
 - Made 12 Docs (STZ, RVTY, MDLZ, TGT, INCY, JAZZ, SOLV, KR, ZBH, CNC, CRL, CLX); links in each research.md. The shared daily limit was reached at about 00:40 UTC Dec 26.
 - 13 Watch Docs still owed, in this order: BMY, EL, TSN, MOH, SJM, SYY, CPBI, FTLF, BIIB, KHC, GIS, HSIC, LW. Next one: BMY.
+
+## 2026-12-25 — ACN (Accenture) — full deep dive over eleven years (Duet): Watch, buy $169.43 → $115.19, wait
+
+- Price $225.76 (Dec 24 close), 96% above. Value $164.55 (weak ~$95, good ~$207), MOS 30% sets the price (the 20%-a-year price is $124.72), risk medium. ~6% a year in the base case (9% if today's multiple holds), 15% in the good one, -8% in the weak one.
+- Main finding: the old study left out the money spent buying companies. $29.2B in FY2016-26, 5% of sales, a third of free cash flow. $4.6B more in Q1 FY2027, about $8B planned for the year. Owner earnings are $9.0B before it and $5.2B after, not $9.5B.
+- A third of the sales growth since FY2017 was bought, at ~2.1 times yearly sales, so ~5.5 cents a year per dollar at first. Management claims more than twice its cost of capital; it gives no figures behind that. The security deal of September 2026 (Dragos) cost ~20 times sales.
+- Own growth ~3% a year in FY2023-26, 0.5-3.5% guided for FY2027. "Lower pricing in many areas" in Q4 FY2026. AI sales figures no longer published.
+- Severance programmes in four straight years, $2.4B: $400M a year counted as normal.
+- Buybacks: 80% of shares bought in FY2016-25 only offset staff shares; 34% in FY2026, when it bought 39.9M at ~$188. Kept dollar ~16 cents per share.
+- For it: no loss year, margin 13.7-15.4%, 9,000 clients, not named in the visa freeze, chief executive bought 10,100 shares at $246 in October.
+- Open: Justice Department probe of the federal unit (civil and criminal) since FY2023. Too hard if it brings charges against the company or a ban.
+- Assumption that matters most: purchases fade to half their share after year five. If they never fade the buy price is $91; if they stop, $131.
+- Lesson: read the September calls for the bought part of growth. The annual reports never give it.
+- To learn from: if own growth passes 4% for a year with purchases under $3B, we were too careful.
+- Review: Q2 FY2027 results, about March 18-20, 2027.
