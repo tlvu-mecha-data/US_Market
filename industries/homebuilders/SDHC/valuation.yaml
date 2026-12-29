@@ -1,53 +1,55 @@
 # Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full study 2026-12-29 (Duet, for Murphy). Reasons for every number: research.md section 7. Sums: data/ten_year.py, cases: data/cases.py.
 ticker: "SDHC"
 name: "Smith Douglas Homes Corp."
 industry: "homebuilders"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # small (~$350M), profit near zero in 2026, founder control through Class B, short public record (IPO Jan 2024); MOS 40%
-tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2021-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, Nov 4, 2026); Webull close 2026-12-21"
-notes: "Up-C structure: 8.36M Class A (public) + 42.44M Class B (founder, exchangeable 1:1) at 30 Sep 2026; valued on all 50.8M economic shares, so the non-controlling interest (Class B) is not deducted again. Q3 2026: home closing revenue 262.5, closings 831, ASP $316k, GM 16.3%, SG&A ~15.4%, pretax 3.3, net income 3.0 (0.6 to Class A), EPS $0.07; net new orders 777, cancellations 11.3%; backlog 947 homes / $305.3M; 113 communities. 9M: revenue 742.0, GM ~17.7%, pretax 9.5, adjusted net income 6.9. Lots 24,724 controlled, 91.8% optioned. Cash 5.9, notes payable 101.4, debt to book capital 18.8%. Pre-2024 results are from the private partnership (no income tax)."
+status: too_hard
+too_hard_reason: "What a normal year earns can't be pinned down: no margin from before the 2021 boom was ever published, profit is now near zero because overhead (15.4% of sales) eats almost the whole home margin (16.3%), and each point of margin moves fair value by a third ($1.29 to $18.45)"
+risk: high                 # small, profit near zero, founder holds 98% of votes with the chief executive, up to ~$198M to lose on lot contracts, short public record
+tailwind: neutral          # as the industry file; the market itself is weak now and Atlanta has too many lots (research.md section 2)
+updated: "2026-12-29"
+source: "Prospectus Jan 2024, 10-Ks FY2023-FY2025, 10-Qs Q2 and Q3 2026, releases, 2026 proxy (sec.gov); calls Q3 2025 to Q3 2026; Webull price"
+notes: "Full study 2026-12-29 (Duet): below-average business now, Too hard. Fair value $6.82 middle case ($1.29 weak, $18.45 good); $4.09 is a reference price only (was a $6.67 buy price). Normal year ~$46M ($0.88 a share) at a 19.5% home margin and 14% overhead, against ~$19M in the last 12 months. Each point of margin is worth ~$2.30 a share. Valued on all 50.8M shares and founder units plus unvested staff shares. $138.4M of lot deposits can't be refunded. Look again after Q4 results, about mid-March 2027."
 
 market:
-  price: 7.14  # USD per share
-  price_date: "2026-12-28"
+  price: 6.76  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 50.8    # Class A 8.36m + Class B 42.44m (economic shares)
+  diluted_shares_m: 51.8    # 8.37M Class A + 42.44M founder units (exchange 1:1) + 0.95M unvested staff shares
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 0
-  long_term_debt: 101
+  short_term_debt: 23.9     # 14.5 lots sold to a land banker that it can buy back + 9.4 owed to the founders under the tax deal
+  long_term_debt: 101.4     # 99.0 on the bank line (6.32%, to May 2029) + 2.4 owed to a founder trust and other
   lease_liabilities: 0
-  cash: 6
+  cash: 5.9
   short_term_investments: 0
-  operating_cash_needed: 20
-  minority_interest: 0         # Class B counted in the share count instead
-  non_operating_assets: 0      # Webull long-term investments (~141) look like land option deposits; treated as operating
+  operating_cash_needed: 20   # [Guess]; it has less than it needs, so none is spare
+  minority_interest: 0        # founder units are in the share count instead
+  non_operating_assets: -12.7 # [Inference] one-time sum: stock and deposits used up a little (+22) less a slow 2027-28 (-35). See data/cases.py land()
 
-# history: Webull; net income here is total (before Class B share), pre-2024 untaxed partnership; equity = total equity incl. Class B.
-history:
-  - {year: 2023, revenue: 765, net_income: 123, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 975, net_income: 112, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 971, net_income: 68, dividends: , buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+history:   # full-tax profit (24.6-25.5%) as if every unit were taxed: the company paid no income tax itself before 2024, and little since. 2021 without a forgiven $5.1M loan. Equity includes founder units
+  - {year: 2020, revenue: , net_income: , dividends: , buybacks_net: , equity_end: 74.0, d_and_a: , capex: , sbc: }
+  - {year: 2021, revenue: 518.9, net_income: 42.8, dividends: 41.0, buybacks_net: 0, equity_end: 95.5, d_and_a: , capex: , sbc: 0}
+  - {year: 2022, revenue: 755.4, net_income: 104.6, dividends: 71.4, buybacks_net: 0, equity_end: 164.5, d_and_a: , capex: , sbc: 0}
+  - {year: 2023, revenue: 764.6, net_income: 91.8, dividends: 78.8, buybacks_net: 0, equity_end: 208.9, d_and_a: , capex: , sbc: 0}
+  - {year: 2024, revenue: 975.5, net_income: 88.1, dividends: 40.0, buybacks_net: -125.2, equity_end: 401.7, d_and_a: 1.8, capex: 3.9, sbc: 4.4}
+  - {year: 2025, revenue: 971.1, net_income: 53.5, dividends: 28.4, buybacks_net: 0, equity_end: 444.1, d_and_a: , capex: 5.5, sbc: 3.7}
 
 assumptions:
-  normalized_owner_earnings: 45    # [Inference] ~4.5% fully taxed net margin on ~$1.0B revenue. 2025 pretax ~7% (~5.3% if taxed);
-                                   # 2026 TTM near zero (9M pretax $9.5M); 2022-23 boom pretax 16-19%. Gross margin now ~16-18%, SG&A ~15-16%.
+  normalized_owner_earnings: 34.67  # [Inference] normal after-tax profit before debt interest $50.5M, less the 31.3% that 3% growth takes for lots, deposits and houses
   normalize_years: 1
   maintenance_capex_factor: 1.0
-  add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.04
+  add_back_interest: false          # done by hand
+  tax_rate: 0.255
+  growth_1_5: 0.03
   growth_6_10: 0.03
   terminal_growth: 0.025
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 1.0                 # growth money already taken out above
   holding_years: 5
-  exit_ev_oe: 9
+  exit_ev_oe: 13.10                 # = 9x profit before growth money (9 / 0.687), as for MTH and MHO
   margin_of_safety: 0.40
   buy_price_override:

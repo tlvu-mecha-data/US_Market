@@ -1,5 +1,20 @@
 
 
+## 2026-12-29 — SDHC (Smith Douglas Homes) — full study (Duet), buy price watch file: Watch at $6.67 → Too hard, reference price $4.09
+
+- Two verdicts: a below-average business now (it was very good in 2021–23); at $6.76 too hard, don't buy. Fair value $6.82 (weak $1.29, good $18.45), MOS 40%.
+- Why it looks cheap: 0.79x book, 19% debt to capital, only 517 unstarted lots owned, orders +13% last quarter.
+- Why it isn't: home margin 29.5% (2022) to 16.3% and overhead 11.0% to 15.4% of sales, so about 1% is left. It guides to 15.5–16.5% next. Our normal year (~$46M, 19.5% margin, 14% overhead) is more than twice the last 12 months.
+- Why too hard and not wait: no margin from before 2021 was ever published, and each point of margin moves the value by ~$2.30 a share, a third.
+- Against rivals: fastest growing with Dream Finders, but the thinnest pre-tax margin of nine. NVR's overhead is 5.7% of sales.
+- Money: equity went from $96M (end of 2021) to $437M; a normal year earns ~1 cent more for each added dollar. Devon Street (Houston) cost $84.9M on boom profit. $10.4M of buybacks at $13.19.
+- Lots: $138.4M of deposits can't be refunded; with fees about $198M could be lost, 45% of equity (our reading of the note).
+- Control: founder's trust and chief executive hold 98% of votes; the tax deal falls due at once in a sale.
+- Why the number is lower: the old study let growth pay for no lots, and missed lots to buy back ($14.5M), the tax deal ($9.4M) and staff shares.
+- Lesson: when a company has only boom-year numbers, don't fill the gap with a rival's margin and call it a buy price. Say how much each point is worth and let that decide.
+- To learn from: if margin gets back to 22.5% and overhead to 13%, a share is worth ~$18 and this was too careful.
+- Review: Q4 2026 results, about 11 March 2027 (lot write-offs, overhead, homes without a buyer).
+
 ## 2026-12-29 — FUL (H.B. Fuller) — full ten-year study (Duet), buy-price list: Watch, average business, buy $43.99 → $26.92, wait
 
 - Two verdicts: an average business with prices that hold; at $46.71 (Dec 29 close) wait. Fair value $41.41 (weak $17.64, base $44.85, good $63.74), MOS 35% for debt.
