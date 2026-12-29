@@ -1,5 +1,18 @@
 
 
+## 2026-12-29 — FOR (Forestar) — full ten-year study (Duet), buy-zone list: Watch, average business, buy $20.75 → $14.78, wait
+
+- Two verdicts: an average business at best, tied to one customer that also controls it; at $19.40 (Dec 29, during the day) wait. Fair value $24.64 (weak $13.48, base $22.66, good $37.60, land run off and paid out $35.45), MOS 40%.
+- Why it looks cheap: 0.52x book, 7x profit, net debt 7% of capital on September 30.
+- Why it is: a normal year earns ~6.7% after tax on the money in the business. FY2019-26 profit was $1,064M, cash from operations −$457M. No dividend or buyback since D.R. Horton took 75% in October 2017; the stock is up ~9% since.
+- D.R. Horton: buys 86% of the lots with ~10% down. Price per lot was level with others' in 2025-26 and 4-11% lower in 2022-24 (land bank left out); margins by customer aren't published, so fairness can't be proved. It can't buy out the rest without a yes from most other owners.
+- Against rivals: 11.3% a year on equity in FY2019-26 against 23.5% at D.R. Horton, 11.2% at St. Joe, 10.1% at AMREP, 3.3% at Five Point and 0.5% at Howard Hughes.
+- Industry: lots went from scarce to about enough; Zonda's index has risen nine quarters in a row. New home sales −26% in a year.
+- Why the number is lower: the old $34.59 grew 3% a year without paying for the land, counted September's cash as spare (it was $212M in December 2025), and missed interest still sitting in land costs.
+- Lesson: for a land company, charge growth for the land it needs. If the return is under our rate, growth lowers the value ($22.66 flat, $18.41 at 2.5% growth). And ask what outside owners have ever been paid.
+- To learn from: if it starts a buyback or dividend, or D.R. Horton bids, this was too careful; with real payouts the fair value is about $28 and the buy price about $18.
+- Review: Q1 FY2027 results, late January 2027.
+
 ## 2026-12-29 — BWMX (Betterware de Mexico) — full study (Duet), buy-zone list: Watch, average business, buy $15.89 → $9.32, wait
 
 - Two verdicts: an average business, the best earner of a shrinking trade; at $13.68 (Dec 29, during the day) wait, close to Too hard. Fair value $15.50 (severe $3.50, weak $8.10, as now $15.10, base $19.90, good $29.40), MOS 40%.

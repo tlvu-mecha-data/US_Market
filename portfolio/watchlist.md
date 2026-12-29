@@ -24,7 +24,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.20 | 2026-12-28 | $165.22 | **$99.13** | 10.0% below | 46.0% below | 99.5% | 73.9% | P/B 2.93x | 2026-12-24 |
 | ✅ | [OPXS](../industries/aerospace_defense/OPXS/research.md) | aerospace_defense | neutral | $7.46 | 2026-12-28 | $12.38 | **$8.04** | 7.3% below | 39.7% below | 23.6% | 37.1% | EV/OE 8.9x | 2026-12-23 |
 | ✅ | [CINT](../industries/it_services/CINT/research.md) | it_services | neutral | $2.82 | 2026-12-28 | $5.01 | **$3.01** | 6.2% below | 43.7% below | — | 29.6% | EV/OE 9.9x | 2026-12-22 |
-| ✅ | [FOR](../industries/homebuilders/FOR/research.md) | homebuilders | neutral | $19.67 | 2026-12-28 | $34.59 | **$20.75** | 5.2% below | 43.1% below | 13.0% | 4.0% | EV/OE 8.8x | 2026-12-21 |
 | ✅ | [MTH](../industries/homebuilders/MTH/research.md) | homebuilders | neutral | $56.58 | 2026-12-28 | $85.00 | **$59.50** | 4.9% below | 33.4% below | 21.2% | 0.9% | EV/OE 10.3x | 2026-12-21 |
 | ✅ | [MBUU](../industries/restaurants_leisure/MBUU/research.md) | restaurants_leisure | neutral | $20.10 | 2026-12-28 | $34.95 | **$20.97** | 4.1% below | 42.5% below | 11.4% | -47.2% | EV/OE 8.5x | 2026-12-22 |
 | ✅ | [EFOR](../industries/business_services/EFOR/research.md) | business_services | neutral | $36.85 | 2026-12-28 | $54.46 | **$38.12** | 3.3% below | 32.3% below | 9.4% | -23.1% | EV/OE 11.7x | 2026-12-22 |
@@ -242,6 +241,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CWBC](../industries/banks/CWBC/research.md) | banks | neutral | $22.06 | 2026-12-28 | $22.19 | **$16.64** | 32.6% above | 0.6% below | 10.1% | 5.9% | P/B 0.99x | 2026-12-23 |
 |  | [SYF](../industries/consumer_finance/SYF/research.md) | consumer_finance | headwind | $63.78 | 2026-12-28 | $80.00 | **$48.00** | 32.9% above | 20.3% below | 24.9% | 75.7% | P/B 1.64x | 2026-12-24 |
 |  | [CRI](../industries/apparel_luxury/CRI/research.md) | apparel_luxury | negative | $34.61 | 2026-12-28 | $40.05 | **$26.03** | 33.0% above | 13.6% below | 24.9% | — | EV/OE 9.5x | 2026-12-22 |
+|  | [FOR](../industries/homebuilders/FOR/research.md) | homebuilders | headwind | $19.67 | 2026-12-28 | $24.64 | **$14.78** | 33.0% above | 20.2% below | 13.0% | 3.7% | EV/OE 9.0x | 2026-12-29 |
 |  | [BURL](../industries/retail/BURL/research.md) | retail | neutral | $221.57 | 2026-12-28 | $237.79 | **$166.45** | 33.1% above | 6.8% below | 51.2% | — | EV/OE 21.0x | 2026-12-22 |
 |  | [DY](../industries/building_construction/DY/research.md) | building_construction | tailwind | $176.66 | 2026-12-28 | $203.72 | **$132.42** | 33.4% above | 13.3% below | 17.9% | 81.2% | EV/OE 15.9x | 2026-12-22 |
 |  | [TTMI](../industries/tech_hardware/TTMI/research.md) | tech_hardware | tailwind | $68.48 | 2026-12-28 | $73.31 | **$51.32** | 33.4% above | 6.6% below | — | — | EV/OE 19.8x | 2026-12-22 |

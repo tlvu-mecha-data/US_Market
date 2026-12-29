@@ -184,7 +184,7 @@ XPEL sits about 1% above its buy price. None of the next ten apart from Birkenst
 | Bath & Body Works (BBWI) | $13.79 | $25.46 | **Full study done 2026-12-29: now average and slipping; wait. Fair value $18, buy price $11.70.** Good brand, but sales have slipped every year since FY2022, equity is negative and debt is $3.4B. If profit shrinks 3% a year, about $17 |
 | ANI Pharmaceuticals (ANIP) | $78.40 | $135.58 | Leans on one drug and insurers' payment. Fair value adds back drug-purchase costs and assumes 10% growth; without both, about $65 |
 | Meritage Homes (MTH) | $56.58 | $85.00 | Earns ~6% of sales now; fair value assumes 8.5%. On today's profit, about $43-63. No edge over other builders found |
-| Forestar (FOR) | $19.67 | $34.59 | Sells ~86% of its lots to its parent, D.R. Horton, which has a big say in prices; 8% on equity; 8-10 cents earned per dollar kept |
+| Forestar (FOR) | $19.40 | $24.64 | **Full study done 2026-12-29: average, wait. Buy price $14.78.** Sells 86% of its lots to its owner, D.R. Horton; earns ~7% on its money in a normal year and has paid outside owners nothing since 2017 |
 | Everforth (EFOR) | $36.85 | $54.46 | Profit down four years running, $1.4B debt, AI pressure on IT staffing. Fair value needs a recovery; at $200M of owner earnings, $40 |
 | CI&T (CINT) | $2.82 | $5.01 | Outsourced coding under AI pressure, $85M of debt due within a year. With no growth, $3.25 |
 | Betterware (BWMX) | $13.77 | $26.49 | **Full study done 2026-12-29: average, wait. Fair value $15.50, buy price $9.32.** Best earner of a shrinking trade; sellers keep leaving and the Tupperware purchase was paid with debt |
