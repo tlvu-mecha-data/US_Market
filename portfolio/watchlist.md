@@ -22,7 +22,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.20 | 2026-12-28 | $165.22 | **$99.13** | 10.0% below | 46.0% below | 99.5% | 73.9% | P/B 2.93x | 2026-12-24 |
 | ✅ | [OPXS](../industries/aerospace_defense/OPXS/research.md) | aerospace_defense | neutral | $7.46 | 2026-12-28 | $12.38 | **$8.04** | 7.3% below | 39.7% below | 23.6% | 37.1% | EV/OE 8.9x | 2026-12-23 |
-| ✅ | [MTH](../industries/homebuilders/MTH/research.md) | homebuilders | neutral | $56.58 | 2026-12-28 | $85.00 | **$59.50** | 4.9% below | 33.4% below | 21.2% | 0.9% | EV/OE 10.3x | 2026-12-21 |
 | ✅ | [MBUU](../industries/restaurants_leisure/MBUU/research.md) | restaurants_leisure | neutral | $20.10 | 2026-12-28 | $34.95 | **$20.97** | 4.1% below | 42.5% below | 11.4% | -47.2% | EV/OE 8.5x | 2026-12-22 |
 | ✅ | [EFOR](../industries/business_services/EFOR/research.md) | business_services | neutral | $36.85 | 2026-12-28 | $54.46 | **$38.12** | 3.3% below | 32.3% below | 9.4% | -23.1% | EV/OE 11.7x | 2026-12-22 |
 | ✅ | [WGO](../industries/autos/WGO/research.md) | autos | negative | $23.75 | 2026-12-28 | $40.85 | **$24.51** | 3.1% below | 41.9% below | 12.0% | -67.7% | EV/OE 9.1x | 2026-12-22 |
@@ -748,6 +747,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CHCO](../industries/banks/CHCO/research.md) | banks | neutral | $123.12 | 2026-12-29 | $97.89 | **$73.42** | 67.7% above | 25.8% above | 16.5% | 16.4% | P/B 2.22x | 2026-12-29 |
 |  | [CFG](../industries/banks/CFG/research.md) | banks | neutral | $55.81 | 2026-12-28 | $47.49 | **$33.24** | 67.9% above | 17.5% above | 7.9% | 15.9% | P/B 1.61x | 2026-12-22 |
 |  | [FRPT](../industries/food_household/FRPT/research.md) | food_household | tailwind | $62.94 | 2026-12-28 | $57.63 | **$37.46** | 68.0% above | 9.2% above | — | — | EV/OE 24.4x | 2026-12-22 |
+|  | [MTH](../industries/homebuilders/MTH/research.md) | homebuilders | neutral | $56.58 | 2026-12-28 | $48.10 | **$33.67** | 68.0% above | 17.6% above | 21.7% | 1.0% | EV/OE 16.3x | 2026-12-29 |
 |  | [AVT](../industries/business_services/AVT/research.md) | business_services | neutral | $76.49 | 2026-12-28 | $70.03 | **$45.52** | 68.0% above | 9.2% above | 11.5% | 14.0% | EV/OE 15.5x | 2026-12-22 |
 |  | [SNA](../industries/industrial_machinery/SNA/research.md) | industrial_machinery | tailwind | $353.64 | 2026-12-28 | $300.62 | **$210.43** | 68.1% above | 17.6% above | 21.1% | 20.4% | EV/OE 18.4x | 2026-12-18 |
 |  | [UTHR](../industries/pharma_biotech/UTHR/research.md) | pharma_biotech | neutral | $561.69 | 2026-12-28 | $514.08 | **$334.15** | 68.1% above | 9.3% above | 18.7% | 24.7% | EV/OE 19.4x | 2026-12-21 |

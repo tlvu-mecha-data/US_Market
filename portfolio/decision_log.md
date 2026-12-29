@@ -1,5 +1,18 @@
 
 
+## 2026-12-29 — MTH (Meritage Homes) — full study (Duet), buy-zone list: Watch, average business, buy $59.50 → $33.67, wait
+
+- Two verdicts: an average business, well run and safely financed but with no edge that is hard to copy; at $56.58 (Dec 28) wait. Fair value $48.10 (weak $28, good $81), MOS 30%.
+- Why it looks cheap: 0.72x book, investment-grade debt, $795M of buybacks and dividends since the start of 2025.
+- Why it isn't: home margin 28.6% (2022) to 17.4% in Q3 2026, orders −15%. A normal year earns ~$365M ($5.62 a share), 7% on equity. Dear 2022–25 land weighs through at least 2027 by its own words.
+- Against rivals: 22% a year on equity in 2020–25, sixth of nine; behind NVR, GRBK, PHM, DHI and MHO, ahead of LGIH, CCS and KBH.
+- Money: 23% of ten years' profit came out as cash; each kept dollar earned ~5 cents. $706M of buybacks since 2024 at ~$72.
+- 2006–11: wrote off 58% of land and houses, book per share −61%, sold shares below book. Less debt now, but it owns 69% of its lots against 17% then.
+- Why the number is lower: the old $480M leaned on boom margins, growth didn't pay for its land, land partnerships counted as spare.
+- Lesson: fair value moves ~$8.70 a share for each point of home margin, so the margin is the whole question. Say which margin today's price needs (~20.5%) and compare it with what the company earned before the boom.
+- To learn from: if the margin gets back to its own 22.5–23.5% goal, a share is worth ~$79 and this was too careful.
+- Review: Q4 2026 results, 28 January 2027 (land review, write-offs).
+
 ## 2026-12-29 — ANIP (ANI Pharmaceuticals) — full ten-year study (Duet), buy-zone list: Watch at $88.12 → Too hard, reference price $39.42
 
 - Two verdicts: an average business leaning on one drug; at $78.55 (Dec 29, during the day) too hard, don't buy. Fair value $65.70 (insurers squeeze it $0, levels off $50.80, keeps growing $114.53, everything works $167.50), MOS 40%. Close call with wait; both leave the price about 20% above fair value.
