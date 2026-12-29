@@ -6511,3 +6511,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a lender that pays out everything, let growth follow profit per share, not loans. And ask more than the usual 10% when the company's own bonds pay 7%: that alone moves fair value from ~$77 to ~$60.
 - To learn from: if consumer losses fall to 7% in 2027 and the states settle for under $100M, this was too careful; that is worth about $84.
 - Review: Q4 2026 results, early February 2027.
+
+## 2026-12-29 — LGCY (Legacy Education) — full study (Duet), buy price watch file: Watch, average business, buy $8.41 → $4.13, wait
+
+- Two verdicts: an average business; at $9.34 (close Dec 29) wait, close to Too hard. Fair value $6.88 (weak $3.10, base $6.71, good $10.98), MOS 40%.
+- Why it looks good: sales $23.6M to $80.1M in five years, 14.8% operating margin against 5-6% at Lincoln and Universal Technical, $21.7M of cash, no debt.
+- Why not a buy: last quarter sales +3%, new students -10%, operating profit -67% (-42% without a settlement). Cash after capital spending was half of profit in fiscal 2022-26.
+- Unpaid tuition is ~30% of a year's sales, 15% in 2021. Rivals: 9-11%.
+- Federal wage test: medical assisting ($30,940) and dental assisting ($30,150) at High Desert are below California's $36,082 (College Scorecard, third-party copy). Loans at risk from July 2028. Nursing and ultrasound pass.
+- Main school at 86.8% federal money, limit 90%. Job placement 78% to 72.7% in two years, accreditor's line 70%.
+- Why the number is lower: the old one took a record year as normal, grew it 12% a year at no cost and read no filing.
+- Lesson: for a school, open the state's own report on each campus. It shows price, finishers, jobs and pay by program, which the 10-K leaves out. And compare unpaid bills with sales before trusting profit growth.
+- To learn from: if unpaid bills fall under 20% of sales and Houston passes 300 students by July 2027, this was too careful; that is worth about $11.
+- Review: December quarter results, mid-February 2027.

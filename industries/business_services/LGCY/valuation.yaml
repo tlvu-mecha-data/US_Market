@@ -1,41 +1,53 @@
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Full study 2026-12-29 (Duet). Reasons: research.md section 8. Cases: data/cases_2026-12-29.py.
 ticker: "LGCY"
 name: "Legacy Education Inc."
 industry: "business_services"
 type: operating
 status: watch
+too_hard_reason: ""
 risk: high
-tailwind: neutral
-updated: "2026-12-23"
-source: "Webull annual FY2023-FY2026 (Jun year end), 30 Sep 2026 balance sheet; snapshot (Webull close 2026-12-22). TODO: need 10-K for federal student aid share, lease liabilities and stock pay. Risk screen of filings not done (SEC site blocked)."
-notes: "Nursing and allied health colleges in California and other states (High Desert Medical College and others); listed in 2024. Owner earnings about 8.3m = FY2026 operating income 11.5m after 28% tax [Inference]."
+tailwind: headwind
+updated: "2026-12-29"
+source: "10-Ks FY2024-26, 10-Q Sep 2026, prospectus Sep 2024, proxy Oct 2026, calls; California state school reports; Webull statements and price"
+notes: "Full study 2026-12-29 (Duet): buy $8.41 -> $4.13, Watch, close to Too hard. Average business: four small health care career colleges in California, 3,684 students. Operating profit -67% last quarter; unpaid tuition ~27% of sales against 9-11% at rivals; medical and dental assisting at the main school look likely to fail the federal wage test (loans at risk from July 2028); main school 86.8% federal money against a 90% limit. Fair value $6.88 from three weighted cases ($3.10, $6.71, $10.98)."
 market:
-  price: 9.14  # USD per share
-  price_date: "2026-12-28"
+  price: 9.34  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 13.9
+  diluted_shares_m: 14.0   # 12.85 outstanding Nov 11, 2026 plus 2.31 options at $4.73 (treasury method)
 balance_sheet:
-  period: "30 Sep 2026 (Webull)"
-  short_term_debt: 0
-  long_term_debt: 0
-  lease_liabilities: 0
-  cash: 22
+  period: "30 Sep 2026"
+  short_term_debt: 0.17
+  long_term_debt: 0.02
+  lease_liabilities: 0     # 21.7 of campus leases left out: rent is already in costs
+  cash: 21.65
   short_term_investments: 0
-  operating_cash_needed: 8
+  operating_cash_needed: 8.65  # [Inference] tuition received early ~5.2, settlement 0.7, Houston and daily needs ~2.7
   minority_interest: 0
   non_operating_assets: 0
-history: []
+history:   # sbc 2026 worked out from adjusted EBITDA; buybacks_net negative = shares sold
+  - {year: 2021, revenue: 23.56, net_income: 3.25, dividends: 0, buybacks_net: 0, equity_end: 11.00, d_and_a: 0.21, capex: 0.20}
+  - {year: 2022, revenue: 30.70, net_income: 2.34, dividends: 0, buybacks_net: 0, equity_end: 13.60, d_and_a: 0.24, capex: 0.29}
+  - {year: 2023, revenue: 35.46, net_income: 2.67, dividends: 0.93, buybacks_net: 0, equity_end: 15.42, d_and_a: 0.22, capex: 0.20}
+  - {year: 2024, revenue: 46.00, net_income: 5.11, dividends: 0, buybacks_net: 0, equity_end: 22.42, d_and_a: 0.27, capex: 0.42}
+  - {year: 2025, revenue: 64.17, net_income: 7.53, dividends: 0, buybacks_net: -9.54, equity_end: 41.04, d_and_a: 0.44, capex: 0.84}
+  - {year: 2026, revenue: 80.06, net_income: 9.14, dividends: 0, buybacks_net: -0.58, equity_end: 52.77, d_and_a: 0.64, capex: 1.35, sbc: 1.1}
 assumptions:
-  normalized_owner_earnings: 8.3
+  normalized_owner_earnings: 7.0  # [Inference] operating profit ~10.4 less 29% tax, less 0.4 of equipment spending above wear; before growth spending
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.28
-  growth_1_5: 0.12
-  growth_6_10: 0.06
-  terminal_growth: 0.02
+  tax_rate: 0.29
+  growth_1_5: 0.07
+  growth_6_10: 0.04
+  terminal_growth: 0.025
   discount_rate: 0.10
-  reinvestment_roic: 0.12
+  reinvestment_roic: 0.17   # what money added since 2021 earned after tax: 15% (12 months to Sep 2026) to 19% (FY2026)
+  payout_ratio:
   holding_years: 5
   exit_ev_oe: 12
-  margin_of_safety: 0.4
+  intrinsic_value_override: 6.88   # three weighted cases, data/cases_2026-12-29.py: growth is paid for, wage test counted
+  expected_return_override: 0.080  # rate at which the weighted cases equal the price
+  margin_of_safety: 0.40
   buy_price_override:

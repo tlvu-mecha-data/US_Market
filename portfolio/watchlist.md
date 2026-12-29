@@ -26,7 +26,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.25 | 2026-12-28 | $71.03 | **$49.72** | 3.1% above | 27.8% below | 12.5% | — | P/B 1.00x | 2026-12-25 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $32.61 | 2026-12-28 | $44.07 | **$30.85** | 5.7% above | 26.0% below | 17.9% | — | EV/OE 10.8x | 2026-12-24 |
 |  | [MMS](../industries/business_services/MMS/research.md) | business_services | neutral | $60.59 | 2026-12-28 | $86.66 | **$56.33** | 7.6% above | 30.1% below | 16.7% | 32.3% | EV/OE 11.3x | 2026-12-21 |
-|  | [LGCY](../industries/business_services/LGCY/research.md) | business_services | neutral | $9.14 | 2026-12-28 | $14.01 | **$8.41** | 8.7% above | 34.8% below | — | — | EV/OE 13.6x | 2026-12-23 |
 |  | [G](../industries/business_services/G/research.md) | business_services | neutral | $43.27 | 2026-12-28 | $56.48 | **$39.54** | 9.4% above | 23.4% below | 23.8% | — | EV/OE 13.6x | 2026-12-23 |
 |  | [BLX](../industries/banks/BLX/research.md) | banks | neutral | $49.76 | 2026-12-28 | $60.57 | **$45.43** | 9.5% above | 17.8% below | 12.9% | 49.3% | P/B 1.17x | 2026-12-23 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | headwind | $50.53 | 2026-12-28 | $76.67 | **$46.00** | 9.8% above | 34.1% below | 4.9% | 17.4% | EV/OE 8.1x | 2026-12-25 |
@@ -1327,6 +1326,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TYL](../industries/software/TYL/research.md) | software | tailwind | $412.16 | 2026-12-28 | $243.25 | **$182.44** | 125.9% above | 69.4% above | 9.1% | 27.9% | EV/OE 38.3x | 2026-12-22 |
 |  | [PTC](../industries/software/PTC/research.md) | software | tailwind | $196.95 | 2026-12-28 | $124.48 | **$87.13** | 126.0% above | 58.2% above | 18.6% | 53.8% | EV/OE 31.8x | 2026-12-22 |
 |  | [RSG](../industries/business_services/RSG/research.md) | business_services | neutral | $250.81 | 2026-12-28 | $147.88 | **$110.91** | 126.1% above | 69.6% above | 17.6% | 36.6% | EV/OE 29.3x | 2026-12-21 |
+|  | [LGCY](../industries/business_services/LGCY/research.md) | business_services | headwind | $9.34 | 2026-12-29 | $6.88 | **$4.13** | 126.3% above | 35.8% above | 26.0% | 20.0% | EV/OE 16.8x | 2026-12-29 |
 |  | [MITK](../industries/tech_hardware/MITK/research.md) | tech_hardware | neutral | $17.35 | 2026-12-28 | $11.78 | **$7.66** | 126.5% above | 47.2% above | — | 87.8% | EV/OE 24.4x | 2026-12-22 |
 |  | [QSR](../industries/restaurants_leisure/QSR/research.md) | restaurants_leisure | neutral | $79.74 | 2026-12-28 | $54.10 | **$35.16** | 126.8% above | 47.4% above | 33.5% | — | EV/OE 23.4x | 2026-12-21 |
 |  | [ROG](../industries/materials/ROG/research.md) | materials | neutral | $118.92 | 2026-12-28 | $74.78 | **$52.35** | 127.2% above | 59.0% above | 4.6% | -35.1% | EV/OE 26.1x | 2026-12-22 |
