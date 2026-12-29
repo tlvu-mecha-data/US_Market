@@ -16,7 +16,7 @@
 > Labels: **[Fact]** company filing · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. R$ = Brazilian reais, in millions unless stated. Exchange rate **R$5.65 per dollar** (Dec 23, 2026).
 > Section 10 lists what we could not read.
-> Claude Doc: none yet. The text is ready in `claude_doc_draft.md` (the shared daily limit on new Docs was used up on Dec 25).
+> Claude Doc: https://claude.ai/artifact/TcHogiCQqT7YsBAYneMnqD
 
 ## 0. The answer in short
 
