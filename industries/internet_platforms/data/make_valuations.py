@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[3]
 Y = pd.read_csv(Path(__file__).parent / "yearly_2026-12-18.csv")
 A = yaml.safe_load(open(Path(__file__).parent / "assumptions.yaml"))
 
-SKIP = {"CARG"}  # full deep dives: valuation.yaml there is hand-made, do not overwrite
+SKIP = {"BKNG", "CARG"}  # full deep dives: valuation.yaml there is hand-made, do not overwrite
 
 def m(x):
     return None if pd.isna(x) else round(float(x) / 1e6, 1)

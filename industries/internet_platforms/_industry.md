@@ -9,8 +9,8 @@ Valuation type: Operating (EV / owner earnings). Stock pay is a cost; investment
 > (Booking: 33% margin). But **2025–26 changed the shape of Big Tech**: Alphabet, Meta and Amazon now spend $100–250B a year
 > each on AI data centres, 3–6× their depreciation, and Alphabet's debt rose from $49B to $125B in 2026 [Fact: SEC 10-Q tags].
 > Whether that spending earns a good return is unknowable today; we value them treating it as growth (generous) and still find
-> them fully priced (Alphabet ~2%, Meta ~1% a year expected). **The best value is Booking (~13.6% a year expected, price $148,
-> buy price $113) and CarGurus (~13%, buy $25).** Yelp is the cheapest on paper (6× owner earnings) but its ad clicks are
+> them fully priced (Alphabet ~2%, Meta ~1% a year expected). **The best value is Booking (~11% a year expected, price $152,
+> buy price $103, redone 2026-12-29) and CarGurus (~13%, buy $25).** Yelp is the cheapest on paper (6× owner earnings) but its ad clicks are
 > shrinking as AI answers replace local search, so it goes to the too hard pile. The wind: **tailwind** for search/ads, cloud,
 > travel marketplaces; **headwind** for sites whose traffic depends on Google search (Yelp, TripAdvisor, Cars.com).
 
@@ -96,7 +96,7 @@ meaningful (negative equity, losses, missing tags). Market cap = Webull close 20
 | GOOGL | $279.92 | 112000 | 29.8x | $209.39 | $136.20 | **$136.20** | 2.1% |
 | META | $703.80 | 60000 | 30.4x | $481.29 | $308.10 | **$308.10** | 0.8% |
 | AMZN | $259.43 | 66000 | 44.4x | $124.43 | $73.28 | **$73.28** | -6.4% |
-| BKNG | $148.21 | 7100 | 17.1x | $172.45 | $112.77 | **$112.77** | 13.6% |
+| BKNG (redone 2026-12-29) | $151.58 | 7776 | 16.1x | $170.25 | $103.26 | **$103.26** | 11.1% |
 | ABNB | $182.45 | 2350 | 44.3x | $92.07 | $63.99 | **$63.99** | -7.0% |
 | MELI | $1,445.32 | 2900 | 28.0x | $1,344.33 | $680.10 | **$680.10** | 4.9% |
 | EXPE | $233.66 | 1690 | 19.5x | $205.86 | $102.04 | **$102.04** | 3.5% |
@@ -112,5 +112,6 @@ MELI gets 40% margin of safety (Latin American currencies, credit book). Yelp's 
   uncertainty in the study; recheck after each 10-K.
 - Investment gains (Alphabet's and Amazon's AI start-up stakes) excluded from owner earnings; Amazon's ~$99B of leases not
   deducted (TODO).
-- Booking and Expedia: part of cash backs customer prepayments, so $6B and $5B of cash are treated as needed [Guess].
+- Booking and Expedia: part of cash backs customer prepayments, so $6B and $5B of cash are treated as needed [Guess]. Booking redone 2026-12-29: $6.45B of guests' prepaid money plus $1.47B of unpaid fines [Fact: 10-Q].
 - 2026-12-29 (CARG full deep dive): split a listings site's growth into customers and price. CarGurus' US dealer count is the same as in 2019, so all growth is price, and adjusted EBITDA hides about $52M of stock pay. Capital One's $17-a-share offer for Cars.com (Dec 21, 2026) is about 6.3x adjusted EBITDA [our estimate], a market test for the group: use it when CARS, ZG or CSGP are looked at again.
+- 2026-12-29 (BKNG full deep dive): reported profit of the last 12 months held a one-off $1.0B US regulator charge, so 'last 12 months x (1 - tax)' was too low; check one-offs in both directions. Interest earned on guests' prepaid money ($807M) is not normal profit. Booking's marketing is 4.4% of bookings and Expedia's 6.4%: use direct share and this ratio to see AI or Google damage early. European hotels' damage claims (2004-2024) name Booking; check whether Expedia has the same exposure.

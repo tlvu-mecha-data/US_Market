@@ -1,5 +1,16 @@
 
 
+## 2026-12-29 — BKNG (Booking Holdings) — full ten-year deep dive (Duet): Watch, buy $112.77 → $103.26, wait
+
+- Price $151.58 (Dec 28 close), 47% above. Value $170.25 (weak $70, good $209), MOS 30%, risk medium, about 11% a year at a 15x exit, 19% in the good case, -9% in the weak one.
+- Why wait: room nights grew 25% in 2015, 8% in 2025 and 6% in nine months of 2026, and the company guides to 1-3% for Q4. AI search and European hotel damage claims are open and have no number yet.
+- Why the number is lower: growth 6.5%, not 8% (-$8.37); exit 15x, not 17x (-$11.46); guests' money and unpaid fines (-$2.19). In the other direction, owner cash is $7.8B, not $7.1B (+$12.03), because the old figure had a one-off $1.0B US regulator charge inside it.
+- For it: 35% margin after stock pay, almost no money of its own needed, direct guests in the mid-60s % of consumer nights, marketing down from 5.6% to 4.4% of bookings, profit through 2008-09, clean profit even in 2020.
+- Kept money: none, it paid out 151% of ten-year profit. With buybacks counted as kept, 15 cents per dollar, 22 cents per share. Buybacks averaged $98.36 since 2015 but $184.73 since 2025. OpenTable and KAYAK cost ~$4.6B and were written down by $2.46B.
+- Lesson: one-off costs can push a buy price too low, just as one-off gains push it too high. And for a booking site, read "deferred merchant bookings" before counting cash: $6.45B of $15.8B belongs to guests and hotels.
+- To learn from: if nights grow 7% or more in 2027 with marketing still at 4.4% of bookings, 6.5% growth and a 15x exit were too careful.
+- Review: Q4 2026 results, about February 24, 2027; FTC outcome; Hotel Claims Alliance hearing in 2027.
+
 ## 2026-12-29 — Banks judged on long-term ROA (US_Market): BAC Watch → Rejected; FBNC buy $33.10 → $25.86
 
 - Why: Murphy, Dec 28: check a bank's ROA instead of ROE, compare it with other banks, and see if it lasts. Asked on Dec 29 to redo the studied banks.
