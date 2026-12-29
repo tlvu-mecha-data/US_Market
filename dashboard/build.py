@@ -178,18 +178,25 @@ def load_too_hard_md(path: Path, known: set[str]):
     return extra
 
 
-def build(csv_path: Path, out_path: Path, too_hard_path: Path | None, sample: bool):
+def build(csv_path: Path, out_path: Path, too_hard_path: Path | None, sample: bool, shared: bool = False):
     rows = load_rows(csv_path)
+    if shared:  # the copy kept in the public repo: say nothing about what the owner holds
+        rows = [r for r in rows if not ((r.get("status") or "").lower() == "hold" and r["buy_price"] is None)]
+        for r in rows:
+            if (r.get("status") or "").lower() == "hold":
+                r["status"] = "watch"
     if not sample:
         rows += load_too_hard_md(REVIEWED_TOO_HARD, {r["ticker"] for r in rows})
     if too_hard_path is not None:
         rows += load_too_hard(too_hard_path, {r["ticker"] for r in rows})
-    price_dates = sorted({r.get("price_date") for r in rows if r.get("price_date")})
+    dated = [r["price_date"] for r in rows if r.get("price_date") and r["zone"] not in ("too_hard", "rejected")]
+    price_dates = sorted(set(dated))
     payload = {
         "rows": rows,
         "built": date.today().isoformat(),
-        "price_date": price_dates[-1] if price_dates else None,
+        "price_date": max(price_dates, key=dated.count) if price_dates else None,  # the date most rows have
         "oldest_price_date": price_dates[0] if price_dates else None,
+        "newest_price_date": price_dates[-1] if price_dates else None,
         "source": csv_path.relative_to(ROOT).as_posix() if csv_path.is_relative_to(ROOT) else csv_path.name,
         "sample": sample,
         "near_band": NEAR_BAND,
@@ -210,6 +217,7 @@ def main(argv=None):
     parser.add_argument("--too-hard", type=Path, help="optional too-hard CSV (default data/too_hard.csv)")
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--sample", action="store_true", help="build from the fake sample rows")
+    parser.add_argument("--shared", action="store_true", help="copy for the public repo: no marks for holdings")
     args = parser.parse_args(argv)
 
     if args.sample:
@@ -219,7 +227,7 @@ def main(argv=None):
         too_hard = args.too_hard or DEFAULT_TOO_HARD
     if not csv_path.exists():
         sys.exit(f"{csv_path} not found. Generate it with the valuation tools, or run with --sample.")
-    build(csv_path, args.out, too_hard, args.sample)
+    build(csv_path, args.out, too_hard, args.sample, args.shared)
 
 
 if __name__ == "__main__":

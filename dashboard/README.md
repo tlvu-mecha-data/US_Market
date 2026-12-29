@@ -6,7 +6,10 @@ A single static page that shows each quality company's current price against its
 python dashboard/build.py            # reads data/watchlist.csv, portfolio/too_hard.md (+ data/too_hard.csv if present)
 python dashboard/build.py --sample   # fake rows, layout check only
 open dashboard/index.html
+python dashboard/build.py --shared --out dashboard/buy-price-watch.html   # the copy kept in this repo
 ```
+
+`dashboard/buy-price-watch.html` is the built page. Download it and open it in a browser. Build it again after `tools/portfolio.py`.
 
 The dashboard does not value companies. Buy prices come from the valuation engine
 (per-company `valuation.yaml`, exported to `data/watchlist.csv`).

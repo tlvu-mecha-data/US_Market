@@ -169,7 +169,7 @@ const watch = DATA.rows.filter((r) => !r._pile);
 const hard = DATA.rows.filter((r) => r._pile);
 
 $("#sub").textContent = `Prices as of ${DATA.price_date || "unknown"}`
-  + (DATA.oldest_price_date && DATA.oldest_price_date !== DATA.price_date ? ` (oldest ${DATA.oldest_price_date})` : "")
+  + (DATA.oldest_price_date !== DATA.newest_price_date ? ` (a few from ${DATA.oldest_price_date} to ${DATA.newest_price_date})` : "")
   + ` \u00B7 built ${DATA.built} from ${DATA.source} \u00B7 ${watch.length} companies watched`;
 $("#sample").hidden = !DATA.sample;
 $("#band").textContent = pct(DATA.near_band);
