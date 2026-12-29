@@ -26,7 +26,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.25 | 2026-12-28 | $71.03 | **$49.72** | 3.1% above | 27.8% below | 12.5% | — | P/B 1.00x | 2026-12-25 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $32.61 | 2026-12-28 | $44.07 | **$30.85** | 5.7% above | 26.0% below | 17.9% | — | EV/OE 10.8x | 2026-12-24 |
 |  | [G](../industries/business_services/G/research.md) | business_services | neutral | $43.27 | 2026-12-28 | $56.48 | **$39.54** | 9.4% above | 23.4% below | 23.8% | — | EV/OE 13.6x | 2026-12-23 |
-|  | [BLX](../industries/banks/BLX/research.md) | banks | neutral | $49.76 | 2026-12-28 | $60.57 | **$45.43** | 9.5% above | 17.8% below | 12.9% | 49.3% | P/B 1.17x | 2026-12-23 |
 |  | [STRA](../industries/business_services/STRA/research.md) | business_services | headwind | $50.53 | 2026-12-28 | $76.67 | **$46.00** | 9.8% above | 34.1% below | 4.9% | 17.4% | EV/OE 8.1x | 2026-12-25 |
 |  | [FNF](../industries/insurance/FNF/research.md) | insurance | neutral | $43.67 | 2026-12-28 | $56.61 | **$39.63** | 10.2% above | 22.9% below | 16.6% | -15.8% | P/B 1.59x | 2026-12-22 |
 |  | [GLPI](../industries/real_estate/GLPI/research.md) | real_estate | neutral | $37.85 | 2026-12-28 | $48.94 | **$34.26** | 10.5% above | 22.7% below | 19.5% | — | EV/OE 12.5x | 2026-12-22 |
@@ -254,6 +253,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SMBC](../industries/banks/SMBC/research.md) | banks | neutral | $58.80 | 2026-12-28 | $66.93 | **$43.50** | 35.2% above | 12.1% below | 12.7% | 6.1% | P/B 1.08x | 2026-12-25 |
 |  | [HG](../industries/insurance/HG/research.md) | insurance | neutral | $36.26 | 2026-12-28 | $38.31 | **$26.82** | 35.2% above | 5.4% below | 13.6% | 55.4% | P/B 1.22x | 2026-12-23 |
 |  | [PAGS](../industries/it_services/PAGS/research.md) | it_services | neutral | $7.79 | 2026-12-28 | $9.60 | **$5.76** | 35.2% above | 18.9% below | 14.2% | 10.7% | P/B 0.81x | 2026-12-24 |
+|  | [BLX](../industries/banks/BLX/research.md) | banks | neutral | $50.09 | 2026-12-29 | $56.95 | **$37.01** | 35.3% above | 12.0% below | 12.9% | 49.3% | P/B 1.17x | 2026-12-29 |
 |  | [ORI](../industries/insurance/ORI/research.md) | insurance | neutral | $39.08 | 2026-12-28 | $38.50 | **$28.88** | 35.3% above | 1.5% above | 15.1% | 100.5% | P/B 1.60x | 2026-12-22 |
 |  | [VOYA](../industries/insurance/VOYA/research.md) | insurance | neutral | $90.08 | 2026-12-28 | $95.05 | **$66.53** | 35.4% above | 5.2% below | 14.8% | — | P/B 2.12x | 2026-12-22 |
 |  | [TSLX](../industries/asset_managers_brokers/TSLX/research.md) | asset_managers_brokers | neutral | $16.44 | 2026-12-28 | $17.35 | **$12.14** | 35.4% above | 5.2% below | 12.5% | -50.6% | P/B 1.02x | 2026-12-22 |

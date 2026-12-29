@@ -6538,3 +6538,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a school, open the state's own report on each campus. It shows price, finishers, jobs and pay by program, which the 10-K leaves out. And compare unpaid bills with sales before trusting profit growth.
 - To learn from: if unpaid bills fall under 20% of sales and Houston passes 300 students by July 2027, this was too careful; that is worth about $11.
 - Review: December quarter results, mid-February 2027.
+
+## 2026-12-29 — BLX (Bladex) — full study (Duet), buy price watch file: Watch, average bank, buy $45.43 → $37.01, wait
+
+- Two verdicts: an average business; at $50.09 (close Dec 29) wait, close to Too hard. Fair value $56.95 (weak $32, base two-stage $61, good $95), MOS 35%.
+- Why it looks good: ROA 1.8-1.9% since 2023, loan losses of about 0.3% of loans a year, no losing year in 2008-10, a 5.5% dividend, a tenth of the shares bought at 0.63x book in 2021.
+- Why not a buy: ROA was only 0.98% in 2016-22 and 1.23% over ten years, against 2.9% at Banco General and 2.0% at Credicorp and Banco de Chile. About 60% of the 2021-24 rise in lending income came from rates and spreads.
+- The biggest doubt: $1.0B lent unsecured for one year to the Republic of Panama in September, 63% of common equity. The 20-F gives a 25% limit for one borrower; no filing read explains the fit.
+- Also missed on Dec 23: the 2002 Argentina loss ($268.8M, 45% of equity, then 22M shares sold at a third of book), a failed stress test (short by $90M), all funding uninsured, and central banks' veto over any merger.
+- Money: about 20 cents per kept dollar on normal profit, 26 as reported.
+- Why the number is lower: normal profit $5.27 a share, not about $5.50, and a 35% margin instead of 25%.
+- Lesson: for a wholesale bank, search the borrower's own filings. Panama's report to the SEC gave the loan terms that the bank's papers left out.
+- To learn from: if the Panama loan is repaid on time and the lending margin holds above 2.1% with lower US rates, this was too careful; that is worth about $80-95.
+- Review: Q4 2026 results, February 2027.
