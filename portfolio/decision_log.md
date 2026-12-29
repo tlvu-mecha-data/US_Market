@@ -1,5 +1,18 @@
 
 
+## 2026-12-29 — ABEV (Ambev) — full ten-year deep dive (Duet): Watch, buy $1.93 → $1.04, wait, close to Too hard
+
+- Price $2.59 (Dec 28 close), 148% above. Value $1.60, MOS 35%, risk high, about 1% a year in dollars after Brazilian tax at a 13x exit, 5% if today's 16.3x holds, 14% in the good case, -11% in the weak one. The 20%-a-year price is $1.23.
+- Why wait: Brazil Beer sold 3% more in 2025 than in 2014 and its operating profit rose 10% while prices rose 82%. Cost per hl tripled. Share went from ~67% (2015) to ~59% (2023, trade data), mostly to Heineken. Dollar profit $5.1bn (2014) to $2.8bn (2025).
+- Why close to Too hard: open tax claims of R$105.9bn against R$87.9bn of equity (end 2025), R$1.4bn set aside. The largest, R$30.8bn over interest on capital, was lost on the main point at the second level for 2015-16.
+- Why the number is lower: normal profit R$14.0bn, not R$18.3bn (the old figure left out hedging and other money costs of R$5bn or more a year); exchange rate 5.68, not 5.17; spare cash set against the claims; the real loses 3.5% a year; Brazil's tax on payouts.
+- For it: no real debt, no loss year, free cash 98% of profit over ten years, premium beer ~25% of Brazil volume, volume up 2.1% in nine months of 2026.
+- Kept money 2015-24: 8 cents per real to normal profit, 14 cents since 2020, negative in dollars.
+- Lesson: for a foreign brewer, split "revenue per hl" from "cost per hl" over ten years, since prices can keep up with inflation while dollar costs eat the margin. And look for hedging costs under financing: Ambev books ~R$3bn a year there, outside cash from operations.
+- To learn from: if Brazil Beer volume grows in 2027 without a World Cup and the interest-on-capital case ends for under R$5bn, this was too careful; about $1.40-1.50 would be fair.
+- Moves to Too hard if: a large tax case must be paid, or royalties to AB InBev pass 2.5% of sales (1.5% now).
+- Review: Q4 2026 results, February 2027; annual report with the new claims total, March 2027.
+
 ## 2026-12-29 — KKR (KKR & Co.) — full ten-year deep dive (Duet): Watch, buy $69.97 → $56.27, wait, close to Too hard
 
 - Price $93.94 (Dec 28 close), 67% above. Value $93.78 (weak $45, good $134), MOS 40%, risk high, about 7% a year in the base case, 21% in the good one, -13% in the weak one.
