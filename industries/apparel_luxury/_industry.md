@@ -33,6 +33,7 @@ gross margin trend.
 USD millions (latest fiscal year); ratios 5-year averages unless noted. ROE uses beginning-of-year equity. Source: SEC EDGAR
 companyfacts pulled 2026-12-21 by `data/peer_metrics.py` (`data/peer_metrics_2026-12-21.csv`, `data/yearly_2026-12-21.csv`).
 Foreign filers (On ONON, Birkenstock BIRK, Gildan GIL, Amer Sports AS) are not in SEC XBRL data; Skechers went private in 2025.
+Birkenstock against Deckers, Crocs, On, Skechers, Amer Sports and Nike, by hand (2026-12-29): see [BIRK](BIRK/research.md), section 4. Full study: good, close to very good; buy $20.65, fair value $29.50.
 
 | Ticker | Revenue FY | Net income FY | Gross margin 5y | Op. margin last FY | Op. margin 10y | Worst op. margin 10y | ROE 5y (start eq.) | $ per $1 kept, per share 5y | Revenue growth 5y | Revenue growth 10y | FCF / NI 5y | Net debt / EBITDA | Share count change 5y |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|

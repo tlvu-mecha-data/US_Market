@@ -6282,3 +6282,14 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read what "adjusted" leaves in, not only what it leaves out. Refunds of past costs can sit inside it.
 - To learn from: at a 9% rate the buy price would be $14.30, above the price. If its own shops and site grow for two quarters at a 12% margin without refunds, this was too careful.
 - Review: Q4 results, about early March 2027.
+
+## 2026-12-29 — BIRK (Birkenstock) — full study (Duet), buy-zone list: Watch, good, close to very good, buy $32.21 → $20.65, wait
+
+- Two verdicts: a good business, close to very good; at $27.61 (Dec 28) wait. Fair value $29.50 (weak $16, slow $29, base $35, good $45), MOS 30%.
+- Why the number is lower: the old $46 used $1.17 per euro (now $1.0677), missed EUR365M owed to the former owner under a tax deal, and let profit grow 8% then 6% without paying for the stock and plants behind it. That last one alone takes $45 to $38.
+- Business: operating margin 24%, level with Deckers and Crocs; average price per pair up from about EUR31.50 to EUR54 in six years. Most debt of its close rivals, 2.2x cash profit, 2.7x with the tax deal.
+- Now: Americas forecast flat, too much of one clog at price-sensitive shops. Europe +14% and Asia +29% before currency in fiscal 2026.
+- Trust: strong US demand reported Aug 13, main owner sold 28.1M shares from Aug 14 and the company bought 12.8M of them at $39.18, flat US forecast Dec 10. We found nothing on when managers knew. Chief executive under a German tax investigation; the company says it isn't a target.
+- Lesson: after a buyout and listing, look for a tax receivable agreement in the notes. The company's own net debt figure leaves it out.
+- To learn from: if the Americas grow above 5% before currency for two quarters with gross margin near 57%, this was too careful.
+- Review: first-quarter results, about mid-February 2027. US tariff hearing January 25.

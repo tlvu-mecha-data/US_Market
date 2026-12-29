@@ -130,7 +130,7 @@ cheapest, but its advantage is the least proven.
 
 | # | Company | Market value | Price / fair value (quick) | In a few words |
 |---|---|---|---|---|
-| 1 | Birkenstock (BIRK) | $4.5B | $27.01 / $46.02 | Added after the check below. Strong sandal brand; larger than the rest, US demand slowing |
+| 1 | Birkenstock (BIRK) | $4.5B | $27.01 / $46.02 | **Full study done 2026-12-29: good, close to very good; wait. Fair value $29.50, buy price $20.65.** Added after the check below. Strong sandal brand; larger than the rest, US demand slowing |
 | 2 | Monarch Casino (MCRI) | $1.9B | $105.78 / $94.58 | Two strong casinos, no bank debt, steady buybacks; ~$80M builder lawsuit on appeal |
 | 3 | Amerisafe (AMSF) | $0.33B | $17.69 / $18.29 | Insures dangerous jobs, 18% on equity for ten years; price war now, stock halved, dividend above last quarter's profit |
 | 4 | Lindsay (LNN) | $0.93B | $91.57 / $104.56 | Farm irrigation systems, net cash, near its low in a farm slump |
@@ -160,7 +160,7 @@ XPEL sits about 1% above its buy price. None of the next ten apart from Birkenst
 
 ### Good enough
 
-1. **Birkenstock (BIRK), $27.01, fair value $46.02, buy price $32.21.**
+1. **Birkenstock (BIRK), $27.01, fair value $46.02, buy price $32.21.** Full study done the same day: fair value $29.50, buy price $20.65, so no longer in the buy zone.
    - Advantage: a long-established brand sold mostly at full price [Reference]. Operating margin 24% (FY2026), against ~22% for Crocs (its adjusted figure), 23% for Deckers and 8% for
      Wolverine. Sales nearly doubled, EUR 1.24B to 2.35B in four years. [Fact: release, Webull; Crocs from its release]
    - Fair value: a little high. It assumes 8% growth, but the company guides to 5-6% for FY2027, with the Americas flat. Tested at 5.5% then 4%: about $37. The price is 27% below that.

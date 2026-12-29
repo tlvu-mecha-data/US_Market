@@ -20,7 +20,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Price vs intrinsic value | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ✅ | [BIRK](../industries/apparel_luxury/BIRK/research.md) | apparel_luxury | neutral | $27.61 | 2026-12-28 | $46.02 | **$32.21** | 14.3% below | 40.0% below | — | 22.2% | EV/OE 13.6x | 2026-12-22 |
 | ✅ | [BWMX](../industries/retail/BWMX/research.md) | retail | neutral | $13.77 | 2026-12-28 | $26.49 | **$15.89** | 13.4% below | 48.0% below | 99.6% | — | EV/OE 8.9x | 2026-12-22 |
 | ✅ | [ANIP](../industries/pharma_biotech/ANIP/research.md) | pharma_biotech | neutral | $78.40 | 2026-12-28 | $135.58 | **$88.12** | 11.0% below | 42.2% below | — | — | EV/OE 11.8x | 2026-12-22 |
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.20 | 2026-12-28 | $165.22 | **$99.13** | 10.0% below | 46.0% below | 99.5% | 73.9% | P/B 2.93x | 2026-12-24 |
@@ -252,6 +251,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [MHK](../industries/building_construction/MHK/research.md) | building_construction | neutral | $136.54 | 2026-12-28 | $146.06 | **$102.24** | 33.5% above | 6.5% below | — | -8.8% | EV/OE 12.9x | 2026-12-22 |
 |  | [ONB](../industries/banks/ONB/research.md) | banks | neutral | $21.37 | 2026-12-28 | $22.84 | **$15.99** | 33.6% above | 6.4% below | 9.3% | 8.0% | P/B 1.00x | 2026-12-22 |
 |  | [HBCP](../industries/banks/HBCP/research.md) | banks | neutral | $56.65 | 2026-12-28 | $60.55 | **$42.39** | 33.7% above | 6.4% below | — | — | P/B 0.98x | 2026-12-23 |
+|  | [BIRK](../industries/apparel_luxury/BIRK/research.md) | apparel_luxury | neutral | $27.61 | 2026-12-28 | $29.50 | **$20.65** | 33.7% above | 6.4% below | 11.1% | 13.0% | EV/OE 13.8x | 2026-12-29 |
 |  | [MAN](../industries/business_services/MAN/research.md) | business_services | headwind | $43.70 | 2026-12-28 | $54.47 | **$32.68** | 33.7% above | 19.8% below | 8.0% | — | EV/OE 11.0x | 2026-12-22 |
 |  | [CACC](../industries/consumer_finance/CACC/research.md) | consumer_finance | headwind | $462.25 | 2026-12-28 | $575.55 | **$345.33** | 33.9% above | 19.7% below | 25.5% | — | P/B 3.37x | 2026-12-21 |
 |  | [GSBC](../industries/banks/GSBC/research.md) | banks | neutral | $67.97 | 2026-12-28 | $67.65 | **$50.74** | 34.0% above | 0.5% above | 12.2% | 3.3% | P/B 1.19x | 2026-12-23 |

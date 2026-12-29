@@ -1,5 +1,5 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted (converted from EUR at ~1.17 USD per EUR [Inference; TODO exact rate]). Price: USD per share. Shares: millions, diluted.
+# Units: USD millions unless noted, converted from EUR at $1.0677 (ECB, Dec 28, 2026) for every year. Price: USD per share. Shares: millions, diluted.
 
 ticker: "BIRK"
 name: "Birkenstock Holding plc"
@@ -7,50 +7,51 @@ industry: "apparel_luxury"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # 250-year-old brand with pricing power; controlled by L Catterton and the Arnault family's holding [Reference]; debt ~3x EBITDA; MOS 30%
-tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2022-FY2026 (years end 30 Sep, EUR), balance sheet 30 Sep 2026, cash flow FY2024-26. FY2026 results 6-K checked 2026-12-22; 20-F not read (TODO: who sold in the FY2026 buyback, B2B vs DTC mix, tariff effect, SBC). SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). Revenue EUR1.24B (FY2022) -> 1.49B -> 1.80B -> 2.10B -> 2.35B (FY2026). Op. income EUR361M, 262M, 421M, 550M, 556M. Net income EUR187M, 75M, 192M, 348M, 327M. Gross margin ~57%. Debt EUR1.90B incl. EUR0.30B leases, cash EUR0.31B (30 Sep 2026); EUR413M new debt and EUR661M buybacks in FY2026. Shares 187.8M (FY2023) -> 180.2M (FY2026 avg) -> 165.1M at year-end."
+risk: medium               # strong old brand, but one shoe drives the US, debt 2.7x EBITDA with the tax deal, main owner selling, chief executive under tax investigation
+tailwind: neutral          # US shoe market weak and promotional in 2026; Asia and Europe still growing
+updated: "2026-12-29"
+source: "Prospectus Oct 2023, 20-Fs FY2023-26, results release and call Dec 10, 2026; ECB euro rate; Webull price"
+notes: "Full study 2026-12-29 (Duet): good, close to very good; wait. Fair value $29.50 from four weighted cases (data/cases_2026-12-29.py). Old $46 used $1.17 per euro, missed EUR365M owed to the former owner under a tax deal and didn't charge growth for stock and plants. US flat in FY2027: too much of one clog. Company bought 12.8M shares from its main owner at $39.18 in Aug 2026, four months before the weak forecast."
 
 market:
   price: 27.61  # USD per share
   price_date: "2026-12-28"
   price_source: "Webull close"
-  diluted_shares_m: 166
+  diluted_shares_m: 165.4
 
 balance_sheet:
-  period: "FY2026 year-end (30 Sep 2026), EUR converted at ~1.17"
-  short_term_debt: 95
-  long_term_debt: 2123           # incl. leases
-  lease_liabilities: 0
-  cash: 365
+  period: "FY2026 year-end (30 Sep 2026), EUR at 1.0677"
+  short_term_debt: 21
+  long_term_debt: 1884           # loans EUR1,600M + EUR165M net for the tax receivable agreement (365 owed less ~200 of tax savings still to come [Inference])
+  lease_liabilities: 0           # EUR277M of leases treated as rent
+  cash: 333
   short_term_investments: 0
-  operating_cash_needed: 117
+  operating_cash_needed: 107     # EUR100M [Guess]
   minority_interest: 0
   non_operating_assets: 0
 
-history:
-  - {year: 2022, revenue: 1454, net_income: 219, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 1746, net_income: 88, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 2112, net_income: 224, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 119, capex: 86, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 2454, net_income: 408, dividends: 0, buybacks_net: 206, equity_end: , d_and_a: 133, capex: 99, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2026, revenue: 2750, net_income: 382, dividends: 0, buybacks_net: 774, equity_end: , d_and_a: 157, capex: 133, sbc: , interest_expense: 0, other_adjustments: 0}
-# EUR x 1.17 [Inference]
+history:   # buybacks_net 2024 is minus the EUR449M raised at the listing
+  - {year: 2022, revenue: 1327, net_income: 199.8, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: , capex: 75.6, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1593, net_income: 80.1, dividends: 0, buybacks_net: 0, equity_end: 2563, d_and_a: , capex: 109.9, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1927, net_income: 204.6, dividends: 0, buybacks_net: -479.6, equity_end: 2803, d_and_a: , capex: 78.9, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 2239, net_income: 371.9, dividends: 0, buybacks_net: 188.3, equity_end: 2907, d_and_a: 121.2, capex: 90.8, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 2509, net_income: 348.6, dividends: 0, buybacks_net: 706.0, equity_end: 2631, d_and_a: 142.9, capex: 121.1, sbc: 0, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 481   # UNLEVERED: FY2026 net income EUR327M + D&A EUR134M - capex EUR113M (EUR348M) + after-tax interest ~EUR63M = ~EUR411M. GAAP deducts SBC. [Inference]
+  normalized_owner_earnings: 453   # UNLEVERED [Inference]: sales EUR2,420M x (30.7% EBITDA - 2.9% rent - 2.4% wear and tear) x 0.69 = EUR424M, before stock and plants for growth
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.3
-  growth_1_5: 0.08
-  growth_6_10: 0.06
+  tax_rate: 0.31
+  growth_1_5: 0.05
+  growth_6_10: 0.04
   terminal_growth: 0.03
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.6
+  payout_ratio: 0.60
   holding_years: 5
-  exit_ev_oe: 14
+  exit_ev_oe: 13
+  intrinsic_value_override: 29.50  # four weighted cases that charge growth for the stock and plants it needs
+  expected_return_override: 0.105  # on the whole business, debt included; 7.5% weak, 13% good
   margin_of_safety: 0.30
   buy_price_override:
