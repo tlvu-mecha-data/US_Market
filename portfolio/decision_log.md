@@ -6075,3 +6075,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: a proxy can divide holdings by a share count that includes treasury stock. Check against shares outstanding.
 - To learn from: if profit per share passes $3.20 in 2028 without new shares, we were too careful.
 - Review: January 28, 2027 (Q4 results): weak loans, the $7.9M loan, the margin.
+
+## 2026-12-29 — BBDC (Barings BDC, formerly Triangle Capital) — full ten-year deep dive (Duet): Watch, buy $6.21 → $4.61, wait
+
+- Price $8.24 (Dec 28 close), 79% above. Value ~$7.10 (weak ~$4.42, good ~$9.28), MOS 35%, about 8.5% a year expected before tax, ~6.4% after a 24% tax. Close to Too hard.
+- Why lower: normal return on asset value 6.5%, not 9%; no growth, because nothing is kept; sale at 0.75x asset value, not 0.90x.
+- Main finding: under Barings it paid $6.99 a share from 2019 to September 2026 and earned $6.47. Asset value held at ~$11 because Barings paid in $90M ($0.86 a share) for bad loans that came with MVC and Sierra. That cover is now $11M for two companies.
+- Losses before that cover: 1.1% of the book a year since 2019, ~1.5% in the last seven quarters. 2.2% at cost has stopped paying; nine of eleven are Barings' own loans.
+- Payout $0.26 a quarter; loan income ~$0.24 at the full fee and after $350M of 3.30% debt was replaced at ~5.7%. About $0.80 a share of unpaid income lets it hold for a while.
+- Part-owned companies are 47% of equity; Eclipse 14%, Rocade 9%.
+- Barings took ~37% of profit before its fees since 2019. Its unlisted sister fund pays 0.75% and 10%, against 1.25% and 20% here.
+- Triangle: junior loans of 2014-15 failed together in 2017; $120M at cost was valued at $16M.
+- For it: debt terms are sound, the loss limit on the profit fee works, buybacks were always below asset value, the CEO bought at $8.27.
+- Lesson: when a manager covers losses from a takeover, take those payments out before judging the loan record. And compare the fee with the manager's unlisted funds.
+- To learn from: if asset value stays above $10.90 through 2027 with $0.26 a quarter still paid, we were too careful.
+- Review: around February 19, 2027 (full-year results and the payout).

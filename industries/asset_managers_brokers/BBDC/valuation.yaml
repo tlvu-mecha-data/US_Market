@@ -1,59 +1,39 @@
-# Input for tools/valuation.py. Per-share history (net_income = diluted EPS, equity_end = book value per share, Webull).
+# Input for tools/valuation.py (Duet, full deep dive 2026-12-29). History is PER SHARE, calendar years:
+# net_income = net increase in net assets from operations (profit incl. paper changes, after all fees), dividends = declared payouts, equity_end = net asset value.
 ticker: BBDC
 name: Barings BDC, Inc.
 industry: asset_managers_brokers
 type: financial
 status: watch
 too_hard_reason: ''
-risk: medium
+risk: high                 # 47% of equity in companies it part-owns or controls, two holdings are 23%, weak loans 7%, values set by the manager, 1.35x debt with its share of Jocassee's
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull financial indicators FY2021-FY2025 and Dec 22 snapshot.
-notes: Lean deep dive 2026-12-23 (Duet, consumer large lane, overflow from the mid/small financials queue). Externally managed BDC (Barings, part of MassMutual) lending senior secured loans to middle-market
-  companies in the US and Europe. NAV per share steady $11.05-11.36 since 2021, $10.92 now; ROE 8.7-10.7% except 2022 (0.5%); TTM EPS $0.84. Price $8.24 = 0.75x NAV, dividend yield ~12.6%.
+updated: '2026-12-29'
+source: 'SEC filings: 10-K FY2009, FY2010, FY2015-FY2025 (earlier years from their tables), 10-Q 2026, releases, 2018 merger proxy, 2026 proxy; 2026 calls (Q3 text, Q1 and Q2 summaries); Webull prices and insider trades'
+notes: 'Full ten-year deep dive 2026-12-29 (Duet), replaces the Dec 23 look ($6.21). Formerly Triangle Capital; Barings took over Aug 2018. Normal return 6.5% of asset value (was 9%): 2019-25 averaged 7.5% with one-time help from Barings'' loss-protection payments, now over; income of about $126M before the profit fee at today''s cost of debt, less losses of 1.1 to 1.45% of the book a year, less the full 20% fee, gives 6.2 to 6.9%. Growth 0 because nothing is kept. Cases and checks in data/value_model.py.'
 market:
   price: 8.24  # USD per share
   price_date: "2026-12-28"
   price_source: "Webull close"
-  diluted_shares_m: 104.7
+  diluted_shares_m: 104.71
 history:
-- year: 2021
-  revenue: null
-  net_income: 1.189
-  dividends: null
-  buybacks_net: null
-  equity_end: 11.36
-- year: 2022
-  revenue: null
-  net_income: 0.046
-  dividends: null
-  buybacks_net: null
-  equity_end: 11.05
-- year: 2023
-  revenue: null
-  net_income: 1.196
-  dividends: null
-  buybacks_net: null
-  equity_end: 11.28
-- year: 2024
-  revenue: null
-  net_income: 1.043
-  dividends: null
-  buybacks_net: null
-  equity_end: 11.29
-- year: 2025
-  revenue: null
-  net_income: 0.969
-  dividends: null
-  buybacks_net: null
-  equity_end: 11.09
+  - {year: 2016, net_income: 0.94, dividends: 1.89, equity_end: 15.13}
+  - {year: 2017, net_income: -0.62, dividends: 1.65, equity_end: 13.43}
+  - {year: 2018, net_income: -2.29, dividends: 0.43, equity_end: 10.98}   # Triangle's loans sold, Barings in from Aug 2; holders also got $1.78 in cash from Barings
+  - {year: 2019, net_income: 1.17, dividends: 0.54, equity_end: 11.66}
+  - {year: 2020, net_income: 0.23, dividends: 0.65, equity_end: 10.99}    # MVC deal, shares issued at $9.24
+  - {year: 2021, net_income: 1.19, dividends: 0.82, equity_end: 11.36}
+  - {year: 2022, net_income: 0.08, dividends: 0.95, equity_end: 11.05}    # Sierra deal, 46M shares
+  - {year: 2023, net_income: 1.19, dividends: 1.02, equity_end: 11.28}
+  - {year: 2024, net_income: 1.04, dividends: 1.04, equity_end: 11.29}
+  - {year: 2025, net_income: 0.97, dividends: 1.19, equity_end: 11.09}
 financial:
-  bvps: 10.92
-  sustainable_roe: 0.09
-  retention: 0.1
-  terminal_growth: 0.02
-  discount_rate: 0.1
-  exit_pb: 0.9
+  bvps: 10.92              # [Fact] Sept 30, 2026
+  sustainable_roe: 0.065   # [Inference] see notes and data/value_model.py; was 9%
+  retention: 0.0           # [Fact] paid out more than it earned since 2019; was 0.10
+  terminal_growth: 0.0     # nothing kept, nothing grows; was 0.02
+  discount_rate: 0.10
+  exit_pb: 0.75            # [Inference] 0.74 to 0.97 at year ends 2019-25, 0.755 now; was 0.90
   holding_years: 5
-  target_return: 0.2
+  target_return: 0.20
   margin_of_safety: 0.35
