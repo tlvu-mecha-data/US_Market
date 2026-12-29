@@ -1,4 +1,4 @@
-<!-- Text for a new Claude Doc. None exists for NECB on 2026-12-25 (daily limit on new Docs). When it is made, put its link in research.md and research_queue.md. -->
+<!-- Text of the Claude Doc made on 2026-12-29: https://claude.ai/artifact/Fwti6yuyPL6UfX7fdwuSPC -->
 # NorthEast Community Bancorp (NECB): 10-year deep dive
 
 Dec 25, 2026
