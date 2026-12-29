@@ -8,6 +8,7 @@
 - **FBNC buy price $25.86** (was $33.10): the old price needed 1.43% on assets; the bank averaged 1.10%. Now uses 1.20%.
 - No change: JPM and FFIN (Strong); PNC, WFC, CFR, BANR, FBK (Average). WFC only just: 0.17% in 2020.
 - Not changed, Duet owns them: 91 Watch names that are Weak, and 61 buy prices that need more ROA than the bank has kept. Both lists are in the comparison.
+- Murphy, Dec 29: Duet checks each of the 91 weak banks one by one; no mass rejection (queue row BANK-ROA-2).
 - Lesson: ROE hid this. FBNC's 11% looked modest, but on its assets it had almost never been earned. Check normal profit ÷ total assets every time.
 - To learn from: if BAC earns 1% or more in both 2027 and 2028, rejecting it was too strict.
 
