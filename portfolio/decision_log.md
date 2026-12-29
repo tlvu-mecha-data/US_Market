@@ -1,6 +1,20 @@
 
 
 
+## 2026-12-29 — AMSF (Amerisafe) — full study (Duet), small quality list: Watch, good business but weaker than its record, buy $12.80 → $10.84, wait
+
+- Two verdicts: a good, cyclical business whose lead has shrunk; at $17.66 (Dec 29 close) wait. Fair value $16.68 (weak $6.53, base $16.23, good $29.64), MOS 35%.
+- Why it looks good: insurance made money in 19 of 20 years, about 13 points a year better than the industry; 17% a year on start equity in 2017-25 against 10% at Employers Holdings; no debt; $991M paid out since 2013; 9.3% dividend.
+- Why not a buy: 55% of ten years' pre-tax profit was money set aside for old claims. Without it the last 12 months were about $0.54 a share, not $2.15. New claims alone cost more than premiums since about 2021.
+- The biggest doubt: claims of 2024 and 2025. Reported claims for 2024 are 83% of premiums, 71% is booked. The cushion over ten years went from +$99M (2017) to -$19M (2025). By payment speed the two years are $12-40M short.
+- Dividend: $30M a year against about $10M of profit without old releases. First year since 2013 with no special.
+- Against rivals: ahead of EIG on reported results, level on new claims alone in 2024 (102 and 100). EIG has cut premiums 18% and added to reserves; AMSF still wants growth.
+- Money: keeps nothing, so no 20-cent test. Bonus pays for premium growth in a falling market.
+- Why the number is lower: a wider margin of safety (35%, was 30%) and the poor years ahead; the long-run return is about the same.
+- Lesson: for an insurer, open the claims table and compare what is booked with what is already reported, year by year. A high return on equity can be old reserves over a shrinking base.
+- To learn from: if 2024 settles at 71% or less and base rates turn up in 2027, this was too careful; that is worth about $30.
+- Review: Q4 2026 results and annual report, late February 2027.
+
 ## 2026-12-29 — LNN (Lindsay) — full study of FY2010-26 (Duet), small quality list: Watch, good business, buy $73.19 → $39.47, wait
 
 - Two verdicts: a good business, not a great one; at $92.11 (Dec 29 close) wait. Fair value $56.38 (long farm slump $37, average of 2010-26 $53, as good as 2020-26 $63, projects and software keep coming $82), MOS 30%.

@@ -1,89 +1,39 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. USD millions; price and book value USD/share; shares millions.
+# Full study 2026-12-29 (Duet). Reasons: research.md section 8. Cases: data/cases_2026-12-29.py. Claims by year: data/triangle.py.
 ticker: AMSF
 name: AMERISAFE, Inc.
 industry: insurance
 type: financial
 status: watch
 too_hard_reason: ''
-risk: medium
-tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
-notes: TTM EPS $2.15 (8.2x), book $12.80/share (1.37x; no preferred stock), regular dividend $1.64 (9.3%) plus specials in most years, which is why book per share falls. ROE on start-of-year book 10-22%
-  2016-25 (~18%). 2026 quarterly EPS fell to $0.39-0.78 as the loss ratio rose to ~83% of premiums from ~78% in 2025. Fell 9.4% on Dec 22 (from $19.38 to $17.55) with no news on Webull.
+risk: high
+tailwind: headwind   # workers' comp prices falling ~5% a year into 2027 while medical and wage costs per claim rise ~4%
+updated: '2026-12-29'
+source: "10-Ks FY2010-25 (not all in full), 10-Q and release Q3 2026, call Oct 29, 2026, investor deck Q4 2025, 2026 proxy; Webull close"
+notes: "Full study 2026-12-29 (Duet): buy $12.80 -> $10.84, Watch, good business weaker than its record. TTM EPS $2.15, but about $0.54 without releases from old claims. Those releases were 55% of pre-tax profit 2016-25. Cushion over ten years of claims: +$99M (2017) to -$19M (2025). Regular dividend $1.64 (9.3%) isn't covered by new business; no special dividend in 2026. No debt."
 market:
-  price: 17.78  # USD per share
-  price_date: "2026-12-28"
+  price: 17.66  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 18.5
-history:
-- year: 2016
-  revenue: null
-  net_income: 4.05
-  dividends: 3.67
-  buybacks_net: null
-  equity_end: 23.72
-- year: 2017
-  revenue: null
-  net_income: 2.4
-  dividends: 4.54
-  buybacks_net: null
-  equity_end: 22.1
-- year: 2018
-  revenue: null
-  net_income: 3.71
-  dividends: 4.37
-  buybacks_net: null
-  equity_end: 21.26
-- year: 2019
-  revenue: null
-  net_income: 4.8
-  dividends: 4.08
-  buybacks_net: null
-  equity_end: 22.29
-- year: 2020
-  revenue: null
-  net_income: 4.47
-  dividends: 5.08
-  buybacks_net: null
-  equity_end: 22.7
-- year: 2021
-  revenue: null
-  net_income: 3.39
-  dividends: 5.16
-  buybacks_net: null
-  equity_end: 20.62
-- year: 2022
-  revenue: null
-  net_income: 2.88
-  dividends: 6.24
-  buybacks_net: null
-  equity_end: 16.57
-- year: 2023
-  revenue: null
-  net_income: 3.23
-  dividends: 4.36
-  buybacks_net: null
-  equity_end: 15.28
-- year: 2024
-  revenue: null
-  net_income: 2.89
-  dividends: 4.48
-  buybacks_net: null
-  equity_end: 13.51
-- year: 2025
-  revenue: null
-  net_income: 2.47
-  dividends: 3.06
-  buybacks_net: null
-  equity_end: 13.39
+  diluted_shares_m: 18.53
+history:   # company reports
+  - {year: 2016, net_income: 77.9, dividends: 76.1, buybacks_net: 0, equity_end: 456.2}
+  - {year: 2017, net_income: 46.2, dividends: 82.6, buybacks_net: 0, equity_end: 425.4}
+  - {year: 2018, net_income: 71.6, dividends: 84.5, buybacks_net: 0, equity_end: 409.8}
+  - {year: 2019, net_income: 92.7, dividends: 87.0, buybacks_net: 0, equity_end: 430.2}
+  - {year: 2020, net_income: 86.6, dividends: 88.8, buybacks_net: 0, equity_end: 438.8}
+  - {year: 2021, net_income: 65.8, dividends: 99.9, buybacks_net: 0, equity_end: 399.3}
+  - {year: 2022, net_income: 55.6, dividends: 100.4, buybacks_net: 12.4, equity_end: 317.4}
+  - {year: 2023, net_income: 62.1, dividends: 93.3, buybacks_net: 2.2, equity_end: 292.5}
+  - {year: 2024, net_income: 55.4, dividends: 85.4, buybacks_net: 5.1, equity_end: 257.3}
+  - {year: 2025, net_income: 47.1, dividends: 48.6, buybacks_net: 12.1, equity_end: 251.6}
 financial:
-  bvps: 12.8
-  sustainable_roe: 0.13
-  retention: 0.3
-  terminal_growth: 0.03
+  bvps: 12.80              # [Fact] Sep 30, 2026; no preferred stock
+  sustainable_roe: 0.14    # [Inference] base case once prices recover (combined 95); near 0-4% now without old releases
+  retention: 0.2           # [Inference] equity needed behind premium growth
+  terminal_growth: 0.025
   discount_rate: 0.1
-  exit_pb: 1.5
+  exit_pb: 1.3
   holding_years: 5
-  margin_of_safety: 0.3
+  margin_of_safety: 0.35
+  intrinsic_value_override: 16.68   # weighted cases (weak 6.53, base 16.23, good 29.64); the poor years ahead are counted

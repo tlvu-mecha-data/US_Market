@@ -132,7 +132,7 @@ cheapest, but its advantage is the least proven.
 |---|---|---|---|---|
 | 1 | Birkenstock (BIRK) | $4.5B | $27.01 / $46.02 | **Full study done 2026-12-29: good, close to very good; wait. Fair value $29.50, buy price $20.65.** Added after the check below. Strong sandal brand; larger than the rest, US demand slowing |
 | 2 | Monarch Casino (MCRI) | $1.9B | $105.78 / $94.58 | **Full study done 2026-12-29: good, not very good; wait. Fair value $86, buy price $60.** Two strong casinos, no bank debt, steady buybacks; ~$80M builder lawsuit on appeal, possible Colorado casino tax rise |
-| 3 | Amerisafe (AMSF) | $0.33B | $17.69 / $18.29 | Insures dangerous jobs, 18% on equity for ten years; price war now, stock halved, dividend above last quarter's profit |
+| 3 | Amerisafe (AMSF) | $0.33B | $17.69 / $18.29 | **Full study done 2026-12-29: good, weaker than its record; wait. Fair value $17, buy price $10.84.** Insures dangerous jobs, 18% on equity for ten years, but over half the profit was old-claim money that is running out; price war now, stock halved, dividend above last quarter's profit |
 | 4 | Lindsay (LNN) | $0.94B | $92.11 / $56.38 | **Full study done 2026-12-29: good, not great; wait. Fair value $56, buy price $39.47.** Second to Valley in US center pivots, more cash than debt; operating profit no higher than in FY2012-14, and one project customer was 12-13% of sales for two years |
 | 5 | SPS Commerce (SPSC) | $2.7B | $75.31 / $75.43 | **Full study done 2026-12-29: good, not very good; wait. Fair value $70, buy price $48.86.** Links suppliers to retailers, no debt; growth has slowed to ~6% |
 | 6 | Electromed (ELMD) | $0.2B | $24.97 / $27.66 | Lung-clearing vests, growing, no debt; new CEO Jan 1, depends on Medicare's price |
@@ -142,7 +142,7 @@ cheapest, but its advantage is the least proven.
 | 10 | Napco Security (NSSC) | $1.1B | $31.25 / $23.47 | Alarm radios with monthly fees, no debt; had to correct its books for 2022 |
 | spare | Espey (ESP) | $0.12B | $42.50 (Dec 28) / $49.37 | Military power supplies, no debt; lumpy orders |
 
-**Why Amerisafe isn't in the five:** ten-year returns beat Employers Holdings (18% against 8% on equity), but the lead now rests on releasing old
+**Why Amerisafe isn't in the five** (full study since done: `industries/insurance/AMSF/research.md`)**:** returns beat Employers Holdings (17% against 10% a year on start equity, 2017-25; first given here as 18% against 8%), but the lead now rests on releasing old
 reserves. In Q3 2026 this year's claims (72.0%) plus expenses (32.5%) already came to more than premiums; 9.4 points of old reserves brought the total to
 96.5%. Employers' total was 109.2%. Look again after Q4 results in February.
 
