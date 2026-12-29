@@ -50,7 +50,7 @@ Sales here swing a lot. They fell 40% in 2014 and 30% in 2021, with an operating
 | **Optex** | **11%** | **11%** | **15%** | **23%** | **Almost none** |
 | LightPath | 6% | Loss | Loss | Loss | Shares up from 26M to 70M |
 
-Optex is in the middle on margins and behind Espey, which has five times the cash. The rivals' figures come from Webull and weren't checked against their own reports.
+Optex earns the best return but its margin is fourth of the five. Espey is the stronger company, with five times the cash. The rivals' figures come from Webull and weren't checked against their own reports.
 
 ## Ten years of numbers ($M)
 

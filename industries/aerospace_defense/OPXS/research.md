@@ -175,7 +175,7 @@ The first Hawkins contract was set aside for small businesses. With 145 staff Op
 |---|---|---|---|---|---|
 
 - **Growth:** the best of the ones that make money, but now turning down.
-- **Margins:** in the middle. Behind Espey, which has five times the cash and trades at 11 times profit.
+- **Margins:** fourth of the five, though much better than its own past. Espey is the stronger company, with five times the cash, and trades at 11 times profit.
 - **Returns:** high, partly because it bought back a fifth of its shares and carries little spare cash.
 - **Debt:** none of the profitable ones has any, so a clean balance sheet doesn't set it apart.
 
