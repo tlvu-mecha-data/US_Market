@@ -7,4 +7,4 @@
 - Raising the lapse guess books a gain; take reserve gains out of normal profit ($37.4M in 2025, $24.2M in 9M 2026).
 - Old file's dividends for 2024 and 2025 were wrong ($3.00, $3.60); they were $3.30 and $4.16.
 - Watch: Q4 results and 2027 guidance (about mid-February 2027), agents at year end (company expects about -3%), policies per agent a month (0.17), lapses, any FTC income-claims rule, retirement-advice rule.
-- No Claude Doc yet on Dec 25, 2026; text ready in claude_doc_draft.md.
+- 2026-12-29: Claude Doc made from claude_doc_draft.md: https://claude.ai/artifact/V4ZgHv1x3NF86SeLYTdoex

@@ -16,6 +16,7 @@
 
 > Labels: **[Fact]** company filings on sec.gov unless another source is named · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** a judgement we can't back with a source.
 > Asked for by Murphy on 2026-12-24 (keep the full deep dives going, closest to buy price first). What was not read: section 14.
+> Claude Doc: https://claude.ai/artifact/V4ZgHv1x3NF86SeLYTdoex (made Dec 29, 2026)
 
 ## 0. Thesis summary
 

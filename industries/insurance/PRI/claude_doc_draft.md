@@ -1,4 +1,4 @@
-<!-- Text for the Claude Doc. The full study is in research.md. -->
+<!-- This text went into the Claude Doc on Dec 29, 2026: https://claude.ai/artifact/V4ZgHv1x3NF86SeLYTdoex. The full study is in research.md. -->
 # Primerica (PRI) deep dive
 
 December 25, 2026 · Duet research, insurance list · full 10-year deep dive
