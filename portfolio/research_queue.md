@@ -2309,7 +2309,7 @@ Murphy asked on 2026-12-22 to keep researching any company not done yet, 10 lane
 | CDS-116 | ~~RICK~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Too hard (management) | 2026-12-22 |
 | CDS-117 | ~~BSET~~ | building_construction | neutral | Duet | done | done 2026-12-22, Watch $11.73 | 2026-12-22 |
 | CDS-118 | ~~LCUT~~ | building_construction | neutral | Duet | done | done 2026-12-22, Too hard (losses, debt) | 2026-12-22 |
-| CDS-119 | ~~CAAS~~ | autos | neutral | Duet | done | done 2026-12-22, Watch $2.91 | 2026-12-22 |
+| CDS-119 | ~~CAAS~~ | autos | headwind | Duet | done | Full ten-year study 2026-12-29 (replaces the Dec 22 note): Watch at $4.76 → Too hard (related parties, trapped profit). Fair value about $5.00 for an outside owner, ~$12 in control, reference price $3.00 (40% off), price $4.19. Outside owners got 11% of ten years' profit; $17.9M of 2025 equipment and property bought from related firms; operating margin 7.0% (2025), 10.5% (H1 2026); normal profit $1.09 a share vs $1.90 reported. Review 20-F late Apr 2027. Claude Doc: https://claude.ai/artifact/RAp2iUphmUkfvq5S4nG7Ag | 2026-12-29 |
 | CDS-120 | ~~HOFT~~ | building_construction | neutral | Duet | done | done 2026-12-22, Watch $6.29 | 2026-12-22 |
 | CDS-121 | ~~LOVE~~ | retail | neutral | Duet | done | done 2026-12-22, Too hard (SEC accounting case) | 2026-12-22 |
 | CDS-122 | ~~BDL~~ | restaurants_leisure | neutral | Duet | done | done 2026-12-22, Watch $16.17 | 2026-12-22 |

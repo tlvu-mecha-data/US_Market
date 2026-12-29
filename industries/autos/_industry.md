@@ -32,6 +32,10 @@ Source: SEC EDGAR 10-K data (write the date you pulled it).
 | Ticker | Market cap | Gross margin | EBIT margin | ROIC | ROE (start equity) | $ earned per $1 retained (5y) | Net debt / EBITDA | CFO / net income | SBC / revenue | EV/OE now | EV/OE 10y median | Status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 
+**Steering (added 2026-12-29).** 2025 operating margin: China Automotive 7.0%, Zhejiang Shibao 4.9%, HL Mando 3.8%, Nexteer 3.5% (10.8% in 2018). Return on
+start-of-year equity: 12%, 9%, n/a, 5%. Carmakers ask for 3-5% price cuts every year, and steering without a mechanical link, legal in China since July 2026, is led by
+Bosch, ZF and Nexteer. China Automotive is Too hard because profit doesn't reach outside owners (`CAAS/research.md`; rivals' tables in `CAAS/data/rivals_2026-12-29.md`). [Fact and Reference]
+
 ## 4. Verdict: who is the best business here and why
 
 Industry study done 2026-12-21 (Duet): `_study_autos.md`. Headwind confirmed (EV write-offs ~$52B at the big three, Section 232

@@ -191,7 +191,7 @@ XPEL sits about 1% above its buy price. None of the next ten apart from Birkenst
 | MasterBrand (MBC) | $4.96 | $6.11 | **Full study done 2026-12-29: Too hard for now.** Below-average business, debt 4.3x EBITDA, lenders eased its limits on Dec 10. Reference price $3.67 |
 | Winnebago (WGO) | $23.75 | $40.85 | Fair value assumes twice today's operating margin. On last year's profit, about $11. Dividend is above profit |
 | Malibu Boats (MBUU) | $20.10 | $34.95 | Almost no profit in FY2026, new debt for a purchase. At a 5% margin, about $20 |
-| China Automotive (CAAS) | $4.19 | $7.94 | 3x profit, but a family-run Chinese company with cash held in China and a small float; ownership and customers unread |
+| China Automotive (CAAS) | $4.19 | $4.99 | **Full study done 2026-12-29: Too hard.** 2.2x profit, but outside owners got 11% of ten years' profit and the family sells the company its equipment. Reference price $3.00 |
 
 **What this shows:** most of these fair values lean on a recovery, a record year or growth the business isn't showing now, or sit under heavy debt. Without the old return target,
 the margin of safety is the only guard, so it only protects when the profit behind the fair value is realistic. For indebted companies a small cut in profit removes most of it.

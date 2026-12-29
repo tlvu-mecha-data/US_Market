@@ -1,5 +1,17 @@
 
 
+## 2026-12-29 — CAAS (China Automotive Systems) — full ten-year study (Duet), buy-zone list: Watch at $4.76 → Too hard, reference price $3.00
+
+- Two verdicts: a below-average business that has improved since 2023; at $4.19 (Dec 29, during the day) don't buy. Fair value about $5.00 for an outside owner, about $12 for someone in control. MOS 40%.
+- Why it looks cheap: 2.2x profit, 0.28x book, net cash above market value.
+- Why that isn't ours: outside owners got 11% of ten years' profit; the 2025 report says $316.9M of profit in China won't be passed to the listed parent; half of 2025 capital spending went to the family's companies; no yearly meeting or proxy since the Cayman move.
+- Business: operating margin 7.0% (2025) and 10.5% (first half of 2026) against 3.5% at Nexteer and 4.9% at Shibao. About $6M a year of it is longer machine lives; tariff refunds helped Q4 2025. KYB (60% owned) and Brazil make 74% of unit profit.
+- Normal year: $1.09 a share, not the $1.90 of the last twelve months.
+- Correction: the Dec 22 note counted all cash in China at full value and called it a US company; it has been a Cayman one since September 2025.
+- Lesson: for a controlled foreign company, add up what outside owners really received over ten years before using profit or book. And read the tax note: it says where the profit is meant to stay.
+- To learn from: if it pays a regular dividend in 2027-28, this was too careful; about $8-9 would be fair.
+- Review: 20-F for 2026, about late April 2027.
+
 ## 2026-12-29 — CHCO (City Holding) — full study (Duet): Watch, fair value $103.13 → $97.89, buy $77.35 → $73.42, excellent bank, wait
 
 - Price $123.12 (Dec 29, midday), 26% above fair value. Weak case $63, good $121. MOS 25%, risk low. About 5% a year in the base case, about 9% if today's multiple holds.

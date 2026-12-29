@@ -1,57 +1,63 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
-
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# Full ten-year study 2026-12-29 (Duet, for Murphy). Reasons: research.md section 9. Cases: data/cases_2026-12-29.py.
 ticker: "CAAS"
 name: "China Automotive Systems, Inc."
 industry: "autos"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: high                 # China operations, family control, thin margins as a parts supplier to Chinese carmakers, US-listing and audit risk
-tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements 2020-2025, quarters 2025, balance sheet 31 Dec 2025, price. 20-F 2025 cover and H1 2026 6-K checked 2026-12-22 (Webull has no 2026 quarters)"
-notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 7). China-based, controlled by founder Hanlin Chen's family [Reference; TODO: need 20-F ownership table], small float: Webull shows ~10.6M of 30.2M shares freely traded [Fact, Webull]. Makes power-steering systems for Chinese carmakers (and some exports) through joint ventures in Hubei and elsewhere; US-incorporated, Nasdaq-listed, run from China [Reference]. Revenue $418M (2020) to $766M (2025); operating profit $54M (2025) [Fact, Webull]. Cash and short-term investments $178M vs bank notes $209M; minority partners own ~$49M of equity [Fact, Webull]. Paid a one-off ~$22M dividend in 2024 [Fact, Webull]. Long-term investments $92M (affiliates), half counted as non-operating [Inference]."
+status: too_hard
+too_hard_reason: "Related parties and trapped profit: the founder's family holds 57%, bought $17.9M of equipment and property from related firms in 2025 (almost half of capital spending), and the annual report says $316.9M of profit in China will not be passed to the listed parent. Outside owners got about 11% of ten years' profit"
+risk: high
+tailwind: headwind          # sales inside China down 23% in Jan-Nov 2026, price cuts on suppliers
+updated: "2026-12-29"
+source: "10-Ks FY2014-24, 20-F FY2025, H1 2026 and Q3 2026 6-Ks, proxies, calls; Webull statements and price"
+notes: "Full ten-year study 2026-12-29 (Duet): Watch at $4.76 -> Too hard, reference price only. Business below average over ten years (return on equity under 5% a year), better since 2023 (operating margin 7.0% in 2025, 10.5% in H1 2026, partly longer machine lives and tariff refunds). Fair value about $5.00 for an outside owner from four weighted cases ($3.47 nothing changes, $5.39 buyout, $8.78 regular payouts, $1.50 goes wrong); about $12 for someone in control."
 
 market:
   price: 4.19  # USD per share
-  price_date: "2026-12-28"
-  price_source: "Webull close"
+  price_date: "2026-12-29"
+  price_source: "Webull, during the day"
   diluted_shares_m: 30.17
 
 balance_sheet:
-  period: "31 Dec 2025 (latest pulled)"
-  short_term_debt: 203.7
+  period: "31 Dec 2025 (June 2026 doesn't split out short-term investments)"
+  short_term_debt: 81.3       # bank loans only; notes to suppliers are trade debts
   long_term_debt: 5.7
   lease_liabilities: 0
   cash: 142.0
-  short_term_investments: 35.9
-  operating_cash_needed: 40   # [Inference] parts suppliers in China carry large receivables and payables
+  short_term_investments: 62.4   # 35.9 short-term investments + 26.5 long-term time deposits; 52.3 of pledged cash left out
+  operating_cash_needed: 40
   minority_interest: 49.4
-  non_operating_assets: 46    # [Inference] half of $92M long-term investments in affiliates
+  non_operating_assets: 32       # half of 65.5 in venture funds and Sentient, which lost money in 2024 and H1 2026
 
 history:
-  - {year: 2020, revenue: 417.6, net_income: -5.0, dividends: 0, buybacks_net: 3.0, equity_end: 303.2, d_and_a: 22.1, capex: 16.6, sbc: , interest_expense: 2.8, other_adjustments: -3.3}
-  - {year: 2021, revenue: 498.0, net_income: 11.1, dividends: 0, buybacks_net: 0, equity_end: 321.0, d_and_a: 27.1, capex: 9.9, sbc: , interest_expense: 1.8, other_adjustments: -4.4}
-  - {year: 2022, revenue: 529.6, net_income: 21.2, dividends: 0, buybacks_net: 2.4, equity_end: 311.7, d_and_a: 25.2, capex: 20.5, sbc: , interest_expense: 1.5, other_adjustments: -1.3}
-  - {year: 2023, revenue: 576.4, net_income: 37.7, dividends: 0, buybacks_net: 0, equity_end: 344.5, d_and_a: 18.7, capex: 21.7, sbc: , interest_expense: 1.1, other_adjustments: -5.9}
-  - {year: 2024, revenue: 650.9, net_income: 30.0, dividends: 22.4, buybacks_net: 0.1, equity_end: 349.6, d_and_a: 20.2, capex: 44.5, sbc: , interest_expense: 1.8, other_adjustments: -4.3}
-  - {year: 2025, revenue: 765.7, net_income: 42.8, dividends: 2.2, buybacks_net: 0, equity_end: 401.3, d_and_a: 14.3, capex: 40.3, sbc: , interest_expense: 1.7, other_adjustments: -3.6}
+  - {year: 2014, revenue: 466.8, net_income: 33.5, dividends: 5.0, buybacks_net: 0, equity_end: 289.3, d_and_a: , capex: 18.0, sbc: 0}
+  - {year: 2015, revenue: 443.5, net_income: 27.4, dividends: 0, buybacks_net: 0, equity_end: 299.0, d_and_a: , capex: 41.7, sbc: 0}
+  - {year: 2016, revenue: 462.1, net_income: 22.5, dividends: 0, buybacks_net: 1.9, equity_end: 300.5, d_and_a: 13.9, capex: 39.7, sbc: 0}
+  - {year: 2017, revenue: 499.1, net_income: -19.3, dividends: 0, buybacks_net: 0, equity_end: 299.4, d_and_a: 15.4, capex: 27.3, sbc: 0}
+  - {year: 2018, revenue: 496.2, net_income: 2.4, dividends: 0, buybacks_net: 0.3, equity_end: 285.9, d_and_a: 16.8, capex: 26.0, sbc: 0}
+  - {year: 2019, revenue: 431.4, net_income: 10.0, dividends: 0, buybacks_net: 1.3, equity_end: 289.3, d_and_a: 17.9, capex: 35.9, sbc: 0}
+  - {year: 2020, revenue: 417.6, net_income: -5.0, dividends: 0, buybacks_net: 3.0, equity_end: 303.2, d_and_a: 22.1, capex: 16.6, sbc: 0}
+  - {year: 2021, revenue: 498.0, net_income: 11.1, dividends: 0, buybacks_net: 0, equity_end: 321.0, d_and_a: 27.1, capex: 9.9, sbc: 0}
+  - {year: 2022, revenue: 529.6, net_income: 21.2, dividends: 0, buybacks_net: 2.4, equity_end: 311.7, d_and_a: 25.2, capex: 20.5, sbc: 0}
+  - {year: 2023, revenue: 576.4, net_income: 37.7, dividends: 0, buybacks_net: 0, equity_end: 344.5, d_and_a: 18.7, capex: 21.7, sbc: 0}
+  - {year: 2024, revenue: 650.9, net_income: 30.0, dividends: 24.1, buybacks_net: 0.1, equity_end: 349.6, d_and_a: 20.2, capex: 44.5, sbc: 0}
+  - {year: 2025, revenue: 765.7, net_income: 42.8, dividends: 0, buybacks_net: 0, equity_end: 401.3, d_and_a: 14.3, capex: 40.3, sbc: 0}
 
 assumptions:
-  normalized_owner_earnings: 22    # UNLEVERED, incl. minority share [Inference]. Normal operating profit ~$34M = average of 2021-25 ($5.6M, $5.6M, $39.3M,    # $40.3M, $53.6M) and H1 2026 ($43.3M) over 5.5 years (set 2026-12-22 on the coordinator check; was ~$50M, OE 32) x 0.82 after tax
-                                   # = ~$41M; less upkeep capex above D&A (~$20M vs ~$15M) and some cash tied up in receivables.
+  normalized_owner_earnings: 40   # UNLEVERED, incl. partners' share [Inference]: 800 sales x 5.5% + 5 of grants, less 19% tax; owners' part is 33
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.18
-  growth_1_5: 0.04                 # [Inference]
-  growth_6_10: 0.03
+  tax_rate: 0.19
+  growth_1_5: 0.03
+  growth_6_10: 0.02
   terminal_growth: 0.02
-  discount_rate: 0.10
+  discount_rate: 0.12
   reinvestment_roic:
-  payout_ratio: 0.50
+  payout_ratio: 0.20
   holding_years: 5
-  exit_ev_oe: 7
+  exit_ev_oe: 8
+  intrinsic_value_override: 4.99   # four weighted cases for an outside owner, data/cases_2026-12-29.py
+  expected_return_override: 0.10   # nothing-changes case, if the stock keeps 0.30x book; in 2014-26 it did worse
   margin_of_safety: 0.40
   buy_price_override:
