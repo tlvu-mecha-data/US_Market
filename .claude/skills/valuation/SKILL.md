@@ -20,5 +20,6 @@ Method: `methodology/03_valuation.md`. Quality tests: `methodology/08_buffett_le
    - `risk` → margin of safety (low 25% / medium 30% / high 40%).
 3. Run `python3 tools/valuation.py industries/<industry>/<TICKER>/valuation.yaml --write` → `valuation.md`.
 4. Sanity checks: EV/OE vs history and peers; the sensitivity table — does the buy price depend on one optimistic assumption?
+   (banks: also check normal profit ÷ total assets against the ROA kept for ten years, `methodology/06_banks.md`)
    ROE and retained earnings warnings — explain them in `research.md`.
 5. Update section 6 and the header table of `research.md`, run `python3 tools/portfolio.py`, commit.

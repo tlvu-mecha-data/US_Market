@@ -1,5 +1,16 @@
 
 
+## 2026-12-29 — Banks judged on long-term ROA (US_Market): BAC Watch → Rejected; FBNC buy $33.10 → $25.86
+
+- Why: Murphy, Dec 28: check a bank's ROA instead of ROE, compare it with other banks, and see if it lasts. Asked on Dec 29 to redo the studied banks.
+- What: ten-year ROA for 295 studied banks, 256 with enough history. Middle bank 1.08%. 57 Strong, 16 Uneven, 86 Average, 97 Weak. Table and cut-offs: `industries/banks/roa_comparison.md`.
+- **BAC Rejected** (was Watch, $31.93): 0.86% in a middle year, at least 1% in 3 of 10 years, last of 14 US banks over $100B.
+- **FBNC buy price $25.86** (was $33.10): the old price needed 1.43% on assets; the bank averaged 1.10%. Now uses 1.20%.
+- No change: JPM and FFIN (Strong); PNC, WFC, CFR, BANR, FBK (Average). WFC only just: 0.17% in 2020.
+- Not changed, Duet owns them: 91 Watch names that are Weak, and 61 buy prices that need more ROA than the bank has kept. Both lists are in the comparison.
+- Lesson: ROE hid this. FBNC's 11% looked modest, but on its assets it had almost never been earned. Check normal profit ÷ total assets every time.
+- To learn from: if BAC earns 1% or more in both 2027 and 2028, rejecting it was too strict.
+
 ## 2026-12-29 — CARG (CarGurus) — full deep dive since the 2017 listing (Duet): Watch, buy $24.91 → $20.42, wait
 
 - Price $32.74 (Dec 28 close), 60% above. Value $33.77 (weak $15, good $45), MOS 30%, risk high (was medium), about 7% a year at a 12x exit, 17% in the good case, -13% in the weak one.

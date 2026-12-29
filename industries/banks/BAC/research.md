@@ -3,11 +3,12 @@
 | | |
 |---|---|
 | Industry | banks |
-| Updated | 2026-12-19 |
-| Status | Watch |
+| Updated | 2026-12-29 (ROA review; first study 2026-12-19) |
+| Status | **Rejected** (long-term ROA too low) |
 | Intrinsic value (USD/share) | $46.88 (10% discount rate, normal-cycle earnings) |
-| Buy price (USD/share) | **$31.93** (price $46.56 on 2026-12-18; 20%-a-year price $31.93) |
+| Buy price (USD/share) | None. The old one was $31.93 (price $47.23 on 2026-12-28) |
 | Risk / margin of safety | medium, 30% |
+| **ROA, the main test for a bank** | 0.86% in a middle year, 0.92% average 2016–25, worst 0.68% (2020), at least 1% in 3 of 10 years, 0.97% so far in 2026. No. 14 of 14 banks in its group (US over $100B). **Weak: did not keep a good ROA** ([comparison](../roa_comparison.md), 2026-12-29) |
 | ROE on start-of-year equity (5y avg) | 10.2%  |
 | $ earned per $1 retained | 13.2% per $1 retained (company, 2020–2025); per share 13c (fails, as for most banks) |
 
@@ -31,4 +32,8 @@
 P/B tied to ROE, two-stage: normal EPS $4.40 (10.5% ROE), growth 5%, exit P/B 1.1x. Expected return at today's price: 10.2% a year, against the 20% target.
 
 ## 6. Decision
-**Watch, buy price $31.93** (price is 45.8% above the buy price).** Ordinary returns; buy only at $32.
+**Rejected, 2026-12-29** (was Watch at $31.93). Murphy's rule for banks is long-term ROA. Bank of America earned at least 1% on assets in only
+3 of the last 10 years (2018, 2019, 2021), 0.86% in a middle year, the lowest of the 14 US banks over $100B we compared. JPMorgan, its closest rival, earned 1.29%
+[Fact: SEC filings; the 10-K itself shows 0.89% for 2025, 0.82% for 2024, 0.83% for 2023].
+[Inference] It is safe and very large, but it does not turn its size into good returns.
+**Look again** after two full years at 1% or more. It is on the way: 0.97% in the first nine months of 2026.

@@ -9,7 +9,7 @@ Same workflow as the owner's Vietnam market repo, adapted to US filings and SEC 
 - Buying a stock = buying part of the company. Long-term shareholder.
 - Sort every stock by industry; find the great companies in each; value them.
 - No good company, or too hard to understand → **Too hard** pile (`portfolio/too_hard.md`).
-- **ROE matters more than EPS.** ROE = net income ÷ equity **at the start of the year**.
+- **ROE matters more than EPS.** ROE = net income ÷ equity **at the start of the year**. Banks are judged on **ROA** kept over many years.
 - **Retained earnings** are only good if each $1 kept earns **at least $0.20 a year**.
 - **Tailwind industries first**, headwind industries later.
 - **Avoid companies with issues** (`methodology/04_red_flags.md`).

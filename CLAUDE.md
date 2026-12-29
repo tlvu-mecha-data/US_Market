@@ -12,7 +12,8 @@ Read `methodology/` before researching any company. The rules that must not be b
 2. **Easy to understand, predictable cash flow** first. If we can't explain what the company will earn in 5–10 years within a
    reasonable range → **Too hard** (`portfolio/too_hard.md`). Don't force it.
 3. **Apples to apples.** Compare a company only with **its own industry peers** and with **its own past**.
-4. **ROE over EPS.** Measure ROE as net income ÷ **equity at the start of the year** (previous year-end equity).
+4. **ROE over EPS.** Measure ROE as net income ÷ **equity at the start of the year** (previous year-end equity). **Banks are
+   the exception: judge them on ROA** (net income ÷ average total assets), compared with other banks and kept over many years.
 5. **Retained earnings test.** Every $1 the company keeps must add **at least $0.20 of yearly earnings**. Fails → warning;
    the company should be paying the money out.
 6. **Tailwind industries first**, then neutral, then headwind (`industries/README.md`).
@@ -22,7 +23,7 @@ Read `methodology/` before researching any company. The rules that must not be b
 9. **Margin of safety 30%** by default, adjusted by risk (low 25%, high 40%+). **Target return 20% a year.** Buy price is the
    lower of (a) intrinsic value × (1 − margin of safety) and (b) the highest price that still returns 20% a year.
 10. **Valuation by EV / owner earnings.** Stock-based compensation is a cost: deduct it and use diluted shares.
-11. Banks, insurers, brokers: P/B tied to sustainable ROE (`methodology/03_valuation.md`, `06_banks.md`).
+11. Banks, insurers, brokers: P/B tied to sustainable ROE; for a bank, first check that ROE against the ROA it has really kept (`methodology/03_valuation.md`, `06_banks.md`).
 
 ## 2. Data and evidence
 

@@ -6,7 +6,7 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
+updated: '2026-12-29'
 type: financial
 source: 'SEC EDGAR: 10-K FY2025, 10-Q Q3 2026, XBRL data'
 notes: History is PER SHARE (diluted EPS, dividends, book value). Nonperforming loans $44.2M; core capital ratio 14.26%, strong. Provision $5.6M
@@ -79,11 +79,11 @@ history:
   equity_end: 39.89
 financial:
   bvps: 41.38
-  sustainable_roe: 0.11
+  sustainable_roe: 0.0925  # 1.2% ROA on $13.2B of assets; was 0.11, which needed 1.43%
   retention: 0.75
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.25
+  exit_pb: 1.0
   holding_years: 5
   target_return: 0.2
   margin_of_safety: 0.3

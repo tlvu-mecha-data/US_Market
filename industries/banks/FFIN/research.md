@@ -8,6 +8,7 @@
 | Intrinsic value (USD/share) | $23.91 (10% discount rate, normal-cycle earnings) |
 | Buy price (USD/share) | **$17.93** (price $25.23 on 2026-12-18; 20%-a-year price $18.64) |
 | Risk / margin of safety | low, 25% |
+| **ROA, the main test for a bank** | 1.76% in a middle year, 1.80% average 2016–25, worst 1.53% (2023), at least 1% in 10 of 10 years, 1.91% so far in 2026. No. 4 of 79 banks in its group (US $10-100B). **Strong: never below 1.5%, one of the best in the country** ([comparison](../roa_comparison.md), 2026-12-29) |
 | ROE on start-of-year equity (5y avg) | 14.7%  |
 | $ earned per $1 retained | 8.0% per $1 retained (company, 2020–2025); per share 13c (fails) |
 

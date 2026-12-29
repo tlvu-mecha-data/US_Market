@@ -15,7 +15,7 @@ Input: ticker (and industry if known). Follow the order and **stop early** when 
      checked against the latest 10-K for net income, equity, D&A, capex, SBC, diluted shares.
    - Primary documents: 10-K (Items 1, 1A, 7, 8, 9A), proxy statement, shareholder letters, recent 8-Ks and Form 4s.
    - Log every document read in `notes.md`.
-3. **Quick screen** (Step 0 of `methodology/02_research_checklist.md`): ROE on start-of-year equity, retained earnings test,
+3. **Quick screen** (Step 0 of `methodology/02_research_checklist.md`; for a bank use 10-year ROA against other banks, `methodology/06_banks.md`, instead of ROE): ROE on start-of-year equity, retained earnings test,
    cash conversion, dilution, red flags. Serious flag or can't understand it → add to `portfolio/too_hard.md` and
    `portfolio/decision_log.md`, set `status: too_hard` and `too_hard_reason`, stop and report why.
 4. **Write `research.md`** sections 1–5. Required:

@@ -110,7 +110,7 @@ Intrinsic value per share = book value per share × fair P/B
   grows fast (American Express), it undervalues the business. Then fill `eps_normalized` and `growth_1_5` (and optionally
   `growth_6_10`): the tool discounts 10 years of earnings in two stages plus a terminal value, paying out each year what
   growth does not need (payout = 1 − growth ÷ sustainable ROE), and shows the one-stage value as a cross-check.
-- Banks: run the gates in `06_banks.md` **before** valuing.
+- Banks: run the gates in `06_banks.md` **before** valuing. Quality is judged on ROA; the sustainable ROE must pass the ROA check there.
 
 ## 7. Relative valuation (supplement, not a substitute)
 

@@ -4,11 +4,11 @@ ticker: BAC
 name: Bank of America Corporation
 industry: banks
 type: financial
-status: watch
-too_hard_reason: ''
+status: rejected
+too_hard_reason: 'Rejected on long-term ROA (Murphy, Dec 28, 2026: judge banks on ROA): middle year 0.86%, average 0.92% over 2016-25, at least 1% in only 3 of 10 years; lowest of the 14 US banks over $100B we compared. Look again after two full years at 1% or more.'
 risk: medium
 tailwind: neutral
-updated: '2026-12-19'
+updated: '2026-12-29'
 source: SEC EDGAR companyfacts 10-K FY2015-FY2025; Webull close 2026-12-18 and book value per share (Q3 2026)
 notes: TTM EPS $4.16; 10-yr ROE 9.3% (worst 6.8%), 10.4% in 2025. Normal 10.5% = $4.50, trimmed to $4.40. Below our 12% quality bar.
 market:
