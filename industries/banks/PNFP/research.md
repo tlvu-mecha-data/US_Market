@@ -16,7 +16,7 @@
 
 > Labels: **[Fact]** company filings or regulator documents · **[Inference]** our reasoning · **[Reference]** third party, not verified ·
 > **[Guess]** an assumption we chose. USD millions unless stated. All per-share figures are per new Pinnacle share unless we say otherwise.
-> No Claude Doc yet; the text is ready in `claude_doc_draft.md`.
+> Claude Doc: https://claude.ai/artifact/UWtfs119AUCrgowNg31Spu
 
 ## 0. Thesis summary
 
