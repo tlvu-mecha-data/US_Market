@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | reported 14.6% in 2025; without currency swings and at a normal tax rate 21.5%, up from 7.9% in 2022 |
 | Earned per franc kept | about 53 cents (2022 to 2026, without currency swings) |
 
-> Claude Doc: not made yet (text ready in `claude_doc_draft.md`)
+> Plain-English Claude Doc: https://claude.ai/artifact/MAvBW8m8ojjzoC8yWiw8wC
 >
 > Labels: **[Fact]** company filing or release · **[Inference]** our reasoning · **[Reference]** third party or call notes, not verified · **[Guess]** our assumption.
 > CHF millions unless noted. One franc = $1.16 on Dec 24, 2026 [Reference: exchangerate.guru; the Bank of England's Dec 7 rate gives $1.17].

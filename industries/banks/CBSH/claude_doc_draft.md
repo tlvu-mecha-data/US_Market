@@ -1,5 +1,4 @@
-<!-- Text for the Claude Doc. No CBSH Doc existed on 2026-12-25 (artifact list searched to its end for "CBSH" and "Commerce Bancshares").
-     The shared daily limit on new Docs resets 2026-12-26 00:00 UTC. Make one Doc from the text below, then put its link in research.md and notes.md. -->
+<!-- Text of the Claude Doc made on 2026-12-29: https://claude.ai/artifact/Gk82AMWRHXheGa8bYYhHwh -->
 # Commerce Bancshares (CBSH): 10-year deep dive
 
 Dec 25, 2026

@@ -1,4 +1,4 @@
-<!-- Text for a new Claude Doc. None found for MBWM on 2026-12-25, and the daily limit on new Docs was used up. Make it once new Docs are possible. -->
+<!-- Text of the Claude Doc https://claude.ai/artifact/3ctnUHqpv831P8yRJj2GKe, made 2026-12-29. Read the Doc first before changing it, and keep any edits made by hand. -->
 # Mercantile Bank of Michigan (MBWM): 10-year deep dive
 
 Dec 25, 2026
@@ -36,7 +36,7 @@ Tangible book per share went from $16.61 in 2015 to $37.81 now, about 8% a year 
 
 ## The main worry: large deposits that can leave
 
-| | 2019 | 2021 | 2023 | 2025 | Sept 2026 |
+| Share of deposits | 2019 | 2021 | 2023 | 2025 | Sept 2026 |
 |---|---|---|---|---|---|
 | Above the insured limit | about 39% | about 53% | 49% | 54% | **60%** |
 | Free checking | 34% | 41% | 32% | 25% | 26% |
@@ -122,6 +122,6 @@ The values are for someone happy with 10% a year. The buy price is lower because
 
 ## What was read
 
-All ten annual reports for 2016 to 2025 were opened, plus 2015. For 2015 to 2024 our reader stopped before the discussion of results, so those figures come from the yearly results releases and slides. We also read the September 2026 quarterly report, the October release, slides and call, the 2026 proxy, regulator order lists and yearly regulator data back to 2005.
+All ten annual reports for 2016 to 2025 were opened, plus 2015. For 2015 to 2024 our reader stopped before the discussion of results, so those figures come from the yearly results releases and slides. We also read the September 2026 quarterly report, the October release, slides and call, the 2026 proxy, regulator order lists and yearly regulator data back to 2005. The March and June 2026 quarterly reports were not opened.
 
 Not published: the largest borrowers, the largest depositors and total lending to car-parts makers. Not found: why the auditor changed in 2023.

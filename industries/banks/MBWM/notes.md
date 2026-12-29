@@ -8,4 +8,4 @@
   Neither the 2025 10-K nor the September 2026 10-Q has the word "memorandum" (checked because a private agreement never shows on a public list).
   $75M of the notes switch from 3.25% to SOFR + 2.12% on January 30, 2027, and can be repaid from that day.
   Next check: December-quarter results around January 19-20, 2027: business loans that stopped paying ($2.9M), owners' buildings ($3.8M), uninsured share (60%), costs ($42-43M a quarter guided).
-- Claude Doc: none found on 2026-12-25. Text ready in `claude_doc_draft.md`; new Docs were at the daily limit.
+- Claude Doc: https://claude.ai/artifact/3ctnUHqpv831P8yRJj2GKe (made 2026-12-29 from `claude_doc_draft.md`).

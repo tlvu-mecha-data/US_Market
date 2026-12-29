@@ -1,4 +1,4 @@
-<!-- Text for a Claude Doc. No Doc for this company was found on 2026-12-25. -->
+<!-- Text of the Claude Doc https://claude.ai/artifact/YNUnDf5UCPBNG3jKEUjawD, made 2026-12-29. Read the Doc before changing it and keep any edits made by hand. -->
 # National Bank Holdings (NBHC): 10-year deep dive
 
 Dec 25, 2026
