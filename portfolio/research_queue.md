@@ -2691,7 +2691,7 @@ Added 2026-12-22 night (IMS-405 onward): gap check of Webull's industrial, mater
 | IMS-479 | ~~ELE~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: metals royalty; losses 2020-24; no deep dive | 2026-12-22 |
 | IMS-480 | ~~FEIM~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: losses FY2022, FY2023, FY2026; no deep dive | 2026-12-22 |
 | IMS-481 | ~~GOLD~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: bullion dealer, EPS $0.71-8.90 with metal demand, $1.1B short-term debt; no deep dive | 2026-12-22 |
-| IMS-482 | ~~MBC~~ | building_construction | neutral | Duet | done | Done 2026-12-22: Watch, buy $1.35 vs $5.43, ~9.1%/yr (high risk) | 2026-12-22 |
+| IMS-482 | ~~MBC~~ | building_construction | headwind | Duet | done | Full ten-year study 2026-12-29 (replaces the Dec 22 note): Watch at $6.06 → Too hard for now. Fair value about $6.10 (slump $1.23, base $6.51, good $11.26), reference price $3.67 (40% off), price $4.96. Below-average business: operating margin 11.2% (2023) to 4.3% (2025), four losing quarters; net debt 4.3x EBITDA, lenders eased its limits Dec 10 but back to 3.25x at end 2028; ~$11M of savings so far against >$100M. Review Q4 results mid-Feb 2027 Doc: https://claude.ai/artifact/QNmmxNNRq8HQcLL9GR5BaK | 2026-12-29 |
 | IMS-483 | ~~GNK~~ | business_services | neutral | Duet | done | Done 2026-12-22: Too hard: dry-bulk ship owner; no deep dive | 2026-12-22 |
 | IMS-484 | ~~IMC~~ | materials | neutral | Duet | done | Done 2026-12-22: Too hard: rare-earth developer; losses; no deep dive | 2026-12-22 |
 | IMS-485 | ~~KOS~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil producer; losses 2020, 2021, 2025; no deep dive | 2026-12-22 |

@@ -121,6 +121,11 @@ tags; MAS and LII have tiny or negative equity from buybacks, so their ROE is hu
 Not in the table: BLD (TopBuild) and AMWD were not found in the SEC ticker list (TopBuild's ticker lookup failed; TODO:
 check); JELD and QXO are loss-makers.
 
+**Kitchen cabinets (added 2026-12-29).** American Woodmark (AMWD) merged into MasterBrand on May 28, 2026 and no longer trades. Operating margins:
+MasterBrand 10.8% (2017), 11.2% (2023), 4.3% (2025); Woodmark 8-10% in normal years, 1.9% in FY2022; Howdens (UK, own depots, no debt) 14.7% in 2025.
+Low barriers, two big home-center customers and imports keep returns ordinary. MasterBrand is Too hard for now because of its debt
+(`MBC/research.md`). [Fact: 10-Ks and Howdens' results; Inference]
+
 ## 4. Who passes
 
 | Group | Names | Why |

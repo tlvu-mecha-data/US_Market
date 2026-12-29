@@ -188,7 +188,7 @@ XPEL sits about 1% above its buy price. None of the next ten apart from Birkenst
 | Everforth (EFOR) | $36.85 | $54.46 | Profit down four years running, $1.4B debt, AI pressure on IT staffing. Fair value needs a recovery; at $200M of owner earnings, $40 |
 | CI&T (CINT) | $2.82 | $5.01 | Outsourced coding under AI pressure, $85M of debt due within a year. With no growth, $3.25 |
 | Betterware (BWMX) | $13.77 | $26.49 | Door-to-door selling is fading; the Tupperware purchase was paid with debt and shares. With 20% less profit and no growth, about $14 |
-| MasterBrand (MBC) | $5.13 | $9.32 | Four losing quarters, debt 4.3x EBITDA after a merger. With 20% less profit, about $6 |
+| MasterBrand (MBC) | $4.96 | $6.11 | **Full study done 2026-12-29: Too hard for now.** Below-average business, debt 4.3x EBITDA, lenders eased its limits on Dec 10. Reference price $3.67 |
 | Winnebago (WGO) | $23.75 | $40.85 | Fair value assumes twice today's operating margin. On last year's profit, about $11. Dividend is above profit |
 | Malibu Boats (MBUU) | $20.10 | $34.95 | Almost no profit in FY2026, new debt for a purchase. At a 5% margin, about $20 |
 | China Automotive (CAAS) | $4.19 | $7.94 | 3x profit, but a family-run Chinese company with cash held in China and a small float; ownership and customers unread |

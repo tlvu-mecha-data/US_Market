@@ -6245,3 +6245,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - To learn from: if 2027 like-for-like growth is 12% with half or more from units, or operating profit passes $88M, we were too careful.
 - Interested earlier, near $56, if the FDA closes its case and units grow 5% or more.
 - Review: Q4 2026 results, late February 2027.
+
+## 2026-12-29 — MBC (MasterBrand) — full ten-year study (Duet), buy-zone list: Watch at $6.06 → Too hard for now, reference price $3.67
+
+- Two verdicts: a below-average business; at $4.96 (Dec 29, during the day) don't buy, too hard to judge. Fair value about $6.10 (slump $1.23, base $6.51, good $11.26), MOS 40% for the debt.
+- Business: largest cabinet maker, but low barriers, large customers without minimum orders, and high returns only while boom prices lasted. Operating margin 11.2% (2023) to 4.3% (2025), four losing quarters.
+- Normal year: about 10.5% EBITDA margin around 2030, against 13.9% for both companies in 2023 and 6.2% now.
+- Debt: 4.3x EBITDA. Lenders eased the limit on Dec 10 (5.00x at Dec 2027), back to 3.25x at end 2028. Two more weak years put it over both.
+- Merger: ~$11M of savings against a target above $100M; 75M new shares issued at $9.10, debt goal moved from end 2028 to end 2029.
+- Tariffs hurt so far: the step to 50% on Jan 1, 2027 would cost it 2.5-3% of sales before fixes; Q3 2026 had a one-time $10.9M refund.
+- Why the number is lower: the old $9.32 counted $260M a year of cash from day one while the company makes about none this year.
+- Lesson: for a company in debt, read the newest loan amendment before valuing it. The old check missed one filed 12 days earlier.
+- To learn from: if EBITDA margin passes 12% by 2029 with no new shares sold, this was too careful; the stock would be worth $9 or more.
+- Review: Q4 2026 results, about mid-February 2027.
