@@ -13,7 +13,7 @@
 | ROE on start-of-year equity | 13.2% average over ten years; 10.0% in 2025 |
 | Earned per $1 kept | about **1 cent**: profit was $174M in 2015 and $177M in 2025 |
 
-> Claude Doc: not made yet (text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/2xbG4B4b2jMqLVSbgVQA8p
 >
 > Labels: **[Fact]** company filing or release · **[Inference]** our reasoning · **[Reference]** third party or call notes, not verified · **[Guess]** our assumption.
 > USD millions unless noted. Years end Dec 31.

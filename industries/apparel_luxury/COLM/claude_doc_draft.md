@@ -1,5 +1,4 @@
-<!-- Text for the Claude Doc. On 2026-12-25 the shared daily limit on new Docs was used up; it resets 2026-12-26 00:00 UTC (5 PM Denver, Dec 25).
-     Make one Doc from the text below if none exists, then put its link in research.md and notes.md. -->
+<!-- Text of the Claude Doc made 2026-12-29: https://claude.ai/artifact/2xbG4B4b2jMqLVSbgVQA8p . Update that Doc, do not make another. -->
 # Columbia Sportswear (COLM): 10-year deep dive
 
 Dec 25, 2026
