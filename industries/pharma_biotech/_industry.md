@@ -112,6 +112,7 @@ Biotechs with few profit years show odd ratios (n/m). Foreign filers (NVO, AZN, 
 | MRK | 136.02 | **33** | 72 | 25x | ~-6% | Keytruda 2028; near Too hard |
 
 - **Too hard:** PFE, BMY (patent cliffs 2026-28, falling sales), BIIB (Alzheimer's bets, MS decline), TEVA, VTRS, OGN, PRGO,
-  BHC, ELAN, JAZZ (losses, debt or generics price wars), MRNA (losses), all pre-revenue biotech (rule 2).
+  BHC, ELAN, JAZZ (losses, debt or generics price wars), MRNA (losses), all pre-revenue biotech (rule 2). ANIP since 2026-12-29
+  (one ACTH drug that insurers doubt, plus the debt-funded Egetis purchase; `ANIP/research.md`).
 - **Watch not now:** REGN (Eylea biosimilars, Dupixent strong), NBIX, EXEL, HALO (royalties, negative equity), RPRX (royalty
   model, Up-C), CORT, ADMA, PAHC, PBH, AMPH, LNTH, HRMY, ACAD, TGTX, KRYS, LGND.

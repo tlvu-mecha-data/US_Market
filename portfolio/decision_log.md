@@ -1,5 +1,17 @@
 
 
+## 2026-12-29 — ANIP (ANI Pharmaceuticals) — full ten-year study (Duet), buy-zone list: Watch at $88.12 → Too hard, reference price $39.42
+
+- Two verdicts: an average business leaning on one drug; at $78.55 (Dec 29, during the day) too hard, don't buy. Fair value $65.70 (insurers squeeze it $0, levels off $50.80, keeps growing $114.53, everything works $167.50), MOS 40%. Close call with wait; both leave the price about 20% above fair value.
+- Why it looks cheap: 8x the company's own "adjusted" profit, sales up 25% this year. That profit leaves out stock pay and counts one-time Harmony money.
+- Cortrophin is ~44% of 2026 sales. Its twin Acthar fell from $1,195M (2017) to $425M (2023) when insurers and government pushed back, then recovered. Merck takes a high-20s percent royalty with no end date, about 40 cents of each extra dollar.
+- Missed on Dec 22: the $540M Egetis purchase (final Dec 21), debt of about $917M after it, the Merck royalty, $25M of one-time income, and a forecast cut from $540-575M to $480-500M for Cortrophin.
+- Against rivals: operating margin about 13% without one-time income in the last 12 months, against 19% at Amphastar and 22% at Harmony; -3% a year on start-of-year equity in 2021-25 against 20% and 44%. Only ANI kept selling shares: 11.5M to 22.7M in ten years.
+- Management: Cortrophin and Novitium were good purchases, Alimera was not ($419M for sales of $75M against ~$105M promised). About $1,470M spent on purchases since 2015 against $640M of cash earned.
+- Lesson: when a company's profit is "adjusted", rebuild it: take off stock pay, one-time license money and what it spends each year to replace fading drugs. And check the news of the last two weeks for a big purchase.
+- To learn from: if Cortrophin passes $900M by 2030 with insurers still paying and Emcitate finds 200 patients, this was too careful; that is worth $115 to $168.
+- Review: Q4 2026 results and the 2027 forecast, about late February 2027.
+
 ## 2026-12-29 — FOR (Forestar) — full ten-year study (Duet), buy-zone list: Watch, average business, buy $20.75 → $14.78, wait
 
 - Two verdicts: an average business at best, tied to one customer that also controls it; at $19.40 (Dec 29, during the day) wait. Fair value $24.64 (weak $13.48, base $22.66, good $37.60, land run off and paid out $35.45), MOS 40%.

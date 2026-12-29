@@ -182,7 +182,7 @@ XPEL sits about 1% above its buy price. None of the next ten apart from Birkenst
 | Sallie Mae (SLM) | $15.29 | $25.86 | Leads private student loans, but the full study found a narrow edge, loan losses twice the pre-2022 level and 37% of 2025 profit from selling loans. Weak case $12.10 |
 | Regional Management (RM) | $29.38 | $50.01 | The full study found no real advantage: loans tripled while profit per loan halved; debt 4.6x equity. Weak case ~$28 |
 | Bath & Body Works (BBWI) | $13.79 | $25.46 | **Full study done 2026-12-29: now average and slipping; wait. Fair value $18, buy price $11.70.** Good brand, but sales have slipped every year since FY2022, equity is negative and debt is $3.4B. If profit shrinks 3% a year, about $17 |
-| ANI Pharmaceuticals (ANIP) | $78.40 | $135.58 | Leans on one drug and insurers' payment. Fair value adds back drug-purchase costs and assumes 10% growth; without both, about $65 |
+| ANI Pharmaceuticals (ANIP) | $78.55 | $65.70 | **Full study done 2026-12-29: Too hard.** Average business; one drug that insurers doubt decides whether it is worth nothing or $168. Bought Egetis for $540M in December, debt now ~$917M. Reference price $39.42 |
 | Meritage Homes (MTH) | $56.58 | $85.00 | Earns ~6% of sales now; fair value assumes 8.5%. On today's profit, about $43-63. No edge over other builders found |
 | Forestar (FOR) | $19.40 | $24.64 | **Full study done 2026-12-29: average, wait. Buy price $14.78.** Sells 86% of its lots to its owner, D.R. Horton; earns ~7% on its money in a normal year and has paid outside owners nothing since 2017 |
 | Everforth (EFOR) | $36.85 | $54.46 | Profit down four years running, $1.4B debt, AI pressure on IT staffing. Fair value needs a recovery; at $200M of owner earnings, $40 |
