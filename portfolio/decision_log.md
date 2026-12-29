@@ -1,5 +1,18 @@
 
 
+## 2026-12-29 — KKR (KKR & Co.) — full ten-year deep dive (Duet): Watch, buy $69.97 → $56.27, wait, close to Too hard
+
+- Price $93.94 (Dec 28 close), 67% above. Value $93.78 (weak $45, good $134), MOS 40%, risk high, about 7% a year in the base case, 21% in the good one, -13% in the weak one.
+- Why wait: at this price you pay about 25 times normal fee profit after counting everything it owns.
+- Why the number is lower: the old study used the company's own profit with a guess at stock pay, and no debt. A normal year is $2,964M, not $4,950M. Now $9.3B of debt and $2.5B of preferred stock are counted, own assets are counted apart at a discount, and 986M shares, not 924M.
+- For it: fee profit after stock pay from $0.4B (2015) to $3.9B, fee-paying money from $92B to $648B, clients locked in for years.
+- Against it: Global Atlantic's own accounts show a net loss of $1.9B from 2024 to September 2026, while its parent put in $5.2B and took no dividend. KKR shows about $1B a year of insurance profit because it leaves investment losses out.
+- Kept money: 22 cents per dollar on its own profit after stock pay (2020-24), about 2 cents with the insurer's real result. Not a clear pass.
+- Lesson: when a money manager owns an insurer, open the insurer's own accounts. Look at net profit, money put in by the parent and dividends paid up, not the parent's "operating" number.
+- To learn from: if the insurer makes a real profit and pays a dividend in 2027, and fee profit after stock pay passes $4.5B, this was too careful; about $70-75 would be fair.
+- Moves to Too hard if: the insurer needs more than $1B of new money in 2027 or loses money again for the year, or a big fund for individuals limits withdrawals for two quarters.
+- Review: Q4 2026 results, early February 2027 (ignore the ~$2B USI gain).
+
 ## 2026-12-29 — BKNG (Booking Holdings) — full ten-year deep dive (Duet): Watch, buy $112.77 → $103.26, wait
 
 - Price $151.58 (Dec 28 close), 47% above. Value $170.25 (weak $70, good $209), MOS 30%, risk medium, about 11% a year at a 15x exit, 19% in the good case, -9% in the weak one.

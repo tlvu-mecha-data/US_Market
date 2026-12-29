@@ -1,6 +1,5 @@
-# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
-# Duet S&P 500 financials/real estate lane, 2026-12-22.
-# OE basis: [Inference] TTM ANI $5.92 per adjusted share x ~924M adjusted shares (Q3 ANI $1.645B / $1.78) = $5.47B; normalized $5.5B (realized carry in a middling exit market). Filing check 2026-12-22: less ~$560M after tax for stock pay (GAAP equity comp $722M FY2025) because ANI may leave part of it out (definition TODO: SEC 10-Q blocked here) = $4.95B.
+# Input for tools/valuation.py (Duet, full 10-year deep dive 2026-12-29). USD millions; price USD per share. Fiscal year = calendar year.
+# net_income = GAAP net income (before preferred dividends in older years); it swings with paper gains and the insurer. 2022 is the restated figure.
 ticker: KKR
 name: KKR & Co. Inc.
 industry: asset_managers_brokers
@@ -9,24 +8,23 @@ status: watch
 too_hard_reason: ''
 risk: high
 tailwind: neutral
-updated: '2026-12-22'
-source: SEC companyfacts FY2015-FY2025 (cached yearly CSV); Q3 2026 results coverage (Pulse 2.0, from the Oct 2026 8-K); Webull price and shares
-notes: Lean deep dive 2026-12-22 (Duet S&P 500 lane). Valued on after-tax adjusted net income (ANI, company measure) per adjusted share; GAAP consolidates funds and Global Atlantic insurance and is noisy.
-  Corporate debt is counted as offset by KKR's own balance-sheet investments (net claims set to 0) [Inference].
+updated: '2026-12-29'
+source: 'SEC filings: 10-K FY2015-FY2025, 10-Q Sept 2026, year-end and Sept 2026 releases; Global Atlantic own accounts 2021-Sept 2026 (read in part, see research.md section 13); Webull close 2026-12-28'
+notes: 'Full 10-year deep dive 2026-12-29. Owner earnings $2,964m [Inference]: fee profit $4,350m (last 12 months $4,519m less catch-up fees and a fifth of the performance fees booked as fees) less ALL stock pay of the asset arm $650m, plus KKR''s part of client gains $450m (about 25% of $1.8bn; ten-year average is $1.53bn gross), less net interest $350m = $3,800m (preferred payments of $162m a year to March 2028 are left out because the preferred is counted as shares); 22% tax. Insurance profit, dividends from long-held companies and gains on own investments are left out because those assets are counted apart: Strategic Holdings $11,940m at 80%, own investments $8,902m at 65%, Global Atlantic $11,985m adjusted equity at 70% (reported equity is $5,060m) = $23,728m. Cash $3,500m of $5,385m (bonuses, $10.8bn promised to own funds, new purchases; the USI sale brought ~$3.3bn after September). Debt $9,337m par (Global Atlantic''s own debt is inside its equity). Shares 986m = 922.2m adjusted + 37m pay shares whose price marks are met + 5m of the others + 21.4m from the 2025 preferred. Interest is taken off profit and debt off value (repo default); counting debt once adds $4.13 to the 20% price. Growth 12% = fee-paying money up ~9% a year without purchases, plus individuals'' funds and margin.'
 market:
   price: 93.94  # USD per share
   price_date: "2026-12-28"
   price_source: "Webull close"
-  diluted_shares_m: 924
+  diluted_shares_m: 985.6
 balance_sheet:
   short_term_debt: 0
-  long_term_debt: 0
+  long_term_debt: 9337
   lease_liabilities: 0
-  cash: 0
+  cash: 3500
   short_term_investments: 0
   operating_cash_needed: 0
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 23728
 history:
 - year: 2015
   revenue: null
@@ -128,9 +126,9 @@ history:
   capex: null
   sbc: 722.1
 assumptions:
-  normalized_owner_earnings: 4950
-  normalize_years: 2
-  maintenance_capex_factor: 1.1
+  normalized_owner_earnings: 2964
+  normalize_years: 1
+  maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.22
   growth_1_5: 0.12
@@ -138,7 +136,7 @@ assumptions:
   terminal_growth: 0.03
   discount_rate: 0.1
   reinvestment_roic: null
-  payout_ratio: 0.25
+  payout_ratio: 0.7   # the rest goes into the insurer and its own funds to get the growth ($5.2bn into Global Atlantic since 2024)
   holding_years: 5
   exit_ev_oe: 17
   target_return: 0.2

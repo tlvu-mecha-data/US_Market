@@ -47,7 +47,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $32.61 | 2026-12-28 | $44.07 | **$24.34** | 34.0% above | 12.5% | 17.9% | — | EV/OE 10.8x | 2026-12-24 |
 |  | [OPRA](../industries/software/OPRA/research.md) | software | neutral | $14.37 | 2026-12-28 | $18.42 | **$10.72** | 34.0% above | 9.9% | 7.0% | — | EV/OE 11.1x | 2026-12-24 |
 |  | [FFBC](../industries/banks/FFBC/research.md) | banks | neutral | $26.59 | 2026-12-28 | $27.39 | **$19.82** | 34.2% above | 12.6% | 10.4% | 16.4% | P/B 0.97x | 2026-12-22 |
-|  | [KKR](../industries/asset_managers_brokers/KKR/research.md) | asset_managers_brokers | neutral | $93.94 | 2026-12-28 | $134.73 | **$69.97** | 34.3% above | 12.9% | 15.0% | 3.8% | EV/OE 17.5x | 2026-12-22 |
 |  | [ABEV](../industries/beverages/ABEV/research.md) | beverages | neutral | $2.59 | 2026-12-28 | $2.98 | **$1.93** | 34.3% above | 11.4% | — | 8.1% | EV/OE 10.4x | 2026-12-22 |
 |  | [ZION](../industries/banks/ZION/research.md) | banks | neutral | $56.40 | 2026-12-28 | $70.52 | **$41.96** | 34.4% above | 12.3% | 13.3% | 12.0% | P/B 1.30x | 2026-12-22 |
 |  | [HRMY](../industries/pharma_biotech/HRMY/research.md) | pharma_biotech | neutral | $40.52 | 2026-12-28 | $46.30 | **$30.10** | 34.6% above | 7.2% | — | — | EV/OE 7.9x | 2026-12-22 |
@@ -429,6 +428,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ULTA](../industries/retail/ULTA/research.md) | retail | neutral | $604.03 | 2026-12-28 | $520.59 | **$362.02** | 66.8% above | 7.6% | 59.0% | — | EV/OE 21.5x | 2026-12-18 |
 |  | [LULU](../industries/apparel_luxury/LULU/research.md) | apparel_luxury | neutral | $99.08 | 2026-12-28 | $98.95 | **$59.37** | 66.9% above | 6.9% | 39.6% | 43.7% | EV/OE 13.7x | 2026-12-25 |
 |  | [SFST](../industries/banks/SFST/research.md) | banks | neutral | $52.59 | 2026-12-28 | $48.68 | **$31.51** | 66.9% above | 8.3% | 9.8% | 9.0% | P/B 1.08x | 2026-12-23 |
+|  | [KKR](../industries/asset_managers_brokers/KKR/research.md) | asset_managers_brokers | neutral | $93.94 | 2026-12-28 | $93.78 | **$56.27** | 66.9% above | 7.2% | 15.0% | 3.8% | EV/OE 25.2x | 2026-12-29 |
 |  | [SAP](../industries/software/SAP/research.md) | software | tailwind | $204.80 | 2026-12-28 | $175.21 | **$122.65** | 67.0% above | 9.1% | 10.7% | 43.3% | EV/OE 25.4x | 2026-12-22 |
 |  | [CENT](../industries/business_services/CENT/research.md) | business_services | neutral | $35.09 | 2026-12-28 | $39.12 | **$21.01** | 67.0% above | 8.2% | — | 5.1% | EV/OE 11.6x | 2026-12-22 |
 |  | [ECG](../industries/building_construction/ECG/research.md) | building_construction | tailwind | $92.99 | 2026-12-28 | $93.62 | **$55.66** | 67.1% above | 8.6% | — | 18.1% | EV/OE 16.8x | 2026-12-22 |
