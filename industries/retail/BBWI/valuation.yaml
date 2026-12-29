@@ -16,7 +16,7 @@ notes: "Full ten-year study 2026-12-29 (Duet): was very good, now average and sl
 market:
   price: 13.50  # USD per share
   price_date: "2026-12-29"
-  price_source: "Webull, during the day"
+  price_source: "Webull close"
   diluted_shares_m: 200    # guidance ~199 for the holiday quarter; 197.8 outstanding
 
 balance_sheet:

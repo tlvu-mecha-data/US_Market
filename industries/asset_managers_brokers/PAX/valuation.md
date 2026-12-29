@@ -44,7 +44,7 @@ Normalized owner earnings: **130.0** (manual override).
 
 | Item | Value |
 |---|---|
-| Price (2026-12-28) | $9.16 |
+| Price (2026-12-29) | $9.16 |
 | Diluted shares (m) | 163.2 |
 | Market cap | 1,495 |
 | + Debt and leases | 381 |

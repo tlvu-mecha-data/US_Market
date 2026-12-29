@@ -24,7 +24,7 @@ notes: 'Cayman-registered alternative asset manager that files 20-F and 6-K repo
   of fee-earning assets per the Q3 call [Reference].'
 market:
   price: 9.16  # USD per share
-  price_date: "2026-12-28"
+  price_date: "2026-12-29"
   price_source: "Webull close"
   diluted_shares_m: 163.18
 history:

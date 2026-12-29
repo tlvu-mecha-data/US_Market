@@ -12,8 +12,8 @@ updated: '2026-12-24'
 source: 'SEC filings: 10-K FY2017-FY2026, 10-Q Sept 2026, 2026 proxy, listing prospectus, year-end releases (read in part, see research.md section 11); Webull close 2026-12-24'
 notes: 'Full 10-year deep dive 2026-12-24. Owner earnings $279m [Inference]: fee profit without fees on paper gains, after stock pay, ~$265m + fees on paper gains in a normal year $95m less 39% to staff = $58m + ordinary performance fees $110m less 50% to staff = $55m = $378m; less $14m interest; 23.4% tax. No investment gains and no interest income in it. Stock pay is a cost, so ordinary dilution is not taken off again. Tax is the full rate, so payments under the tax agreement ($219.6m liability) are covered by the lower cash tax. Debt $269m; spare cash $200m ($336m less accrued pay, member payouts and the dividend, part offset by fees owed to it). Own fund stakes $767m at 65% = $500m because most is locked up; tech and other stakes $228m at 70% = $160m; together $658m in non_operating_assets. Unpaid fund promises $211m are met from the 30% kept. Shares 55.8m = 44.0m Class A (unvested included) + 12.2m partnership units - 0.36m of co-CEO awards that need $230 a share (the $150 and $190 parts were already met and count). 30% kept goes into its own funds, so payout is 70%. Exit 13x is today''s multiple. Growth 7% = evergreen fees (~$235m, estimate) +12% a year and all other fees (~$420m) +4%.'
 market:
-  price: 76.50  # USD per share
-  price_date: "2026-12-28"
+  price: 75.44  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
   diluted_shares_m: 55.8
 history:

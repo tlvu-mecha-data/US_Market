@@ -37,15 +37,15 @@ Normalized owner earnings: **800.0** (manual override).
 
 | Item | Value |
 |---|---|
-| Price (2026-12-28) | $119.15 |
+| Price (2026-12-29) | $118.77 |
 | Diluted shares (m) | 72.3 |
-| Market cap | 8,615 |
+| Market cap | 8,587 |
 | + Debt and leases | 1,934 |
 | − Excess cash | 197 |
 | + Minority interest | 11 |
 | − Non-operating assets | 0 |
-| **EV** | **10,363** |
-| **EV/OE** | **13.0x** (OE yield 7.7%) |
+| **EV** | **10,335** |
+| **EV/OE** | **12.9x** (OE yield 7.7%) |
 
 ## Assumptions
 
@@ -61,8 +61,8 @@ Normalized owner earnings: **800.0** (manual override).
 | Intrinsic (fair) value per share | $145.68 |
 | Margin of safety | 30% |
 | **Buy price** (fair value less the margin) | **$101.97** |
-| Price now | $119.15: price is 16.8% above the buy price; 18.2% below fair value |
-| Expected return at today's price (information only) | 8.5% |
+| Price now | $118.77: price is 16.5% above the buy price; 18.5% below fair value |
+| Expected return at today's price (information only) | 8.6% |
 
 ## Sensitivity: fair value per share before the margin of safety
 

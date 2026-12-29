@@ -15,8 +15,8 @@ notes: 'Full 10-year deep dive 2026-12-24 (Duet): buy price cut from $28.31. Hol
   (last 12 months $3.49), exit 10x instead of 12x, our share of the operating partnership''s debt now counted. 89% of asset growth since 2016 came from markets, 8% from clients; clients took out $24B net
   in 2022-25. Only 27% of stock assets beat their benchmark over 3 years. Schedule K-1; largely unsuitable for IRAs.'
 market:
-  price: 32.61  # USD per share
-  price_date: "2026-12-28"
+  price: 31.98  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
   diluted_shares_m: 91.93
 history:

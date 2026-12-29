@@ -19,8 +19,8 @@ notes: 'Full 10-year deep dive 2026-12-25 (Duet). Edited by hand; do not regener
   Exit P/B 1.3x on this lower book = 9.8 times normal profit (today 9.5; peers about 10; own year-end average about 12).
   Margin of safety 35% (was 30%): 65% of deposits uninsured, stress test passes only narrowly, business loans up 18% in nine months. El Dorado deal (Jan 2027) not in the numbers.'
 market:
-  price: 115.51  # USD per share
-  price_date: "2026-12-28"
+  price: 114.90  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
   diluted_shares_m: 76.5
 history:
