@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = book value per share. No preferred stock. Fiscal years end Dec 31.
 ticker: CHCO
 name: City Holding Company
 industry: banks
@@ -8,32 +8,42 @@ status: watch
 too_hard_reason: ''
 risk: low
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
-notes: 'TTM EPS $9.16 (13.5x), book $55.53/share (2.22x; no preferred stock), dividend ~$4.00 (3.2%), raised every year 2016-25 ($1.71 to $3.32). ROE 11.5-18.2% 2016-25, 16-18% each year since 2022. Diluted
-  shares fell from 16.3m (2019) to 14.5m (2025) by buybacks. Sept 30, 2026: assets $6.8bn, intangibles $156m (tangible book ~$44.4/share), unrealized bond losses $131m, no long-term debt.'
+updated: '2026-12-29'
+source: 10-K FY2001-02 and FY2007-FY2025, 10-Q and release Sep 2026, 2026 proxy (SEC); FDIC call reports 2000-2026; OCC order list; Webull price
+notes: 'Full study 2026-12-29 (Duet). Edited by hand; do not regenerate.
+  Book $55.53 at 2026-09-30 ($781.6M over 14.08M shares, all bond losses already in it). Tangible book $44.42. No preferred; FHLB $150M, customer repos $367M.
+  ROA 1.67% a year 2016-25 (without one-time items 1.66%), 1.42% in 2008-12; 8th of 133 US banks under $10B.
+  Normal EPS $8.15 (last 12 months $9.16): margin 3.75% on $6.17B of earning assets, fees $82.5M, costs $163M, loan losses 0.165% of loans, tax 20%.
+  Normal ROA 1.69% = ten-year middle. Normal ROE 14.7% = 8.15 / 55.53. Retention 27% is what 4% growth needs; exit P/B 1.8x = 12.2 times normal profit
+  (its own buybacks 2018-26 averaged about 13 times profit). Cases: weak $63, good $121. Margin of safety 25%: 17% of deposits uninsured, stress test passes, no loss year since 2001.'
 market:
-  price: 123.51  # USD per share
-  price_date: "2026-12-28"
-  price_source: "Webull close"
+  price: 123.12  # USD per share
+  price_date: "2026-12-29"
+  price_source: "Webull, midday"
   diluted_shares_m: 14.08
 history:
+- year: 2015
+  revenue: null
+  net_income: 3.53
+  dividends: 1.68
+  buybacks_net: null
+  equity_end: 27.62
 - year: 2016
   revenue: null
   net_income: 3.45
-  dividends: 1.71
+  dividends: 1.72
   buybacks_net: null
   equity_end: 28.94
 - year: 2017
   revenue: null
   net_income: 3.48
-  dividends: 1.75
+  dividends: 1.78
   buybacks_net: null
   equity_end: 32.17
 - year: 2018
   revenue: null
   net_income: 4.49
-  dividends: 1.91
+  dividends: 1.98
   buybacks_net: null
   equity_end: 36.29
 - year: 2019
@@ -41,7 +51,7 @@ history:
   net_income: 5.42
   dividends: 2.2
   buybacks_net: null
-  equity_end: 40.36
+  equity_end: 40.38
 - year: 2020
   revenue: null
   net_income: 5.55
@@ -80,8 +90,11 @@ history:
   equity_end: 56.41
 financial:
   bvps: 55.53
-  sustainable_roe: 0.16
-  retention: 0.6
+  sustainable_roe: 0.1468
+  retention: 0.27
+  eps_normalized: 8.15
+  growth_1_5: 0.04
+  growth_6_10: 0.035
   terminal_growth: 0.03
   discount_rate: 0.1
   exit_pb: 1.8
