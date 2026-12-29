@@ -1,58 +1,60 @@
 # Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full study 2026-12-29 (Duet, for Murphy). Reasons for every number: research.md section 7. Sums: data/ten_year.py, cases: data/cases.py.
 ticker: "CCS"
 name: "Century Communities, Inc."
 industry: "homebuilders"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # entry-level, thin margins (15% gross Q3 2026), homebuilding debt to capital 36.8%; MOS 40%
-tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 earnings release (8-K Ex. 99.1, sec.gov, Oct 28, 2026); Webull close 2026-12-21"
-notes: "Q3 2026 release: home sales revenue 842.5, deliveries 2,442 (-1.8%), ASP $345.0k (-10.2%), homebuilding GM 15.0% (17.3% ex $19.6M impairment; adjusted 19.3%), SG&A 14.1%, net income 12.6, EPS $0.44 (adjusted $1.01); net new contracts 2,284 (-4.3%); backlog 1,106 homes / $414M; 343 communities; lots 60,969 (33,473 owned). Cash 86.1; homebuilding debt 1,491.9; homebuilding debt to capital 36.8%, net 34.9%; BVPS $90.61; buybacks $11.6M. 9M EPS $2.54 (adjusted $3.22). FY2026 guide: 9,350-9,650 deliveries (incl. 100 from HistoryMaker acquisition), home sales revenue $3.3-3.4B."
+risk: high                 # debt is 41% of capital, overhead 14% of sales, one point of home margin moves fair value by almost half
+tailwind: neutral          # the industry file says neutral; the market itself is weak now (research.md section 2)
+updated: "2026-12-29"
+source: "10-Ks FY2014-FY2025, 10-Q and release Q3 2026, 2026 proxy (sec.gov); Q3 2025 to Q3 2026 calls; Webull price"
+notes: "Full study 2026-12-29: buy price cut from $40.81. A normal year earns about $183M ($6.40 a share) at an 18.7% home margin: the 2015-20 level at today's interest cost. The old $240M was after interest and debt was then taken off again, but it leaned on boom years, let growth cost nothing, and missed $299M of debt, $160M of it for a builder bought in October. Home margin 15.0% in Q3 2026 (17.3% before a write-off), orders -4%, help to buyers ~13% of price and rising. Each point of margin is worth about $15 a share. Close to Too hard."
 
 market:
-  price: 43.37  # USD per share
-  price_date: "2026-12-28"
+  price: 42.86  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 28.6    # 28.26m shares (Webull), plus dilution
+  diluted_shares_m: 28.6    # 28.27M outstanding 30 Sep 2026 + ~0.3M staff shares
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 0
-  long_term_debt: 1492      # homebuilding debt only; mortgage warehouse lines (~$320M) excluded, matched by mortgage loans held for sale
-  lease_liabilities: 0
-  cash: 86
+  period: "Q3 2026 (30 Sep 2026) plus the HistoryMaker purchase of 7 Oct 2026"
+  short_term_debt: 789.8    # bank line 456.0 + 160.2 drawn for HistoryMaker + construction loans on rental buildings 129.5 + other loans 44.1. $191.3M of mortgage lines left out (matched by $186.5M of loans held for sale)
+  long_term_debt: 1000      # face value: $500M 3.875% Aug 2029, $500M 6.625% Sep 2033
+  lease_liabilities: 0      # office leases; rent is already a cost
+  cash: 119.8               # 86.1 + 33.7 of sale money still with closing agents
   short_term_investments: 0
-  operating_cash_needed: 50
+  operating_cash_needed: 100
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 586.1    # [Inference] $218M: three rental buildings at 90% of cost [Guess]; and $369M, a one-time sum, not an asset on the books: five years of using up extra land instead of buying (+$528M), less a slow 2027-28 (-$159M). See data/cases.py land()
 
-# history: Webull; equity_end approximated as BVPS x diluted shares.
-history:
-  - {year: 2018, revenue: 2147, net_income: 96, dividends: 0, buybacks_net: , equity_end: 866, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2019, revenue: 2536, net_income: 113, dividends: 0, buybacks_net: , equity_end: 1002, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2020, revenue: 3161, net_income: 206, dividends: 0, buybacks_net: , equity_end: 1290, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2021, revenue: 4216, net_income: 499, dividends: 15, buybacks_net: , equity_end: 1798, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2022, revenue: 4506, net_income: 525, dividends: 26, buybacks_net: , equity_end: 2233, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 3692, net_income: 259, dividends: 30, buybacks_net: , equity_end: 2419, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 4398, net_income: 334, dividends: 33, buybacks_net: , equity_end: 2717, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 4118, net_income: 148, dividends: 35, buybacks_net: , equity_end: 2712, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
+history:   # 10-Ks; revenue = home sales revenue
+  - {year: 2015, revenue: 725, net_income: 40, dividends: 0, buybacks_net: 0, equity_end: 410, d_and_a: , capex: 6, sbc: 5}
+  - {year: 2016, revenue: 979, net_income: 50, dividends: 0, buybacks_net: 2, equity_end: 474, d_and_a: , capex: 8, sbc: 7}
+  - {year: 2017, revenue: 1405, net_income: 50, dividends: 0, buybacks_net: 0, equity_end: 735, d_and_a: , capex: 18, sbc: 10}
+  - {year: 2018, revenue: 2110, net_income: 96, dividends: 0, buybacks_net: 11, equity_end: 859, d_and_a: , capex: 16, sbc: 14}
+  - {year: 2019, revenue: 2482, net_income: 113, dividends: 0, buybacks_net: 1, equity_end: 1062, d_and_a: , capex: 16, sbc: 15}
+  - {year: 2020, revenue: 3027, net_income: 206, dividends: 0, buybacks_net: 0, equity_end: 1281, d_and_a: , capex: 9, sbc: 18}
+  - {year: 2021, revenue: 4033, net_income: 498, dividends: 15, buybacks_net: 0, equity_end: 1764, d_and_a: , capex: 9, sbc: 14}
+  - {year: 2022, revenue: 4394, net_income: 525, dividends: 26, buybacks_net: 121, equity_end: 2150, d_and_a: , capex: 20, sbc: 20}
+  - {year: 2023, revenue: 3604, net_income: 259, dividends: 29, buybacks_net: 19, equity_end: 2387, d_and_a: , capex: 43, sbc: 37}
+  - {year: 2024, revenue: 4303, net_income: 334, dividends: 33, buybacks_net: 84, equity_end: 2621, d_and_a: , capex: 39, sbc: 28}
+  - {year: 2025, revenue: 3926, net_income: 148, dividends: 35, buybacks_net: 144, equity_end: 2592, d_and_a: , capex: 29, sbc: 20}
 
 assumptions:
-  normalized_owner_earnings: 240   # [Inference] ~6.3% net margin on ~$3.8B revenue (2018-19 4.5%, 2021-22 ~11.7%, 2023-24 7.0-7.6%, 2025 3.6%);
-                                   # FY2026 likely ~$95M (EPS ~$3.3) on guidance.
+  normalized_owner_earnings: 136.9  # [Inference] normal after-tax profit before debt interest $240M, less the 43% that 3% growth takes for land and houses once the extra land is used
   normalize_years: 1
   maintenance_capex_factor: 1.0
-  add_back_interest: false
-  tax_rate: 0.24
+  add_back_interest: false          # done by hand: interest inside building costs added back
+  tax_rate: 0.25
   growth_1_5: 0.03
   growth_6_10: 0.03
   terminal_growth: 0.025
-  discount_rate: 0.10
+  discount_rate: 0.094              # owners 13% on 59% of the money, lenders 4.2% after tax on 41%. At the 10% used for MTH and MHO fair value is $26
   reinvestment_roic:
-  payout_ratio: 0.9
+  payout_ratio: 1.0                 # growth money already taken out above
   holding_years: 5
-  exit_ev_oe: 9
+  exit_ev_oe: 15.77                # = 9x profit before growth money
   margin_of_safety: 0.40
   buy_price_override:

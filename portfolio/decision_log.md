@@ -1,5 +1,19 @@
 
 
+## 2026-12-29 — CCS (Century Communities) — full study (Duet), buy price watch file: Watch, average business, buy $40.81 → $19.44, wait
+
+- Two verdicts: an average business, below average right now, with a lot of debt; at $42.86 (Dec 29 close) wait, close to Too hard. Fair value $32.40 (weak $14, good $85), MOS 40%.
+- Why it looks cheap: 0.47x book, book value per share up 15% a year since 2014, finished unsold homes down almost 30% in 2025.
+- Why it isn't: home margin 24.5% (2022) to 15.0% in Q3 2026, overhead ~14% of sales against ~11% at Meritage and M/I, buyer help ~13% of the price (~$45,000 a home) and guided higher. A normal year earns ~$183M ($6.40 a share), 7% on equity.
+- Missed on Dec 22: $160M of cash paid for HistoryMaker (Dallas) on Oct 7, after the last balance sheet, and $130M of loans on rental buildings. Debt is $1,790M, 41% of capital, not 36.8%.
+- Against rivals: 20% a year on equity in 2020–25, eighth of nine, ahead of KBH only; 4.5% net margin in 2019, the lowest. Only LGIH owes as much.
+- Money: ten years of profit ($2.28B) left about no cash after land; $600M of purchases and $520M of buybacks and dividends came from debt and new shares. ~3 cents per kept dollar. Sold ~16M shares at ~$25, then bought 7M at ~$62.50.
+- Management: brothers hold 13% and took 6.6% of pre-tax profit as pay in 2023–25; no pay measure looks at return on capital. Wade Jurney (now Century Complete) was a very good purchase.
+- Why the number is lower: growth now pays for its land (−$23), debt missed (−$7), rental buildings counted (+$5), 9.4% on the whole company instead of 10% because 41% of it is cheap debt (+$4).
+- Lesson: with this much debt, one point of home margin is worth ~$15 a share, almost half the value. Always look for purchases made between the balance sheet and the report, and for loans a company leaves out of its own debt figure.
+- To learn from: if the margin gets back to 21.5% and overhead to 12.2%, a share is worth ~$85; if the company is sold at 0.8x book, like Beazer, $72. Then this was too careful.
+- Review: Q4 2026 results, late January 2027 (margin, write-offs, debt).
+
 ## 2026-12-29 — BFAM (Bright Horizons) — full ten-year study (Duet), buy-price list: Watch, average business in two halves, buy $47.02 → $29.48, wait
 
 - Two verdicts: an average business overall (back-up care very good, child care centers weak); at $46.92 (Dec 29 close) wait. Fair value $45.36 (weak $22, slow $40, base $54, good $77), MOS 35% for floating debt, the UK regulator and open claims.
