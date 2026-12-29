@@ -92,6 +92,8 @@ cheapest, but its advantage is the least proven.
 
 ## 4. City Holding (CHCO)
 
+> **Full study done 2026-12-29:** excellent bank; wait. Fair value $98, buy price $73.42. The "Merger" wording is left over from an old deal; none is under way. It does have $150M of long-term debt. See `industries/banks/CHCO/research.md`.
+
 - **Advantage:** cheap, loyal deposits in small towns: about 13% of deposits in its West Virginia counties and 24% in eastern Kentucky. [Fact: annual
   report FY2025 for the shares; Inference for the cause]
 - **Against rivals (return on assets, ten-year average):** 1.67% against a middle bank of 1.08%, 8th of 133 US banks under $10B by middle year. Worst year

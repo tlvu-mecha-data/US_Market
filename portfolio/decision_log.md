@@ -1,5 +1,18 @@
 
 
+## 2026-12-29 — CHCO (City Holding) — full study (Duet): Watch, fair value $103.13 → $97.89, buy $77.35 → $73.42, excellent bank, wait
+
+- Price $123.12 (Dec 29, midday), 26% above fair value. Weak case $63, good $121. MOS 25%, risk low. About 5% a year in the base case, about 9% if today's multiple holds.
+- Why the business is excellent: ROA 1.67% a year in 2016-25 against 1.16% for US banks of $1-10B, and 1.42% against 0.29% in 2008-12. Without one-time items it never fell below 1.24% in 18 years.
+- Where the lead comes from: running costs (0.46 points of assets) and bad loans (0.28), both made possible by cheap, insured deposits. Lending margin adds only 0.14.
+- Why wait: $8.15 a share is normal, not $9.16. Loan losses are near zero and the margin is about half a point above its ten-year average. $123 is the good case.
+- Biggest doubt: its home region is losing people, so profit has few places to grow. Hotels are $404M of loans, 65% of tangible equity.
+- Kept money: 17 cents per dollar per share, just under the 20-cent test. It pays out 72% of profit with buybacks, which is right for this bank.
+- Correction: the Dec 22 note said no long-term debt. There is $150M from the Federal Home Loan Bank, plus $367M borrowed from customers overnight.
+- Lesson: split a bank's ROA lead into margin, fees, costs and loan losses against banks its size. A lead built on costs and careful lending lasts better than one built on high-rate loans.
+- To learn from: if the margin stays above 3.9% and losses under 0.10% of loans through 2027, this was too careful; about $120 would be fair.
+- Review: Q4 2026 results, late January 2027.
+
 ## 2026-12-29 — WINA (Winmark) — full ten-year study, small quality companies (Duet): Watch, buy $120.39 → $122.93, wait
 
 - Two verdicts: a very good business whose growth has slowed; at $238.22 (Dec 29) wait. Fair value $175.61 (bad $132, weak $148, good $216), MOS 30%, risk medium.

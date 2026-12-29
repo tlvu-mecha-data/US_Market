@@ -626,7 +626,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FBIN](../industries/building_construction/FBIN/research.md) | building_construction | neutral | $45.98 | 2026-12-28 | $48.03 | **$28.82** | 59.6% above | 4.3% below | 20.5% | -37.0% | EV/OE 14.3x | 2026-12-22 |
 |  | [LOCO](../industries/restaurants_leisure/LOCO/research.md) | restaurants_leisure | neutral | $15.84 | 2026-12-28 | $14.18 | **$9.93** | 59.6% above | 11.7% above | 9.4% | — | EV/OE 14.8x | 2026-12-22 |
 |  | [PB](../industries/banks/PB/research.md) | banks | neutral | $62.76 | 2026-12-28 | $52.41 | **$39.30** | 59.7% above | 19.8% above | 7.4% | 0.2% | P/B 0.77x | 2026-12-22 |
-|  | [CHCO](../industries/banks/CHCO/research.md) | banks | neutral | $123.51 | 2026-12-28 | $103.13 | **$77.35** | 59.7% above | 19.8% above | 16.5% | 16.4% | P/B 2.22x | 2026-12-22 |
 |  | [AXTA](../industries/materials/AXTA/research.md) | materials | neutral | $37.73 | 2026-12-28 | $33.72 | **$23.61** | 59.8% above | 11.9% above | 17.3% | 39.6% | EV/OE 16.0x | 2026-12-22 |
 |  | [BCH](../industries/banks/BCH/research.md) | banks | neutral | $37.30 | 2026-12-28 | $31.11 | **$23.34** | 59.8% above | 19.9% above | 24.9% | 14.3% | P/B 3.24x | 2026-12-22 |
 |  | [PGC](../industries/banks/PGC/research.md) | banks | neutral | $37.11 | 2026-12-28 | $33.15 | **$23.20** | 59.9% above | 12.0% above | 9.0% | 6.2% | P/B 0.96x | 2026-12-23 |
@@ -751,6 +750,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CTRE](../industries/real_estate/CTRE/research.md) | real_estate | neutral | $39.70 | 2026-12-28 | $33.84 | **$23.69** | 67.6% above | 17.3% above | — | — | EV/OE 21.3x | 2026-12-22 |
 |  | [REYN](../industries/food_household/REYN/research.md) | food_household | neutral | $23.78 | 2026-12-28 | $18.91 | **$14.19** | 67.6% above | 25.7% above | — | -5.0% | EV/OE 17.3x | 2026-12-23 |
 |  | [TEL](../industries/tech_hardware/TEL/research.md) | tech_hardware | neutral | $221.27 | 2026-12-28 | $188.53 | **$131.97** | 67.7% above | 17.4% above | 22.6% | — | EV/OE 21.5x | 2026-12-22 |
+|  | [CHCO](../industries/banks/CHCO/research.md) | banks | neutral | $123.12 | 2026-12-29 | $97.89 | **$73.42** | 67.7% above | 25.8% above | 16.5% | 16.4% | P/B 2.22x | 2026-12-29 |
 |  | [CFG](../industries/banks/CFG/research.md) | banks | neutral | $55.81 | 2026-12-28 | $47.49 | **$33.24** | 67.9% above | 17.5% above | 7.9% | 15.9% | P/B 1.61x | 2026-12-22 |
 |  | [FRPT](../industries/food_household/FRPT/research.md) | food_household | tailwind | $62.94 | 2026-12-28 | $57.63 | **$37.46** | 68.0% above | 9.2% above | — | — | EV/OE 24.4x | 2026-12-22 |
 |  | [AVT](../industries/business_services/AVT/research.md) | business_services | neutral | $76.49 | 2026-12-28 | $70.03 | **$45.52** | 68.0% above | 9.2% above | 11.5% | 14.0% | EV/OE 15.5x | 2026-12-22 |
