@@ -7,20 +7,20 @@ industry: "consumer_finance"
 type: financial
 status: watch
 too_hard_reason: ""
-risk: high                 # Largest US lender of personal installment loans to non-prime borrowers (~22.6% yield, ~7% yearly charge-offs);
-                           # no bank deposits: funded with bonds and loan-backed securities (net leverage 5.5x); growing cards and car loans.
+risk: high                 # Largest US lender of personal installment loans to non-prime borrowers (22.6% yield, 7-8% written off a year);
+                           # no bank deposits: $24.4B of bonds and loan-backed securities (net leverage 5.5x); 13 states suing over add-on insurance.
 tailwind: headwind
-updated: "2026-12-21"
-source: "Webull annual statements FY2016-FY2025 (income, cash flow, balance sheet), quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Q3 2026 earnings release (8-K exhibit 99.1, read on sec.gov); Webull price"
-notes: "Deep dive 2026-12-21 (Duet thread). Tangible book: equity $3.391B less goodwill $1.474B and intangibles $0.278B = $1.639B / 114.6m shares = $14.31 (Q3 2026, Webull). Pays out ~all earnings (dividend $4.20/yr). Normalized EPS ~$6.0 [Inference: 2019-2025 average excluding 2021 = $5.80; 2025 $6.57]. ROTCE ~40% on this thin tangible base."
+updated: "2026-12-29"
+source: "Q3 2026 10-Q and FY2025 10-K (read in a browser on sec.gov); older 10-Ks (first parts) and Q4 releases FY2015-FY2025; Webull statements and price"
+notes: "Full ten-year study 2026-12-29 (Duet), see research.md and data/cases_2026-12-29.py. Normal profit = 4.0% before tax on $26.0B of loans, less $60M of add-on income, $60M of dearer debt, $25M of repeating one-offs, 24.5% tax = $676M, $5.88 a share. The 4.0% has losses of ~7.8% in it, about nine ordinary years plus one recession."
 
 market:
-  price: 54.94  # USD per share
-  price_date: "2026-12-28"
+  price: 54.33  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 115.5  # Q3 2026 diluted average (Webull); 114.6m outstanding
+  diluted_shares_m: 115.5  # Q3 2026 diluted average; 114.46m outstanding Oct 20, 2026
 
-history:
+history:                   # dividends declared and buybacks from company equity statements
   - {year: 2016, net_income: 215, dividends: 0, buybacks_net: 0, equity_end: 3066}
   - {year: 2017, net_income: 183, dividends: 0, buybacks_net: 0, equity_end: 3278}
   - {year: 2018, net_income: 447, dividends: 0, buybacks_net: 0, equity_end: 3799}
@@ -33,14 +33,15 @@ history:
   - {year: 2025, net_income: 783, dividends: 499, buybacks_net: 136, equity_end: 3401}
 
 financial:
-  bvps: 14.31              # tangible book per share, Q3 2026 (Webull)
-  sustainable_roe: 0.42    # normalized EPS ~$6.0 / $14.31 [Inference]
-  retention: 0.15          # [Fact] dividend $4.20/yr (~65-100% of EPS) plus small buybacks; receivables +9% need some capital
-  eps_normalized: 6.00
-  growth_1_5: 0.05         # [Fact] managed receivables +9% (Q3 2026); [Inference] 5% through a cycle
-  growth_6_10: 0.04
-  terminal_growth: 0.03
-  discount_rate: 0.10
-  exit_pb: 3.0             # on tangible book, ~8x normalized earnings [Guess]
+  bvps: 14.31              # [Fact] tangible book: equity 3,391 less goodwill 1,474 and intangibles 278, 114.5M shares, Sep 30, 2026
+  sustainable_roe: 0.411   # [Inference] $5.88 / $14.31, on tangible book; on full book it is ~20%
+  retention: 0.09          # [Inference] what 3.5% growth needs; it has paid out almost everything since 2019
+  eps_normalized: 5.88     # [Inference] see notes
+  growth_1_5: 0.035        # [Inference] loans grow faster (+9%) but profit per share has been flat since 2019
+  growth_6_10: 0.03
+  terminal_growth: 0.025
+  discount_rate: 0.12      # [Inference] its own unsecured bonds pay ~7.1%; shares behind that much debt must earn more than the usual 10%
+  exit_pb: 3.08            # 7.5x normal profit; year-ends 2018-2025 averaged ~7.3x adjusted profit
   holding_years: 5
-  margin_of_safety: 0.40
+  margin_of_safety: 0.35   # usual 30% plus 5 points for debt and the lawsuit; not 40%, because the 12% rate already charges for the debt
+  intrinsic_value_override: 59.00  # tool $62.2, less $1.64 a share set aside for the lawsuit = $60.5, less a 15% chance [Guess] of a 36% all-in cap (worth $50)
