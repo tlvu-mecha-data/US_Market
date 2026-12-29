@@ -16,3 +16,4 @@
 
 - Correction to the Dec 23 look: "builders lose deposits if they walk, which protects income" is only ~10% of cost.
 - To check at the Q4 results (late Feb 2027): lots bought, contracts ended or paused, any loss reserve, leverage against 45%, homes bought from Lennar.
+- 2026-12-29: Claude Doc made: https://claude.ai/artifact/HQygHyBgAoVE75CCSPVJUf
