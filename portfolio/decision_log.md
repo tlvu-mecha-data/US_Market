@@ -1,6 +1,19 @@
 
 
 
+## 2026-12-29 — G (Genpact) — full ten-year study (Duet), buy price watch file: Watch, good business, buy $39.54 → $24.91, wait
+
+- Two verdicts: a good business, not a very good one; at $43.37 (Dec 29 close) wait. Fair value $35.59 (weak $21, slow $33, base $42, good $56), MOS 30%.
+- Why it looks cheap: ~13x profit and ~10x operating profit, against 27x and 20x for EXL. 19-25% a year on owners' money in 2021-25, low debt, share count down 24% since 2014, ~43 cents per kept dollar.
+- Why it isn't cheap enough: the old office work (71% of sales) grew 0% in Q3 2026. AI and data work grew 30%, partly through partners' products (~13% of sales, over half of the growth in the March quarter).
+- AI so far: sales per person rose ~11% in a year while staff fell 3.5%. No client found lost to AI. But that is one year, prices are being given back (no figure), and a ~7% weaker rupee helped the margin.
+- Against rivals: EXL's sales grew 13.2% a year since 2016 against 7.9%, with the same operating margin; WNS sold for 19x operating profit before this year's AI scare.
+- Why the number is lower: growth and purchases (~$1.1B since 2015) now cost money (−$7), slower old work, normal profit $591M after tax instead of $610M, and a weak case with 30% weight.
+- Lesson: check a year's cash flow for client advances and late bills. 2025 had $170M of advance payments, 2026 has $406M of unpaid bills more.
+- Lesson: when a company sells partners' products, take that growth out before calling growth its own.
+- To learn from: if old work grows 2-3% after the exits and margins reach 16.5%, a share is worth ~$56 and this was too careful.
+- Review: Q4 2026 results, early February 2027; US reports on white-collar offshoring, about Feb 7 and Mar 24, 2027.
+
 ## 2026-12-29 — MMS (Maximus) — full ten-year study (Duet), buy price watch file: Watch, good but not great business, buy $56.33 → $41.07, wait
 
 - Two verdicts: a good business, not a great one; at $60.75 (Dec 29 close) wait. Fair value $63.19 (weak $32.27, base $68.61, good $96.04), MOS 35% for debt and one very large contract up for bids.

@@ -1,54 +1,59 @@
 # Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Full ten-year study 2026-12-29. Cases: data/cases_2026-12-29.py.
+
 ticker: "G"
 name: "Genpact Limited"
 industry: "business_services"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium
+risk: medium               # little debt, no client above 10% of sales; the doubt is AI and US rules, already in a weak case with 30% weight
 tailwind: neutral
-updated: "2026-12-23"
-source: "Webull annual statements 2021-2025, quarters to Q3 2026 and Sep 2026 balance sheet (USD); NYSE close 2026-12-22"
-notes: "Revenue ($m) 2021-25: 4,022, 4,371, 4,477, 4,767, 5,080; 2026 quarters 1,296, 1,343, 1,385. Operating income 509, 502, 631, 702, 750; 2026 quarters 199, 193, 211. Net income 369, 353, 631 (2023 tax benefit 158), 514, 552; 2026 quarters 148, 146, 152. Operating cash 694, 444, 491, 615, 813; capex 57, 54, 59, 85, 89. Dividends 80, 92, 100, 108, 118; buybacks 263, 186, 186, 235, 266. Sep 2026: cash 503, debt 1,190, goodwill 1,765, equity 2,709; 167.2m shares, 169.6m diluted Q3."
+updated: "2026-12-29"
+source: "10-Ks FY2015-FY2025 (by section), 10-Q Q3 2026, 2026 proxy, calls Feb to Nov 2026; Webull price. See research.md."
+notes: "Full study 2026-12-29 (Duet): buy price cut from $39.54. Good business: ~23% on start-of-year equity, ~40 cents per kept dollar. Old work (71% of sales) has stopped growing, 0% in Q3 2026; AI and data work +30%. EXL grows about twice as fast. Old value charged nothing for growth and purchases (~$1.1B since 2015). 2025 cash flow had a $170M client prepayment; 2023 profit a $170M one-time tax gain."
 
 market:
-  price: 43.27  # USD per share
-  price_date: "2026-12-28"
+  price: 43.37  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 169.6
+  diluted_shares_m: 169.6  # Q3 2026; 167.23M outstanding on Nov 3, 2026
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 34
-  long_term_debt: 1156
-  lease_liabilities: 0
+  short_term_debt: 80      # ~26 of term loan due within a year + 54 of receivables sold to the bank
+  long_term_debt: 1154     # term loan 430, notes 400 (6.0%, 2029) and 350 (4.95%, 2030), at face, less the part above
+  lease_liabilities: 0     # leases ~215: rent is already a cost in operating profit
   cash: 499
-  short_term_investments: 4
-  operating_cash_needed: 250
+  short_term_investments: 0
+  operating_cash_needed: 250  # [Guess] kept in the business, most cash sits outside Bermuda
   minority_interest: 0
   non_operating_assets: 0
 
-history:
-  - {year: 2020, revenue: , net_income: , dividends: 0, buybacks_net: , equity_end: 1834, d_and_a: , capex: , sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2021, revenue: 4022, net_income: 369, dividends: 80, buybacks_net: 263, equity_end: 1897, d_and_a: 168, capex: 57, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2022, revenue: 4371, net_income: 353, dividends: 92, buybacks_net: 186, equity_end: 1826, d_and_a: 130, capex: 54, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2023, revenue: 4477, net_income: 631, dividends: 100, buybacks_net: 186, equity_end: 2248, d_and_a: 104, capex: 59, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2024, revenue: 4767, net_income: 514, dividends: 108, buybacks_net: 235, equity_end: 2390, d_and_a: 96, capex: 85, sbc: , interest_expense: , other_adjustments: 0}
-  - {year: 2025, revenue: 5080, net_income: 552, dividends: 118, buybacks_net: 266, equity_end: 2549, d_and_a: 95, capex: 89, sbc: , interest_expense: , other_adjustments: 0}
+history:   # 10-Ks. sbc is shown only; it is already inside net income. capex includes own software. 2023: 169.9 one-time tax gain taken out
+  - {year: 2020, revenue: 3709.4, net_income: 308.3, dividends: 74.2, buybacks_net: 137.0, equity_end: 1834, d_and_a: 159.8, capex: 80.4, sbc: 74.0, other_adjustments: 0}
+  - {year: 2021, revenue: 4022.2, net_income: 369.4, dividends: 80.5, buybacks_net: 298.1, equity_end: 1897, d_and_a: 167.5, capex: 57.2, sbc: 82.0, other_adjustments: 0}
+  - {year: 2022, revenue: 4371.2, net_income: 353.4, dividends: 91.8, buybacks_net: 214.0, equity_end: 1826, d_and_a: 129.5, capex: 54.4, sbc: 77.4, other_adjustments: 0}
+  - {year: 2023, revenue: 4476.9, net_income: 461.4, dividends: 100.0, buybacks_net: 225.4, equity_end: 2248, d_and_a: 104.0, capex: 58.8, sbc: 88.6, other_adjustments: 0}
+  - {year: 2024, revenue: 4767.1, net_income: 513.7, dividends: 108.5, buybacks_net: 252.5, equity_end: 2390, d_and_a: 96.3, capex: 85.3, sbc: 66.4, other_adjustments: 0}
+  - {year: 2025, revenue: 5079.9, net_income: 552.5, dividends: 118.0, buybacks_net: 283.0, equity_end: 2549, d_and_a: 95.0, capex: 88.5, sbc: 89.6, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 610
+  normalized_owner_earnings: 591   # [Inference] UNLEVERED, after tax and stock pay, before growth spending: last four quarters' operating
+                                   # profit 798 less 15 a year for closures and write-offs, 24.5% tax. ~$3.24 a share after interest
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.21
-  growth_1_5: 0.06
-  growth_6_10: 0.04
-  terminal_growth: 0.03
+  tax_rate: 0.245
+  growth_1_5: 0.05                 # [Inference] as in the base case; growth is paid for there, not in this tool's own figure
+  growth_6_10: 0.03
+  terminal_growth: 0.025
   discount_rate: 0.10
-  reinvestment_roic:
-  payout_ratio: 0.9
+  reinvestment_roic: 0.21          # after-tax return on all money spent since 2015, purchases included: 19-24% [our sum]
+  payout_ratio:
   holding_years: 5
-  exit_ev_oe: 13
-  margin_of_safety: 0.3
+  exit_ev_oe: 13                   # [Inference] ~14x today: no re-rating counted
+  intrinsic_value_override: 35.59  # four weighted cases that charge growth for working capital, equipment and purchases
+  expected_return_override: 0.087  # rate at which the weighted cases equal the price
+  margin_of_safety: 0.30
   buy_price_override:
