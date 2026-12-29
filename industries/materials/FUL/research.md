@@ -127,7 +127,7 @@ Fuller makes industrial glues and sealants. It calls itself the largest company 
 [Fact for company figures; values of Henkel, Sika and Arkema are Reference, from different days between Oct 30 and Dec 4; ratios ours. Definitions differ, so read this by direction.]
 
 - **Margin:** better than Bostik, close to Sika on cash profit, behind Henkel and RPM on operating profit.
-- **Direction since 2022:** the best rise in cash margin of the five.
+- **Direction since 2022:** its cash margin rose 3.8 points, against under 1 point at Sika and Bostik. Its operating margin rose 1.6 points, less than Henkel's (3.1) and RPM's (2.2).
 - **Return:** near the bottom with Arkema.
 - **Debt:** the most, by a wide margin.
 - **Price:** cheaper than all but Arkema. Fuller's debt, one-time costs and paper write-offs explain much of the gap.

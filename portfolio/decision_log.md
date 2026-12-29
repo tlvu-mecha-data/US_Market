@@ -3,7 +3,7 @@
 ## 2026-12-29 — FUL (H.B. Fuller) — full ten-year study (Duet), buy-price list: Watch, average business, buy $43.99 → $26.92, wait
 
 - Two verdicts: an average business with prices that hold; at $46.71 (Dec 29 close) wait. Fair value $41.41 (weak $17.64, base $44.85, good $63.74), MOS 35% for debt.
-- Why it looks cheap: near its 52-week low, about 10x its own adjusted profit, best margin rise of its rivals since 2022, and an investor pushing for a sale.
+- Why it looks cheap: near its 52-week low, about 10x its own adjusted profit, cash margin up 3.8 points since 2022, and an investor pushing for a sale.
 - Why it isn't: volume is ~4% below 2018 while prices are ~28% higher. ~$2.85B net of purchases since 2015 earned ~7% after tax. "One-time" costs took 41% of six years' net profit. Each kept dollar earned 8 cents.
 - Against rivals: cash margin 17.9%, above Bostik (13.3%) and near Sika (19.2%); operating margin 10.2% against RPM 11.7% and Henkel's glue unit 16.7% adjusted. Most debt of all.
 - Missed on Dec 22: AMS (UK surgical glue, £659M), agreed in June and closed that same day with borrowed money. Net debt about 4.2x adjusted EBITDA; new interest ($73M) is above AMS's cash profit in US accounting ($57M).
