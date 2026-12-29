@@ -7,16 +7,16 @@ industry: "medical_devices"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # small company; growth leans on yearly price increases (7% of 2026's 12% organic); FDA warning letter (Aug 2025, Artegraft sterility, North Brunswick) not yet closed; sole-source tissue suppliers; founder-run with no named successor
+risk: medium               # growth mostly from price rises; FDA found new faults at the Artegraft plant in June 2026 (21% of sales); two leaders of 61, no successor named
 tailwind: tailwind
-updated: "2026-12-18"
-source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked for scripts); checked against LeMaitre's 8-K Q3 2026 earnings release (2026-11-04) and 10-Q Q3 2026 read on sec.gov; Webull price"
-notes: "Deep dive 2026-12-18 (Duet thread). FY2026 guide: sales $274.8-276.8m (+11%, +11% organic), op income $74.6-76.1m, EPS $2.77-2.82. B. Braun vascular assets bought Oct 2026 for $19.2m ($9.4m 2025 sales). $172.5m 2.50% convertible notes due Feb 2030, conversion ~$119.18."
+updated: "2026-12-29"
+source: "10-Ks FY2015-FY2025, 10-Q Q3 2026, 8-Ks Nov 4 and Dec 17, 2026 (sec.gov); Webull annual statements and price"
+notes: "Full ten-year study 2026-12-29 (Duet). Good business, close to very good; wait. Fair value $56, buy $39. Prices +44% and units +16% in 2022-25. FDA re-inspected the Artegraft plant in June 2026 and found new faults; another visit is due. $390M cash against $172.5M notes; bought B. Braun grafts ($19.2M) and Wexler Surgical ($31.75M) since October. Look again near $56 if the FDA closes the case."
 
 market:
-  price: 75.45  # USD per share
-  price_date: "2026-12-28"
-  price_source: "Webull close"
+  price: 74.13  # USD per share
+  price_date: "2026-12-29"
+  price_source: "Webull, during the day"
   diluted_shares_m: 23.07  # Q3 2026 diluted weighted average (10-Q); 22.88m outstanding 2026-11-02. Convertible (1.45m shares at $119.18) out of the money, counted as debt
 
 # ---------------------- operating companies ----------------------
@@ -24,10 +24,10 @@ balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 172.5    # convertible notes at principal (carried at $169.3m)
-  lease_liabilities: 19.5  # 10-Q: $3.2m short + $16.3m long
+  lease_liabilities: 0     # $19.5m of leases; the rent is already in operating costs, so not counted twice
   cash: 27.5
   short_term_investments: 362.2
-  operating_cash_needed: 5.5 # ~2% of revenue
+  operating_cash_needed: 41.3 # $10m to run the business + 20% off the idle $156m [Guess]; the $51m spent on B. Braun grafts and Wexler since Sep 30 counts at cost
   minority_interest: 0
   non_operating_assets: 0
 
@@ -35,6 +35,17 @@ balance_sheet:
 # buybacks_net = minus Webull net stock issued (negative = net issuance; 2021 includes a ~$60m share sale).
 # FY2018 includes a $7.5m gain (unusual item); FY2025 includes a $3.4m employee retention tax credit (Q3 2025).
 history:
+  - year: 2016
+    revenue: 89.151
+    net_income: 10.59
+    dividends: 3.323
+    buybacks_net: -1.131
+    equity_end: 87.5
+    d_and_a: 3.591
+    capex: 2.843
+    sbc: 1.68
+    interest_expense: 0
+    other_adjustments: 0
   - year: 2017
     revenue: 100.867
     net_income: 17.177
@@ -43,7 +54,7 @@ history:
     equity_end: 109.77
     d_and_a: 4.055
     capex: 6.417
-    sbc: 
+    sbc: 2.256
     interest_expense: 0
     other_adjustments: 0
   - year: 2018
@@ -54,7 +65,7 @@ history:
     equity_end: 130.235
     d_and_a: 4.324
     capex: 3.054
-    sbc: 
+    sbc: 2.349
     interest_expense: 0
     other_adjustments: 0
   - year: 2019
@@ -65,7 +76,7 @@ history:
     equity_end: 148.141
     d_and_a: 5.416
     capex: 3.761
-    sbc: 
+    sbc: 2.642
     interest_expense: 0
     other_adjustments: 0
   - year: 2020
@@ -76,7 +87,7 @@ history:
     equity_end: 172.572
     d_and_a: 8.395
     capex: 2.982
-    sbc: 
+    sbc: 3.022
     interest_expense: 0
     other_adjustments: 0
   - year: 2021
@@ -87,7 +98,7 @@ history:
     equity_end: 254.151
     d_and_a: 11.07
     capex: 4.882
-    sbc: 
+    sbc: 3.479
     interest_expense: 0
     other_adjustments: 0
   - year: 2022
@@ -98,7 +109,7 @@ history:
     equity_end: 268.201
     d_and_a: 9.433
     capex: 3.229
-    sbc: 
+    sbc: 4.173
     interest_expense: 0
     other_adjustments: 0
   - year: 2023
@@ -109,7 +120,7 @@ history:
     equity_end: 297.9
     d_and_a: 9.515
     capex: 7.265
-    sbc: 
+    sbc: 5.3
     interest_expense: 0
     other_adjustments: 0
   - year: 2024
@@ -136,19 +147,20 @@ history:
     other_adjustments: 0
 
 assumptions:
-  normalized_owner_earnings: 59   # UNLEVERED (net cash). FY2026 guide operating income ~$75.4m (SBC ~$8m already a cost)
-                                  # + D&A ~$11m - capex ~$10m = ~$76m before tax; 23% tax -> ~$59m. Built in research.md section 6.
+  normalized_owner_earnings: 53.3 # UNLEVERED [Inference]: 2026 operating profit $76m less 24.5% tax + $10.9m D&A - $9m capex
+                                  # - $6m for the inventory and receivables growth needs. Share pay (~$8m) stays a cost; interest is left out.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.23
-  growth_1_5: 0.10                # [Guess] organic +11-12% now (7% price, 5% units); price rises slow over time; small deals add 1-2%
-  growth_6_10: 0.07
-  terminal_growth: 0.035
+  tax_rate: 0.245
+  growth_1_5: 0.09                # [Guess] units 4-5% a year, price rises slowing from 7% to 3-5%, margin up a little
+  growth_6_10: 0.06
+  terminal_growth: 0.03
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.60              # [Inference] dividends ~31% of NI; the rest goes to cash and small product-line purchases
+  payout_ratio: 1.0               # growth spending is already taken out above
   holding_years: 5
-  exit_ev_oe: 20                  # [Guess] niche leader, net cash, ~10% grower; below today's ~27x
+  exit_ev_oe: 20                  # [Guess]
+  expected_return_override: 0.062 # base case with the cash at full value (data/cases_2026-12-29.py)
   margin_of_safety: 0.30          # medium risk
   buy_price_override:

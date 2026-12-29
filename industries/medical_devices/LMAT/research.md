@@ -1,175 +1,246 @@
 # LMAT — LeMaitre Vascular, Inc.
 
-> **Current buy price: $47.85** (2026-12-29: fair value $68.36 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
-
 | | |
 |---|---|
-| Industry | medical_devices |
-| Exchange | Nasdaq |
-| Updated | 2026-12-18 |
-| Status | Watch |
-| Intrinsic value (USD/share) | $68 (bear ~$53 if owner earnings $55m growing 6%; bull ~$85 at $62m growing 13% then 9%) |
-| Old buy price, before 2026-12-29 (USD/share) | **$47** (the 20%-a-year price; price $78.37, Webull close 2026-12-17) |
-| Risk / margin of safety | Medium / 30% (30% off intrinsic gives $48; the 20% return test is a touch lower and sets the price) |
-| ROE on start-of-year equity | GAAP 2021–25: 15.6%, 8.1%, 11.2%, 14.8%, 17.1% (5y avg 13.4%); 2026E ~16.4%. Held down by ~$390m of cash and bonds (59% of assets). On the operating business alone (after-tax operating profit ÷ equity + debt − cash) **~25% in 2025, ~29% in 2026E** |
-| $ earned per $1 retained | **22 cents** (company total 2020→2025), **25 cents** per share (2016→2025). Passes the 20c hurdle; ~18 cents if the 2021 share sale (~$60m) is counted as kept money too |
+| Industry | medical_devices (tools and grafts for open vascular surgery) |
+| Exchange | Nasdaq: LMAT |
+| Updated | 2026-12-29 (full ten-year study, Duet; replaces the Dec 18 short study) |
+| How good is the business | **Good, close to very good.** High returns, no net debt, sales up every year. Held back by growth that is mostly price, and by an FDA problem at the plant behind a fifth of sales |
+| At today's price | **Watch: wait** |
+| Fair value (USD/share) | **$56** (weak case $41, good case $69) |
+| Buy price (USD/share) | **$39.02** (30% below fair value; was $47.85). Price $74.13 on Dec 29, 2026: 33% above fair value |
+| Expected return at $74 | about 6% a year over five years in the base case |
+| Risk / margin of safety | medium / 30% |
 
-> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified.
-> Deep dive done in Duet (2026-12-18), lean pass, TODOs at the end. **Numbers:** data.sec.gov is blocked for scripts in this
-> session, so yearly figures are Webull's annual statements; Q3 2026 lines (sales, operating income, net income, EPS, cash,
-> convertible notes, leases, shares) were checked against LeMaitre's own 8-K Q3 2026 release (2026-11-04) and 10-Q Q3 2026 read
-> on sec.gov, and match.
+> Labels: **[Fact]** company filing or official page · **[Inference]** ours · **[Reference]** third party or call transcript, not verified ·
+> **[Guess]** an assumption we chose. USD millions unless noted. Section 11 lists what we could not read.
+> Claude Doc: https://claude.ai/artifact/4RoNMYjrGrJKshn7JyUjkC
 
-## 0. Thesis summary
+## 0. The answer in short
 
-- **How it makes money:** sells small, specialised tools for vascular surgeons: grafts (artificial and biological tubes that
-  replace or bypass a damaged artery), patches to close an artery after surgery, shunts, valvulotomes (cut vein valves so a
-  vein can be used as a bypass), catheters, plus processed human tissue (RestoreFlow allografts, cardiac allografts). Biologic
-  products were 53% of 2025 sales; no single product type over 20%; 43% of sales outside the US. [Fact: 10-K 2025]
-- **Strategy:** pick niche products with under ~$400m of worldwide sales, where big companies don't bother; buy them from
-  larger makers (25 deals since founding; Artegraft 2020, B. Braun vascular assets Oct 2026 for $19.2m), move them onto its own
-  sales force (171 reps, +13% in a year), then raise prices steadily. [Fact: 10-K 2025, 8-K Q3 2026]
-- **Why it is good:** sales $89m → $250m (2016–25, +12%/yr), EPS $0.55 → $2.52 (+18%/yr; +19%/yr since 2020); gross margin
-  ~72%, operating margin 26–27%; net cash. On the operating business it earns ~25–29% after tax. [Fact: Webull, 8-K]
-- **Management:** founder George LeMaitre has run it as CEO and Chairman since founding it in 1983 [Fact: 10-K]. Insiders hold
-  ~6.7% (12 insiders) [Fact: Webull insider data, 2026-12-12]. Dividend raised every year ($0.175 a share in 2016 → $1.00 a year
-  run rate); $100m buyback authorised Feb 2026, not used yet [Fact: 10-Q Q3 2026].
-- **Biggest risks:** (1) growth leans on price: 7 of the 12 points of Q3 2026 organic growth were price [Fact: 8-K Q3 2026];
-  hospitals can push back. (2) FDA warning letter (Aug 2025) on Artegraft sterility processes at North Brunswick NJ; reinspection
-  pending as of the 10-K [Fact: 10-K 2025, FDA]. (3) Sole-source suppliers (Artegraft, CardioCel, Omniflow, VascuCel). (4) Key
-  person: founder-led, no successor named in what we read. (5) Small niches: growth must come from many small wins.
-- **Why only Watch:** at $78.37 it trades ~27x owner earnings (3.7% yield). Expected return ~6%/yr at today's price, far from 20%.
-  The shares already fell ~33% from the 52-week high ($117) after a weaker 2026 outlook; the price must fall another ~40% to $47.
+1. **The niche is real.** About 24 product types, each in a market too small for the giants, sold straight to one kind of surgeon. Without its cash, the business earns about 24-28% a year after tax.
+2. **But growth is mostly price.** From 2022 to 2025 prices rose about 44% in total and units about 16%. Price made up roughly 70% of the growth. Before 2021 it raised prices 2-4% a year.
+3. **The FDA problem got longer in 2026.** The FDA went back to the Artegraft plant in June and wrote up **new** faults. It will inspect again, probably in 2027. Sales have not been stopped.
+   Artegraft was 21% of sales in Q2 2026, and we estimate about half of operating profit.
+4. **The balance sheet is excellent,** but management has raised far more money than it has used: $390M in the bank, $172.5M of notes sold in 2024, and nine buyback plans since 2016 without one share bought.
+5. **At $74 the price needs about 15-16% growth a year** in what owners earn for five years, with 11% now and price rises slowing.
 
-## 1. How the business makes money
+**Good enough to buy at a fair price?** Yes, near $56, and only once the FDA has cleared the Artegraft plant. Until then the full margin of safety is the right ask. $74 is neither.
 
-### 1.1 Products, customers, channels
-- Customers are hospitals; the person who chooses is the vascular surgeon (plus cardiac surgeons for some products). LeMaitre
-  sells direct through its own reps in the US, Europe and parts of Asia, and through distributors elsewhere. [Fact: 10-K]
-- The products are cheap next to the surgeon's fee and the hospital stay, and used in operations where failure is costly, so
-  surgeons stick with what they trust. This gives LeMaitre room to raise prices each year. [Inference]
+## 1. The business and its advantage
 
-### 1.2 Growth mix (Q3 2026 vs Q3 2025) [Fact: 8-K Q3 2026]
+LeMaitre sells grafts (artificial or animal vessels that replace a damaged one), patches that close an artery, shunts that keep blood flowing during neck-artery surgery, valvulotomes (they cut the valves of a vein so it can serve as a bypass), catheters, clips,
+and preserved human tissue (RestoreFlow). [Fact: 10-K FY2025]
 
-| Item | Growth |
-|---|---|
-| Total sales $68.0m | +11% reported, +12% organic |
-| Grafts | +20% (Artegraft +18%; RestoreFlow +34% per the call [Reference]) |
-| Shunts | +14% |
-| By region | EMEA +18%, Americas +9%, APAC +5% |
-| Organic growth split | 7% price, 5% units |
+- Over 95% of sales are used in **open** surgery; about 80% go to vascular surgeons. 43% of sales are outside the US. No hospital is above 2%. [Fact]
+- Animal and human tissue products: 27% of sales in 2016, 43% in 2020, **53% in 2025**. [Fact]
+- No single product type is above 20% of sales for 2023-25 [Fact]; management put Artegraft at 21% in Q2 2026 [Reference: call].
 
-FY2026 guide: sales $274.8–276.8m (+11%), gross margin 72.1%, operating income $74.6–76.1m (~27% margin), EPS $2.77–2.82
-(+11%; +18% before the 2025 one-off tax credit). [Fact: 8-K Q3 2026]
+**Evidence for the advantage**
 
-### 1.3 Drivers
-- Units grow mid single digits (ageing, more dialysis access and bypass surgery, new country approvals such as Artegraft in
-  Brazil and Saudi Arabia [Reference: call]). Price adds ~5–7% a year. Bought product lines step up once moved to its own sales
-  force. [Inference]
-- EU MDR re-approvals (a big cost and risk for small device makers) were substantially all received by Jan 2026. [Fact: 10-K]
+- **Prices held.** Worldwide prices rose about 8%, 12%, 9% and 9% in 2022-25 and units still grew every year. [Reference: calls] The 10-K says valvulotome prices rose without a big loss of unit share. [Fact]
+- **Little rivalry.** B. Braun sold its vascular grafts to LeMaitre in October 2026 for about twice sales. Large companies treat these as side lines. [Fact for the deal; Inference]
+- **Approvals.** 22 European and 18 British marks renewed by January 2026, after years of work and money. Rivals with one small product find that hard to justify. [Fact; Inference for the effect]
+- **A sales force for one customer:** 171 reps in September 2026 against 90 at the end of 2017. A bought product can be sold direct in many countries at once.
+- **Small cost, high stakes.** The tool is a small part of the operation's cost, and failure is expensive. [Inference]
 
-### 1.4 Capital needs
-- Very light: capex $3–7m a year (2–3% of sales), below D&A. Working capital (mainly inventory, $71m) grows with sales. Cash from
-  operations $81m vs net income $58m in 2025. [Fact: Webull]
-- Acquisitions are the real reinvestment: ~$50m in 2020 (Artegraft and others), ~$56m in 2021 [Fact: Webull investing cash
-  flows], small since; B. Braun assets $19.2m in Oct 2026 for $9.4m of 2025 sales (about 2x sales, all outside North America).
-  [Fact: 8-K Q3 2026]
+**Evidence against relying on it too much**
 
-## 2. Industry and competitive position
+- **Where rivals exist, it struggles.** The XenoSure patch grew 38% in 2015 and 2% in 2019, and the FY2018 report says competition limited both share and price rises. The FY2025 report says the same of polyester grafts. [Fact; release for 2015 and 2019]
+- **It isn't a formula that always works.** In 2019 like-for-like growth was 6%, in the last quarter zero, and the operating margin fell three years running (20.9% to 18.1%, without one-time gains).
+- **The company keeps widening its idea of a niche:** under $200M a year in the FY2020-22 reports, $250M, $300M, now $400M. [Fact]
 
-### 2.1 Industry
-Peripheral vascular and open vascular surgery, part of medical_devices (see `../_industry.md`). Tailwind: ageing, diabetes and
-kidney failure raise demand for bypasses and dialysis access. Open surgery slowly loses some cases to stents and other
-catheter tools, which is one reason the big makers left these niches. [Inference]
+**Will it last ten years?** Probably, for most products. Approvals, surgeon habit and small markets change slowly. Two things could wear it down:
 
-### 2.2 Peers
-- Big makers (Getinge, Terumo, W. L. Gore, B. Braun, Becton Dickinson) sell some of the same products but as side lines; B. Braun
-  just sold LeMaitre its polyester grafts. [Inference] [Fact: 8-K Q3 2026]
-- In our medical devices folder, LMAT's ~27% operating margin is below ISRG and RMD (~36%) and above most big acquirers; it is
-  the only small one with a 10-year record of steady double-digit sales growth. [Fact: `../_industry.md`, Webull]
+1. **Open surgery is losing ground.** In the US Medicare population open leg-artery surgery fell every year in 2011-16; by 2016 patients were over four times as likely to get a catheter treatment [Reference: PubMed 32097027].
+   Open neck-artery surgery went from about 87% of such procedures in 2017 to about 62% in 2024 [Reference: Vascular News]. LeMaitre's valvulotome units fell 3-4% in 2021 and 2022 and were flat at the end of 2025 [Reference: calls].
+   Growth in units now comes from dialysis access (Artegraft), heart surgery and new countries.
+2. **A real rival for Artegraft.** Humacyte asked the FDA on November 19, 2026 to approve its lab-grown vessel for dialysis patients whose own vein is likely to fail [Fact: Humacyte release]. In a trial in women it gave about three more months without a catheter than the usual method [Reference].
+   It costs more to make and the company is weak, but this is Artegraft's main US use. No approval date is known.
 
-### 2.3 Moat
-- Surgeon habit and trust, a long list of approvals in many countries, tissue supply contracts and processing know-how, and a
-  sales force built for one small group of surgeons. Each niche is too small to draw a big rival. Narrow moat, but wide enough
-  for a company this size. [Inference]
+**Can it build on the advantage?** Yes: Artegraft in new countries ($4M abroad in 2025, over $11M expected in 2026), RestoreFlow in Europe, small purchases. These are real, and small next to $276M of sales.
 
-## 3. Management and capital allocation
+## 2. Growth: price against units
 
-- George LeMaitre founded the company in 1983 and is CEO and Chairman. [Fact: 10-K 2025] Same playbook for decades (buy a niche
-  product, raise price, sell direct). Artegraft, bought in 2020, is now one of the fastest growers. [Inference]
-- Dividends ~31% of profit, raised every year. ~$390m of cash and bonds (~$17 a share), partly from a $172.5m convertible (2.50%,
-  due Feb 2030, conversion ~$119.18) issued Dec 2024. The cash earns ~4–5%, less than the business earns, so it drags ROE until
-  spent on deals or buybacks. [Fact: 10-Q Q3 2026] [Inference]
-- Share count: 18.6m (2016) → 22.9m (2026), +2.3%/yr, mostly a 2021 share sale (~$60m) and employee options. Stock pay ~$8m a
-  year (3% of sales). [Fact: Webull, 10-Q]
-- Insiders own ~6.7%; we did not read the proxy for the founder's own stake. [Fact: Webull] TODO.
+| Year | Like-for-like growth | Price | Units | Note |
+|---|---|---|---|---|
+| 2015 | 13% | ~9 | ~4 | one-time valvulotome upgrade |
+| 2016 | 12% | 4.4 | ~7 | a rival's recall helped patches |
+| 2017 | 7% | n/a | n/a | |
+| 2018 | 4% | 3-4 | ~0-1 | "more challenged" on price, the CEO said |
+| 2019 | 6% | n/a | n/a | Q4: zero |
+| 2020 | about -4%* | plan was 2 | plan was 3 | COVID |
+| 2021 | about 7%* | n/a | n/a | Artegraft price +25% in January |
+| 2022 | 9% | 8 | ~1 | |
+| 2023 | 17% | 12 | 5 | |
+| 2024 | 13% | 9 | ~4 | |
+| 2025 | 14% | 9 | 5 | |
+| Q1 / Q2 / Q3 2026 | 10 / 10 / 12% | 8 / 7 / 7 | 2 / 3 / 5 | |
 
-## 4. Financials (USD millions) [Fact: Webull annual statements]
+[Reference: results releases and call transcripts, read as summaries; the 10-Ks give no split. *Our sum, without Artegraft, CardioCel and currency.]
 
-| Year | Sales | Net income | Net margin | Equity end | ROE (start equity) | Dividends | Diluted EPS |
+- **What changed in 2021:** price floors. Reps can no longer sell below a set price; 55% of North American sales are now under a floor, and Europe and Japan followed. US list prices rose 6.1% (2022), 5.6%, 5.8%, 8.1% and 8.3% (2026). [Reference]
+- **How much profit is that?** If prices had risen 3% a year since 2021, 2025 sales would have been about $54M lower. Operating profit was about $64M. [Our sum] So nearly all of the profit rise since 2021 ($36M to $64M) and more depends on price rises above inflation. Costs rose too: pay, reps, approvals.
+- **The margin did not explode.** Gross margin was 70.6% in 2016, 65% in 2020-22 and about 72% now. Price rises first repaired what bought products and cost inflation had taken away.
+- **How long?** Floors move an account up once. As more sales sit on a floor, the extra fades: 12, 9, 9, now 7. We assume about 5% soon and 3% later. [Guess] We found no hospital group publicly refusing the rises, and no sign of lost accounts, only the company's own warning.
+
+## 3. The industry: demand fine, shares out of favour
+
+- **Demand** grows with age, diabetes and kidney failure. The world market for LeMaitre's own products is about $1B by its estimate, so it already has over a quarter. [Fact for the estimate; our division]
+- **The market is in a bad mood.** Device makers trailed both the wider market and health care in 2026: slower growth, cut forecasts, Medicare bidding, China's bulk buying, tariffs. [Reference: EY's John Babitt in MD+DI, Dec 2026]
+- **LeMaitre's own fall** came from two cuts to its forecasts. For 2026 it expected $280M of sales and up to $3.00 a share in May; now $275.8M and $2.80. The shares went from $117 in April to $74. [Fact: releases; Reference for May]
+- **So is it cheap?** It costs 26 times this year's expected profit. At the end of each year since 2016 it cost 26 to 48 times. This is the bottom of its own range, and still not low for 11% growth.
+
+## 4. Ten years of numbers
+
+| Year | Sales | Gross margin | Operating margin* | Net income | Profit a share | Return on start-of-year equity | Return on the business without its cash** |
 |---|---|---|---|---|---|---|---|
-| 2016 | 89.2 | 10.6 | 11.9% | 87.5 | | 3.3 | 0.55 |
-| 2017 | 100.9 | 17.2 | 17.0% | 109.8 | 19.6% | 4.2 | 0.84 |
-| 2018 | 105.6 | 22.9 | 21.7% | 130.2 | 20.9% | 5.4 | 1.11* |
-| 2019 | 117.2 | 17.9 | 15.3% | 148.1 | 13.8% | 6.7 | 0.88 |
-| 2020 | 129.4 | 21.2 | 16.4% | 172.6 | 14.3% | 7.7 | 1.04 |
-| 2021 | 154.4 | 26.9 | 17.4% | 254.2 | 15.6% | 9.3 | 1.25 |
-| 2022 | 161.7 | 20.6 | 12.8% | 268.2 | 8.1% | 11.0 | 0.93 |
-| 2023 | 193.5 | 30.1 | 15.6% | 297.9 | 11.2% | 12.4 | 1.34 |
-| 2024 | 219.9 | 44.0 | 20.0% | 337.3 | 14.8% | 14.4 | 1.93 |
-| 2025 | 249.6 | 57.7 | 23.1% | 393.5 | 17.1% | 18.1 | 2.52** |
-| 2026E | ~275.8 | ~64.6 | ~23.4% | | ~16.4% | ~22.9 | 2.80 (guide) |
+| 2016 | 89.2 | 70.6% | 18.3% | 10.6 | 0.55 | | |
+| 2017 | 100.9 | 70.1% | 20.9% | 17.2 | 0.86 | 19.6% | 25% |
+| 2018 | 105.6 | 70.0% | 19.6% | 22.9 | 1.13 | 20.9% | 23% |
+| 2019 | 117.2 | 68.1% | 18.1% | 17.9 | 0.88 | 13.8% | 19% |
+| 2020 | 129.4 | 65.4% | 22.3% | 21.2 | 1.04 | 14.3% | 19% |
+| 2021 | 154.4 | 65.7% | 23.6% | 26.9 | 1.25 | 15.6% | 15% |
+| 2022 | 161.7 | 64.9% | 18.5% | 20.6 | 0.93 | 8.1% | 12% |
+| 2023 | 193.5 | 65.7% | 19.2% | 30.1 | 1.34 | 11.2% | 15% |
+| 2024 | 219.9 | 68.6% | 23.8% | 44.0 | 1.93 | 14.8% | 20% |
+| 2025 | 249.6 | 70.4%*** | 25.7%*** | 57.7 | 2.52 | 17.1% | 24% |
+| 2026 forecast | 275.8 | 72.1% | 27.3% | ~64.5 | 2.80 | ~16% | ~28% |
 
-\* 2018 includes a $7.5m one-off gain. \*\* 2025 includes a $3.4m employee retention tax credit (Q3 2025).
-Sales never fell in 10 years; profit dipped in 2019 and 2022 (2022: strong dollar, inflation, hospital disruption [Inference]).
+*Without one-time gains of $7.5M in 2018 and plant-closing costs in 2022-23. **Operating profit after 24.5% tax, divided by start-of-year equity plus debt less cash. ***Without a $4.8M payroll tax credit; profit a share would be about $2.37.
+[Fact: 10-Ks and Webull for reported lines, releases for the forecast; returns are ours.]
 
-- **Operating ROE:** after-tax operating profit 2025 ~$52m on operating capital ~$205m at the start of the year (equity $337m +
-  debt $168m − cash $300m) ≈ 25%; 2026E ~$58m on ~$203m ≈ 29%. [Inference from Webull figures]
-- **Retained earnings test:** 2020→2025 kept $169m, net income up $37m → 22 cents per $1 (passes). Per share 2016→2025: $7.77
-  kept per share, EPS up $1.97 → 25 cents. Counting the 2021 share sale as money put in too: ~18 cents. [Inference]
-- **Debt:** $172.5m convertible due 2030 (2.50%), leases $19.5m; cash and bonds $389.7m → net cash ~$198m. [Fact: 10-Q]
+- **Return on equity looks ordinary because of the cash.** The business itself earns well.
+- **Interest is part of profit:** about $13M of income on the cash less $5M on the notes in 2026, or roughly $0.27 of the $2.80. We leave it out of owners' profit and count the cash apart.
+- **Cash matches profit** over ten years: $331M of operating cash against $269M of net income. 2024 was weaker ($44M) on inventory and receivables, 2025 stronger ($81M, helped by the tax credit and a new tax law).
 
-## 5. Red flags and lawsuits
+## 5. Against its closest rivals
 
-- **FDA warning letter, 11 Aug 2025:** after an April 2025 inspection of North Brunswick NJ (8 observations), about
-  sterility-related processes for Artegraft. The company says it addressed them and awaits reinspection. Sales were not stopped:
-  Artegraft grew +18% in Q3 2026. A failed reinspection could hold shipments. [Fact: 10-K 2025; FDA] [Reference: BioWorld; Roth
-  Capital called it manageable] — **watch item, not a reason for Too hard**.
-- **Cyber incident, Jan 2026:** no material impact so far. [Fact: 10-K 2025]
-- **Sole-source supply:** few or no backup suppliers for Artegraft, CardioCel, Omniflow, VascuCel; RestoreFlow depends on
-  tissue banks; tissue accreditation runs to May 2027. [Fact: 10-K 2025]
-- Accounting looks clean: cash from operations above net income most years, capex below D&A, no big write-offs. [Inference]
-- No sign of dishonest management found. Not Too hard.
+Most direct rivals don't publish these lines: Gore, LifeNet and Getinge's, Terumo's, BD's and Baxter's vascular units. The table uses the nearest listed companies.
 
-## 6. Valuation
+| | LeMaitre | Artivion | Merit Medical | Teleflex | UFP Technologies | Utah Medical |
+|---|---|---|---|---|---|---|
+| What it shares | | heart and vessel tissue, grafts | catheters, dialysis access | catheters, surgical tools | supplier to device makers | niche hospital tools |
+| Sales growth a year, 2016-25 | **12.1%** | 10.4% | 10.8% | sold large units | 19.2% (from 2017) | -0.2% |
+| Gross margin 2016 / 2025 | 71% / 70% | 66% / 64% | 44% / 49% | | | |
+| Operating margin 2016 / 2025 | **18% / 26%** | 12% / 5% | 6% / 12% | | | |
+| Net margin, latest year | 23%* | 2% | 8% | loss (write-downs) | 11% | 29% |
+| Return on start-of-year equity, middle year 2017-25 | 15% | -5% | 6% | 9% | **17%** (from 2018) | 14% |
+| Debt less cash | **none; $217M net cash** | debt | $233M, 1.8 years' profit | ~$1.2B | $75M, 1.1 years' profit | none |
+| Share count, 2016 to 2025 | +19% | +44% | +35% | not checked | +7% | **-14%** |
+| Price / last 12 months' profit | 27 | loss | 32 | 20 | 33 | 21 |
 
-- **Owner earnings (unlevered):** FY2026 guided operating income ~$75.4m (stock pay ~$8m already a cost) + D&A ~$11m − capex
-  ~$10m ≈ $76m before tax; 23% tax → **~$59m**. [Inference]
-- **EV:** 23.07m diluted shares × $78.37 = $1,808m + debt and leases $192m − excess cash $384m = **$1,616m → 27.4x owner
-  earnings (3.7% yield)**. The convertible ($119 conversion) is treated as debt.
-- **Assumptions:** growth 10%/yr in years 1–5 (organic 11–12% now; price rises should slow; small deals add 1–2 points), 7% in
-  years 6–10, 3.5% after; discount 10%; hold 5 years, sell at 20x; 60% of owner earnings paid out or kept as cash.
-- **Result** (`valuation.md`): intrinsic value **$68**; after 30% margin **$48**; highest price for 20% a year **$47** →
-  **buy price $47**. Expected return at $78.37: ~6% a year.
-- **Sensitivity:** the 20%-a-year price runs from $41 (6% growth, 20x exit) to $57 (10% growth, 26x) and $66 (14% growth, 26x).
+[Webull annual statements and Dec 29, 2026 prices. *Includes interest on cash and the tax credit; about 20% without them. Share counts are the yearly diluted average. Teleflex's net debt is from our own earlier valuation file, not re-checked.]
 
-## 7. Decision
+- **Better than rivals:** the best operating margin of the group with double-digit growth, and no net debt. Artivion does a similar tissue job and barely earns money, which shows the skill is LeMaitre's, not the industry's.
+- **Worse:** owners are diluted about 2% a year. UFP has grown faster with less price help [Inference]. Utah Medical is the warning: high margins and no growth for ten years.
 
-**Watch, buy price $47** (price $78.37, Webull close 2026-12-17; 65% above the buy price).
+## 6. Management
 
-- One of the best small businesses in the folder: niche leader, net cash, ~27% operating margin, founder still running it,
-  10 years of 12% sales growth with no down year in sales.
-- The stock already fell ~33% from its high on a softer outlook (FX, slower margin gains, new-product handover), but at ~27x owner
-  earnings it still prices in ~10% growth for a decade. Our 20% rule needs ~$47 (about 17x 2026 EPS).
-- **Would buy sooner if:** a drop toward $50–55 with growth intact; unit growth near 8–10% (less reliance on price); the cash put
-  to good use (deals at ~2x sales, or buybacks at low prices).
-- **Would prove us wrong:** FDA reinspection fails; organic growth falls to mid single digits as hospitals resist price rises;
-  founder leaves with no clear successor.
-- **Review on:** FY2026 results and 2027 guidance (late Feb 2027); FDA reinspection outcome; B. Braun handover.
+**Who:** George W. LeMaitre, 61, has been CEO since 1992. He is not the founder: the 10-K names George D. LeMaitre, a surgeon, who started the company in 1983. We take him to be the CEO's father, but no filing we read says so [Inference]. President David Roberts, 61, since 2007 and with the company since 1997. CFO Dorian LeBlanc, 51, joined in March 2025 after an orderly handover. [Fact: proxy 2026, 10-K]
 
-## TODO
+**What they did in bad and good years**
 
-- TODO: need the 2026 proxy for George LeMaitre's own stake, pay and any succession plan.
-- TODO: need FDA reinspection status at North Brunswick (10-K FY2026).
-- TODO: need 10-year stock pay and acquisition spend by year from the 10-Ks (data.sec.gov blocked here).
-- TODO: need product-line sales 2021–2025 (10-K) to split growth into deals vs organic.
+- **2017:** the CEO took no salary from June to December, a weak sales year. **2020:** cut 13% of staff and pay in April, bought Artegraft in June while others froze, and still raised operating profit by a third. [Fact]
+- **2022:** hired reps from 103 to 131 into a weak year; profit fell 26% (also the dollar and a French plant closing). It paid off in 2023-25.
+- **Mistakes:** the French plant bought in 2018 closed in 2022. CardioCel sold far less than its seller promised. Five or more bought products were later dropped.
+- **Quality control:** eight FDA findings in 2025 and new ones in 2026 at Artegraft, a 2025 packaging fault in three catheter lines, two small recalls in 2023. That is a pattern to watch, at a company growing this fast. [Fact; Inference]
+
+**What purchases cost and earned**
+
+| Deal | Paid | Sales then | Result |
+|---|---|---|---|
+| Artegraft, June 2020 | $72.5M | ~$15M | ~$44M in 2025, heading for ~$57M. Excellent, helped by +25% and +11% price steps. No bonus was owed because unit targets were missed |
+| RestoreFlow, Nov 2016 | $12M | $3.7M | growing 25-34% in 2026; annual sales not published |
+| CardioCel, Oct 2019 | ~$15.5M | ~$7M expected | missed its targets |
+| Embolectomy catheters, 2018 | ~$14M | ~$6M | ordinary |
+| B. Braun grafts, Oct 2026 | $19.2M | $9.4M, 40-50% gross margin | too early; 10-15% of customers expected to leave |
+| Wexler Surgical, Dec 17, 2026 | $31.75M, part held back or tied to results | $12.6M | surgical instruments, a new field; adds no profit in 2027 |
+
+[Fact: 10-K notes and releases; Artegraft's 2025 figure from the Q1 2026 call; our estimates marked ~]
+
+- One deal made the record. The two latest are lower-margin and further from the core.
+- A deal of over $500M fell through in 2024 [Reference: call]. A big purchase is the largest thing that could change this company.
+
+**Kept money:** it kept $137M of profit in 2016-24 and yearly profit (without the tax credit) rose $46M: **34 cents a dollar**. Counting shares sold and staff options paid in as well, **21 cents**. Passes the 20-cent test, on price rises to a good part.
+
+**Where ten years of cash went (2016-25):** operating cash $331M; plants $48M; purchases about $133M; dividends $93M (34% of profit, raised every year); buybacks **zero**. It also raised $59M by selling shares in 2021 and $168M from notes in 2024.
+
+- Buyback plans were approved in 2016, 2017, 2019 and every year since 2021, up to $100M now. The latest report says none has been used, under this or any earlier plan. [Fact: 10-Q Q3 2026] Not buying at 40 times profit was right. Announcing plans nobody uses is not information.
+- Shares: 18.3M at the end of 2015, 22.9M now (+25%).
+
+**Pay and ownership:** the CEO's pay was $3.8M in 2025, $2.2M in 2023. The bonus rides on sales and profit targets, which were beaten. He owns 6.5% (about $111M); it was about 11% in 2022, and the family held 23% in 2016. [Fact] So he is far from control now.
+He is both chairman and CEO, there is no lead independent director, and the former CFO sits on the board. The severance is modest: one year of salary.
+
+**Succession:** no plan found in what we read. Two people of 61 have run the company together for almost 20 years. The 10-K names the loss of long-serving leaders as a risk. [Fact]
+
+## 7. The FDA letter
+
+- **What it is:** a warning letter of August 11, 2025, after an inspection of the North Brunswick, New Jersey plant that makes Artegraft. [Fact: FDA]
+- **What it covers:** water and air testing that didn't reflect real production; sterilisation tests that left out the raw material; six bacteria counts above the limit that were not acted on; suppliers' fixes not checked; late repairs of known faults;
+  and a batch made with arteries from a supplier not yet approved, one of which was implanted, not reported to the FDA.
+- **Where it stands:** the FDA came back and finished in **June 2026 with new findings**, and did not comment on the old ones. The company answered in July and met the FDA by video in October. **The FDA will inspect again** [Fact: 10-Q Q3 2026]; management expects that in 2027 [Reference: call].
+- **What it blocks now:** until it is closed the FDA can hold back approvals tied to those faults and export certificates. That matters for the longer Artegraft (US filing planned for Q4 2026) and for sales abroad. [Fact for the powers; Inference]
+- **A bad outcome:** a stop on shipments, a seizure or a court order. Artegraft sells about $58M a year. At an estimated 65% contribution that is **about $38M of the $76M operating profit** [Guess]. Half a year without it would cost roughly $15M after tax, under $1 a share. Losing it for good would cut fair value to about $30.
+- **Our view:** closing after more work is the likely end. Sales have continued for 16 months. But a second failed visit raises the risk, and our December 18 note, which only said "awaiting reinspection", was out of date.
+
+## 8. Balance sheet and risks
+
+**Balance sheet: excellent.** September 30, 2026: $390M cash and bonds, $172.5M of notes at 2.50% due February 2030, equity $432M. Since then about $51M went on two purchases, part of it payable later. [Fact]
+
+- **The notes** turn into shares at $119.18: 1.45M more shares, or 6%. We saw no hedge against that. Below that price they are simply a cheap loan to repay in 2030. We count them as debt. [Fact for the terms]
+- **Inventory** $71M, about eleven months of cost of sales: high, normal for tissue and many small products.
+
+How to lose money here:
+
+1. **Price rises fade faster than expected.** With units at 3-5% a year and costs rising, margins would stall.
+2. **The FDA stops Artegraft** (section 7).
+3. **A sharper move from open surgery,** or Humacyte's vessel taking dialysis patients.
+4. **Supply:** Artegraft, CardioCel, VascuCel and Omniflow rely on one or few suppliers. Human tissue comes from donors, and heart-tissue supply already limited sales in Q2 2026. The tissue lab is moving from Illinois to Burlington this winter. [Fact; Reference for Q2]
+5. **An expensive large purchase** with the idle cash.
+6. **Paying too much.** At 26 times profit, a slowdown to 7% growth would hurt twice.
+
+## 9. Fair value and buy price
+
+| Case | Operating profit to start from | What owners earn, after growth spending | Growth: years 1-5 / 6-10 | Idle cash counted at | Value a share | Return a year at $74 |
+|---|---|---|---|---|---|---|
+| Weak: prices rise 2%, Artegraft stopped for half a year | $72M | $52M | 4% / 3.5% | 70% | **$41** | -5% |
+| **Base:** price rises slow to ~3-5%, units +4-5% | $76M | $53M | 9% / 6% | 80% | **$56** | 6% |
+| Good: 12% like-for-like growth goes on | $78M | $54M | 12.5% / 8% | 100% | **$69** | 13% |
+
+[Guess: 10% discount rate, 3% growth after ten years. Returns count the cash in full and sell at 14, 20 and 24 times what owners earn in year five. Script: `data/cases_2026-12-29.py`]
+
+- **What owners earn, 2026:** operating profit $76M less 24.5% tax, plus $11M of depreciation and amortisation, less $9M for plants and $6M for inventory and receivables that growth needs. Staff share pay (~$8M) stays a cost.
+- **Cash:** $390M less the notes and $10M for daily use leaves $207M. The two purchases are counted at what they cost ($51M), the idle $156M at 80 cents a dollar. It earns about 3% after tax while owners want 10%.
+- **Buy price:** $55.74 less 30% = **$39.02**.
+- **What $74 assumes:** 15-16% growth in owners' profit for five years, then 7%, with the cash at full value.
+- **Lowest price in ten years' terms:** at $56 it would cost about 20 times 2026 profit, below any year-end since 2016 (lowest 26). So the market has never offered it near our number in that time. That is why we also name a price at which to look again.
+
+**Why lower than on December 18 ($68 value, $48 buy):** that study didn't charge for the inventory and equipment growth needs ($59M against $53M of owners' profit), and counted the idle cash in full. Two purchases have been made since.
+
+## 10. Verdict
+
+- **Business: good, close to very good.** It would be very good if units carried the growth and the FDA had closed its case.
+- **Price: wait.** Buy at $39. Worth a fresh look **near $56** if the FDA has cleared the Artegraft plant, units grow 5% or more, and prices still hold.
+- **We are too careful if** 2027 brings 12% like-for-like growth with at least 6% from units, or operating profit above $88M.
+- **We are too kind if** the third FDA visit fails, or price rises drop under 4% without more units.
+
+Next check: Q4 results, late February 2027 (2027 forecast, January price list, Wexler, FDA date).
+
+## 11. What we could not check
+
+- **Annual reports:** FY2015-FY2025 opened one by one. The business and risk sections were read as summaries of the first 120,000 characters (FY2017-FY2025); the management discussion was read in the filing itself, except for FY2024, where we used one page of it, the results release and the call.
+- **Price and units** come from calls and releases, mostly through page summaries. The company publishes no table.
+- Artegraft's units and profit, RestoreFlow's yearly sales, and how much of the growth in price is mix.
+- The text of the FDA's June 2026 findings: not published that we could find.
+- Related-party dealings and stock ownership rules: not in the parts of the proxy we could read.
+- The Q4 2024 call says prices rose 8% in 2022; the split of that year's units is our subtraction.
+- How much of Wexler's price is held back or tied to results.
+
+## Sources
+
+- 10-Ks FY2015-FY2025; 10-Q Q3 2026 (Nov 5, 2026); 8-Ks Nov 4 and Dec 17, 2026; proxy Apr 14, 2026 (sec.gov, ir.lemaitre.com).
+- FDA warning letter CMS 713502, Aug 11, 2025.
+- Humacyte releases Aug 24 and Nov 19, 2026.
+- Calls for Q4 2015-19, Q4 2021-25 and Q1-Q3 2026 (roic.ai, fool.com, marketbeat.com, stockanalysis.com, Yahoo) [Reference].
+- Webull for statements, prices and insider trades. Vascular News and PubMed for surgery trends [Reference].

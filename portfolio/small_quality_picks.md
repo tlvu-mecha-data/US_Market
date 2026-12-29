@@ -79,6 +79,8 @@ cheapest, but its advantage is the least proven.
 
 ## 3. LeMaitre Vascular (LMAT)
 
+> **Full study done 2026-12-29:** good business, close to very good; wait. Fair value $56, buy price $39.02. The FDA went back to the Artegraft plant in June 2026 and found new faults, which this page missed. See `industries/medical_devices/LMAT/research.md`.
+
 - **Advantage:** many small vascular-surgery products too small for the giants; surgeons stay with what they trust, and approvals take
   years. Prices rose 7% in Q3 2026 and units still grew 5%. [Fact: 8-K; Inference for the cause]
 - **Against rivals (2025 net margin):** LeMaitre 23%, Globus 18%, UFP Technologies 11%, Merit 8%, Haemonetics 7% (FY2026), Teleflex 3%,
@@ -86,7 +88,7 @@ cheapest, but its advantage is the least proven.
 - **Record:** sales up every year, $89M (2016) to $250M (2025), about 12% a year. Return on equity 8-17% since 2021, held down by cash; about 25% on
   the operating business [Inference].
 - **Balance sheet:** $390M cash and bonds against $172.5M of convertible notes due 2030. [Fact]
-- **Management:** founder George LeMaitre owns 6.5% and has run it since 1992 or earlier. Dividend raised every year. Share count grew about 2% a year, and
+- **Management:** CEO George W. LeMaitre (not the founder, who was George D. LeMaitre) owns 6.5% and has run it since 1992. Dividend raised every year. Share count grew about 2% a year, and
   a $100M buyback approved in February 2026 was unused at the Q3 report. [Fact]
 - **Industry now:** demand is growing, but the market has marked down device makers; the stock is 37% below its high.
 - **Biggest doubt:** how long hospitals accept yearly price rises. Also an open FDA warning letter (Aug 2025) on Artegraft; no re-inspection

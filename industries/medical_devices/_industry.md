@@ -192,7 +192,7 @@ GKOS and PRCT (losses). [Fact: Webull prices 2026-12-18]
 | 4 | **ABT** | Diversified leader; Libre sensors |
 | 5 | **BSX** | −55%: is the cardiology moat damaged or is this a chance? |
 | 6 | **DXCM** | Sensor razor-blade; Medicare bidding and quality record |
-| 7 | **LMAT** | Best small/mid: steady margins, growth, −33% |
+| 7 | **LMAT** | Best small/mid on margins; full study done 2026-12-29: wait, growth is mostly price |
 | 8 | **UFPT** | Fast-growing supplier; check customer concentration |
 | 9 | **IRMD** | Niche leader, no debt; set a watch price |
 | 10 | **UTMD** | Very profitable, no growth; set a price |
@@ -211,7 +211,7 @@ BAX (net losses in recent years [Fact: Webull]; TODO: need 10-K for causes), BDX
 | ISRG | Watch (deep dive 2026-12-18) | $203 (price $410.22) | [research](ISRG/research.md) |
 | SYK | Watch (deep dive 2026-12-18) | $150 | `SYK/research.md` |
 | ABT | Watch (deep dive 2026-12-18) | $51 (price $103.69) | [research](ABT/research.md) |
-| LMAT | Watch (deep dive 2026-12-18) | $47 (price $78.37) | [research](LMAT/research.md) |
+| LMAT | Watch (full ten-year study 2026-12-29) | $39.02 (price $74.13) | [research](LMAT/research.md) |
 | IRMD | Watch (deep dive 2026-12-18) | $38 (price $87.67) | [research](IRMD/research.md) |
 | UTMD | Watch (deep dive 2026-12-18) | $31 (price $69.59) | [research](UTMD/research.md) |
 | RMD, BSX, DXCM, UFPT | Queued for deep dive (Duet) | | |

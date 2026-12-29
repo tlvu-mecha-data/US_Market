@@ -6231,3 +6231,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - To learn from: if operating margin passes 20% by the end of 2028, we were too careful.
 - Interested earlier if operating margin holds above 17% for two quarters with Texas running, or film growth outside China returns above 8%.
 - Review: Q4 2026 results, late February 2027.
+
+## 2026-12-29 — LMAT (LeMaitre Vascular) — full ten-year study (Duet), small quality companies: Watch, good business close to very good, buy $47.85 → $39.02, wait
+
+- Price $74.13 (Dec 29, during the day), 33% above fair value of $56 (weak $41, good $69). MOS 30%, about 6% a year in the base case, 13% in the good one, -5% in the weak one.
+- Why good: small vessel-surgery products the giants leave alone, own sales force, slow approvals. Operating margin 26% against 12% at Merit and 5% at Artivion; the business without its cash earns ~24-28% after tax; $217M net cash.
+- Why not very good: prices rose ~44% in 2022-25 and units ~16%, so about 70% of growth was price. Price rises are fading (12%, 9%, 9%, 7%). Over 95% of sales are for open surgery, which is slowly losing ground.
+- FDA: the Artegraft plant (21% of sales, by our estimate half of operating profit) was inspected again and got new findings in June 2026. Another visit is expected in 2027. Without Artegraft the value is about $30.
+- Owners: 34 cents of yearly profit per kept dollar (21 counting shares sold); dividend up every year; nine buyback plans since 2016 and none used, while it sold shares in 2021 and convertible notes in 2024. Share count +19%.
+- Why the number is lower ($47.85 was the old study's price without the 20%-a-year test): growth now pays for the stock and equipment it needs, idle cash counts at 80 cents a dollar, and two purchases for $51M were made since September.
+- Lesson: an "awaiting re-inspection" note goes stale. Read the newest 10-Q's legal and risk text before repeating a regulator's status. The old study missed the June findings and the Wexler purchase of Dec 17.
+- Lesson: read the 10-K's history for who founded a company. A shared name is not the same person.
+- To learn from: if 2027 like-for-like growth is 12% with half or more from units, or operating profit passes $88M, we were too careful.
+- Interested earlier, near $56, if the FDA closes its case and units grow 5% or more.
+- Review: Q4 2026 results, late February 2027.
