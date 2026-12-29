@@ -1,6 +1,20 @@
 
 
 
+## 2026-12-29 — ELMD (Electromed) — full study (Duet), small quality list: Watch, good but not very good business, buy $16.60 → $13.34, wait
+
+- Two verdicts: a good business; at $24.79 (Dec 29 close) wait. Fair value $20.53 (weak $9.58, base $21.70, good $29.15), MOS 35%.
+- Why it looks good: sales +13% a year since fiscal 2019 with no purchases and no debt; share of the US vest market from about an eighth to about a quarter; operating margin 9% to 19%; 26% on start-of-year equity, level with iRadimed and ResMed, at the lowest price for its profit of seven profitable device makers.
+- Why not a buy: 20% above fair value, and the good margin is one year old.
+- The biggest doubt: Medicare. With its supplements it is 48% of home sales. What it allows per vest rose from about $12,000 to $16,000 in six years, which explains part of the profit jump. The vest is on the list of ~550 items Medicare may put under approval first, and the medical proof is thin. A 10% cut costs 22% of operating profit.
+- Fiscal 2012-13: reps left and insurers asked for more paperwork; home sales fell 28%. The advantage is people and billing, not patents.
+- Money: 21-24 cents per kept dollar counting buybacks. Buybacks at about $20 on average, the last at ~$27.50, above fair value.
+- New CEO from January 1, awards worth up to 4.3% of the shares.
+- Lesson: when sales per rep rise, check first how much the payer's price rose.
+- Lesson: for anything Medicare pays for, look the billing code up on CMS's own lists; we saw no mention of the approval list in the annual report.
+- To learn from: if the margin reaches the mid-20s and Medicare leaves vests alone, $29 was right and this was too careful.
+- Review: December quarter results, mid-February 2027; Medicare's next approval list.
+
 ## 2026-12-29 — AMSF (Amerisafe) — full study (Duet), small quality list: Watch, good business but weaker than its record, buy $12.80 → $10.84, wait
 
 - Two verdicts: a good, cyclical business whose lead has shrunk; at $17.66 (Dec 29 close) wait. Fair value $16.68 (weak $6.53, base $16.23, good $29.64), MOS 35%.

@@ -1,57 +1,61 @@
-# Input for tools/valuation.py. Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Full study FY2010-26, 2026-12-29 (Duet). Reasons: research.md section 7. Cases: data/cases_2026-12-29.py.
 ticker: "ELMD"
 name: "Electromed, Inc."
 industry: "medical_devices"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # micro-cap; one product line; CEO change (new CEO named Dec 2026); receivables ~150 days of sales; Medicare and insurer coverage; MOS 40%
+risk: high                 # micro-cap; one product; one Medicare payment code; new CEO Jan 1, 2027; no debt
 tailwind: neutral
-updated: "2026-12-23"
-source: "Webull annual statements FY2020-FY2026 (years end 30 June), Q1 FY2027 income and balance sheet; Q1 FY2027 results coverage (finviz, Nov 2026); Webull price 2026-12-23."
-notes: "Micro-cap deep dive 2026-12-23 (Duet, gap queue G-0944). Makes the SmartVest airway clearance vest for bronchiectasis and other lung conditions, sold mostly direct to patients' homes and billed to insurers. Q1 FY2027 revenue $18.7M (+10.6%), homecare +17.6%, gross margin 80%, operating income $3.5M; $4.3M of buybacks; cash $15.9M, no debt."
+updated: "2026-12-29"
+source: "Annual reports for fiscal 2010-26, 10-Q Sep 2026, proxy 2026, calls Aug and Nov 2026, CMS pages; Webull price and rivals' statements"
+notes: "Full study of fiscal 2010-26, 2026-12-29 (Duet): buy $16.60 -> $13.34, Watch, good but not very good business. Debt-free maker of the SmartVest; about a quarter of the US vest market, up from about an eighth in FY2020 [Inference]. Operating margin 18.8% in FY2026 vs 7-16% in FY2019-25. Medicare and its supplements are 48% of home sales; what Medicare allows rose from about $12,000 to $16,000 a vest, and the code sits on Medicare's list of items that may be put under approval-first rules. Medical proof is thin. Fair value $20.53 from three weighted cases ($9.58, $21.70, $29.15)."
 
 market:
-  price: 24.98  # USD per share
-  price_date: "2026-12-28"
+  price: 24.79  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 8.76
+  diluted_shares_m: 8.564   # 8.174 on Nov 3, 2026 + ~0.30 for options + ~0.09 unvested stock
 
 balance_sheet:
-  period: "Q1 FY2027 (30 Sep 2026)"
+  period: "30 Sep 2026, less ~1.7 spent on shares in October [Inference]"
   short_term_debt: 0
   long_term_debt: 0
   lease_liabilities: 0
-  cash: 15.875
+  cash: 14.175
   short_term_investments: 0
-  operating_cash_needed: 1.5
+  operating_cash_needed: 4.0   # [Guess] bonuses are paid each autumn; first quarter brings in almost no cash
   minority_interest: 0
   non_operating_assets: 0
 
-history:
-  - {year: 2020, revenue: 32.5, net_income: 4.2, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2021, revenue: 35.8, net_income: 2.4, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 41.7, net_income: 2.3, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 48.1, net_income: 3.2, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 54.7, net_income: 5.2, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 64.0, net_income: 7.5, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2026, revenue: 73.8, net_income: 11.3, dividends: 0, buybacks_net: , equity_end: , d_and_a: , capex: , sbc: , interest_expense: 0, other_adjustments: 0}
+history:   # fiscal years end June 30
+- {year: 2017, revenue: 25.9, net_income: 2.2, dividends: 0, buybacks_net: 0, equity_end: 19.1, capex: 0.62, sbc: 0.5}
+- {year: 2018, revenue: 28.3, net_income: 1.8, dividends: 0, buybacks_net: 0, equity_end: 22.6, capex: 0.53, sbc: 0.9}
+- {year: 2019, revenue: 31.3, net_income: 2.0, dividends: 0, buybacks_net: 0, equity_end: 25.7, capex: 1.33, sbc: 0.9}
+- {year: 2020, revenue: 32.5, net_income: 4.2, dividends: 0, buybacks_net: 0, equity_end: 30.2, d_and_a: 0.74, capex: 0.84, sbc: 0.9}   # includes $0.9M of virus relief money
+- {year: 2021, revenue: 35.8, net_income: 2.4, dividends: 0, buybacks_net: 1.1, equity_end: 32.4, d_and_a: 0.61, capex: 0.29, sbc: 1.0}
+- {year: 2022, revenue: 41.7, net_income: 2.3, dividends: 0, buybacks_net: 1.4, equity_end: 34.2, d_and_a: 0.63, capex: 1.43, sbc: 1.0}
+- {year: 2023, revenue: 48.1, net_income: 3.2, dividends: 0, buybacks_net: 0.2, equity_end: 37.7, d_and_a: 0.61, capex: 1.65, sbc: 0.7}
+- {year: 2024, revenue: 54.7, net_income: 5.2, dividends: 0, buybacks_net: 0.3, equity_end: 44.5, d_and_a: 0.84, capex: 0.29, sbc: 1.7}
+- {year: 2025, revenue: 64.0, net_income: 7.5, dividends: 0, buybacks_net: 10.0, equity_end: 43.2, d_and_a: 1.17, capex: 0.26, sbc: 3.1}
+- {year: 2026, revenue: 73.8, net_income: 11.3, dividends: 0, buybacks_net: 3.9, equity_end: 54.0, d_and_a: 1.08, capex: 1.25, sbc: 2.7}
 
 assumptions:
-  normalized_owner_earnings: 10.5   # UNLEVERED [Inference]. Last-12-month operating income ~$14.7M (FY2026 $13.9M + Q1 FY27 $3.5M
-                                    # - Q1 FY26 ~$2.7M) x (1 - 24% tax) = ~$11.2M; trimmed because receivables keep rising
-                                    # (Q1 operating cash flow only $0.4M). Stock pay already a cost.
+  normalized_owner_earnings: 10.1   # [Inference] last four quarters' sales 75.6 x 18% x (1 - 25.5% tax); 18% = last year's 18.8% less ~1 point for the new CEO's awards
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.24
-  growth_1_5: 0.10                  # [Inference] revenue +11-18% the last 5 quarters, slowing
-  growth_6_10: 0.06
+  tax_rate: 0.255
+  growth_1_5: 0.08
+  growth_6_10: 0.05
   terminal_growth: 0.03
   discount_rate: 0.10
-  reinvestment_roic:
-  payout_ratio: 0.8                 # no dividend; buybacks
+  reinvestment_roic: 0.40           # each new dollar of sales ties up 33 cents and earns ~13 cents after tax
+  payout_ratio: 0.8
   holding_years: 5
   exit_ev_oe: 15
-  margin_of_safety: 0.40
+  intrinsic_value_override: 20.53   # three weighted cases, data/cases_2026-12-29.py
+  expected_return_override: 0.092   # base case; 4.8% weak, 11.1% good
+  margin_of_safety: 0.35
   buy_price_override:
