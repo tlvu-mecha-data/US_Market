@@ -1,4 +1,4 @@
-<!-- Text for a new Claude Doc. None existed on 2026-12-25. -->
+<!-- Text of the Claude Doc https://claude.ai/artifact/UWtfs119AUCrgowNg31Spu -->
 # Pinnacle Financial (PNFP): 10-year deep dive
 
 Dec 25, 2026

@@ -4,6 +4,7 @@
   releases, Nov 19 2026 8-K, 2026 proxy and vote, Q3 call, Shoe Station releases. Famous Footwear profit went $124M (2023) → $13M (last 12
   months). $55.6M of 2026 operating profit is a one-time tariff refund. Brands bought for $793M in ten years, about $385M written off.
   Normal operating profit $95M, but the honest range is $50–150M. Watch $7.47 → Too hard for now, reference $3.60.
+- Claude Doc made 2026-12-29: https://claude.ai/artifact/BcBm6FiR8ZhJYPRK5SamNh
 - TODO next check: mid-March 2027: 2027 forecast, plan for Famous Footwear and Stuart Weitzman, Dr. Scholl's licence renewal, bank line.
 
 - 2026-12-22 (Duet): Webull annual income, balance sheet and cash flow FY2020-FY2026 (years to ~Jan 31); quarterly income to Q3 2026 (Oct 31, 2026) and balance sheet; snapshot price $8.97 (Dec 21 close, 52-week range $8.38-$15.00).

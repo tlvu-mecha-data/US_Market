@@ -7,4 +7,4 @@
   Traps in the filings: the "net charge-offs" table (0.4%) disagrees with the audited notes (4-5%); the uninsured-deposit table lists nearly all time deposits; the FY2024 20-F says 37.5M shares went to staff in 2023, but the share count rose only 0.4M (401.8M to 402.2M);
   2022 write-offs are not comparable; card write-offs moved from 360 to 330 days in Q2 2026. Six old Banco Inter shares = one INTR share.
   Next check: Q4 2026 results, about mid-February 2027: loans over 90 days late, cost of risk, growth, cost of deposits, tax rate.
-- No Claude Doc yet: text in `claude_doc_draft.md`, to be made after the daily limit resets (2026-12-26 00:00 UTC).
+- 2026-12-29: Claude Doc made from `claude_doc_draft.md`: https://claude.ai/artifact/TcHogiCQqT7YsBAYneMnqD

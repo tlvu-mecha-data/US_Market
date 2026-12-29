@@ -1,6 +1,6 @@
-# Text for a new Claude Doc
+# Text of the Claude Doc (https://claude.ai/artifact/T62RBxgbE9222fXUYvqKHb)
 
-> No Doc exists yet. Name: "Kayne Anderson BDC (KBDC): Watch, buy price $8.25".
+> In the Doc since Dec 29, 2026. Name: "Kayne Anderson BDC (KBDC): Watch, buy price $8.25".
 
 # Kayne Anderson BDC (KBDC) deep dive
 

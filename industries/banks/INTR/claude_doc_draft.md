@@ -1,5 +1,4 @@
-<!-- Text for the Claude Doc. On 2026-12-25 the shared daily limit (100 new Docs) was used up; it resets 2026-12-26 00:00 UTC (5 PM Denver, Dec 25).
-     No INTR Doc existed (artifact list searched to its end for "INTR"; not on the lane's list in portfolio/docs_fin_midsmall.md). Make one Doc from the text below, then put its link in research.md and notes.md. -->
+<!-- Text of the Claude Doc made 2026-12-29: https://claude.ai/artifact/TcHogiCQqT7YsBAYneMnqD -->
 # Inter & Co (INTR): 10-year deep dive
 
 Dec 25, 2026
