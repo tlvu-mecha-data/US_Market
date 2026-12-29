@@ -1,5 +1,4 @@
-<!-- Text for the Claude Doc. On 2026-12-25 the shared daily limit on new Docs was used up; it resets 2026-12-26 00:00 UTC (5 PM Denver, Dec 25).
-     No Doc for On Holding was found on 2026-12-25. Make one Doc from the text below, then put its link in research.md and notes.md. -->
+<!-- Text of the Claude Doc made 2026-12-29: https://claude.ai/artifact/MAvBW8m8ojjzoC8yWiw8wC -->
 # On Holding (ONON): full deep dive
 
 Dec 25, 2026
@@ -60,7 +59,7 @@ Most of the gain went into new stores and marketing. Without the refund, third-q
 
 ## What it is worth
 
-| Case | Sales in 2031 | Operating margin | Value a share | Buy price |
+| Case | Sales in 2031, francs | Operating margin | Value a share | Buy price |
 |---|---|---|---|---|
 | Weak: the brand cools like Hoka | 4.4 billion | 9% | $11.64 | $7.56 |
 | **Base: growth fades from 14% to 9%** | **6.0 billion** | **14.5%** | **$26.51** | **$17.23** |
