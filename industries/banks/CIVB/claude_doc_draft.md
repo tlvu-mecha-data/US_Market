@@ -15,7 +15,7 @@ Civista has $4.3B of assets and 44 branches in Ohio, southeast Indiana and north
 - **Offices:** about $202M, few of them in city centers. Hotel and apartment loans and the biggest borrowers are not published.
 - **Deposits:** $3.5B. 21% costs nothing, 20% is above the insured limit, 9% is bought from brokers. Towns and schools hold 15%.
 - **Tax refunds:** a side business worth about $2.4M a year plus a lot of free deposits. The bank chose to end it on Jan 1, 2024.
-- **Leasing:** bought for $46.5M in 2022. The sellers missed their targets, its profit is not published, and 19% of the leases are now graded weak.
+- **Leasing:** bought for $46.5M in 2022. The sellers lost the shares that depended on results, its profit is not published, and 19% of the leases are now graded weak.
 
 ## Ten years of results
 
@@ -51,7 +51,7 @@ About **$2.60 a share**. The last twelve months showed $2.79, or about $2.95 wit
 
 ## The 2025 share sale and purchases
 
-- **Share sale:** 3.8M shares at $21.25 in July 2025, 14% below the market price the day before. With the shares paid for Farmers Savings Bank, the count rose 34%.
+- **Share sale:** 3.8M shares at $21.25 in July 2025, 14% below the last market price. With the shares paid for Farmers Savings Bank, the count rose 34%.
 - **Farmers Savings Bank:** $66.8M, about 1.08 times its net assets. A fair price for cheap deposits. Together the two steps cost about 3% of tangible book per share.
 - **Next:** on Dec 14, 2026 it agreed to buy Farmers Financial in Kentucky for $33.75M in cash. No new shares. It expects 10% more profit per share by 2028. We leave that out for now.
 

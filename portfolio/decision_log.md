@@ -6055,7 +6055,7 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Main finding: profit per share $2.63 in 2021 and ~$2.60 normal now, after $9.60 a share kept, three purchases and a third more shares. 10 cents per kept dollar since 2015.
 - July 2025 share sale: 3.79M shares at $21.25, 14% under the last close. With Farmers Savings Bank (1.08x net assets, a fair price) it cost ~3% of tangible book per share.
 - Loans graded weak or on watch: $85M (2024), $126M (2025), $147M (Sep 2026), 4.5% of loans. One late property loan ~$7.9M. Written off so far: almost nothing.
-- Leasing ($46.5M, 2022): sellers missed their targets, profit not published, 19% of leases graded weak.
+- Leasing ($46.5M, 2022): sellers lost their result-based shares in 2024, profit not published, 19% of leases graded weak.
 - Stress test fails before the reserve ($99M against $74M; reserve $42M). 2008-13: ~6% of loans lost, dividend to zero.
 - Coming: Farmers Financial, Kentucky, $33.75M cash (signed Dec 14, 2026). Not in the base case; +10% a share by 2028 if the promise holds.
 - Orders: none open on the Federal Reserve, FDIC and Ohio lists (Dec 26 and 29).
