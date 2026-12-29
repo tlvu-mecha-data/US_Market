@@ -1,3 +1,4 @@
+<!-- Text of the Claude Doc made 2026-12-29: https://claude.ai/artifact/8WV2o3XpX3ZNAbAyTniVXW . Update that Doc, do not make another. -->
 # CarGurus (CARG): 10-year deep dive
 
 Dec 29, 2026

@@ -1,5 +1,6 @@
 # CARG notes
 
+- 2026-12-29 Claude Doc: https://claude.ai/artifact/8WV2o3XpX3ZNAbAyTniVXW
 - 2026-12-29 (Duet, full deep dive): 10-Ks FY2017-FY2025, 10-Q Sep 30, 2026, 2026 proxy, Q3 2026 call notes.
   US dealers flat since 2019 (26.3K to 26.4K), revenue per dealer +7.8% a year to $8,308 a quarter; US visitors -3% in Q3 2026 while ads rose.
   CarOffer cost ~$282M and is closed; controls failed in FY2022 and FY2023, fixed 2024. Normal profit $250M (25% of $1,000M), owner cash $187M.

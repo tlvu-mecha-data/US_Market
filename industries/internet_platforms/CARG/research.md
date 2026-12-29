@@ -13,6 +13,8 @@
 | ROE on start-of-year equity | 16.5% average 2021–2025; 28.8% in 2025 (36% without the closed CarOffer unit) |
 | Earned per $1 kept | about **35–48 cents** (it never paid a dividend), but from raising prices, not from what the kept money bought |
 
+> Claude Doc: https://claude.ai/artifact/8WV2o3XpX3ZNAbAyTniVXW
+>
 > Labels: **[Fact]** company filing or release · **[Inference]** our reasoning · **[Reference]** third party or call notes, not verified · **[Guess]** our assumption.
 > USD millions unless noted. Years end Dec 31. Figures for 2023–2025 leave out CarOffer, the wholesale unit closed on Dec 31, 2025, unless noted.
 
