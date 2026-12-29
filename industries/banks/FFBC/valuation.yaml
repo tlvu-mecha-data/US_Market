@@ -1,25 +1,34 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = book value per share (no preferred stock since 2010). USD; price USD/share.
 ticker: FFBC
 name: First Financial Bancorp.
 industry: banks
 type: financial
 status: watch
 too_hard_reason: ''
-risk: low
+risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
-notes: 'TTM EPS $2.85 (9.2x), book $27.39/share (0.96x; no preferred stock), dividend ~$1.00 (3.9%). ROE on start-of-year book 6.9-11.9% 2016-25 (~10%); EPS $1.43 (2016) to $2.66 (2025). Book per share
-  rose sharply in 2018 with the MainSource deal. Filing check (Q3 2026 10-Q, Dec 22): nine-month EPS $2.21 vs $2.02; equity $2.88bn on 105.2m shares (about 6m new shares for the Westfield and BankFinancial
-  purchases, completed in 2026; BankFinancial gave a $12m bargain-purchase gain); unrealized bond losses in book widened to $387m from $190m, so book would be ~$3.70/share higher without them; goodwill
-  and intangibles $1.24bn (tangible book ~$15.65/share); credit impairments on securities $8.3m. Buy price unchanged.'
+updated: '2026-12-29'
+source: 10-K FY2007, FY2010-FY2025, 10-Q Q3 2026, results releases and calls Q4 2025-Q3 2026, proxy 2026, Finward merger prospectus Sep 2026 (sec.gov); FDIC bank data 2005-2026; Federal Reserve notices; Webull price
+notes: 'Full 10-year deep dive 2026-12-29 (Duet). Edited by hand; do not regenerate.
+  ROA is the lead measure. Bank-level ROA (FDIC) averaged 1.42% in 2016-25 against 1.09% for US banks of $10-50bn, never under 1.14%; company level without one-time items and purchase income ~1.29%. Normal now 1.39% at company level. US_Market comparison: Strong, 24th of 79 US banks of $10-100bn, middle year 1.27%, worst 1.02%.
+  Normal EPS $2.95 against $2.85 reported in the last 12 months and $3.36 a year at the pace of Q3 2026 without one-time items: Q3 interest income less ~$18M a year of purchase income and less $13.5M to bring the margin back to its 2018-25 average, fees $302M, costs $618M, loan losses 0.28% plus reserves for 4% growth, tax 19.5%.
+  Book used $27.10 = equity $2,881.5M at 2026-09-30 over 105.19M shares ($27.39) less $0.29 a share, our guess at the loss still to come on $143M of named problems. Bond losses are already out of book except $5M. Tangible book $15.65. Normal ROE 10.9%. Retention 65% (dividend $1.04).
+  Exit P/B 1.05x = 9.6 times normal profit; its own year ends 2018-25 averaged about 1.0x.
+  Margin of safety 30% (was 25%): one $78M property borrower in trouble, a $28M bankruptcy after quarter end, $37M still owed from a 2024 currency trade, three bank purchases in 14 months.
+  Finward (about 5.87M new shares, closing expected 1 Jan 2027) is not in the base case.'
 market:
   price: 26.59  # USD per share
   price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 105.2
 history:
+- year: 2015
+  revenue: null
+  net_income: 1.21
+  dividends: 0.64
+  buybacks_net: null
+  equity_end: 13.13
 - year: 2016
   revenue: null
   net_income: 1.43
@@ -40,8 +49,8 @@ history:
   equity_end: 21.23
 - year: 2019
   revenue: null
-  net_income: 2.0
-  dividends: 0.9
+  net_income: 2.00
+  dividends: 0.90
   buybacks_net: null
   equity_end: 22.82
 - year: 2020
@@ -58,7 +67,7 @@ history:
   equity_end: 23.99
 - year: 2022
   revenue: null
-  net_income: 2.3
+  net_income: 2.30
   dividends: 0.92
   buybacks_net: null
   equity_end: 21.51
@@ -70,23 +79,26 @@ history:
   equity_end: 23.84
 - year: 2024
   revenue: null
-  net_income: 2.4
-  dividends: 0.93
+  net_income: 2.40
+  dividends: 0.94
   buybacks_net: null
   equity_end: 25.53
 - year: 2025
   revenue: null
   net_income: 2.66
-  dividends: 0.96
+  dividends: 0.98
   buybacks_net: null
   equity_end: 28.11
 financial:
-  bvps: 27.39
-  sustainable_roe: 0.1
-  retention: 0.6
+  bvps: 27.10  # USD: 27.39 at 2026-09-30 less $0.29 for our guess at the loss on three named problem loans
+  sustainable_roe: 0.1089
+  eps_normalized: 2.95
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  retention: 0.65
   terminal_growth: 0.03
-  discount_rate: 0.1
-  exit_pb: 1.1
+  discount_rate: 0.10
+  exit_pb: 1.05
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.25
+  target_return: 0.20
+  margin_of_safety: 0.30

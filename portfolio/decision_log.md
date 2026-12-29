@@ -6142,3 +6142,19 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a bank won't name a big problem borrower, search local court news for the bank's name.
 - To learn from: if ROA holds at 1.3% through 2028 with losses under 0.10%, we were too careful by ~$2-3.
 - Review: late January 2027 (Q4 results): the development loan, new problem borrowers, costs.
+
+## 2026-12-29 — FFBC (First Financial Bancorp, Cincinnati) — full 10-year deep dive (Duet): Watch, buy $19.82 → $19.57, wait
+
+- Price $26.59 (Dec 28 close), 36% above. Value $32.05 (bear $22.89, bull $38.17), MOS 30% (was 25%), about 12% a year expected.
+- ROA first: 1.42% a year over 2016-25 at the bank (low 1.14%), fourth of 13 similar banks, against 1.09% for US banks of $10-50B. Company level 1.28%, Strong. No loss year in 2008-12, but 2009 was near zero without a one-time $213M gain. Normal now 1.39%.
+- Why the price hardly moved: normal profit $2.95 a share, not $2.74; against that a sale at 1.05x book, not 1.10x, and $0.29 a share off book for three problem loans.
+- Main finding: a good ROA that does not reach each share. Profit is 3.6 times that of 2015, profit per share 2.3 times. Share count +71%, ~+80% with Finward. 13 cents per kept dollar since 2015, 7 since 2018.
+- Problems: one property borrower with $78.3M marked weak in Q3 2026; a $28.0M company loan bankrupt after quarter end, probably the same owners (inference); $37M still owed by a currency client since 2024.
+- Purchases: MainSource (2018) worked. Westfield, BankFinancial and Finward in 14 months are not judged yet. Finward earns 0.54% on assets.
+- Stress test passes barely ($417M against $431M; reserve $210M on top).
+- Orders: none open on the Federal Reserve and FDIC lists (Dec 29); two Fed notices are about former employees. Ohio's list not found.
+- Lesson: bank-level ROA (FDIC) and company-level ROA differ by the parent's debt. Compare like with like.
+- Lesson: read the subsequent-events note. The $28M bankruptcy is only there.
+- Lesson: a merger contract states whether the buyer and seller are under a regulator's agreement. Good evidence next to the public lists.
+- To learn from: if profit per share passes $3.60 in 2028, we were too careful.
+- Review: late January 2027 (Q4 results): the two troubled loans, the $37M, Finward's closing.
