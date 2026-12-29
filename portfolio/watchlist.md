@@ -461,7 +461,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ITRN](../industries/business_services/ITRN/research.md) | business_services | neutral | $52.74 | 2026-12-28 | $51.37 | **$35.96** | 46.7% above | 2.7% above | — | — | EV/OE 17.0x | 2026-12-23 |
 |  | [BANF](../industries/banks/BANF/research.md) | banks | neutral | $98.03 | 2026-12-28 | $89.10 | **$66.82** | 46.7% above | 10.0% above | 15.5% | 21.7% | P/B 1.65x | 2026-12-22 |
 |  | [CG](../industries/asset_managers_brokers/CG/research.md) | asset_managers_brokers | neutral | $37.15 | 2026-12-28 | $38.95 | **$25.32** | 46.7% above | 4.6% below | 31.6% | 25.1% | EV/OE 16.7x | 2026-12-25 |
-|  | [USLM](../industries/materials/USLM/research.md) | materials | tailwind | $104.13 | 2026-12-28 | $101.32 | **$70.92** | 46.8% above | 2.8% above | 21.9% | 39.9% | EV/OE 20.6x | 2026-12-22 |
 |  | [WRB](../industries/insurance/WRB/research.md) | insurance | neutral | $74.90 | 2026-12-28 | $67.98 | **$50.99** | 46.9% above | 10.2% above | 20.4% | 28.6% | P/B 2.90x | 2026-12-22 |
 |  | [UMC](../industries/semiconductors/UMC/research.md) | semiconductors | tailwind | $12.63 | 2026-12-28 | $13.21 | **$8.58** | 47.1% above | 4.4% below | 18.3% | -12.6% | EV/OE 15.1x | 2026-12-22 |
 |  | [ONTO](../industries/semiconductors/ONTO/research.md) | semiconductors | tailwind | $175.00 | 2026-12-28 | $169.73 | **$118.81** | 47.3% above | 3.1% above | — | -15.8% | EV/OE 24.3x | 2026-12-22 |
@@ -907,6 +906,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WLKP](../industries/materials/WLKP/research.md) | materials | neutral | $19.76 | 2026-12-28 | $15.62 | **$10.94** | 80.7% above | 26.5% above | 22.5% | — | EV/OE 12.6x | 2026-12-22 |
 |  | [CHKP](../industries/software/CHKP/research.md) | software | tailwind | $186.31 | 2026-12-28 | $147.28 | **$103.10** | 80.7% above | 26.5% above | 28.9% | — | EV/OE 22.3x | 2026-12-18 |
 |  | [CSWC](../industries/asset_managers_brokers/CSWC/research.md) | asset_managers_brokers | neutral | $23.71 | 2026-12-28 | $18.72 | **$13.10** | 80.9% above | 26.7% above | 9.4% | -2.5% | P/B 1.42x | 2026-12-23 |
+|  | [USLM](../industries/materials/USLM/research.md) | materials | tailwind | $102.00 | 2026-12-29 | $80.52 | **$56.36** | 81.0% above | 26.7% above | 21.9% | 39.9% | EV/OE 23.2x | 2026-12-29 |
 |  | [ALLE](../industries/building_construction/ALLE/research.md) | building_construction | neutral | $182.16 | 2026-12-28 | $143.70 | **$100.59** | 81.1% above | 26.8% above | — | 13.8% | EV/OE 22.9x | 2026-12-22 |
 |  | [PPG](../industries/materials/PPG/research.md) | materials | headwind | $117.24 | 2026-12-28 | $92.46 | **$64.72** | 81.1% above | 26.8% above | 20.0% | 24.6% | EV/OE 19.2x | 2026-12-21 |
 |  | [NTNX](../industries/software/NTNX/research.md) | software | tailwind | $50.19 | 2026-12-28 | $39.58 | **$27.70** | 81.2% above | 26.8% above | — | — | EV/OE 36.6x | 2026-12-22 |

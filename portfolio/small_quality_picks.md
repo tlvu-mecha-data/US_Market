@@ -38,6 +38,8 @@ cheapest, but its advantage is the least proven.
 
 ## 1. US Lime & Minerals (USLM)
 
+> **Full study done 2026-12-29:** very good business; wait. Fair value $81, buy price $56.36. See `industries/materials/USLM/research.md`.
+
 - **Advantage:** limestone next to its own kilns in Texas, Arkansas and Oklahoma. Lime is heavy and cheap, so far-away plants can't
   compete [Inference]. New kilns are hard to permit, and three companies hold over two-thirds of North American capacity
   [Fact: 10-K FY2025].

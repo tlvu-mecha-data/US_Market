@@ -7,26 +7,26 @@ industry: "materials"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # small lime producer (Texas, Arkansas, Oklahoma, Colorado); controlled by one holder [Reference]; no debt
+risk: medium               # very good business, but five sites, Texas-heavy, prices at a peak, one family holds 61.6% and the cash is not paid out
 tailwind: tailwind
-updated: '2026-12-22'
-source: "Webull annual statements FY2016-FY2025 and quarters to Q3 2026 (data.sec.gov blocked); Webull price"
-notes: "Deep dive 2026-12-21 (Duet thread). 5-for-1 split in 2024 [Reference]; per-share figures before 2018 in Webull are pre-split. Only ~10.8M of 28.7M shares trade freely per Webull, so one holder controls most of the company [Inference; Reference for who]."
+updated: '2026-12-29'
+source: "10-Ks FY2015-FY2025 and 10-Qs 2026 on sec.gov; Webull annual statements; Webull price"
+notes: "Full ten-year study 2026-12-29 (Duet). Fair value $81, buy $56. Lime prices rose 46% in 2023-25 while cost per ton rose about 8%, so normal profit is set below today's. Spare cash counted at 70% because only 16% of ten years of profit was paid out and one family holds 61.6%."
 
 market:
-  price: 104.13  # USD per share
-  price_date: "2026-12-28"
-  price_source: "Webull close"
-  diluted_shares_m: 28.78   # shares outstanding 30 Sep 2026 (Webull)
+  price: 102.00  # USD per share
+  price_date: "2026-12-29"
+  price_source: "Webull, during the day"
+  diluted_shares_m: 28.83   # 28.78 diluted (Q3 2026) plus a little for the yearly share grants
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
   lease_liabilities: 0
-  cash: 439
+  cash: 439.2
   short_term_investments: 0
-  operating_cash_needed: 20
+  operating_cash_needed: 146  # $20M to run the business + $126M: the other $419M is counted at 70 cents a dollar [Guess]
   minority_interest: 0
   non_operating_assets: 0
 
@@ -43,20 +43,21 @@ history:
   - {year: 2025, revenue: 373, net_income: 134.3, dividends: 6.9, buybacks_net: 2.5, equity_end: 630.8, d_and_a: 25.2, capex: 62.7, sbc: , interest_expense: , other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 125  # UNLEVERED [Inference]: TTM operating profit $157M x (1 - 21.5% tax) = $123M + D&A ~$26M - sustaining capex
-                                  # ~$25M (2025-26 capex ~$63-70M includes new kiln capacity) = ~$124M; interest on the $439M cash left out
-                                  # (cash counted separately).
+  normalized_owner_earnings: 114  # UNLEVERED [Inference]: normal operating profit $145M (latest 12 months $157M, less ~8% for new Texas
+                                  # kilns, diesel and the new kiln's depreciation) x (1 - 21.6% tax). Upkeep spending = depreciation (~$29M).
+                                  # Interest on cash (~$14M a year) is left out; share pay stays in as a cost.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.215
-  growth_1_5: 0.08                # [Inference] revenue +18%/yr 2020-25 mostly from price; new capacity; slower ahead
-  growth_6_10: 0.06
+  tax_rate: 0.216
+  growth_1_5: 0.06                # [Inference] about 3% volume + 3% price; 2015-22 prices rose ~2.7% a year, volume ~5% with two purchases
+  growth_6_10: 0.05
   terminal_growth: 0.03
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.50
+  payout_ratio: 0.80
   holding_years: 5
-  exit_ev_oe: 18                  # [Guess] below today's ~20x
+  exit_ev_oe: 16.5                # about 13x operating profit, its middle year-end level 2016-25
+  expected_return_override: 0.049 # base case with cash at full value; the cash is not paid out, so the tool's own figure is too high
   margin_of_safety: 0.30
   buy_price_override:

@@ -6182,3 +6182,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: a merger contract states whether the buyer and seller are under a regulator's agreement. Good evidence next to the public lists.
 - To learn from: if profit per share passes $3.60 in 2028, we were too careful.
 - Review: late January 2027 (Q4 results): the two troubled loans, the $37M, Finward's closing.
+
+## 2026-12-29 — USLM (United States Lime & Minerals) — full ten-year study (Duet), first of the small quality companies: Watch, very good business, buy $68.73 → $56.36, wait
+
+- Price $102.00 (Dec 29, during the day), 27% above fair value of $81 (weak $54, good $102). MOS 30%, about 5% a year in the base case, 11% in the good one, -3% in the weak one.
+- Why the business is very good: kilns beside its own stone (223M tons, 70 years in Texas), few sellers, no debt, no loss year. In 2009 lime sales fell 12.5% and lime gross profit rose 34%.
+- Why wait: prices rose 46% in 2023-25 while cost per ton rose ~8%; that explains all of the profit jump. Prices are up only 1.3% in 2026 and profit is flat. Lhoist North America (Martin Marietta since August) is adding two kilns at Clifton, ~40 miles from US Lime's main plant.
+- Why the number is lower ($70.92 was the old study's price without the 20%-a-year test, dropped the same day): normal operating profit $145M, not $157M; growth 6% then 5%, not 8% then 6%; spare cash at 70 cents a dollar.
+- Owners: $311M of ten years' $720M operating cash piled up; 16% of profit paid out; the Doumet family holds 61.6%; CEO bonus maxes out at $120M EBITDA against $196M earned.
+- Kept money: 37 cents a dollar since 2016, 27 cents before the price jump. Passes, but new money mostly goes into the bank.
+- Lesson: split profit growth into price, volume and cost per ton before calling a margin normal. And look up what the nearest rival is building: the air permit files of the state show it.
+- To learn from: if operating profit passes $165M in the 12 months to September 2027 with prices up 3% or more, this was too careful.
+- Interested earlier, near $81, if prices hold through 2027 with the new Texas kilns running, or if the company starts paying out its cash.
+- Review: Q4 2026 results, February 2027.

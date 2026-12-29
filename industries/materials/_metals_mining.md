@@ -140,7 +140,7 @@ Backup names, done after the picks (2026-12-21):
 
 | Ticker | Status | Buy price | Close | Expected return/yr | Note |
 |---|---|---|---|---|---|
-| USLM | Watch | $68.94 | $103.72 | ~8% | lime; no debt; passes both tests; controlled company |
+| USLM | Watch | $56.36 (full study 2026-12-29; was $68.94) | $102.00 on Dec 29 | ~5% | lime; very good business; prices +46% in 2023-25 have stopped rising; Lhoist adds kilns ~40 miles away; cash not paid out |
 | RS | Watch | $157.04 | $406.31 | ~−1% | service centres; 20c fails |
 | STLD | Watch | $79.13 | $215.50 | ~−0.5% | mini-mills; 20c fails |
 | FNV | Watch | $66.27 | $251.72 | ~−8% | royalties, no debt; Cobre Panama |
