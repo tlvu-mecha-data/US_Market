@@ -60,7 +60,7 @@
 
 **What do the generics earn alone?** $116M in nine months before head-office costs, 36.4% of sales, down from 41.2% a year earlier. That year had a six-month head start on one constipation drug (prucalopride). Without launches they shrink: in 2019 trouble with three products cost about $21M of gross profit. [Fact]
 
-**Ten years from now?** The generics will probably be there, larger or smaller. Cortrophin should still sell, but at what price, and to how many, is up to insurers. Iluvien's US patent ends in August 2027. The Harmony royalty mostly ends when copies of Wakix arrive, expected in January 2030. [Inference]
+**Ten years from now?** The generics will probably be there, larger or smaller. Cortrophin should still sell, but at what price, and to how many, is up to insurers. Iluvien's US patent ends in August 2027. The Harmony royalty mostly ends when copies of Wakix arrive, which Harmony expects in early 2030 unless it loses a court case due by mid-February 2027. [Inference]
 
 ## 2. The industry now: in favor
 
@@ -190,7 +190,8 @@ If Emcitate turned out to be worth nothing, our fair value would drop from about
 5. **One supplier** each for Cortrophin's ingredient and filling.
 6. **Iluvien:** US patent to August 2027, yet its rights are written off over 12 years. A write-down is likely if sales don't grow. [Inference]
 7. **Three customers** were 53% of 2025 sales.
-8. **Claims:** a false-advertising suit over a thyroid drug and ranitidine cases. No government inquiry is named. Four products are sold without FDA approval ($18M in nine months). [Fact]
+8. **Copies of Wakix as early as 2027.** One maker, AET, is still fighting Harmony in court. A hearing is set for January 26, 2027 and rulings are expected by mid-February. If AET wins, ANI could lose most of its ~$38M yearly royalty about three years early, worth about $3 a share. [Fact: Harmony's Q3 2026 release and call; our sum]
+9. **Claims:** a false-advertising suit over a thyroid drug and ranitidine cases. No government inquiry is named. Four products are sold without FDA approval ($18M in nine months). [Fact]
 
 ## 9. Fair value
 
@@ -223,14 +224,13 @@ Script: `data/cases_2026-12-29.py`. Each part is valued by itself. Stock pay cou
 - Two years in which the rare-disease segment's profit, without Harmony, grows as fast as its sales.
 - Net debt back under 1.5 times EBITDA with no new shares, or a price under about $40.
 
-**Next look:** Q4 2026 results and the 2027 forecast, about late February 2027.
+**Next look:** the Wakix ruling, by mid-February 2027, then Q4 2026 results and the 2027 forecast, about late February 2027.
 
 ## 10. What we could not read or check
 
 - Management's explanations in the 10-Ks for 2015-2023. We read the business sections, accounts and year-end releases for those years; for 2024, 2025 and the Q3 2026 10-Q we read the explanations too.
 - What Cortrophin earns by itself. ANI doesn't publish it; our $95M is an estimate from the segment.
 - Rivals' own reports: their figures come from Webull and our earlier files.
-- How the court fight over copies of Wakix ended. If copies came before 2030, the royalty would end sooner (about $1.20 a share a year after tax).
 - Confirmation that the Egetis payment went through on December 29. The offer was final on December 21.
 - Emcitate's US price is from a call transcript, and discounts aren't known.
 
@@ -238,4 +238,5 @@ Script: `data/cases_2026-12-29.py`. Each part is valued by itself. Stock pay cou
 
 - ANI: 10-Ks FY2015-FY2025, 10-Q Q3 2026, proxy 2026, 8-Ks on Alimera, Novitium, the notes, Egetis (Nov 5 and Dec 21, 2026), Q4 releases, 2026 call transcripts.
 - Mallinckrodt and Keenova releases and 10-Ks for Acthar; Medicare Part D spending data; coverage policies of Cigna, Aetna, UnitedHealthcare, Humana and Express Scripts; Egetis interim report Q3 2026.
+- Harmony Biosciences: Q3 2026 release and call (Wakix court case).
 - Prices and rivals: Webull, Dec 29, 2026, during the day.

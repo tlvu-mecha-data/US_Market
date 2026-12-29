@@ -23,7 +23,7 @@
 - Management: Cortrophin and Novitium were good purchases, Alimera was not ($419M for sales of $75M against ~$105M promised). About $1,470M spent on purchases since 2015 against $640M of cash earned.
 - Lesson: when a company's profit is "adjusted", rebuild it: take off stock pay, one-time license money and what it spends each year to replace fading drugs. And check the news of the last two weeks for a big purchase.
 - To learn from: if Cortrophin passes $900M by 2030 with insurers still paying and Emcitate finds 200 patients, this was too careful; that is worth $115 to $168.
-- Review: Q4 2026 results and the 2027 forecast, about late February 2027.
+- Review: the court ruling on copies of Harmony's Wakix by mid-February 2027 (about $3 a share for ANI), then Q4 2026 results and the 2027 forecast, late February.
 
 ## 2026-12-29 — FOR (Forestar) — full ten-year study (Duet), buy-zone list: Watch, average business, buy $20.75 → $14.78, wait
 
