@@ -15,7 +15,7 @@
 
 > Labels: **[Fact]** company filings or regulator data · **[Inference]** our reasoning · **[Reference]** third party, not verified ·
 > **[Guess]** an assumption we chose. USD millions unless stated. All per-share figures are after the 3-for-2 split of January 2022.
-> No Claude Doc for this company was found; the text for one is in `claude_doc_draft.md`.
+> Claude Doc: https://claude.ai/artifact/BZdJ5Yv3ZmjjsXn4FvK4b7 (text in `claude_doc_draft.md`)
 
 ## 0. Thesis summary
 
