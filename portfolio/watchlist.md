@@ -8,7 +8,7 @@ Rules: buy price = min(intrinsic value × (1 − margin of safety), highest pric
 adjusted by risk. ROE uses start-of-year equity; "$ per $1 retained" must be ≥ 20%.
 
 <!-- AUTO_TABLE:START -->
-_Generated 2026-12-26 by `tools/portfolio.py`. Do not edit between the markers._
+_Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 
 ### Holding
 
@@ -45,7 +45,6 @@ _Generated 2026-12-26 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BBDC](../industries/asset_managers_brokers/BBDC/research.md) | asset_managers_brokers | neutral | $8.27 | 2026-12-24 | $9.55 | **$6.21** | 33.2% above | 14.5% | 7.3% | -6.3% | P/B 0.76x | 2026-12-23 |
 |  | [CARG](../industries/internet_platforms/CARG/research.md) | internet_platforms | tailwind | $33.19 | 2026-12-24 | $39.99 | **$24.91** | 33.2% above | 12.2% | 16.6% | — | EV/OE 15.3x | 2026-12-18 |
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $20.10 | 2026-12-24 | $25.45 | **$15.08** | 33.3% above | 11.4% | 17.7% | 10.3% | EV/OE 9.9x | 2026-12-24 |
-|  | [CIVB](../industries/banks/CIVB/research.md) | banks | neutral | $24.69 | 2026-12-24 | $30.50 | **$18.47** | 33.7% above | 12.8% | 10.9% | 7.0% | P/B 0.93x | 2026-12-23 |
 |  | [CBSH](../industries/banks/CBSH/research.md) | banks | neutral | $45.22 | 2026-12-24 | $47.15 | **$33.82** | 33.7% above | 12.6% | 17.2% | 15.0% | P/B 1.61x | 2026-12-25 |
 |  | [FRME](../industries/banks/FRME/research.md) | banks | neutral | $33.32 | 2026-12-24 | $38.18 | **$24.85** | 34.1% above | 12.6% | 10.3% | 10.0% | P/B 0.90x | 2026-12-25 |
 |  | [FFBC](../industries/banks/FFBC/research.md) | banks | neutral | $26.65 | 2026-12-24 | $27.39 | **$19.82** | 34.5% above | 12.6% | 10.4% | 16.4% | P/B 0.97x | 2026-12-22 |
@@ -179,6 +178,7 @@ _Generated 2026-12-26 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LNG](../industries/energy/LNG/research.md) | energy | neutral | $314.60 | 2026-12-24 | $360.88 | **$215.34** | 46.1% above | 10.0% | — | — | EV/OE 12.2x | 2026-12-22 |
 |  | [ALG](../industries/industrial_machinery/ALG/research.md) | industrial_machinery | tailwind | $144.42 | 2026-12-24 | $176.40 | **$98.75** | 46.3% above | 11.2% | 13.0% | 6.1% | EV/OE 13.0x | 2026-12-22 |
 |  | [WSBC](../industries/banks/WSBC/research.md) | banks | neutral | $31.54 | 2026-12-24 | $28.72 | **$21.54** | 46.4% above | 11.7% | 6.5% | 7.7% | P/B 0.78x | 2026-12-22 |
+|  | [CIVB](../industries/banks/CIVB/research.md) | banks | neutral | $24.53 | 2026-12-28 | $26.51 | **$16.74** | 46.5% above | 10.7% | 10.9% | 7.0% | P/B 0.92x | 2026-12-29 |
 |  | [EIG](../industries/insurance/EIG/research.md) | insurance | neutral | $40.10 | 2026-12-24 | $39.08 | **$27.35** | 46.6% above | 11.5% | 7.4% | -24.6% | P/B 0.90x | 2026-12-23 |
 |  | [IIIN](../industries/materials/IIIN/research.md) | materials | neutral | $24.71 | 2026-12-24 | $27.20 | **$16.84** | 46.8% above | 9.4% | — | -141.8% | EV/OE 12.2x | 2026-12-22 |
 |  | [LRN](../industries/business_services/LRN/research.md) | business_services | neutral | $82.31 | 2026-12-24 | $106.45 | **$56.03** | 46.9% above | 9.8% | 19.6% | 33.5% | EV/OE 11.4x | 2026-12-21 |

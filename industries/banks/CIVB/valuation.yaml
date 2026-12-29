@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = COMMON book value per share (preferred stock of 2013-2019 left out). USD; price USD/share.
 ticker: CIVB
 name: Civista Bancshares, Inc.
 industry: banks
@@ -8,37 +8,45 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'TTM EPS $2.79 (8.7x), book $26.69/share (0.91x; equity $552.7m on 20.71m shares, no preferred); goodwill and intangibles $141.3m, so tangible book is ~$19.87/share (1.22x). Dividend $0.18 a quarter
-  (3.0%). ROE 9.5-13.1% in most years 2016-25 (9.9% in 2025), 5.9% in 2018 and 8.3% in 2024. 2026 quarters EPS $0.72, $0.69, $0.77. Shares rose from 15.4m (2024 average) to 20.7m after the 2025 purchase
-  of Farmers Savings Bank (systems converted Q1 2026, Q1 call) and other issuance; diluted shares were 11.0m in 2016, so growth came partly from share-funded deals. Unrealized securities losses $59.5m in
-  equity. Risk screen: CEO Dennis Shaffer retired Aug 2026, Chuck Parcher (bank president) took over; brokered funding cut by $276m over eight quarters (Q2 call); DA Davidson cut its target to $30 (Dec
-  15, 2026); no going-concern, merger, auditor or regulator items found in news; I did not read the 10-Q.'
+updated: '2026-12-29'
+source: 10-K FY2014-FY2025, 10-Q Q3 2026, results releases Q4 2025-Q3 2026, Q3 2026 call, merger releases Jul 2025 and Dec 2026, proxy 2026 (sec.gov and company site); Federal Reserve, FDIC and Ohio order lists; Webull price
+notes: 'Full 10-year deep dive 2026-12-29 (Duet). Edited by hand; do not regenerate.
+  Book used $26.69 = equity $552.7M at 2026-09-30 over 20.71M shares. All bonds are at market value, so bond losses are already out of book. Tangible book $19.87.
+  Normal EPS $2.60 against $2.79 reported in the last 12 months (about $2.95 without merger costs): Q3 2026 at a yearly rate, less FSB purchase income ($1.7M a year), less the higher rate on the $75M notes since 1 Dec 2026 ($2.2M a year), costs at the level management guided, loan losses 0.20% plus reserves for 4% growth, tax 18.5%.
+  Normal ROE 9.7% (reported average 10.3% a year on start-of-year common book 2016-25). Retention 72% (dividend $0.72).
+  Exit P/B 0.95x = 9.8 times normal profit; its own year-ends 2019-25 averaged about 0.93x.
+  Margin of safety 30% (was 25%): weak loans up from $85M to $147M since 2024, stress test fails before the reserve, new CEO, another purchase coming. The 20%-a-year rule sets the price.
+  The $33.75M cash purchase of Farmers Financial (Kentucky), announced 14 Dec 2026, is not in the base case.'
 market:
-  price: 24.69  # USD per share
-  price_date: "2026-12-24"
+  price: 24.53  # USD per share
+  price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 20.71
 history:
+- year: 2015
+  revenue: null
+  net_income: 1.17
+  dividends: 0.20
+  buybacks_net: null
+  equity_end: 13.12
 - year: 2016
   revenue: null
   net_income: 1.57
   dividends: 0.22
   buybacks_net: null
-  equity_end: 16.49
+  equity_end: 14.22
 - year: 2017
   revenue: null
   net_income: 1.28
   dividends: 0.25
   buybacks_net: null
-  equity_end: 18.09
+  equity_end: 16.39
 - year: 2018
   revenue: null
   net_income: 1.02
   dividends: 0.32
   buybacks_net: null
-  equity_end: 19.16
+  equity_end: 18.56
 - year: 2019
   revenue: null
   net_income: 2.01
@@ -47,7 +55,7 @@ history:
   equity_end: 19.78
 - year: 2020
   revenue: null
-  net_income: 2.0
+  net_income: 2.00
   dividends: 0.44
   buybacks_net: null
   equity_end: 22.02
@@ -59,7 +67,7 @@ history:
   equity_end: 23.75
 - year: 2022
   revenue: null
-  net_income: 2.6
+  net_income: 2.60
   dividends: 0.56
   buybacks_net: null
   equity_end: 21.29
@@ -68,7 +76,7 @@ history:
   net_income: 2.73
   dividends: 0.61
   buybacks_net: null
-  equity_end: 23.7
+  equity_end: 23.70
 - year: 2024
   revenue: null
   net_income: 2.01
@@ -80,14 +88,17 @@ history:
   net_income: 2.64
   dividends: 0.68
   buybacks_net: null
-  equity_end: 26.2
+  equity_end: 26.20
 financial:
-  bvps: 26.69
-  sustainable_roe: 0.11
-  retention: 0.74
+  bvps: 26.69  # USD, common, 2026-09-30
+  sustainable_roe: 0.0974
+  eps_normalized: 2.60
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  retention: 0.72
   terminal_growth: 0.03
-  discount_rate: 0.1
-  exit_pb: 1.0
+  discount_rate: 0.10
+  exit_pb: 0.95
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.25
+  target_return: 0.20
+  margin_of_safety: 0.30

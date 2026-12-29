@@ -6047,3 +6047,19 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read the September calls for the bought part of growth. The annual reports never give it.
 - To learn from: if own growth passes 4% for a year with purchases under $3B, we were too careful.
 - Review: Q2 FY2027 results, about March 18-20, 2027.
+
+## 2026-12-29 — CIVB (Civista Bancshares) — full 10-year deep dive (Duet): Watch, buy $18.47 → $16.74, wait
+
+- Price $24.53 (Dec 28 close), 47% above. Value $26.51 (bear $19.41, bull $34.14), MOS 30%, about 11% a year expected.
+- Why lower: normal profit $2.60 a share, not $2.94. Loan losses are ~0.06% now, we count 0.20%; $75M of notes went from 3.25% to a floating ~6.2% on Dec 1, 2026 ($0.09 a share); sale at 0.95x book, not 1.00x.
+- Main finding: profit per share $2.63 in 2021 and ~$2.60 normal now, after $9.60 a share kept, three purchases and a third more shares. 10 cents per kept dollar since 2015.
+- July 2025 share sale: 3.79M shares at $21.25, 14% under the last close. With Farmers Savings Bank (1.08x net assets, a fair price) it cost ~3% of tangible book per share.
+- Loans graded weak or on watch: $85M (2024), $126M (2025), $147M (Sep 2026), 4.5% of loans. One late property loan ~$7.9M. Written off so far: almost nothing.
+- Leasing ($46.5M, 2022): sellers missed their targets, profit not published, 19% of leases graded weak.
+- Stress test fails before the reserve ($99M against $74M; reserve $42M). 2008-13: ~6% of loans lost, dividend to zero.
+- Coming: Farmers Financial, Kentucky, $33.75M cash (signed Dec 14, 2026). Not in the base case; +10% a share by 2028 if the promise holds.
+- Orders: none open on the Federal Reserve, FDIC and Ohio lists (Dec 26 and 29).
+- Lesson: check when low-rate notes from 2020-21 reach their reset date; many banks sold 5-year fixed notes then.
+- Lesson: a proxy can divide holdings by a share count that includes treasury stock. Check against shares outstanding.
+- To learn from: if profit per share passes $3.20 in 2028 without new shares, we were too careful.
+- Review: January 28, 2027 (Q4 results): weak loans, the $7.9M loan, the margin.
