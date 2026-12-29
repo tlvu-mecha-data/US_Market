@@ -5,3 +5,4 @@
 - Trap: the profit fee is capped by three years of losses, so loan income looks better just when loans go bad. Redo it at a full 15%.
 - Trap: Webull uses a flat 71.1M shares for 2020-23, so its early per-share figures are wrong. Use the 10-K highlights.
 - Next: full-year results, late February or early March 2027.
+- 2026-12-29 (Duet): Claude Doc made: https://claude.ai/artifact/T62RBxgbE9222fXUYvqKHb

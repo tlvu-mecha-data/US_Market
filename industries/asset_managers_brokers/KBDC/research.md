@@ -13,7 +13,7 @@
 | ROE (start-of-year asset value) | 10.7% average 2022-2025; 2026 pace ~4.2% |
 | $ earned per $1 kept | Almost nothing was kept: paid $8.96 a share since 2021 and earned $9.76. No proof it passes |
 
-> Claude Doc: none yet (text ready in `claude_doc_draft.md`)
+> Claude Doc: https://claude.ai/artifact/T62RBxgbE9222fXUYvqKHb (made Dec 29, 2026, same text as `claude_doc_draft.md`)
 >
 > Labels: **[Fact]** company filings · **[Inference]** ours · **[Reference]** third party, not verified. USD millions unless noted. Calendar years.
 > "Asset value" is net asset value a share: what the fund says its holdings are worth, less debt. The fund is under six years old, so there is no ten-year record and none through a recession.
