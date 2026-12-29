@@ -91,7 +91,7 @@ assumptions:
   growth_1_5: 0.08              # [Guess] revenue grew 27% in Q3 2026, but owner earnings fell; conservative
   growth_6_10:                  # blank → average of growth_1_5 and terminal_growth
   terminal_growth: 0.03
-  discount_rate: 0.10           # for intrinsic value, not the 20% target
+  discount_rate: 0.10           # for intrinsic (fair) value
   reinvestment_roic:
   payout_ratio: 0.6             # [Guess] buybacks $67M of $178M OE in FY2025; $60M in 9M 2026
   holding_years: 5
@@ -111,5 +111,4 @@ assumptions:
 #   growth_1_5:                 # optional: EPS growth years 1–5 (for fast growers like AXP)
 #   growth_6_10:                # optional: blank → average of growth_1_5 and terminal_growth
 #   holding_years: 5
-#   target_return: 0.20
 #   margin_of_safety:
