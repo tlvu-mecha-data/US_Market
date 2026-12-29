@@ -3,7 +3,7 @@
 # eps_normalized = through-the-cycle ROE x BVPS (10-yr average ROE on start-of-year common equity, not 2025-26 levels).
 JPM: {name: JPMorgan Chase & Co., status: watch, risk: low, price: 304.23, shares: 2750, bvps: 140.22, roe: 0.15, eps: 21.0, g: 0.05, keep: 0.4, exit_pb: 1.9, mos: 0.25,
   note: "TTM EPS $23.84; 10-yr ROE 13.9% on book (worst 9.6%), ~17% on tangible book. Normal 15% x BVPS = $21.0."}
-BAC: {name: Bank of America Corporation, status: watch, risk: medium, price: 46.56, shares: 7600, bvps: 42.87, roe: 0.105, eps: 4.40, g: 0.05, keep: 0.4, exit_pb: 1.1, mos: 0.30,
+BAC: {name: Bank of America Corporation, status: rejected, risk: medium, price: 46.56, shares: 7600, bvps: 42.87, roe: 0.105, eps: 4.40, g: 0.05, keep: 0.4, exit_pb: 1.1, mos: 0.30,
   note: "TTM EPS $4.16; 10-yr ROE 9.3% (worst 6.8%), 10.4% in 2025. Normal 10.5% = $4.50, trimmed to $4.40. Below our 12% quality bar."}
 WFC: {name: Wells Fargo & Company, status: watch, risk: medium, price: 78.40, shares: 3100, bvps: 58.55, roe: 0.125, eps: 7.30, g: 0.05, keep: 0.35, exit_pb: 1.4, mos: 0.30,
   note: "TTM EPS $7.10; 10-yr ROE 11% (worst 2% in 2020, scandal years), 13.3% in 2025. Fed asset cap lifted June 2025 [Reference]. Normal 12.5% x BVPS = $7.3."}

@@ -1,7 +1,7 @@
 # Industry: Banks
 
 Wind: neutral  <!-- tailwind | neutral | headwind. Read by tools/new_company.py -->
-Updated: 2026-12-19
+Updated: 2026-12-29 (ROA review; study 2026-12-19)
 Valuation type: Financial (P/B tied to sustainable ROE, two-stage earnings model). Gates in `methodology/06_banks.md`.
 
 > **Verdict in one paragraph.** Banks are leveraged (equity only 7-13% of assets), so management's credit discipline is
@@ -13,6 +13,10 @@ Valuation type: Financial (P/B tied to sustainable ROE, two-stage earnings model
 > On through-the-cycle ROE, the closest to our 20% target is **Commerce (~16%, buy $36)**; ServisFirst looked closer (~19%)
 > until the full study of 2026-12-24 cut it to ~12% a year and a buy price of $25.07; then East West (~11%) and U.S. Bancorp (~13%). Citigroup and the troubled names go to the too
 > hard pile. Wind **neutral**: banks grow with the economy; fintech and stablecoins nibble at payments and deposits.
+
+> **ROA review, 2026-12-29.** Murphy's rule: judge banks on **long-term ROA**, not ROE. All 295 studied banks are compared in
+> [`roa_comparison.md`](roa_comparison.md): 57 Strong, 16 Uneven, 86 Average, 97 Weak. Strong among the names below: JPM, RF, PNFP, WAL (slipping),
+> FFIN, HOMB, IBOC, EWBC, SFBS, CBSH, BANF, WABC, CVBF, PB, CBU, PFBC, UNTY. BAC is now Rejected. Where text below argues from ROE, the ROA comparison wins.
 
 > Labels: **[Fact]** company filings or SEC data · **[Inference]** our own reasoning · **[Reference]** news or third party.
 > Numbers: SEC EDGAR companyfacts pulled 2026-12-19 by `data/peer_metrics.py` (43 banks; ROE on start-of-year common
@@ -123,7 +127,7 @@ Big banks first (JPM, BAC, WFC, USB, PNC), then the best regional and small/mid 
 | FFIN | $24 | **$18** | $25.23 | 1.97x | 12.3% | 25% | ROA 1.8% |
 | WFC | $85 | **$56** | $78.40 | 1.34x | 11.3% | 30% | Asset cap lifted 2025 |
 | PNC | $198 | **$138** | $199.09 | 1.27x | 10.5% | 30% | Ordinary ROE |
-| BAC | $47 | **$32** | $46.56 | 1.09x | 10.2% | 30% | Below 12% ROE bar |
+| BAC | $47 | none (was $32) | $47.23 (Dec 28) | 1.10x | 9.9% | 30% | **Rejected 2026-12-29**: ROA 0.86% in a middle year, 1%+ in only 3 of 10 years |
 | CFR | $120 | **$81** | $129.90 | 2.03x | 8.1% | 25% | Rate-sensitive |
 | JPM | $261 | **$185** | $304.23 | 2.17x | 7.6% | 25% | Best big bank |
 
