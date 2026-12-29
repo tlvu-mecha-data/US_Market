@@ -4,7 +4,7 @@ Updated 2026-12-26 00:35 UTC. Murphy, Dec 24: Docs for Watch names only. The sha
 
 Docs use the latest verdicts and buy prices in data/watchlist.csv, closest to the buy price first; a deep dive's claude_doc_draft.md is used where one exists. No Docs for Too hard, Rejected or companies left out by the safety check. EWBC, SPFI, USB, FSUN and COFS are left to their deep-dive threads.
 
-## Made (26)
+## Made (27)
 
 - APAM: https://claude.ai/artifact/24f6yEMD4aiMSiNno3eCCM
 - WAL: https://claude.ai/artifact/SdLVFsFGREEGVaqmAGKA3d
@@ -32,6 +32,7 @@ Docs use the latest verdicts and buy prices in data/watchlist.csv, closest to th
 - PFS: https://claude.ai/artifact/4GBKnJgU6YgFB4mX1vZogj
 - AGM: https://claude.ai/artifact/PfHa5yRKWABt9MrCVX4MVy
 - FHB: https://claude.ai/artifact/WX1jmNwWPJqby2iY7TRvEx
+- PFBC: https://claude.ai/artifact/6QpFE3ik8PDJtRLjqozcgs
 
 ## Watch Docs still owed (162), next first
 

@@ -1,4 +1,4 @@
-<!-- Text for a NEW Claude Doc (none existed on 2026-12-25). Title: Arch Capital Group (ACGL) deep dive. -->
+<!-- Text of the Claude Doc made 2026-12-29: https://claude.ai/artifact/Mngdsc8DmXAdUp6E2cEhjo -->
 # Arch Capital Group (ACGL) deep dive
 
 **Verdict: wait.** Buy price **$63.97**, against $103.32 on December 24, 2026. At today's price we expect about **8% a year**. We think a share is worth about $93. The buy price is the one that should earn 20% a year.
@@ -67,7 +67,7 @@ Book value was $67.90 a share on September 30, 2026. We use $8.50 a share as a n
 
 ## Why the buy price fell from $85.89
 
-The first study took the good years as normal: a 15% return, growing 7% a year. It also counted $830 million of preferred stock as if it belonged to common holders. We now use 13%, the average of low-price and average years.
+The first study took the good years as normal: a 15% return, growing 7% a year. It also counted $830 million of preferred stock as if it belonged to common holders. We now use 13%, a mix of low-price and average years.
 
 ## What to watch
 

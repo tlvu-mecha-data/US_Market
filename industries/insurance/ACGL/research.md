@@ -16,7 +16,7 @@
 
 > Labels: **[Fact]** company filings · **[Inference]** our reasoning · **[Reference]** third party, not verified ·
 > **[Guess]** an assumption we chose. USD millions unless stated. "Combined ratio" = claims plus costs per $100 of premium; under 100 is a profit.
-> Claude Doc: none existed on 2026-12-25; text ready in `claude_doc_draft.md`.
+> Claude Doc: https://claude.ai/artifact/Mngdsc8DmXAdUp6E2cEhjo (made 2026-12-29)
 
 ## 0. Thesis summary
 
