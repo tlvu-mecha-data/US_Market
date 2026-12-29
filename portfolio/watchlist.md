@@ -26,7 +26,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 | ✅ | [BFAM](../industries/business_services/BFAM/research.md) | business_services | neutral | $46.92 | 2026-12-29 | $72.34 | **$47.02** | 0.2% below | 35.1% below | 9.2% | 64.8% | EV/OE 11.4x | 2026-12-21 |
 |  | [VEON](../industries/telecom_cable/VEON/research.md) | telecom_cable | neutral | $73.92 | 2026-12-28 | $119.55 | **$71.73** | 3.1% above | 38.2% below | — | — | EV/OE 11.4x | 2026-12-22 |
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.25 | 2026-12-28 | $71.03 | **$49.72** | 3.1% above | 27.8% below | 12.5% | — | P/B 1.00x | 2026-12-25 |
-|  | [FUL](../industries/materials/FUL/research.md) | materials | headwind | $46.25 | 2026-12-28 | $62.84 | **$43.99** | 5.1% above | 26.4% below | 8.3% | -1.7% | EV/OE 13.0x | 2026-12-22 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $32.61 | 2026-12-28 | $44.07 | **$30.85** | 5.7% above | 26.0% below | 17.9% | — | EV/OE 10.8x | 2026-12-24 |
 |  | [CCS](../industries/homebuilders/CCS/research.md) | homebuilders | neutral | $43.37 | 2026-12-28 | $68.01 | **$40.81** | 6.3% above | 36.2% below | 19.7% | -3.4% | EV/OE 11.2x | 2026-12-22 |
 |  | [SDHC](../industries/homebuilders/SDHC/research.md) | homebuilders | neutral | $7.14 | 2026-12-28 | $11.11 | **$6.67** | 7.1% above | 35.7% below | — | -23.4% | EV/OE 10.3x | 2026-12-22 |
@@ -811,6 +810,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VSAT](../industries/telecom_cable/VSAT/research.md) | telecom_cable | neutral | $59.72 | 2026-12-28 | $57.39 | **$34.44** | 73.4% above | 4.1% above | — | — | EV/OE 15.7x | 2026-12-22 |
 |  | [HLN](../industries/food_household/HLN/research.md) | food_household | neutral | $9.40 | 2026-12-28 | $7.22 | **$5.42** | 73.5% above | 30.1% above | — | 7.5% | EV/OE 20.1x | 2026-12-22 |
 |  | [MC](../industries/asset_managers_brokers/MC/research.md) | asset_managers_brokers | neutral | $45.16 | 2026-12-28 | $40.04 | **$26.03** | 73.5% above | 12.8% above | 36.2% | — | EV/OE 18.8x | 2026-12-24 |
+|  | [FUL](../industries/materials/FUL/research.md) | materials | headwind | $46.71 | 2026-12-29 | $41.41 | **$26.92** | 73.5% above | 12.8% above | 9.5% | 5.8% | EV/OE 14.9x | 2026-12-29 |
 |  | [TBLA](../industries/internet_platforms/TBLA/research.md) | internet_platforms | headwind | $1.98 | 2026-12-28 | $1.90 | **$1.14** | 74.0% above | 4.4% above | — | — | EV/OE 9.6x | 2026-12-22 |
 |  | [VOD](../industries/telecom_cable/VOD/research.md) | telecom_cable | neutral | $16.23 | 2026-12-28 | $14.35 | **$9.32** | 74.1% above | 13.1% above | 4.1% | — | EV/OE 13.6x | 2026-12-22 |
 |  | [FANG](../industries/energy/FANG/research.md) | energy | neutral | $175.01 | 2026-12-28 | $154.61 | **$100.50** | 74.1% above | 13.2% above | — | — | EV/OE 13.9x | 2026-12-22 |
