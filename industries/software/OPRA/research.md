@@ -197,7 +197,7 @@
 |---|---|---|---|
 | **Opera** | 11.2x | ~10% | wait |
 | Criteo (CRTO), online shopping ads | 10.4x | ~6% | Watch $17.56 |
-| CarGurus (CARG) | 15.3x | ~12% | Watch $24.91 |
+| CarGurus (CARG; redone 2026-12-29) | 15.2x | ~7% | Watch $20.42 |
 | Trade Desk (TTD) | 20.0x | ~4% | Watch $8.08 |
 | Alphabet (GOOGL), its main payer | 31.3x | ~1% | Watch $136.20 |
 

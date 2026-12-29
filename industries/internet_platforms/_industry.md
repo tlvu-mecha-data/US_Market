@@ -100,7 +100,7 @@ meaningful (negative equity, losses, missing tags). Market cap = Webull close 20
 | ABNB | $182.45 | 2350 | 44.3x | $92.07 | $63.99 | **$63.99** | -7.0% |
 | MELI | $1,445.32 | 2900 | 28.0x | $1,344.33 | $680.10 | **$680.10** | 4.9% |
 | EXPE | $233.66 | 1690 | 19.5x | $205.86 | $102.04 | **$102.04** | 3.5% |
-| CARG | $32.00 | 188 | 14.7x | $39.99 | $24.91 | **$24.91** | 13.2% |
+| CARG (redone 2026-12-29) | $32.74 | 187 | 15.2x | $33.77 | $20.42 | **$20.42** | 7.0% |
 | YELP (too hard) | $17.99 | 139 | 6.4x | — | — | reference $16.59 (shrinking case) | 17% if it only shrinks 2%/yr |
 
 MELI gets 40% margin of safety (Latin American currencies, credit book). Yelp's line is a reference only.
@@ -113,3 +113,4 @@ MELI gets 40% margin of safety (Latin American currencies, credit book). Yelp's 
 - Investment gains (Alphabet's and Amazon's AI start-up stakes) excluded from owner earnings; Amazon's ~$99B of leases not
   deducted (TODO).
 - Booking and Expedia: part of cash backs customer prepayments, so $6B and $5B of cash are treated as needed [Guess].
+- 2026-12-29 (CARG full deep dive): split a listings site's growth into customers and price. CarGurus' US dealer count is the same as in 2019, so all growth is price, and adjusted EBITDA hides about $52M of stock pay. Capital One's $17-a-share offer for Cars.com (Dec 21, 2026) is about 6.3x adjusted EBITDA [our estimate], a market test for the group: use it when CARS, ZG or CSGP are looked at again.

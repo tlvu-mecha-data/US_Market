@@ -1,5 +1,17 @@
 
 
+## 2026-12-29 — CARG (CarGurus) — full deep dive since the 2017 listing (Duet): Watch, buy $24.91 → $20.42, wait
+
+- Price $32.74 (Dec 28 close), 60% above. Value $33.77 (weak $15, good $45), MOS 30%, risk high (was medium), about 7% a year at a 12x exit, 17% in the good case, -13% in the weak one.
+- Why wait: US dealers number the same as in 2019 (26,402), so all US growth is price: about $2,770 a month per dealer, up 7.8% a year. US visitors fell 3% in Q3 2026 while advertising rose, and the margin slipped from 27.7% to 26.3%.
+- Why the number is lower: growth 5%, not 7% (-$1.89); exit 12x, not 15x (-$3.19), the same as Capital One's price for Cars.com at about 6.3x adjusted EBITDA [our estimate]. Owner cash of $187M is as before.
+- CarOffer cost about $282M and closed at the end of 2025; its accounts made the auditor fail the company's controls for 2022 and 2023, fixed in 2024.
+- For it: no debt, free cash after stock pay 109% of ten-year profit, profit in every quarter of 2020, shares down from 117.6M to 89.4M since 2022.
+- Kept money: 35-48 cents per dollar, but from price rises, not from what the money bought. Buybacks since 2025 at about $32.67 earn 6.4%.
+- Lesson: for a subscription site, look at customers and price apart. A record profit can sit on a flat customer count. And check the bonus: adjusted EBITDA leaves out both stock pay and the write-offs of a bad purchase.
+- To learn from: if visitors and dealers both grow through 2027 with advertising at 20% of sales, 5% growth was too careful.
+- Review: Q4 2026 results, February 2027; Capital One closing on Cars.com, early 2027.
+
 ## 2026-12-26 — GRBK (Green Brick Partners) — full 10-year deep dive (Duet): Watch, buy $36.48 → $23.49, wait
 
 - Price $49.00 (Dec 24 close), about twice the buy price. Value $38.89 (weak $20, good $70), MOS 30%, risk medium, about 5% a year at a 9x profit exit, 18% in the good case, -10% in the weak one.

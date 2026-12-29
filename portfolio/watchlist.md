@@ -43,7 +43,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ALLY](../industries/consumer_finance/ALLY/research.md) | consumer_finance | headwind | $38.25 | 2026-12-24 | $47.83 | **$28.93** | 32.2% above | 12.6% | 10.3% | -3.3% | P/B 0.95x | 2026-12-25 |
 |  | [PFBC](../industries/banks/PFBC/research.md) | banks | neutral | $89.27 | 2026-12-24 | $121.47 | **$67.16** | 32.9% above | 12.9% | 20.4% | 19.1% | P/B 1.34x | 2026-12-25 |
 |  | [BBDC](../industries/asset_managers_brokers/BBDC/research.md) | asset_managers_brokers | neutral | $8.27 | 2026-12-24 | $9.55 | **$6.21** | 33.2% above | 14.5% | 7.3% | -6.3% | P/B 0.76x | 2026-12-23 |
-|  | [CARG](../industries/internet_platforms/CARG/research.md) | internet_platforms | tailwind | $33.19 | 2026-12-24 | $39.99 | **$24.91** | 33.2% above | 12.2% | 16.6% | — | EV/OE 15.3x | 2026-12-18 |
 |  | [GNTX](../industries/autos/GNTX/research.md) | autos | headwind | $20.10 | 2026-12-24 | $25.45 | **$15.08** | 33.3% above | 11.4% | 17.7% | 10.3% | EV/OE 9.9x | 2026-12-24 |
 |  | [CBSH](../industries/banks/CBSH/research.md) | banks | neutral | $45.22 | 2026-12-24 | $47.15 | **$33.82** | 33.7% above | 12.6% | 17.2% | 15.0% | P/B 1.61x | 2026-12-25 |
 |  | [FRME](../industries/banks/FRME/research.md) | banks | neutral | $33.32 | 2026-12-24 | $38.18 | **$24.85** | 34.1% above | 12.6% | 10.3% | 10.0% | P/B 0.90x | 2026-12-25 |
@@ -351,6 +350,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SYBT](../industries/banks/SYBT/research.md) | banks | neutral | $65.67 | 2026-12-24 | $58.27 | **$41.08** | 59.9% above | 8.7% | 14.0% | 20.9% | P/B 1.61x | 2026-12-22 |
 |  | [ESP](../industries/tech_hardware/ESP/research.md) | tech_hardware | tailwind | $43.11 | 2026-12-24 | $49.37 | **$26.93** | 60.1% above | 5.5% | — | 56.8% | EV/OE 12.7x | 2026-12-22 |
 |  | [GM](../industries/autos/GM/research.md) | autos | headwind | $91.67 | 2026-12-24 | $124.99 | **$57.18** | 60.3% above | 7.3% | 13.5% | -19.3% | EV/OE 8.9x | 2026-12-21 |
+|  | [CARG](../industries/internet_platforms/CARG/research.md) | internet_platforms | tailwind | $32.74 | 2026-12-28 | $33.77 | **$20.42** | 60.3% above | 7.0% | 16.6% | — | EV/OE 15.2x | 2026-12-29 |
 |  | [TRMK](../industries/banks/TRMK/research.md) | banks | neutral | $38.05 | 2026-12-24 | $33.62 | **$23.72** | 60.4% above | 8.3% | 9.7% | 15.4% | P/B 1.05x | 2026-12-22 |
 |  | [ITIC](../industries/insurance/ITIC/research.md) | insurance | neutral | $226.63 | 2026-12-24 | $201.80 | **$141.26** | 60.4% above | 9.0% | — | — | P/B 1.46x | 2026-12-23 |
 |  | [WF](../industries/banks/WF/research.md) | banks | neutral | $68.11 | 2026-12-24 | $79.02 | **$42.41** | 60.6% above | 7.7% | 10.3% | 15.8% | P/B 0.70x | 2026-12-22 |
