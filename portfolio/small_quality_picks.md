@@ -131,7 +131,7 @@ cheapest, but its advantage is the least proven.
 | # | Company | Market value | Price / fair value (quick) | In a few words |
 |---|---|---|---|---|
 | 1 | Birkenstock (BIRK) | $4.5B | $27.01 / $46.02 | **Full study done 2026-12-29: good, close to very good; wait. Fair value $29.50, buy price $20.65.** Added after the check below. Strong sandal brand; larger than the rest, US demand slowing |
-| 2 | Monarch Casino (MCRI) | $1.9B | $105.78 / $94.58 | Two strong casinos, no bank debt, steady buybacks; ~$80M builder lawsuit on appeal |
+| 2 | Monarch Casino (MCRI) | $1.9B | $105.78 / $94.58 | **Full study done 2026-12-29: good, not very good; wait. Fair value $86, buy price $60.** Two strong casinos, no bank debt, steady buybacks; ~$80M builder lawsuit on appeal, possible Colorado casino tax rise |
 | 3 | Amerisafe (AMSF) | $0.33B | $17.69 / $18.29 | Insures dangerous jobs, 18% on equity for ten years; price war now, stock halved, dividend above last quarter's profit |
 | 4 | Lindsay (LNN) | $0.93B | $91.57 / $104.56 | Farm irrigation systems, net cash, near its low in a farm slump |
 | 5 | SPS Commerce (SPSC) | $2.7B | $75.31 / $75.43 | Links suppliers to retailers, no debt; growth has slowed to ~6% |

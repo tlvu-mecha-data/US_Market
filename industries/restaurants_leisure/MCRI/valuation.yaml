@@ -7,26 +7,25 @@ industry: "restaurants_leisure"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # Two owned casino resorts (Atlantis Reno, Monarch Black Hawk, Colorado); no bank debt; founding Farahi
-                           # family runs it. Risks: only two properties, Reno and Black Hawk competition, $74.6m PCL construction judgment
-                           # under appeal (~$80m liability already booked in payables).
+risk: medium               # two owned casino resorts, no bank debt; but only two buildings, a possible Colorado casino tax rise
+                           # (vote November 2027), $80.7m lawsuit liability, family control with the CEO at 78
 tailwind: neutral
-updated: "2026-12-21"
-source: "Webull annual statements FY2016-FY2025, quarters Q4 2025-Q3 2026, Q3 2026 balance sheet; Q3 2026 results release (8-K exhibit 99.1) and Q2 2026 10-Q legal note, read via WebFetch on sec.gov; Webull price"
-notes: "Deep dive 2026-12-21 (Duet thread). PCL liability ($79.6m at Jun 30, 2026: $47.0m construction payables + $32.6m accounts payable) treated as debt. Black Hawk expansion capex 2018-2020 ~$350m. 2023 dividends include a special dividend (cash paid $112.8m)."
+updated: "2026-12-29"
+source: "10-K FY2008-10, FY2012, FY2016-FY2025 (first ~100k characters of each), 10-Q Q1-Q3 2026, proxy 2026, release 2026-10-27, annual meeting deck 2026-05-27; statements, rivals and price from Webull; tax plan from Colorado press"
+notes: "Full ten-year study 2026-12-29 (Duet). Good business, wait. Fair value set by hand: $90.2 with no casino tax rise (this tool's own figure) x 75% + $72.6 if the November 2027 tax plan passes x 25%. Lower charge for wear explains most of 2026's profit growth. Growth now costs $9m a year at the ~13% return past spending earned."
 
 market:
-  price: 105.16  # USD per share
-  price_date: "2026-12-28"
+  price: 106.25  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 18.15  # Q3 2026 diluted average (Webull); 17.64m outstanding at Sep 30
+  diluted_shares_m: 18.1   # 17.64m outstanding on Oct 28, 2026 + ~0.45m for options; Q3 2026 diluted average 18.15m
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
-  short_term_debt: 81      # PCL judgment liability ($79.6m at Jun 30 + ~$1.1m interest in Q3) [Fact: 10-Q; Inference: Q3 roll-forward]
+  short_term_debt: 80.7    # PCL judgment and construction payables, Sep 30, 2026 [Fact: 10-Q]
   long_term_debt: 0
   lease_liabilities: 0
-  cash: 137
+  cash: 137.4
   short_term_investments: 0
   operating_cash_needed: 40    # [Inference] casino cage cash and working cash for two resorts
   minority_interest: 0
@@ -45,21 +44,21 @@ history:
   - {year: 2025, revenue: 545, net_income: 101.4, dividends: 21.9, buybacks_net: 68.0, equity_end: 538, d_and_a: 54.0, capex: 36.3, sbc: , interest_expense: 0.2, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 120    # UNLEVERED. TTM net income $115.1m (EPS $6.31), incl. ~$4.5m/yr of interest accrued on the PCL judgment
-                                    # and ~$3m interest income. D&A ~$45m (high because the Black Hawk tower is new); [Inference] maintenance
-                                    # capex ~$35m (2025 capex $36.3m; 9M 2026 ~$20m incl. land next to Atlantis) -> ~$125m; less ~$2m after-tax
-                                    # interest income and a small cushion -> ~$120m. SBC (~$9m/yr) already a cost.
+  normalized_owner_earnings: 114    # UNLEVERED. EBITDA after stock pay, four quarters to Sep 2026: $200.7m (operating profit 143.9 + one-time 11.7 + D&A 45.1);
+                                    # less $38m upkeep (slots and floors ~$22m, rooms redone every 10-12 years ~$16m) [Inference]; less $3m of small yearly
+                                    # items; 23% tax -> $123m; less $9m a year for growth beyond inflation at the ~13% past spending earned -> $114m.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.22
-  growth_1_5: 0.03                  # [Fact] revenue +5.0% and adj. EBITDA +7.3% in 9M 2026, but Q3 only +2.4% / +2.1%
+  tax_rate: 0.23
+  growth_1_5: 0.03                  # [Fact] revenue +8.4%/yr 2021-25, but +2.4% in Q3 2026; Black Hawk's share is flattening
   growth_6_10: 0.03
   terminal_growth: 0.025
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.85                # [Fact] $1.20/share dividend (~$21m) + buybacks ($68m 2025, ~$55m 9M 2026)
+  payout_ratio: 0.95                # growth's cost is already taken out of owner earnings; the rest is paid out or kept as cash
   holding_years: 5
-  exit_ev_oe: 14                    # [Guess] two mature regional casinos, no debt, slow growth
+  exit_ev_oe: 14                    # [Guess] two mature casinos, no debt, slow growth
   margin_of_safety: 0.30
+  intrinsic_value_override: 85.80   # 75% x $90.2 + 25% x $72.6 (casino tax rise); the chance is a [Guess]
   buy_price_override:

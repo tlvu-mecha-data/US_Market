@@ -104,7 +104,7 @@ Big quality names first, then small and mid-size names. The rough buy price uses
 7. Boyd Gaming (BYD): regional casinos, steady buybacks, P/E about 11.6 on normal EPS. Rough buy price about $41 vs $77.02, about 47% fall.
 8. Planet Fitness (PLNT): low-price gym franchisor, the only pick that passes the 20-cent test; the stock halved after the 2026 outlook cut. Rough buy price about $27 vs $53.76, about 50% fall.
 9. Hasbro (HAS): Magic: The Gathering and digital games now earn most of the profit [Reference]; toys are weak. Rough buy price about $34 vs $105.07, about 67% fall.
-10. Monarch Casino (MCRI): small, family-run, two casinos (Reno and Black Hawk), very little debt, steady profits even in 2020. Rough buy price about $40 vs $104.15, about 62% fall.
+10. Monarch Casino (MCRI): small, family-run, two casinos (Reno and Black Hawk), very little debt, steady profits even in 2020. Rough buy price about $40 vs $104.15, about 62% fall. **Full study 2026-12-29: good business, wait; fair value $86, buy price $60.**
 
 Backup pick: Mattel (MAT). Barbie and Hot Wheels, P/E 8, no growth. Rough buy price about $8.50 vs $13.67, about 38% fall, the closest in the group.
 

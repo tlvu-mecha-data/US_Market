@@ -1,6 +1,21 @@
 
 
 
+## 2026-12-29 — MCRI (Monarch Casino & Resort) — full ten-year study, small quality companies (Duet): Watch, good business, buy $66.20 → $60.06, wait
+
+- Two verdicts: a good business, not a very good one; at $106.25 (Dec 29 close) wait. Fair value $85.80 (bad $63, tax rise $73, no tax rise $90, good $105), MOS 30%.
+- Why it looks good: 15.4% a year after tax on all money in 2021-25, best of five casino companies (Boyd 14.2%, Red Rock 12.4%, Churchill Downs 9.7%, Century 5.2%), no bank debt, owns its land, Black Hawk share 8% in 2012 to 32.7%.
+- Why not a buy: two nearly full buildings and no clear next step. Revenue +2.4% last quarter. $106 is what it is worth if everything goes well.
+- Missed on Dec 21: a plan to lift Colorado's top casino tax from 20% to 35% for the four biggest casinos, maybe on the November 2027 ballot. About $18 a share by our estimate; given one chance in four [Guess].
+- 2026's profit growth is mostly a lower yearly charge for wear, because equipment from 2020 is written off.
+- Hard times: operating profit fell 74% from 2007 to 2009; in 2020 it still made money.
+- The builder's lawsuit ($80.7M) is already on the books and counted as debt.
+- Money: about 20 cents per kept dollar, nearly all from one project. $37M of shares bought last quarter at ~$123, above fair value.
+- Lesson: when profit grows much faster than sales, look at the charge for wear first.
+- Lesson: for a casino, search the state's budget news, not only the company's filings.
+- To learn from: if the tax dies and Black Hawk keeps gaining, it is worth $90-105 and this was too careful.
+- Review: Q4 2026 results, February 2027; end of Colorado's session, May 2027; the appeal ruling.
+
 ## 2026-12-29 — FNF (Fidelity National Financial) — full study (Duet), buy price watch file: Watch, good business, buy $39.63 → $34.73, wait
 
 - Two verdicts: a good business; at $43.40 (Dec 29 close) wait. Fair value $49.61 (weak $30.65, base $51.33, good $69.26), MOS 30%. Title alone about $42, the ~72% F&G stake about $7, close to its market value.
