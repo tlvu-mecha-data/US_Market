@@ -6,6 +6,6 @@
 - Share count: Class B has a tenth of the money. Count A + B ÷ 10 + staff awards. Webull's market value may not do this.
 - From January 2026 most currency swings skip profit and go to equity. Don't read the calmer profit as better business.
 - Not disclosed: pairs sold, price rises, discount share, Federer's stake and royalty, name of the 11% customer.
-- Claude Doc: none found on Dec 25 (searched "On Holding" and "ONON"). Text ready in `claude_doc_draft.md`; new Docs possible from 2026-12-26 00:00 UTC.
+- Claude Doc made 2026-12-29: https://claude.ai/artifact/MAvBW8m8ojjzoC8yWiw8wC. Same text as `claude_doc_draft.md`; update both together.
 - To check next: tariff hearing Jan 25 2027; Q4 2026 report (early March 2027): Americas growth, stock on hand, buybacks, tariff cost.
 - 2026-12-22 lean look (replaced): used $1.25 per franc and took leases off as debt after rent was already in profit.
