@@ -1,7 +1,7 @@
 # BLX notes
 
 - 2026-12-22 (Duet): Webull annual income statement + indicators FY2016-FY2025, snapshot 2026-12-23.
-- 2026-12-29 (Duet): full study. Buy $45.43 to $37.01, fair value $56.95, Watch, close to Too hard. Claude Doc: to follow
+- 2026-12-29 (Duet): full study. Buy $45.43 to $37.01, fair value $56.95, Watch, close to Too hard. Claude Doc: https://claude.ai/artifact/KU592cCkbVBaKFyM7APE1k
 - SEC CIK 890541. 20-F FY2025: folder 000162828026026056 (`blx-20251231.htm`); FY2024 000162828025017888; FY2008 000114420409034469. The whole file is too long for a page fetch; open it in a browser and search.
 - Panama loan terms: Republic of Panama 18-K, CIK 76027, folder 000119312526408721, Exhibit D.
 - Webull's book value per share ($48.08) counts the permanent AT1 notes as owners' money. Use $42.77.

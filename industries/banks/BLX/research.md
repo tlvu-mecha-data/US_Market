@@ -13,7 +13,7 @@
 
 > Labels: **[Fact]** company filing or official page · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. USD millions unless noted. ROA = return on assets: profit divided by everything the bank owns.
-> Section 8 lists what we could not check. Claude Doc: to follow
+> Section 8 lists what we could not check. Claude Doc: https://claude.ai/artifact/KU592cCkbVBaKFyM7APE1k
 
 ## 0. The answer in short
 
