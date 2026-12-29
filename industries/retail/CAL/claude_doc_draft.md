@@ -1,5 +1,4 @@
-<!-- Text for the Claude Doc. On 2026-12-25 the shared daily limit on new Docs was used up; it resets 2026-12-26 00:00 UTC (5 PM Denver, Dec 25).
-     No Caleres Doc existed (artifact list searched to its end for "Caleres" and "CAL)"; no link in the repo). Make one Doc from the text below, then put its link in research.md and notes.md. -->
+<!-- Text of the Claude Doc, made 2026-12-29: https://claude.ai/artifact/BcBm6FiR8ZhJYPRK5SamNh -->
 # Caleres (CAL): 10-year deep dive
 
 Dec 25, 2026
