@@ -8,4 +8,4 @@
   Useful tricks: (1) the table of write-offs by the year a loan was made shows whether approvals are the problem; (2) read the last calm report before a loss, to see whether its warning table worked; (3) a bonus tied to loans that don't pay today is blind to write-offs.
   Not read or not found: see the end of research.md.
   Next check: Q4 2026 results, second half of January 2027.
-- Claude Doc: none found on 2026-12-25. Text ready in `claude_doc_draft.md`.
+- Claude Doc https://claude.ai/artifact/YNUnDf5UCPBNG3jKEUjawD made 2026-12-29 from `claude_doc_draft.md`.
