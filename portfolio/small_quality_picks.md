@@ -57,6 +57,8 @@ cheapest, but its advantage is the least proven.
 
 ## 2. XPEL (XPEL)
 
+> **Full study done 2026-12-29:** good, not great; wait. Fair value $34, buy price $23.80. See `industries/autos/XPEL/research.md`.
+
 - **Advantage:** installers use its film together with its cutting software (over 90,000 vehicle patterns), training and leads, so changing
   supplier is a nuisance. [Fact: 10-K FY2025 for the software; Inference for the effect]
 - **Against rivals (middle-year return on start-of-year equity):** XPEL 46% (23% in 2025), Gentex 18%, Dorman 14%, Standard Motor 7%,

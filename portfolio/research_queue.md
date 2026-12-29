@@ -2913,7 +2913,7 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 | DD-ORRF | ORRF | banks | neutral | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |
 | DD-USNA | USNA | food_household | neutral | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |
 | DD-MCB | MCB | banks | neutral | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |
-| DD-XPEL | XPEL | autos | positive | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |
+| DD-XPEL | ~~XPEL~~ | autos | neutral | Duet | done | Full ten-year study 2026-12-29: Watch, good not great, wait. Buy $25.59 → $23.80, fair value $34, price $34.86. ROE 59% (2021) to 23% (2025), 17c per kept dollar, ~$110M own film plants from mid-2027; ~10%/yr base case; review Q4 results late Feb 2027 Doc: https://claude.ai/artifact/GMLWpkQqwbsZkqHCNMZt4Y | 2026-12-29 |
 | DD-BY | BY | banks | neutral | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |
 | DD-PHM | PHM | homebuilders | neutral | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |
 | DD-AMSF | AMSF | insurance | neutral | Duet | claimed | Full 10-year deep dive, Duet owns it (deep_dive_order.md); US_Market: skip | 2026-12-25 |

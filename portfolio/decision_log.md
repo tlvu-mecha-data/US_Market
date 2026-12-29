@@ -6219,3 +6219,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - To learn from: if operating profit passes $165M in the 12 months to September 2027 with prices up 3% or more, this was too careful.
 - Interested earlier, near $81, if prices hold through 2027 with the new Texas kilns running, or if the company starts paying out its cash.
 - Review: Q4 2026 results, February 2027.
+
+## 2026-12-29 — XPEL (XPEL, Inc.) — full ten-year study (Duet), small quality companies: Watch, good but not great business, buy $25.59 → $23.80, wait
+
+- Price $34.86 (Dec 29, during the day), about at fair value of $34 (weak $22, as now $27, base $36, good $61). MOS 30%, about 10% a year in the base case.
+- Why good: leading pattern software and a strong brand in a niche; sales $67M (2017) to $520M; no loss year; no dilution; growing while Eastman's film segment shrinks.
+- Why not great: return on start-of-year equity 59% (2021) to 23% (2025); overhead 20% to 29% of sales; 17 cents of yearly profit per kept dollar (7 since 2022); film with pattern credits only +7% from 2023 to 2025; rivals tie software to film too.
+- Why wait: the price already counts on about a third of the plan to lift operating margin from 14% to the mid-20s by making its own film (~$110M, Texas from mid-2027). It has never made film.
+- Why the number is lower ($34.44 was the old study's price without the 20%-a-year test): growth now pays for the stock, equipment and purchases it needs; $28.2M still owed for purchases was missed; growth 7% then 5%, not 10% then 7%.
+- Lesson: a growing company's profit is not its cash. Only about a fifth of six years' profit was left after equipment and purchases. And read the 10-Q for one-time items: a $4.6M tariff refund and a $4.6M product charge were in none of the call notes.
+- To learn from: if operating margin passes 20% by the end of 2028, we were too careful.
+- Interested earlier if operating margin holds above 17% for two quarters with Texas running, or film growth outside China returns above 8%.
+- Review: Q4 2026 results, late February 2027.
