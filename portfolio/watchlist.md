@@ -21,7 +21,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Price vs intrinsic value | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.20 | 2026-12-28 | $165.22 | **$99.13** | 10.0% below | 46.0% below | 99.5% | 73.9% | P/B 2.93x | 2026-12-24 |
-| ✅ | [MBUU](../industries/restaurants_leisure/MBUU/research.md) | restaurants_leisure | neutral | $20.10 | 2026-12-28 | $34.95 | **$20.97** | 4.1% below | 42.5% below | 11.4% | -47.2% | EV/OE 8.5x | 2026-12-22 |
 | ✅ | [WGO](../industries/autos/WGO/research.md) | autos | negative | $23.75 | 2026-12-28 | $40.85 | **$24.51** | 3.1% below | 41.9% below | 12.0% | -67.7% | EV/OE 9.1x | 2026-12-22 |
 | ✅ | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.38 | 2026-12-28 | $50.01 | **$30.01** | 2.1% below | 41.3% below | 16.2% | 24.2% | P/B 0.79x | 2026-12-24 |
 | ✅ | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.29 | 2026-12-28 | $25.86 | **$15.52** | 1.5% below | 40.9% below | 39.6% | 11.0% | P/B 1.44x | 2026-12-25 |
@@ -376,6 +375,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [INFY](../industries/it_services/INFY/research.md) | it_services | neutral | $11.82 | 2026-12-28 | $11.87 | **$8.31** | 42.3% above | 0.4% below | 31.9% | 47.5% | EV/OE 15.3x | 2026-12-22 |
 |  | [TRAK](../industries/it_services/TRAK/research.md) | it_services | tailwind | $5.45 | 2026-12-28 | $6.38 | **$3.83** | 42.4% above | 14.6% below | — | 18.0% | EV/OE 13.0x | 2026-12-22 |
 |  | [WEYS](../industries/apparel_luxury/WEYS/research.md) | apparel_luxury | neutral | $41.84 | 2026-12-28 | $39.17 | **$29.38** | 42.4% above | 6.8% above | 12.2% | — | EV/OE 12.2x | 2026-12-22 |
+|  | [MBUU](../industries/restaurants_leisure/MBUU/research.md) | restaurants_leisure | headwind | $19.66 | 2026-12-29 | $23.00 | **$13.80** | 42.5% above | 14.5% below | 11.4% | -48.5% | EV/OE 11.7x | 2026-12-29 |
 |  | [AAP](../industries/retail/AAP/research.md) | retail | positive | $36.36 | 2026-12-28 | $42.51 | **$25.51** | 42.5% above | 14.5% below | — | — | EV/OE 11.7x | 2026-12-22 |
 |  | [SFBS](../industries/banks/SFBS/research.md) | banks | neutral | $35.75 | 2026-12-28 | $38.57 | **$25.07** | 42.6% above | 7.3% below | 18.3% | 12.5% | P/B 1.97x | 2026-12-24 |
 |  | [WF](../industries/banks/WF/research.md) | banks | neutral | $67.64 | 2026-12-28 | $79.02 | **$47.41** | 42.7% above | 14.4% below | 10.3% | 15.8% | P/B 0.69x | 2026-12-22 |

@@ -6367,6 +6367,19 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - To learn from: if orders pass $40M a year with gross margin near 30% and infrared sales reach $10M, this was too careful; the stock would be worth $11 or more.
 - Review: results for the quarter to December, about mid-February 2027.
 
+## 2026-12-29 — MBUU (Malibu Boats) — full ten-year study (Duet), buy-zone list: Watch, average, buy $20.97 → $13.80, wait
+
+- Two verdicts: an average business, weaker than it was; at $19.66 (Dec 29, during the day) wait, close to Too hard. Fair value $23 (slump $2, as now $12, partly back $30, company's own normal year $58), MOS 40%.
+- Why it looks cheap: 0.4x sales, 0.7x book, strong brands, and the margin came back within two years after 2011.
+- Why it isn't: half the boats of FY2023, about 8% before big costs for the third year near that level, and July-September was a loss without $15.0M of insurance money. Registrations are still falling.
+- Against rivals: MasterCraft guides to about 11% before big costs for July-December, Malibu to just under 6%; MasterCraft has no debt. Until 2025 the two suffered alike.
+- Money: about $607M of purchases, more than the whole company is worth with its debts (~$560M); $88M of Maverick written off; $156M of buybacks at ~$38. Kept dollars earned nothing.
+- Why the number is lower: the old $34.95 took an 8% operating margin (about 12% before big costs) as certain and missed $29.3M owed for Saxdor.
+- Lesson: read what is inside the latest quarter's operating profit. A legal or insurance gain can sit in overhead costs and make a loss look like a turn.
+- Lesson: money owed to pre-listing owners for tax savings goes with those savings. Take off neither or count both.
+- To learn from: if the margin before big costs passes 11% for a year, this was too careful; the stock would be worth about $27 to $30.
+- Review: October-December 2026 results and the 2027 forecast, late February or March 2027.
+
 ## 2026-12-29 — EFOR (Everforth, formerly ASGN) — full ten-year study (Duet), buy-zone list: Watch, below-average business, buy $38.12 → $20.90, wait
 
 - Two verdicts: a below-average business; at $37.33 (Dec 29, during the day) wait, close to Too hard. Fair value $34.83 (weak $14.42, base $38.30, good $62.75), MOS 40%.

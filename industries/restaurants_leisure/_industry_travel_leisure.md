@@ -119,6 +119,7 @@ Closest to a buy price: Mattel (about 38% away), then Churchill Downs and Boyd (
 - Red Rock (RRR), Wynn (WYNN): heavy debt; Wynn's earnings depend on Macau and a new UAE resort.
 - Vail Resorts (MTN): best ski network, but pass sales keep falling and the 7% dividend is above earnings.
 - United Parks (PRKS), Life Time (LTH), OneSpaWorld (OSW), Brunswick (BC), Malibu (MBUU), MasterCraft (MCFT).
+- Malibu (MBUU), full study 2026-12-29: average, wait, buy $13.80 against $19.66. Wake boats and saltwater boats are still in a slump; MasterCraft is recovering faster. See [MBUU/research.md](MBUU/research.md).
 
 ## Too hard
 
