@@ -22,7 +22,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.20 | 2026-12-28 | $165.22 | **$99.13** | 10.0% below | 46.0% below | 99.5% | 73.9% | P/B 2.93x | 2026-12-24 |
 | ✅ | [MBUU](../industries/restaurants_leisure/MBUU/research.md) | restaurants_leisure | neutral | $20.10 | 2026-12-28 | $34.95 | **$20.97** | 4.1% below | 42.5% below | 11.4% | -47.2% | EV/OE 8.5x | 2026-12-22 |
-| ✅ | [EFOR](../industries/business_services/EFOR/research.md) | business_services | neutral | $36.85 | 2026-12-28 | $54.46 | **$38.12** | 3.3% below | 32.3% below | 9.4% | -23.1% | EV/OE 11.7x | 2026-12-22 |
 | ✅ | [WGO](../industries/autos/WGO/research.md) | autos | negative | $23.75 | 2026-12-28 | $40.85 | **$24.51** | 3.1% below | 41.9% below | 12.0% | -67.7% | EV/OE 9.1x | 2026-12-22 |
 | ✅ | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.38 | 2026-12-28 | $50.01 | **$30.01** | 2.1% below | 41.3% below | 16.2% | 24.2% | P/B 0.79x | 2026-12-24 |
 | ✅ | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.29 | 2026-12-28 | $25.86 | **$15.52** | 1.5% below | 40.9% below | 39.6% | 11.0% | P/B 1.44x | 2026-12-25 |
@@ -872,6 +871,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ROST](../industries/retail/ROST/research.md) | retail | neutral | $196.77 | 2026-12-28 | $157.41 | **$110.19** | 78.6% above | 25.0% above | 43.0% | 136.4% | EV/OE 25.2x | 2026-12-18 |
 |  | [BBDC](../industries/asset_managers_brokers/BBDC/research.md) | asset_managers_brokers | neutral | $8.24 | 2026-12-28 | $7.10 | **$4.61** | 78.6% above | 16.1% above | 8.0% | — | P/B 0.75x | 2026-12-29 |
 |  | [GRC](../industries/industrial_machinery/GRC/research.md) | industrial_machinery | tailwind | $69.55 | 2026-12-28 | $51.91 | **$38.94** | 78.6% above | 34.0% above | 9.7% | 56.1% | EV/OE 21.4x | 2026-12-22 |
+|  | [EFOR](../industries/business_services/EFOR/research.md) | business_services | neutral | $37.33 | 2026-12-29 | $34.83 | **$20.90** | 78.6% above | 7.2% above | 11.2% | — | EV/OE 14.1x | 2026-12-29 |
 |  | [WHD](../industries/industrial_machinery/WHD/research.md) | industrial_machinery | tailwind | $57.42 | 2026-12-28 | $49.29 | **$32.04** | 79.2% above | 16.5% above | 20.4% | 19.4% | EV/OE 15.9x | 2026-12-22 |
 |  | [GNRC](../industries/electrical_equipment/GNRC/research.md) | electrical_equipment | tailwind | $242.21 | 2026-12-28 | $207.90 | **$135.14** | 79.2% above | 16.5% above | — | -10.7% | EV/OE 25.0x | 2026-12-22 |
 |  | [MET](../industries/insurance/MET/research.md) | insurance | neutral | $92.76 | 2026-12-28 | $79.60 | **$51.74** | 79.3% above | 16.5% above | 9.6% | -3.5% | P/B 1.56x | 2026-12-22 |

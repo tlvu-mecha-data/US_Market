@@ -6366,3 +6366,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a company that lives on orders, start with orders on hand and the quarterly reports. "New competition" was already in the June 2026 10-Q.
 - To learn from: if orders pass $40M a year with gross margin near 30% and infrared sales reach $10M, this was too careful; the stock would be worth $11 or more.
 - Review: results for the quarter to December, about mid-February 2027.
+
+## 2026-12-29 — EFOR (Everforth, formerly ASGN) — full ten-year study (Duet), buy-zone list: Watch, below-average business, buy $38.12 → $20.90, wait
+
+- Two verdicts: a below-average business; at $37.33 (Dec 29, during the day) wait, close to Too hard. Fair value $34.83 (weak $14.42, base $38.30, good $62.75), MOS 40%.
+- Why it looks cheap: 0.83x book and about 7x its own adjusted profit. After stock pay and usual deal costs a normal year is ~$285M before interest and tax, so the whole firm costs 9.6x that, or 13.6x after tax.
+- Business: staffing 38% of sales (-39% since 2022), commercial consulting 32%, US government IT 30%. The split isn't given any more in 2026. Own growth still about -1% to -4% this year (ours).
+- Against 13 listed rivals: last on return on equity, highest net debt (4.2x reported cash profit), 11th on operating margin. TEKsystems and Insight Global grew while it shrank.
+- Money: ~$2.9B of purchases since 2015 added ~$100M of yearly profit; ~$1.1B of buybacks in 2021-24 at ~$94 a share.
+- Missed on Dec 22: a $500M note sale withdrawn Nov 18 (the notes due May 2028 still need replacing) and the ~$305M write-off of brand names announced that same day.
+- Lesson: when a company drops a sales split or its old brands, ask what the missing line would have shown. And tax savings from old purchases run out: value them for the years left, not forever.
+- To learn from: if Commercial gross margin passes 33% with sales growing 3% without purchases, or the 2028 target of 12.5% is met, this was too careful; that is worth $60 or more.
+- Review: Q4 2026 results, about February 10, 2027.

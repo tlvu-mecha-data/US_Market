@@ -38,3 +38,4 @@ Source: SEC EDGAR 10-K data (write the date you pulled it).
 
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
+| EFOR | Watch | $20.90 | [research](EFOR/research.md) (full study 2026-12-29: price $37.33, fair value $34.83; below average; lowest return on equity and most debt of 14 staffing, IT services and government IT names compared there; replaces $38.12) |
