@@ -10,4 +10,4 @@
 - Profit fee: capped by twelve quarters of losses, so Q1 and Q2 2026 loan income ($0.41) was flattered. At the full 15% it is $0.36 to $0.37 each quarter.
 - TIAA buying the whole $100M of notes in July 2026 rests on call summaries; the 10-Q parts read do not name the buyer.
 - Next check: full-year results and 10-K, late February 2027.
-- Claude Doc: none yet (daily limit on new Docs). Text ready in `claude_doc_draft.md`.
+- 2026-12-29 Claude Doc: https://claude.ai/artifact/VDL4WcxJC3bpVxVhNrL6ur (same text as `claude_doc_draft.md`)

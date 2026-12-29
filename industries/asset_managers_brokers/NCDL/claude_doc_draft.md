@@ -1,6 +1,6 @@
-# Text for a new Claude Doc (none exists for NCDL yet)
+# Text of the Claude Doc (https://claude.ai/artifact/VDL4WcxJC3bpVxVhNrL6ur)
 
-> The daily limit on new Docs was reached; it resets at 5 PM Denver on Dec 25. Doc name: "Nuveen Churchill Direct Lending (NCDL): Watch, buy price $7.24".
+> Doc made on 2026-12-29 with this text. Doc name: "Nuveen Churchill Direct Lending (NCDL): Watch, buy price $7.24".
 
 # Nuveen Churchill Direct Lending (NCDL) deep dive
 
