@@ -8,4 +8,4 @@
   Useful tricks: search a bank's 10-K for "Memorandum" and "MOU", also in the word list at the front; add stopped loans and buildings taken over; look up which bonds are backed by the bank's own loans.
   Not found: largest borrowers, size of the Pedcor loans, whether the agreement has ended.
   Next check: Q4 2026 results, late January 2027; 10-K late February.
-- No Claude Doc found on 2026-12-25. Text for one is in `claude_doc_draft.md`.
+- Claude Doc made 2026-12-29: https://claude.ai/artifact/BZdJ5Yv3ZmjjsXn4FvK4b7 (text in `claude_doc_draft.md`).

@@ -16,7 +16,7 @@
 
 > Labels: **[Fact]** company filings or regulator documents · **[Inference]** our reasoning · **[Reference]** third party, not verified ·
 > **[Guess]** an assumption we chose. USD millions unless stated.
-> Claude Doc: none yet. The text is ready in `claude_doc_draft.md`.
+> Claude Doc: https://claude.ai/artifact/KxA6ek6pmhiTLchkmWiMfp (made 2026-12-29 from `claude_doc_draft.md`)
 
 ## 0. Thesis summary
 

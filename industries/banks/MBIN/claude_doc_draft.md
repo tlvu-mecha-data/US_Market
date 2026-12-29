@@ -1,4 +1,4 @@
-<!-- Text for a Claude Doc. No Doc for this company was found on 2026-12-25. -->
+<!-- Text of the Claude Doc https://claude.ai/artifact/BZdJ5Yv3ZmjjsXn4FvK4b7, made 2026-12-29. -->
 # Merchants Bancorp (MBIN): 10-year deep dive
 
 Dec 25, 2026

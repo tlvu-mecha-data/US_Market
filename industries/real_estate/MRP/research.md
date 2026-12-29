@@ -4,6 +4,7 @@
 |---|---|
 | Industry | real_estate (land banking for homebuilders; valued like a lender) |
 | Updated | 2026-12-25 (full deep dive; replaces the short Dec 23 look) |
+| Claude Doc | https://claude.ai/artifact/HQygHyBgAoVE75CCSPVJUf |
 | Status | **Too hard for now** (was Watch) |
 | Worth, normal case (USD/share) | $24.67 (7.0% return on book, 10% discount rate, no growth) |
 | Reference price (USD/share) | **$16.03** (was a $19.38 buy price); price $23.40 on 2026-12-24 is 46% above |
@@ -144,7 +145,7 @@ What happened last time:
 - 2025 payouts were 100% ordinary income, not the lower dividend rate [Fact]. The 20% deduction for REIT dividends may apply. It is a point to check with a tax adviser.
 - If it lost REIT status it would pay normal company tax and could not go back for four years [Fact].
 
-## 12. Kept money (Murphy's 20-cent rule)
+## 12. Kept money (the 20-cent rule)
 
 - **Nothing is kept:** $0.15 a share more declared than earned since the start.
 - Growth was borrowed. From Q2 2025 to Q3 2026 debt rose $2.3bn and yearly profit rose $69M: **3 cents a borrowed dollar** [ours]. Fails.

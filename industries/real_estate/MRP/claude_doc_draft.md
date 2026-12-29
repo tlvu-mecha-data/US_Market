@@ -1,6 +1,6 @@
-# Text for a new Claude Doc on Millrose
+# Text of the Claude Doc (https://claude.ai/artifact/HQygHyBgAoVE75CCSPVJUf)
 
-> No Claude Doc for MRP was found on 2026-12-25, and none could be made that day before the daily limit reset (5 PM Denver). Doc name: "Millrose Properties (MRP): Too hard, reference $16.03".
+> Made and read back on 2026-12-29, with small layout changes. Doc name: "Millrose Properties (MRP): Too hard, reference $16.03".
 
 # Millrose Properties (MRP) deep dive
 
