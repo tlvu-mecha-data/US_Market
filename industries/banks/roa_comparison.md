@@ -14,7 +14,8 @@ and check that it keeps a good ROA over time. How to use it: `methodology/06_ban
 
 ## For Duet: Watch names that are Weak on ROA (91)
 
-By the rule these would normally become Rejected. Status left alone because Duet owns the studies.
+**Murphy decided on 2026-12-29: Duet checks each one, no mass rejection.** For each bank: has something lasting changed that will lift ROA to 1% or more? If the
+write-up can show it, keep Watch; if not, Rejected. They stay on Watch until checked. Queue row: `BANK-ROA-2`.
 ASB, ASRV, AUB, AUBN, BBT, BBVA, BCML, BFST, BHB, BKU, BMO, BMRC, BNS, BOTJ, BPOP, BWFG, CBAN, CBFV, CCBG, CFBK, CFFN, CFG, CHMG, CLBK, CM, CNOB, COFS, CPF, CUBI, CZWI, DCOM, EBC, EQBK, FCCO, FISI, FMBM, FNRN, FRAF, FUNC, FUSB, FXNC, HFBL, HSBC, HTB, ING, ISBA, ISTR, KB, KEY, LOB, LYG, MCB, MCHB, MFG, MGYR, MPB, MSBI, MUFG, MYFW, NWBI, NWG, OBMT, OCFC, ORRF, OVBC, PEBK, PGC, PROV, QNBC, RBKB, RMBI, RVSB, RY, SAN, SBCF, SFBC, SFST, SHBI, SHG, SMBK, SMFG, TFSL, TRMK, TRST, UBS, UMBF, VLY, WF, WNEB, WSBC, ZION
 
 ## For Duet: buy prices that need a higher ROA than the bank has kept (61)
