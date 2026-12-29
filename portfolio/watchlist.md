@@ -26,7 +26,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $50.89 | 2026-12-29 | $71.03 | **$49.72** | 2.4% above | 28.4% below | 12.5% | — | P/B 1.00x | 2026-12-25 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $31.98 | 2026-12-29 | $44.07 | **$30.85** | 3.7% above | 27.4% below | 17.9% | — | EV/OE 10.6x | 2026-12-24 |
 |  | [BLBD](../industries/autos/BLBD/research.md) | autos | neutral | $36.53 | 2026-12-29 | $56.05 | **$33.63** | 8.6% above | 34.8% below | 715.1% | — | EV/OE 8.7x | 2026-12-22 |
-|  | [FNF](../industries/insurance/FNF/research.md) | insurance | neutral | $43.40 | 2026-12-29 | $56.61 | **$39.63** | 9.5% above | 23.3% below | 16.6% | -15.8% | P/B 1.58x | 2026-12-22 |
 |  | [APTV](../industries/autos/APTV/research.md) | autos | headwind | $37.38 | 2026-12-29 | $56.87 | **$34.12** | 9.5% above | 34.3% below | — | -21.5% | EV/OE 10.0x | 2026-12-22 |
 |  | [GLPI](../industries/real_estate/GLPI/research.md) | real_estate | neutral | $37.64 | 2026-12-29 | $48.94 | **$34.26** | 9.9% above | 23.1% below | 19.5% | — | EV/OE 12.5x | 2026-12-22 |
 |  | [PHM](../industries/homebuilders/PHM/research.md) | homebuilders | neutral | $113.43 | 2026-12-29 | $146.79 | **$102.76** | 10.4% above | 22.7% below | 27.3% | 7.6% | EV/OE 11.0x | 2026-12-21 |
@@ -128,6 +127,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FITB](../industries/banks/FITB/research.md) | banks | neutral | $47.21 | 2026-12-28 | $54.18 | **$37.92** | 24.5% above | 12.9% below | 12.3% | 17.1% | P/B 2.14x | 2026-12-22 |
 |  | [OSBC](../industries/banks/OSBC/research.md) | banks | neutral | $21.39 | 2026-12-28 | $22.86 | **$17.14** | 24.8% above | 6.4% below | 12.9% | 11.3% | P/B 1.20x | 2026-12-23 |
 |  | [EDU](../industries/business_services/EDU/research.md) | business_services | headwind | $44.81 | 2026-12-28 | $59.83 | **$35.90** | 24.8% above | 25.1% below | 2.4% | — | EV/OE 10.8x | 2026-12-24 |
+|  | [FNF](../industries/insurance/FNF/research.md) | insurance | headwind | $43.40 | 2026-12-29 | $49.61 | **$34.73** | 25.0% above | 12.5% below | 15.3% | -26.1% | P/B 1.58x | 2026-12-29 |
 |  | [GGB](../industries/materials/GGB/research.md) | materials | neutral | $4.40 | 2026-12-28 | $5.87 | **$3.52** | 25.0% above | 25.0% below | — | -4.0% | EV/OE 9.4x | 2026-12-22 |
 |  | [SHG](../industries/banks/SHG/research.md) | banks | neutral | $63.74 | 2026-12-28 | $72.84 | **$50.98** | 25.0% above | 12.5% below | 8.5% | 8.1% | P/B 0.71x | 2026-12-22 |
 |  | [FSBW](../industries/banks/FSBW/research.md) | banks | neutral | $38.90 | 2026-12-28 | $44.44 | **$31.11** | 25.1% above | 12.5% below | 13.5% | -0.9% | P/B 0.90x | 2026-12-23 |

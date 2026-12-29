@@ -159,6 +159,7 @@ Big companies first to learn the industry, then the small and mid-size growers.
 
 All Watch. Rule: buy the one that falls furthest below its buy price. ACGL is no longer the closest (buy cut to $63.97 on 2026-12-25); KNSL is next.
 
+- **2026-12-29 (FNF full study):** title insurers side by side, average before-tax title margin 2015-25: FNF 14.9%, FAF 11.8%, ORI 8.3%, STC 7.6%. Interest was 27% of FNF's 2025 title profit and 70% of FAF's, so test each on normal short-term rates. FNF: buy $34.73, see `FNF/research.md`.
 - **2026-12-25 (ACGL deep dive):** the other rows still use the lean Dec 18 method: ROE near recent hard-market levels, plus a growth stage, plus book value from Webull that can include preferred stock. Check each for the same three faults before calling it close. For reinsurers, look at 2013-17: ACGL, one of the best, earned only 5.7-11.7% then.
 
 **Watch not now:** ALL, WRB, CINF, AFG, MKL, SKWD, HG, ERIE, CRVL, WTW, AON (negative-to-thin equity), RYAN, PRI, AFL, GL,

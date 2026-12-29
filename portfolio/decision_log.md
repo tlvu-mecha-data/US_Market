@@ -1,6 +1,19 @@
 
 
 
+## 2026-12-29 — FNF (Fidelity National Financial) — full study (Duet), buy price watch file: Watch, good business, buy $39.63 → $34.73, wait
+
+- Two verdicts: a good business; at $43.40 (Dec 29 close) wait. Fair value $49.61 (weak $30.65, base $51.33, good $69.26), MOS 30%. Title alone about $42, the ~72% F&G stake about $7, close to its market value.
+- Why it looks good: best margin of the four big title insurers every year since 2018 (15.9% in 2025 against 12.2%, 7.8% and 4.9%), 31-34% of the market since 2012, honest claims reserves, cheap parent debt, 5% dividend.
+- Why not a buy: about 27% of 2025 title profit was interest, commercial is at a record while home sales are the lowest since 2010, and October orders fell 17%. 13% below fair value isn't enough for a business that lost $231M in 2008 and sold shares at $19.
+- F&G: about $3.2B put in since 2020, about $3.0B back or still owned at today's price. Adjusted return on equity 10.3% to 6.7% since 2024. Too hard on its own.
+- Rules: Texas cut prices 6.2% in March (~$0.10 a share). A nationwide waiver for refinancing would cost $0.24-0.48 a share; a 10% cut in every state $0.94.
+- Money: ~16 cents per kept dollar on adjusted profit, fewer as reported. Bonuses paid double on a target set below the year before.
+- Why the number is lower: F&G's profit isn't cash to FNF (~$110M a year arrives), growth costs ~$150M a year, investment losses of ~$50M a year were left out.
+- Lesson: for a holding with a listed subsidiary, take the subsidiary's operating cash flow off the group's. What is left shows what the core really brings in.
+- To learn from: if mortgage rates fall toward 6% while commercial holds, title could make $1.7B before tax and this was too careful; that is worth about $69.
+- Review: Q4 2026 results, about February 19, 2027; the housing agency's waiver decision; any F&G deal.
+
 ## 2026-12-29 — G (Genpact) — full ten-year study (Duet), buy price watch file: Watch, good business, buy $39.54 → $24.91, wait
 
 - Two verdicts: a good business, not a very good one; at $43.37 (Dec 29 close) wait. Fair value $35.59 (weak $21, slow $33, base $42, good $56), MOS 30%.

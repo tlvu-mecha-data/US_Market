@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. USD millions; price and book value USD/share; shares millions diluted.
+# Full study 2026-12-29 (Duet). Reasons: research.md section 10. Cases: data/cases_2026-12-29.py.
 ticker: FNF
 name: Fidelity National Financial, Inc.
 industry: insurance
@@ -7,87 +7,37 @@ type: financial
 status: watch
 too_hard_reason: ''
 risk: medium
-tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: 'TTM EPS $3.92 (10.8x), dividend ~$2.08 (5.2% yield), book $27.50/share (1.54x). GAAP EPS swings with F&G''s investment marks: $9.75 (2021 housing boom), $1.91 (2023), $2.21 (2025). ROE on start-of-year
-  book 6.9-31% (average ~16%). Normal EPS $4.6 (~16-17% on book) through the housing cycle. Checked against the Sept 2026 10-Q: FNF shareholders'' book $7.37bn = $27.50/share on 268m shares; 9-month EPS
-  $4.34 including $284m of investment gains; unrealized losses (mostly at F&G) of $2.4bn are already in book.'
+tailwind: headwind   # title: home sales lowest since 2010, rates 7.2%, federal waiver order; commercial at a record
+updated: '2026-12-29'
+source: "Annual reports FY2007-25, Q4 releases, 10-Q and release Q3 2026, call Nov 6, 2026, proxy 2026; F&G 10-K FY2025 and Q3 2026 supplement; Webull price and cash flow copy"
+notes: "Full study 2026-12-29 (Duet): buy $39.63 -> $34.73, Watch, good business. Title and the ~72% F&G stake valued apart, see data/cases_2026-12-29.py: normal title profit ~$1.43B before tax (15.4%), owner cash ~$826M or $3.07 a share; F&G $7.76 a share in the base case, about its market value. Best margin of the four big title insurers (15.9% vs 12.2% First American in 2025); ~27% of 2025 title profit was interest; title lost $231M in 2008. Old number valued F&G's paper profit like title cash and charged little for growth. Net income 2021 and 2022 as first reported (restated later: 2022 $1,294M). Equity fell in 2017 with the Black Knight and Cannae spin-offs."
 market:
   price: 43.40  # USD per share
   price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 272
-history:
-- year: 2016
-  revenue: null
-  net_income: 1.86
-  dividends: 0.88
-  buybacks_net: null
-  equity_end: 17.71
-- year: 2017
-  revenue: null
-  net_income: 2.23
-  dividends: 1.02
-  buybacks_net: null
-  equity_end: 16.2
-- year: 2018
-  revenue: null
-  net_income: 2.26
-  dividends: 1.2
-  buybacks_net: null
-  equity_end: 16.81
-- year: 2019
-  revenue: null
-  net_income: 3.83
-  dividends: 1.28
-  buybacks_net: null
-  equity_end: 19.53
-- year: 2020
-  revenue: null
-  net_income: 4.99
-  dividends: 1.36
-  buybacks_net: null
-  equity_end: 28.65
-- year: 2021
-  revenue: null
-  net_income: 9.75
-  dividends: 1.54
-  buybacks_net: null
-  equity_end: 33.17
-- year: 2022
-  revenue: null
-  net_income: 4.67
-  dividends: 1.76
-  buybacks_net: null
-  equity_end: 22.46
-- year: 2023
-  revenue: null
-  net_income: 1.91
-  dividends: 1.83
-  buybacks_net: null
-  equity_end: 25.28
-- year: 2024
-  revenue: null
-  net_income: 4.65
-  dividends: 1.92
-  buybacks_net: null
-  equity_end: 28.2
-- year: 2025
-  revenue: null
-  net_income: 2.21
-  dividends: 2.0
-  buybacks_net: null
-  equity_end: 27.39
+  diluted_shares_m: 268.5
+history:   # company reports; dividends in cash only (spin-offs left out)
+  - {year: 2015, net_income: 527, dividends: 220, buybacks_net: 505, equity_end: 5754}
+  - {year: 2016, net_income: 650, dividends: 239, buybacks_net: 268, equity_end: 5996}
+  - {year: 2017, net_income: 771, dividends: 278, buybacks_net: 23, equity_end: 4447}
+  - {year: 2018, net_income: 628, dividends: 328, buybacks_net: 21, equity_end: 4630}
+  - {year: 2019, net_income: 1062, dividends: 344, buybacks_net: 85, equity_end: 5382}
+  - {year: 2020, net_income: 1427, dividends: 389, buybacks_net: 244, equity_end: 8351}
+  - {year: 2021, net_income: 2422, dividends: 446, buybacks_net: 461, equity_end: 9414}
+  - {year: 2022, net_income: 1136, dividends: 489, buybacks_net: 549, equity_end: 5619}
+  - {year: 2023, net_income: 517, dividends: 500, buybacks_net: 4, equity_end: 6908}
+  - {year: 2024, net_income: 1270, dividends: 532, buybacks_net: 0, equity_end: 7754}
+  - {year: 2025, net_income: 602, dividends: 546, buybacks_net: 254, equity_end: 7424}
 financial:
-  bvps: 27.5
-  sustainable_roe: 0.16
-  retention: 0.35
-  eps_normalized: 4.6
-  growth_1_5: 0.04
-  growth_6_10: null
-  terminal_growth: 0.03
+  bvps: 27.50              # [Fact] Sep 30, 2026; $36.46 without unrealized bond losses, mostly F&G's
+  sustainable_roe: 0.165   # [Inference] $4.55 / $27.50
+  retention: 0.35          # [Inference] small purchases, capital for growth, and F&G profit that isn't paid out
+  eps_normalized: 4.55     # [Inference] title and parent ~$3.49, FNF's part of F&G ~$1.06
+  growth_1_5: 0.03
+  growth_6_10: 0.03
+  terminal_growth: 0.025
   discount_rate: 0.1
   exit_pb: 1.5
   holding_years: 5
-  margin_of_safety: 0.3
+  margin_of_safety: 0.30
+  intrinsic_value_override: 49.61   # weighted cases, title and F&G apart (weak 30.65, base 51.33, good 69.26)
