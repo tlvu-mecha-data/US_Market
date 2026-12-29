@@ -24,7 +24,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 | ✅ | [RM](../industries/consumer_finance/RM/research.md) | consumer_finance | headwind | $29.38 | 2026-12-28 | $50.01 | **$30.01** | 2.1% below | 41.3% below | 16.2% | 24.2% | P/B 0.79x | 2026-12-24 |
 | ✅ | [SLM](../industries/consumer_finance/SLM/research.md) | consumer_finance | headwind | $15.29 | 2026-12-28 | $25.86 | **$15.52** | 1.5% below | 40.9% below | 39.6% | 11.0% | P/B 1.44x | 2026-12-25 |
 |  | [LZB](../industries/building_construction/LZB/research.md) | building_construction | neutral | $22.42 | 2026-12-28 | $31.67 | **$22.17** | 1.1% above | 29.2% below | 14.2% | -1.6% | EV/OE 9.2x | 2026-12-24 |
-|  | [OMF](../industries/consumer_finance/OMF/research.md) | consumer_finance | headwind | $54.94 | 2026-12-28 | $90.35 | **$54.21** | 1.3% above | 39.2% below | 25.6% | — | P/B 3.84x | 2026-12-21 |
 |  | [BFAM](../industries/business_services/BFAM/research.md) | business_services | neutral | $47.75 | 2026-12-28 | $72.34 | **$47.02** | 1.6% above | 34.0% below | 9.2% | 64.8% | EV/OE 11.5x | 2026-12-21 |
 |  | [VEON](../industries/telecom_cable/VEON/research.md) | telecom_cable | neutral | $73.92 | 2026-12-28 | $119.55 | **$71.73** | 3.1% above | 38.2% below | — | — | EV/OE 11.4x | 2026-12-22 |
 |  | [HWC](../industries/banks/HWC/research.md) | banks | neutral | $51.25 | 2026-12-28 | $71.03 | **$49.72** | 3.1% above | 27.8% below | 12.5% | — | P/B 1.00x | 2026-12-25 |
@@ -361,6 +360,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UNH](../industries/healthcare_services/UNH/research.md) | healthcare_services | neutral | $355.21 | 2026-12-28 | $418.70 | **$251.22** | 41.4% above | 15.2% below | 22.5% | -10.0% | EV/OE 17.5x | 2026-12-19 |
 |  | [OTF](../industries/asset_managers_brokers/OTF/research.md) | asset_managers_brokers | neutral | $8.74 | 2026-12-28 | $9.50 | **$6.17** | 41.6% above | 8.0% below | 14.3% | 55.8% | P/B 0.53x | 2026-12-23 |
 |  | [PCAR](../industries/autos/PCAR/research.md) | autos | headwind | $107.46 | 2026-12-28 | $108.38 | **$75.86** | 41.6% above | 0.8% below | 23.7% | 13.3% | EV/OE 15.7x | 2026-12-21 |
+|  | [OMF](../industries/consumer_finance/OMF/research.md) | consumer_finance | headwind | $54.33 | 2026-12-29 | $59.00 | **$38.35** | 41.7% above | 7.9% below | 25.6% | — | P/B 3.80x | 2026-12-29 |
 |  | [LARK](../industries/banks/LARK/research.md) | banks | neutral | $28.37 | 2026-12-28 | $33.37 | **$20.02** | 41.7% above | 15.0% below | 11.3% | -1.2% | P/B 1.37x | 2026-12-23 |
 |  | [UFPI](../industries/building_construction/UFPI/research.md) | building_construction | neutral | $72.83 | 2026-12-28 | $73.42 | **$51.39** | 41.7% above | 0.8% below | 23.0% | 2.7% | EV/OE 13.6x | 2026-12-24 |
 |  | [FHI](../industries/asset_managers_brokers/FHI/research.md) | asset_managers_brokers | neutral | $59.53 | 2026-12-28 | $60.00 | **$42.00** | 41.7% above | 0.8% below | 26.9% | — | EV/OE 12.7x | 2026-12-25 |

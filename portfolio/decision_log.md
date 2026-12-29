@@ -6417,3 +6417,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when profit leans on a commodity, write down that price beside the profit, then ask what the same stores earn at today's price. And check news of the last two weeks for called notes.
 - To learn from: if gold stays under $3,700 and operating profit still passes $200M, this was too careful; the stock would be worth about $21.
 - Review: October-December 2026 results, early February 2027.
+
+## 2026-12-29 — OMF (OneMain Holdings) — full ten-year study (Duet), next after the buy-zone list: Watch, good for its kind, buy $54.21 → $38.35, wait
+
+- Two verdicts: a good business for its kind, not great; at $54.33 (close Dec 29) wait. Fair value $59 (weak $37, 36% all-in cap $50, good $84), MOS 35%.
+- Why it looks good: largest non-prime personal lender, lowest losses (7-8%) and running costs (7%) of the direct rivals, a profit every year since 2016, $7.5B of unused bank lines, 7.7% dividend.
+- Why not a buy: profit per share $6.27 (2019) to $6.57 while loans grew 43%. Loans made in 2025 are going bad ~17% faster than 2024 loans did at the same age. A normal year is $5.88 a share.
+- Missed on Dec 21: 13 states suing since March 2026 over add-on insurance (17 of 20 counts kept on Dec 1; the Q3 10-Q doesn't name the case), ~$2.2B of 3.5-4.0% debt ending in 2027-30, card losses of ~14%, two 36% all-in cap bills.
+- Against rivals: 2.9% on assets over ten years, against 3.4% at RM (1.8% in the last three), 2.8% SYF, 6.6% ENVA, 5.8% WRLD. Highest debt of the direct lenders.
+- 2008-10: the same loans lost 1.7-2 times normal. Profit is gone at ~13% now; two such years would cost about a quarter of tangible equity.
+- Money: ~12 cents per kept dollar since 2016, nothing since 2019. Buybacks dearest when the price is high ($62 last quarter).
+- Lesson: for a lender that pays out everything, let growth follow profit per share, not loans. And ask more than the usual 10% when the company's own bonds pay 7%: that alone moves fair value from ~$77 to ~$60.
+- To learn from: if consumer losses fall to 7% in 2027 and the states settle for under $100M, this was too careful; that is worth about $84.
+- Review: Q4 2026 results, early February 2027.
