@@ -6102,3 +6102,19 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a manager covers losses from a takeover, take those payments out before judging the loan record. And compare the fee with the manager's unlisted funds.
 - To learn from: if asset value stays above $10.90 through 2027 with $0.26 a quarter still paid, we were too careful.
 - Review: around February 19, 2027 (full-year results and the payout).
+
+## 2026-12-29 — IBCP (Independent Bank Corporation, Michigan) — full 10-year deep dive (Duet): Watch, buy $23.81 → $21.44, wait
+
+- Price $31.94 (Dec 28 close), 49% above. Value $36.28 (bear $23.96, bull $44.41), MOS 30%, about 10% a year expected.
+- ROA first: 1.22% a year over 2016-25 (bank alone 1.28%, sixth of 13 similar banks), ~1.15% without one-time items. In 2008-12 it was -1.17% a year, the worst of the 13. Normal now 1.12% with loan losses at 0.25%.
+- Why lower: normal profit $3.17 a share, not $3.40 (normal loan losses, no servicing gains, fair tax); sale at 1.15x book, not 1.25x; MOS 30%, not 25%.
+- Main finding: loans that stopped paying went from $6M to $39M in 21 months. Most is one development owing ~$30M, $21M of it at risk; probably Adelaide Pointe in Muskegon (inference), whose bankruptcy was dismissed Dec 16, 2026. Half of it lost would cost ~$0.20 a share.
+- 2007-13: 11.5% of loans written off, dividend $8.40 to zero, share count up tenfold.
+- Kept money: 17 cents per dollar since 2015, 14 on normal profit.
+- Highpoint (July 2026, $74.9M): cheap deposits at ~2.1x net assets without the intangible.
+- Stress test fails before the reserve ($147M against $102M; reserve $74M).
+- Orders: none open on the Federal Reserve and FDIC lists (Dec 29). Michigan has no public list we could find.
+- Lesson: a bank's best years can be a refinancing boom. Take home-loan and servicing gains out before trusting the ROA of 2019-22.
+- Lesson: when a bank won't name a big problem borrower, search local court news for the bank's name.
+- To learn from: if ROA holds at 1.3% through 2028 with losses under 0.10%, we were too careful by ~$2-3.
+- Review: late January 2027 (Q4 results): the development loan, new problem borrowers, costs.

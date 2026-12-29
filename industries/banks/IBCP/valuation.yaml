@@ -1,27 +1,33 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = book value per share. USD; price USD/share.
 ticker: IBCP
 name: Independent Bank Corporation
 industry: banks
 type: financial
 status: watch
 too_hard_reason: ''
-risk: low
+risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'TTM EPS $3.41 (9.3x), 2025 EPS $3.27; book $26.14/share (1.21x; equity $577.3m over 22.08m shares; Webull shows preferred $0). Dividend $1.12 a year at $0.28 a quarter (3.5%). ROE 13.2-17.0% every
-  year 2018-25 (14.3% in 2025); 2026 nine months earned $53.5m (about 12.4% a year on book; Q3 had $4.8m of provisions and deal costs). Sept 30, 2026: assets $6.26bn, goodwill $50.2m and other intangibles
-  $17.0m per 10-Q (tangible book ~$23.10/share, 1.37x; Webull lists intangibles of $54.9m, likely including mortgage servicing rights [Inference]); unrealized securities losses $69.4m. Shares fell from
-  23.8m (2018) to 20.8m (Q1 2026) through buybacks, then rose to 22.3m after issuing 1.59m shares ($57.3m) for HCB Financial Corp. on July 1, 2026 (10-Q). Risk screen: 10-Q (Q3 2026) shows the HCB deal,
-  $1.85m of litigation expense in 2026 and general mention of pending litigation, buybacks of 119,425 shares; a new 1.1m-share buyback was authorized Dec 15, 2026 (Benzinga); no going-concern, delisting,
-  auditor change or regulator action seen in the part read.'
+updated: '2026-12-29'
+source: 10-K FY2007-FY2025, 10-Q Q3 2026, results releases and calls Q4 2025-Q3 2026, merger releases 2026, proxy 2026 (sec.gov and company site); FDIC call reports 2004-Sep 2026; Federal Reserve and FDIC order lists; Webull price
+notes: 'Full 10-year deep dive 2026-12-29 (Duet). Edited by hand; do not regenerate.
+  Book used $26.14 = equity $577.3M at 2026-09-30 over 22.08M shares; tangible $23.10. Losses on bonds for sale are already out of book; losses on bonds held to maturity ($36.6M before tax, ~$1.31 a share) are not.
+  Normal EPS $3.17 against ~$3.40 reported in the last 12 months: Q3 2026 at a yearly rate, less Highpoint purchase income (margin 3.76% without it), margin 3.70%, fees without gains on servicing rights, costs without merger costs and with $5M of savings, loan losses 0.25% plus reserves for 4% growth, tax 19%.
+  ROA check: normal profit is 1.12% of assets, against 1.28% in the middle year and 1.22% on average 2016-25 (company level).
+  Normal ROE 12.1%. Retention 65% (dividend $1.12). Exit P/B 1.15x = 9.5 times normal profit; its own year-ends 2018-25 averaged about 1.4x.
+  Margin of safety 30% (was 25%): loans not paying up from $6M to $39M in 21 months, the bank nearly failed in 2008-12, stress test fails before the reserve.'
 market:
   price: 31.94  # USD per share
   price_date: "2026-12-28"
   price_source: "Webull close"
   diluted_shares_m: 22.08
 history:
+- year: 2015
+  revenue: null
+  net_income: 0.86
+  dividends: 0.26
+  buybacks_net: null
+  equity_end: 11.28
 - year: 2016
   revenue: null
   net_income: 1.05
@@ -83,12 +89,15 @@ history:
   buybacks_net: null
   equity_end: 24.48
 financial:
-  bvps: 26.14
-  sustainable_roe: 0.13
-  retention: 0.67
+  bvps: 26.14  # USD, 2026-09-30
+  sustainable_roe: 0.1213
+  eps_normalized: 3.17
+  growth_1_5: 0.05
+  growth_6_10: 0.04
+  retention: 0.65
   terminal_growth: 0.03
-  discount_rate: 0.1
-  exit_pb: 1.25
+  discount_rate: 0.10
+  exit_pb: 1.15
   holding_years: 5
-  target_return: 0.2
-  margin_of_safety: 0.25
+  target_return: 0.20
+  margin_of_safety: 0.30

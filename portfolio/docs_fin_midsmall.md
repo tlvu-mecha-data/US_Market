@@ -27,6 +27,7 @@ Docs use the latest verdicts and buy prices in data/watchlist.csv, closest to th
 - CZFS: https://claude.ai/artifact/GU13VG51uQKit5jRh8Q6sj
 - PNFP: https://claude.ai/artifact/UWtfs119AUCrgowNg31Spu
 - CIVB: https://claude.ai/artifact/Bz6vuEi11B5DmyVWnyhgWD
+- IBCP: https://claude.ai/artifact/2CC9FLJgDSbdWHsnpTR6CY
 - FFBC: https://claude.ai/artifact/9hue26nHbWJJhyHNxHYnJo
 - EFSC: https://claude.ai/artifact/R8UAfJ8dyRWouECXL8GYfZ
 - PFS: https://claude.ai/artifact/4GBKnJgU6YgFB4mX1vZogj

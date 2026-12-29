@@ -46,7 +46,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FRME](../industries/banks/FRME/research.md) | banks | neutral | $33.25 | 2026-12-28 | $38.18 | **$24.85** | 33.8% above | 12.6% | 10.3% | 10.0% | P/B 0.89x | 2026-12-25 |
 |  | [AB](../industries/asset_managers_brokers/AB/research.md) | asset_managers_brokers | neutral | $32.61 | 2026-12-28 | $44.07 | **$24.34** | 34.0% above | 12.5% | 17.9% | — | EV/OE 10.8x | 2026-12-24 |
 |  | [OPRA](../industries/software/OPRA/research.md) | software | neutral | $14.37 | 2026-12-28 | $18.42 | **$10.72** | 34.0% above | 9.9% | 7.0% | — | EV/OE 11.1x | 2026-12-24 |
-|  | [IBCP](../industries/banks/IBCP/research.md) | banks | neutral | $31.94 | 2026-12-28 | $37.34 | **$23.81** | 34.2% above | 12.7% | 16.0% | 7.5% | P/B 1.22x | 2026-12-23 |
 |  | [FFBC](../industries/banks/FFBC/research.md) | banks | neutral | $26.59 | 2026-12-28 | $27.39 | **$19.82** | 34.2% above | 12.6% | 10.4% | 16.4% | P/B 0.97x | 2026-12-22 |
 |  | [KKR](../industries/asset_managers_brokers/KKR/research.md) | asset_managers_brokers | neutral | $93.94 | 2026-12-28 | $134.73 | **$69.97** | 34.3% above | 12.9% | 15.0% | 3.8% | EV/OE 17.5x | 2026-12-22 |
 |  | [ABEV](../industries/beverages/ABEV/research.md) | beverages | neutral | $2.59 | 2026-12-28 | $2.98 | **$1.93** | 34.3% above | 11.4% | — | 8.1% | EV/OE 10.4x | 2026-12-22 |
@@ -211,6 +210,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PUK](../industries/insurance/PUK/research.md) | insurance | neutral | $24.45 | 2026-12-28 | $25.16 | **$16.44** | 48.8% above | 10.0% | 18.2% | 62.7% | P/B 1.55x | 2026-12-22 |
 |  | [COLB](../industries/banks/COLB/research.md) | banks | neutral | $25.84 | 2026-12-28 | $25.62 | **$17.37** | 48.8% above | 9.8% | 8.9% | 2.1% | P/B 1.01x | 2026-12-22 |
 |  | [YALA](../industries/internet_platforms/YALA/research.md) | internet_platforms | neutral | $5.96 | 2026-12-28 | $9.46 | **$4.00** | 49.0% above | 10.0% | 26.2% | 39.7% | EV/OE 2.6x | 2026-12-24 |
+|  | [IBCP](../industries/banks/IBCP/research.md) | banks | neutral | $31.94 | 2026-12-28 | $36.28 | **$21.44** | 49.0% above | 10.1% | 16.0% | 7.5% | P/B 1.22x | 2026-12-29 |
 |  | [NRIM](../industries/banks/NRIM/research.md) | banks | neutral | $21.06 | 2026-12-28 | $22.87 | **$14.11** | 49.2% above | 10.3% | 16.3% | 35.4% | P/B 1.32x | 2026-12-23 |
 |  | [BIRK](../industries/apparel_luxury/BIRK/research.md) | apparel_luxury | neutral | $27.61 | 2026-12-28 | $46.02 | **$18.49** | 49.3% above | 13.3% | — | 22.2% | EV/OE 13.6x | 2026-12-22 |
 |  | [SRCE](../industries/banks/SRCE/research.md) | banks | neutral | $75.92 | 2026-12-28 | $74.36 | **$50.78** | 49.5% above | 10.3% | 13.7% | 19.3% | P/B 1.39x | 2026-12-22 |
