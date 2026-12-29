@@ -177,7 +177,7 @@ XPEL sits about 1% above its buy price. None of the next ten apart from Birkenst
 
 | Company | Price Dec 28 | Fair value | Why it is cheap, and what the fair value rests on |
 |---|---|---|---|
-| Optex Systems (OPXS) | $7.46 | $12.38 | Debt-free, 21% on equity, but backlog fell 36%, management expects lower sales in FY2027 and names periscope competition; the finance chief leaves Dec 31. Fair value uses a peak year; at $4M of profit, $9.52. Look again when orders return |
+| Optex Systems (OPXS) | $7.26 | $6.45 | **Full study done 2026-12-29: average, wait. Buy price $3.87.** Last year was a peak; orders on hand fell 36% and a new rival has won Army periscope contracts since 2025; six customers are 81% of sales. No real debt |
 | EZCORP (EZPW) | $22.43 | $34.90 | Record year on record gold prices; under 8% on equity in seven of ten years; half FirstCash's store count. On FY2025 profit, about $24 |
 | Sallie Mae (SLM) | $15.29 | $25.86 | Leads private student loans, but the full study found a narrow edge, loan losses twice the pre-2022 level and 37% of 2025 profit from selling loans. Weak case $12.10 |
 | Regional Management (RM) | $29.38 | $50.01 | The full study found no real advantage: loans tripled while profit per loan halved; debt 4.6x equity. Weak case ~$28 |

@@ -6354,3 +6354,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a foreign company, read the local tax section before trusting the last margin. A tax that steps up by law is a known future cost.
 - To learn from: if operating margin passes 12% for two quarters with sales per engineer rising before currency, this was too careful; the stock would be worth about $4.
 - Review: Q4 2026 results, about mid-March 2027.
+
+## 2026-12-29 — OPXS (Optex Systems) — full ten-year study (Duet), buy-zone list: Watch, average, buy $8.04 → $3.87, wait
+
+- Two verdicts: an average business (Applied Optics decent, the periscope half below average); at $7.26 (Dec 29, during the day) wait, close to Too hard. Fair value $6.45 (weak $2.95, base $6.28, good $10.96), MOS 40%.
+- Why it only looks cheap: 9x last year's profit, about 14x a normal year. FY2026 had the best gross margin in the record (32.3%), with 36% of its sales in the last quarter.
+- Turning down: orders on hand $39.1M to $25.1M, periscopes $15.0M to $6.9M. The company expects lower sales in fiscal 2027 and may cut prices.
+- New rival: Hawkins Glass, with Army and DLA periscope contracts since March 2025 [Reference]. The last price war in this trade closed the largest maker in 2012.
+- For it: no real debt, $8.5M cash, 23% on equity, Applied Optics bought for $1.0M in 2014 and earning $3.0M, a fifth of the shares bought back at $2.65.
+- Why the number is lower: the old $12.38 used the peak profit as normal, let it grow with no money put into stock or equipment, and counted cash that a $6.2M equipment plan will use.
+- Lesson: for a company that lives on orders, start with orders on hand and the quarterly reports. "New competition" was already in the June 2026 10-Q.
+- To learn from: if orders pass $40M a year with gross margin near 30% and infrared sales reach $10M, this was too careful; the stock would be worth $11 or more.
+- Review: results for the quarter to December, about mid-February 2027.

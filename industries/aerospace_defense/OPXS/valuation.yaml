@@ -1,4 +1,5 @@
-# Input for tools/valuation.py. Units USD millions; price USD per share; shares millions diluted. OE: FY2026 net income ~$5.7M, trimmed for lumpy defense orders; capex ~ D&A [Inference].
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions.
+# Full ten-year study 2026-12-29 (Duet, for Murphy). Reasons: research.md section 9. Cases: data/cases_2026-12-29.py.
 ticker: OPXS
 name: Optex Systems Holdings, Inc.
 industry: aerospace_defense
@@ -6,96 +7,48 @@ type: operating
 status: watch
 too_hard_reason: ''
 risk: high
-tailwind: neutral
-updated: '2026-12-23'
-source: Webull financial indicators FY2022-FY2026 (years end late Sep), balance sheet 27 Sep 2026, Dec 23 snapshot. Filings not read.
-notes: 'Lean deep dive 2026-12-23 (Duet, consumer large lane covering the over-$300M industrials/business-services gap rows). Richardson, Texas maker of periscopes, sighting systems and optical assemblies, mostly for the US
-  Army and defense primes (customer concentration) [Inference]. Diluted EPS $0.16 (FY2022), $0.34, $0.55, $0.74, $0.82 (FY2026); net margin 6% to 13%; ROE 9%, 17%, 22%, 24%, 21%. Book per share $1.85 to $4.42 while EPS rose
-  $0.66, so ~26 cents a year per $1 retained (passes). Cash $8.5M, debt $0.25M. Trades ~$170K a day [Fact: Webull Dec 23 volume]. Micro-cap caution checks: no dilution (shares ~7M for years), profitable 5 of 5 years.'
+tailwind: headwind
+updated: '2026-12-29'
+source: "10-Ks FY2012-26, 10-Q June 2026, proxies to January 2026, results releases and calls; Webull price and rivals' statements"
+notes: "Full ten-year study 2026-12-29 (Duet): buy $8.04 -> $3.87, Watch, close to Too hard. Average business: Applied Optics (coated lenses) decent, Richardson (periscopes) below average. FY2026 was a peak; orders on hand fell 36% to $25.1M, a new periscope rival has won Army contracts since 2025, six customers are 81% of sales. No real debt, $8.5M cash but $6.2M of equipment planned. Fair value $6.45 from three weighted cases ($2.95, $6.28, $10.96)."
 market:
-  price: 7.46  # USD per share
-  price_date: "2026-12-28"
-  price_source: "Webull close"
-  diluted_shares_m: 7.0
+  price: 7.26  # USD per share
+  price_date: "2026-12-29"
+  price_source: "Webull, during the day"
+  diluted_shares_m: 7.05
 balance_sheet:
-  period: Q4 FY2026 (27 Sep 2026)
+  period: "FY2026 (27 Sep 2026)"
   short_term_debt: 0.25
   long_term_debt: 0
-  lease_liabilities: 0
+  lease_liabilities: 0        # 1.3 of leases left out: the rent is already in costs
   cash: 8.5
   short_term_investments: 0
-  operating_cash_needed: 3
+  operating_cash_needed: 4.0  # 0.9 to run the business + about half of the 6.2 equipment plan
   minority_interest: 0
   non_operating_assets: 0
-history:
-- year: 2022
-  revenue: null
-  net_income: 1.1
-  dividends: null
-  buybacks_net: null
-  equity_end: 12.7
-  d_and_a: null
-  capex: null
-  sbc: null
-  interest_expense: null
-  other_adjustments: 0
-- year: 2023
-  revenue: null
-  net_income: 2.4
-  dividends: null
-  buybacks_net: null
-  equity_end: 15.2
-  d_and_a: null
-  capex: null
-  sbc: null
-  interest_expense: null
-  other_adjustments: 0
-- year: 2024
-  revenue: null
-  net_income: 3.8
-  dividends: null
-  buybacks_net: null
-  equity_end: 18.9
-  d_and_a: null
-  capex: null
-  sbc: null
-  interest_expense: null
-  other_adjustments: 0
-- year: 2025
-  revenue: null
-  net_income: 5.1
-  dividends: null
-  buybacks_net: null
-  equity_end: 24.2
-  d_and_a: null
-  capex: null
-  sbc: null
-  interest_expense: null
-  other_adjustments: 0
-- year: 2026
-  revenue: null
-  net_income: 5.7
-  dividends: null
-  buybacks_net: null
-  equity_end: 30.8
-  d_and_a: null
-  capex: null
-  sbc: null
-  interest_expense: null
-  other_adjustments: 0
+history:   # net income 2019 and 2021 include one-time gains (about 2.5 and a loss without them)
+- {year: 2020, revenue: 25.89, net_income: 1.825, dividends: 0, buybacks_net: 0.2, equity_end: 13.976, d_and_a: 0.248, capex: 0.152, sbc: 0.197}
+- {year: 2021, revenue: 18.222, net_income: 2.131, dividends: 0, buybacks_net: 0.869, equity_end: 15.714, d_and_a: 0.263, capex: 0.274, sbc: 0.228}
+- {year: 2022, revenue: 22.383, net_income: 1.283, dividends: 0, buybacks_net: 4.732, equity_end: 12.408, d_and_a: 0.307, capex: 0.257, sbc: 0.162}
+- {year: 2023, revenue: 25.659, net_income: 2.263, dividends: 0, buybacks_net: 0, equity_end: 14.86, d_and_a: 0.345, capex: 0.376, sbc: 0.247}
+- {year: 2024, revenue: 33.995, net_income: 3.768, dividends: 0, buybacks_net: 0, equity_end: 18.808, d_and_a: 0.487, capex: 0.681, sbc: 0.425}
+- {year: 2025, revenue: 41.337, net_income: 5.147, dividends: 0, buybacks_net: 0, equity_end: 24.291, d_and_a: 0.515, capex: 0.504, sbc: 0.383}
+- {year: 2026, revenue: 44.486, net_income: 5.662, dividends: 0, buybacks_net: 0, equity_end: 30.793, d_and_a: 0.407, capex: 1.906, sbc: 0.987}
 assumptions:
-  normalized_owner_earnings: 5.3
+  normalized_owner_earnings: 3.3  # [Inference]: five-year average operating profit 4.6 after tax, less extra upkeep
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.21
-  growth_1_5: 0.04
+  growth_1_5: 0.03
   growth_6_10: 0.03
   terminal_growth: 0.03
   discount_rate: 0.1
   reinvestment_roic: null
-  payout_ratio: 0.3
+  payout_ratio: 0.8
   holding_years: 5
-  exit_ev_oe: 10
-  margin_of_safety: 0.35
+  exit_ev_oe: 12
+  intrinsic_value_override: 6.45   # three weighted cases, data/cases_2026-12-29.py
+  expected_return_override: 0.09   # base case; 4-5% weak, 13% good
+  margin_of_safety: 0.40
   buy_price_override: null

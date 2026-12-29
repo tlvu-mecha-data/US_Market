@@ -21,7 +21,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 | | Ticker | Industry | Wind | Price | Price date | Intrinsic value | Buy price | Gap | Price vs intrinsic value | ROE (5y, start equity) | $ earned per $1 retained | Multiple | Data as of |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ✅ | [KSPI](../industries/banks/KSPI/research.md) | banks | neutral | $89.20 | 2026-12-28 | $165.22 | **$99.13** | 10.0% below | 46.0% below | 99.5% | 73.9% | P/B 2.93x | 2026-12-24 |
-| ✅ | [OPXS](../industries/aerospace_defense/OPXS/research.md) | aerospace_defense | neutral | $7.46 | 2026-12-28 | $12.38 | **$8.04** | 7.3% below | 39.7% below | 23.6% | 37.1% | EV/OE 8.9x | 2026-12-23 |
 | ✅ | [MBUU](../industries/restaurants_leisure/MBUU/research.md) | restaurants_leisure | neutral | $20.10 | 2026-12-28 | $34.95 | **$20.97** | 4.1% below | 42.5% below | 11.4% | -47.2% | EV/OE 8.5x | 2026-12-22 |
 | ✅ | [EFOR](../industries/business_services/EFOR/research.md) | business_services | neutral | $36.85 | 2026-12-28 | $54.46 | **$38.12** | 3.3% below | 32.3% below | 9.4% | -23.1% | EV/OE 11.7x | 2026-12-22 |
 | ✅ | [WGO](../industries/autos/WGO/research.md) | autos | negative | $23.75 | 2026-12-28 | $40.85 | **$24.51** | 3.1% below | 41.9% below | 12.0% | -67.7% | EV/OE 9.1x | 2026-12-22 |
@@ -985,6 +984,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [INIO](../industries/electrical_equipment/INIO/research.md) | electrical_equipment | tailwind | $15.78 | 2026-12-28 | $12.95 | **$8.42** | 87.5% above | 21.8% above | — | — | EV/OE 32.3x | 2026-12-23 |
 |  | [MYE](../industries/materials/MYE/research.md) | materials | neutral | $28.27 | 2026-12-28 | $21.54 | **$15.07** | 87.5% above | 31.3% above | 14.0% | 1.3% | EV/OE 16.7x | 2026-12-22 |
 |  | [NTRS](../industries/asset_managers_brokers/NTRS/research.md) | asset_managers_brokers | neutral | $156.51 | 2026-12-28 | $119.20 | **$83.44** | 87.6% above | 31.3% above | 13.0% | 12.9% | P/B 2.27x | 2026-12-22 |
+|  | [OPXS](../industries/aerospace_defense/OPXS/research.md) | aerospace_defense | headwind | $7.26 | 2026-12-29 | $6.45 | **$3.87** | 87.6% above | 12.6% above | 20.5% | 39.3% | EV/OE 14.2x | 2026-12-29 |
 |  | [BSBR](../industries/banks/BSBR/research.md) | banks | neutral | $4.79 | 2026-12-28 | $3.92 | **$2.55** | 87.8% above | 22.1% above | 12.3% | -9.1% | P/B 1.54x | 2026-12-22 |
 |  | [LAMR](../industries/real_estate/LAMR/research.md) | real_estate | neutral | $153.56 | 2026-12-28 | $109.01 | **$81.76** | 87.8% above | 40.9% above | 39.0% | — | EV/OE 20.5x | 2026-12-22 |
 |  | [MELI](../industries/internet_platforms/MELI/research.md) | internet_platforms | tailwind | $1,515.59 | 2026-12-28 | $1,344.33 | **$806.60** | 87.9% above | 12.7% above | 39.7% | — | EV/OE 29.2x | 2026-12-18 |

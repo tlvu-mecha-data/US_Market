@@ -255,6 +255,7 @@ Micro caps and shells not studied.
 | GE, HEI, TDG, GD, RTX, HWM | Deep dive queued (Duet) | | |
 | WWD | Watch (Duet deep dive 2026-12-18; filed in electrical_equipment) | $112 | [WWD/research.md](WWD/research.md) |
 | BWXT | Watch (Duet deep dive 2026-12-18) | $50 | [BWXT/research.md](BWXT/research.md) |
+| OPXS | Watch (Duet full study 2026-12-29; micro-cap, average business) | $3.87 | [OPXS/research.md](OPXS/research.md) (price $7.26, fair value $6.45; orders on hand down 36%, new periscope rival) |
 | LOAR, SARO, LMT, NOC | Later | | |
 | LHX, TDY, TXT, HII, AIR, DRS | Watch, not now | | |
 | BA, FTAI, KTOS, AVAV, ATRO, DCO, RKLB, JOBY, ACHR, BETA, LUNR, RDW, FLY, EVEX | Too hard | | |
