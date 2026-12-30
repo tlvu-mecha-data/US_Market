@@ -22,7 +22,7 @@
 1. **It is one of the best banks in the country, and has been for twenty years.** ROA was 1.80% a year in 2016-25, against about 1.0% for US banks its size.
    In 2008-12 it earned 1.75% a year, profit rose every single year, and it took no government money. Texas banks as a whole earned 0.82%.
 2. **The lead comes from cheap deposits, low costs and small loan losses.** It doesn't lend at higher rates than others.
-3. **Among Texas rivals only International Bancshares (IBOC) matches it,** and only since rates rose in 2023. Prosperity, Cullen/Frost, Southside and South Plains are all well behind.
+3. **Among Texas rivals only International Bancshares (IBOC) matches it,** and only since rates rose in 2022. Prosperity, Cullen/Frost, Southside and South Plains are all well behind.
 4. **Growth has slowed, and that is why the old price is gone.** The shares cost about 32 times profit at the end of 2021 and 12.4 times now. Counting dividends, holders have made less than nothing since the end of 2019, while profit per share rose 68%.
 5. **Two things got worse:** one borrower's fraud cost $21.6M in 2025, the largest loss in the bank's 135 years, and loans it grades as weak rose 16% in a year to $294M.
 6. **Today's price is about fair.** A normal year earns about $1.90 a share, against $2.03 in the last twelve months.
@@ -143,7 +143,7 @@ So: a bad time for the shares, a good time for profit, and loan quality just sta
 [SEC figures in `../data/roa_yearly.csv`, on the average of opening and closing assets, so a few hundredths off the company's own. **2008-12: rivals' main bank from FDIC reports, First Financial the whole company. Price / last-twelve-month profit: Webull, Dec 29, 2026.]
 
 - **Fourth of 79 US banks with $10-100B** on ten-year ROA; the middle one earns 1.09% (`../roa_comparison.md`).
-- **IBOC has a higher average, but not a better record.** Its lead came in 2023-26, when its very cheap deposits met high rates; in 2010-17 it earned 0.9-1.3% a year, and in 2018-22 1.3-1.9%. Its loans that stopped paying went from $140M to $337M this year. It costs 8.7 times profit for a reason, but it is the one rival worth keeping beside this one.
+- **IBOC has a higher average, but not a better record.** Its lead came in 2022-26, when its very cheap deposits met high rates; in 2010-17 it earned 0.9-1.3% a year, and in 2018-21 1.3-1.8%. Its loans that stopped paying went from $140M to $337M this year. It costs 8.7 times profit for a reason, but it is the one rival worth keeping beside this one.
 - **In the bad years none of these did better.** Its loan losses peaked at 0.36% of loans; City Bank of Lubbock lost 1.9% and lost money in 2010.
 - Prosperity buys banks to grow and lives with a lower ROA. Frost holds even more uninsured business money and spends far more.
 
