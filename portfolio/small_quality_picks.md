@@ -216,7 +216,7 @@ Same method on City Holding gives about $106 against $98 in its full study, so e
 | 4 | Landstar System (LSTR) | $5.1B | $150.84 | $120 | 26% above | ROE 12% (2025) | 42.2M (2016) to 33.7M |
 | 5 | Cohen & Steers (CNS) | $3.3B | $63.47 | $49 | 30% above | ROE 29% (2025) | 47.4M (2018) to 51.4M |
 | 6 | Community Trust Bancorp (CTBI), bank | $1.1B | $61.23 | $61 | at fair value | ROA 1.21% (2016) | 17.6M (2016) to 18.2M |
-| 7 | MetroCity Bankshares (MCBS), bank | $0.87B | $30.16 | $35 | 14% below | ROA 1.49% (2023) | ~25.5M to 28.8M |
+| 7 | MetroCity Bankshares (MCBS), bank | $0.87B | $30.16 | $29 (full study; first $35) | 5% above | ROA 1.49% (2023) | ~25.5M to 28.8M |
 | 8 | Boot Barn (BOOT) | $3.9B | $129.50 | $118 | 10% above | ROE 16% (FY2018) | 30.4M (FY2022) to 29.9M |
 | 9 | YETI (YETI) | $2.4B | $32.38 | $29 | 12% above | ROE 17% (2022) | 87M to 73M |
 | 10 | Barrett Business Services (BBSI) | $0.67B | $27.78 | $26 | 7% above | ROE 19% (2021) | ~31M (2019) to 24.0M |
@@ -248,7 +248,7 @@ at the large end of small. Landstar and Cohen & Steers cost more than the 25% ab
 6. **Community Trust (Kentucky, West Virginia).** ROA 1.42% a year over ten years, never under 1.2%, no loss year, dividend raised every year, share count nearly flat. 1.61% so far in 2026.
    City Holding, its neighbor, earns more (1.67%). [Fact: release; repo]
    - Weak point: loans grew 10.6% in a year in a region that isn't growing. One $8.7M borrower cost $4.3M in Q3. A 2018 Federal Reserve order over account fees ended in December 2020.
-7. **MetroCity Bankshares (Georgia, Korean-American customers).** ROA about 2% in a middle year, second among US banks under $10B, with costs near 42% of revenue and almost no loan losses. [Fact: release; repo]
+7. **MetroCity Bankshares (Georgia, Korean-American customers).** **Full study done 2026-12-29: good, not proven very good; wait. Fair value $29, buy price $18.72. See `industries/banks/MCBS/research.md`; it replaces the notes below.** ROA about 2% in a middle year, second among US banks under $10B, with costs near 42% of revenue and almost no loan losses. [Fact: release; repo]
    - Weak point: about 60% of loans are home loans, how borrowers' income is checked wasn't seen, and ROA fell to 1.5% in 2023, probably because deposits got dearer [Inference]. Shares rose ~13% for a 2025 merger. Q3 profit
      was helped by a 13% tax rate; value uses $2.80 a share, not $3.05.
 8. **Boot Barn.** 16% or more on equity every year since FY2018, no bank debt, about 14% more stores a year paid from its own cash, buybacks started. Genesco about 0%, American Eagle 11%, Buckle 47% but hardly growing. [Fact: Webull]

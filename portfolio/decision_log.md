@@ -6716,3 +6716,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: split a jump in margin by segment. Here half the company only recovered its old margin, and all the doubt sits in the other half.
 - To learn from: if fiscal 2027 shows a 29% gross margin with more tons, this was too careful; that is worth $55-65.
 - Review: second-quarter results, about March 11, 2027.
+
+## 2026-12-29 — MCBS (MetroCity Bankshares) — full study (Duet), small quality list: Watch, good business, buy $23.91 → $18.72, wait
+
+- Two verdicts: a good business, not proven very good; at $30.16 (close Dec 29) wait. Fair value $28.80 (weak $19, good $36), MOS 35%. Not one to buy at fair value until its home loans have been through a housing fall.
+- Why it looks good: ROA 2.27% a year in 2016-25 against 1.73% at Preferred Bank, 1.56% at East West and 1.16% at US banks its size; low running costs; almost no loan losses; insiders own 20%.
+- What has changed: ROA was about 3% in 2018-19 on gains from selling home loans. Without one-time items it was 1.46% in 2023-25 and 1.71% in nine months of 2026. 1.56% is assumed.
+- The biggest doubt: $2.3B of home loans, some with reduced income papers. The share isn't published (RBB, the closest rival, says 97%). The product dates from 2012, and Atlanta prices are forecast to fall.
+- Also: hotels are $600M, as much as all the equity. The CEO is 84 with no named successor, and the president has been acting finance chief since March.
+- Answered: the cheap rate swaps ($20.9M in 2024) are nearly used up, and profit held up. No regulator order found on this bank; First IC's money-laundering order ended in November 2024.
+- Money: 15 cents per kept dollar, under 20. First IC cost $202M, 8.3 times its profit, partly in new shares.
+- Why the number is lower: the old one took swap income, purchase income and near-zero loan losses as normal.
+- Lesson: split a bank's ROA into lending, fees, costs and losses. Here the whole lead is low costs and no losses, and the fee part that once made it 3% has gone.
+- To learn from: if Atlanta prices fall for two years and home losses stay under 0.1%, this was too careful; that is worth about $36.
+- Review: Q4 2026 results, second half of January 2027.

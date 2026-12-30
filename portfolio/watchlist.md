@@ -145,7 +145,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IBCP](../industries/banks/IBCP/research.md) | banks | neutral | $31.94 | 2026-12-28 | $36.28 | **$25.39** | 25.8% above | 12.0% below | 16.0% | 7.5% | P/B 1.22x | 2026-12-29 |
 |  | [RDN](../industries/insurance/RDN/research.md) | insurance | neutral | $37.62 | 2026-12-28 | $46.00 | **$29.90** | 25.8% above | 18.2% below | 14.8% | 15.9% | P/B 1.05x | 2026-12-22 |
 |  | [TCBK](../industries/banks/TCBK/research.md) | banks | neutral | $44.85 | 2026-12-28 | $47.50 | **$35.62** | 25.9% above | 5.6% below | 11.0% | 13.5% | P/B 1.08x | 2026-12-23 |
-|  | [MCBS](../industries/banks/MCBS/research.md) | banks | neutral | $30.13 | 2026-12-28 | $31.88 | **$23.91** | 26.0% above | 5.5% below | 18.7% | 15.8% | P/B 1.48x | 2026-12-23 |
 |  | [FC](../industries/business_services/FC/research.md) | business_services | neutral | $11.35 | 2026-12-28 | $12.87 | **$9.01** | 26.0% above | 11.8% below | — | — | EV/OE 12.6x | 2026-12-22 |
 |  | [BOSC](../industries/tech_hardware/BOSC/research.md) | tech_hardware | neutral | $3.85 | 2026-12-28 | $5.09 | **$3.05** | 26.1% above | 24.4% below | 10.8% | — | EV/OE 10.5x | 2026-12-24 |
 |  | [COO](../industries/medical_devices/COO/research.md) | medical_devices | neutral | $58.55 | 2026-12-28 | $66.34 | **$46.44** | 26.1% above | 11.7% below | 5.3% | -58.3% | EV/OE 15.4x | 2026-12-22 |
@@ -629,6 +628,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LZ](../industries/it_services/LZ/research.md) | it_services | neutral | $4.15 | 2026-12-28 | $3.97 | **$2.58** | 61.0% above | 4.6% above | — | — | EV/OE 15.1x | 2026-12-22 |
 |  | [MBWM](../industries/banks/MBWM/research.md) | banks | neutral | $51.99 | 2026-12-28 | $49.68 | **$32.29** | 61.0% above | 4.7% above | 15.2% | 19.7% | P/B 1.21x | 2026-12-25 |
 |  | [CBU](../industries/banks/CBU/research.md) | banks | neutral | $53.52 | 2026-12-28 | $44.31 | **$33.23** | 61.1% above | 20.8% above | 9.8% | 12.3% | P/B 1.38x | 2026-12-22 |
+|  | [MCBS](../industries/banks/MCBS/research.md) | banks | neutral | $30.16 | 2026-12-29 | $28.80 | **$18.72** | 61.1% above | 4.7% above | 18.7% | 15.8% | P/B 1.49x | 2026-12-29 |
 |  | [ATS](../industries/industrial_machinery/ATS/research.md) | industrial_machinery | neutral | $18.21 | 2026-12-28 | $17.39 | **$11.30** | 61.1% above | 4.7% above | 5.2% | -18.7% | EV/OE 15.6x | 2026-12-22 |
 |  | [BOH](../industries/banks/BOH/research.md) | banks | neutral | $58.77 | 2026-12-28 | $48.57 | **$36.43** | 61.3% above | 21.0% above | 13.0% | 8.2% | P/B 1.56x | 2026-12-22 |
 |  | [SKY](../industries/homebuilders/SKY/research.md) | homebuilders | neutral | $94.03 | 2026-12-28 | $77.66 | **$58.24** | 61.4% above | 21.1% above | 26.1% | 11.3% | EV/OE 21.4x | 2026-12-22 |

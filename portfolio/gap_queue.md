@@ -422,7 +422,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0408 | ~~OPY~~ | OPPENHEIMER HOLDINGS INC | asset_managers_brokers | 864 | 1,755 | yes | 5,662K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $52.25 |
 | G-0409 | CLMB | Climb Global Solutions, Inc. | business_services | 862 | 771 | yes | 8,429K |  |  |  | Duet | done (HC small lane, Watch $16.13) |
 | G-0410 | TLS | TELOS CORP | it_services | 860 | 198 | no | 15,055K |  |  |  | Duet tech large | done: Too hard |
-| G-0411 | ~~MCBS~~ | MetroCity Bankshares, Inc. | banks | 856 | 192 | yes | 3,341K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $19.80 |
+| G-0411 | ~~MCBS~~ | MetroCity Bankshares, Inc. | banks | 856 | 192 | yes | 3,341K |  |  |  | Duet (mid/small financials lane) | done: full study 2026-12-29: Watch, buy $18.72 |
 | G-0412 | ODTX | Odyssey Therapeutics, Inc. | pharma_biotech | 855 | 3 | no | 5,188K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0413 | ~~KEEL~~ | Keel Infrastructure Corp. | banks | 852 | 148 | no | 36,922K |  |  |  | Duet (mid/small financials lane) | done: Too hard |
 | G-0414 | MTRI | Mentari Therapeutics, Inc. | pharma_biotech | 850 | 79 | no | 5,554K |  |  |  | Duet | done (HC small lane, Too hard) |
