@@ -12,7 +12,7 @@
 | Risk / margin of safety | medium / 30%: old claims take years to check, and property profit is near a peak |
 
 > Labels: **[Fact]** company filing or call · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an assumption we chose.
-> USD millions unless noted. Every per-share figure is after the two-for-one split of January 2025. "Combined" = claims and costs as a percent of premiums; under 100 the insurance itself makes money. Section 9 lists what we could not read.
+> USD millions unless noted. Every per-share figure is after the two-for-one split of January 2025. "Combined" = claims and costs as a percent of premiums; under 100 the insurance itself makes money. Section 9 lists what we could not read. Claude Doc: https://claude.ai/artifact/A5iazmHskkaVoWnxdT8YPa
 
 ## 0. The answer in short
 
