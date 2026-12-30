@@ -120,6 +120,7 @@ Big quality names first, to learn the industry, then smaller ones.
    years (EPS $1.41 in 2020, $1.74 in 2025). Cheapest quality name; needs to fall about 45%.
 8. **Dorman Products (DORM).** Small-mid ($3.8B). Replacement parts for older cars; EPS up 15% a year since 2020; no EV or
    carmaker-pricing squeeze. Needs to fall about 55%.
+   Full study 2026-12-30: good, not very good; wait. Fair value $102, buy price $71.33 (price $132.35). About $1.1B of customer bills sits with banks.
 9. **Atmus Filtration (ATMU).** Small-mid ($4.2B). Fleetguard filters spun off from Cummins in 2023; most sales are
    replacement filters. Equity is thin after the spin-off, so ROE looks inflated. Needs to fall about 60%.
 10. **LCI Industries (LCII).** Small-mid ($2.3B). RV and marine components plus a growing aftermarket; 4.8% dividend yield. Very

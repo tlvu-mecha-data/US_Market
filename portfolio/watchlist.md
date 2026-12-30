@@ -160,7 +160,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GILT](../industries/tech_hardware/GILT/research.md) | tech_hardware | neutral | $4.96 | 2026-12-28 | $6.50 | **$3.90** | 27.2% above | 23.7% below | — | — | EV/OE 9.6x | 2026-12-22 |
 |  | [BKNG](../industries/internet_platforms/BKNG/research.md) | internet_platforms | tailwind | $151.58 | 2026-12-28 | $170.25 | **$119.17** | 27.2% above | 11.0% below | 56.8% | — | EV/OE 16.1x | 2026-12-29 |
 |  | [TASK](../industries/it_services/TASK/research.md) | it_services | headwind | $9.91 | 2026-12-28 | $12.98 | **$7.79** | 27.2% above | 23.7% below | — | — | EV/OE 11.1x | 2026-12-22 |
-|  | [DORM](../industries/autos/DORM/research.md) | autos | headwind | $132.42 | 2026-12-28 | $148.59 | **$104.01** | 27.3% above | 10.9% below | 14.5% | 20.5% | EV/OE 16.7x | 2026-12-21 |
 |  | [PODD](../industries/medical_devices/PODD/research.md) | medical_devices | tailwind | $143.86 | 2026-12-28 | $161.37 | **$112.96** | 27.4% above | 10.9% below | 24.9% | 19.2% | EV/OE 26.3x | 2026-12-22 |
 |  | [DVN](../industries/energy/DVN/research.md) | energy | neutral | $43.41 | 2026-12-28 | $52.42 | **$34.07** | 27.4% above | 17.2% below | — | — | EV/OE 11.4x | 2026-12-22 |
 |  | [KFY](../industries/business_services/KFY/research.md) | business_services | neutral | $68.77 | 2026-12-28 | $83.03 | **$53.97** | 27.4% above | 17.2% below | 15.4% | 31.5% | EV/OE 12.2x | 2026-12-21 |
@@ -946,6 +945,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [YSWY](../industries/retail/YSWY/research.md) | retail | neutral | $22.97 | 2026-12-28 | $20.64 | **$12.39** | 85.5% above | 11.3% above | — | — | EV/OE 18.0x | 2026-12-23 |
 |  | [EVR](../industries/asset_managers_brokers/EVR/research.md) | asset_managers_brokers | neutral | $279.93 | 2026-12-28 | $215.62 | **$150.93** | 85.5% above | 29.8% above | 31.8% | 15.2% | P/B 5.47x | 2026-12-22 |
 |  | [AMAT](../industries/semiconductors/AMAT/research.md) | semiconductors | tailwind | $303.99 | 2026-12-28 | $252.14 | **$163.89** | 85.5% above | 20.6% above | 47.9% | 49.3% | EV/OE 28.6x | 2026-12-18 |
+|  | [DORM](../industries/autos/DORM/research.md) | autos | neutral | $132.35 | 2026-12-29 | $101.90 | **$71.33** | 85.5% above | 29.9% above | 14.6% | 20.6% | EV/OE 16.1x | 2026-12-30 |
 |  | [ELMD](../industries/medical_devices/ELMD/research.md) | medical_devices | neutral | $24.79 | 2026-12-29 | $20.53 | **$13.34** | 85.8% above | 20.8% above | 14.7% | 117.1% | EV/OE 20.0x | 2026-12-29 |
 |  | [OFLX](../industries/building_construction/OFLX/research.md) | building_construction | neutral | $20.95 | 2026-12-28 | $16.11 | **$11.27** | 85.8% above | 30.1% above | — | -27.5% | EV/OE 17.6x | 2026-12-22 |
 |  | [SIGI](../industries/insurance/SIGI/research.md) | insurance | neutral | $103.13 | 2026-12-28 | $79.27 | **$55.49** | 85.9% above | 30.1% above | 11.3% | 19.4% | P/B 1.77x | 2026-12-22 |

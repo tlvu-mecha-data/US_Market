@@ -2,6 +2,19 @@
 
 
 
+## 2026-12-30 — DORM (Dorman Products) — full study (Duet), small quality list: Watch, good but not very good business, buy $104.01 → $71.33, wait
+
+- Two verdicts: a good business; at $132.35 (Dec 29 close) wait. Fair value $101.90 (bad $65, weak $84, base $110, good $134), MOS 30%. About 8-9% a year at today's price. Don't pay full fair value for it.
+- Why it is good: brings out 4,000-6,000 car parts a year, about three in ten never sold outside dealers before. Never under 11.5% on start-of-year equity in ten years; Standard Motor 4-17%, Fox Factory lost $545M in 2025.
+- Why not very good: 20% on equity in 2015-18, about 16% now. Two chains are 40% of sales. $835M of truck and off-road purchases earn about 3% after tax. Kept money 14 cents a dollar.
+- Biggest doubt: about $1.1B of customers' bills sold to banks and still unpaid, against $283M of stated net debt. The fee ($58M in 2025) is already in profit; the danger is banks or a chain pulling out.
+- Not normal: about $1.25 a share of 2025 profit came from price rises ahead of dearer stock, and about $0.30 of 2026 from refunds. Clean: $7.62 and about $8.30 adjusted.
+- Pay: the 2025 bonus paid 142% on profit that included about $50M of tariff timing.
+- Why the number is lower: the old note grew profit 7% a year and charged too little for the stock that growth needs.
+- Lesson: a company with little debt can still lean on banks through sold bills. Look for the line on what one point of interest would cost.
+- To learn from: if clean margin passes 17% in 2027 with fewer bills sold, this was too careful.
+- Review: Q4 results and the 2027 forecast, late February 2027.
+
 ## 2026-12-30 — BANF (BancFirst) — full study (Duet), small quality list: Watch, good bank one step short of very good, buy $66.82 → $58.10, wait
 
 - Two verdicts: a good bank; at $98.66 (Dec 29 close) wait. Fair value $83 (weak $50, base $89, good $113), MOS 30%. About 9% a year if held for good. Don't pay full fair value for it.

@@ -7,54 +7,55 @@ industry: "autos"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # steady aftermarket demand, but imports most products (tariffs), big retail customers, inventory swings; MOS 30%
-tailwind: headwind
-updated: "2026-12-21"
-source: "Webull annual statements FY2018-FY2025 and balance sheet Q3 2026; Q3 2026 results and updated FY2026 guidance from Dorman's 8-K ex. 99.1 (Oct 2026, sec.gov). Equity history = Webull book value per share x shares [Inference]. SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-21 (Duet). Q3 2026: sales $561.7M (+3.3%), GM 39.4% (44.4%), EPS $1.98 (adj. $2.08, -21%) on tariff-pricing timing; Light Duty margin 18.5% (23.7%), Heavy Duty 0%. 9M 2026: sales $1,635.1M, net income $190.5M, EPS $6.33 (adj. $6.73), OCF $260.9M, buybacks $112M (record). FY2026 guide: sales +2-3%, EPS $7.95-8.15 (adj. $8.50-8.70), tax 23.5-24%. Debt $440.7M, cash $167.0M (26 Sep 2026); 29.57M shares. No dividend."
+risk: medium               # steady repair demand and little stated debt, but a few chains hold the power and ~$1.1B of their bills sit with banks
+tailwind: neutral          # repair shops growing, home repair and trucks weak, tariff cuts lowering prices
+updated: "2026-12-30"
+source: "10-Ks FY2015-25, 10-Q Sep 26 2026, proxy 2026, Form 4s, calls Q4 2025 to Q3 2026; Webull statements and price"
+notes: "Full study 2026-12-30 (Duet): good, not very good; wait. Fair value $101.90 from four weighted cases (data/cases_2026-12-30.py) that charge growth 50 cents per dollar of sales. Clean 2026 margin ~15.7%; 2025 tariff timing (~$1.25 a share) and the 2026 refund (~$0.30) left out. About $1.1B of customer bills sold to banks and unpaid, against $283M stated net debt. $835M of purchases earn ~3% after tax; ~14c per kept dollar."
 
 market:
-  price: 132.42  # USD per share
-  price_date: "2026-12-28"
+  price: 132.35  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 30.0   # 29.57M outstanding (Webull Q3 2026); Q3 diluted ~29.9M (net income / EPS)
+  diluted_shares_m: 29.7
 
 balance_sheet:
   period: "Q3 2026 (26 Sep 2026)"
   short_term_debt: 0
-  long_term_debt: 441
-  lease_liabilities: 0     # TODO: operating leases (warehouses) from the 10-K
+  long_term_debt: 450            # 6.25% notes due 2034, face value
+  lease_liabilities: 0           # ~$100M of leases treated as rent
   cash: 167
   short_term_investments: 0
   operating_cash_needed: 0
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 30       # tax savings left from the purchases [Inference]
+# NOT in debt: ~$1.1B of customer bills sold to banks and still unpaid [Inference]; its fee ($58M in 2025) is already in profit
 
-# history: Webull annual. Equity = book value per share x diluted shares [Inference]; 2019 [Reference ~$0.80B]. No dividends.
+# equity_end from the balance sheets. No dividends. sbc blank = not read
 history:
-  - {year: 2019, revenue: 991, net_income: 84, dividends: 0, buybacks_net: 41, equity_end: 800, d_and_a: 26, capex: 30, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2020, revenue: 1093, net_income: 107, dividends: 0, buybacks_net: 37, equity_end: 859, d_and_a: 32, capex: 15, sbc: , interest_expense: 1, other_adjustments: 0}
-  - {year: 2021, revenue: 1345, net_income: 132, dividends: 0, buybacks_net: 60, equity_end: 943, d_and_a: 35, capex: 20, sbc: , interest_expense: 2, other_adjustments: 0}
-  - {year: 2022, revenue: 1734, net_income: 122, dividends: 0, buybacks_net: 19, equity_end: 1046, d_and_a: 45, capex: 38, sbc: , interest_expense: 16, other_adjustments: 0}
-  - {year: 2023, revenue: 1930, net_income: 129, dividends: 0, buybacks_net: 15, equity_end: 1176, d_and_a: 55, capex: 44, sbc: , interest_expense: 48, other_adjustments: 0}
-  - {year: 2024, revenue: 2009, net_income: 190, dividends: 0, buybacks_net: 76, equity_end: 1310, d_and_a: 57, capex: 39, sbc: , interest_expense: 40, other_adjustments: 0}
-  - {year: 2025, revenue: 2130, net_income: 204, dividends: 0, buybacks_net: 37, equity_end: 1487, d_and_a: 56, capex: 38, sbc: , interest_expense: 29, other_adjustments: 0}
+  - {year: 2019, revenue: 991, net_income: 83.8, dividends: 0, buybacks_net: 41, equity_end: 774, d_and_a: 26, capex: 30, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 1093, net_income: 106.9, dividends: 0, buybacks_net: 38, equity_end: 854, d_and_a: 32, capex: 15, sbc: , interest_expense: 1, other_adjustments: 0}
+  - {year: 2021, revenue: 1345, net_income: 131.5, dividends: 0, buybacks_net: 60, equity_end: 933, d_and_a: 35, capex: 20, sbc: , interest_expense: 2, other_adjustments: 0}
+  - {year: 2022, revenue: 1734, net_income: 121.5, dividends: 0, buybacks_net: 19, equity_end: 1043, d_and_a: 45, capex: 38, sbc: , interest_expense: 16, other_adjustments: 0}
+  - {year: 2023, revenue: 1930, net_income: 129.3, dividends: 0, buybacks_net: 15, equity_end: 1168, d_and_a: 55, capex: 44, sbc: 11.5, interest_expense: 48, other_adjustments: 0}
+  - {year: 2024, revenue: 2009, net_income: 190.0, dividends: 0, buybacks_net: 76, equity_end: 1293, d_and_a: 57, capex: 39, sbc: 15.0, interest_expense: 40, other_adjustments: 0}
+  - {year: 2025, revenue: 2130, net_income: 204.2, dividends: 0, buybacks_net: 37, equity_end: 1477, d_and_a: 56, capex: 38, sbc: 19.6, interest_expense: 29, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 255   # UNLEVERED. FY2026E GAAP EPS ~$8.05 x 30.2M = ~$243M + after-tax interest ~$19M + half of after-tax acquired-intangible
-                                   # amortization ~$8M, less extra SBC 0 (already in net income) ~= $255-270M; trimmed to $255M because tariff pricing
-                                   # timing and inventory swings make 2026 margins uncertain. Capex ~$40-50M < D&A ~$56M.
+  normalized_owner_earnings: 260   # UNLEVERED [Inference]: 2026 sales 2,183 x 15.7% clean margin after stock pay x (1 - 24% tax), before money for growth
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.24
-  growth_1_5: 0.07                 # [Inference] aftermarket +3-5% (aging cars, new parts), price, small deals
-  growth_6_10: 0.05
+  growth_1_5: 0.045
+  growth_6_10: 0.04
   terminal_growth: 0.03
   discount_rate: 0.10
-  reinvestment_roic: 0.15          # [Inference] incremental return on capital ~15% (organic higher, SuperATV deal lower)
-  payout_ratio:
+  reinvestment_roic:
+  payout_ratio: 0.80               # growth of 4-5% takes about a fifth of profit
   holding_years: 5
-  exit_ev_oe: 14
+  exit_ev_oe: 13
+  intrinsic_value_override: 101.90 # four weighted cases that charge growth for the money it needs
+  expected_return_override: 0.084  # weighted; 6.1% bad, 10.1% good
   margin_of_safety: 0.30
   buy_price_override:

@@ -42,6 +42,7 @@ Industry study done 2026-12-21 (Duet): `_study_autos.md`. Headwind confirmed (EV
 tariffs to 2028, Chinese exports). Best businesses: Ferrari (brand), Toyota (cost), PACCAR (premium trucks, parts, finance),
 Autoliv, Gentex and Allison (dominant niches), Dorman (aftermarket). Nothing at a 20%/yr price; closest Gentex, Toyota, Autoliv
 (~12-13%/yr on simple math). Deep dives queued: TM, RACE, GM, PCAR, ALV, ALSN, GNTX, DORM, ATMU, LCII (backups STRT, OSK; both done 2026-12-21 by Duet: STRT Watch $45.37, OSK Watch $68.90).
+Dorman's full study (2026-12-30): good, not very good; wait, fair value $102, buy price $71.33. Steadier than Standard Motor, LKQ, Genuine Parts and Fox Factory, but returns are below 2015-18.
 
 ## 5. Companies in this folder
 
