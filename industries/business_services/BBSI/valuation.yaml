@@ -1,59 +1,59 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
-
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions, diluted.
+# Full study 2026-12-30 (Duet). Reasons: research.md section 8. Cases: data/cases_2026-12-30.py.
 ticker: "BBSI"
 name: "Barrett Business Services, Inc."
 industry: "business_services"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # PEO with its own workers' compensation risk (self-insured, captive), West Coast concentration; no debt; 2018 SEC accounting case (old management); MOS 30%
+risk: medium               # MOS 35%: open tax claim up to $54.6M with nothing set aside, accounting fraud 2012-15, 72% California; no debt, injury risk mostly insured since July 2021
 tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements FY2019-FY2025 and Q3 2026 balance sheet; Q3 2026 results and 2026 outlook from BBSI's 8-K ex. 99.1 (Nov 2026, sec.gov stored copy); SEC press release 2018-205. SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $334.1M (+5%), gross billings $2.40B (+3%), average WSEs +0.6%, net income $16.8M, EPS $0.69 (vs $0.79). 9M 2026: net income $14.8M, EPS $0.60 (non-GAAP $26.4M, $1.06, excluding an $11.6M one-time tax charge on prior-year wage-based credits). 2026 outlook: gross billings +3-4%, WSEs +1-2%, gross margin 2.70-2.75% of billings. Workers' comp 2.4% of billings (vs 2.2%); benefits 1.3% (vs 0.9%). Unrestricted cash and investments $73.7M, no debt (30 Sep 2026). Buybacks $9.0M in Q3; dividend $0.08/qtr; >$50M returned YTD."
+updated: "2026-12-30"
+source: "10-Ks FY2011-25 (some notes through SEC data pages), 10-Qs 2026, 2026 proxy, calls Aug 5 and Nov 4, 2026, SEC order 2018; Webull close"
+notes: "Full study 2026-12-30 (Duet): buy $20.47 -> $13.58, Watch, good not very good. IRS may refuse up to $54.6M of clients' pandemic credits, BBSI may have to repay, nothing booked. Profit without old injury years and interest peaked in 2023 ($45.8M; 2025 $43.5M). Old-year gains $3.9M in 9M 2026 vs $16.5M. Workers +0.6% in Q3 2026. No debt; 86% of injury risk with outside insurers since July 2021. Normal year about $1.65 a share."
 
 market:
-  price: 27.79  # USD per share
-  price_date: "2026-12-28"
+  price: 27.78  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 24.5   # 24.0M outstanding (Webull Q3 2026) plus ~0.5M dilution
+  diluted_shares_m: 24.3   # 23.96M outstanding (Oct 21, 2026) plus about 0.35M for stock awards
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
   lease_liabilities: 0     # office leases left out: rent is inside owner earnings
-  cash: 74                 # unrestricted cash and investments only; restricted investments back workers' comp claims
+  cash: 74                 # free cash and investments only; $163M more is locked up for insurers and states
   short_term_investments: 0
-  operating_cash_needed: 20    # payroll timing [Inference]
+  operating_cash_needed: 49    # wages go out before clients pay; only $25M counted as spare [Inference]
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: -15    # base-case cost of refused client tax credits (claim up to $54.6M) [Guess]
 
-history:
-  - {year: 2019, revenue: 942, net_income: 48, dividends: 8, buybacks_net: 2, equity_end: 172, d_and_a: 4, capex: 11, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2020, revenue: 881, net_income: 34, dividends: 9, buybacks_net: 6, equity_end: 198, d_and_a: 5, capex: 9, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2021, revenue: 955, net_income: 38, dividends: 9, buybacks_net: 18, equity_end: 209, d_and_a: 5, capex: 7, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 1054, net_income: 47, dividends: 9, buybacks_net: 48, equity_end: 178, d_and_a: 6, capex: 16, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 1069, net_income: 51, dividends: 8, buybacks_net: 36, equity_end: 199, d_and_a: 7, capex: 12, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 1145, net_income: 53, dividends: 8, buybacks_net: 33, equity_end: 221, d_and_a: 8, capex: 14, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 1240, net_income: 54, dividends: 8, buybacks_net: 45, equity_end: 241, d_and_a: 8, capex: 19, sbc: , interest_expense: 0, other_adjustments: 0}
+history:   # company reports; buybacks include shares withheld for tax, less option money
+  - {year: 2018, revenue: 941, net_income: 38.1, dividends: 7.3, buybacks_net: 3.0, equity_end: 119.0, d_and_a: 4.2, capex: 5.7, sbc: 5.5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 942, net_income: 48.3, dividends: 8.2, buybacks_net: 2, equity_end: 171.8, d_and_a: 3.9, capex: 10.8, sbc: 7.2, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 881, net_income: 33.8, dividends: 9.1, buybacks_net: 6, equity_end: 198.2, d_and_a: 4.8, capex: 8.6, sbc: 3.4, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 955, net_income: 38.1, dividends: 9.1, buybacks_net: 18, equity_end: 208.5, d_and_a: 5.3, capex: 6.8, sbc: 5.4, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 1054, net_income: 47.3, dividends: 8.5, buybacks_net: 48, equity_end: 177.8, d_and_a: 6.2, capex: 16.0, sbc: 7.4, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 1069, net_income: 50.6, dividends: 8.1, buybacks_net: 36, equity_end: 199.1, d_and_a: 7.1, capex: 11.8, sbc: 8.5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 1145, net_income: 53.0, dividends: 8.1, buybacks_net: 33, equity_end: 221.4, d_and_a: 7.6, capex: 14.2, sbc: 8.8, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 1240, net_income: 54.4, dividends: 8.2, buybacks_net: 44.8, equity_end: 241.0, d_and_a: 8.3, capex: 18.8, sbc: , interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 45    # After stock pay; no debt. Net income 2023-25 $51-54M (incl. ~$9M a year of investment income on the claims float);
-                                   # 2026E ~$40M ex the one-time tax charge as workers' comp and benefit costs rose. Capex above D&A by ~$8M
-                                   # (offices, systems). Use $45M. [Inference]
+  normalized_owner_earnings: 31    # base case 2027: profit about $40M less $5M software spend above depreciation and $4M tied up in growth
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.26
-  growth_1_5: 0.04                 # [Inference] billings +3-4%, WSEs +1-2%
+  tax_rate: 0.265
+  growth_1_5: 0.055                # cash from the base case 2027-31, margin back to 0.52 cents per dollar billed
   growth_6_10: 0.04
-  terminal_growth: 0.02
+  terminal_growth: 0.025
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.90               # [Fact-based] dividends + buybacks ~80-120% of profit 2022-25
+  payout_ratio: 1.0                # owner earnings above are already after what growth ties up
   holding_years: 5
-  exit_ev_oe: 13                   # [Inference] small PEO with insurance risk
-  margin_of_safety: 0.30
+  exit_ev_oe: 14
+  margin_of_safety: 0.35
+  intrinsic_value_override: 20.90  # weighted cases (weak 9.66, base 21.97, good 32.47)
   buy_price_override:
+  expected_return_override: 0.083  # weighted cases, for a very long hold
