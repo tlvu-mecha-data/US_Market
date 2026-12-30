@@ -14,14 +14,14 @@
 
 > Labels: **[Fact]** company filing or official page · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. USD millions unless noted. ROA = return on assets: profit divided by everything the bank owns.
-> Section 8 lists what we could not check. Claude Doc: not made yet
+> Section 8 lists what we could not check. Claude Doc: https://claude.ai/artifact/LYT1hCsJKuvKbk3cnMdBau
 
 ## 0. The answer in short
 
 1. **It earns more on its assets than any similar bank we follow:** 2.27% a year in 2016-25, against 1.73% at Preferred Bank, 1.56% at East West and 1.16% at US banks its size.
 2. **The lead is smaller than it looks.** ROA was about 3% in 2018-19, when selling home loans brought in big gains. Without one-time items it was **1.46% in 2023-25**.
 3. **Two things hold it up:** very low running costs, which look lasting, and almost no loan losses, which can't last for ever.
-4. **59% of loans are home loans that regular buyers of mortgages won't take,** many made with fewer papers on income. The bank only started making them in 2012. They have never met falling house prices, and Atlanta's are forecast to fall most of 40 big US cities in 2027.
+4. **59% of loans are home loans that regular buyers of mortgages won't take,** a share of them, never published, made with fewer papers on income. The bank only started making them in 2012. They have never met falling house prices, and Atlanta's are forecast to fall most of 40 big US cities in 2027.
 5. **Hotel loans are $600M, slightly more than all of the owners' money.** They grew by $268M in 2025, mostly through First IC, the bank it bought that December.
 6. **The cheap rate deals are nearly used up, and profit held up without them.** That was our main worry before the study, and it is mostly answered.
 7. **The CEO is 84 and no successor is named.** The finance chief left in April 2026 and the president, 68, has filled in since.
@@ -142,7 +142,7 @@ Those home-loan figures are about loans sold to investors nationwide, not this b
 
 - **Second of 133 US banks under $10B** by middle year (`../roa_comparison.md`), where the middle bank earns 1.08%.
 - **Without one-time items its 2023-25 figure, 1.46%, drops below Preferred Bank, City and East West,** and sits near Cathay's.
-- **What a bad time did to banks like it:** Hanmi, Preferred and East West lost years of profit in 2008-10 and had to sell a flood of new shares. MetroCity's clean record there comes from being new and small.
+- **What a bad time did to banks like it:** Hanmi, Preferred and East West lost years of profit in 2008-10 and had to sell many new shares. [Repo studies] MetroCity's clean record there comes from being new and small. [Inference]
 
 **Can it keep a good ROA?** Yes, above 1.3% in ordinary years. Back to 2.5%? Not without the loan-sale gains. We use **1.56%**.
 
@@ -255,8 +255,8 @@ They added $20.9M in 2024, about a quarter of profit before tax, and $14.8M in 2
 
 1. **A real housing fall in Atlanta, New York and the other cities.** If 3% of the home book and 10% of the hotel book were lost, that is $130M, or about $3.30 a share after tax. It would survive, but profit would vanish for over a year and the shares would fall hard.
 2. **Fraud or false papers in the home loans.** We can't rule it out from outside, because the bank says so little.
-3. **Money-laundering controls.** First IC had this problem, and the community uses much cash. A new order would stop growth and push us to skip it.
-4. **The founder's health,** with one man doing two other top jobs.
+3. **Money-laundering controls.** First IC had this problem until late 2024, and its branches, staff and customers are now part of this bank. A new order would stop growth and push us to skip it.
+4. **The founder's health,** with one other person doing two of the top jobs.
 5. **On the good side:** if home-loan sales come back and losses stay near zero, it is worth about $36.
 
 ## 6. Fair value and buy price

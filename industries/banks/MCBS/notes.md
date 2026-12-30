@@ -17,3 +17,5 @@
 - A permanent finance chief and a named next CEO.
 - New orders on the FDIC list; Atlanta house prices.
 - Fourth-quarter results in the second half of January 2027 [Inference].
+
+Claude Doc: https://claude.ai/artifact/LYT1hCsJKuvKbk3cnMdBau
