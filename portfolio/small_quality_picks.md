@@ -146,7 +146,7 @@ cheapest, but its advantage is the least proven.
 reserves. In Q3 2026 this year's claims (72.0%) plus expenses (32.5%) already came to more than premiums; 9.4 points of old reserves brought the total to
 96.5%. Employers' total was 109.2%. Look again after Q4 results in February.
 
-**Looked at and passed over:** Utah Medical (sales shrinking), Barrett Business Services (2018 accounting fraud case, slow growth), Enerpac (borrowed for a
+**Looked at and passed over:** Utah Medical (sales shrinking), Barrett Business Services (2018 accounting fraud case, slow growth; since added as the last of the ten more below), Enerpac (borrowed for a
 ~$472M purchase), National Beverage (flat volume), WD-40, UFP Technologies, NVE and Hawkins (excellent but far above fair value), Pro-Dex (one customer 75% of
 sales, spare cash in directors' companies), CompX (87% owned by one group, half above fair value).
 
@@ -196,6 +196,82 @@ XPEL sits about 1% above its buy price. None of the next ten apart from Birkenst
 **What this shows:** most of these fair values lean on a recovery, a record year or growth the business isn't showing now, or sit under heavy debt. Without the old return target,
 the margin of safety is the only guard, so it only protects when the profit behind the fair value is realistic. For indebted companies a small cut in profit removes most of it.
 
+## Ten more (added 2026-12-29)
+
+The line above is nearly used up, so here are the next ten for full studies. Prices: Webull close, 2026-12-29. These are picks, not studies, and none is called a buy.
+
+**What the first full studies taught us:** names picked for looking cheap mostly turned out average, and fair values fell once growth was charged for. So this
+time the order of tests was: return on start-of-year equity (or assets, for banks) in the worst year on file, debt, growth paid from own cash, share count,
+rivals, and only then price.
+
+**Fair value (rough) [Inference]:** normal yearly owner earnings, less the money needed to grow (growth ÷ return on capital), at the repo's 10% rate, plus spare cash. Growth
+fades to 3%. Banks: normal profit per share × (1 − 4.5% ÷ return on equity) ÷ (10% − 4.5%). These replace nothing in `valuation.md`; the short write-ups there often count growth as free.
+Same method on City Holding gives about $106 against $98 in its full study, so expect a full study to come out lower.
+
+| # | Company | Market value | Price | Fair value (rough) | Price against it | Worst year on file | Share count |
+|---|---|---|---|---|---|---|---|
+| 1 | Lakeland Financial (LKFN), bank | $1.3B | $51.87 | $54 | 4% below | ROA 1.28% (2017) | ~25.7M to 24.7M |
+| 2 | First Financial Bankshares (FFIN), bank | $3.6B | $25.11 | $24 | 5% above | ROA 1.53% (2023) | 132M (2016) to 143M |
+| 3 | Sprouts Farmers Market (SFM) | $4.5B | $48.38 | $57 | 15% below | ROE 23% (2017) | 150M (2016) to 92M |
+| 4 | Landstar System (LSTR) | $5.1B | $150.84 | $120 | 26% above | ROE 12% (2025) | 42.2M (2016) to 33.7M |
+| 5 | Cohen & Steers (CNS) | $3.3B | $63.47 | $49 | 30% above | ROE 29% (2025) | 47.4M (2018) to 51.4M |
+| 6 | Community Trust Bancorp (CTBI), bank | $1.1B | $61.23 | $61 | at fair value | ROA 1.21% (2016) | 17.6M (2016) to 18.2M |
+| 7 | MetroCity Bankshares (MCBS), bank | $0.87B | $30.16 | $35 | 14% below | ROA 1.49% (2023) | ~25.5M to 28.8M |
+| 8 | Boot Barn (BOOT) | $3.9B | $129.50 | $118 | 10% above | ROE 16% (FY2018) | 30.4M (FY2022) to 29.9M |
+| 9 | YETI (YETI) | $2.4B | $32.38 | $29 | 12% above | ROE 17% (2022) | 87M to 73M |
+| 10 | Barrett Business Services (BBSI) | $0.67B | $27.78 | $26 | 7% above | ROE 19% (2021) | ~31M (2019) to 24.0M |
+
+[Fact: Webull, company releases and `industries/banks/roa_comparison.md` for price, returns and shares; fair values are ours.]
+
+**How sure we are:** the first six look like very good businesses. Seven to ten are good on the numbers with a doubt that the full study has to settle first. Landstar and Sprouts are
+at the large end of small. Landstar and Cohen & Steers cost more than the 25% above fair value we wanted; they are here for quality.
+
+### The ten, one by one
+
+1. **Lakeland Financial (Lake City Bank, Indiana).** ROA 1.51% a year over ten years against 1.08% for the middle bank; 1.58% so far in 2026. Grew without buying banks or adding
+   shares, and profit per share doubled ($2.05 to $4.01, 2016-25). Bad loans 0.32%, costs 49.5% of revenue (Q3 2026). [Fact: release; repo]
+   - Weak point: mostly business loans in one state. Watch-list loans rose to 3.56% from 3.00% in a year, and one borrower cost $2.8M in Q3. Uninsured deposits not checked.
+2. **First Financial Bankshares (west and central Texas).** ROA 1.80% a year over ten years, never under 1.5%, and 1.66% in 2010-15; 1.93% in Q3 2026. Among the best large records in the US.
+   The stock is about 1% above its 52-week low. [Fact: release; Webull; repo]
+   - Weak point: classified loans up from $253M to $294M in a year, and a borrower's fraud cost $22M in Q3 2025. A former employee was barred for bribery in April 2026
+     [Fact: Federal Reserve]; that is about one person, not an order on the bank.
+3. **Sprouts Farmers Market.** 23% or more on equity every year since 2017, almost no debt, new stores paid from its own cash, and shares cut by over a third. Rivals: Natural Grocers 15-27% (2022-26), Kroger
+   12-30% with $15B of net debt, Grocery Outlet about 5% with a big loss year. [Fact: Webull]
+   - Industry: bad time. Shoppers are buying less; same-store sales are heading for about -1.7% this year. [Reference: Grocery Dive]
+   - Weak point: 2025's 7.8% margin was not normal, prices are being cut from January under a new CEO, and shareholders have sued. Value uses a 5.25% margin; with slower growth and a little less, about $47.
+4. **Landstar.** Agents and truck owners do the hauling, so it needs almost no equipment. Even in 2025, the bottom of a long freight slump, it earned 12% on equity (18-44% in 2021-24), with net cash and
+   20% fewer shares than in 2016. C.H. Robinson has $1.7B of net debt; its profit fell 65% in one year (2023), Landstar's 39%. [Fact: Webull]
+   - Weak point: accident claims. They cost $55M in Q3 2026 against $33M a year earlier, $22M of it for old accidents. The stock already prices in a recovery. [Reference: Finviz]
+5. **Cohen & Steers.** Leader in funds of listed property and infrastructure shares. 29% or more on equity every year since 2017, no debt found, money coming in for five quarters to September while most
+   active managers lose it. Virtus earns about 14% on equity, carries debt and lost a quarter of its client money since 2024. Pays a 4.2% dividend. [Fact: Webull; Reference: StockStory]
+   - Weak point: price, and dependence on property shares and interest rates. $633M left in November. Profit per share in 2025 ($2.97) was barely above 2019 ($2.79), and shares are up about 8% since 2018.
+6. **Community Trust (Kentucky, West Virginia).** ROA 1.42% a year over ten years, never under 1.2%, no loss year, dividend raised every year, share count nearly flat. 1.61% so far in 2026.
+   City Holding, its neighbor, earns more (1.67%). [Fact: release; repo]
+   - Weak point: loans grew 10.6% in a year in a region that isn't growing. One $8.7M borrower cost $4.3M in Q3. A 2018 Federal Reserve order over account fees ended in December 2020.
+7. **MetroCity Bankshares (Georgia, Korean-American customers).** ROA about 2% in a middle year, second among US banks under $10B, with costs near 42% of revenue and almost no loan losses. [Fact: release; repo]
+   - Weak point: about 60% of loans are home loans, how borrowers' income is checked wasn't seen, and ROA fell to 1.5% in 2023, probably because deposits got dearer [Inference]. Shares rose ~13% for a 2025 merger. Q3 profit
+     was helped by a 13% tax rate; value uses $2.80 a share, not $3.05.
+8. **Boot Barn.** 16% or more on equity every year since FY2018, no bank debt, about 14% more stores a year paid from its own cash, buybacks started. Genesco about 0%, American Eagle 11%, Buckle 47% but hardly growing. [Fact: Webull]
+   - Weak point: same-store growth fell from 8.4% to 1.4% in four quarters. If western wear is a fashion that passes, growth of 5% gives about $102.
+9. **YETI.** 22-32% on equity in 2023-25, no net debt, shares down about 15% since 2024. Columbia 13%, Acushnet 20% with $769M of net debt. [Fact: Webull]
+   - Weak point: profit is lower than in 2021. US growth slowed to 3%, the 2026 forecast was cut, inventory is up 22%, and the 2023 recall still costs money ($18M in Q3). [Reference: Finviz]
+10. **Barrett Business Services.** Runs payroll and work-injury cover for small businesses. 19-29% on equity every year, no debt, a quarter fewer shares since 2019. TriNet earns more on
+    equity but carries $518M of net debt, and its profit has halved since 2023. [Fact: Webull; release]
+    - Weak point: trust. The SEC fined it in 2018 for accounting fraud about injury costs, and in 2026 it took an $11.6M charge for wage tax credits that were refused. Injury costs are rising again. It was
+      passed over above for the same history; it is back on returns and buybacks, last in line, and the full study should start with the injury reserves.
+
+### Looked at and left out this time
+
+- **Too expensive for what they are:** National Beverage ($34.11 against about $25), Exponent ($93.69 against about $41), Karooooo ($58.96 against about $41), CorVel (nearly double), Inter Parfums and Dorman (30-40% above).
+- **Weak spot found:** ReposiTrak (looked cheap, but revenue fell 3% last quarter and it is putting money into another company), Natural Grocers (under 10% on equity before 2020 [Inference], margins at a record), Robert Half (pays out about twice its profit,
+  AI may take the work), Stride (students leaving, share count up), Bank7 (just bought a bank more than half its size), Hamilton Beach (no growth, one-time gain this year), Interface (loss in 2020).
+
+### Not checked for these ten
+
+- No annual report or proxy was opened, so insider ownership, pay, related-party deals and big customers are open. Webull's copy of the accounts was used.
+- Banks: one web search each found no open order. The Fed, FDIC, OCC and state lists were not searched one by one, and 2008-10 was not read. Do both first.
+- Sprouts and Boot Barn rent their stores; that rent is in profit but the lease debt is not in the table.
+
 ## Not checked
 
 - The 17: only Birkenstock's and Optex's latest results were read outside this repo. Kaspi, Sallie Mae and Regional rest on their full studies of Dec 24-25.
@@ -209,4 +285,6 @@ the margin of safety is the only guard, so it only protects when the profit behi
 - USLM: 10-K FY2025, proxy 2026, Q3 2026 results. Martin Marietta release on Lhoist North America (June 2026).
 - XPEL: 10-K FY2025, proxy 2026, Q3 2026 call. LeMaitre: proxy 2026, Q3 2026 results. City Holding: annual report FY2025, proxy 2026, Q3 2026 release.
 - Birkenstock: FY2026 results as reported by Finviz, FashionUnited on the August share sale [Reference]. Optex: 10-K and results release FY2026.
+- Ten more: Q3 2026 releases of Lakeland, First Financial Bankshares, Community Trust, MetroCity and Barrett, and Cohen & Steers' November asset report. Finviz on YETI and Landstar, Grocery Dive on Sprouts,
+  StockStory on Cohen & Steers [Reference]. Federal Reserve notices of April 2026 and December 2020.
 - Winmark: 10-K FY2023, Q3 2026 release. Amerisafe: Q3 2026 release. Employers: Insurance Business article on Q3 2026 [Reference].
