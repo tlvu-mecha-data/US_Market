@@ -191,6 +191,7 @@ Others in the data file: GAP, AEO, SIG, BBWI, RH, M, KSS, AAP, AN, PAG, LAD, KMX
 | 9 | **BOOT** | Best small/mid grower. Full study 2026-12-30: Watch, wait; fair value $121, buy price $78.73 (price $129.50) |
 | 10 | **BKE** | Most profitable and cheapest small cap. Done 2026-12-24 (full): Watch, wait, buy price $25.89 (close $39.66) |
 | 11 | **WINA** | Royalty franchisor, near-perfect model; set a price. Full study 2026-12-29: Watch, wait; fair value $176, buy price $123 (price $238.22) |
+| 12 | **ASO** | Cheap, low debt, big buybacks, but losing ground to Dick's. Full study 2026-12-30: Watch, wait; fair value $63, buy price $40.98 (price $58.35) |
 | Later | LOW, FIVE, OLLI, DKS, TGT | Good but weaker returns or a deal to digest |
 
 Rough first look at price [Inference, not a valuation]: earnings yield (1 ÷ P/E) plus 5-year EPS growth gives BKE ~20% and WSM

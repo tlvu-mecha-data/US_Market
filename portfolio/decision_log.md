@@ -6963,3 +6963,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a bank, look at what was set aside for bad loans over the whole decade. A steady ROA can rest on ten years of giving reserves back.
 - To learn from: if losses stay under 0.15% of loans through 2028 with the margin at 3.4% or more, this was too careful by $10 to $20.
 - Review: Q4 2026 results, about January 21-22, 2027.
+
+## 2026-12-30 — ASO (Academy Sports and Outdoors) — full study (Duet), small quality list: Watch, middling business, well looked after, buy $49.66 → $40.98, wait
+
+- Two verdicts: a middling business; at $58.35 (close Dec 29) wait. Fair value $63.05 (weak $40, base $65, good $87), MOS 35%. About 11% a year at today's price if the base case is right.
+- Why not a good one: the 259 stores open before 2022 sell about $20.8M each, 15% less than in fiscal 2022 and only 10% more than in 2019. Same-store sales added up to −18% in 2022-25, against +12% at Dick's. Fewer shoppers in every one of the twelve quarters to January 2026.
+- What is good: gross margin held its 5-point gain, little debt, no losing year, and 41M shares bought back at about $47 (91.1M to 60.7M).
+- The biggest doubt: the normal margin. 3-4% in 2017-19, 13% in 2021, 8.1% this year without refunds, still slipping. Each point is worth about $10 a share. At the 2017-19 margin the shares would be worth about $24.
+- New stores: about $13M of sales in three reports running, against a 2023 promise of $18M rising to $25M. $6.5M put into each, not the $2.5-3.5M in the slides. About 9-12% after tax.
+- One-time money: $83.7M of tariff refunds, less a net $61.8M owed to the buyer of the claim. About $0.06 a share after price cuts.
+- Fair value itself is not enough for this one.
+- Why the number is lower: the old note grew profit 4% a year without charging for the new stores.
+- Lesson: divide the cash flow line for new stores by the openings. It was twice the cost the slides gave.
+- Lesson: before a listing, check whether the company paid income tax. Reported profit for 2018-20 was 18-30% too high for comparison.
+- To learn from: if visits per store rise in 2027 and the margin passes 8.5%, this was too careful; that is worth about $75.
+- Review: fiscal 2026 results and the 2027 forecast, March 16, 2027.
