@@ -282,7 +282,7 @@ had full studies: four came out lower than the rough value (Landstar $72 against
 | 1 | RLI (RLI), specialty insurer | $5.7B | $61.85 | **Full study done 2026-12-30: very good; wait. Fair value $39.50, buy price $27.62** (rough value was $50) | 57% above | ROE 8% (2018) | flat (~89M in 2016, split-adjusted, to 92M) |
 | 2 | BancFirst (BANF), bank; study taken | $3.3B | $98.66 | $87 | 13% above | ROA 1.03% (2016) | 33.2M (2020) to 33.6M |
 | 3 | Timberland Bancorp (TSBK), bank; study taken | $0.32B | $41.11 | $42 | 2% below | ROA 1.19% (2016) | 8.5M (2019) to 7.7M |
-| 4 | Westamerica (WABC), bank; study taken | $1.2B | $52.66 | $47 | 12% above | ROA 0.92% (2017, tax law change likely) | ~26M to 23.1M |
+| 4 | Westamerica (WABC), bank | $1.2B | $52.66 | $52 (full study; first $47) | 1% above | ROA 0.92% (2017, tax law change likely) | ~26M to 23.1M |
 | 5 | Dorman Products (DORM) | $3.9B | $132.35 | $100 | 32% above | ROE 12% | 34.6M (2016) to 29.5M |
 | 6 | Cathay General (CATY), bank | $3.6B | $54.18 | $55 | 1% below | ROA 1.17% (2017) | 80M (2016) to 65.7M |
 | 7 | NMI Holdings (NMIH), mortgage insurer | $2.8B | $37.87 | $45 ($41-48) | 16% below | ROE 16% since 2018 (2020) | 86.9M (2021) to 74.6M |
@@ -295,7 +295,7 @@ had full studies: four came out lower than the rough value (Landstar $72 against
 2. **BancFirst:** ROA 1.54% over ten years, 1.75% in 2026; profit per share $2.22 to $7.11 in nine years with almost no new shares. Weak point: nonaccrual loans 0.87% (one borrower), Oklahoma oil and farm economy, Spirit Bank bought in October at
    terms not seen. The Federal Reserve barred a former employee this month for taking customers' money; not an order on the bank.
 3. **Timberland:** ROA 1.54% over the years on file, no loss year since 2017, 20% uninsured deposits, dividend raised, steady buybacks. Weak point: ~15% of loans are construction; nonperforming assets nearly doubled to 0.42%; ROA only 0.49% in 2010-15; ~$1M a day traded.
-4. **Westamerica:** the cheapest deposits seen (0.26% cost), ROA 1.86%, almost no bad loans. Weak point: it is shrinking. Loans -11% in a year; most assets are bonds, so lower rates cut profit (EPS $6.06 in 2023, $4.52 in 2025).
+4. **Westamerica:** **Full study done 2026-12-30: good, not very good; wait. Fair value $52, buy price $36.40; not one to buy at full fair value. See `industries/banks/WABC/research.md`; it replaces the notes below.** The cheapest deposits seen (0.26% cost), ROA 1.86%, almost no bad loans. Weak point: it is shrinking. Loans -11% in a year; most assets are bonds, so lower rates cut profit (EPS $6.06 in 2023, $4.52 in 2025).
 5. **Dorman:** repair parts carmakers sold only through dealers; 12%+ on equity every year against 7% at Standard Motor. Weak point: tariffs cut gross margin to 39.4% from 44.4%; four retailers are most of sales [Reference]; price.
 6. **Cathay:** ROA 1.43% over ten years, costs 40.6% of revenue, shares down 18%. Weak point: 51% of loans are commercial property; write-offs jumped to $25M in Q3 from three borrowers.
 7. **NMI:** 16-23% on equity since 2018, level with Essent (18% in a middle year) and ahead of MGIC (16%) and Radian (14%); $1.6B spare capital. Weak point: founded after 2008, so never tested by a housing crash; claims doubled in Q3; defaults 1.23% from 1.05%.

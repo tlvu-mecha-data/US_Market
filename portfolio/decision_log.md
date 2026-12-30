@@ -2,6 +2,21 @@
 
 
 
+## 2026-12-30 — WABC (Westamerica Bancorporation) — full study (Duet), small quality list: Watch, good but not very good bank, buy $36.65 → $36.40, wait
+
+- Two verdicts: a good bank; at $52.66 (Dec 29 close) wait. Fair value $52 (weak $35, base $54, good $69), MOS 30%. About 10% a year if held for good. Don't pay full fair value for it.
+- Why it is good: ROA 1.53% a year in 2016-25 against 1.16% at US banks its size, and 1.86% in 2008-12 without one-time items, the best of the rivals compared. Deposits cost 0.26% a year, costs are 1.8% of assets against 2.7%, no losing year since at least 2006.
+- Why not very good: it shrinks. Loans went from $3.1B (2009) to $0.66B, by choice. Its share of deposits in 16 home counties fell from 5.3% to 3.9% in ten years. With rates near zero (2016-21) it earned no more than the average bank.
+- Biggest doubt: how long the deposits stay so cheap. 51% are uninsured, and half a point more in cost would take 19% of profit.
+- The risk sits in bonds, not loans: $2.6B of company bonds, 3.3 times equity, more than half from banks and other financial firms. All bond losses are 29% of equity, but capital after them is still 17.7%.
+- Rates: the bank swapped its CLOs for fixed agency bonds this year, which halved what a rate cut would cost it.
+- Money: 12 cents per kept dollar. 14% of the shares bought back since January 2025 at about $50.90, close to fair value. Nothing bought in 2024 when they were cheaper.
+- CEO David Payne is 70, in the job since 1989; no named successor found.
+- Lesson: for a bank that is mostly bonds, stress the bonds. The loan test says nothing.
+- Lesson: look at ROA in low-rate and high-rate years apart. A ten-year average can hide where the lead comes from.
+- To learn from: if deposits stay above $4.8B at under 0.35% through 2028, this was too careful; about $69 would be fair.
+- Review: Q4 2026 results, mid to late January 2027.
+
 ## 2026-12-30 — RLI (RLI Corp.) — full study (Duet), small quality list: Watch, very good business, buy $40.16 → $27.62, wait
 
 - Two verdicts: a very good business, though less good than its last four years look; at $61.85 (Dec 29 close) wait. Fair value $39.46 (weak $23.62, base $37.70, good $58.81), MOS 30%. About 8% a year at today's price if we are right.

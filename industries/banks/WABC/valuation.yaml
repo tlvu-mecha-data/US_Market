@@ -1,4 +1,5 @@
-# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull).
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = book value per share. No splits in the period. No preferred stock, no debt. Fiscal years end Dec 31.
 ticker: WABC
 name: Westamerica Bancorporation
 industry: banks
@@ -7,83 +8,41 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual income statements and indicators FY2016-FY2025 (company 10-K
-  figures; SEC EDGAR blocked from this workspace); Webull snapshot 2026-12-22
-notes: TTM EPS $4.64, book $34.21/share, price $52.22. Lean pass (Duet consumer mid/small
-  lane, overflow on small financials).
+updated: '2026-12-30'
+source: 10-K FY2006-FY2025, 10-Q Sep 2026, quarterly releases, 2026 proxy (SEC); FDIC call reports and branch data; Federal Reserve and California DFPI order pages; Webull price
+notes: 'Full study 2026-12-30 (Duet). Edited by hand; do not regenerate.
+  Book $34.21 at 2026-09-30 ($789.7M / 23.08M shares); $202.8M of bond losses after tax are already in it, another $27M after tax is not. Tangible $28.9. No preferred, no debt.
+  ROA 1.53% a year 2016-25 (1.52% without one-time items), 1.84% in 2008-12 (1.86% without); 1.20% in the low-rate years 2016-21.
+  Normal EPS $4.10 (last 12 months $4.64): margin 3.60% on $5.49B of earning assets, fees $42M, costs $105.5M, losses 0.31% of loans and 0.13% of company bonds, tax 26%.
+  Normal ROA 1.61%, 5% above the ten-year average, because the tax rate fell in 2018 and costs are lower. Normal ROE 12.0% = 4.10 / 34.21.
+  Fair value $52 set by hand: weak $35, base $54, good $69 weighted 25/60/15 (sums in data/roa_and_cases_2026-12-30.py). Growth 1% is paid for on capital before bond losses.
+  Counted on top: $100M of spare capital ($4.32 a share) and 70% of the Visa shares after tax ($3.09). At a 9% rate the base case is $60, at 11% $49.
+  Margin of safety 30%: 51% of deposits uninsured, $2.6B of company bonds (3.3x equity, over half issued by banks and other financial firms), CEO 70 with no named successor.'
 market:
-  price: 52.72  # USD per share
-  price_date: "2026-12-28"
+  price: 52.66  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 23.1
+  diluted_shares_m: 23.15
 history:
-- year: 2016
-  revenue: null
-  net_income: 2.29
-  dividends: 1.56
-  buybacks_net: null
-  equity_end: 21.67
-- year: 2017
-  revenue: null
-  net_income: 1.89
-  dividends: 1.57
-  buybacks_net: null
-  equity_end: 22.34
-- year: 2018
-  revenue: null
-  net_income: 2.67
-  dividends: 1.6
-  buybacks_net: null
-  equity_end: 23.03
-- year: 2019
-  revenue: null
-  net_income: 2.98
-  dividends: 1.63
-  buybacks_net: null
-  equity_end: 27.03
-- year: 2020
-  revenue: null
-  net_income: 2.98
-  dividends: 1.64
-  buybacks_net: null
-  equity_end: 31.51
-- year: 2021
-  revenue: null
-  net_income: 3.22
-  dividends: 1.65
-  buybacks_net: null
-  equity_end: 30.79
-- year: 2022
-  revenue: null
-  net_income: 4.54
-  dividends: 1.68
-  buybacks_net: null
-  equity_end: 22.37
-- year: 2023
-  revenue: null
-  net_income: 6.06
-  dividends: 1.72
-  buybacks_net: null
-  equity_end: 28.98
-- year: 2024
-  revenue: null
-  net_income: 5.2
-  dividends: 1.76
-  buybacks_net: null
-  equity_end: 33.32
-- year: 2025
-  revenue: null
-  net_income: 4.52
-  dividends: 1.82
-  buybacks_net: null
-  equity_end: 37.91
+- {year: 2015, revenue: null, net_income: 2.30, dividends: 1.53, buybacks_net: null, equity_end: 20.85}
+- {year: 2016, revenue: null, net_income: 2.29, dividends: 1.56, buybacks_net: null, equity_end: 21.67}
+- {year: 2017, revenue: null, net_income: 1.89, dividends: 1.57, buybacks_net: null, equity_end: 22.34}
+- {year: 2018, revenue: null, net_income: 2.67, dividends: 1.60, buybacks_net: null, equity_end: 23.03}
+- {year: 2019, revenue: null, net_income: 2.98, dividends: 1.63, buybacks_net: null, equity_end: 27.03}
+- {year: 2020, revenue: null, net_income: 2.98, dividends: 1.64, buybacks_net: null, equity_end: 31.51}
+- {year: 2021, revenue: null, net_income: 3.22, dividends: 1.65, buybacks_net: null, equity_end: 30.79}
+- {year: 2022, revenue: null, net_income: 4.54, dividends: 1.68, buybacks_net: null, equity_end: 22.37}
+- {year: 2023, revenue: null, net_income: 6.06, dividends: 1.72, buybacks_net: null, equity_end: 28.98}
+- {year: 2024, revenue: null, net_income: 5.20, dividends: 1.76, buybacks_net: null, equity_end: 33.32}
+- {year: 2025, revenue: null, net_income: 4.52, dividends: 1.82, buybacks_net: null, equity_end: 37.91}
 financial:
   bvps: 34.21
-  sustainable_roe: 0.13
-  retention: 0.6
-  terminal_growth: 0.03
+  sustainable_roe: 0.1198
+  retention: 0.09
+  eps_normalized: 4.10
+  growth_1_5: 0.01
+  growth_6_10: 0.01
+  terminal_growth: 0.015
   discount_rate: 0.1
-  exit_pb: 1.4
-  holding_years: 5
-  margin_of_safety: 0.25
+  exit_pb: 1.52
+  intrinsic_value_override: 52.00

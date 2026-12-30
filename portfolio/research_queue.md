@@ -1995,7 +1995,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-200 | ~~UFCS~~ | insurance | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Too hard (no steady earnings record) | 2026-12-23 |
 | FM-201 | ~~UVE~~ | insurance | neutral | Duet | done | done 2026-12-23: already Too hard since 2026-12-18 (Florida hurricane exposure, see too_hard.md); no new write-up | 2026-12-23 |
 | FM-202 | ~~TMP~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $43.86 vs $84.36 (~4.2%/yr) | 2026-12-23 |
-| FM-203 | ~~WABC~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $34.07 vs $52.22 (~9.5%/yr) | 2026-12-23 |
+| FM-203 | ~~WABC~~ | banks | neutral | Duet | done | Full study 2026-12-30 (small quality list; replaces the short note of 2026-12-23): Watch, good but not very good bank, wait. Fair value $52 ($35, $54, $69), buy $36.65 → $36.40, price $52.66. ROA 1.53% a year over ten years, 1.86% in 2008-12 without one-time items. Doubt: cheap deposits in a slowly shrinking bank; $2.6B of company bonds | 2026-12-30 |
 | FM-204 | ~~TFIN~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Too hard (ROE 2-5% while TriumphPay is built) | 2026-12-23 |
 | FM-210 | ~~HRTG~~ | insurance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (Florida hurricane risk); reference buy $16.53 vs $30.90 | 2026-12-23 |
 | FM-205 | ~~FMBH~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $26.78 vs $42.12 (~9.0%/yr) | 2026-12-23 |
