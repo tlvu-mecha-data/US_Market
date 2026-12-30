@@ -1,52 +1,63 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
-# OE basis: [Inference] cyclical (truck freight): operating margin 7.3% (2019), 7.7% (2022), 3.2% (2025), ~4% TTM. Mid-cycle ~6.5% x
-# ~5,300 revenue = ~345 x (1-0.24) = ~262 + small gap of depreciation (~45) over capex (~25) treated as maintenance = ~270.
-ticker: LSTR
-name: Landstar System, Inc.
-industry: transportation
-type: operating
-status: watch
-too_hard_reason: ''
-risk: medium
+# Full study of fiscal 2014-26, 2026-12-29 (Duet). Reasons: research.md section 10. Cases: data/cases_2026-12-29.py.
+
+ticker: "LSTR"
+name: "Landstar System, Inc."
+industry: "transportation"
+type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
+status: watch              # researching | watch | hold | too_hard | rejected
+too_hard_reason: ""
+risk: medium               # medium-high: accident claims have no clear upper limit; MOS 35%
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements FY2019-2025, quarters to Q3 2026, Q3 2026 balance sheet, Webull price; equity years approximate
-notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane). Asset-light trucking, independent agents find loads and independent
-  owner-operators and other carriers haul them; Landstar takes a cut [Reference]. Cash 351 vs debt 151 (mostly equipment leases) at Q3 2026.
+updated: "2026-12-29"
+source: "Landstar 10-Ks fiscal 2009-25, 10-Qs to Sep 2026, proxies 2025-26, 8-K of Dec 8, 2026, Q3 2026 call; Webull price and rivals' statements"
+notes: "Full study of fiscal 2014-26, 2026-12-29 (Duet): buy $81.69 -> $46.65, Watch, good business that was very good until about 2022. Best return on all its money of the listed truckers and brokers compared (46% average 2017-25), more cash than debt, no loss year. But accident claims went from about 4% to about 9% of truck-owner revenue since 2019, older claims have cost more than first estimated every year since 2013, and profit fell 73% from 2022 to 2025. Normal year 4.7% margin, $5.92 a share, against 6.5% in the old note. Only about $72M of the $351M cash is free [Inference]. Fair value $71.77 from three weighted cases ($40.94, $74.22, $104.36)."
+
 market:
-  price: 150.66  # USD per share
-  price_date: "2026-12-28"
+  price: 150.84  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 33.9
+  diluted_shares_m: 33.45   # 33.709 on Oct 19 less ~0.475 bought by Dec 8, plus ~0.22 share awards [Inference]
+
 balance_sheet:
-  short_term_debt: 94
-  long_term_debt: 0
-  lease_liabilities: 57
-  cash: 351
-  short_term_investments: 0
-  operating_cash_needed: 150
+  period: "26 Sep 2026, less buybacks, trailers and cheques not yet cashed to year end [Inference]"
+  short_term_debt: 25.8
+  long_term_debt: 56.9     # trailer leases; no bank loan
+  lease_liabilities: 0
+  cash: 111.6              # 297.3 less 73 buybacks, 15 dividend, 79 trailers and systems, 68.7 cheques, plus ~50 Q4 profit [Inference]
+  short_term_investments: 0   # 53.7 left out: pledged for claims
+  operating_cash_needed: 40   # [Guess]
   minority_interest: 0
   non_operating_assets: 0
+
+# history: annual reports. dividends = paid in cash that year; buybacks_net = cash flow; capex includes trailers bought on lease.
 history:
-- {year: 2020, revenue: 4136, net_income: 192, dividends: 110, buybacks_net: 115, equity_end: 860, d_and_a: 46, capex: 31, sbc: 0}
-- {year: 2021, revenue: 6540, net_income: 382, dividends: 112, buybacks_net: 123, equity_end: 980, d_and_a: 50, capex: 23, sbc: 0}
-- {year: 2022, revenue: 7440, net_income: 431, dividends: 116, buybacks_net: 286, equity_end: 1000, d_and_a: 57, capex: 26, sbc: 0}
-- {year: 2023, revenue: 5313, net_income: 264, dividends: 117, buybacks_net: 54, equity_end: 1100, d_and_a: 58, capex: 26, sbc: 0}
-- {year: 2024, revenue: 4834, net_income: 196, dividends: 120, buybacks_net: 81, equity_end: 1000, d_and_a: 57, capex: 31, sbc: 0}
-- {year: 2025, revenue: 4757, net_income: 115, dividends: 125, buybacks_net: 180, equity_end: 850, d_and_a: 46, capex: 10, sbc: 0}
+  - {year: 2016, revenue: 3167.6, net_income: 137.4, dividends: 14.3, buybacks_net: 48.2, equity_end: 542.6, d_and_a: 35.8, capex: 84.1, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2017, revenue: 3646.4, net_income: 177.1, dividends: 15.9, buybacks_net: -3.2, equity_end: 653.9, d_and_a: 40.6, capex: 49.1, sbc: 7.7, interest_expense: 0, other_adjustments: 0}
+  - {year: 2018, revenue: 4615.1, net_income: 255.3, dividends: 88.9, buybacks_net: 206.7, equity_end: 689.1, d_and_a: 43.6, capex: 56.3, sbc: 18.3, interest_expense: 0, other_adjustments: 0}
+  - {year: 2019, revenue: 4084.6, net_income: 227.7, dividends: 27.9, buybacks_net: 87.5, equity_end: 721.5, d_and_a: 44.5, capex: 48.5, sbc: 4.2, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 4133.0, net_income: 192.1, dividends: 109.5, buybacks_net: 115.2, equity_end: 691.8, d_and_a: 45.9, capex: 62.3, sbc: 4.6, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 6537.6, net_income: 381.5, dividends: 112.0, buybacks_net: 122.6, equity_end: 862.0, d_and_a: 49.6, capex: 71.9, sbc: 27.5, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 7436.6, net_income: 430.9, dividends: 115.7, buybacks_net: 285.9, equity_end: 887.2, d_and_a: 57.5, capex: 56.7, sbc: 12.4, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 5303.3, net_income: 264.4, dividends: 117.1, buybacks_net: 53.9, equity_end: 983.9, d_and_a: 58.2, capex: 29.8, sbc: 4.3, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 4819.2, net_income: 195.9, dividends: 120.5, buybacks_net: 81.4, equity_end: 972.4, d_and_a: 56.7, capex: 93.2, sbc: 3.4, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 4743.8, net_income: 115.0, dividends: 124.8, buybacks_net: 179.9, equity_end: 795.7, d_and_a: 46.4, capex: 17.6, sbc: 6.0, interest_expense: 0, other_adjustments: 0}
+
 assumptions:
-  normalized_owner_earnings: 270
+  normalized_owner_earnings: 186   # [Inference] base case: 264 operating profit less 25% tax, less 12 for trailers above depreciation; share pay is inside
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.24
-  growth_1_5: 0.04
-  growth_6_10: null
-  terminal_growth: 0.03
-  discount_rate: 0.1
-  reinvestment_roic: null
-  payout_ratio: 0.95
+  tax_rate: 0.25
+  growth_1_5: 0.04                 # base case; charged for in the cases
+  growth_6_10: 0.04
+  terminal_growth: 0.025
+  discount_rate: 0.10
+  reinvestment_roic: 0.33          # [Inference] 4% growth costs 10.6 cents per $ of new revenue, about $24M a year
+  payout_ratio: 0.85
   holding_years: 5
   exit_ev_oe: 15
+  intrinsic_value_override: 71.77  # three weighted cases, data/cases_2026-12-29.py
+  expected_return_override: 0.063  # base case; 4.5% weak, 7.8% good
   margin_of_safety: 0.35
-  buy_price_override: null
+  buy_price_override:

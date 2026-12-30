@@ -6816,3 +6816,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: ask where the money comes from as well as what it earns. Two banks with a similar ROA can carry very different funding risk.
 - To learn from: if costs stay under $148M and no loan over $20M fails through 2027, this was too careful; about $58 would be fair.
 - Review: Q4 2026 results, late January 2027.
+
+## 2026-12-30 — LSTR (Landstar System) — full study (Duet), small quality list: Watch, good business, no longer very good, buy $81.69 → $46.65, wait
+
+- Two verdicts: a good business that was very good until about 2022; at $150.84 (close Dec 29) wait. Fair value $71.77 (weak $41, base $74, good $104), MOS 35%. About 6% a year at today's price if we are right.
+- Why it looks good: it owns almost no trucks, so it earned 46% a year on all its money in 2017-25 against 31% at Old Dominion, 22% at C.H. Robinson and 17% at J.B. Hunt. More cash than debt, no loss in any year we read, 84% of 2020-24 profit paid out.
+- Why not very good any more: profit fell 73% from 2022 to 2025, a deeper fall than at C.H. Robinson, J.B. Hunt or Old Dominion. Of each dollar left after truckers and agents it kept 45-50 cents in 2014-19 and 31 last quarter.
+- The biggest doubt: accident claims. From about 4% of truck-owner revenue in 2019 to about 9% now, and older accidents have cost more than first estimated every year since 2013. By its own example one $65M claim would cost it about $33M. Since May 2026 people hurt can also sue brokers for choosing an unsafe trucker.
+- Normal year: 4.7% operating margin, $5.92 a share. Checked against 2020-25 at today's claims and office costs (about $254M against our $264M).
+- Industry: freight prices have turned up hard since autumn 2025, mostly because trucks left. The stock moved first, to $227 in June.
+- Fair value itself is not enough yet. It would be if claims stay at or under about 8% of truck-owner revenue for two years.
+- Why the number is lower: the old note took a 6.5% margin as normal, counted growth as free and $201M of cash as spare. About $72M is.
+- Lesson: owning no trucks makes the return on money high, not the profit steady. Look at what the company keeps after everyone else is paid, year by year.
+- Lesson: when a self-insured company adds money for old accidents every year, past profit was overstated each time. Add those up over ten years before choosing a normal margin.
+- To learn from: if claims settle under 7% of truck-owner revenue through 2028, this was too careful; that is worth about $104.
+- Review: Q4 2026 results, late January 2027.

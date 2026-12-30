@@ -213,7 +213,7 @@ Same method on City Holding gives about $106 against $98 in its full study, so e
 | 1 | Lakeland Financial (LKFN), bank | $1.3B | $51.87 | $44 (second look; study $49, first $54) | 17% above | ROA 1.28% (2017) | ~25.7M to 24.7M |
 | 2 | First Financial Bankshares (FFIN), bank | $3.6B | $25.11 | $24 (full study, held in a second look) | 3% above | ROA 1.53% (2023) | 132M (2016) to 143M |
 | 3 | Sprouts Farmers Market (SFM) | $4.5B | $48.38 | $54 (full study; first $57) | 11% below | ROE 23% (2017) | 150M (2016) to 92M |
-| 4 | Landstar System (LSTR) | $5.1B | $150.84 | $120 | 26% above | ROE 12% (2025) | 42.2M (2016) to 33.7M |
+| 4 | Landstar System (LSTR) | $5.1B | $150.84 | $72 (full study; first $120) | 110% above | ROE 12% (2025) | 42.2M (2016) to 33.7M |
 | 5 | Cohen & Steers (CNS) | $3.3B | $63.47 | $49 | 30% above | ROE 29% (2025) | 47.4M (2018) to 51.4M |
 | 6 | Community Trust Bancorp (CTBI), bank | $1.1B | $61.23 | $65 (full study; first $61) | 6% below | ROA 1.21% (2016) | 17.6M (2016) to 18.2M |
 | 7 | MetroCity Bankshares (MCBS), bank | $0.87B | $30.16 | $29 (full study; first $35) | 5% above | ROA 1.49% (2023) | ~25.5M to 28.8M |
@@ -239,7 +239,7 @@ at the large end of small. Landstar and Cohen & Steers cost more than the 25% ab
    12-30% with $15B of net debt, Grocery Outlet about 5% with a big loss year. [Fact: Webull]
    - Industry: bad time. Shoppers are buying less; same-store sales are heading for about -1.7% this year. [Reference: Grocery Dive]
    - Weak point: 2025's 7.8% margin was not normal, prices are being cut from January under a new CEO, and shareholders have sued. Value uses a 5.25% margin; with slower growth and a little less, about $47.
-4. **Landstar.** Agents and truck owners do the hauling, so it needs almost no equipment. Even in 2025, the bottom of a long freight slump, it earned 12% on equity (18-44% in 2021-24), with net cash and
+4. **Landstar.** **Full study done 2026-12-30: good, no longer very good; wait. Fair value $72, buy price $46.65. See `industries/transportation/LSTR/research.md`; it replaces the notes below.** Agents and truck owners do the hauling, so it needs almost no equipment. Even in 2025, the bottom of a long freight slump, it earned 12% on equity (18-44% in 2021-24), with net cash and
    20% fewer shares than in 2016. C.H. Robinson has $1.7B of net debt; its profit fell 65% in one year (2023), Landstar's 39%. [Fact: Webull]
    - Weak point: accident claims. They cost $55M in Q3 2026 against $33M a year earlier, $22M of it for old accidents. The stock already prices in a recovery. [Reference: Finviz]
 5. **Cohen & Steers.** Leader in funds of listed property and infrastructure shares. 29% or more on equity every year since 2017, no debt found, money coming in for five quarters to September while most
