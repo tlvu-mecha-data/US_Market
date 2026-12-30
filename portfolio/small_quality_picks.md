@@ -1,6 +1,6 @@
 # Small companies with a lasting advantage: which to study first
 
-Updated: 2026-12-29 (Duet). Prices: Webull, about 11:15 AM Denver time on 2026-12-29, unless marked.
+Updated: 2026-12-30 (Duet). Prices: Webull, about 11:15 AM Denver time on 2026-12-29, unless marked.
 
 **What was asked (Murphy, 2026-12-29):** small companies with a long-term advantage, a good balance sheet and managers who look after
 shareholders, compared with others in the same industry; fair value is acceptable, below it is better, and the quality of the
@@ -308,6 +308,54 @@ Park National, Stock Yards and German American (30%+ above or lower return on eq
 
 Not checked: annual reports and proxies; the Fed, FDIC, OCC and state order lists for the four banks (one web search each found none); 2008-10.
 
+## Fourth ten (added 2026-12-30; short looks only, not studies, none called a buy)
+
+Asked for: more businesses like the seven that full studies called very good (City Holding, First Financial, Lakeland, US Lime, Winmark, iRadimed, RLI), priced within about 15% of a fair value corrected for the errors the studies found.
+
+**Result: four look very good, and only Home BancShares is within 15%.** NewMarket, German American and Stock Yards are 16-19% above. The other six are only good. Every verdict was searched: Watch, Pass and Too hard.
+No Too hard name came back: the profitable ones that screened well were there for reasons other than price (rules, debt, a short record).
+
+Prices: Webull close 2026-12-29. Fair values are rough and ours [Inference]: normal profit (not the last twelve months), less the money growth needs, less debt, at the repo's 10% rate, then cut a little more where the studies usually did
+(banks about 11-12x normal profit, the level the Lakeland and City Holding studies reached). A full study may still move them either way.
+
+| # | Company | Looks | Market value | Price | Fair value (rough) | Price against it | Ten-year record | 2009-10 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Home BancShares (HOMB), bank | very good | $5.1B | $25.62 | $24 | 7% above | ROA 1.72%, worst 1.11% (2017) | ROA 1.03%, then 0.55% |
+| 2 | NewMarket (NEU), oil and fuel additives | very good | $6.3B | $686.24 | $590 | 16% above | ROE 39% middle year, worst 25% (2021) | ROE 56%, then 39% |
+| 3 | German American (GABC), bank | very good | $1.6B | $41.58 | $36 | 16% above | ROA 1.40%, worst 1.32% (2018) | ROA 0.99%, then 1.01% |
+| 4 | Stock Yards (SYBT), bank | very good | $2.0B | $65.25 | $55 | 19% above | ROA 1.45%, worst 1.21% (2017) | ROA 0.95%, then 1.24% |
+| 5 | Bank7 (BSVN), bank | good | $0.55B | $51.05 | $51 | about equal | ROA 2.27% over nine years, worst 1.00% (2019) | not public, not seen |
+| 6 | West Coast Community (WCCB), bank | good | $0.60B | $56.94 | $53 | 7% above | ROA 1.45%, worst 1.10% (2016), one year missing | ROA about 0.1%, then 0.6% |
+| 7 | 1st Source (SRCE), bank | good | $1.8B | $75.84 | $68 | 12% above | ROA 1.40%, worst 1.08% (2016) | ROA 0.57%, then 0.91% |
+| 8 | Farmer Mac (AGM), farm loan buyer | good | $1.8B | $169.66 | $185 | 8% below | about 15-17% on common equity | not checked |
+| 9 | Essent (ESNT), mortgage insurer | good | $5.7B | $64.86 | $70 | 7% below | ROE 18% middle year, worst 13% | founded 2009 |
+| 10 | Copa (CPA), airline | good | $6.5B | $158.79 | $138 | 15% above | ROE 27%; lost $607M in 2020 | not checked |
+
+NewMarket and Copa are at the top end of small. ROE is on start-of-year equity; Farmer Mac is an estimate from its write-up. Bank ROA is on average assets.
+
+1. **Home BancShares** (Arkansas, Florida, Texas, Tennessee). _Why it lasts:_ costs only 41% of revenue, so it earned 1.1%+ on assets every year since 2011, second among US banks of $10-100B by its middle year; 2.12% last quarter. _Main doubt:_ 2010 was weak, and that year included
+   $34.5M of gains on failed banks it took over. Problem loans rose to 1.19% from 1.08% in a quarter; growth comes from purchases paid partly in shares; the founder still runs it.
+2. **NewMarket** (Afton). _Why it lasts:_ four companies supply nearly all engine-oil additives, and each formula must pass long, costly tests, so customers rarely switch. Innospec earns about 10% and Balchem 12% on equity. The founding family owns about 23%; a fifth fewer shares since 2016.
+   _Main doubt:_ lubricant volumes fell 8% last quarter while margins sit above their 2016-21 level; electric cars need no engine oil. Net debt is about 1x yearly profit before depreciation. Last quarter's profit was helped by a low tax rate, so the value uses about $470M of yearly owner earnings, not today's $500M pace.
+3. **German American** (Indiana, Kentucky, Ohio). _Why it lasts:_ small-town deposits and the steadiest record of the four: about 1% on assets and 11% on equity even in 2009 and 2010, 1.3%+ every year since 2016. _Main doubt:_ paper losses on bonds are $251M against $1.15B of equity;
+   the 2025 Ohio purchase raised the share count by about a quarter and brought most of today's problem loans.
+4. **Stock Yards** (Louisville). _Why it lasts:_ a large wealth business beside the bank ($12.9M of fees last quarter), problem loans 0.27%, 10.8% on equity even in 2009. _Main doubt:_ price, and shares up from 22.8M (2020) to 31.1M through purchases. Shares were $88 at the high.
+5. **Bank7** (Oklahoma, Texas). _Why it might last:_ very lean, 18-24% on equity in 2020-25. _Main doubt:_ on November 1 it bought Century Bank of Santa Fe out of a court receivership; Century has $1.36B of assets against Bank7's $2.0B. No record through 2008-10, business loans in an oil region.
+6. **West Coast Community** (Santa Cruz, Salinas). _Why it might last:_ 39% of deposits pay no interest; 2.08% on assets last quarter without one-time items. _Main doubt:_ nearly no profit in 2009; $1.35B of $2.56B deposits are uninsured with no collateral; mostly California commercial property.
+7. **1st Source** (Indiana). _Why it might last:_ long-held niches in lending for construction equipment, aircraft and trucks; no bank purchases, fewer shares each few years; problem assets down to 0.81%. _Main doubt:_ the same niches cut returns to 4% on equity in 2009. Today's 2.1% on assets is a peak.
+8. **Farmer Mac.** _Why it might last:_ its federal charter lets it borrow cheaply and almost no one else does its job. _Main doubt:_ fails the little-debt test, with about $32 of assets per $1 of common equity. Weak loans jumped $162M in a quarter to $797M; $8.3M was written off.
+9. **Essent.** _Why it might last:_ one of six US mortgage insurers, $1.6B more capital than required, 9% fewer shares in a year. _Main doubt:_ same as NMI, which a full study called good, not very good: never tested by a housing crash. Loans in default are 2.75%, from 2.29% a year ago.
+10. **Copa.** _Why it might last:_ its Panama hub links cities too small for direct flights, and it earns more than most airlines. _Main doubt:_ still an airline. Fuel up 62% cut this year's margin goal from 22-24% to 16-17%.
+
+**Very good or close to it, but too dear now** (price 2026-12-29 / rough fair value): Utah Medical $71.40 / $60 (no debt, but shrinking), Houlihan Lokey $127.00 / $100, Inter Parfums $122.82 / $92, Karooooo $58.96 / $44, National Beverage $34.11 / $25,
+Simpson Manufacturing $182.03 / $134, Exponent $93.69 / $43, WD-40 $223.29 / $104. Worth watching for a fall rather than studying today.
+
+Also left out: Butterfield ($51.85, rough $54) until its $1.8B Caribbean purchase closes in 2027; Republic Bancorp and Park National (dear for their returns); IDT (27% above); Credit Acceptance (heavy debt, loan forecasts missed); MGIC and Enact (same doubt as Essent).
+
+Corrections to the last list: German American and Stock Yards were left out there as 30%+ too dear, and Home BancShares without a price. Those values were stricter than the full bank studies have since used (about 11-12x normal profit), and the 2009-10 record had not been read.
+
+Not checked: annual reports and proxies for 2025; who owns how much, except NewMarket; full order lists of the Fed, FDIC, OCC and states (one web search found no order on the banks); the terms of Bank7's receivership purchase beyond its releases.
+
 ## Not checked
 
 - The 17: only Birkenstock's and Optex's latest results were read outside this repo. Kaspi, Sallie Mae and Regional rest on their full studies of Dec 24-25.
@@ -322,6 +370,8 @@ Not checked: annual reports and proxies; the Fed, FDIC, OCC and state order list
 - XPEL: 10-K FY2025, proxy 2026, Q3 2026 call. LeMaitre: proxy 2026, Q3 2026 results. City Holding: annual report FY2025, proxy 2026, Q3 2026 release.
 - Birkenstock: FY2026 results as reported by Finviz, FashionUnited on the August share sale [Reference]. Optex: 10-K and results release FY2026.
 - Third ten: Q3 2026 releases of RLI, BancFirst, Westamerica, Timberland and Cathay; Finviz on NMI and Academy, Jamaica Observer on Butterfield [Reference]; Federal Reserve notice of December 11, 2026.
+- Fourth ten: Q3 2026 releases of Home BancShares, Stock Yards, Bank7, West Coast Community, 1st Source and Farmer Mac; 10-Ks of Stock Yards (2010), NewMarket (2012) and 1st Source (2012); 2010 results of Home BancShares, German American and Santa Cruz County Bank;
+  Bank7's Century releases (September, November 2026). Finviz on NewMarket and Copa, Finsee on German American, Farmer Mac and Essent [Reference]. Bank ROA: `industries/banks/data/roa_yearly.csv`.
 - Ten more: Q3 2026 releases of Lakeland, First Financial Bankshares, Community Trust, MetroCity and Barrett, and Cohen & Steers' November asset report. Finviz on YETI and Landstar, Grocery Dive on Sprouts,
   StockStory on Cohen & Steers [Reference]. Federal Reserve notices of April 2026 and December 2020.
 - Winmark: 10-K FY2023, Q3 2026 release. Amerisafe: Q3 2026 release. Employers: Insurance Business article on Q3 2026 [Reference].
