@@ -214,7 +214,7 @@ Same method on City Holding gives about $106 against $98 in its full study, so e
 | 2 | First Financial Bankshares (FFIN), bank | $3.6B | $25.11 | $24 (full study, held in a second look) | 3% above | ROA 1.53% (2023) | 132M (2016) to 143M |
 | 3 | Sprouts Farmers Market (SFM) | $4.5B | $48.38 | $54 (full study; first $57) | 11% below | ROE 23% (2017) | 150M (2016) to 92M |
 | 4 | Landstar System (LSTR) | $5.1B | $150.84 | $72 (full study; first $120) | 110% above | ROE 12% (2025) | 42.2M (2016) to 33.7M |
-| 5 | Cohen & Steers (CNS) | $3.3B | $63.47 | $49 | 30% above | ROE 29% (2025) | 47.4M (2018) to 51.4M |
+| 5 | Cohen & Steers (CNS); study taken | $3.3B | $63.47 | $49 | 30% above | ROE 29% (2025) | 47.4M (2018) to 51.4M |
 | 6 | Community Trust Bancorp (CTBI), bank | $1.1B | $61.23 | $65 (full study; first $61) | 6% below | ROA 1.21% (2016) | 17.6M (2016) to 18.2M |
 | 7 | MetroCity Bankshares (MCBS), bank | $0.87B | $30.16 | $29 (full study; first $35) | 5% above | ROA 1.49% (2023) | ~25.5M to 28.8M |
 | 8 | Boot Barn (BOOT) | $3.9B | $129.50 | $121 (full study; first $118) | 7% above | ROE 16% (FY2018) | 30.4M (FY2022) to 29.9M |
@@ -272,6 +272,42 @@ at the large end of small. Landstar and Cohen & Steers cost more than the 25% ab
 - Banks: one web search each found no open order. The Fed, FDIC, OCC and state lists were not searched one by one, and 2008-10 was not read. Do both first.
 - Sprouts and Boot Barn rent their stores; that rent is in profit but the lease debt is not in the table.
 
+## Third ten (added 2026-12-29; not studies, none called a buy)
+
+Prices: Webull close 2026-12-29. Fair values are rough and ours [Inference]: normal profit less the money growth needs, at the repo's 10% rate, same method as "Ten more". Eight of that list have since
+had full studies: four came out lower than the rough value (Landstar $72 against $120, Lakeland $44 against $54, MetroCity $29 against $35, Sprouts $54 against $57), three a little higher, one the same. **Full studies of RLI, BancFirst, Timberland, Westamerica and, from the list above, Cohen & Steers are taken (Duet, 2026-12-29).** Good names are thinning out: only the first four look like very good businesses.
+
+| # | Company | Market value | Price | Fair value (rough) | Price against it | Worst year on file | Share count |
+|---|---|---|---|---|---|---|---|
+| 1 | RLI (RLI), specialty insurer; study taken | $5.7B | $61.85 | $50 | 24% above | ROE 8% (2018) | flat (~89M in 2016, split-adjusted, to 92M) |
+| 2 | BancFirst (BANF), bank; study taken | $3.3B | $98.66 | $87 | 13% above | ROA 1.03% (2016) | 33.2M (2020) to 33.6M |
+| 3 | Timberland Bancorp (TSBK), bank; study taken | $0.32B | $41.11 | $42 | 2% below | ROA 1.19% (2016) | 8.5M (2019) to 7.7M |
+| 4 | Westamerica (WABC), bank; study taken | $1.2B | $52.66 | $47 | 12% above | ROA 0.92% (2017, tax law change likely) | ~26M to 23.1M |
+| 5 | Dorman Products (DORM) | $3.9B | $132.35 | $100 | 32% above | ROE 12% | 34.6M (2016) to 29.5M |
+| 6 | Cathay General (CATY), bank | $3.6B | $54.18 | $55 | 1% below | ROA 1.17% (2017) | 80M (2016) to 65.7M |
+| 7 | NMI Holdings (NMIH), mortgage insurer | $2.8B | $37.87 | $45 ($41-48) | 16% below | ROE 16% since 2018 (2020) | 86.9M (2021) to 74.6M |
+| 8 | Academy Sports (ASO) | $3.5B | $58.35 | $57 ($52-61) | 2% above | ROE 19% (FY2025) | 91M (FY2020) to 60.7M |
+| 9 | Hamilton Beach Brands (HBB) | $0.37B | $27.60 | $29 | 5% below | ROE 16% (2025) | ~13.4M, little changed |
+| 10 | Robert Half (RHI) | $3.5B | $34.63 | $36 ($27 without a recovery) | 4% below | ROE 10% (2025) | 119M (2018) to 102M |
+
+1. **RLI:** profit on underwriting for about 30 years in a row [Reference: company]; 14-47% on equity since 2016 except 2017-18; combined ratio 85.9% in nine months. Skyward 17%, W. R. Berkley 15% on equity. Weak point: prices for its lines
+   are softening (property premiums -5.6%), and part of reported profit is stock gains and old reserves, so value uses $3.40 a share, not $4.29.
+2. **BancFirst:** ROA 1.54% over ten years, 1.75% in 2026; profit per share $2.22 to $7.11 in nine years with almost no new shares. Weak point: nonaccrual loans 0.87% (one borrower), Oklahoma oil and farm economy, Spirit Bank bought in October at
+   terms not seen. The Federal Reserve barred a former employee this month for taking customers' money; not an order on the bank.
+3. **Timberland:** ROA 1.54% over the years on file, no loss year since 2017, 20% uninsured deposits, dividend raised, steady buybacks. Weak point: ~15% of loans are construction; nonperforming assets nearly doubled to 0.42%; ROA only 0.49% in 2010-15; ~$1M a day traded.
+4. **Westamerica:** the cheapest deposits seen (0.26% cost), ROA 1.86%, almost no bad loans. Weak point: it is shrinking. Loans -11% in a year; most assets are bonds, so lower rates cut profit (EPS $6.06 in 2023, $4.52 in 2025).
+5. **Dorman:** repair parts carmakers sold only through dealers; 12%+ on equity every year against 7% at Standard Motor. Weak point: tariffs cut gross margin to 39.4% from 44.4%; four retailers are most of sales [Reference]; price.
+6. **Cathay:** ROA 1.43% over ten years, costs 40.6% of revenue, shares down 18%. Weak point: 51% of loans are commercial property; write-offs jumped to $25M in Q3 from three borrowers.
+7. **NMI:** 16-23% on equity since 2018, level with Essent (18% in a middle year) and ahead of MGIC (16%) and Radian (14%); $1.6B spare capital. Weak point: founded after 2008, so never tested by a housing crash; claims doubled in Q3; defaults 1.23% from 1.05%.
+8. **Academy:** 19%+ on equity every year since 2020, a third fewer shares, new $1B buyback. Dick's earns more in a middle year (41%), 16% in its worst, with $2.4B net debt. Weak point: profit fell four years running; same-store sales +0.5%.
+9. **Hamilton Beach:** same $31-39M operating profit every year since 2020, more cash than debt. Weak point: no growth, few big customers, goods from China; Q2 2026 holds a one-time gain.
+10. **Robert Half:** 26-50% on equity in 2020-23, no debt. Weak point: pays out twice its profit; AI may take the office work for good. Left out last time; back only because better names ran out.
+
+Left out: Butterfield (looks cheap at 9x profit, but a $1.8B purchase closing in 2027 changes the bank; look after it closes), National Beverage (36% above fair, fees paid to the founder's company, founder about 90), Farmer Mac (32x leverage), Home BancShares,
+Park National, Stock Yards and German American (30%+ above or lower return on equity), Alamo Group, Natural Grocers, Stride.
+
+Not checked: annual reports and proxies; the Fed, FDIC, OCC and state order lists for the four banks (one web search each found none); 2008-10.
+
 ## Not checked
 
 - The 17: only Birkenstock's and Optex's latest results were read outside this repo. Kaspi, Sallie Mae and Regional rest on their full studies of Dec 24-25.
@@ -285,6 +321,7 @@ at the large end of small. Landstar and Cohen & Steers cost more than the 25% ab
 - USLM: 10-K FY2025, proxy 2026, Q3 2026 results. Martin Marietta release on Lhoist North America (June 2026).
 - XPEL: 10-K FY2025, proxy 2026, Q3 2026 call. LeMaitre: proxy 2026, Q3 2026 results. City Holding: annual report FY2025, proxy 2026, Q3 2026 release.
 - Birkenstock: FY2026 results as reported by Finviz, FashionUnited on the August share sale [Reference]. Optex: 10-K and results release FY2026.
+- Third ten: Q3 2026 releases of RLI, BancFirst, Westamerica, Timberland and Cathay; Finviz on NMI and Academy, Jamaica Observer on Butterfield [Reference]; Federal Reserve notice of December 11, 2026.
 - Ten more: Q3 2026 releases of Lakeland, First Financial Bankshares, Community Trust, MetroCity and Barrett, and Cohen & Steers' November asset report. Finviz on YETI and Landstar, Grocery Dive on Sprouts,
   StockStory on Cohen & Steers [Reference]. Federal Reserve notices of April 2026 and December 2020.
 - Winmark: 10-K FY2023, Q3 2026 release. Amerisafe: Q3 2026 release. Employers: Insurance Business article on Q3 2026 [Reference].
