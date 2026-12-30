@@ -2,6 +2,23 @@
 
 
 
+## 2026-12-30 — RLI (RLI Corp.) — full study (Duet), small quality list: Watch, very good business, buy $40.16 → $27.62, wait
+
+- Two verdicts: a very good business, though less good than its last four years look; at $61.85 (Dec 29 close) wait. Fair value $39.46 (weak $23.62, base $37.70, good $58.81), MOS 30%. About 8% a year at today's price if we are right.
+- Why very good: insurance made money 30 years running, about 11 points a year better than the industry over ten years; about 19% a year on start equity without one big sale; no year of loss through 2008 or the storms of 2017-18; bonuses are taken back when old claims go wrong.
+- Why wait: property is 30% of premiums and made 83% of insurance profit in 2025, at a combined 57 against 87 over ten years. Its prices are falling 15-20%. A normal year is about $2.50 a share, not $4.29.
+- The biggest doubt: umbrella claims, the fastest-growing line. Years to 2020 ended 17-27 points under the first estimate; 2023 already stands 3 points over. By payment speed casualty is about $28M short in all, small against $2.1B.
+- A caught error: $3.18 a share was paid on December 7, so equity is about $16, not $18.49. The price is 3.9 times book, where data sites show 3.3.
+- Disasters: a once-in-250-years hurricane costs about $0.44 a share after its own cover; a $1B one about $3.50.
+- Against rivals: behind Kinsale on costs, claims and growth; ahead of Berkley, Markel, Skyward and RenaissanceRe for steadiness. It sells for the same multiple of profit as Kinsale.
+- Management: $7 a share of special dividends in twelve months, helped by $300M of new debt. Sound, but less equity lifts the return.
+- Fair value itself is a sensible price here for a long holder, once one more annual report shows umbrella claims of 2022-24 holding.
+- Why the number is lower: the old note put a 20% return on book value before the December payment, grew it 7% a year for free, and took peak property years as normal.
+- Lesson: for an insurer with several lines, value each line. One line at a peak can hide a big one that only breaks even.
+- Lesson: look for special dividends paid after the last quarterly report before using book value.
+- To learn from: if property settles near 75 and casualty near 93, this was too careful; that is worth about $59.
+- Review: Q4 2026 results, about January 20-22, 2027.
+
 ## 2026-12-30 — BOOT (Boot Barn) — full study (Duet), small quality list: Watch, good but not very good business, buy $114.10 → $78.73, wait
 
 - Two verdicts: a good business; at $129.50 (Dec 29 close) wait. Fair value $121.12 (weak $80.37, base $126.90, good $159.63), MOS 35%. Don't pay full fair value for it.

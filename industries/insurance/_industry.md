@@ -150,7 +150,7 @@ Big companies first to learn the industry, then the small and mid-size growers.
 | CB | P&C global | $306 | **$214** | $352.82 | 7.6% | 25% | ROE only 13-16% |
 | TRV | P&C commercial | $242 | **$170** | $377.51 | 1.3% | 30% | TTM EPS double normal |
 | ACGL | Specialty + reinsurance + mortgage | $93 | **$64** | $103.32 (Dec 24) | 7.8% | 30% | Full deep dive 2026-12-25 (was $86): normal ROE 13%, not 15%; preferred out of book |
-| RLI | Specialty | $54 | **$39** | $61.02 | 9.1% | 25% | 30 years of underwriting profit |
+| RLI | Specialty | $39 | **$28** | $61.85 (Dec 29) | about 8% | 30% | Full study 2026-12-30 (was $54): 30 years of underwriting profit, but property is 30% of premiums and 83% of 2025 insurance profit; equity about $16 a share after December's $3.18 |
 | KNSL | E&S | $352 | **$247** | $403.56 | 15.9% | 30% | **Best grower** |
 | PLMR | Earthquake / specialty | $131 | **$79** | $167.52 | 9.5% | 40% | Quake concentration |
 | MRSH | Broker | $142 | **$83** | $205.65 | 3.3% | 25% | EV/OE 23.7x |
@@ -159,6 +159,7 @@ Big companies first to learn the industry, then the small and mid-size growers.
 
 All Watch. Rule: buy the one that falls furthest below its buy price. ACGL is no longer the closest (buy cut to $63.97 on 2026-12-25); KNSL is next.
 
+- **2026-12-30 (RLI full study):** specialty insurers now live on property. RLI's property combined was 57 in 2025 against 87 over ten years; its casualty, 60% of premiums, costs 102-104 before old-claim gains. Property prices fall 15-20%, umbrella and truck prices rise. Combined 2022-24: Kinsale 77, Arch 81, RLI 86, Berkley 90, Markel 95. Test for any insurer with several lines: work out each line's own normal combined ratio, and take special dividends paid after the last report out of book value. Umbrella claims of 2023 already stand above the first estimate at RLI; check the same table at Kinsale, Berkley and Skyward. RLI: buy $27.62, see `RLI/research.md`.
 - **2026-12-29 (AMSF full study):** workers' comp prices fall about 5% a year into 2027 while costs per claim rise 4%; new claims alone cost 102% of premiums in 2025 (NCCI), hidden by about 10 points of old-claim releases. AMSF and EIG were level on new claims alone in 2024 (102 and 100). Test for any insurer: in the 10-K claims table add up "IBNR plus expected development" over ten years and follow it; AMSF went from +$99M to -$19M. AMSF: buy $10.84, see `AMSF/research.md`.
 - **2026-12-29 (FNF full study):** title insurers side by side, average before-tax title margin 2015-25: FNF 14.9%, FAF 11.8%, ORI 8.3%, STC 7.6%. Interest was 27% of FNF's 2025 title profit and 70% of FAF's, so test each on normal short-term rates. FNF: buy $34.73, see `FNF/research.md`.
 - **2026-12-25 (ACGL deep dive):** the other rows still use the lean Dec 18 method: ROE near recent hard-market levels, plus a growth stage, plus book value from Webull that can include preferred stock. Check each for the same three faults before calling it close. For reinsurers, look at 2013-17: ACGL, one of the best, earned only 5.7-11.7% then.
