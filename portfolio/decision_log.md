@@ -2,6 +2,22 @@
 
 
 
+## 2026-12-30 — NMIH (NMI Holdings) — full study (Duet), small quality list: Watch, good but not very good business, buy $30.19 → $27.31, wait
+
+- Two verdicts: a good business; at $37.87 (Dec 29 close) wait. Fair value $42.02 (weak $24.34, base $42.32, good $59.10), MOS 35%. About 10.7% a year at today's price if we are right. Don't pay full fair value for it.
+- Why it is good: 17-25% on start-of-year equity every year 2018-25, costs from 47% to 20% of premiums, clean loans, fewest defaults of six mortgage insurers (1.23% against 2.1-2.8%).
+- Why not very good: six companies sell the same cover, two government-run buyers set the rules, and it has never been through a housing bust.
+- The bust test: 2006-07 losses at its credit mix cost $5.9B, $3.7B after reinsurance, and leave about 86% of equity after six years. With no credit for better loans, 11%. It would miss the Fannie/Freddie capital rule at about 5.5% in default.
+- Loans of 2022-24 cost 17-18% of premiums so far, against 1-3% for 2016-20. They are in line with what it priced for.
+- A normal year is about $4.00 a share, not $5.10: ordinary claims at 18% and a 2008-size bust spread over 30 years.
+- Against rivals: without old gains its claims take 23% of premiums, the same as MGIC and Radian. It earns the least per $100 insured (18 cents) and holds the least equity ($1.18), so its higher return is thinner equity, not better loans.
+- Management: quick in 2020, but sold 15.87M shares at $14.50 and has bought back at $30.54. A quarter of the bonus is paid for volume. About 16 cents per kept dollar.
+- Lesson: for a mortgage insurer, look at claims without old gains and at equity per $100 insured before praising the return.
+- Lesson: "96% of loans covered by reinsurance" isn't 96% of losses. Add up the first layers it keeps.
+- Lesson: in a bust the capital rule on late loans bites long before the equity is gone. That is where share sales come from.
+- To learn from: if 2022-24 loans finish near 15% with flat homes and it pays out most of its profit, this was too careful; that is worth about $59.
+- Review: Q4 2026 results, probably about February 10, 2027.
+
 ## 2026-12-30 — HBB (Hamilton Beach Brands) — full study (Duet), small quality list: Watch, ordinary business, well run, buy $21.84 → $16.38, wait
 
 - Two verdicts: an ordinary business; at $27.60 (Dec 29 close) wait. Fair value $25.20 (squeezed $16, flat $24, base $29, good $39), MOS 35% for a small company with goods from China, two customers at 48% of sales and family control. About 9% a year at today's price.
