@@ -2,6 +2,19 @@
 
 
 
+## 2026-12-30 — YETI (YETI Holdings) — full study (Duet), small quality list: Watch, good but not very good business, buy $21.90 → $22.22, wait
+
+- Two verdicts: a good business; at $32.38 (Dec 29 close) wait. Fair value $31.75 (bust $18, slow $28, base $35, good $46), MOS 30%. Don't pay full fair value for it.
+- Why it is good: the brand came through the 2016-17 cup bust, gross margin is 57%, return on start-of-year equity 22-32% in 2023-25, no net debt. Newell lost money in all three years and Hydro Flask's owner in the last.
+- Why not very good: operating profit after stock pay went from $280M (2021) to about $222M (2025) while sales rose by a third. Running costs went from 38% to 46% of sales. Deckers earns twice as much on sales.
+- The biggest doubt: US cups. The favorite brand changes every two to four years, and last quarter's growth came from filling shops (+19%) while its own site and Amazon fell.
+- Money: 2 cents per kept dollar since 2020, a boom year. $748M of buybacks at about $41, roughly $168M above value.
+- The old number was close by luck: it charged nothing for growth, and started from profit that was too low.
+- Lesson: check the "added intangibles" line. Here lawyers' fees for defending patents, purchased patents and a brand are booked as assets, so company free cash flow ($212M) was $153M in 2025, and the managers' share award rests on the bigger number.
+- Lesson: a tariff refund can hide inside cost of goods. A data feed called it "unusual"; the quarterly report said what it was.
+- To learn from: if US cups grow 5% or more through 2027 and costs fall below 44% of sales, $46 was right and this was too careful.
+- Review: fourth-quarter results, mid to late February 2027.
+
 ## 2026-12-30 — LKFN and FFIN — second look (Duet): LKFN fair value $49.03 → $44.40, buy $34.32 → $31.08; FFIN unchanged at $24.34 and $17.04
 
 - A different session tried to prove both studies wrong, with City Holding (CHCO) as the yardstick. Full text: `industries/banks/second_look_LKFN_FFIN_2026-12-30.md`.

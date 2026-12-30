@@ -414,6 +414,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IT](../industries/it_services/IT/research.md) | it_services | headwind | $174.64 | 2026-12-28 | $184.65 | **$120.02** | 45.5% above | 5.4% below | 210.3% | — | EV/OE 13.4x | 2026-12-22 |
 |  | [EIG](../industries/insurance/EIG/research.md) | insurance | neutral | $39.82 | 2026-12-28 | $39.08 | **$27.35** | 45.6% above | 1.9% above | 7.4% | -24.6% | P/B 0.89x | 2026-12-23 |
 |  | [AVNT](../industries/materials/AVNT/research.md) | materials | headwind | $41.36 | 2026-12-28 | $40.58 | **$28.40** | 45.6% above | 1.9% above | 4.5% | -76.1% | EV/OE 15.8x | 2026-12-22 |
+|  | [YETI](../industries/apparel_luxury/YETI/research.md) | apparel_luxury | neutral | $32.38 | 2026-12-29 | $31.75 | **$22.22** | 45.7% above | 2.0% above | 34.0% | 1.8% | EV/OE 13.2x | 2026-12-30 |
 |  | [CRH](../industries/materials/CRH/research.md) | materials | tailwind | $88.75 | 2026-12-28 | $87.01 | **$60.91** | 45.7% above | 2.0% above | 14.8% | — | EV/OE 17.3x | 2026-12-21 |
 |  | [NX](../industries/building_construction/NX/research.md) | building_construction | neutral | $15.69 | 2026-12-28 | $16.56 | **$10.77** | 45.7% above | 5.3% below | — | — | EV/OE 13.1x | 2026-12-22 |
 |  | [GLAD](../industries/asset_managers_brokers/GLAD/research.md) | asset_managers_brokers | neutral | $18.16 | 2026-12-28 | $17.80 | **$12.46** | 45.7% above | 2.0% above | 12.0% | -61.8% | P/B 0.87x | 2026-12-23 |
@@ -463,7 +464,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [AVBH](../industries/banks/AVBH/research.md) | banks | neutral | $32.35 | 2026-12-28 | $31.13 | **$21.79** | 48.4% above | 3.9% above | 0.0% | -106.9% | P/B 1.19x | 2026-12-23 |
 |  | [SLRC](../industries/asset_managers_brokers/SLRC/research.md) | asset_managers_brokers | neutral | $11.19 | 2026-12-28 | $11.59 | **$7.53** | 48.5% above | 3.4% below | 7.1% | — | P/B 0.63x | 2026-12-25 |
 |  | [BCSF](../industries/asset_managers_brokers/BCSF/research.md) | asset_managers_brokers | neutral | $10.11 | 2026-12-28 | $10.46 | **$6.80** | 48.7% above | 3.3% below | 10.2% | — | P/B 0.63x | 2026-12-25 |
-|  | [YETI](../industries/apparel_luxury/YETI/research.md) | apparel_luxury | neutral | $32.59 | 2026-12-28 | $31.28 | **$21.90** | 48.8% above | 4.2% above | 34.1% | 1.8% | EV/OE 16.5x | 2026-12-22 |
 |  | [TXT](../industries/aerospace_defense/TXT/research.md) | aerospace_defense | neutral | $82.36 | 2026-12-28 | $79.02 | **$55.32** | 48.9% above | 4.2% above | — | 16.7% | EV/OE 17.7x | 2026-12-22 |
 |  | [RJF](../industries/asset_managers_brokers/RJF/research.md) | asset_managers_brokers | neutral | $154.22 | 2026-12-28 | $147.96 | **$103.57** | 48.9% above | 4.2% above | 18.8% | 11.2% | P/B 2.26x | 2026-12-22 |
 |  | [BSVN](../industries/banks/BSVN/research.md) | banks | neutral | $51.36 | 2026-12-28 | $49.25 | **$34.48** | 49.0% above | 4.3% above | 21.9% | 19.5% | P/B 1.79x | 2026-12-23 |
