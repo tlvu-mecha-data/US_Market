@@ -217,7 +217,7 @@ Same method on City Holding gives about $106 against $98 in its full study, so e
 | 5 | Cohen & Steers (CNS) | $3.3B | $63.47 | $49 | 30% above | ROE 29% (2025) | 47.4M (2018) to 51.4M |
 | 6 | Community Trust Bancorp (CTBI), bank | $1.1B | $61.23 | $65 (full study; first $61) | 6% below | ROA 1.21% (2016) | 17.6M (2016) to 18.2M |
 | 7 | MetroCity Bankshares (MCBS), bank | $0.87B | $30.16 | $29 (full study; first $35) | 5% above | ROA 1.49% (2023) | ~25.5M to 28.8M |
-| 8 | Boot Barn (BOOT) | $3.9B | $129.50 | $118 | 10% above | ROE 16% (FY2018) | 30.4M (FY2022) to 29.9M |
+| 8 | Boot Barn (BOOT) | $3.9B | $129.50 | $121 (full study; first $118) | 7% above | ROE 16% (FY2018) | 30.4M (FY2022) to 29.9M |
 | 9 | YETI (YETI) | $2.4B | $32.38 | $29 | 12% above | ROE 17% (2022) | 87M to 73M |
 | 10 | Barrett Business Services (BBSI) | $0.67B | $27.78 | $26 | 7% above | ROE 19% (2021) | ~31M (2019) to 24.0M |
 
@@ -251,7 +251,7 @@ at the large end of small. Landstar and Cohen & Steers cost more than the 25% ab
 7. **MetroCity Bankshares (Georgia, Korean-American customers).** **Full study done 2026-12-29: good, not proven very good; wait. Fair value $29, buy price $18.72. See `industries/banks/MCBS/research.md`; it replaces the notes below.** ROA about 2% in a middle year, second among US banks under $10B, with costs near 42% of revenue and almost no loan losses. [Fact: release; repo]
    - Weak point: about 60% of loans are home loans, how borrowers' income is checked wasn't seen, and ROA fell to 1.5% in 2023, probably because deposits got dearer [Inference]. Shares rose ~13% for a 2025 merger. Q3 profit
      was helped by a 13% tax rate; value uses $2.80 a share, not $3.05.
-8. **Boot Barn.** 16% or more on equity every year since FY2018, no bank debt, about 14% more stores a year paid from its own cash, buybacks started. Genesco about 0%, American Eagle 11%, Buckle 47% but hardly growing. [Fact: Webull]
+8. **Boot Barn.** **Full study done 2026-12-30: good, not very good; wait. Fair value $121, buy price $78.73. See `industries/retail/BOOT/research.md`; it replaces the notes below.** 16% or more on equity every year since FY2018, no bank debt, about 14% more stores a year paid from its own cash, buybacks started. Genesco about 0%, American Eagle 11%, Buckle 47% but hardly growing. [Fact: Webull]
    - Weak point: same-store growth fell from 8.4% to 1.4% in four quarters. If western wear is a fashion that passes, growth of 5% gives about $102.
 9. **YETI.** **Full study done 2026-12-30: good, not very good; wait. Fair value $31.75, buy price $22.22. See `industries/apparel_luxury/YETI/research.md`; it replaces the notes below.** 22-32% on equity in 2023-25, no net debt, shares down about 15% since 2024. Columbia 13%, Acushnet 20% with $769M of net debt. [Fact: Webull]
    - Weak point: profit is lower than in 2021. US growth slowed to 3%, the 2026 forecast was cut, inventory is up 22%, and the 2023 recall still costs money ($18M in Q3). [Reference: Finviz]

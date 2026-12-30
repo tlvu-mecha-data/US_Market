@@ -1,5 +1,5 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Full study of fiscal 2015-27, 2026-12-30 (Duet). Reasons: research.md section 10. Cases: data/cases_2026-12-30.py.
 
 ticker: "BOOT"
 name: "Boot Barn Holdings, Inc."
@@ -7,30 +7,30 @@ industry: "retail"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # western/work wear retailer growing stores ~14%/yr; comps slowed to ~0-2%; no debt; fashion risk in western boots
+risk: medium               # medium-high: western fashion has turned before, rents of $1.1B fixed; MOS 35%
 tailwind: neutral
-updated: "2026-12-18"
-source: "Webull annual statements FY2017-FY2026 and quarters to Q2 FY2027 (data.sec.gov blocked for scripts); FY2026 and Q2 FY2027 lines checked against Boot Barn's earnings releases (Business Wire 2026-05-14; 8-K exhibit 99.1 for Q2 FY2027, 2026-10-28); Webull price"
-notes: "Deep dive 2026-12-18 (Duet thread). Boot Barn's fiscal year ends late March/early April; Webull FY2026 = year ended 2026-03-28 = Boot Barn fiscal 2026. Q1+Q2 FY2027 include $16.9m of one-time tariff refunds in cost of goods. Operating leases are store rent, already a cost in owner earnings, so not added as debt. SBC is expensed in SG&A (not shown separately by Webull)."
+updated: "2026-12-30"
+source: "Boot Barn 10-Ks fiscal 2015-26, 10-Q Sep 2026, proxy Jul 2026, slides and calls to Oct 28, 2026, Stephens conference Nov 2026; Webull price and rivals' statements"
+notes: "Full study of fiscal 2015-27, 2026-12-30 (Duet): buy $114.10 -> $78.73, Watch, good but not very good business. Four times the stores of the nearest western chain, ~19% on equity, no bank loan, no losing year. But same-store sales slowed from +9.4% to +1.4%, and stores opened before fiscal 2022 sell only about 5% more than four years ago [Inference]. A new store costs $1.7M, twice the pre-COVID figure, and returns 53% in cash in year one (73% in 2022). 1,200 stores would need the whole US denser than Texas is now. Tariff refunds of $17.6M are one-time. Store leases $858M plus $271M signed, not counted as debt because rent is inside operating profit. Fair value $121.12 from three weighted cases ($80.37, $126.90, $159.63)."
 
 market:
   price: 129.50  # USD per share
   price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 30.41  # Q2 FY2027 diluted weighted average (Webull); 30.09m shares outstanding at 2026-09-26
+  diluted_shares_m: 30.25  # 29.90m outstanding at 2026-10-23 + ~0.35m unvested stock and options [Inference]
 
 balance_sheet:
-  period: "Q2 FY2027 (26 Sep 2026)"
-  short_term_debt: 1.221   # finance lease, current
-  long_term_debt: 11.729   # finance lease; $500m revolver undrawn
-  lease_liabilities: 0     # operating leases treated as rent (see notes)
-  cash: 97.416
+  period: "26 Sep 2026, less $23M spent on shares in October, plus ~$130M cash expected from the holiday half [Inference]"
+  short_term_debt: 1.2     # finance leases; $500m credit line unused
+  long_term_debt: 11.8
+  lease_liabilities: 0     # store leases ($845m operating) left out on purpose: rent is already in operating profit
+  cash: 204.4
   short_term_investments: 0
-  operating_cash_needed: 50  # ~2% of sales
+  operating_cash_needed: 50   # [Guess]
   minority_interest: 0
   non_operating_assets: 0
 
-# history: Webull annual statements. buybacks_net = repurchases minus shares issued (negative = net issuance from option exercises).
+# history: annual reports and Webull's copy. buybacks_net = repurchases minus shares issued (negative = option exercises). No dividends paid.
 history:
   - year: 2017
     revenue: 629.816
@@ -40,7 +40,7 @@ history:
     equity_end: 179.909
     d_and_a: 16.71
     capex: 22.293
-    sbc: 
+    sbc: 3.0
     interest_expense: 14.699
     other_adjustments: 0
   - year: 2018
@@ -51,7 +51,7 @@ history:
     equity_end: 214.606
     d_and_a: 17.128
     capex: 24.418
-    sbc: 
+    sbc: 2.2
     interest_expense: 15.076
     other_adjustments: 0
   - year: 2019
@@ -62,7 +62,7 @@ history:
     equity_end: 264.164
     d_and_a: 18.902
     capex: 27.525
-    sbc: 
+    sbc: 2.9
     interest_expense: 16.331
     other_adjustments: 0
   - year: 2020
@@ -73,7 +73,7 @@ history:
     equity_end: 321.693
     d_and_a: 21.383
     capex: 37.195
-    sbc: 
+    sbc: 4.9
     interest_expense: 13.31
     other_adjustments: 0
   - year: 2021
@@ -84,7 +84,7 @@ history:
     equity_end: 394.891
     d_and_a: 24.148
     capex: 28.424
-    sbc: 
+    sbc: 7.2
     interest_expense: 9.442
     other_adjustments: 0
   - year: 2022
@@ -95,7 +95,7 @@ history:
     equity_end: 599.676
     d_and_a: 27.352
     capex: 60.443
-    sbc: 
+    sbc: 9.5
     interest_expense: 5.78
     other_adjustments: 0
   - year: 2023
@@ -106,7 +106,7 @@ history:
     equity_end: 776.45
     d_and_a: 35.945
     capex: 124.534
-    sbc: 
+    sbc: 9.7
     interest_expense: 5.88
     other_adjustments: 0
   - year: 2024
@@ -117,7 +117,7 @@ history:
     equity_end: 943.643
     d_and_a: 49.585
     capex: 118.782
-    sbc: 
+    sbc: 12.9
     interest_expense: 2.238
     other_adjustments: 0
   - year: 2025
@@ -128,7 +128,7 @@ history:
     equity_end: 1131.057
     d_and_a: 62.482
     capex: 148.293
-    sbc: 
+    sbc: 11.0
     interest_expense: 1.497
     other_adjustments: 0
   - year: 2026
@@ -139,25 +139,25 @@ history:
     equity_end: 1318.656
     d_and_a: 78.654
     capex: 178.865
-    sbc: 
+    sbc: 16.1
     interest_expense: 1.527
     other_adjustments: 0
 
-
 assumptions:
-  normalized_owner_earnings: 227  # UNLEVERED. TTM to Q2 FY2027 sales $2,420m; operating income TTM $333m incl. $16.9m tariff refunds -> ~$316m (13.1%).
-                                  # Normal margin taken as 12.5% (FY2024 11.9%, FY2025 12.5%, FY2026 13.3%; FY2022 boom 17.4%) -> ~$302m.
-                                  # Maintenance capex taken ~equal to D&A (~$89m TTM), so pre-tax OE ~$302m; 25% tax -> ~$227m.
+  normalized_owner_earnings: 252   # [Inference] fiscal 2027 forecast, middle, without tariff refunds: 338.9 x (1 - 25.5% tax); share pay is inside operating profit
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.11                # [Guess] ~75 new stores a year on 584 (13% unit growth, falling to ~9%), comps 0-2%, new stores ~$3.4m first-year sales vs ~$4m fleet average
-  growth_6_10: 0.07               # [Guess] 1,200-store target reached around FY2035
-  terminal_growth: 0.03
+  tax_rate: 0.255
+  growth_1_5: 0.08                 # base case profit; the new stores behind it are charged for in the cases
+  growth_6_10: 0.04
+  terminal_growth: 0.025
   discount_rate: 0.10
-  reinvestment_roic: 0.20         # [Inference] history: each $1 kept added ~18-19c of yearly profit; new stores pay back in <2 years (CEO, May 2026) but inventory and DCs also need money
+  reinvestment_roic: 0.20          # [Inference] return on new money fiscal 2021-26: 21%; 14-25% by starting year
+  payout_ratio: 0.6
   holding_years: 5
-  exit_ev_oe: 15                  # [Guess] slower-growing specialty retailer in 5 years; today ~19x
-  margin_of_safety: 0.35          # fashion risk, comp slowdown, CEO since late 2024; offset by no debt and 10 years of profit
+  exit_ev_oe: 14
+  intrinsic_value_override: 121.12 # three weighted cases, data/cases_2026-12-30.py
+  expected_return_override: 0.099  # base case; 7.1% weak, 11.5% good
+  margin_of_safety: 0.35
   buy_price_override:

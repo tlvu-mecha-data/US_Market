@@ -2,6 +2,21 @@
 
 
 
+## 2026-12-30 — BOOT (Boot Barn) — full study (Duet), small quality list: Watch, good but not very good business, buy $114.10 → $78.73, wait
+
+- Two verdicts: a good business; at $129.50 (Dec 29 close) wait. Fair value $121.12 (weak $80.37, base $126.90, good $159.63), MOS 35%. Don't pay full fair value for it.
+- Why it is good: four times the stores of the nearest western chain (two times in 2014), about 19% on start-of-year equity, no bank loan, no losing year through the oil slump, COVID and six falling quarters in 2022-24. Own brands went from 11% to 41% of sales in nine years.
+- Why not very good: nearly all growth per store since 2020 came in one year, the 2022 boom. Stores opened before fiscal 2022 sell about 5% more than four years ago [Inference], less than prices rose.
+- The biggest doubt: whether openings hide older stores that are starting to shrink. Same-store sales went from +9.4% to +1.4% in five quarters, tickets are down, and the company raised openings from 70 to 75-80.
+- New stores: $1.7M each, twice the pre-COVID cost; 53% cash back in year one, down from 73% in 2022. The accounts show $1.8M a store really spent and about 20% after tax on all new money.
+- The 1,200-store goal needs the whole country denser than Texas is today. We use about 1,000.
+- Management: honest and quick with bad news; moved own brands out of China in a year; but bought 876,000 shares at about $152, and pay depends on profit only, not on return on money.
+- Why the number is lower: the old one grew profit 11% a year and took too little for the new stores behind it. $17.6M of tariff refunds are out.
+- Lesson: for a growing chain, split sales into old and new stores. One sentence in a call ("more than $750 million") was enough to do it.
+- Lesson: test a store target against the chain's own densest state.
+- To learn from: if same-store sales are back at +3% in 2027 without more discounts, $160 was right and this was too careful.
+- Review: holiday quarter, late January or early February 2027.
+
 ## 2026-12-30 — YETI (YETI Holdings) — full study (Duet), small quality list: Watch, good but not very good business, buy $21.90 → $22.22, wait
 
 - Two verdicts: a good business; at $32.38 (Dec 29 close) wait. Fair value $31.75 (bust $18, slow $28, base $35, good $46), MOS 30%. Don't pay full fair value for it.

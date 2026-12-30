@@ -165,7 +165,8 @@ Others in the data file: GAP, AEO, SIG, BBWI, RH, M, KSS, AAP, AN, PAG, LAD, KMX
 ### Small and mid caps
 
 - **Boot Barn (BOOT): best grower.** Western and work wear, EPS +34% a year for ~10 years, no loss year, little debt
-  (debt/assets 0.46), P/E 17, 32% below its high. Fashion risk (western trend) to test. [Fact: Webull] [Inference]
+  (debt/assets 0.46), P/E 17, 32% below its high. Fashion risk (western trend) to test. [Fact: Webull] [Inference] Full study
+  2026-12-30: good, not very good; wait, fair value $121, buy price $78.73. Older stores have hardly grown since fiscal 2022.
 - **Buckle (BKE): most profitable and cheapest.** Net margin 10–18% every year, ROA 15–26%, pays most profit out as special
   dividends, no debt [confirmed in 10-K]. P/E 9.2. Slow growth and teen fashion risk. [Fact: Webull] Full deep dive
   2026-12-24: wait, buy price $25.89; 2026 profit is down ~5% without one-time money.
@@ -187,7 +188,7 @@ Others in the data file: GAP, AEO, SIG, BBWI, RH, M, KSS, AAP, AN, PAG, LAD, KMX
 | 6 | **ULTA** | Best specialty returns, beauty loyalty |
 | 7 | **WSM** | High margins, 33% below high; tariff and furniture-cycle test |
 | 8 | **TSCO** | Needs-based rural chain, 35% below high |
-| 9 | **BOOT** | Best small/mid grower |
+| 9 | **BOOT** | Best small/mid grower. Full study 2026-12-30: Watch, wait; fair value $121, buy price $78.73 (price $129.50) |
 | 10 | **BKE** | Most profitable and cheapest small cap. Done 2026-12-24 (full): Watch, wait, buy price $25.89 (close $39.66) |
 | 11 | **WINA** | Royalty franchisor, near-perfect model; set a price. Full study 2026-12-29: Watch, wait; fair value $176, buy price $123 (price $238.22) |
 | Later | LOW, FIVE, OLLI, DKS, TGT | Good but weaker returns or a deal to digest |
