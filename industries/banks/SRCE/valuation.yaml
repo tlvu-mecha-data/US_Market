@@ -1,89 +1,48 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = book value per share. All figures after the 10% stock dividend of 2015. No preferred stock. Fiscal years end Dec 31.
 ticker: SRCE
 name: 1st Source Corporation
 industry: banks
 type: financial
 status: watch
 too_hard_reason: ''
-risk: low
+risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
-notes: 'TTM EPS $7.29 (10.3x), book $54.79/share (1.37x; no preferred stock; $31m minority interest left out), dividend ~$1.80 (2.4%). ROE 8.8-12.7% 2016-25, 11.8-12.7% each year since 2021. Diluted shares
-  fell from 25.9m (2016) to 24.5m (2025) with no share-funded deals. Sept 30, 2026: assets $9.3bn, intangibles $87m (tangible book ~$51.2/share). Price is down 17% from a 52-week high of $91.'
+updated: '2026-12-30'
+source: 10-K FY2001-FY2025, 10-Q and release Sep 2026, proxies (SEC); FDIC call reports and branch data; Federal Reserve and FDIC order lists; rivals' filings; Webull price
+notes: 'Full study 2026-12-30 (Duet). Edited by hand; do not regenerate.
+  Book $54.79 at 2026-09-30 ($1,319.6M over 24.085M shares); $76.1M of bond losses after tax are already in it. Tangible $51.30. No preferred; $30.9M of outside partners'' money left out.
+  ROA 1.40% a year 2016-25 (1.34% without one-time items), 0.89% in 2008-12, 0.29% in 2002; 17th of 133 US banks under $10B.
+  Normal EPS $5.90 (last 12 months $7.29): margin 3.85% on $8.87B of earning assets, fees $94.2M, costs $223M, loan losses 0.35% of loans, tax 22.7%, 24.4M shares counting unvested awards.
+  Normal ROA 1.54%. Normal ROE 10.9% on book. Fair value $63.66 set by hand: growth 4% is paid for on capital before bond losses ($53.76 a share), half of the extra income from old bonds is counted, and $8.7M a year of costs from passing $10B of assets starts in year 4 (sums in data/roa_and_cases_2026-12-30.py). At a 9% rate $74.84. Retention 36% is what 4% growth needs on that capital; exit P/B 1.16x.
+  Cases: weak $37, good $91. Margin of safety 30%: loan losses are rare and come all at once (6.4% of aircraft loans in 2002), margin is at a 26-year high; core capital 16% is the offset, $13 a share above 12%.'
 market:
-  price: 75.92  # USD per share
-  price_date: "2026-12-28"
+  price: 75.84  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 24.08
+  diluted_shares_m: 24.4
 history:
-- year: 2016
-  revenue: null
-  net_income: 2.22
-  dividends: 0.72
-  buybacks_net: null
-  equity_end: 26.0
-- year: 2017
-  revenue: null
-  net_income: 2.6
-  dividends: 0.76
-  buybacks_net: null
-  equity_end: 27.7
-- year: 2018
-  revenue: null
-  net_income: 3.16
-  dividends: 0.96
-  buybacks_net: null
-  equity_end: 29.56
-- year: 2019
-  revenue: null
-  net_income: 3.57
-  dividends: 1.1
-  buybacks_net: null
-  equity_end: 32.47
-- year: 2020
-  revenue: null
-  net_income: 3.17
-  dividends: 1.13
-  buybacks_net: null
-  equity_end: 34.93
-- year: 2021
-  revenue: null
-  net_income: 4.7
-  dividends: 1.21
-  buybacks_net: null
-  equity_end: 37.04
-- year: 2022
-  revenue: null
-  net_income: 4.84
-  dividends: 1.26
-  buybacks_net: null
-  equity_end: 35.04
-- year: 2023
-  revenue: null
-  net_income: 5.03
-  dividends: 1.3
-  buybacks_net: null
-  equity_end: 40.5
-- year: 2024
-  revenue: null
-  net_income: 5.36
-  dividends: 1.4
-  buybacks_net: null
-  equity_end: 45.31
-- year: 2025
-  revenue: null
-  net_income: 6.41
-  dividends: 1.52
-  buybacks_net: null
-  equity_end: 52.32
+- {year: 2015, revenue: null, net_income: 2.17, dividends: 0.671, buybacks_net: null, equity_end: 24.75}
+- {year: 2016, revenue: null, net_income: 2.22, dividends: 0.72, buybacks_net: null, equity_end: 26.0}
+- {year: 2017, revenue: null, net_income: 2.6, dividends: 0.76, buybacks_net: null, equity_end: 27.7}
+- {year: 2018, revenue: null, net_income: 3.16, dividends: 0.96, buybacks_net: null, equity_end: 29.56}
+- {year: 2019, revenue: null, net_income: 3.57, dividends: 1.1, buybacks_net: null, equity_end: 32.47}
+- {year: 2020, revenue: null, net_income: 3.17, dividends: 1.13, buybacks_net: null, equity_end: 34.93}
+- {year: 2021, revenue: null, net_income: 4.7, dividends: 1.21, buybacks_net: null, equity_end: 37.04}
+- {year: 2022, revenue: null, net_income: 4.84, dividends: 1.26, buybacks_net: null, equity_end: 35.04}
+- {year: 2023, revenue: null, net_income: 5.03, dividends: 1.3, buybacks_net: null, equity_end: 40.5}
+- {year: 2024, revenue: null, net_income: 5.36, dividends: 1.4, buybacks_net: null, equity_end: 45.31}
+- {year: 2025, revenue: null, net_income: 6.41, dividends: 1.52, buybacks_net: null, equity_end: 52.32}
 financial:
   bvps: 54.79
-  sustainable_roe: 0.125
-  retention: 0.75
+  sustainable_roe: 0.109
+  retention: 0.36
+  eps_normalized: 5.90
+  growth_1_5: 0.04
+  growth_6_10: 0.04
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.3
+  exit_pb: 1.16
+  intrinsic_value_override: 63.66  # growth charged on capital before bond losses, half of the bond income still to come, costs of passing $10B
   holding_years: 5
-  margin_of_safety: 0.25
+  margin_of_safety: 0.30

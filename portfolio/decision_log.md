@@ -7113,3 +7113,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: compare share counts over ten years before believing profit growth at a bank that buys banks.
 - To learn from: if the margin without temporary income is still above 4.2% through 2027, this was too careful; about $47 would be fair.
 - Review: Q4 2026 results, late January 2027.
+
+## 2026-12-30 — SRCE (1st Source) — full study (Duet), small quality list: Watch, good bank one step short of very good, buy $55.77 → $44.56, wait
+
+- Two verdicts: a good bank, one step short of very good; at $75.84 (close Dec 29) wait. Fair value $63.66 (weak $37, good $91), MOS 30%. About 9% a year at today's price if held for good. Don't pay full fair value for it; about $59 would do for a very long hold.
+- Why it is good: ROA 1.40% a year in 2016-25 (1.34% without one-time items) against 1.16% at US banks its size, 0.89% in 2008-12. No losing year since at least 2000. 54.5% of deposits in its home county, up from 44.6%. Profit per share +11.4% a year in ten years with about 6% fewer shares. Core capital 16%.
+- Why not very good: half the loans are on aircraft, trucks, machines, car fleets and solar. Losses there are near zero for years and then come at once. In 2002 it lost 6.4% of its aircraft loans and ROA fell to 0.29%. The edge is lending prices and low costs, not cheap deposits. 16 cents per kept dollar.
+- The biggest doubt: what a bad aircraft year costs now. 2002 repeated on today's loans is $106M, $70M of it aircraft. It would still earn about $2.65 a share. $304M of aircraft loans are in Mexico and Brazil.
+- Normal profit $5.90 a share against $7.29 in twelve months: margin 3.85% instead of 4.27%, and 0.35% of loans lost a year.
+- Watch: $39M of car and light truck loans not paying with almost no reserve, a handful of car rental firms and two film trailer renters. Weak aircraft loans $26M to $33M in nine months.
+- What could make it too low: capital above 12% is worth $13 a share. If it were paid out, fair value would be about $77. The family shows no sign of it.
+- Buybacks averaged $38 in 2014-24. The 338,000 bought in early 2026 at $69 were above our fair value.
+- Lesson: for a lender with special trades, read the loss table by kind of loan back to the last bad year of each trade. Ten years was not enough here; the worst year was 24 years ago.
+- Lesson: a share count in a proxy can include shares the balance sheet already books as debt.
+- To learn from: if the margin is still above 4.1% through 2027 with losses under 0.2%, this was too careful; about $91 would be fair.
+- Review: Q4 2026 results, late January 2027.
