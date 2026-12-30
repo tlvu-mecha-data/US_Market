@@ -6949,3 +6949,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: a fund company's "inflows" can be savers putting their own payouts back. After payouts, client money added was about zero even in 2026, the best year since 2021.
 - To learn from: if clients add 3-4% a year through 2028 and the margin passes 36% on plain accounting, this was too careful; that is worth about $60.
 - Review: December client money about January 11, Q4 2026 results in the second half of January 2027.
+
+## 2026-12-30 — CATY (Cathay General Bancorp) — full study (Duet), small quality list: Watch, good bank, not very good, buy $42.13 → $42.00, wait
+
+- Two verdicts: a good business, not a very good one; at $54.18 (close Dec 29) wait. Fair value $60 (weak $38, base $64, good $80), MOS 30% (was 25%). About 11% a year at today's price if we are right.
+- ROA: 1.47% a year at the bank in 2016-25, 7th of 12 compared (Preferred 1.73, East West 1.58, Hanmi 1.18, all US banks 1.11). In 2008-12 it earned 0.44% against 0.50% for all US banks.
+- Why not very good: deposits are expensive (43% time deposits, 18% free), East West beats it in its own community, and in 2009-10 owners were diluted 58% at prices far below book value. Kept money earned 11-15 cents per dollar.
+- The biggest doubt: how high a normal loan loss is. From 2012 to 2021 the bank set aside less than nothing in total. We charge 0.35% of loans a year (2008-25 average 0.32% weighted by loans, 0.50% plain).
+- Safer than in 2007: property loans to investors 284% of capital (was 534%), building loans about 1% of loans (was 12%), core capital 13.5%.
+- Stress gate: $636M against $512M of normal profit before losses. It fails on profit alone and passes with the $225M reserve.
+- Flags: business loans +24% in nine months; 2026 profit holds $65M of paper gains from a private fund; the company's interest-rate test changed sign in six months without an explanation we could find.
+- Fair value itself is not enough. It would be if the bank came through a property slump without a losing year.
+- Lesson: for a bank, look at what was set aside for bad loans over the whole decade. A steady ROA can rest on ten years of giving reserves back.
+- To learn from: if losses stay under 0.15% of loans through 2028 with the margin at 3.4% or more, this was too careful by $10 to $20.
+- Review: Q4 2026 results, about January 21-22, 2027.

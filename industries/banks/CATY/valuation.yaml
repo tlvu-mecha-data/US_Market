@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = book value per share. USD. No preferred stock. Fiscal years end Dec 31.
 ticker: CATY
 name: Cathay General Bancorp
 industry: banks
@@ -8,83 +8,42 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
-notes: 'TTM EPS $5.42 (9.9x), book $46.26/share (1.16x; no preferred stock), dividend ~$1.52 (2.8%). ROE on start-of-year book 9.3-14.7% 2016-25 (~11.7%); EPS $2.19 (2016) to $4.54 (2025). Buys back shares
-  most years. Filing check (Q3 2026 10-Q, Dec 22): nine-month EPS $4.09 vs $3.21; equity $3.06bn on 66.1m shares, no preferred; goodwill $376m (tangible book ~$40.5/share); provision $58m vs $55m; bought
-  back 1.3m shares for $78m. Buy price unchanged.'
+updated: '2026-12-30'
+source: Releases and 10-K FY2007-FY2025, 10-Q Sep 2026, 2026 proxy (SEC); FDIC call reports and branch data; Federal Reserve, FDIC and California order lists; Webull price
+notes: 'Full study 2026-12-30 (Duet). Edited by hand; do not regenerate.
+  Book $46.26 at 2026-09-30, tangible about $40.5, 65.7M shares (66.1M diluted). Long-term debt $65M, no preferred. Core capital 13.5%.
+  ROA 1.44% a year 2016-25 (company), 1.45% without one-time items, 1.30% with a normal charge for bad loans; 0.41% in 2008-12 with a loss in 2009. Bank level against rivals: 1.47%, 7th of 12.
+  From 2012 to 2021 the loan-loss charge was negative in total, so those years flatter.
+  Normal EPS $5.16 (last 12 months $5.42): margin 3.40%, fees $78M, costs $371M with tax-credit write-downs, loan losses 0.35% of loans, tax 22%. Normal ROA 1.38%. Normal ROE 11.2% = 5.16 / 46.26.
+  Fair value $60 set by hand: weak $38, base $64, good $80 weighted 25/60/15 (sums in data/roa_and_cases_2026-12-30.py). Growth is paid for on core capital before bond losses. $200M of spare capital counted in the base case.
+  At a 9% rate $70, at 11% $53. Margin of safety 30% (was 25%): half the loans are commercial property, large uninsured deposits, poor 2008-12, stress gate passed only with the reserve.
+  The interest-rate test in the filings turned around between Dec 2025 and Jun 2026 without a reason we could find. No open regulator order found.'
 market:
-  price: 54.41  # USD per share
-  price_date: "2026-12-28"
+  price: 54.18  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 65.7
+  diluted_shares_m: 66.1
 history:
-- year: 2016
-  revenue: null
-  net_income: 2.19
-  dividends: 0.72
-  buybacks_net: null
-  equity_end: 22.97
-- year: 2017
-  revenue: null
-  net_income: 2.17
-  dividends: 0.84
-  buybacks_net: null
-  equity_end: 24.39
-- year: 2018
-  revenue: null
-  net_income: 3.33
-  dividends: 1.03
-  buybacks_net: null
-  equity_end: 26.36
-- year: 2019
-  revenue: null
-  net_income: 3.48
-  dividends: 1.24
-  buybacks_net: null
-  equity_end: 28.78
-- year: 2020
-  revenue: null
-  net_income: 2.87
-  dividends: 1.24
-  buybacks_net: null
-  equity_end: 30.41
-- year: 2021
-  revenue: null
-  net_income: 3.8
-  dividends: 1.27
-  buybacks_net: null
-  equity_end: 32.29
-- year: 2022
-  revenue: null
-  net_income: 4.83
-  dividends: 1.36
-  buybacks_net: null
-  equity_end: 34.01
-- year: 2023
-  revenue: null
-  net_income: 4.86
-  dividends: 1.36
-  buybacks_net: null
-  equity_end: 37.66
-- year: 2024
-  revenue: null
-  net_income: 3.95
-  dividends: 1.36
-  buybacks_net: null
-  equity_end: 40.16
-- year: 2025
-  revenue: null
-  net_income: 4.54
-  dividends: 1.4
-  buybacks_net: null
-  equity_end: 43.53
+- {year: 2016, revenue: null, net_income: 2.19, dividends: 0.75, buybacks_net: null, equity_end: 22.97}
+- {year: 2017, revenue: null, net_income: 2.17, dividends: 0.87, buybacks_net: null, equity_end: 24.39}
+- {year: 2018, revenue: null, net_income: 3.33, dividends: 1.03, buybacks_net: null, equity_end: 26.36}
+- {year: 2019, revenue: null, net_income: 3.48, dividends: 1.24, buybacks_net: null, equity_end: 28.78}
+- {year: 2020, revenue: null, net_income: 2.87, dividends: 1.24, buybacks_net: null, equity_end: 30.41}
+- {year: 2021, revenue: null, net_income: 3.80, dividends: 1.27, buybacks_net: null, equity_end: 32.29}
+- {year: 2022, revenue: null, net_income: 4.83, dividends: 1.36, buybacks_net: null, equity_end: 34.01}
+- {year: 2023, revenue: null, net_income: 4.86, dividends: 1.36, buybacks_net: null, equity_end: 37.66}
+- {year: 2024, revenue: null, net_income: 3.95, dividends: 1.36, buybacks_net: null, equity_end: 40.16}
+- {year: 2025, revenue: null, net_income: 4.54, dividends: 1.36, buybacks_net: null, equity_end: 43.53}
 financial:
   bvps: 46.26
-  sustainable_roe: 0.115
-  retention: 0.7
+  sustainable_roe: 0.112
+  retention: 0.40
+  eps_normalized: 5.16
+  growth_1_5: 0.04
+  growth_6_10: 0.035
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.2
+  exit_pb: 1.25
   holding_years: 5
-  margin_of_safety: 0.25
+  margin_of_safety: 0.30
+  intrinsic_value_override: 60.00

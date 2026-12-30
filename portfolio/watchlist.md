@@ -174,8 +174,8 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ADUS](../industries/healthcare_services/ADUS/research.md) | healthcare_services | neutral | $117.79 | 2026-12-28 | $141.22 | **$91.79** | 28.3% above | 16.6% below | 9.4% | 14.4% | EV/OE 17.3x | 2026-12-21 |
 |  | [YMM](../industries/software/YMM/research.md) | software | neutral | $8.88 | 2026-12-28 | $11.53 | **$6.92** | 28.4% above | 23.0% below | 7.0% | — | EV/OE 11.5x | 2026-12-24 |
 |  | [IIIN](../industries/materials/IIIN/research.md) | materials | neutral | $24.55 | 2026-12-28 | $27.20 | **$19.04** | 28.9% above | 9.7% below | — | -141.8% | EV/OE 12.1x | 2026-12-22 |
+|  | [CATY](../industries/banks/CATY/research.md) | banks | neutral | $54.18 | 2026-12-29 | $60.00 | **$42.00** | 29.0% above | 9.7% below | 12.7% | 12.2% | P/B 1.17x | 2026-12-30 |
 |  | [MLR](../industries/autos/MLR/research.md) | autos | neutral | $42.70 | 2026-12-28 | $47.24 | **$33.07** | 29.1% above | 9.6% below | 11.3% | -4.9% | EV/OE 12.3x | 2026-12-22 |
-|  | [CATY](../industries/banks/CATY/research.md) | banks | neutral | $54.41 | 2026-12-28 | $56.17 | **$42.13** | 29.1% above | 3.1% below | 12.7% | 12.2% | P/B 1.18x | 2026-12-22 |
 |  | [NVR](../industries/homebuilders/NVR/research.md) | homebuilders | neutral | $4,845.34 | 2026-12-28 | $5,358.65 | **$3,751.06** | 29.2% above | 9.6% below | 39.1% | 6.2% | EV/OE 12.8x | 2026-12-21 |
 |  | [KB](../industries/banks/KB/research.md) | banks | neutral | $107.12 | 2026-12-28 | $118.45 | **$82.91** | 29.2% above | 9.6% below | 9.0% | 12.2% | P/B 0.88x | 2026-12-22 |
 |  | [ZTO](../industries/transportation/ZTO/research.md) | transportation | neutral | $21.12 | 2026-12-28 | $27.23 | **$16.34** | 29.3% above | 22.4% below | — | 14.3% | EV/OE 9.5x | 2026-12-22 |
