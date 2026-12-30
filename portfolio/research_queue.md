@@ -1999,7 +1999,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-204 | ~~TFIN~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Too hard (ROE 2-5% while TriumphPay is built) | 2026-12-23 |
 | FM-210 | ~~HRTG~~ | insurance | neutral | Duet | done | done 2026-12-23 by the consumer large lane: Too hard (Florida hurricane risk); reference buy $16.53 vs $30.90 | 2026-12-23 |
 | FM-205 | ~~FMBH~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $26.78 vs $42.12 (~9.0%/yr) | 2026-12-23 |
-| FM-206 | ~~CTBI~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $39.95 vs $60.09 (~9.9%/yr) | 2026-12-23 |
+| FM-206 | ~~CTBI~~ | banks | neutral | Duet | done | Full study 2026-12-30: good bank, just short of very good, Watch, fair value $64.94, buy $45.46 (was $43.98; price $61.23) | 2026-12-30 |
 | FM-207 | ~~OCSL~~ | asset_managers_brokers | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Rejected (NAV per share shrinking) | 2026-12-23 |
 | FM-208 | ~~HFWA~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $12.88 vs $23.69 (~7.2%/yr) | 2026-12-23 |
 | FM-209 | ~~AMTB~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Too hard (losses in 2020 and 2024) | 2026-12-23 |

@@ -240,6 +240,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [WFC](../industries/banks/WFC/research.md) | banks | neutral | $79.61 | 2026-12-28 | $84.64 | **$59.25** | 34.4% above | 5.9% below | 11.7% | 31.7% | P/B 1.36x | 2026-12-19 |
 |  | [UVSP](../industries/banks/UVSP/research.md) | banks | neutral | $35.09 | 2026-12-28 | $34.76 | **$26.07** | 34.6% above | 0.9% above | 10.3% | 18.6% | P/B 1.01x | 2026-12-23 |
 |  | [HRMY](../industries/pharma_biotech/HRMY/research.md) | pharma_biotech | neutral | $40.52 | 2026-12-28 | $46.30 | **$30.10** | 34.6% above | 12.5% below | — | — | EV/OE 7.9x | 2026-12-22 |
+|  | [CTBI](../industries/banks/CTBI/research.md) | banks | neutral | $61.23 | 2026-12-29 | $64.94 | **$45.46** | 34.7% above | 5.7% below | 12.5% | 15.5% | P/B 1.27x | 2026-12-30 |
 |  | [THC](../industries/healthcare_services/THC/research.md) | healthcare_services | neutral | $310.89 | 2026-12-28 | $354.99 | **$230.74** | 34.7% above | 12.4% below | 718.1% | 22.7% | EV/OE 13.5x | 2026-12-22 |
 |  | [URBN](../industries/retail/URBN/research.md) | retail | neutral | $68.47 | 2026-12-28 | $84.69 | **$50.81** | 34.7% above | 19.2% below | 16.8% | 51.6% | EV/OE 11.8x | 2026-12-22 |
 |  | [HAFC](../industries/banks/HAFC/research.md) | banks | neutral | $27.70 | 2026-12-28 | $27.40 | **$20.55** | 34.8% above | 1.1% above | 12.9% | 13.1% | P/B 1.01x | 2026-12-22 |
@@ -314,7 +315,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PUK](../industries/insurance/PUK/research.md) | insurance | neutral | $24.45 | 2026-12-28 | $25.16 | **$17.61** | 38.8% above | 2.8% below | 18.2% | 62.7% | P/B 1.55x | 2026-12-22 |
 |  | [BANR](../industries/banks/BANR/research.md) | banks | neutral | $61.01 | 2026-12-28 | $62.74 | **$43.92** | 38.9% above | 2.8% below | 11.6% | 14.5% | P/B 1.04x | 2026-12-23 |
 |  | [COSO](../industries/banks/COSO/research.md) | banks | neutral | $25.44 | 2026-12-28 | $30.52 | **$18.31** | 38.9% above | 16.6% below | 13.9% | 15.1% | P/B 1.14x | 2026-12-23 |
-|  | [CTBI](../industries/banks/CTBI/research.md) | banks | neutral | $61.10 | 2026-12-28 | $58.64 | **$43.98** | 38.9% above | 4.2% above | 12.5% | 15.5% | P/B 1.27x | 2026-12-23 |
 |  | [PEBK](../industries/banks/PEBK/research.md) | banks | neutral | $37.86 | 2026-12-28 | $45.37 | **$27.22** | 39.1% above | 16.5% below | 13.2% | 12.7% | P/B 1.28x | 2026-12-23 |
 |  | [AMR](../industries/materials/AMR/research.md) | materials | neutral | $150.17 | 2026-12-28 | $179.80 | **$107.88** | 39.2% above | 16.5% below | — | — | EV/OE 7.7x | 2026-12-22 |
 |  | [EVER](../industries/internet_platforms/EVER/research.md) | internet_platforms | neutral | $27.14 | 2026-12-28 | $32.49 | **$19.50** | 39.2% above | 16.5% below | — | — | EV/OE 13.8x | 2026-12-22 |

@@ -215,7 +215,7 @@ Same method on City Holding gives about $106 against $98 in its full study, so e
 | 3 | Sprouts Farmers Market (SFM) | $4.5B | $48.38 | $57 | 15% below | ROE 23% (2017) | 150M (2016) to 92M |
 | 4 | Landstar System (LSTR) | $5.1B | $150.84 | $120 | 26% above | ROE 12% (2025) | 42.2M (2016) to 33.7M |
 | 5 | Cohen & Steers (CNS) | $3.3B | $63.47 | $49 | 30% above | ROE 29% (2025) | 47.4M (2018) to 51.4M |
-| 6 | Community Trust Bancorp (CTBI), bank | $1.1B | $61.23 | $61 | at fair value | ROA 1.21% (2016) | 17.6M (2016) to 18.2M |
+| 6 | Community Trust Bancorp (CTBI), bank | $1.1B | $61.23 | $65 (full study; first $61) | 6% below | ROA 1.21% (2016) | 17.6M (2016) to 18.2M |
 | 7 | MetroCity Bankshares (MCBS), bank | $0.87B | $30.16 | $29 (full study; first $35) | 5% above | ROA 1.49% (2023) | ~25.5M to 28.8M |
 | 8 | Boot Barn (BOOT) | $3.9B | $129.50 | $118 | 10% above | ROE 16% (FY2018) | 30.4M (FY2022) to 29.9M |
 | 9 | YETI (YETI) | $2.4B | $32.38 | $29 | 12% above | ROE 17% (2022) | 87M to 73M |
@@ -245,7 +245,7 @@ at the large end of small. Landstar and Cohen & Steers cost more than the 25% ab
 5. **Cohen & Steers.** Leader in funds of listed property and infrastructure shares. 29% or more on equity every year since 2017, no debt found, money coming in for five quarters to September while most
    active managers lose it. Virtus earns about 14% on equity, carries debt and lost a quarter of its client money since 2024. Pays a 4.2% dividend. [Fact: Webull; Reference: StockStory]
    - Weak point: price, and dependence on property shares and interest rates. $633M left in November. Profit per share in 2025 ($2.97) was barely above 2019 ($2.79), and shares are up about 8% since 2018.
-6. **Community Trust (Kentucky, West Virginia).** ROA 1.42% a year over ten years, never under 1.2%, no loss year, dividend raised every year, share count nearly flat. 1.61% so far in 2026.
+6. **Community Trust (Kentucky, West Virginia).** **Full study done 2026-12-30: good, just short of very good; wait. Fair value $65, buy price $45.46. See `industries/banks/CTBI/research.md`.** ROA 1.42% a year over ten years, never under 1.2%, no loss year, dividend raised every year, share count nearly flat. 1.61% so far in 2026.
    City Holding, its neighbor, earns more (1.67%). [Fact: release; repo]
    - Weak point: loans grew 10.6% in a year in a region that isn't growing. One $8.7M borrower cost $4.3M in Q3. A 2018 Federal Reserve order over account fees ended in December 2020.
 7. **MetroCity Bankshares (Georgia, Korean-American customers).** **Full study done 2026-12-29: good, not proven very good; wait. Fair value $29, buy price $18.72. See `industries/banks/MCBS/research.md`; it replaces the notes below.** ROA about 2% in a middle year, second among US banks under $10B, with costs near 42% of revenue and almost no loan losses. [Fact: release; repo]

@@ -6730,3 +6730,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: split a bank's ROA into lending, fees, costs and losses. Here the whole lead is low costs and no losses, and the fee part that once made it 3% has gone.
 - To learn from: if Atlanta prices fall for two years and home losses stay under 0.1%, this was too careful; that is worth about $36.
 - Review: Q4 2026 results, second half of January 2027.
+
+## 2026-12-30 — CTBI (Community Trust Bancorp) — full study (Duet), small quality list: Watch, good business just short of very good, buy $43.98 → $45.46, wait
+
+- Two verdicts: a good bank; at $61.23 (close Dec 29) wait, though it sits 6% under fair value. Fair value $64.94 (weak $44, good $82), MOS 30% (was 25%).
+- Why it looks good: ROA 1.41% a year in 2016-25 against 1.16% at US banks its size, never under 1.21%, and a profit every year since at least 1986. In eight mountain counties its share of all deposits went from 35% to 45% in ten years.
+- Why not very good: 1.00% in 2008-12 against City Holding's 1.42%; 13 cents per kept dollar; far more capital than it needs and almost no buybacks since 2008; two Federal Reserve fee cases (2013, 2018; order ended December 2020).
+- Where the lead comes from: running costs of 2.2% of assets against 2.7%. Not from cheap deposits, which cost 2.15% in 2025 against 1.22% at City.
+- Coal: energy loans are $19M of $5.3B. The mountains bring the deposits; the lending has moved to central and southern Kentucky, car dealers and hotels.
+- The biggest doubt: hotels ($539M, 61% of equity, doubled since 2021) and car loans ($950M) have not been through a recession at this size. In Q3 one $8.7M loan, called well secured in June, cost $4.3M.
+- Fair value itself is not enough for this one yet; it would be if losses stay at or under 0.25% through a weak year and spare capital goes back to owners.
+- Why the number is higher: the old note used an 11.5% return on book and less profit than it now earns; a wider margin of safety takes most of it back.
+- Lesson: a small-town bank isn't automatically one with cheap deposits. Compare the yearly cost of all deposits with rivals before calling them an advantage.
+- Lesson: the FDIC's branch data gives a bank's share county by county for any year, which shows whether a local advantage grows or shrinks.
+- To learn from: if losses stay near 0.15% through 2028 and the margin holds above 3.6%, this was too careful; that is worth about $80.
+- Review: Q4 2026 results, about January 20, 2027.
