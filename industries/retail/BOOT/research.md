@@ -146,7 +146,7 @@ California and Arizona grew, so the company stayed flat for two years. [Fact: ca
 ## 6. Own brands, suppliers and tariffs
 
 - **Own brands:** 7% of sales in fiscal 2014, 10.7% in 2017, 22.0% in 2020, 34.0% in 2023, 40.8% in 2026. Goal 50%. Merchandise margin rose about 10 points over the ten years; the company puts about a third of that down to own brands. [Fact]
-- **Where they are made** (fiscal 2025, then the plan for 2027): Mexico 34% → 35%, China 24% → 5%, Cambodia 14% → 15%, India 9% → 15%, Vietnam 2% → 5%. China was over half five years earlier. A quick, well-run move. [Fact: May 2025 slides; Reference: Supply Chain Dive]
+- **Where they are made** (fiscal 2025, then the plan for 2027): Mexico 34% → 35%, China 24% → 5%, Cambodia 14% → 15%, India 9% → 15%, Vietnam 2% → 5%. China was over half five years earlier. The 2027 shares are the plan; no later table was found. [Fact: May 2025 slides; Reference: Supply Chain Dive]
 - **Tariffs now:** 10–12% on most countries, in the current forecast. Goods from Mexico that meet the trade deal are free. The court-ordered refunds were paid; new tariffs replaced the old in July. [Fact: call; Reference]
 - **Last quarter's margin:** up 1.9 points, but 1.3 was freight and 0.4 refunds. Only 0.2 came from the goods. [Fact]
 - **Dependence on big brands has halved.** The three largest suppliers were 40% of sales in fiscal 2018 and 25% in 2026. The largest was 24%, then 21% in 2021; not given since. The company never names them; Ariat is probably first. [Fact; Inference]
@@ -179,7 +179,7 @@ California and Arizona grew, so the company stayed flat for two years. [Fact: ca
 | When | What they did |
 |---|---|
 | 2012–Nov 2024, Jim Conroy | 86 stores to over 420, own brands from 5% to 39%, paid off $247M of debt. In the oil slump, slowed openings from 22 to 5 a year. After the boom, kept opening. Left to run Ross Stores |
-| Since Nov 2024, John Hazen | Was head of digital. Interim, then CEO in May 2025. Same plan. Moved own-brand production out of China in about a year. Kept discounts low |
+| Since Nov 2024, John Hazen | Was head of digital. Interim, then CEO in May 2025. Same plan. Set out to cut China from 24% of own-brand goods to about 5% within a year (plan; result not published in what we read). Kept discounts low |
 
 - **In bad years:** no losing year, no panic sales in 2023–24. Good. [Fact]
 - **Forecasts:** cut in October from up to +4% to at most +2% same-store sales, and by about $12M of yearly operating profit, refunds aside. The miss was fair and quickly told. [Fact; sums ours]

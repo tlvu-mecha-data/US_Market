@@ -10,7 +10,7 @@
 - The biggest doubt: whether openings hide older stores that are starting to shrink. Same-store sales went from +9.4% to +1.4% in five quarters, tickets are down, and the company raised openings from 70 to 75-80.
 - New stores: $1.7M each, twice the pre-COVID cost; 53% cash back in year one, down from 73% in 2022. The accounts show $1.8M a store really spent and about 20% after tax on all new money.
 - The 1,200-store goal needs the whole country denser than Texas is today. We use about 1,000.
-- Management: honest and quick with bad news; moved own brands out of China in a year; but bought 876,000 shares at about $152, and pay depends on profit only, not on return on money.
+- Management: honest and quick with bad news, and it planned a fast move of own brands out of China; but it bought 876,000 shares at about $152, and pay depends on profit only, not on return on money.
 - Why the number is lower: the old one grew profit 11% a year and took too little for the new stores behind it. $17.6M of tariff refunds are out.
 - Lesson: for a growing chain, split sales into old and new stores. One sentence in a call ("more than $750 million") was enough to do it.
 - Lesson: test a store target against the chain's own densest state.
