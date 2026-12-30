@@ -5,7 +5,7 @@
 | Industry | business_services (runs payroll, staff rules and work-injury cover for small businesses; the trade calls this a PEO) |
 | Exchange | NASDAQ: BBSI. Market value about $666M; 85,000 to 390,000 shares a day this quarter, about $3M to $11M, so not thin |
 | Updated | 2026-12-30 (full study, FY2011 to September 2026, Duet; replaces the Dec 22 short note) |
-| How good is the business | **Good, not very good.** No debt and 19% to 29% on equity every year since 2020, but the profit it makes on each dollar billed has shrunk since 2022, and it hardly grows in workers |
+| How good is the business | **Good, not very good.** No debt and 19% to 28% on equity every year since 2020, but the profit it makes on each dollar billed has shrunk since 2022, and it hardly grows in workers |
 | At today's price | **Wait** (Watch) |
 | Fair value (USD/share) | **about $21** ($20.90: weak $9.66, base $21.97, good $32.47) |
 | Buy price (USD/share) | **$13.58** (35% below fair value; was $20.47). Close $27.78 on Dec 29, 2026 |
