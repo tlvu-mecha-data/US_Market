@@ -1,89 +1,48 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = book value per share. All figures after the 3-for-2 split of April 2017. No preferred stock. Fiscal years end Dec 31.
 ticker: GABC
 name: German American Bancorp, Inc.
 industry: banks
 type: financial
 status: watch
 too_hard_reason: ''
-risk: low
+risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
-notes: 'TTM EPS $3.88 (10.7x), book $30.71/share (1.35x; no preferred stock), dividend ~$1.24 (3.0%), raised every year 2016-25 ($0.48 to $1.16). ROE 10.4-14.1% 2016-25 (~12%). Diluted shares rose from
-  29.7m (2024) to 36.8m (2025) after a share-funded bank purchase. Sept 30, 2026: assets $8.4bn, goodwill and intangibles $402m (tangible book ~$20.0/share), unrealized bond losses $250m, almost no debt.'
+updated: '2026-12-30'
+source: 10-K FY2006-FY2025, 10-Q and release Sep 2026, proxies, Heartland deal deck and closing 8-K, investor decks to Nov 2026 (SEC); FDIC call reports and branch data; Federal Reserve and FDIC order lists; Webull price
+notes: 'Full study 2026-12-30 (Duet). Edited by hand; do not regenerate.
+  Book $30.71 at 2026-09-30 ($1,153.9M over 37.58M shares); $250.8M of bond losses after tax are already in it. Tangible $20.01, or $26.68 before bond losses. No preferred.
+  ROA 1.40% a year 2016-25 (1.39% without one-time items), 1.09% in 2008-12; 21st of 133 US banks under $10B.
+  Normal EPS $3.24 (last 12 months $3.88, of which $0.29 is temporary income from the Heartland loan discount): margin 4.05% on $7.65B of earning assets, fees $73.5M, costs $210M, loan losses 0.23% of loans, tax 20.5%.
+  Normal ROA 1.45%. Normal ROE 10.55% = 3.24 / 30.71. Fair value $36.35 set by hand: growth 4% is paid for on capital before bond losses ($26.63 a share), half of the extra income from old bonds is counted, and $7.5M a year of costs from passing $10B of assets starts in year 5 (sums in data/roa_and_cases_2026-12-30.py). At a 9% rate $42.69. Retention 33% is what 4% growth needs on that capital; exit P/B 1.2x.
+  Cases: weak $22, good $47. Margin of safety 30%: growth comes from purchases paid in shares, the margin is untested at this level, no spare capital after bond losses, watched farm loans 9% to 16% in nine months.'
 market:
-  price: 41.62  # USD per share
-  price_date: "2026-12-28"
+  price: 41.58  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 37.58
+  diluted_shares_m: 37.65
 history:
-- year: 2016
-  revenue: null
-  net_income: 1.57
-  dividends: 0.48
-  buybacks_net: null
-  equity_end: 14.43
-- year: 2017
-  revenue: null
-  net_income: 1.77
-  dividends: 0.52
-  buybacks_net: null
-  equity_end: 15.9
-- year: 2018
-  revenue: null
-  net_income: 1.99
-  dividends: 0.6
-  buybacks_net: null
-  equity_end: 18.37
-- year: 2019
-  revenue: null
-  net_income: 2.29
-  dividends: 0.68
-  buybacks_net: null
-  equity_end: 21.51
-- year: 2020
-  revenue: null
-  net_income: 2.34
-  dividends: 0.76
-  buybacks_net: null
-  equity_end: 23.57
-- year: 2021
-  revenue: null
-  net_income: 3.17
-  dividends: 0.84
-  buybacks_net: null
-  equity_end: 25.17
-- year: 2022
-  revenue: null
-  net_income: 2.78
-  dividends: 0.92
-  buybacks_net: null
-  equity_end: 18.93
-- year: 2023
-  revenue: null
-  net_income: 2.91
-  dividends: 1.0
-  buybacks_net: null
-  equity_end: 22.43
-- year: 2024
-  revenue: null
-  net_income: 2.83
-  dividends: 1.08
-  buybacks_net: null
-  equity_end: 24.09
-- year: 2025
-  revenue: null
-  net_income: 3.06
-  dividends: 1.16
-  buybacks_net: null
-  equity_end: 31.0
+- {year: 2015, revenue: null, net_income: 1.51, dividends: 0.45, buybacks_net: null, equity_end: 12.67}
+- {year: 2016, revenue: null, net_income: 1.57, dividends: 0.48, buybacks_net: null, equity_end: 14.42}
+- {year: 2017, revenue: null, net_income: 1.77, dividends: 0.52, buybacks_net: null, equity_end: 15.9}
+- {year: 2018, revenue: null, net_income: 1.99, dividends: 0.6, buybacks_net: null, equity_end: 18.37}
+- {year: 2019, revenue: null, net_income: 2.29, dividends: 0.68, buybacks_net: null, equity_end: 21.51}
+- {year: 2020, revenue: null, net_income: 2.34, dividends: 0.76, buybacks_net: null, equity_end: 23.57}
+- {year: 2021, revenue: null, net_income: 3.17, dividends: 0.84, buybacks_net: null, equity_end: 25.17}
+- {year: 2022, revenue: null, net_income: 2.78, dividends: 0.92, buybacks_net: null, equity_end: 18.93}
+- {year: 2023, revenue: null, net_income: 2.91, dividends: 1.0, buybacks_net: null, equity_end: 22.43}
+- {year: 2024, revenue: null, net_income: 2.83, dividends: 1.08, buybacks_net: null, equity_end: 24.09}
+- {year: 2025, revenue: null, net_income: 3.06, dividends: 1.16, buybacks_net: null, equity_end: 31.0}
 financial:
   bvps: 30.71
-  sustainable_roe: 0.12
-  retention: 0.65
+  sustainable_roe: 0.1055
+  retention: 0.33
+  eps_normalized: 3.24
+  growth_1_5: 0.04
+  growth_6_10: 0.04
   terminal_growth: 0.03
   discount_rate: 0.1
   exit_pb: 1.2
+  intrinsic_value_override: 36.35  # growth charged on capital before bond losses, half of the bond income still to come, costs of passing $10B
   holding_years: 5
-  margin_of_safety: 0.25
+  margin_of_safety: 0.30

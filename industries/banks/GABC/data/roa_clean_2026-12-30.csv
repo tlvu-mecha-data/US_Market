@@ -1,0 +1,19 @@
+year,net_income,roa_reported_pct,net_income_without_one_time,roa_without_one_time_pct,banks_1_10bn_roa_pct,indiana_banks_roa_pct,one_time_items_pre_tax_unless_noted
+2008,12.803,1.09,12.9,1.1,-0.24,-0.1,agency system change -0.3; stakes in banks +0.1
+2009,12.218,0.99,12.8,1.04,-0.35,-0.18,special FDIC charge -0.6; stakes in banks -0.4
+2010,13.405,1.01,13.4,1.01,0.18,0.49,"merger costs, amount not published"
+2011,20.249,1.11,19.3,1.06,0.76,0.87,gains on securities and old stake +3.0; purchase items -1.6
+2012,24.055,1.24,22.9,1.18,1.12,1.08,bond gains +1.7
+2013,25.413,1.25,24.2,1.19,1.13,1.06,bond gains +2.4; merger costs -0.5
+2014,28.344,1.31,27.4,1.27,1.04,1.01,bond gains +1.5
+2015,30.064,1.33,29.6,1.31,1.03,1.03,bond gains +0.7
+2016,35.184,1.24,36.7,1.29,0.96,1.01,River Valley costs -4.3; bond gains +2.0
+2017,40.676,1.35,38.5,1.28,1.01,0.98,tax-law gain +2.3 after tax
+2018,46.529,1.38,49.5,1.47,1.27,1.28,deal costs -4.6; tax rate cut from here on
+2019,59.222,1.43,60.9,1.47,1.26,1.28,deal costs -3.4; bond gains +1.2
+2020,62.21,1.32,53.4,1.13,1.04,1.22,pandemic loan fees +8.0; bond gains +4.1 (17.6 set aside for loans left in)
+2021,84.137,1.57,78.2,1.46,1.34,1.33,"pandemic loan fees +12.2; branch sale, plan and lawsuit costs (reserve release of 6.5 left in)"
+2022,81.825,1.26,94.8,1.46,1.27,1.23,Citizens Union costs and first-day reserve -14.1 after tax
+2023,85.888,1.42,85.9,1.42,1.12,1.22,nothing large
+2024,83.811,1.34,84.6,1.35,1.09,1.17,"insurance agency sale +27.5, bond sale -27.2, deal costs -1.1, all after tax"
+2025,112.635,1.36,129.7,1.57,1.25,1.05,Heartland costs and second-day loan reserve

@@ -7024,3 +7024,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: read "other income". Here it is a pension fund's paper gain.
 - To learn from: if shipments are flat or up in 2027 with the margin at 20%, this was too careful; that is worth about $570.
 - Review: Q4 2026 results, early to mid February 2027.
+
+## 2026-12-30 — GABC (German American Bancorp) — full study (Duet), small quality list: Watch, good bank one step short of very good, buy $29.61 → $25.45, wait
+
+- Two verdicts: a good bank, one step short of very good; at $41.58 (close Dec 29) wait. Fair value $36.35 (weak $22, good $47), MOS 30%. About 9% a year at today's price if held for good. Don't pay full fair value for it; about $34 would do for a very long hold.
+- Why it is good: ROA 1.40% a year in 2016-25 against 1.16% at US banks its size, worst year 1.32%, about 1% in 2009-10. No losing year in twenty, 0.08% of loans lost a year in 2016-25. It holds 35% of deposits in eight home counties, up from 33%.
+- Why not very good: average ROA is in the middle of eleven banks. Profit per share grew 7.3% a year, second slowest of ten, while the share count rose 88% for purchases. 10 cents per kept dollar. No edge in Columbus, Ohio.
+- The biggest doubt: how much of today's profit lasts. $3.88 a share in twelve months has $0.29 of temporary income from the Heartland loan discount and the highest margin in twenty years. We use $3.24.
+- Watch: farm loans on the watched or weak list went from 9.4% to 16.2% of farm loans in nine months. The old peak was 16.9% in 2019, with hardly any losses.
+- Bond losses of $251M after tax are all in book value. Sold today, core capital would go from 14.3% to 10.7%, so there is nothing spare.
+- Heartland's savings were never published. Tangible book before bond losses is back above the level before the deal.
+- Lesson: a bank that buys another in February looks better on the average of opening and closing assets. 2025 is 1.53% that way and 1.36% on daily averages.
+- Lesson: compare share counts over ten years before believing profit growth at a bank that buys banks.
+- To learn from: if the margin without temporary income is still above 4.2% through 2027, this was too careful; about $47 would be fair.
+- Review: Q4 2026 results, late January 2027.

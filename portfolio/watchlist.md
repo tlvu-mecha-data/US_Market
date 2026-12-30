@@ -332,7 +332,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FCPT](../industries/real_estate/FCPT/research.md) | real_estate | neutral | $23.13 | 2026-12-28 | $21.97 | **$16.48** | 40.4% above | 5.3% above | 8.7% | — | EV/OE 16.1x | 2026-12-22 |
 |  | [SNY](../industries/pharma_biotech/SNY/research.md) | pharma_biotech | tailwind | $53.48 | 2026-12-28 | $54.42 | **$38.09** | 40.4% above | 1.7% below | — | -15.9% | EV/OE 15.2x | 2026-12-22 |
 |  | [BWB](../industries/banks/BWB/research.md) | banks | neutral | $19.09 | 2026-12-28 | $19.41 | **$13.58** | 40.5% above | 1.6% below | 10.7% | 8.6% | P/B 1.12x | 2026-12-23 |
-|  | [GABC](../industries/banks/GABC/research.md) | banks | neutral | $41.62 | 2026-12-28 | $39.48 | **$29.61** | 40.5% above | 5.4% above | 13.0% | 7.6% | P/B 1.36x | 2026-12-22 |
 |  | [KMDA](../industries/pharma_biotech/KMDA/research.md) | pharma_biotech | neutral | $8.96 | 2026-12-28 | $9.10 | **$6.37** | 40.6% above | 1.6% below | — | — | EV/OE 17.6x | 2026-12-23 |
 |  | [RIO](../industries/materials/RIO/research.md) | materials | neutral | $77.99 | 2026-12-28 | $79.14 | **$55.40** | 40.8% above | 1.5% below | — | 1.1% | EV/OE 12.4x | 2026-12-22 |
 |  | [AN](../industries/retail/AN/research.md) | retail | neutral | $179.00 | 2026-12-28 | $211.91 | **$127.15** | 40.8% above | 15.5% below | 41.6% | — | EV/OE 12.4x | 2026-12-22 |
@@ -662,6 +661,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [IPI](../industries/materials/IPI/research.md) | materials | neutral | $31.84 | 2026-12-28 | $32.50 | **$19.50** | 63.3% above | 2.0% below | 7.6% | — | EV/OE 13.5x | 2026-12-21 |
 |  | [EPR](../industries/real_estate/EPR/research.md) | real_estate | neutral | $60.76 | 2026-12-28 | $53.13 | **$37.19** | 63.4% above | 14.4% above | 6.0% | — | EV/OE 15.4x | 2026-12-22 |
 |  | [FXNC](../industries/banks/FXNC/research.md) | banks | neutral | $26.27 | 2026-12-28 | $26.79 | **$16.08** | 63.4% above | 2.0% below | 10.0% | 1.7% | P/B 1.32x | 2026-12-23 |
+|  | [GABC](../industries/banks/GABC/research.md) | banks | neutral | $41.58 | 2026-12-29 | $36.35 | **$25.45** | 63.4% above | 14.4% above | 13.0% | 7.6% | P/B 1.35x | 2026-12-30 |
 |  | [SHOO](../industries/apparel_luxury/SHOO/research.md) | apparel_luxury | negative | $30.16 | 2026-12-28 | $28.39 | **$18.46** | 63.4% above | 6.2% above | 19.5% | — | EV/OE 15.1x | 2026-12-22 |
 |  | [NKE](../industries/apparel_luxury/NKE/research.md) | apparel_luxury | neutral | $33.69 | 2026-12-28 | $34.36 | **$20.61** | 63.4% above | 1.9% below | 33.4% | — | EV/OE 15.3x | 2026-12-21 |
 |  | [OTEX](../industries/software/OTEX/research.md) | software | neutral | $21.19 | 2026-12-28 | $21.59 | **$12.95** | 63.6% above | 1.9% below | — | — | EV/OE 10.2x | 2026-12-22 |
