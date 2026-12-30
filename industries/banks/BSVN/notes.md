@@ -1,6 +1,7 @@
 # BSVN notes
 
 - 2026-12-30 (Duet, full study): see `research.md`. Facts from the 2018 prospectus, 10-K FY2018-25, 10-Q Sep 2026, proxies, the Century filings and FDIC reports. Not every page of the older reports was read.
+- Claude Doc: https://claude.ai/artifact/THYmfBRVCaNNbo7wrUU9da
 - ROA and value sums: `data/roa_and_cases_2026-12-30.py`, output `data/roa_clean_2026-12-30.csv`. Bank7, Century and 29 other banks by year (FDIC): `data/peers_fdic_2026-12-30.csv`.
 - **Lesson:** a bank that paid no income tax itself (S corporation) shows an ROA about 40% too high before 2018. Take tax off before comparing, or compare before tax.
 - **Lesson:** read the controls section and the auditor's letter, not only the figures. A new auditor found eight failures here, and insider loans that the year before had been reported as none.
