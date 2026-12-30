@@ -95,7 +95,7 @@ Big quality names first (to learn the industry), then small/mid growth:
 4. **APD (Air Products)** — same gas moat as Linde, but $3.2B project write-offs and big capital plan: test management. ~3x.
 5. **RPM (RPM International)** — branded repair/sealant products, steady ROE 23–28%; closest big name (~7%/yr). ~2.5x.
 6. **PPG** — global coatings, cheaper (16x) but slower growth and flat volumes. ~3x.
-7. **NEU (NewMarket)** — engine-oil additives oligopoly (4 players), family-run, ROE 25–51%; closest of all (~8%/yr). ~2.3x.
+7. **NEU (NewMarket)** — engine-oil additives oligopoly (4 players), family-run, ROE 25–51%; closest of all (~8%/yr). ~2.3x. **Full study 2026-12-30: good, one step short of very good; fair value $502, buy $351; shipments back near the 2007 level.**
 8. **HWKN (Hawkins)** — water-treatment chemical distributor, growing ~15%/yr EPS by buying small local firms. ~3.8x.
 9. **BCPC (Balchem)** — human/animal nutrition ingredients, no-debt-ish, steady growth but ROE only 11–13%. ~3.8x.
 10. **ODC (Oil-Dri)** — cat litter and absorbent clay, owns its own clay reserves; EPS 5x since 2022, kept test ~41c. ~3x. Deep dive 2026-12-21, full study 2026-12-30: Watch, good business, buy price $32.58, fair value $46.55 (`industries/materials/ODC/`).

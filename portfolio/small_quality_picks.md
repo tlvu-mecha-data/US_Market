@@ -321,7 +321,7 @@ Prices: Webull close 2026-12-29. Fair values are rough and ours [Inference]: nor
 | # | Company | Looks | Market value | Price | Fair value (rough) | Price against it | Ten-year record | 2009-10 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Home BancShares (HOMB), bank | very good | $5.1B | $25.62 | $24 | 7% above | ROA 1.72%, worst 1.11% (2017) | ROA 1.03%, then 0.55% |
-| 2 | NewMarket (NEU), oil and fuel additives | very good | $6.3B | $686.24 | $590 | 16% above | ROE 39% middle year, worst 25% (2021) | ROE 56%, then 39% |
+| 2 | NewMarket (NEU), oil and fuel additives | good, one step short of very good (full study; first: very good) | $6.3B | $686.24 | $502 (full study; first $590) | 37% above | ROE 39% middle year, worst 25% (2021) | ROE 56%, then 39% |
 | 3 | German American (GABC), bank | very good | $1.6B | $41.58 | $36 | 16% above | ROA 1.40%, worst 1.32% (2018) | ROA 0.99%, then 1.01% |
 | 4 | Stock Yards (SYBT), bank | very good | $2.0B | $65.25 | $55 | 19% above | ROA 1.45%, worst 1.21% (2017) | ROA 0.95%, then 1.24% |
 | 5 | Bank7 (BSVN), bank | good | $0.55B | $51.05 | $51 | about equal | ROA 2.27% over nine years, worst 1.00% (2019) | not public, not seen |
@@ -335,7 +335,7 @@ NewMarket and Copa are at the top end of small. ROE is on start-of-year equity; 
 
 1. **Home BancShares** (Arkansas, Florida, Texas, Tennessee). _Why it lasts:_ costs only 41% of revenue, so it earned 1.1%+ on assets every year since 2011, second among US banks of $10-100B by its middle year; 2.12% last quarter. _Main doubt:_ 2010 was weak, and that year included
    $34.5M of gains on failed banks it took over. Problem loans rose to 1.19% from 1.08% in a quarter; growth comes from purchases paid partly in shares; the founder still runs it.
-2. **NewMarket** (Afton). _Why it lasts:_ four companies supply nearly all engine-oil additives, and each formula must pass long, costly tests, so customers rarely switch. Innospec earns about 10% and Balchem 12% on equity. The founding family owns about 23%; a fifth fewer shares since 2016.
+2. **NewMarket** (Afton). **Full study done 2026-12-30: good, one step short of very good; wait. Fair value $502, buy price $351.34; not one to buy at full fair value yet. See `industries/materials/NEU/research.md`; it replaces the notes below.** _Why it lasts:_ four companies supply nearly all engine-oil additives, and each formula must pass long, costly tests, so customers rarely switch. Innospec earns about 10% and Balchem 12% on equity. The founding family owns about 23%; a fifth fewer shares since 2016.
    _Main doubt:_ lubricant volumes fell 8% last quarter while margins sit above their 2016-21 level; electric cars need no engine oil. Net debt is about 1x yearly profit before depreciation. Last quarter's profit was helped by a low tax rate, so the value uses about $470M of yearly owner earnings, not today's $500M pace.
 3. **German American** (Indiana, Kentucky, Ohio). _Why it lasts:_ small-town deposits and the steadiest record of the four: about 1% on assets and 11% on equity even in 2009 and 2010, 1.3%+ every year since 2016. _Main doubt:_ paper losses on bonds are $251M against $1.15B of equity;
    the 2025 Ohio purchase raised the share count by about a quarter and brought most of today's problem loans.

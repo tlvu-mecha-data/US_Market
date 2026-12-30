@@ -6994,3 +6994,19 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: before a listing, check whether the company paid income tax. Reported profit for 2018-20 was 18-30% too high for comparison.
 - To learn from: if visits per store rise in 2027 and the margin passes 8.5%, this was too careful; that is worth about $75.
 - Review: fiscal 2026 results and the 2027 forecast, March 16, 2027.
+
+## 2026-12-30 — NEU (NewMarket) — full study (Duet), small quality list: Watch, good business one step short of very good, buy $481.73 → $351.34, wait
+
+- Two verdicts: a good business, one step short of very good; at $686.24 (close Dec 29) wait. Fair value $501.92 (weak $317, base $506, good $679), MOS 30%. About 8% a year at today's price in the base case.
+- Why it is good: four makers supply most of the world, each mix must pass long tests, and it has not lost money in 19 years. Family owners, modest pay, a third fewer shares since 2010, debt about 1x yearly cash profit.
+- Why not very good: shipments are back near the 2007 level, 25% below 2017. All growth came from price. In 2026 shipments fell 6.1% while Lubrizol reported higher volumes.
+- The biggest doubt: whether the 20.7% margin was bought by letting customers go. Ten-year average 16.9%; we use 18.2%. Each point is worth about $27 a share.
+- Electric cars are a slow leak, up to about 1% a year to 2035 on our sums. They don't explain a fall of 5% a year.
+- Rocket ingredients: about $1.0B put in, about 7 cents a year per dollar so far, 8-9 if the new line fills.
+- Why the number is lower: $62M a year of paper pension income was counted as earnings, a near-record margin was taken as normal, and growth of 4% was not charged for.
+- A cross-check that points higher: Infineum, a rival, may be sold for about $8B, 10-11.4 times yearly profit before depreciation (press reports). NewMarket trades at about 10.3 times.
+- Fair value itself is not enough yet. It would be if shipments stop falling for a year with the margin above 18%.
+- Lesson: multiply the yearly volume changes together. Ten years of sales growth hid a shrinking business.
+- Lesson: read "other income". Here it is a pension fund's paper gain.
+- To learn from: if shipments are flat or up in 2027 with the margin at 20%, this was too careful; that is worth about $570.
+- Review: Q4 2026 results, early to mid February 2027.
