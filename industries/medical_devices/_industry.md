@@ -175,7 +175,7 @@ GKOS and PRCT (losses). [Fact: Webull prices 2026-12-18]
   ROE 14–18%, retained proxy 19–22 cents. Customer concentration to check (TODO: need 10-K customer share). P/E 36.
 - **iRadimed (IRMD):** MRI-safe infusion pumps and monitors, near monopoly niche, no debt, margin 20–25%, ROE 17–22%.
   Small ($1.1B). P/E 51 — likely a watch price. [Fact: Webull] [Inference]
-- **Utah Medical (UTMD):** very high margins (31%), no debt, but sales are not growing (EPS +3%/yr), retained proxy 1–6 cents.
+- **Utah Medical (UTMD):** high margins (31%; 37% before write-offs and lawyers, 51% in 2022), no debt, but shrinking: biggest customer lost, Filshie clip fading. Nothing earned on kept money since 2015 (full study 2026-12-30).
   Cheap (P/E 20). Deep dive mainly to set a price; may end in "watch". [Fact: Webull] [Inference]
 - **Later:** Inspire Medical (INSP, −58%) and TransMedics (TMDX) — only two profitable years; Insulet (PODD, −52%, cause not
   checked: TODO) — profitable only since 2021 and exposed to Medicare bidding. Revisit after FY2026 10-Ks.
@@ -195,7 +195,7 @@ GKOS and PRCT (losses). [Fact: Webull prices 2026-12-18]
 | 7 | **LMAT** | Best small/mid on margins; full study done 2026-12-29: wait, growth is mostly price |
 | 8 | **UFPT** | Fast-growing supplier; check customer concentration |
 | 9 | **IRMD** | Niche leader, no debt; full study done 2026-12-29: very good business, twice its fair value |
-| 10 | **UTMD** | Very profitable, no growth; set a price |
+| 10 | **UTMD** | Very profitable, but shrinking; full study 2026-12-30: buy $28.09 |
 | Later | INSP, TMDX, PODD | After FY2026 10-Ks (short profit record) |
 | Later | WST, EW | Excellent but expensive |
 
@@ -214,7 +214,7 @@ BAX (net losses in recent years [Fact: Webull]; TODO: need 10-K for causes), BDX
 | LMAT | Watch (full ten-year study 2026-12-29) | $39.02 (price $74.13) | [research](LMAT/research.md) |
 | ELMD | Watch (full study 2026-12-29) | $13.34 (price $24.79) | [research](ELMD/research.md) |
 | IRMD | Watch (full study 2026-12-29) | $31.52 (price $87.63) | [research](IRMD/research.md) |
-| UTMD | Watch (deep dive 2026-12-18) | $31 (price $69.59) | [research](UTMD/research.md) |
+| UTMD | Watch (full study 2026-12-30; good but shrinking) | $28.09 (price $71.40) | [research](UTMD/research.md) |
 | RMD, BSX, DXCM, UFPT | Queued for deep dive (Duet) | | |
 | INSP, TMDX, PODD, WST, EW | Later deep dive | | |
 | MDT, STE, GEHC, GMED, PEN, MMSI, ALGN, COO | Watch, not now | | |

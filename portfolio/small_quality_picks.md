@@ -347,7 +347,7 @@ NewMarket and Copa are at the top end of small. ROE is on start-of-year equity; 
 9. **Essent.** _Why it might last:_ one of six US mortgage insurers, $1.6B more capital than required, 9% fewer shares in a year. _Main doubt:_ same as NMI, which a full study called good, not very good: never tested by a housing crash. Loans in default are 2.75%, from 2.29% a year ago.
 10. **Copa.** _Why it might last:_ its Panama hub links cities too small for direct flights, and it earns more than most airlines. _Main doubt:_ still an airline. Fuel up 62% cut this year's margin goal from 22-24% to 16-17%.
 
-**Very good or close to it, but too dear now** (price 2026-12-29 / rough fair value): Utah Medical $71.40 / $60 (no debt, but shrinking), Houlihan Lokey $127.00 / $100, Inter Parfums $122.82 / $92, Karooooo $58.96 / $44, National Beverage $34.11 / $25,
+**Very good or close to it, but too dear now** (price 2026-12-29 / rough fair value): Utah Medical $71.40 / $60 (no debt, but shrinking; full study done 2026-12-30: good, not very good, fair value $43.21, buy $28.09, wait), Houlihan Lokey $127.00 / $100, Inter Parfums $122.82 / $92, Karooooo $58.96 / $44, National Beverage $34.11 / $25,
 Simpson Manufacturing $182.03 / $134, Exponent $93.69 / $43, WD-40 $223.29 / $104. Worth watching for a fall rather than studying today.
 
 Also left out: Butterfield ($51.85, rough $54) until its $1.8B Caribbean purchase closes in 2027; Republic Bancorp and Park National (dear for their returns); IDT (27% above); Credit Acceptance (heavy debt, loan forecasts missed); MGIC and Enact (same doubt as Essent).

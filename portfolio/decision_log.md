@@ -2,6 +2,22 @@
 
 
 
+## 2026-12-30 — UTMD (Utah Medical Products) — full study (Duet), small quality list: Watch, good but shrinking business, buy $31.13 → $28.09, wait
+
+- Two verdicts: a good business, not a very good one; at $71.40 (Dec 29 close) wait. Fair value $43.21 (weak $29.19, base $42.89, good $65.04), MOS 35%. About 5% a year at today's price if the base case comes true. Don't pay full fair value for it.
+- The pick list's rough $60 doesn't hold: it took sales as steady.
+- What fell from 2022 to 2026 ($16.7M of $52.3M): PendoTECH $11.6M (all of it), the Filshie clip $4.4M, China and the rest $2.9M, less $2.2M bought with Orion. The other products have grown in price only since 2019.
+- Why it is good: 37% margin before write-offs and lawyers (51% in 2022), about 27% on the money in the business, no debt, about $61M of cash after the October tender.
+- Why not very good: nothing earned on kept money in ten years; $21.0M for the US clip rights in 2019 and the clip down 40% since; no volume growth; Kevin Cornwell is 79 with no named successor.
+- Against rivals: best margin and cleanest balance sheet of six, worst growth (−3% a year against LeMaitre's +13%).
+- Biggest doubt: how fast the clip falls now that ACOG named removal of the tubes the preferred method (Aug 20, 2026); US clip sales fell 45% that quarter. Two trials are due in 2027 with no insurance and no worst-case figure.
+- A sale of the company could bring about $64–73 [Inference], about today's price.
+- Lesson: add back write-offs of bought rights before reading a margin over time. When $4.4M a year of them ended, a falling margin looked flat.
+- Lesson: when a customer leaves, count the profit, not the sales: 84 cents of each lost dollar was profit here.
+- Lesson: for a medical device, check what the doctors' college recommends, not only rival devices.
+- To learn from: if clip sales hold near $8M and the trials are won, this was too careful; that is worth about $65.
+- Review: 2026 results and 2027 forecast, late January 2027.
+
 ## 2026-12-30 — SYBT (Stock Yards Bancorp) — full study (Duet), small quality list: Watch, very good bank, buy $43.70 → $39.55, wait
 
 - Two verdicts: a very good bank, a step below City Holding and First Financial and a little ahead of Lakeland; at $65.25 (Dec 29 close) wait. Fair value $56.50 (weak $35, good $75), MOS 30%. About 9% a year at today's price if we are right. About $56 or less is a sensible price for a very long hold, once January results show late loans have stopped rising.
