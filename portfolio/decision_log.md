@@ -2,6 +2,22 @@
 
 
 
+## 2026-12-30 — RHI (Robert Half) — full study (Duet), small quality list: Watch, good but not very good business, buy $22.85 → $20.69, wait
+
+- Two verdicts: a good business, not very good, with a shrinking lead; at $34.63 (Dec 29 close) wait. Fair value $31.83 (weak $15, base $35, good $54), MOS 35%. About 10% a year at today's price in the base case, 4% in the weak one. Don't pay full fair value for it.
+- A bad time that passes or AI taking it apart? Mostly the first, partly the second. All rivals fell and hiring has turned. But last quarter's growth was all price: hourly rates +2.5%, hours -1.0%. Hours fell about 42% in 2022-25.
+- Why it is good: margin before tax averaged 8.5% over 2008-25 with both slumps in it, no debt, no reported losing year since at least 1999, 25-50% on start-of-year equity in most years.
+- Why not very good: people placed went from 257,000 (2007) to 220,000 (2015) to 94,300 (2025), and it lost share in all four kinds of staffing in 2022-25. Permanent placement -39% against about -29% for the US market.
+- The biggest doubt: how many hours come back. Its average margin on this year's sales would be about $3.10 a share; we count on that only by about 2030.
+- Dividend about $241M a year against about $131M of 2026 profit; cash $732M to $321M since 2023. A cut is possible, not likely in the next year.
+- Buybacks: $1.1B in 2021-25 at about $77 each, none in 2026 between about $22 and $47.
+- Protiviti: half the profit now, flat since 2022, perhaps $10-18 a share alone.
+- $844M of savings-plan assets belongs to workers. Spare cash is about $100M. A California wage case (damages trial May 2027) has nothing booked; we take off $50M, a guess.
+- Lesson: for a staffing firm, count people and hours over twenty years. Rising rates hid a shrinking business.
+- Lesson: a normal profit that is years away must be reached year by year in the model, not counted from day one.
+- To learn from: if hours grow 3% or more by late 2027 with a margin above 7%, this was too careful; that is worth about $54.
+- Review: Q4 2026 results, about January 28, 2027.
+
 ## 2026-12-30 — WCCB (West Coast Community Bancorp) — full study (Duet), small quality list: Watch, good but not very good bank, buy $40.98 → $37.30, wait
 
 - Two verdicts: a good bank; at $56.94 (Dec 29 close) wait. Fair value $57.39 (weak $37, good $74), MOS 35%. About 10% a year at today's price if we are right. Don't pay full fair value for it.

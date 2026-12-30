@@ -39,5 +39,6 @@ Source: SEC EDGAR 10-K data (write the date you pulled it).
 | Ticker | Status | Buy price | Research |
 |---|---|---|---|
 | EFOR | Watch | $20.90 | [research](EFOR/research.md) (full study 2026-12-29: price $37.33, fair value $34.83; below average; lowest return on equity and most debt of 14 staffing, IT services and government IT names compared there; replaces $38.12) |
+| RHI | Watch | $20.69 | [research](RHI/research.md) (full study 2026-12-30: price $34.63, fair value $31.83; good, not very good; best margins of the staffing firms until 2022, but lost share since and places fewer people each cycle; dividend above profit; replaces $22.85) |
 | LGCY | Watch | $4.13 | [research](LGCY/research.md) (full study 2026-12-29: price $9.34, fair value $6.88; average; best margin of the campus schools compared but unpaid tuition three times theirs; replaces $8.41) |
 | MMS | Watch | $41.07 | [research](MMS/research.md) (full study 2026-12-29: price $60.75, fair value $63.19; good, not great; cheapest solid earner of the government contractors compared, but sales shrink and its veterans' exam contract is up for bids; replaces $56.33) |

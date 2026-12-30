@@ -7,53 +7,54 @@ industry: "business_services"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: high                 # cyclical staffing (revenue -26% 2022-25), AI may shrink demand for junior accounting/IT temps; dividend > earnings; MOS 40%
+risk: high                 # cyclical, share lost in 2022-25, AI may take junior and office work, dividend above profit. No debt
 tailwind: headwind
-updated: "2026-12-22"
-source: "Webull annual statements FY2018-FY2025 and Q3 2026 balance sheet; Q3 2026 results from Robert Half's release (Oct 22, 2026, PR Newswire via Morningstar). SEC EDGAR companyfacts not used."
-notes: "Deep dive 2026-12-22 (Duet). Q3 2026: revenue $1.359B (+0.4%; -0.2% adjusted), net income $49.9M, EPS $0.49 (vs $0.43); contract talent $758.8M (+1.7%), permanent placement $116.9M (+6.2%), Protiviti $483.5M (-2.9%). First staffing growth since 2022 (CEO). 9M 2026: revenue $3.996B, net income $90M, EPS $0.90; dividends paid $179.8M (about 2x profit); buybacks $6.8M. Cash $321.3M, no debt (30 Sep 2026); cash was $537.6M end-2024."
+updated: "2026-12-30"
+source: "Annual reports 2001 and 2003-25, 10-Qs 2026, releases, proxy April 2026, call of Oct 22, 2026; Webull price and rivals' statements"
+notes: "Full study of 1999-2026, 2026-12-30 (Duet), small quality list: buy $22.85 -> $20.69, Watch, good but not very good business, wait. Fair value $31.83 from three weighted cases ($15.16, $35.07, $53.73; data/cases_2026-12-30.py). Margin before tax averaged 8.5% over 2008-25, both slumps included, 3.5% now. Q3 2026 was the first staffing growth since 2022, all price: hourly rates +2.5%, hours -1.0%. Hours fell ~42% in 2022-25; people placed 257,000 (2007), 220,000 (2015), 94,300 (2025). Lost share in all four staffing lines. Dividend ~$241M a year against ~$131M of 2026 profit; cash $732M (2023) to $321M. $1.1B of buybacks in 2021-25 at ~$77, none in 2026. Protiviti makes about half the profit."
 
 market:
-  price: 34.44  # USD per share
-  price_date: "2026-12-28"
+  price: 34.63  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 101.0  # 2025 diluted average 100.3M; 102.35M shares listed incl. unvested restricted stock
+  diluted_shares_m: 102.35  # outstanding Sep 30, 2026, unvested restricted shares included
 
 balance_sheet:
   period: "Q3 2026 (30 Sep 2026)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0     # office leases left out: rent is inside owner earnings. TODO: amount from the 10-K
+  lease_liabilities: 0     # $244M of office leases left out: the rent is already in costs
   cash: 321
   short_term_investments: 0
-  operating_cash_needed: 150   # payroll float for ~$3B of contract talent wages [Inference]
+  operating_cash_needed: 221   # [Guess] first-quarter drain (cash fell to $278M in March 2026), a dividend and pay days
   minority_interest: 0
-  non_operating_assets: 0      # deferred-comp trust assets (~$0.6B in other current assets) are matched by liabilities; left out
+  non_operating_assets: -50    # [Guess] Gentry court case, nothing booked. The $844M savings-plan assets match $828M owed to workers and are left out
 
-history:
-  - {year: 2019, revenue: 6074, net_income: 454, dividends: 146, buybacks_net: 278, equity_end: 1144, d_and_a: 66, capex: 59, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2020, revenue: 5109, net_income: 306, dividends: 156, buybacks_net: 159, equity_end: 1205, d_and_a: 64, capex: 33, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2021, revenue: 6461, net_income: 599, dividends: 171, buybacks_net: 288, equity_end: 1381, d_and_a: 54, capex: 37, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 7238, net_income: 658, dividends: 189, buybacks_net: 320, equity_end: 1569, d_and_a: 49, capex: 61, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 6393, net_income: 411, dividends: 206, buybacks_net: 255, equity_end: 1588, d_and_a: 54, capex: 46, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 5796, net_income: 252, dividends: 220, buybacks_net: 276, equity_end: 1378, d_and_a: 53, capex: 56, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 5379, net_income: 133, dividends: 238, buybacks_net: 92, equity_end: 1276, d_and_a: 52, capex: 53, sbc: , interest_expense: 0, other_adjustments: 0}
+history:   # 10-Ks. Buybacks include shares withheld for staff taxes
+  - {year: 2019, revenue: 6074, net_income: 454, dividends: 146, buybacks_net: 278, equity_end: 1144, d_and_a: 64, capex: 60, sbc: 48, interest_expense: 0, other_adjustments: 0}
+  - {year: 2020, revenue: 5109, net_income: 306, dividends: 156, buybacks_net: 159, equity_end: 1205, d_and_a: 64, capex: 33, sbc: 53, interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 6461, net_income: 599, dividends: 171, buybacks_net: 288, equity_end: 1381, d_and_a: 54, capex: 37, sbc: 56, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 7238, net_income: 658, dividends: 189, buybacks_net: 320, equity_end: 1569, d_and_a: 49, capex: 61, sbc: 58, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 6393, net_income: 411, dividends: 206, buybacks_net: 255, equity_end: 1588, d_and_a: 54, capex: 46, sbc: 61, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 5796, net_income: 252, dividends: 220, buybacks_net: 276, equity_end: 1378, d_and_a: 53, capex: 56, sbc: 63, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 5379, net_income: 133, dividends: 238, buybacks_net: 92, equity_end: 1276, d_and_a: 52, capex: 53, sbc: 59, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 280   # NORMALIZED OVER THE CYCLE, after stock pay. Net income 2018-25 averaged ~$405M (peak $658M 2022, low $133M 2025;
-                                   # TTM ~$125M). Revenue mid-cycle ~$6.0B x ~4.7% net margin = ~$280M, below the 2018-23 run-rate because
-                                   # AI and weaker small-business hiring may lower the ceiling. Capex ~ D&A. [Inference]
+  normalized_owner_earnings: 280   # weighted profit of the three cases in 2029-31, after stock pay. NOT reached before then: 2026 is about $131M.
+                                   # That is why the override below is lower than the tool's own value
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.28
-  growth_1_5: 0.02                 # [Inference] from the normalized base; recovery from today's trough is not counted on top
-  growth_6_10: 0.03
+  tax_rate: 0.30
+  growth_1_5: 0.02
+  growth_6_10: 0.02
   terminal_growth: 0.02
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.95               # [Fact-based] dividends + buybacks > 100% of profit every year 2019-25
+  payout_ratio: 0.95
   holding_years: 5
-  exit_ev_oe: 12                   # [Inference] cyclical staffing on normalized earnings
-  margin_of_safety: 0.40
+  exit_ev_oe: 12
+  intrinsic_value_override: 31.83  # three weighted cases, data/cases_2026-12-30.py: slow climb from today's profit, a one-in-three case without recovery, cash tied up by growth
+  expected_return_override: 0.094  # rate at which the three weighted cases are worth $34.63; 4% weak, 10% base, 14% good
+  margin_of_safety: 0.35           # [Inference] wide range and the AI question, but no debt
   buy_price_override:

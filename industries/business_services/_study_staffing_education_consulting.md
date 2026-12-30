@@ -103,7 +103,7 @@ the deep dive.
 10. **CRA International (CRAI):** passes the 20-cent test; small, 29x.
 
 Backups: **Huron (HURN)**, **Strategic Education (STRA)**, **Laureate (LAUR)**.
-Watch, not now: Robert Half, ManpowerGroup, Kforce, AMN (staffing slump; dividends above earnings at Robert Half), ICF (federal
+(Robert Half: full study 2026-12-30, fair value $32, buy $20.69, see `RHI/research.md`.) Watch, not now: Robert Half, ManpowerGroup, Kforce, AMN (staffing slump; dividends above earnings at Robert Half), ICF (federal
 cuts), UTI, American Public Education, Lincoln Tech, TriNet and Barrett (PEOs; closer to payroll software).
 Too hard: Concentrix, TTEC, Kelly (losses, write-offs).
 
