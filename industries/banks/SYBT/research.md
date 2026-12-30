@@ -16,6 +16,8 @@
 > assumption we chose. USD millions unless noted. ROA = return on assets: profit divided by everything the bank owns. Per-share figures are after the
 > 3-for-2 split of 2016. Measured the same way as the City Holding, First Financial and Lakeland studies (`../second_look_LKFN_FFIN_2026-12-30.md`), with a full share of bad years in the
 > loan losses from the start. Sums: `data/roa_and_cases_2026-12-30.py`. Section 8 lists what we could not check.
+>
+> Claude Doc: https://claude.ai/artifact/LxpMPUh8FuFix1SEG9ioLC
 
 ## 0. The answer in short
 

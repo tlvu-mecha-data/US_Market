@@ -8,3 +8,5 @@
 **Where to find things (SEC, CIK 835324):** 10-Q Sep 2026 is 0000835324-26-000004; 10-K FY2025 is 0001437749-26-005830; proxy 2026 is 0001437749-26-007879; Q3 2026 release is in 0001171843-26-006885; Field & Main deck and call are from January 27-28, 2026. FDIC certificate 258.
 
 **To check next time:** loans late 30 days or more ($51M in Sep 2026), loans not paying ($20.0M), watched loans ($94.4M), the margin (3.88%), whether total assets were under $10B at year-end, costs without deal costs ($63.4M a quarter), wealth fees and net new business, first use of the 1M-share buyback, any new purchase.
+
+**Claude Doc:** https://claude.ai/artifact/LxpMPUh8FuFix1SEG9ioLC (made 2026-12-30). Read it before changing it, and keep any edits made by hand.
