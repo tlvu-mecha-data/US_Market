@@ -2,6 +2,20 @@
 
 
 
+## 2026-12-30 — BSVN (Bank7 Corp.) — full study (Duet), small quality list: Watch, good but not very good bank, buy $34.48 → $31.85, wait
+
+- Two verdicts: a good business; at $51.05 (Dec 29 close) wait. Fair value $49 (weak $26, base $55, good $77), MOS 35%. About 10% a year at today's price if we are right. Don't pay full fair value for it, and don't buy at any price before the March 2027 annual report shows the controls fixed.
+- Why it is good: ROA 2.15% a year in 2016-25, taxed and without one-time items (First Financial 1.80%, City Holding 1.67%, BancFirst 1.49%, US 1.11%); second of 31 banks, behind MetroCity's boom years. Loans pay 7.9%, costs take 40% of income.
+- Why not very good: 1.05% in 2008-12 as a tiny bank, so no real test; loan losses about twice the better rivals'; two oil borrowers caused about $24M of $24.6M lost since 2019; 20 largest borrowers may owe about 2.6 times equity.
+- Biggest doubt: the new auditor found eight control failures for 2025, insider dealings among them. The 2024 report said insiders had no loans; they had $10.8M. Not fixed at September 30, 2026.
+- The purchase of Century Bank (Nov 1, $149.4M): the owners were in receivership, not the bank. Tangible value per share down about 18%, core capital from 15.2% to about 9% [Inference]. It earns about 8.8% on its price with three quarters of the savings, so it lowers our base value by about $5.
+- The oil wells taken in 2023 paid back their own $16.5M cost and about $3.7M more, not the $16.5M loan loss.
+- Lesson: take tax off a bank that paid none before comparing its ROA.
+- Lesson: read the auditor's letter on controls; insider loans "none" can be wrong.
+- Lesson: redo tangible value from the final purchase accounting, not from the deal deck.
+- To learn from: if the controls pass in March and Century's savings arrive with losses near 0.25%, this was too careful; that is worth about $77.
+- Review: Q4 results, about January 14, 2027; annual report, mid-March 2027.
+
 ## 2026-12-30 — NMIH (NMI Holdings) — full study (Duet), small quality list: Watch, good but not very good business, buy $30.19 → $27.31, wait
 
 - Two verdicts: a good business; at $37.87 (Dec 29 close) wait. Fair value $42.02 (weak $24.34, base $42.32, good $59.10), MOS 35%. About 10.7% a year at today's price if we are right. Don't pay full fair value for it.

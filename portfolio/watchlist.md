@@ -460,7 +460,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BCSF](../industries/asset_managers_brokers/BCSF/research.md) | asset_managers_brokers | neutral | $10.11 | 2026-12-28 | $10.46 | **$6.80** | 48.7% above | 3.3% below | 10.2% | — | P/B 0.63x | 2026-12-25 |
 |  | [TXT](../industries/aerospace_defense/TXT/research.md) | aerospace_defense | neutral | $82.36 | 2026-12-28 | $79.02 | **$55.32** | 48.9% above | 4.2% above | — | 16.7% | EV/OE 17.7x | 2026-12-22 |
 |  | [RJF](../industries/asset_managers_brokers/RJF/research.md) | asset_managers_brokers | neutral | $154.22 | 2026-12-28 | $147.96 | **$103.57** | 48.9% above | 4.2% above | 18.8% | 11.2% | P/B 2.26x | 2026-12-22 |
-|  | [BSVN](../industries/banks/BSVN/research.md) | banks | neutral | $51.36 | 2026-12-28 | $49.25 | **$34.48** | 49.0% above | 4.3% above | 21.9% | 19.5% | P/B 1.79x | 2026-12-23 |
 |  | [LTH](../industries/restaurants_leisure/LTH/research.md) | restaurants_leisure | neutral | $44.02 | 2026-12-28 | $49.20 | **$29.52** | 49.1% above | 10.5% below | -2.9% | — | EV/OE 22.8x | 2026-12-22 |
 |  | [NBTB](../industries/banks/NBTB/research.md) | banks | neutral | $44.82 | 2026-12-28 | $40.07 | **$30.05** | 49.1% above | 11.9% above | 11.0% | 10.5% | P/B 1.20x | 2026-12-22 |
 |  | [SYBT](../industries/banks/SYBT/research.md) | banks | neutral | $65.27 | 2026-12-28 | $58.27 | **$43.70** | 49.3% above | 12.0% above | 14.0% | 20.9% | P/B 1.60x | 2026-12-22 |
@@ -608,6 +607,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [GCBC](../industries/banks/GCBC/research.md) | banks | neutral | $31.73 | 2026-12-28 | $26.40 | **$19.80** | 60.3% above | 20.2% above | 16.8% | 15.1% | P/B 1.89x | 2026-12-23 |
 |  | [MCY](../industries/insurance/MCY/research.md) | insurance | neutral | $73.04 | 2026-12-28 | $65.11 | **$45.58** | 60.3% above | 12.2% above | 10.5% | 126.6% | P/B 1.44x | 2026-12-22 |
 |  | [BBD](../industries/banks/BBD/research.md) | banks | neutral | $2.51 | 2026-12-28 | $2.41 | **$1.57** | 60.3% above | 4.2% above | 12.7% | 17.8% | P/B 0.81x | 2026-12-24 |
+|  | [BSVN](../industries/banks/BSVN/research.md) | banks | neutral | $51.05 | 2026-12-29 | $49.00 | **$31.85** | 60.3% above | 4.2% above | 21.9% | 19.5% | P/B 1.64x | 2026-12-30 |
 |  | [ITIC](../industries/insurance/ITIC/research.md) | insurance | neutral | $226.51 | 2026-12-28 | $201.80 | **$141.26** | 60.4% above | 12.2% above | — | — | P/B 1.46x | 2026-12-23 |
 |  | [TCMD](../industries/medical_devices/TCMD/research.md) | medical_devices | tailwind | $28.87 | 2026-12-28 | $25.70 | **$17.99** | 60.5% above | 12.3% above | — | — | EV/OE 22.1x | 2026-12-23 |
 |  | [SFNC](../industries/banks/SFNC/research.md) | banks | neutral | $17.94 | 2026-12-28 | $14.90 | **$11.18** | 60.5% above | 20.4% above | 3.1% | -93.1% | P/B 0.77x | 2026-12-22 |
