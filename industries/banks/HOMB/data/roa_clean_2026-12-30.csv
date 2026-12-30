@@ -1,0 +1,19 @@
+year,net_income,roa_reported_pct,roa_without_one_time_pct,roa_also_without_purchase_loan_income_pct,roa_also_with_even_loss_charge_pct,set_aside_pct_of_loans,charged_off_pct_of_loans,us_commercial_banks_roa_pct,one_time_items_pre_tax_unless_noted
+2008,10.1,0.39,0.43,,,1.38,0.99,0.13,
+2009,26.8,1.03,1.06,,,0.57,0.44,-0.1,
+2010,17.6,0.55,-0.05,,,2.96,2.54,0.65,
+2011,54.7,1.5,1.31,,,0.16,0.21,0.89,
+2012,63.0,1.58,1.47,,,0.1,0.38,1.0,
+2013,66.5,1.43,1.55,,,0.12,0.35,1.06,
+2014,113.1,1.63,1.65,,,0.45,0.2,1.0,
+2015,138.2,1.68,1.78,1.42,1.39,0.38,0.19,1.03,failed-bank gain +1.6; deal costs -4.8; FDIC loss-share cost -9.4
+2016,177.1,1.85,1.88,1.61,1.51,0.25,0.11,1.03,loss-share exit -3.8; others -0.5
+2017,135.1,1.17,1.6,1.41,1.43,0.43,0.14,0.95,deal costs -25.7; purchase gain +3.8; tax-law change -36.9 after tax. Irma: 32.9 set aside
+2018,300.4,2.06,2.1,1.88,1.64,0.04,0.05,1.35,deal costs -6.0. Lower tax rate from here on
+2019,289.5,1.93,1.94,1.76,1.5,0.01,0.07,1.27,special dividend +3.0; FDIC credit +2.3; insurance tax -3.7 after tax
+2020,214.4,1.33,1.26,1.13,1.42,1.15,0.11,0.72,pandemic loan income about +19; special dividends +10.2; others -4.8
+2021,319.0,1.83,1.59,1.51,1.26,-0.05,0.09,1.23,pandemic loan income about +36; special dividends +12.5; shares +7.2; old losses recovered +5.1
+2022,305.3,1.35,1.67,1.61,1.41,0.44,0.1,1.12,Happy deal costs -49.6 and first-day reserve -58.6; lawsuit +10.0; old losses recovered +6.7
+2023,392.9,1.77,1.79,1.76,1.56,0.08,0.09,1.1,special FDIC charge -13.0; others +5.5
+2024,402.2,1.77,1.77,1.74,1.66,0.33,0.41,1.14,small; hurricanes: 33.4 set aside
+2025,475.4,2.1,2.05,2.03,1.85,0.13,0.02,1.2,special equity income +7.4; shares +2.4; old losses +2.0; debt gain +1.9; others +0.9

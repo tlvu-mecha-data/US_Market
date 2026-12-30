@@ -16,6 +16,21 @@
 - To learn from: if the margin holds above 3.8% through 2027 with losses under 0.10%, this was too careful; that is worth about $75.
 - Review: Q4 2026 results, expected in late January 2027.
 
+## 2026-12-30 — HOMB (Home BancShares) — full study (Duet), small quality list: Watch, good bank one step short of very good, buy $19.49 → $17.25, wait
+
+- Two verdicts: a good business; at $25.62 (Dec 29 close) wait. Fair value $24.65 (weak $15, base $26, good $34), MOS 30%. About 9.7% a year at today's price if held for good. Don't pay full fair value for it.
+- The two claims tested: "sells near fair value" holds (4% above). "Very good" doesn't.
+- Why it is good: ROA 1.72% a year in 2016-25 (Bank OZK 1.93%, First Financial 1.80%, City Holding 1.67%, US 1.11%), 1.64% without one-time items and bought-loan income; costs take 40% of income; 16.7% core capital.
+- Why not very good: 1.01% in 2008-12, and 2010 a small loss without $34.5M of gains on failed banks; 4.6% of loans written off in three years; Texas purchase of 2022 lost 70 people and $47.6M of loans in one quarter; 14 cents per kept dollar; losing deposit share at home; John Allison is 79 and no successor is named.
+- A normal year is $2.02 a share, not $2.44: margin 4.30%, 0.49% of loans lost a year with 2010 and 2020 at full weight.
+- If 2008-10 came back it would cost about $780M in three years against $1.8B of profit before losses. It hurts, it doesn't kill.
+- Biggest doubt: large single loans. One Texas borrower made this year's jump in bad loans; $80.7M of $92.1M came back in November. The parent bought $97M of loans in 2025, and the bank's own reports then show about $92M less than the group, so the disputed loan seems to have been moved out of the bank [Inference].
+- Lesson: compare a bank's own FDIC report with the group's bad loans. A gap can mean a loan sits at the parent.
+- Lesson: read the parent-only accounts at the back of the annual report.
+- Lesson: count profit from failed-bank purchases apart; it hid a losing year.
+- To learn from: if loan losses stay near 0.1% through the apartment and office trouble and a successor is named, this was too careful; that is worth about $34.
+- Review: Q4 results, January 20, 2027.
+
 ## 2026-12-30 — BSVN (Bank7 Corp.) — full study (Duet), small quality list: Watch, good but not very good bank, buy $34.48 → $31.85, wait
 
 - Two verdicts: a good business; at $51.05 (Dec 29 close) wait. Fair value $49 (weak $26, base $55, good $77), MOS 35%. About 10% a year at today's price if we are right. Don't pay full fair value for it, and don't buy at any price before the March 2027 annual report shows the controls fixed.
