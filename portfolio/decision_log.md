@@ -2,6 +2,20 @@
 
 
 
+## 2026-12-30 — SYBT (Stock Yards Bancorp) — full study (Duet), small quality list: Watch, very good bank, buy $43.70 → $39.55, wait
+
+- Two verdicts: a very good bank, a step below City Holding and First Financial and a little ahead of Lakeland; at $65.25 (Dec 29 close) wait. Fair value $56.50 (weak $35, good $75), MOS 30%. About 9% a year at today's price if we are right. About $56 or less is a sensible price for a very long hold, once January results show late loans have stopped rising.
+- Why it is very good: ROA 1.46% a year in 2016-25 (1.47% without one-time items; US banks of $1-10B 1.16%) and 1.20% in 2008-12 (0.29%), worst year 0.95%. No loss year, no government money, dividend kept.
+- Four banks bought since 2019 added 37% more shares, but tangible value per share before bond losses grew 11.6% a year. 18 cents per kept dollar, just under the 20-cent test.
+- Why not the very top: deposits cost the going rate, 41% are above the insured limit, and its share of Louisville deposits hasn't grown without purchases (11.2% then, 10.8% now, bought banks counted in both).
+- A normal year is about $4.37 a share, not $5.19: margin 3.70% (now 3.88%), loan losses 0.30% (now about 0.05%), $9.5M less in card fees after it crosses $10B.
+- Biggest doubt: about half the loans have come since 2021, and late loans doubled to $51M in nine months.
+- Wealth: $8.9B of client money, 44% of fees but 10-14% of profit. A 30% market fall costs about 5% of the bank's profit.
+- Lesson: before praising a bank's local share gain, add back the share its purchases already had.
+- Lesson: a big client-money figure can be a small part of profit; look at the segment note.
+- To learn from: if the margin holds above 3.8% through 2027 with losses under 0.10%, this was too careful; that is worth about $75.
+- Review: Q4 2026 results, expected in late January 2027.
+
 ## 2026-12-30 — BSVN (Bank7 Corp.) — full study (Duet), small quality list: Watch, good but not very good bank, buy $34.48 → $31.85, wait
 
 - Two verdicts: a good business; at $51.05 (Dec 29 close) wait. Fair value $49 (weak $26, base $55, good $77), MOS 35%. About 10% a year at today's price if we are right. Don't pay full fair value for it, and don't buy at any price before the March 2027 annual report shows the controls fixed.

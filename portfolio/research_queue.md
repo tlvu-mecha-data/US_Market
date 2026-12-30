@@ -1964,7 +1964,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-169 | ~~FBK~~ | banks | neutral | US_Market | done | done: Watch, buy $29.33 (from SEC filings) | 2026-12-23 |
 | FM-170 | ~~ECPG~~ | consumer_finance | neutral | Duet | done | Done 2026-12-23: Watch, buy $49.96 (~5%/yr at $99.09 on Dec 22) | 2026-12-23 |
 | FM-171 | ~~FRME~~ | banks | neutral | US_Market | done | done: Watch, buy $25.20 (from SEC filings) | 2026-12-23 |
-| FM-172 | ~~SYBT~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $41.08 (~9%/yr at $65.24 on Dec 22) | 2026-12-23 |
+| FM-172 | ~~SYBT~~ | banks | neutral | Duet | done | Full study of FY2007-26, 2026-12-30 (small quality list): Watch, very good bank, wait. Fair value $56.50 ($35, $56.50, $75), buy $43.70 → $39.55 (30% margin), price $65.25. ROA 1.46% over 2016-25 and 1.20% in 2008-12. Doubts: lending margin highest since 2012, near-zero losses on a young loan book, late loans doubled to $51M. No open order found. `industries/banks/SYBT/` | 2026-12-30 |
 | FM-173 | ~~BUSE~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $16.46 (~10%/yr at $24.36 on Dec 22) | 2026-12-23 |
 | FM-174 | ~~XHR~~ | real_estate | neutral | Duet | done | Done 2026-12-23: Rejected (hotel REIT; cash flow and book per share below 2016) | 2026-12-23 |
 | FM-175 | ~~NWBI~~ | banks | neutral | Duet | done | Done 2026-12-23: Watch, buy $6.92 (~7%/yr at $12.66 on Dec 22) | 2026-12-23 |

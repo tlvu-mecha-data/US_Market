@@ -1,89 +1,48 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = book value per share. All figures after the 3-for-2 split of May 2016. No preferred stock. Fiscal years end Dec 31.
 ticker: SYBT
 name: Stock Yards Bancorp, Inc.
 industry: banks
 type: financial
 status: watch
 too_hard_reason: ''
-risk: low
+risk: medium
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
-notes: 'TTM EPS $5.19 (12.6x), book $40.79/share (1.60x; no preferred stock), dividend ~$1.32 (2.0%). ROE 11.8-17.1% every year 2016-25 (13.9% in 2025). Sept 30, 2026: assets $10.3bn, goodwill and intangibles
-  $281m (tangible book ~$31.7/share), unrealized bond losses $79m. Diluted shares rose from 22.8m (2020) to 29.5m (2025) through share-funded deals. Price is down 26% from a 52-week high of $88.'
+updated: '2026-12-30'
+source: 10-K FY2007-FY2025, 10-Q and release Sep 2026, 2026 proxy, company decks and merger call 2026 (SEC, company site); FDIC call reports and branch data; FDIC, Federal Reserve and Kentucky order lists; Webull price
+notes: 'Full study 2026-12-30 (Duet). Edited by hand; do not regenerate. Very good bank, a step below CHCO and FFIN, a little ahead of LKFN; wait.
+  Book $40.79 at 2026-09-30; tangible $32.08; before bond losses $34.49. No preferred; FHLB $250M, trust preferred $27M.
+  ROA 1.46% a year 2016-25 (1.47% without one-time items), 1.20% in 2008-12. Core capital after all bond losses 11.1%.
+  Normal EPS $4.37 (last 12 months $5.19): margin 3.70% on $9.47B of earning assets, fees $98.5M after the debit-card fee cap from July 2028, costs $250M, loan losses 0.30% of loans (average set aside 2008-25 0.31%), tax 22%. Normal ROA 1.33%.
+  Fair value $56.50 set by hand: growth 6%/5%/3% is paid for on capital before bond losses, half the income from old bonds coming due is counted, plus $0.58 for write-offs of bought customer lists (sums in data/roa_and_cases_2026-12-30.py). At a 9% rate $67.
+  Cases: weak $35, good $75. Margin of safety 30%: loans grew 8-13% a year in 2021-25 and are untested, margin is high, $10B line ahead. A fair price for a very long hold: about $56 or less, after good January results.'
 market:
-  price: 65.27  # USD per share
-  price_date: "2026-12-28"
+  price: 65.25  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 31.07
+  diluted_shares_m: 31.2
 history:
-- year: 2016
-  revenue: null
-  net_income: 1.8
-  dividends: 0.69
-  buybacks_net: null
-  equity_end: 13.88
-- year: 2017
-  revenue: null
-  net_income: 1.66
-  dividends: 0.78
-  buybacks_net: null
-  equity_end: 14.71
-- year: 2018
-  revenue: null
-  net_income: 2.42
-  dividends: 0.92
-  buybacks_net: null
-  equity_end: 16.11
-- year: 2019
-  revenue: null
-  net_income: 2.89
-  dividends: 1.02
-  buybacks_net: null
-  equity_end: 17.97
-- year: 2020
-  revenue: null
-  net_income: 2.59
-  dividends: 1.35
-  buybacks_net: null
-  equity_end: 19.42
-- year: 2021
-  revenue: null
-  net_income: 2.97
-  dividends: 1.1
-  buybacks_net: null
-  equity_end: 25.41
-- year: 2022
-  revenue: null
-  net_income: 3.21
-  dividends: 1.14
-  buybacks_net: null
-  equity_end: 25.99
-- year: 2023
-  revenue: null
-  net_income: 3.67
-  dividends: 1.18
-  buybacks_net: null
-  equity_end: 29.26
-- year: 2024
-  revenue: null
-  net_income: 3.89
-  dividends: 1.22
-  buybacks_net: null
-  equity_end: 31.96
-- year: 2025
-  revenue: null
-  net_income: 4.75
-  dividends: 1.26
-  buybacks_net: null
-  equity_end: 36.49
+- {year: 2015, revenue: null, net_income: 1.65, dividends: 0.64, buybacks_net: null, equity_end: 12.80}
+- {year: 2016, revenue: null, net_income: 1.80, dividends: 0.72, buybacks_net: null, equity_end: 13.88}
+- {year: 2017, revenue: null, net_income: 1.66, dividends: 0.80, buybacks_net: null, equity_end: 14.71}
+- {year: 2018, revenue: null, net_income: 2.42, dividends: 0.96, buybacks_net: null, equity_end: 16.11}
+- {year: 2019, revenue: null, net_income: 2.89, dividends: 1.04, buybacks_net: null, equity_end: 17.97}
+- {year: 2020, revenue: null, net_income: 2.59, dividends: 1.08, buybacks_net: null, equity_end: 19.42}
+- {year: 2021, revenue: null, net_income: 2.97, dividends: 1.10, buybacks_net: null, equity_end: 25.41}
+- {year: 2022, revenue: null, net_income: 3.21, dividends: 1.14, buybacks_net: null, equity_end: 25.99}
+- {year: 2023, revenue: null, net_income: 3.67, dividends: 1.18, buybacks_net: null, equity_end: 29.26}
+- {year: 2024, revenue: null, net_income: 3.89, dividends: 1.22, buybacks_net: null, equity_end: 31.96}
+- {year: 2025, revenue: null, net_income: 4.75, dividends: 1.26, buybacks_net: null, equity_end: 36.49}
 financial:
   bvps: 40.79
-  sustainable_roe: 0.13
-  retention: 0.72
+  sustainable_roe: 0.1071
+  retention: 0.47
+  eps_normalized: 4.37
+  growth_1_5: 0.06
+  growth_6_10: 0.05
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.4
+  exit_pb: 1.39
+  intrinsic_value_override: 56.50  # full study: growth charged on capital before bond losses, half of the bond income still to come, customer-list write-offs added back
   holding_years: 5
-  margin_of_safety: 0.25
+  margin_of_safety: 0.30

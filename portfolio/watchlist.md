@@ -461,7 +461,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RJF](../industries/asset_managers_brokers/RJF/research.md) | asset_managers_brokers | neutral | $154.22 | 2026-12-28 | $147.96 | **$103.57** | 48.9% above | 4.2% above | 18.8% | 11.2% | P/B 2.26x | 2026-12-22 |
 |  | [LTH](../industries/restaurants_leisure/LTH/research.md) | restaurants_leisure | neutral | $44.02 | 2026-12-28 | $49.20 | **$29.52** | 49.1% above | 10.5% below | -2.9% | — | EV/OE 22.8x | 2026-12-22 |
 |  | [NBTB](../industries/banks/NBTB/research.md) | banks | neutral | $44.82 | 2026-12-28 | $40.07 | **$30.05** | 49.1% above | 11.9% above | 11.0% | 10.5% | P/B 1.20x | 2026-12-22 |
-|  | [SYBT](../industries/banks/SYBT/research.md) | banks | neutral | $65.27 | 2026-12-28 | $58.27 | **$43.70** | 49.3% above | 12.0% above | 14.0% | 20.9% | P/B 1.60x | 2026-12-22 |
 |  | [COFS](../industries/banks/COFS/research.md) | banks | neutral | $30.97 | 2026-12-28 | $31.86 | **$20.71** | 49.5% above | 2.8% below | 10.5% | -0.6% | P/B 1.08x | 2026-12-25 |
 |  | [SEIC](../industries/asset_managers_brokers/SEIC/research.md) | asset_managers_brokers | neutral | $100.95 | 2026-12-28 | $89.99 | **$67.49** | 49.6% above | 12.2% above | 27.9% | 74.5% | EV/OE 19.7x | 2026-12-19 |
 |  | [UGI](../industries/utilities/UGI/research.md) | utilities | neutral | $32.63 | 2026-12-28 | $33.55 | **$21.81** | 49.6% above | 2.7% below | 6.2% | -175.7% | P/B 1.36x | 2026-12-22 |
@@ -688,6 +687,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [JAKK](../industries/restaurants_leisure/JAKK/research.md) | restaurants_leisure | neutral | $31.12 | 2026-12-28 | $31.47 | **$18.88** | 64.8% above | 1.1% below | 31.2% | — | EV/OE 12.6x | 2026-12-22 |
 |  | [LYTS](../industries/tech_hardware/LYTS/research.md) | tech_hardware | neutral | $13.64 | 2026-12-28 | $11.82 | **$8.27** | 64.9% above | 15.4% above | — | -5.6% | EV/OE 16.4x | 2026-12-22 |
 |  | [AXP](../industries/payments/AXP/research.md) | payments | tailwind | $306.86 | 2026-12-28 | $286.15 | **$186.00** | 65.0% above | 7.2% above | 36.9% | 45.9% | P/B 6.02x | 2026-12-17 |
+|  | [SYBT](../industries/banks/SYBT/research.md) | banks | neutral | $65.25 | 2026-12-29 | $56.50 | **$39.55** | 65.0% above | 15.5% above | 14.0% | 20.4% | P/B 1.60x | 2026-12-30 |
 |  | [CINF](../industries/insurance/CINF/research.md) | insurance | neutral | $181.18 | 2026-12-28 | $146.33 | **$109.75** | 65.1% above | 23.8% above | 15.5% | 20.7% | P/B 1.72x | 2026-12-22 |
 |  | [PFSI](../industries/consumer_finance/PFSI/research.md) | consumer_finance | neutral | $64.29 | 2026-12-28 | $59.89 | **$38.93** | 65.1% above | 7.3% above | 14.0% | -23.7% | P/B 0.77x | 2026-12-22 |
 |  | [STZ](../industries/beverages/STZ/research.md) | beverages | neutral | $130.92 | 2026-12-28 | $113.25 | **$79.28** | 65.1% above | 15.6% above | 8.7% | — | EV/OE 15.0x | 2026-12-22 |
