@@ -30,6 +30,20 @@
 - Lesson: a normal profit that is years away must be reached year by year in the model, not counted from day one.
 - To learn from: if hours grow 3% or more by late 2027 with a margin above 7%, this was too careful; that is worth about $54.
 - Review: Q4 2026 results, about January 28, 2027.
+## 2026-12-30 — BBSI (Barrett Business Services) — full study (Duet), small quality list: Watch, good but not very good business, buy $20.47 → $13.58, wait
+
+- Two verdicts: a good business; at $27.78 (Dec 29 close) wait. Fair value $20.90 (weak $9.66, base $21.97, good $32.47), MOS 35%. About 8% a year at today's price held for good, if we are right. Don't pay full fair value for it.
+- Not Too hard: outside insurers carry injuries on 86% of the business since July 2021, and its own old claims are 0.4 times equity against 6.9 times in 2014.
+- Biggest doubt: the IRS may refuse up to $54.6M of pandemic wage credits BBSI claimed for clients (26% of equity). BBSI may have to repay. Nothing is set aside, and management did not mention it on the August or November calls.
+- It lost its own hiring-credit case in March 2026 ($11.6M) a month after writing that it expected to win.
+- Not normal: gains from old injury years ($18.7M in 2025, $3.9M in nine months of 2026) and interest ($9.2M). Without both, profit peaked at $45.8M in 2023 and was $43.5M in 2025, 0.62% then 0.48% of billings since 2022.
+- Against rivals: steadier than Insperity and TriNet through 2024-25 and no debt, but workers +0.6% last quarter, and it keeps 24% of gross profit against 31% at TriNet and about 40% at ADP's unit.
+- Kept money: 23 cents a dollar as reported, about 3 cents against a normal year. Fails.
+- Two of the four audit committee members, one of them the chair of it during the fraud, are still there.
+- Lesson: read the litigation note of the newest quarterly report before anything else. The release and the call can be silent about the largest risk.
+- Lesson: when a board sets the profit target 23% under last year's profit, it is telling you what it thinks is normal.
+- To learn from: if the tax claim fades and prices keep outrunning insurance costs, it could be worth about $32 and this was too careful.
+- Review: Q4 2026 results and annual report, late February 2027.
 
 ## 2026-12-30 — WCCB (West Coast Community Bancorp) — full study (Duet), small quality list: Watch, good but not very good bank, buy $40.98 → $37.30, wait
 

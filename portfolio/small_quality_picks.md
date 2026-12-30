@@ -219,7 +219,7 @@ Same method on City Holding gives about $106 against $98 in its full study, so e
 | 7 | MetroCity Bankshares (MCBS), bank | $0.87B | $30.16 | $29 (full study; first $35) | 5% above | ROA 1.49% (2023) | ~25.5M to 28.8M |
 | 8 | Boot Barn (BOOT) | $3.9B | $129.50 | $121 (full study; first $118) | 7% above | ROE 16% (FY2018) | 30.4M (FY2022) to 29.9M |
 | 9 | YETI (YETI) | $2.4B | $32.38 | $29 | 12% above | ROE 17% (2022) | 87M to 73M |
-| 10 | Barrett Business Services (BBSI) | $0.67B | $27.78 | $26 | 7% above | ROE 19% (2021) | ~31M (2019) to 24.0M |
+| 10 | Barrett Business Services (BBSI) | $0.67B | $27.78 | $21 (full study; first $26) | 33% above | ROE 19% (2021) | ~31M (2019) to 24.0M |
 
 [Fact: Webull, company releases and `industries/banks/roa_comparison.md` for price, returns and shares; fair values are ours.]
 
@@ -255,7 +255,7 @@ at the large end of small. Landstar and Cohen & Steers cost more than the 25% ab
    - Weak point: same-store growth fell from 8.4% to 1.4% in four quarters. If western wear is a fashion that passes, growth of 5% gives about $102.
 9. **YETI.** **Full study done 2026-12-30: good, not very good; wait. Fair value $31.75, buy price $22.22. See `industries/apparel_luxury/YETI/research.md`; it replaces the notes below.** 22-32% on equity in 2023-25, no net debt, shares down about 15% since 2024. Columbia 13%, Acushnet 20% with $769M of net debt. [Fact: Webull]
    - Weak point: profit is lower than in 2021. US growth slowed to 3%, the 2026 forecast was cut, inventory is up 22%, and the 2023 recall still costs money ($18M in Q3). [Reference: Finviz]
-10. **Barrett Business Services.** Runs payroll and work-injury cover for small businesses. 19-29% on equity every year, no debt, a quarter fewer shares since 2019. TriNet earns more on
+10. **Barrett Business Services.** **Full study done 2026-12-30: good, not very good; wait. Fair value $20.90, buy price $13.58. The IRS may refuse up to $54.6M of clients' pandemic credits that this page missed. See `industries/business_services/BBSI/research.md`; it replaces the notes below.** Runs payroll and work-injury cover for small businesses. 19-29% on equity every year, no debt, a quarter fewer shares since 2019. TriNet earns more on
     equity but carries $518M of net debt, and its profit has halved since 2023. [Fact: Webull; release]
     - Weak point: trust. The SEC fined it in 2018 for accounting fraud about injury costs, and in 2026 it took an $11.6M charge for wage tax credits that were refused. Injury costs are rising again. It was
       passed over above for the same history; it is back on returns and buybacks, last in line, and the full study should start with the injury reserves.
