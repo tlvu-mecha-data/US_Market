@@ -287,7 +287,7 @@ had full studies: four came out lower than the rough value (Landstar $72 against
 | 6 | Cathay General (CATY), bank | $3.6B | $54.18 | $55 | 1% below | ROA 1.17% (2017) | 80M (2016) to 65.7M |
 | 7 | NMI Holdings (NMIH), mortgage insurer | $2.8B | $37.87 | $45 ($41-48) | 16% below | ROE 16% since 2018 (2020) | 86.9M (2021) to 74.6M |
 | 8 | Academy Sports (ASO) | $3.5B | $58.35 | $57 ($52-61) | 2% above | ROE 19% (FY2025) | 91M (FY2020) to 60.7M |
-| 9 | Hamilton Beach Brands (HBB) | $0.37B | $27.60 | $29 | 5% below | ROE 16% (2025) | ~13.4M, little changed |
+| 9 | Hamilton Beach Brands (HBB) | $0.37B | $27.60 | $25 (full study; first $29) | 10% above | ROE 16% (2025) | ~13.4M, little changed |
 | 10 | Robert Half (RHI) | $3.5B | $34.63 | $36 ($27 without a recovery) | 4% below | ROE 10% (2025) | 119M (2018) to 102M |
 
 1. **RLI:** profit on underwriting for about 30 years in a row [Reference: company]; 14-47% on equity since 2016 except 2017-18; combined ratio 85.9% in nine months. Skyward 17%, W. R. Berkley 15% on equity. Weak point: prices for its lines
@@ -300,7 +300,7 @@ had full studies: four came out lower than the rough value (Landstar $72 against
 6. **Cathay:** ROA 1.43% over ten years, costs 40.6% of revenue, shares down 18%. Weak point: 51% of loans are commercial property; write-offs jumped to $25M in Q3 from three borrowers.
 7. **NMI:** 16-23% on equity since 2018, level with Essent (18% in a middle year) and ahead of MGIC (16%) and Radian (14%); $1.6B spare capital. Weak point: founded after 2008, so never tested by a housing crash; claims doubled in Q3; defaults 1.23% from 1.05%.
 8. **Academy:** 19%+ on equity every year since 2020, a third fewer shares, new $1B buyback. Dick's earns more in a middle year (41%), 16% in its worst, with $2.4B net debt. Weak point: profit fell four years running; same-store sales +0.5%.
-9. **Hamilton Beach:** same $31-39M operating profit every year since 2020, more cash than debt. Weak point: no growth, few big customers, goods from China; Q2 2026 holds a one-time gain.
+9. **Hamilton Beach:** **Full study done 2026-12-30: ordinary, well run; wait. Fair value $25.20, buy price $16.38. See `industries/building_construction/HBB/research.md`; it replaces the notes below.** same $31-39M operating profit every year since 2020, more cash than debt. Weak point: no growth, few big customers, goods from China; Q2 2026 holds a one-time gain.
 10. **Robert Half:** 26-50% on equity in 2020-23, no debt. Weak point: pays out twice its profit; AI may take the office work for good. Left out last time; back only because better names ran out.
 
 Left out: Butterfield (looks cheap at 9x profit, but a $1.8B purchase closing in 2027 changes the bank; look after it closes), National Beverage (36% above fair, fees paid to the founder's company, founder about 90), Farmer Mac (32x leverage), Home BancShares,

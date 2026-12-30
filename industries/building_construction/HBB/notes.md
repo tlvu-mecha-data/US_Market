@@ -1,3 +1,4 @@
 # HBB reading log
 
+- 2026-12-30 (full study, Duet): read by section the 10-Ks FY2017-25, the FY2019 10-K/A, NACCO's 10-Ks FY2008-16, the 10-Qs for 2026, the 10-Q/A for Q1 2025, proxies 2023-26, the 2017 filing and letter, the January 2026 deck and three call transcripts. Fair value $31.20 to $25.20, buy $21.84 to $16.38. The cash forecast for 2026 ($40-50M) leaves the tariff refund OUT (said on both calls), so year-end net cash is about $60M. 2019 price and currency effects are swapped between two reports, unresolved. HealthBeacon's 2024 loss is 5.1 in one note and 4.3 in another. Open: older investor decks (2022, 2024) for unit counts.
 - 2026-12-22: Webull annual income, balance sheet, cash flow 2019-2025, quarters Q4 2025 to Q3 2026, Q3 2026 balance sheet, snapshot (pre_close $28.69); no Webull news. TODO: need Q2 2026 10-Q for the 54% gross margin quarter (likely tariff refund), 10-K for customer concentration and share classes.

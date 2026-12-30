@@ -2,6 +2,19 @@
 
 
 
+## 2026-12-30 — HBB (Hamilton Beach Brands) — full study (Duet), small quality list: Watch, ordinary business, well run, buy $21.84 → $16.38, wait
+
+- Two verdicts: an ordinary business; at $27.60 (Dec 29 close) wait. Fair value $25.20 (squeezed $16, flat $24, base $29, good $39), MOS 35% for a small company with goods from China, two customers at 48% of sales and family control. About 9% a year at today's price.
+- What is good: clean operating profit $29-44M every year since 2017, more cash than debt, better run than Newell's and Spectrum's kitchen units (4.5% margin in 2022 against about 0%).
+- Why it isn't a good business yet: sales $605M in 2016 and $607M in 2025; about 4% fewer goods than in 2015 at prices 3% higher; second US brand by units after years as first; its blender costs $5 more than Walmart's own. Kept money 3 cents a dollar, about 11 without one-time items.
+- Not normal: $36.5M of 2026 profit is a tariff refund. Without it about $30M, down almost a fifth.
+- Biggest doubt: shelf space, with Ninja above and shop brands below.
+- Why the number is lower: the old note took growth as free and counted most of the September cash.
+- Lesson: ten years of "volume" and "price" lines in the 10-K, chained together, show pricing power better than any brand survey.
+- Lesson: read the call before using a cash forecast. The release did not say the 2026 one leaves the refund out; both calls did.
+- To learn from: if goods sold rise in 2027 and 2028 and the margin holds above 7% without refunds, this was too careful; that is worth $29-39.
+- Review: Q4 results, late February to early March 2027; tariff hearing January 25.
+
 ## 2026-12-30 — DORM (Dorman Products) — full study (Duet), small quality list: Watch, good but not very good business, buy $104.01 → $71.33, wait
 
 - Two verdicts: a good business; at $132.35 (Dec 29 close) wait. Fair value $101.90 (bad $65, weak $84, base $110, good $134), MOS 30%. About 8-9% a year at today's price. Don't pay full fair value for it.

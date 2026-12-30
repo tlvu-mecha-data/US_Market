@@ -138,7 +138,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HBAN](../industries/banks/HBAN/research.md) | banks | neutral | $13.48 | 2026-12-28 | $16.54 | **$10.75** | 25.4% above | 18.5% below | 10.8% | 28.7% | P/B 0.99x | 2026-12-25 |
 |  | [FISI](../industries/banks/FISI/research.md) | banks | neutral | $35.21 | 2026-12-28 | $37.42 | **$28.07** | 25.4% above | 5.9% below | 8.6% | 25.8% | P/B 1.14x | 2026-12-23 |
 |  | [RYAN](../industries/insurance/RYAN/research.md) | insurance | neutral | $47.25 | 2026-12-28 | $53.77 | **$37.64** | 25.5% above | 12.1% below | 34.3% | -7.2% | EV/OE 19.9x | 2026-12-22 |
-|  | [HBB](../industries/building_construction/HBB/research.md) | building_construction | neutral | $27.44 | 2026-12-28 | $31.20 | **$21.84** | 25.6% above | 12.1% below | 21.7% | -19.8% | EV/OE 11.1x | 2026-12-22 |
 |  | [EXE](../industries/energy/EXE/research.md) | energy | neutral | $82.36 | 2026-12-28 | $100.86 | **$65.56** | 25.6% above | 18.3% below | 29.0% | -45.6% | EV/OE 11.3x | 2026-12-23 |
 |  | [IBCP](../industries/banks/IBCP/research.md) | banks | neutral | $31.94 | 2026-12-28 | $36.28 | **$25.39** | 25.8% above | 12.0% below | 16.0% | 7.5% | P/B 1.22x | 2026-12-29 |
 |  | [RDN](../industries/insurance/RDN/research.md) | insurance | neutral | $37.62 | 2026-12-28 | $46.00 | **$29.90** | 25.8% above | 18.2% below | 14.8% | 15.9% | P/B 1.05x | 2026-12-22 |
@@ -737,6 +736,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SNA](../industries/industrial_machinery/SNA/research.md) | industrial_machinery | tailwind | $353.64 | 2026-12-28 | $300.62 | **$210.43** | 68.1% above | 17.6% above | 21.1% | 20.4% | EV/OE 18.4x | 2026-12-18 |
 |  | [UTHR](../industries/pharma_biotech/UTHR/research.md) | pharma_biotech | neutral | $561.69 | 2026-12-28 | $514.08 | **$334.15** | 68.1% above | 9.3% above | 18.7% | 24.7% | EV/OE 19.4x | 2026-12-21 |
 |  | [WASH](../industries/banks/WASH/research.md) | banks | neutral | $32.77 | 2026-12-28 | $27.82 | **$19.47** | 68.3% above | 17.8% above | 7.0% | -17.4% | P/B 1.18x | 2026-12-23 |
+|  | [HBB](../industries/building_construction/HBB/research.md) | building_construction | neutral | $27.60 | 2026-12-29 | $25.20 | **$16.38** | 68.5% above | 9.5% above | 21.7% | 3.1% | EV/OE 12.6x | 2026-12-30 |
 |  | [BNY](../industries/asset_managers_brokers/BNY/research.md) | asset_managers_brokers | neutral | $142.05 | 2026-12-28 | $120.34 | **$84.23** | 68.6% above | 18.0% above | 9.4% | 16.4% | P/B 2.43x | 2026-12-22 |
 |  | [RY](../industries/banks/RY/research.md) | banks | neutral | $182.86 | 2026-12-28 | $144.47 | **$108.35** | 68.8% above | 26.6% above | 15.0% | 8.9% | P/B 2.63x | 2026-12-22 |
 |  | [DINO](../industries/energy/DINO/research.md) | energy | headwind | $88.66 | 2026-12-28 | $87.48 | **$52.49** | 68.9% above | 1.3% above | 15.9% | — | EV/OE 10.7x | 2026-12-22 |

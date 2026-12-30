@@ -159,3 +159,5 @@ in this study, and IES is a controlled company. Watsco gets 25% (low risk: distr
   between the 10-year average and today's record]. If data-centre margins prove permanent, contractors' buy prices roughly
   double; that is the main thing to re-check after FY2026 10-Ks.
 - FIX revenue base ($10.5B) is a guess: its TTM revenue tag did not compute cleanly. TODO: check from the Q3 2026 10-Q.
+
+Kitchen appliances: Hamilton Beach against SharkNinja, Helen of Troy, Newell, Spectrum, De'Longhi and SEB (2026-12-30): see [HBB](HBB/research.md), section 6. Full study: ordinary business, well run; buy $16.38, fair value $25.20.

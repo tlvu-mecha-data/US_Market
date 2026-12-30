@@ -7,51 +7,55 @@ industry: "building_construction"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # small appliances made in China; tariffs; Walmart/Amazon concentration [Reference]; Rankin family control
-tailwind: neutral
-updated: "2026-12-22"
-source: "Webull annual statements 2019-2025, quarters Q4 2025-Q3 2026, balance sheets, price. 10-K not read (lean pass)"
-notes: "Deep dive 2026-12-22 (Duet, consumer discretionary lane, group 6). Small kitchen appliances (Hamilton Beach, Proctor Silex) and commercial food-service blenders; Rankin family control via Class B shares [Reference]. Very steady: operating profit $31-39M every year 2020-2025 [Fact, Webull]. Q2 2026 gross margin 54% (normally ~25%) and operating profit $43.2M look one-off, probably tariff refunds; TODO: need 10-Q. Debt cut to $25M, cash $92.5M at 30 Sep 2026 [Fact, Webull]. Filed under building_construction with the other home goods makers (no consumer durables folder)."
+risk: medium               # medium-high: small, goods from China, Walmart + Amazon 48% of sales, family control; MOS 35%
+tailwind: neutral          # US kitchen electrics +4% in 2025, but from price and premium items; units falling
+updated: "2026-12-30"
+source: "10-Ks FY2017-25, NACCO 10-Ks FY2008-16, 10-Qs and calls 2026, 2026 proxy, January 2026 deck; Webull price"
+notes: "Full study 2026-12-30 (Duet): ordinary business, well run, wait. Fair value $25.20 from four weighted cases (data/cases_2026-12-30.py) that charge growth 26 cents per dollar of sales. Normal margin 5.9% (ten-year average). $36.5M of 2026 tariff refund left out of profit. No growth in ten years; slipped from first to second US brand by units."
 
 market:
-  price: 27.44  # USD per share
-  price_date: "2026-12-28"
+  price: 27.60  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 13.46  # Q3 2026 diluted average
+  diluted_shares_m: 13.6         # both classes, plus award shares
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
+  period: "Sep 30 2026, cash moved to an estimated year-end"
   short_term_debt: 0
   long_term_debt: 25.0
-  lease_liabilities: 0
-  cash: 92.5
+  lease_liabilities: 0           # $50M of leases treated as rent
+  cash: 85                       # [Inference] 92.5 at Sep 30 is seasonal; company guides 40-50 of cash flow for 2026 before the refund
   short_term_investments: 0
-  operating_cash_needed: 30   # [Inference] seasonal working capital (inventory peaks before the holidays)
+  operating_cash_needed: 22      # [Guess] for goods bought before the holidays
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: 0        # pension surplus goes to the staff savings plan, not to owners
 
-history:
-  - {year: 2020, revenue: 603.7, net_income: 46.3, dividends: 5.1, buybacks_net: 0, equity_end: 80.1, d_and_a: 3.9, capex: 3.3, sbc: , interest_expense: 2.0, other_adjustments: 0}
-  - {year: 2021, revenue: 658.4, net_income: 21.3, dividends: 5.5, buybacks_net: 0, equity_end: 102.3, d_and_a: 4.9, capex: 11.8, sbc: , interest_expense: 2.9, other_adjustments: 0}
-  - {year: 2022, revenue: 640.9, net_income: 25.3, dividends: 5.8, buybacks_net: 3.0, equity_end: 124.5, d_and_a: 4.9, capex: 2.3, sbc: , interest_expense: 4.6, other_adjustments: 0}
-  - {year: 2023, revenue: 625.6, net_income: 25.2, dividends: 6.1, buybacks_net: 3.1, equity_end: 147.3, d_and_a: 4.4, capex: 3.4, sbc: , interest_expense: 3.0, other_adjustments: 0.5}
-  - {year: 2024, revenue: 654.7, net_income: 30.8, dividends: 6.3, buybacks_net: 14.1, equity_end: 165.9, d_and_a: 4.8, capex: 3.2, sbc: , interest_expense: 0.6, other_adjustments: 8.3}
+history:                         # net income from continuing operations
+  - {year: 2017, revenue: 612.1, net_income: 18.1, dividends: 1.2, buybacks_net: 0, equity_end: 42.0, d_and_a: 4.1, capex: 6.2, sbc: , interest_expense: , other_adjustments: 0}
+  - {year: 2018, revenue: 630.1, net_income: 23.1, dividends: 4.7, buybacks_net: 0, equity_end: 56.8, d_and_a: 4.3, capex: 7.8, sbc: 3.6, interest_expense: , other_adjustments: 0}
+  - {year: 2019, revenue: 611.8, net_income: 15.1, dividends: 4.9, buybacks_net: 6.0, equity_end: 36.3, d_and_a: 4.0, capex: 4.1, sbc: 2.8, interest_expense: , other_adjustments: 0}
+  - {year: 2020, revenue: 603.7, net_income: 24.1, dividends: 5.1, buybacks_net: 0, equity_end: 80.1, d_and_a: 3.9, capex: 3.3, sbc: 4.0, interest_expense: 2.0, other_adjustments: 0}
+  - {year: 2021, revenue: 658.4, net_income: 21.3, dividends: 5.5, buybacks_net: 0, equity_end: 102.3, d_and_a: 4.9, capex: 11.8, sbc: 3.2, interest_expense: 2.9, other_adjustments: 0}
+  - {year: 2022, revenue: 640.9, net_income: 25.3, dividends: 5.8, buybacks_net: 3.0, equity_end: 124.5, d_and_a: 4.9, capex: 2.3, sbc: 3.4, interest_expense: 4.6, other_adjustments: 0}
+  - {year: 2023, revenue: 625.6, net_income: 25.2, dividends: 6.1, buybacks_net: 3.1, equity_end: 147.3, d_and_a: 4.4, capex: 3.4, sbc: 5.4, interest_expense: 3.0, other_adjustments: 0}
+  - {year: 2024, revenue: 654.7, net_income: 30.8, dividends: 6.3, buybacks_net: 14.1, equity_end: 165.9, d_and_a: 4.8, capex: 3.2, sbc: 6.3, interest_expense: 0.6, other_adjustments: 0}
   - {year: 2025, revenue: 606.9, net_income: 26.5, dividends: 6.4, buybacks_net: 9.0, equity_end: 182.8, d_and_a: 5.9, capex: 2.8, sbc: , interest_expense: 0.7, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 30    # UNLEVERED [Inference]. Operating profit ~$37M (2020-2025 range $31-39M; 2026's one-off Q2 left out)
-                                   # x 0.75 after tax = ~$28M + D&A ~$5M - capex ~$3M. Stock pay in operating profit.
+  normalized_owner_earnings: 26.7  # UNLEVERED [Inference]: sales 607 x 5.9% after stock pay x (1 - 25.5% tax), before money for growth
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.02                 # [Inference] sales flat at ~$600-660M since 2019
-  growth_6_10: 0.02
-  terminal_growth: 0.02
+  tax_rate: 0.255
+  growth_1_5: 0.015
+  growth_6_10: 0.015
+  terminal_growth: 0.015
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.80
+  payout_ratio: 0.90
   holding_years: 5
-  exit_ev_oe: 10
-  margin_of_safety: 0.30
+  exit_ev_oe: 11
+  intrinsic_value_override: 25.20  # four weighted cases that charge growth for the money it needs
+  expected_return_override: 0.088  # weighted; 5.1% squeezed, 12.9% good
+  margin_of_safety: 0.35
   buy_price_override:
