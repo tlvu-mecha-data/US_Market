@@ -116,7 +116,7 @@ its deep dive, so the method lines up.
 | GPC | $8.00 | 3% | $118 | $68 | **$68** | $115.74 | 41% |
 | WSO | $11.30 | 6% | $198 | $139 | **$139** (deep dive $139.42) | $276.32 | 50% |
 | FERG | $9.80 | 6% | $172 | $110 | **$110** | $239.01 | 54% |
-| GIC | $2.00 | 4% | $31 | $19 | **$19** | $44.32 | 57% |
+| GIC | $2.00 | 4% | $31 | $19 | **$19** (full study 2026-12-29: $22.41, 20% rule dropped) | $44.32 | 57% |
 | AIT | $10.80 | 7% | $200 | $117 | **$117** | $290.40 | 60% |
 | MSM | $4.60 | 4% | $72 | $45 | **$45** | $115.16 | 61% |
 | WCC | $13.50 | 5% | $223 | $117 | **$117** | $314.74 | 63% |
@@ -159,7 +159,7 @@ Big quality names first, then small/mid growth names:
 Hawkins (HWKN, water-treatment chemicals) is already queued from the chemicals study as row 67h, so it is not repeated here.
 
 **Watch, not now:** RS (metals service centre, steel price cycle; fits `materials` thinking), GIC (family-controlled, kept-$1
-test 3c over 5 years), DSGR (no data yet), EVI (tiny).
+test 3c over 5 years; full study 2026-12-29: good, fair value $32.02, buy $22.41), DSGR (no data yet), EVI (tiny).
 **Later:** GPC after its split into two companies (early 2027). **Too hard:** QXO (losses, acquisitions of Beacon and
 others still being digested), TRNS (mostly calibration services, profit fell to $0.57 EPS in FY2026).
 **Already done:** WSO (building_construction deep dive, Watch at $139.42).

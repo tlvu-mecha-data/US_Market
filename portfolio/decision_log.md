@@ -6688,3 +6688,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: for a contractor paid ahead, compare money tied up with sales over many years. It shows how much of the cash is borrowed from customers.
 - To learn from: if gross margin stays above 32% and orders pass $60M a year, this was too careful; that is worth $60 or more.
 - Review: December quarter results, mid-February 2027.
+
+## 2026-12-29 — GIC (Global Industrial) — full study (Duet), small quality list: Watch, good business, buy $30.79 → $22.41, wait
+
+- Two verdicts: a good business, not a very good one; at $45.96 (close Dec 29) wait. Fair value $32.02 (weak $21, base $32, good $43), MOS 30%. Even the good case is below the price.
+- Why it looks good: no debt, $3-4M of equipment a year, profitable through 2009, $595M of dividends in 2019-25 against $500M of profit, 26% on start equity.
+- The trap: $26.2M of tariff refunds sit in 2026 profit, $0.46 of the $2.36 a share. Without them the stock costs 24x, not 19x, against its own average of about 16x.
+- Against rivals: operating margin 7.6% over seven years; Grainger 13%, Fastenal 20%, MSC 11%. Grainger's Zoro, the closest look-alike, grew 25% last quarter against 10% and now earns more on each sale. Uline is about six times as big.
+- The biggest doubt: why a customer must buy here. No retention figure is published. Without the Indoff purchase, 2019-25 sales grew 4.1% a year, about as fast as prices.
+- Money: Indoff cost $72.6M in 2023 and earns about 7%. Kept money since 2021 raised profit by two cents a share.
+- Control: the Leeds family votes 65% and owns the head office it rents out ($1.2M a year). A cheap offer to go private can't be blocked; no sign of one found.
+- Why the number is lower: the old one took the refund as normal, grew at no cost, and came before the $1.00 special dividend.
+- Lesson: in 2026, look for tariff refunds in every importer's cost of sales before using four-quarter profit.
+- To learn from: if 2027 shows an 8% margin without refunds and volume keeps growing, this was too careful; that is worth $36-40.
+- Review: Q4 2026 results, about late February 2027.

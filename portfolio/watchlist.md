@@ -449,7 +449,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [INDB](../industries/banks/INDB/research.md) | banks | neutral | $69.71 | 2026-12-28 | $63.03 | **$47.28** | 47.5% above | 10.6% above | 7.4% | 6.4% | P/B 0.95x | 2026-12-22 |
 |  | [RDDT](../industries/internet_platforms/RDDT/research.md) | internet_platforms | neutral | $112.08 | 2026-12-28 | $126.63 | **$75.98** | 47.5% above | 11.5% below | -5.0% | — | EV/OE 26.9x | 2026-12-24 |
 |  | [SYK](../industries/medical_devices/SYK/research.md) | medical_devices | tailwind | $299.24 | 2026-12-28 | $289.58 | **$202.70** | 47.6% above | 3.3% above | 16.4% | 23.9% | EV/OE 22.6x | 2026-12-18 |
-|  | [GIC](../industries/business_services/GIC/research.md) | business_services | neutral | $45.47 | 2026-12-28 | $41.05 | **$30.79** | 47.7% above | 10.8% above | 26.4% | 1.5% | EV/OE 18.4x | 2026-12-22 |
 |  | [PGR](../industries/insurance/PGR/research.md) | insurance | neutral | $231.10 | 2026-12-28 | $223.31 | **$156.31** | 47.8% above | 3.5% above | 26.8% | 35.6% | P/B 3.88x | 2026-12-18 |
 |  | [MMS](../industries/business_services/MMS/research.md) | business_services | headwind | $60.75 | 2026-12-29 | $63.19 | **$41.07** | 47.9% above | 3.9% below | 16.7% | 33.3% | EV/OE 11.5x | 2026-12-29 |
 |  | [WTBA](../industries/banks/WTBA/research.md) | banks | neutral | $25.11 | 2026-12-28 | $24.25 | **$16.97** | 48.0% above | 3.6% above | — | — | P/B 1.58x | 2026-12-23 |
@@ -1152,6 +1151,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [PNTG](../industries/healthcare_services/PNTG/research.md) | healthcare_services | tailwind | $34.78 | 2026-12-28 | $24.28 | **$16.99** | 104.7% above | 43.3% above | — | 22.6% | EV/OE 33.6x | 2026-12-22 |
 |  | [BX](../industries/asset_managers_brokers/BX/research.md) | asset_managers_brokers | neutral | $115.25 | 2026-12-28 | $86.57 | **$56.27** | 104.8% above | 33.1% above | 40.5% | — | EV/OE 25.9x | 2026-12-19 |
 |  | [CDW](../industries/it_services/CDW/research.md) | it_services | neutral | $188.68 | 2026-12-28 | $131.48 | **$92.04** | 105.0% above | 43.5% above | 80.2% | 25.6% | EV/OE 20.6x | 2026-12-18 |
+|  | [GIC](../industries/business_services/GIC/research.md) | business_services | neutral | $45.96 | 2026-12-29 | $32.02 | **$22.41** | 105.1% above | 43.5% above | 39.9% | 18.3% | EV/OE 21.6x | 2026-12-29 |
 |  | [LH](../industries/healthcare_services/LH/research.md) | healthcare_services | neutral | $382.61 | 2026-12-28 | $266.24 | **$186.37** | 105.3% above | 43.7% above | 12.2% | -11.9% | EV/OE 23.9x | 2026-12-21 |
 |  | [ALNT](../industries/industrial_machinery/ALNT/research.md) | industrial_machinery | tailwind | $81.33 | 2026-12-28 | $56.47 | **$39.53** | 105.8% above | 44.0% above | 7.6% | -2.8% | EV/OE 24.2x | 2026-12-22 |
 |  | [BALL](../industries/materials/BALL/research.md) | materials | neutral | $65.30 | 2026-12-28 | $45.33 | **$31.73** | 105.8% above | 44.0% above | 37.2% | 12.6% | EV/OE 20.2x | 2026-12-21 |

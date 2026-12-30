@@ -1,52 +1,59 @@
 # Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
-# OE basis: [Inference] net income 2021-25 ~61-79 (ex-2021 one-off gain), TTM ~92 (EPS $2.40 x 38.4M) + depreciation ~8 -
-# capex ~4 = ~90 taken as normal. No debt.
+# Full study FY2007-26, 2026-12-29 (Duet). Reasons: research.md section 7. Cases: data/cases_2026-12-29.py.
 ticker: GIC
 name: Global Industrial Company
 industry: business_services
 type: operating
 status: watch
 too_hard_reason: ''
-risk: low
+risk: medium               # no debt, but thin margin, far bigger rivals, one family holds 65% of votes
 tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements 2020-2025, Sep 2026 balance sheet, Webull price
-notes: Lean deep dive 2026-12-22 (Duet mid/small cap lane, US small-float list). Sells industrial and facility supplies
-  (shelving, carts, tools, janitorial) online and by catalog to businesses; controlled by the Leeds family [Reference]. No
-  debt, $119M cash [Fact].
+updated: '2026-12-29'
+source: Annual reports 2009-25, 10-Q Sep 2026, proxies to 2026, calls and talks to Nov 2026; Webull price and rivals' statements
+notes: "Full study of 2007-26, 2026-12-29 (Duet): buy $30.79 -> $22.41, Watch, good but not very good business. Debt-free seller of shelving, carts and other workplace supplies, family-controlled (65% of votes). Reported profit of $2.36 a share includes about $0.46 of one-time tariff refunds, so the price is ~24x real profit. Operating margin 7.6% on average vs Grainger 13%, Fastenal 20%; Zoro grows faster and now earns more per sale. Indoff (2023, $72.6M) earns ~7% a year. Fair value $32.02 from three weighted cases ($20.89, $31.89, $43.41)."
+
 market:
-  price: 45.47  # USD per share
-  price_date: "2026-12-28"
+  price: 45.96  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 38.4
+  diluted_shares_m: 38.5   # 38.2 on Oct 30, 2026 + ~0.3 options and unvested stock
+
 balance_sheet:
+  period: "30 Sep 2026, less the $1.00 special dividend paid in November (38.2)"
   short_term_debt: 0
   long_term_debt: 0
-  lease_liabilities: 0
-  cash: 119
+  lease_liabilities: 0       # 94.6 of warehouse leases; the rent is already taken out of owner earnings
+  cash: 81.0
   short_term_investments: 0
-  operating_cash_needed: 30
+  operating_cash_needed: 30  # [Guess]
   minority_interest: 0
   non_operating_assets: 0
-history:
-- {year: 2021, revenue: 1063, net_income: 70, dividends: 63, buybacks_net: -6, equity_end: 230, d_and_a: 4, capex: 3, sbc: 0}
-- {year: 2022, revenue: 1166, net_income: 78, dividends: 28, buybacks_net: -2, equity_end: 260, d_and_a: 4, capex: 7, sbc: 0}
-- {year: 2023, revenue: 1274, net_income: 71, dividends: 31, buybacks_net: -2, equity_end: 290, d_and_a: 6, capex: 4, sbc: 0}
-- {year: 2024, revenue: 1316, net_income: 61, dividends: 38, buybacks_net: -3, equity_end: 310, d_and_a: 8, capex: 4, sbc: 0}
-- {year: 2025, revenue: 1379, net_income: 72, dividends: 40, buybacks_net: 5, equity_end: 335, d_and_a: 8, capex: 3, sbc: 0}
+
+history:   # continuing business; share pay from 10-Ks
+- {year: 2018, revenue: 896.9, net_income: 49.5, dividends: 109.3, buybacks_net: 9.1, equity_end: 137.7, d_and_a: 4.5, capex: 4.5, sbc: 0.9}
+- {year: 2019, revenue: 946.9, net_income: 50.0, dividends: 261.6, buybacks_net: 0, equity_end: 175.5, d_and_a: 4.1, capex: 6.9, sbc: 5.4}
+- {year: 2020, revenue: 1029.0, net_income: 64.1, dividends: 134.3, buybacks_net: 7.2, equity_end: 106.8, d_and_a: 4.1, capex: 2.7, sbc: 4.7}
+- {year: 2021, revenue: 1063.1, net_income: 70.1, dividends: 62.5, buybacks_net: 0, equity_end: 153.6, d_and_a: 3.7, capex: 3.4, sbc: 2.9}
+- {year: 2022, revenue: 1166.1, net_income: 78.1, dividends: 27.6, buybacks_net: 0, equity_end: 210.4, d_and_a: 3.9, capex: 7.4, sbc: 4.5}
+- {year: 2023, revenue: 1274.3, net_income: 70.7, dividends: 30.6, buybacks_net: 0, equity_end: 255.2, d_and_a: 6.4, capex: 3.9, sbc: 3.0}
+- {year: 2024, revenue: 1315.9, net_income: 60.7, dividends: 38.4, buybacks_net: 0, equity_end: 281.1, d_and_a: 7.6, capex: 3.8, sbc: 2.8}
+- {year: 2025, revenue: 1379.1, net_income: 72.0, dividends: 40.0, buybacks_net: 9.3, equity_end: 313.2, d_and_a: 7.7, capex: 3.1, sbc: 7.4}
+
 assumptions:
-  normalized_owner_earnings: 90
+  normalized_owner_earnings: 79.5   # [Inference] last four quarters' sales 1,472 x 7.3% (average margin 2017-25) x (1 - 26% tax)
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.05
-  growth_6_10: null
+  tax_rate: 0.26
+  growth_1_5: 0.053
+  growth_6_10: 0.04
   terminal_growth: 0.03
-  discount_rate: 0.1
-  reinvestment_roic: null
-  payout_ratio: 0.9
+  discount_rate: 0.10
+  reinvestment_roic: 0.30           # each new dollar of sales ties up 18 cents and earns ~5.4 cents after tax
+  payout_ratio: 0.8
   holding_years: 5
   exit_ev_oe: 15
-  margin_of_safety: 0.25
+  intrinsic_value_override: 32.02   # three weighted cases, data/cases_2026-12-29.py
+  expected_return_override: 0.078   # base case; 5.8% weak, 9.6% good
+  margin_of_safety: 0.30
   buy_price_override: null

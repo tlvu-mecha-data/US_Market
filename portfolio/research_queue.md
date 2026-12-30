@@ -1220,7 +1220,7 @@ Added 2026-12-22 late evening (IMS-222 onward): profitable US companies in the s
 | IMS-235 | ~~IOSP~~ | materials | neutral | Duet | done | (replaced Dec 25 by DD-IOSP: Watch $39.32) Done 2026-12-22: Watch, buy price $59.74 (price $76.51, ~12.5%/yr) Filing check 12-22: buy $59.74 → $58.32. | 2026-12-22 |
 | IMS-236 | ~~PRLB~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $31.03 (price $79.12, ~-3%/yr) | 2026-12-22 |
 | IMS-237 | ~~GRC~~ | industrial_machinery | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $34.68 (price $68.48, ~5.5%/yr) | 2026-12-22 |
-| IMS-238 | ~~GIC~~ | business_services | neutral | Duet | done | Done 2026-12-22: Watch, buy price $27.54 (price $44.96, ~6.6%/yr) | 2026-12-22 |
+| IMS-238 | ~~GIC~~ | business_services | neutral | Duet | done | Done 2026-12-22, full study 2026-12-29: Watch, good business, buy price $22.41, was $30.79 (price $45.96, fair value $32.02) | 2026-12-29 |
 | IMS-239 | ~~KALU~~ | materials | neutral | Duet | done | Done 2026-12-22: Watch, buy price $13.06 (price $107.60, ~-1%/yr) | 2026-12-22 |
 | IMS-240 | ~~KRP~~ | energy | neutral | Duet | done | Done 2026-12-22: Too hard: oil and gas royalties, loss 2020, heavy unit issuance; no deep dive | 2026-12-22 |
 | IMS-241 | ~~TILE~~ | building_construction | tailwind | Duet | done | Done 2026-12-22: Watch, buy price $17.70 (price $28.26, ~8.5%/yr) Filing check 12-22: buy $17.70 → $16.48. | 2026-12-22 |
