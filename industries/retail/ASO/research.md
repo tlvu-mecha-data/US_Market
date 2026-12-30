@@ -14,6 +14,8 @@
 | Return on start-of-year equity | 18.8% in fiscal 2025, about 18% in 2026 without refunds. 60% in the 2021 boom, 2–11% in 2018–19 if it had paid tax |
 | $ earned per $1 retained | **12 cents (fiscal 2020–25). Fails.** 26 cents if measured from weak 2019; profit has fallen since 2021 |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/WKtaQzweuEexM2AYX8bhUs
+
 > Labels: **[Fact]** company filings, slides and calls · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]**.
 > Fiscal years end around January 31 of the next year: fiscal 2025 ended January 31, 2026. "Same-store sales" counts stores after 13 full months, plus online.
 > The owner's yearly return target was dropped on 2026-12-29, so the buy price is fair value less the margin of safety only.
