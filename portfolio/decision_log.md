@@ -1,6 +1,21 @@
 
 
 
+## 2026-12-29 — IRMD (iRadimed) — full study (Duet), small quality list: Watch, very good business, buy $37.90 → $31.52, wait
+
+- Two verdicts: a very good business; at $87.63 (Dec 29 close) wait. Fair value $45.03 (weak $24.21, base $43.33, good $69.24), MOS 30%. Fair value itself would be a sensible price for this one, if the new pump has no open FDA problem then.
+- Why it is good: only maker of a non-magnetic MRI drug pump sold in the US; sales +14% a year since 2019 without purchases; operating margin 22% to 31%; about 57% on the money in the business; no debt; most profit paid out.
+- Why not a buy: 47x this year's profit after tax. Fair only if profit grows 18% a year for ten years.
+- The biggest doubt: how much of the growth lasts. Pumps were two thirds of growth in 2023-25, helped by refusing service on pumps over seven years old, and all of 2027's comes from the swap. After the 2015-16 rush (FDA backlog, Bayer's customers), pump sales fell 47% and operating profit 88%.
+- New: Medtron AG (Germany) launched a "fully non-magnetic" MRI syringe pump in early 2026. No US clearance found. The 10-K doesn't name it.
+- Management: Roger Susi, 72, holds 34.6%, no successor named; the one hired chief executive lasted ten months.
+- Money: 46 cents per kept dollar 2019-25.
+- Why the number is lower: the old one grew all profit 14% then 7% a year and counted all the cash.
+- Lesson: when a company says "no competition", search for new products by function and in other countries, not by the rivals it names.
+- Lesson: when a replacement cycle drives growth, look for the last one in the old reports and see what came after.
+- To learn from: if stacks of four become normal and are replaced every seven years, $69 was right and this was too careful.
+- Review: Q4 2026 results and 2027 guide, mid-February 2027.
+
 ## 2026-12-29 — ELMD (Electromed) — full study (Duet), small quality list: Watch, good but not very good business, buy $16.60 → $13.34, wait
 
 - Two verdicts: a good business; at $24.79 (Dec 29 close) wait. Fair value $20.53 (weak $9.58, base $21.70, good $29.15), MOS 35%.

@@ -136,7 +136,7 @@ cheapest, but its advantage is the least proven.
 | 4 | Lindsay (LNN) | $0.94B | $92.11 / $56.38 | **Full study done 2026-12-29: good, not great; wait. Fair value $56, buy price $39.47.** Second to Valley in US center pivots, more cash than debt; operating profit no higher than in FY2012-14, and one project customer was 12-13% of sales for two years |
 | 5 | SPS Commerce (SPSC) | $2.7B | $75.31 / $75.43 | **Full study done 2026-12-29: good, not very good; wait. Fair value $70, buy price $48.86.** Links suppliers to retailers, no debt; growth has slowed to ~6% |
 | 6 | Electromed (ELMD) | $0.2B | $24.97 / $27.66 | **Full study done 2026-12-29: good, not very good; wait. Fair value $21, buy price $13.34.** Lung-clearing vests, growing, no debt; new CEO Jan 1, depends on Medicare's price |
-| 7 | iRadimed (IRMD) | $1.1B | $87.89 / $54.15 | Only MRI-safe IV pump; superb business, expensive |
+| 7 | iRadimed (IRMD) | $1.1B | $87.63 / $45.03 | **Full study done 2026-12-29: very good; wait. Fair value $45, buy price $31.52.** Only non-magnetic MRI pump sold in the US, no debt; growth now is mostly old pumps being swapped, and a German rival started in Europe in 2026 |
 | 8 | Global Industrial (GIC) | $1.7B | $45.44 / $41.05 | Debt-free supplier to businesses, 25% on equity; profit barely grew until 2026 |
 | 9 | Oil-Dri (ODC) | $1.0B | $67.42 / $53.22 | Mines its own clay for cat litter and filters; margins slipping |
 | 10 | Napco Security (NSSC) | $1.1B | $31.25 / $23.47 | Alarm radios with monthly fees, no debt; had to correct its books for 2022 |

@@ -194,7 +194,7 @@ GKOS and PRCT (losses). [Fact: Webull prices 2026-12-18]
 | 6 | **DXCM** | Sensor razor-blade; Medicare bidding and quality record |
 | 7 | **LMAT** | Best small/mid on margins; full study done 2026-12-29: wait, growth is mostly price |
 | 8 | **UFPT** | Fast-growing supplier; check customer concentration |
-| 9 | **IRMD** | Niche leader, no debt; set a watch price |
+| 9 | **IRMD** | Niche leader, no debt; full study done 2026-12-29: very good business, twice its fair value |
 | 10 | **UTMD** | Very profitable, no growth; set a price |
 | Later | INSP, TMDX, PODD | After FY2026 10-Ks (short profit record) |
 | Later | WST, EW | Excellent but expensive |
@@ -213,7 +213,7 @@ BAX (net losses in recent years [Fact: Webull]; TODO: need 10-K for causes), BDX
 | ABT | Watch (deep dive 2026-12-18) | $51 (price $103.69) | [research](ABT/research.md) |
 | LMAT | Watch (full ten-year study 2026-12-29) | $39.02 (price $74.13) | [research](LMAT/research.md) |
 | ELMD | Watch (full study 2026-12-29) | $13.34 (price $24.79) | [research](ELMD/research.md) |
-| IRMD | Watch (deep dive 2026-12-18) | $38 (price $87.67) | [research](IRMD/research.md) |
+| IRMD | Watch (full study 2026-12-29) | $31.52 (price $87.63) | [research](IRMD/research.md) |
 | UTMD | Watch (deep dive 2026-12-18) | $31 (price $69.59) | [research](UTMD/research.md) |
 | RMD, BSX, DXCM, UFPT | Queued for deep dive (Duet) | | |
 | INSP, TMDX, PODD, WST, EW | Later deep dive | | |
