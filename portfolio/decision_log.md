@@ -2,6 +2,20 @@
 
 
 
+## 2026-12-30 — WCCB (West Coast Community Bancorp) — full study (Duet), small quality list: Watch, good but not very good bank, buy $40.98 → $37.30, wait
+
+- Two verdicts: a good bank; at $56.94 (Dec 29 close) wait. Fair value $57.39 (weak $37, good $74), MOS 35%. About 10% a year at today's price if we are right. Don't pay full fair value for it.
+- Why it is good: ROA 1.56% over 2016-25 (Plumas 1.63%, Westamerica 1.56%, F&M Lodi 1.47%, CVB 1.45%, Bank of Marin 0.75%, US banks its size 1.16%); 2.12% in 2026, the best of them. Costs take 39% of income. Share of Santa Cruz deposits 6% to 16% since 2010.
+- Why not very good: ROA 0.48% in 2008-12 and about zero in 2008-09. Its margin comes from loans that pay 6.99%, not from the cheapest deposits. Rented property and building loans are 362% of bank capital against a 300% warning line; hotels are 74% of tangible equity.
+- Not normal: income from the 1st Capital purchase ($5.4M in nine months), a loan sale, special dividends, one recovery and a tax credit. Without them 2026 is about 1.8%. A normal year with fair loan losses is $4.62 a share, not $5.49.
+- Its neighbours show the danger: Heritage Oaks lost 1.87% of assets in 2010, Plumas 1.74% in 2009, Heritage Bank of Commerce 3.97% in 2010.
+- What protects it: about $77M a year before losses, more than the $70M that 10% of loans failing would cost.
+- Why the buy price is lower although fair value is higher: the old 25% margin was too thin for a bank above the property line.
+- Lesson: at a new listing, read the registration filing's risk pages. The 362% is only there.
+- Lesson: a strong ten years proves less than it seems. Bank of Marin earned 1.24% in 2008-12 and lost money in 2024-25.
+- To learn from: if a property slump comes and ROA stays above 1%, this was too careful.
+- Review: Q4 2026 results, probably late January 2027.
+
 ## 2026-12-30 — AGM (Farmer Mac) — full study (Duet), small quality list: Watch, good but not very good business, buy $146.60 → $113.85, wait
 
 - Two verdicts: a good business; at $169.66 (Dec 29 close) wait. Fair value $175.16 (weak $100, base $201, good $287, near ruin $15 at 7%), MOS 35%. About 10% a year at today's price if we are right. Don't pay full fair value for it.

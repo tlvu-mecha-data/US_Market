@@ -1,5 +1,5 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. History is PER SHARE on today's share basis (10% stock dividends of 2017 and 2021, 2-for-1 of 2022): net_income = diluted EPS as reported,
+# dividends = paid per share, equity_end = book value per share. No preferred stock, no debt.
 ticker: WCCB
 name: West Coast Community Bancorp
 industry: banks
@@ -8,85 +8,42 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-23
-notes: 'TTM EPS $5.49 (10.2x), book $38.25/share (1.47x; no preferred stock), goodwill $40.1m and intangibles $20.9m, so tangible book ~$32.46 (1.73x). Dividend ~$1.16 (2.1% per Webull yield). ROE 10.5-18.1%
-  every year 2016-25 (14.2% in 2025; TTM about 14%). Diluted shares 11.8m (2016), 12.1m (2019), 8.5m (2020-23), 10.6m (2025); Webull''s older per-share figures look inconsistent (2018 book $27.98 between
-  $10.75 in 2017 and $17.84 in 2019), so the early history is shaky [Inference]. Acquisition costs of $497k in the first nine months of 2025, none in 2026. Sept 30, 2026: assets $2.98bn, loans $2.30bn,
-  deposits $2.56bn, no debt, unrealized/other equity losses $16.2m. Moved from OTCQX to Nasdaq on Sept 16, 2026 after a Form 10 went effective Sept 15, 2026. Risk screen: no going-concern, delisting, reverse-split,
-  auditor-change or regulator items in Webull news, the filing list (only one 10-Q) or the Q3 10-Q excerpt; legal proceedings and nonperforming loans not read; new SEC filer, so little filing history.'
+updated: '2026-12-30'
+source: annual reports and releases 2004-25, Form 10 (Aug 2026), 10-Q Sep 2026 (SEC); FDIC call reports and branch data; FDIC, Federal Reserve and California DFPI order lists; Webull price
+notes: 'Full study 2026-12-30 (Duet). Edited by hand; do not regenerate.
+  Book $38.25, tangible $32.46 at 2026-09-30. Bond losses ($16.2M after tax) are already out of book. No preferred, no debt.
+  ROA of the bank 1.56% a year 2016-25 (1.58% without one-time items), 0.48% in 2008-12; 2.12% in nine months of 2026, about 1.8% without purchase income and one-time gains.
+  Normal EPS $4.62 (last twelve months $5.49): margin 4.75% on $2.84B of earning assets, fees $5.0M, costs $63M without the deposit write-down, loan losses 0.35% of loans (full bad years included), tax 28.9%.
+  Normal ROA 1.63%, within 5% of both ten-year averages. Normal ROE 12.1% on book, 14.3% on tangible.
+  Fair value $57.39 set by hand: growth paid for out of tangible capital, plus $1.88 for loan discount and bond losses still to come back (sums in data/roa_and_cases_2026-12-30.py).
+  Cases: weak $37, good $74. Margin of safety 35%: investor property and building loans 362% of bank capital, hotels 74% of tangible equity, 53% of deposits uninsured, one small quake-prone area, ROA near zero in 2008-09.'
 market:
-  price: 57.31  # USD per share
-  price_date: "2026-12-28"
+  price: 56.94  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 10.52
+  diluted_shares_m: 10.55
 history:
-- year: 2016
-  revenue: null
-  net_income: 0.5519
-  dividends: 0.0094
-  buybacks_net: null
-  equity_end: 8.6965
-- year: 2017
-  revenue: null
-  net_income: 0.6264
-  dividends: 0.0455
-  buybacks_net: null
-  equity_end: 10.746
-- year: 2018
-  revenue: null
-  net_income: 1.0477
-  dividends: 0.0568
-  buybacks_net: null
-  equity_end: 27.9847
-- year: 2019
-  revenue: null
-  net_income: 1.0164
-  dividends: 0.0682
-  buybacks_net: null
-  equity_end: 17.84
-- year: 2020
-  revenue: null
-  net_income: 2.0616
-  dividends: 0.1364
-  buybacks_net: null
-  equity_end: 19.88
-- year: 2021
-  revenue: null
-  net_income: 2.4923
-  dividends: 0.1932
-  buybacks_net: null
-  equity_end: 21.8006
-- year: 2022
-  revenue: null
-  net_income: 3.6238
-  dividends: 0.3875
-  buybacks_net: null
-  equity_end: 23.3184
-- year: 2023
-  revenue: null
-  net_income: 4.1687
-  dividends: 0.61
-  buybacks_net: null
-  equity_end: 27.3635
-- year: 2024
-  revenue: null
-  net_income: 3.2807
-  dividends: 0.69
-  buybacks_net: null
-  equity_end: 31.5428
-- year: 2025
-  revenue: null
-  net_income: 4.7575
-  dividends: 0.82
-  buybacks_net: null
-  equity_end: 35.9473
+- {year: 2015, revenue: null, net_income: 1.03, dividends: 0.083, buybacks_net: null, equity_end: 8.42}
+- {year: 2016, revenue: null, net_income: 1.21, dividends: 0.083, buybacks_net: null, equity_end: 9.57}
+- {year: 2017, revenue: null, net_income: 1.25, dividends: 0.091, buybacks_net: null, equity_end: 10.75}
+- {year: 2018, revenue: null, net_income: 2.10, dividends: 0.125, buybacks_net: null, equity_end: 12.72}
+- {year: 2019, revenue: null, net_income: 2.03, dividends: 0.136, buybacks_net: null, equity_end: 17.84}
+- {year: 2020, revenue: null, net_income: 2.06, dividends: 0.136, buybacks_net: null, equity_end: 19.88}
+- {year: 2021, revenue: null, net_income: 2.49, dividends: 0.19, buybacks_net: null, equity_end: 21.80}
+- {year: 2022, revenue: null, net_income: 3.62, dividends: 0.39, buybacks_net: null, equity_end: 23.32}
+- {year: 2023, revenue: null, net_income: 4.17, dividends: 0.61, buybacks_net: null, equity_end: 27.36}
+- {year: 2024, revenue: null, net_income: 3.28, dividends: 0.69, buybacks_net: null, equity_end: 31.54}
+- {year: 2025, revenue: null, net_income: 4.76, dividends: 0.82, buybacks_net: null, equity_end: 35.95}
 financial:
   bvps: 38.25
-  sustainable_roe: 0.13
-  retention: 0.78
+  sustainable_roe: 0.121
+  retention: 0.33
+  eps_normalized: 4.62
+  growth_1_5: 0.04
+  growth_6_10: 0.035
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.2
+  exit_pb: 1.4
+  intrinsic_value_override: 57.39  # from the full study; growth paid for out of tangible capital
   holding_years: 5
-  margin_of_safety: 0.25
+  margin_of_safety: 0.35

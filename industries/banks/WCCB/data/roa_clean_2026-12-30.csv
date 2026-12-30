@@ -1,0 +1,22 @@
+year,bank_net_income,roa_reported_pct,net_income_without_one_time,roa_without_one_time_pct,us_banks_1_10bn_roa_pct,california_banks_roa_pct,one_time_items_pre_tax_unless_noted
+2006,2.168,1.88,1.48,1.28,,,old tax losses used +0.7 after tax
+2007,0.98,0.67,0.98,0.67,,,
+2008,0.017,0.01,0.02,0.01,-0.24,-0.2,
+2009,0.203,0.08,0.2,0.08,-0.35,-0.2,small
+2010,1.823,0.65,1.47,0.52,0.18,0.47,bond gains +0.6
+2011,2.429,0.81,1.97,0.66,0.76,0.94,bond gains +0.8
+2012,2.84,0.84,2.84,0.84,1.12,1.01,
+2013,3.312,0.87,3.31,0.87,1.13,1.0,
+2014,4.371,1.01,4.46,1.03,1.04,0.9,seized property -0.1
+2015,5.434,1.1,5.43,1.1,1.03,0.74,
+2016,6.491,1.17,6.46,1.16,0.96,0.84,
+2017,6.758,1.11,8.23,1.35,1.01,0.8,tax-law change -1.5 after tax
+2018,11.38,1.76,11.38,1.76,1.27,1.16,tax rate cut from here on
+2019,12.275,1.6,14.65,1.91,1.26,0.89,Lighthouse merger costs -3.3
+2020,17.55,1.37,17.8,1.39,1.04,0.46,"merger -0.4 (pandemic loan income not published, left in)"
+2021,21.274,1.33,13.82,0.86,1.34,0.97,pandemic loan income about +10.5 [our estimate from quarterly figures]
+2022,30.944,1.76,29.17,1.66,1.27,0.85,pandemic loan income about +2.5 [our estimate]
+2023,35.278,2.01,35.28,2.01,1.12,0.08,"small, about zero together"
+2024,30.631,1.58,38.83,2.0,1.09,0.95,1st Capital costs and first-day reserve -15.2; discount income on bought loans +3.8
+2025,52.27,1.91,45.67,1.67,1.25,1.05,discount income on bought loans +9.8; merger costs -0.5
+2026,46.526,2.12,39.9,1.82,1.46,,discount income +5.4; loans sold +0.9; special dividends +0.5; old loan recovered +1.2; tax credit +0.9 after tax

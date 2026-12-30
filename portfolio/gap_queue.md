@@ -539,7 +539,7 @@ Thin trading: average daily dollar volume under $50K over the 4 weeks to Dec 18 
 | G-0525 | ~~CWBC~~ | Community West Bancshares | banks | 590 | 184 | yes | 6,693K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $13.99 |
 | G-0526 | MOBI | Mobia Medical, Inc. | medical_devices | 589 | 32 | no | 5,391K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0527 | TRXB | TRex Bio, Inc. | pharma_biotech | 588 |  | no | 4,642K | yes |  |  | Duet | done (HC small lane, Too hard) |
-| G-0528 | ~~WCCB~~ | West Coast Community Bancorp | banks | 587 | 145 | yes | 22,648K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $33.77 |
+| G-0528 | ~~WCCB~~ | West Coast Community Bancorp | banks | 587 | 145 | yes | 22,648K |  |  |  | Duet | done: full study 2026-12-30: Watch, buy $37.30 |
 | G-0529 | OIO | OIO Group | business_services | 585 | 145 | no | 210K |  |  |  | Duet | done (HC small lane, Too hard) |
 | G-0530 | ~~CRD-A~~ | CRAWFORD & CO | insurance | 583 | 1,300 | yes | 751K |  |  |  | Duet (mid/small financials lane) | done: Watch, buy $2.47 |
 | G-0531 | ARRY | Array Technologies, Inc. | electrical_equipment | 582 | 1,122 | no | 32,240K |  |  |  | Duet | done: Too hard |
