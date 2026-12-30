@@ -14,6 +14,8 @@
 | Return on start-of-year equity | 26% in 2025, 24% in 2024; 40% average 2021–25, flattered because special dividends shrank the equity |
 | $ earned per $1 retained | 18–26 cents counting from 2019–20, about half a cent since 2021. Fails |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/Eq4p5bxwsCc9zQEtMhaMbQ
+
 > Labels: **[Fact]** company filings and calls · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]**.
 > Rivals' numbers are Webull's copy of their statements. The yearly return target was dropped on 2026-12-29, so the buy price is fair value less the margin of safety only.
 
