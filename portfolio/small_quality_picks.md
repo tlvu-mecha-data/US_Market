@@ -139,7 +139,7 @@ cheapest, but its advantage is the least proven.
 | 7 | iRadimed (IRMD) | $1.1B | $87.63 / $45.03 | **Full study done 2026-12-29: very good; wait. Fair value $45, buy price $31.52.** Only non-magnetic MRI pump sold in the US, no debt; growth now is mostly old pumps being swapped, and a German rival started in Europe in 2026 |
 | 8 | Global Industrial (GIC) | $1.7B | $45.44 / $41.05 | Debt-free supplier to businesses, 25% on equity; profit barely grew until 2026 |
 | 9 | Oil-Dri (ODC) | $1.0B | $67.42 / $53.22 | Mines its own clay for cat litter and filters; margins slipping |
-| 10 | Napco Security (NSSC) | $1.1B | $31.25 / $23.47 | Alarm radios with monthly fees, no debt; had to correct its books for 2022 |
+| 10 | Napco Security (NSSC) | $1.1B | $31.25 / $23.47 | **Full study done 2026-12-29: good, not very good; wait. Fair value $27, buy price $19.19.** Fees from a million alarm radios keep 90 cents on the dollar, no debt; locks and alarms earn about nothing alone, Alarm.com launched a rival fire radio in July, founder has sold nearly everything |
 | spare | Espey (ESP) | $0.13B | $43.19 / $42.70 | **Full study done 2026-12-29: good, not very good; wait. Fair value $43, buy price $27.76.** Navy submarine and ship transformers, no debt, 2.7 years of orders; margin near its high, new orders weak |
 
 **Why Amerisafe isn't in the five** (full study since done: `industries/insurance/AMSF/research.md`)**:** returns beat Employers Holdings (17% against 10% a year on start equity, 2017-25; first given here as 18% against 8%), but the lead now rests on releasing old

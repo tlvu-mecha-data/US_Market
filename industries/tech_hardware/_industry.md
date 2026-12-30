@@ -84,7 +84,7 @@ Retained (company) = growth in net income / earnings kept, 5 years; per share = 
 | CTS | 2025 | 541 | 15% | 14% | 9% | 8% | 17% |  | 20c | 4% |  |  |
 | DGII | 2026 | 535 | 15% | 9% | 1% | 6% | 7% | 31c | 13c | 10% | 0.3 | 3% |
 | VICR | 2025 | 453 | 18% | 8% | -3% | 11% | 16% | 45c |  | 7% |  |  |
-| NSSC | 2026 | 202 | 23% | 18% | 7% | 26% | 37% | 28c | 22c | 9% |  | 0% |
+| NSSC | 2026 | 202 | 23% (30% without a lawsuit charge) | 18% | 7% | 26% | 37% | 28c | 22c | 9% |  | 0% |
 
 ## 3. Deep dives (2026-12-18, lean)
 
@@ -101,7 +101,7 @@ Big companies first (AAPL, CSCO, APH, MSI, ANET, GRMN, KEYS), then small and mid
 | KEYS | $150 | **$105** | $330.58 | 38.3x | -5.8% | 30% | Cyclical test equipment |
 | FN | $272 | **$163** | $393.01 | 36.3x | -0.2% | 40% | Optics contract maker, NVIDIA concentration |
 | UI | $320 | **$192** | $786.14 | 49.4x | -9.1% | 40% | Founder owns ~93% |
-| NSSC | $23 | **$16** | $30.72 | 26.7x | 3.6% | 30% | Closest; small, 2022 restatement |
+| NSSC | $27 | **$19** | $31.18 (Dec 29) | 21.0x | 9.1% | 30% | **Full study 2026-12-29:** good, not very good. Radio fees very good, locks and alarms about break-even; the old value missed a one-time $16M lawsuit charge |
 
 **Watch not now:** TEL (good, 18% margins, retained 15c), NTAP, FFIV, LOGI, OLED, ZBRA, CLS, JBL, OSIS, ESE, SN.
 **Too hard:** storage makers WDC, STX, SNDK (boom-bust memory cycle); SMCI (late 10-K and accounting probe 2024, 6% margin

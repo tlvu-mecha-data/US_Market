@@ -136,6 +136,7 @@ UI:
   mos: 0.40
   source: "SEC EDGAR companyfacts 10-Q Q1 FY2027; Webull price"
   notes: "Lean deep dive 2026-12-18. CEO Robert Pera owns ~93% [Reference]."
+# NSSC below is history: replaced by the full study of 2026-12-29 (NSSC/valuation.yaml, edited by hand). Do not regenerate it.
 NSSC:
   name: Napco Security Technologies, Inc.
   status: watch

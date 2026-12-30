@@ -1,6 +1,19 @@
 
 
 
+## 2026-12-29 — NSSC (Napco Security) — full study (Duet), small quality list: Watch, good but not very good business, buy $16.43 → $19.19, wait
+
+- Two verdicts: a good business; at $31.18 (Dec 29 close) wait. Fair value $27.42 (weak $16.43, base $27.71, good $37.84), MOS 30%.
+- Why it looks good: monthly fees from about a million alarm radios keep 90 cents on the dollar and grew 11.5% last quarter; operating margin 13% (fiscal 2019) to 28-30%; no debt, $135M of cash, no purchases. Phone companies are ending copper lines, which pushes buildings to radios.
+- Why not very good: the other half, locks and alarms, earns about nothing alone [Inference], and distributors swing it. Controls over the books failed in five of the years 2017-24.
+- The biggest doubt: Alarm.com's fire radio, launched July 2026 through dealers who already use its app, just as the copper switch enters its last years. The company never says how many radios leave.
+- Management: good use of money (31 cents per kept dollar), but the founder sold from ~16.5% to 1.75%, once days after a quarter whose profit was later cut by more than half. Targets for fiscal 2026 missed by a third on fees. One suit settled ($15M paid), two open.
+- Why the number is higher: the old note missed a one-time $16.0M lawsuit charge inside operating profit. It also gave growth away for free, which hid part of it.
+- Lesson: before using "last four quarters" from a data feed, look for one-time lines in each quarter. Here one quarter showed an operating loss.
+- Lesson: when half a company earns the profit, project the halves apart; one growth rate for all of it hides which half is carrying it.
+- To learn from: if fees still grow 11% or more in 2028 with Alarm.com in the market, this was too careful; that is worth about $38.
+- Review: December quarter results, around February 1, 2027.
+
 ## 2026-12-29 — IRMD (iRadimed) — full study (Duet), small quality list: Watch, very good business, buy $37.90 → $31.52, wait
 
 - Two verdicts: a very good business; at $87.63 (Dec 29 close) wait. Fair value $45.03 (weak $24.21, base $43.33, good $69.24), MOS 30%. Fair value itself would be a sensible price for this one, if the new pump has no open FDA problem then.
