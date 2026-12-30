@@ -17,3 +17,6 @@
   "not a shift to broad-based discounting", unit growth pace under review, margin pressure near term).
 - Securities class actions filed after the Oct 2025 drop (several law-firm notices Dec 2025, barchart/businesswire). Status not
   checked. TODO: 10-K Item 3 / 10-Q legal note.
+- 2026-12-29 (Duet): full study. Read the 10-Ks of fiscal 2013-25 by topic, the main parts of fiscal 2025, the 10-Qs of 2026, proxy 2026, slides and calls 2017-26, rivals. Price $48.38. Fair value $61.92 -> $54.09, buy $40.25 -> $35.16: the old value gave growth away for free.
+- Fixed from the old note: no bank loan is drawn; the $129.6m is mostly the new head office. The class action is Singh Family Trust v. Sprouts (D. Ariz., Nov 24, 2025), lead plaintiff named Sep 4, 2026. Controls clean.
+- Watch for: Q4 results and the 2027 forecast in late February 2027; visits and gross margin in the first quarter after the January price cuts (late April or early May 2027); any slowing of openings.

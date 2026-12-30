@@ -1,5 +1,5 @@
-# Input for tools/valuation.py
-# Units: USD millions unless noted. Price: USD per share. Shares: millions, diluted.
+# Input for tools/valuation.py. USD millions; price USD/share; shares millions diluted.
+# Full study of fiscal 2015-26, 2026-12-29 (Duet). Reasons: research.md section 9. Cases: data/cases_2026-12-29.py.
 
 ticker: "SFM"
 name: "Sprouts Farmers Market"
@@ -7,59 +7,57 @@ industry: "retail"
 type: operating            # operating (EV/OE) | financial (banks, insurers, brokers: P/B-ROE)
 status: watch              # researching | watch | hold | too_hard | rejected
 too_hard_reason: ""
-risk: medium               # medium-high: comps negative, price cuts from Jan 2027, CEO change, 2024-25 profit boosted by one-offs; MOS set to 35% below
+risk: medium               # medium-high: price cuts of unknown size from Jan 2027, new CEO, fixed rents; MOS 35%
 tailwind: neutral
-updated: "2026-12-18"
-source: "Webull annual statements FY2016-FY2025 and quarterly FY2026; checked against Sprouts' Q4/FY2025 release (2026-02-19, investors.sprouts.com) and the Q3 2026 8-K Ex. 99.1 (sec.gov, 2026-10-28). SEC EDGAR companyfacts not reachable from the Duet workspace."
-notes: "Deep dive 2026-12-18 (Duet thread). 52/53-week fiscal year ending late Dec/early Jan; FY2026 has 53 weeks (extra week ~$190m sales, ~$20m EBIT, $0.16 EPS per the Q3 2026 release). Operating lease liabilities ($1,860m at FY2025 end) are NOT counted as debt because rent is already inside operating income. Webull FY2017 net income includes $18.7m of extra items."
+updated: "2026-12-29"
+source: "Sprouts 10-Ks fiscal 2013-25, 10-Qs to Sep 2026, proxy 2026, investor slides and calls to Oct 28, 2026; Webull price and rivals' statements"
+notes: "Full study of fiscal 2015-26, 2026-12-29 (Duet): buy $40.25 -> $35.16, Watch, good but not very good business. Best operating margin of the listed grocers (7.8% in 2025) and 18-20% on all its money with leases counted, but same-store sales went from +11.7% to -0.9% and visits fell 3.3% last quarter. From 2015 to 2019 it added 123 stores and its profit fell. Price cuts start in January under a new CEO; the company gives no size. New stores earn about 34% on paper, about 4-12% after tax, wear and the sales they take from older stores [Inference]. Store leases $2.1B, not counted as debt because rent is inside operating profit, plus $1.18B of rents signed for stores not open yet. Fair value $54.09 from three weighted cases ($36.27, $53.95, $75.73)."
 
 market:
-  price: 49.36  # USD per share
-  price_date: "2026-12-28"
+  price: 48.38  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 93.7   # Q3 2026 weighted-average diluted (Webull); 92.7m outstanding 27 Sep 2026
+  diluted_shares_m: 92.83   # 92.23 outstanding (Webull, after October buybacks) + ~0.60 unvested stock and options [Inference]
 
 balance_sheet:
-  period: "Q3 2026 (27 Sep 2026)"
+  period: "27 Sep 2026, less $30M spent on shares in October"
   short_term_debt: 3.5
-  long_term_debt: 129.6    # revolver draw + finance leases (8-K: $129.6m; $600m revolver otherwise undrawn)
-  lease_liabilities: 0     # operating leases left out on purpose (rent already in EBIT)
-  cash: 228.7
+  long_term_debt: 129.6    # new head office ($118.6m) and small finance leases; no bank loan
+  lease_liabilities: 0     # store leases ($2,102m) left out on purpose: rent is already in operating profit
+  cash: 198.7
   short_term_investments: 0
-  operating_cash_needed: 180   # ~2% of sales
+  operating_cash_needed: 150   # [Guess]
   minority_interest: 0
   non_operating_assets: 0
 
-# history: Webull annual statements. buybacks_net = net stock repurchased less issued (cash flow). No dividends paid.
+# history: annual reports and Webull's copy of them. buybacks_net = net stock repurchased less issued (cash flow). No dividends paid.
 history:
-  - {year: 2016, revenue: 4046, net_income: 124, dividends: 0, buybacks_net: 288, equity_end: 673, d_and_a: 80, capex: 182, sbc: , interest_expense: 15, other_adjustments: 0}
-  - {year: 2017, revenue: 4665, net_income: 158, dividends: 0, buybacks_net: 194, equity_end: 651, d_and_a: 97, capex: 199, sbc: , interest_expense: 21, other_adjustments: 0}
-  - {year: 2018, revenue: 5207, net_income: 159, dividends: 0, buybacks_net: 236, equity_end: 589, d_and_a: 111, capex: 177, sbc: , interest_expense: 27, other_adjustments: 0}
-  - {year: 2019, revenue: 5635, net_income: 150, dividends: 0, buybacks_net: 171, equity_end: 582, d_and_a: 123, capex: 183, sbc: , interest_expense: 21, other_adjustments: 0}
-  - {year: 2020, revenue: 6469, net_income: 287, dividends: 0, buybacks_net: -1, equity_end: 881, d_and_a: 127, capex: 122, sbc: , interest_expense: 15, other_adjustments: 0}
-  - {year: 2021, revenue: 6100, net_income: 244, dividends: 0, buybacks_net: 186, equity_end: 960, d_and_a: 126, capex: 102, sbc: , interest_expense: 12, other_adjustments: 0}
-  - {year: 2022, revenue: 6404, net_income: 261, dividends: 0, buybacks_net: 195, equity_end: 1046, d_and_a: 127, capex: 124, sbc: , interest_expense: 11, other_adjustments: 0}
-  - {year: 2023, revenue: 6837, net_income: 259, dividends: 0, buybacks_net: 192, equity_end: 1149, d_and_a: 138, capex: 225, sbc: , interest_expense: 13, other_adjustments: 0}
+  - {year: 2016, revenue: 4046, net_income: 124, dividends: 0, buybacks_net: 288, equity_end: 673, d_and_a: 80, capex: 182, sbc: 13.4, interest_expense: 15, other_adjustments: 0}
+  - {year: 2017, revenue: 4665, net_income: 158, dividends: 0, buybacks_net: 194, equity_end: 651, d_and_a: 97, capex: 199, sbc: 14.2, interest_expense: 21, other_adjustments: 0}
+  - {year: 2018, revenue: 5207, net_income: 159, dividends: 0, buybacks_net: 236, equity_end: 589, d_and_a: 111, capex: 177, sbc: 14.5, interest_expense: 27, other_adjustments: 0}
+  - {year: 2019, revenue: 5635, net_income: 150, dividends: 0, buybacks_net: 171, equity_end: 582, d_and_a: 123, capex: 183, sbc: 8.9, interest_expense: 21, other_adjustments: 0}
+  - {year: 2020, revenue: 6469, net_income: 287, dividends: 0, buybacks_net: -1, equity_end: 881, d_and_a: 127, capex: 122, sbc: 14.3, interest_expense: 15, other_adjustments: 0}
+  - {year: 2021, revenue: 6100, net_income: 244, dividends: 0, buybacks_net: 186, equity_end: 960, d_and_a: 126, capex: 102, sbc: 15.9, interest_expense: 12, other_adjustments: 0}
+  - {year: 2022, revenue: 6404, net_income: 261, dividends: 0, buybacks_net: 195, equity_end: 1046, d_and_a: 127, capex: 124, sbc: 16.6, interest_expense: 11, other_adjustments: 0}
+  - {year: 2023, revenue: 6837, net_income: 259, dividends: 0, buybacks_net: 192, equity_end: 1149, d_and_a: 138, capex: 225, sbc: 18.9, interest_expense: 13, other_adjustments: 0}
   - {year: 2024, revenue: 7719, net_income: 381, dividends: 0, buybacks_net: 224, equity_end: 1322, d_and_a: 140, capex: 230, sbc: 28, interest_expense: 5, other_adjustments: 0}
-  - {year: 2025, revenue: 8806, net_income: 524, dividends: 0, buybacks_net: 469, equity_end: 1403, d_and_a: 158, capex: 248, sbc: 31, interest_expense: 2, other_adjustments: 0}
+  - {year: 2025, revenue: 8806, net_income: 524, dividends: 0, buybacks_net: 475, equity_end: 1403, d_and_a: 158, capex: 248, sbc: 31, interest_expense: 2, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 355   # UNLEVERED. Built in research.md §6: FY2026 52-week revenue ~$9.0B x normal EBIT margin
-                                   # 5.25% (FY2021-23 5.1-5.6%; FY2016-19 3.9-5.3%; FY2024-25 6.5-7.8% helped by egg prices,
-                                   # King Soopers strike, health-food boom) = $473m x (1 - 24.5% tax) = $357m.
-                                   # SBC (~$31m) already inside EBIT. Capex above D&A is new stores (growth); maintenance ~ D&A.
+  normalized_owner_earnings: 367   # [Inference] base case 2027: sales 9,582 x 5.1% x (1 - 25% tax); share pay is inside operating profit
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.245
-  growth_1_5: 0.06                 # [Inference] ~8% more stores a year (42 net new on 504), comps flat to negative, new stores
-                                   # dilute margin at first; company says it will review the pace after the January price reset
-  growth_6_10: 0.04
+  tax_rate: 0.25
+  growth_1_5: 0.07                 # base case profit after 2027; the new stores behind it are charged for in the cases
+  growth_6_10: 0.05
   terminal_growth: 0.025
   discount_rate: 0.10
-  reinvestment_roic:
-  payout_ratio: 0.6                # [Inference] FY2021-25 buybacks ~ free cash flow; at 6% growth ~40% of OE goes to new stores
+  reinvestment_roic: 0.18          # [Inference] from the cases: money for new stores against profit growth
+  payout_ratio: 0.7
   holding_years: 5
-  exit_ev_oe: 14                   # [Guess] grocers ~12-16x; SFM P/E mid-teens before 2024
-  margin_of_safety: 0.35           # medium-high risk
+  exit_ev_oe: 14
+  intrinsic_value_override: 54.09  # three weighted cases, data/cases_2026-12-29.py
+  expected_return_override: 0.107  # base case; 8.3% weak, 13.3% good
+  margin_of_safety: 0.35
   buy_price_override:
