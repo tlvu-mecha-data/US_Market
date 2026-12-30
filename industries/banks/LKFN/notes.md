@@ -8,3 +8,5 @@
 **Where to find things (SEC, CIK 721994):** 10-Q Sep 2026 is 0000721994-26-000079; 10-K FY2025 is 0000721994-26-000018; revised proxy 2026 is 0000721994-26-000036; Q1 2026 deck is in 0000721994-26-000051. FDIC certificate 13102.
 
 **To check next time:** substandard loans ($69.6M in Sep 2026), one-by-one reviewed loans ($65.9M), public deposits and the five largest, running costs, Indianapolis deposits ($692M in June 2026), Fed rate moves.
+
+**Claude Doc:** https://claude.ai/artifact/MfrZTPPGaayuRxfHNmDRG4 (made 2026-12-30). Read it before changing it, and keep any edits made by hand.
