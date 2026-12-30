@@ -211,7 +211,7 @@ Same method on City Holding gives about $106 against $98 in its full study, so e
 | # | Company | Market value | Price | Fair value (rough) | Price against it | Worst year on file | Share count |
 |---|---|---|---|---|---|---|---|
 | 1 | Lakeland Financial (LKFN), bank | $1.3B | $51.87 | $49 (full study; first $54) | 6% above | ROA 1.28% (2017) | ~25.7M to 24.7M |
-| 2 | First Financial Bankshares (FFIN), bank | $3.6B | $25.11 | $24 | 5% above | ROA 1.53% (2023) | 132M (2016) to 143M |
+| 2 | First Financial Bankshares (FFIN), bank | $3.6B | $25.11 | $24 (full study) | 3% above | ROA 1.53% (2023) | 132M (2016) to 143M |
 | 3 | Sprouts Farmers Market (SFM) | $4.5B | $48.38 | $54 (full study; first $57) | 11% below | ROE 23% (2017) | 150M (2016) to 92M |
 | 4 | Landstar System (LSTR) | $5.1B | $150.84 | $120 | 26% above | ROE 12% (2025) | 42.2M (2016) to 33.7M |
 | 5 | Cohen & Steers (CNS) | $3.3B | $63.47 | $49 | 30% above | ROE 29% (2025) | 47.4M (2018) to 51.4M |
@@ -231,7 +231,7 @@ at the large end of small. Landstar and Cohen & Steers cost more than the 25% ab
 1. **Lakeland Financial (Lake City Bank, Indiana).** **Full study done 2026-12-30: very good, a step below City Holding; wait. Fair value $49, buy price $34.32. See `industries/banks/LKFN/research.md`; it replaces the notes below.** ROA 1.51% a year over ten years against 1.08% for the middle bank; 1.58% so far in 2026. Grew without buying banks or adding
    shares, and profit per share doubled ($2.05 to $4.01, 2016-25). Bad loans 0.32%, costs 49.5% of revenue (Q3 2026). [Fact: release; repo]
    - Weak point: mostly business loans in one state. Watch-list loans rose to 3.56% from 3.00% in a year, and one borrower cost $2.8M in Q3. Uninsured deposits not checked.
-2. **First Financial Bankshares (west and central Texas).** ROA 1.80% a year over ten years, never under 1.5%, and 1.66% in 2010-15; 1.93% in Q3 2026. Among the best large records in the US.
+2. **First Financial Bankshares (west and central Texas).** **Full study done 2026-12-30: excellent bank, a step riskier than City Holding; wait. Fair value $24, buy price $17.04. See `industries/banks/FFIN/research.md`; it replaces the notes below.** ROA 1.80% a year over ten years, never under 1.5%, and 1.66% in 2010-15; 1.93% in Q3 2026. Among the best large records in the US.
    The stock is about 1% above its 52-week low. [Fact: release; Webull; repo]
    - Weak point: classified loans up from $253M to $294M in a year, and a borrower's fraud cost $22M in Q3 2025. A former employee was barred for bribery in April 2026
      [Fact: Federal Reserve]; that is about one person, not an order on the bank.

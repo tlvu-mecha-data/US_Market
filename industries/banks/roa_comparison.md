@@ -102,7 +102,7 @@ To refresh: `python3 industries/banks/data/roa_history.py` (downloads, about a m
 | 2 | HOMB | Strong | 1.82% | 1.72% | 1.11% (2017) | 10 of 10 | 1.87% | 2.09% | 1.51% | watch | $18.43 | $25.77 | Duet |
 | 3 | MBIN | Strong | 1.79% | 1.74% | 1.14% (2025) | 10 of 10 | 1.61% | 1.67% |  | too hard |  | $43.80 | Duet |
 |  | CBC | Short | 1.77% | 1.77% | 1.59% (2024) | 2 of 2 | 1.77% | 2.23% |  | watch | $13.29 | $34.12 | Duet |
-| 4 | FFIN | Strong | 1.76% | 1.80% | 1.53% (2023) | 10 of 10 | 1.63% | 1.91% | 1.66% | watch | $17.93 | $25.32 | US_Market |
+| 4 | FFIN | Strong | 1.76% | 1.80% | 1.53% (2023) | 10 of 10 | 1.63% | 1.91% | 1.66% | watch | $17.04 | $25.11 | US_Market, full study Duet |
 | 5 | IBOC | Strong | 1.75% | 1.87% | 1.14% (2016) | 10 of 10 | 2.63% | 2.48% | 1.09% | watch | $40.65 | $58.88 | Duet |
 | 6 | BANF | Strong | 1.68% | 1.54% | 1.03% (2016) | 10 of 10 | 1.69% | 1.77% | 0.92% | watch | $66.83 | $98.03 | Duet |
 | 7 | WAL | Strong, slipping | 1.68% | 1.58% | 1.04% (2024) | 10 of 10 | 1.07% | 1.00% | 0.96% | watch | $52.36 | $63.86 | Duet |

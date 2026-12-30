@@ -126,7 +126,7 @@ Big banks first (JPM, BAC, WFC, USB, PNC), then the best regional and small/mid 
 | IBOC | $71 | **$40.65** | $58.72 (Dec 24) | 1.09x | 11.5% | 30% | Full study 2026-12-25 (was $44.71); no loss year since 2005, deposits at 1.4%, 25% capital, but loans that stopped paying $140M to $337M in nine months (one unnamed affordable-housing borrower group), profit flat since 2023, chief is 83 |
 | ITUB | $5.36 | **$3.49** | $6.97 (Dec 24) | 1.89x | 20.1% (in reais) | 35% | Full study 2026-12-25 (was $5.30); best large bank in Brazil, late loans 2.0%, 19-22% on equity every year but 2020, but the falling real kept dollar profit flat for ten years; bank tax up from April 2027 |
 | USB | $68 | **$40.85** | $53.56 (Dec 24) | 1.69x (1.40x before the bond loss) | 12.8% | 30% | Full study 2026-12-25 (was $40.99); no loss in 2008-09, problem loans falling, but EPS +3.9% a year, 52% uninsured, $6.49 a share of bond losses outside book, card cap risk |
-| FFIN | $24 | **$18** | $25.23 | 1.97x | 12.3% | 25% | ROA 1.8% |
+| FFIN | $24 | **$17.04** | $25.11 (Dec 29) | 1.96x | 9.8% | 30% | Full study 2026-12-30 (was $17.93); ROA 1.80% over ten years and 1.75% in 2008-12, best record in Texas, but $21.6M fraud in 2025, weak loans up 16% in a year, 33% of deposits uninsured and unsecured, new CEO |
 | WFC | $85 | **$56** | $78.40 | 1.34x | 11.3% | 30% | Asset cap lifted 2025 |
 | PNC | $198 | **$138** | $199.09 | 1.27x | 10.5% | 30% | Ordinary ROE |
 | BAC | $47 | none (was $32) | $47.23 (Dec 28) | 1.10x | 9.9% | 30% | **Rejected 2026-12-29**: ROA 0.86% in a middle year, 1%+ in only 3 of 10 years |
@@ -156,5 +156,5 @@ FNB (two court consent orders on fair lending until February 2029, loss on its o
 
 - `type: financial`, two-stage model: eps_normalized = through-the-cycle ROE x today's book per share, growth 4-8%,
   exit P/B 1.1-2.2x set from ROE. Book value is not yet reduced for unrealised losses on held-to-maturity bonds
-  (TODO for BAC, FFIN, CFR: methodology says deduct them; this would lower buy prices, mainly BAC. Done for USB on 2026-12-25).
+  (TODO for BAC, CFR; FFIN checked 2026-12-30, its loss is already in book: methodology says deduct them; this would lower buy prices, mainly BAC. Done for USB on 2026-12-25).
 - Custody banks (BNY, STT, NTRS) are fee businesses; better valued later with asset managers.

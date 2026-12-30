@@ -1,0 +1,19 @@
+year,net_income,roa_reported_pct,net_income_without_one_time,roa_without_one_time_pct,banks_its_size_roa_pct,banks_1_10bn_roa_pct,one_time_items_pre_tax_unless_noted
+2008,53.164,1.74,51.4,1.68,-0.24,-0.24,securities +1.05; student-loan sales +1.68
+2009,53.797,1.72,52.9,1.69,-0.35,-0.35,securities +1.85; student-loan sales +.98; FDIC special fee -1.40
+2010,59.659,1.75,58.4,1.72,0.18,0.18,land taken by the state +1.30 after tax; purchase costs -.45
+2011,68.369,1.78,68.0,1.77,0.76,0.76,securities +.49 (average assets are our estimate)
+2012,74.225,1.75,72.4,1.71,1.12,1.12,securities +2.77
+2013,78.868,1.64,78.8,1.64,1.13,1.13,securities +.15 (Orange purchase costs not published)
+2014,89.559,1.65,93.0,1.71,1.04,1.04,pension -2.91; lawsuit and hail damage -2.39
+2015,100.381,1.61,100.1,1.61,1.03,1.03,securities +.43
+2016,104.774,1.59,104.1,1.58,0.96,0.96,securities +1.27; pension -.27
+2017,120.371,1.72,111.7,1.6,1.01,1.01,tax-law change +7.65 after tax; securities +1.83
+2018,150.638,1.98,151.5,1.99,1.27,1.27,purchase costs -1.75; pension -1.55; securities +1.35
+2019,164.812,2.08,166.3,2.1,1.26,1.26,pension -2.67; securities +.73
+2020,202.034,1.98,187.2,1.84,0.59,1.04,COVID loan income +16.2; purchase costs -4.9; bought-loan income +3.8; securities +3.6
+2021,227.562,1.89,203.9,1.69,1.22,1.34,COVID loan income +26.8; bought-loan income +2.4; securities +.8
+2022,234.475,1.76,230.1,1.73,1.12,1.27,securities +2.1; COVID loans +1.9; bought-loan income +1.5
+2023,198.977,1.55,206.0,1.6,0.85,1.12,bond sales -7.1; FDIC special fee -1.75
+2024,223.511,1.68,223.5,1.68,0.97,1.09,
+2025,253.579,1.76,270.6,1.88,1.04,1.25,fraud by one borrower -21.55

@@ -1,6 +1,21 @@
 
 
 
+
+## 2026-12-30 — FFIN (First Financial Bankshares) — full study (Duet), small quality list: Watch, excellent bank, buy $17.93 → $17.04, wait
+
+- Two verdicts: an excellent bank, a step riskier than City Holding; at $25.11 (Dec 29 close) wait. Fair value $24.34 (weak $15, good $29), MOS 30% (was 25%). Fair value itself is a sensible price for a very long hold, once the weak loans stop rising.
+- Why it is excellent: ROA 1.80% a year in 2016-25 (1.77% without one-time items), never below 1.5%, and 1.75% in 2008-12 when Texas banks earned 0.82%. The lead is cheap deposits and low costs, not dearer loans. Of five Texas rivals only IBOC matches it, and only since 2023.
+- Why not a buy: 3% above fair value. $1.90 a share is normal, not $2.03: the margin is above its ten-year average and there are almost no losses.
+- The biggest doubt: whether the careful lender has changed. Loans grew 10% a year for four years, then a $21.6M fraud by one borrower (2025) and weak loans from $253M to $294M in a year. New CEO since February 2026, from the lending side.
+- Also: 33% of deposits are neither insured nor secured; bond losses of $3.42 a share are already in book value, so the 20% capital ratio flatters.
+- Money: 14 cents per kept dollar. It keeps more capital than it can use and bought no shares while they fell from $36 to $25.
+- The old price (32 times profit in 2021) rested on zero interest rates and COVID income. We don't count on it coming back.
+- Lesson: compare the regulatory capital ratio with bond losses taken off before calling a bank overcapitalized. Here 20% becomes about 15.5%.
+- Lesson: a bank's largest single losses show up in the tables by year of lending before anyone names them.
+- To learn from: if weak loans fall back under $250M in 2027 and the margin passes 4%, $29 was right and this was too careful.
+- Review: fourth-quarter results, about January 21, 2027.
+
 ## 2026-12-29 — SFM (Sprouts Farmers Market) — full study (Duet), small quality list: Watch, good but not very good business, buy $40.25 → $35.16, wait
 
 - Two verdicts: a good business; at $48.38 (Dec 29 close) wait. Fair value $54.09 (weak $36.27, base $53.95, good $75.73), MOS 35%. Don't pay full fair value for it.
