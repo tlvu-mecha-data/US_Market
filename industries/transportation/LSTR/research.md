@@ -15,6 +15,8 @@
 | Return on start-of-year equity | 11.8% in 2025, the worst of twelve years; 20–55% in the eleven before |
 | $ earned per $1 retained | ~7 cents (end of 2015 to now, normal year to normal year). It fails the 20-cent test, but it keeps little: 84% of 2020–24 profit went back to owners |
 
+> Plain-English Claude Doc: https://claude.ai/artifact/LPDEidJXXCKCiZMqCYs6y7
+>
 > Labels: **[Fact]** company filings and calls · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]**.
 > "Truck owner" = Landstar's "BCO": someone who owns a truck and drives it only for Landstar. "Freight margin" = what is left of revenue after truckers and agents are paid (Landstar calls it variable contribution).
 > The owner's yearly return target was dropped on 2026-12-29, so the buy price is fair value less the margin of safety only.
