@@ -2,6 +2,20 @@
 
 
 
+## 2026-12-30 — BANF (BancFirst) — full study (Duet), small quality list: Watch, good bank one step short of very good, buy $66.82 → $58.10, wait
+
+- Two verdicts: a good bank; at $98.66 (Dec 29 close) wait. Fair value $83 (weak $50, base $89, good $113), MOS 30%. About 9% a year if held for good. Don't pay full fair value for it.
+- Why it is good: loan losses of 0.12% a year in 2016-25 and 0.16% in 2008-12, when its rivals lost 0.4% to 2.0%. ROA 1.49% a year in 2016-25 against 1.11% for US banks and 1.32% for Oklahoma's. Largest bank in the state outside its two big cities. Core capital 18.6%, bond losses 1% of equity.
+- Why not very good: ROA about 0.9% for eight years, 2009-16, below the average Oklahoma bank, because near-zero rates took away what its free deposits earn. Clean ROA was 1.17% in 2021. Lower costs and tax mean about 1.2% if that came back.
+- Biggest doubt: US interest rates. One point lower costs about $0.87 a share.
+- Bad loans: one $35M business credit line, borrower not named, explains the rise from $61M to $76M. A $17.8M loan on flats in Edmond is very likely the next loss.
+- Money: 17 cents per kept dollar, because capital piles up as cash. No buybacks 2024 to September 2026; the limit was raised to 1,000,000 shares on December 22.
+- Orders: none open at the Fed or FDIC. A 2023 court order with the Justice Department came with American Bank of Oklahoma. Small, but it is there.
+- Lesson: year-end assets can be too low when a bank sweeps customers' cash off its books. Use daily averages for ROA (1.49%, not 1.54%).
+- Lesson: check the court orders of the banks it buys.
+- To learn from: if the Fed stays at 4% or more and the spare capital goes into buybacks, $113 was right and this was too careful.
+- Review: Q4 results about January 21, 2027; annual report in late February for Spirit Bank's price.
+
 ## 2026-12-30 — TSBK (Timberland Bancorp) — full study (Duet), small quality list: Watch, good bank one step short of very good, buy $31.47 → $27.08, wait
 
 - Two verdicts: a good bank; at $41.11 (Dec 29 close) wait. Fair value $38.69 (weak $27, good $48), MOS 30%. About 9.6% a year at today's price in the base case. Don't pay full fair value for it.

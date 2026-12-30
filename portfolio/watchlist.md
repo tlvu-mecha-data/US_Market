@@ -435,7 +435,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [HLI](../industries/asset_managers_brokers/HLI/research.md) | asset_managers_brokers | neutral | $128.69 | 2026-12-28 | $125.38 | **$87.77** | 46.6% above | 2.6% above | 21.6% | 16.6% | EV/OE 20.2x | 2026-12-19 |
 |  | [ITRN](../industries/business_services/ITRN/research.md) | business_services | neutral | $52.74 | 2026-12-28 | $51.37 | **$35.96** | 46.7% above | 2.7% above | — | — | EV/OE 17.0x | 2026-12-23 |
 |  | [WGO](../industries/autos/WGO/research.md) | autos | headwind | $23.97 | 2026-12-29 | $27.24 | **$16.34** | 46.7% above | 12.0% below | 12.0% | -74.2% | EV/OE 9.8x | 2026-12-29 |
-|  | [BANF](../industries/banks/BANF/research.md) | banks | neutral | $98.03 | 2026-12-28 | $89.10 | **$66.82** | 46.7% above | 10.0% above | 15.5% | 21.7% | P/B 1.65x | 2026-12-22 |
 |  | [CG](../industries/asset_managers_brokers/CG/research.md) | asset_managers_brokers | neutral | $37.15 | 2026-12-28 | $38.95 | **$25.32** | 46.7% above | 4.6% below | 31.6% | 25.1% | EV/OE 16.7x | 2026-12-25 |
 |  | [BWMX](../industries/retail/BWMX/research.md) | retail | headwind | $13.68 | 2026-12-29 | $15.53 | **$9.32** | 46.8% above | 11.9% below | 101.0% | — | EV/OE 8.1x | 2026-12-29 |
 |  | [WRB](../industries/insurance/WRB/research.md) | insurance | neutral | $74.90 | 2026-12-28 | $67.98 | **$50.99** | 46.9% above | 10.2% above | 20.4% | 28.6% | P/B 2.90x | 2026-12-22 |
@@ -754,6 +753,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [SSD](../industries/building_construction/SSD/research.md) | building_construction | neutral | $182.42 | 2026-12-28 | $153.58 | **$107.51** | 69.7% above | 18.8% above | 22.7% | 17.2% | EV/OE 19.7x | 2026-12-22 |
 |  | [CTS](../industries/tech_hardware/CTS/research.md) | tech_hardware | neutral | $61.81 | 2026-12-28 | $52.01 | **$36.41** | 69.8% above | 18.8% above | 11.9% | — | EV/OE 19.7x | 2026-12-22 |
 |  | [FELE](../industries/electrical_equipment/FELE/research.md) | electrical_equipment | tailwind | $101.94 | 2026-12-28 | $85.77 | **$60.04** | 69.8% above | 18.8% above | 15.4% | -1.4% | EV/OE 20.5x | 2026-12-22 |
+|  | [BANF](../industries/banks/BANF/research.md) | banks | neutral | $98.66 | 2026-12-29 | $83.00 | **$58.10** | 69.8% above | 18.9% above | 15.5% | 21.7% | P/B 1.66x | 2026-12-30 |
 |  | [AMG](../industries/asset_managers_brokers/AMG/research.md) | asset_managers_brokers | neutral | $384.55 | 2026-12-28 | $323.49 | **$226.44** | 69.8% above | 18.9% above | 22.7% | 24.7% | EV/OE 16.8x | 2026-12-22 |
 |  | [SCI](../industries/business_services/SCI/research.md) | business_services | neutral | $75.58 | 2026-12-28 | $63.57 | **$44.50** | 69.9% above | 18.9% above | 34.7% | — | EV/OE 19.1x | 2026-12-18 |
 |  | [COLM](../industries/apparel_luxury/COLM/research.md) | apparel_luxury | neutral | $67.08 | 2026-12-28 | $56.40 | **$39.48** | 69.9% above | 18.9% above | 13.9% | — | EV/OE 16.4x | 2026-12-25 |
