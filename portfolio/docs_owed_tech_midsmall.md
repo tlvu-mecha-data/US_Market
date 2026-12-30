@@ -7,7 +7,7 @@ Next Doc to make: **NTCT**. Order: closest to its buy price first (price / buy p
 |---|---|---|---|---|
 | 1 | NTCT | it_services | 1.843 | watch |
 | 2 | BELFA | tech_hardware | 1.866 | watch |
-| 3 | KARO | software | 1.877 | watch |
+| 3 | KARO | software | 1.877 | done Dec 30: Watch, Doc made |
 | 4 | GRND | internet_platforms | 1.879 | watch |
 | 5 | WAY | it_services | 1.888 | watch |
 | 6 | BKTI | tech_hardware | 1.892 | watch |

@@ -2,6 +2,19 @@
 
 
 
+## 2026-12-30 — KARO (Karooooo, owner of Cartrack) — full study (Duet), small quality list: Watch, very good business in a hard country, buy $34.53 → $24.63, wait
+
+- Two verdicts: a very good business; at $58.96 (Dec 29 close) wait. Fair value $37.89 (weak $16, base $38, good $70), MOS 35%. About 8% a year in dollars at today's price if we are right.
+- Why it is very good: 28% operating margin at Cartrack against 18% at Netstar, 4% at PowerFleet and never above 17% at MiX; 31% on start-of-year equity; subscribers up 18%; no share pay; $1.2M a year for all managers and directors.
+- What holds it back: income per subscriber flat in rand for ten years and falling in dollars; every new subscriber costs about R2,800 first; about 19% leave a year (worked out, never published); the rand lost 4-5% a year.
+- Free cash was R100M in the six months to August 2026 after R966M of devices, while R752M of dividends went out and the overdraft grew to R715M.
+- The profit test: if it only replaced lost subscribers it would earn about R36 a share against R32.17 reported. So the five-year device life is not flattering the profit. The company's "9 times" payback leaves out the devices.
+- Fair value as a price: sensible for a long hold near $38 only after free cash is back near R800M a year and the first auditor's check of its controls is clean (about June 2027).
+- Lesson: for a business that pays up front for each customer, count customers, those who leave and the cost of each new one. Growth half as fast took only $7 off the value; a 20% higher cost per customer took $10.
+- Lesson: convert foreign cash year by year at a falling rate. One rate for ever added about $11 a share here.
+- To learn from: if income per subscriber keeps rising 3% or more with cameras and tags, this was too careful.
+- Review: Q3 results, about mid January 2027.
+
 ## 2026-12-30 — RHI (Robert Half) — full study (Duet), small quality list: Watch, good but not very good business, buy $22.85 → $20.69, wait
 
 - Two verdicts: a good business, not very good, with a shrinking lead; at $34.63 (Dec 29 close) wait. Fair value $31.83 (weak $15, base $35, good $54), MOS 35%. About 10% a year at today's price in the base case, 4% in the weak one. Don't pay full fair value for it.

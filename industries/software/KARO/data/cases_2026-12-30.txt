@@ -1,0 +1,54 @@
+FY2026 with no growth, churn 17%: R2976 per new sub, after tax R1175m = R38.0 a share (reported R32.2)
+FY2026 with no growth, churn 19%: R2804 per new sub, after tax R1123m = R36.3 a share (reported R32.2)
+FY2026 with no growth, churn 22%: R2581 per new sub, after tax R1055m = R34.1 a share (reported R32.2)
+weak
+  FY2028: subs  3.43m rev R  6644 new 0.99m cost R 2966 owner R  641 = $  34m
+  FY2029: subs  3.70m rev R  7307 new 0.99m cost R 3029 owner R  876 = $  45m
+  FY2030: subs  3.93m rev R  7854 new 1.00m cost R 3091 owner R 1062 = $  52m
+  FY2031: subs  4.12m rev R  8327 new 1.02m cost R 3203 owner R 1181 = $  56m
+  FY2032: subs  4.29m rev R  8744 new 1.03m cost R 3282 owner R 1301 = $  59m
+  FY2033: subs  4.42m rev R  9094 new 1.03m cost R 3326 owner R 1418 = $  61m
+  FY2034: subs  4.55m rev R  9414 new 1.06m cost R 3477 owner R 1444 = $  60m
+  FY2035: subs  4.64m rev R  9697 new 1.05m cost R 3484 owner R 1561 = $  62m
+  FY2036: subs  4.73m rev R  9940 new 1.07m cost R 3606 owner R 1576 = $  60m
+  FY2037: subs  4.83m rev R 10190 new 1.09m cost R 3734 owner R 1591 = $  58m
+  end-year steady owner R1622, end value $627m = 10.7x, share of value 42%
+  $16.2 a share
+base
+  FY2028: subs  3.55m rev R  6905 new 1.05m cost R 3152 owner R  765 = $  42m
+  FY2029: subs  4.02m rev R  8063 new 1.14m cost R 3497 owner R 1026 = $  54m
+  FY2030: subs  4.46m rev R  9252 new 1.20m cost R 3797 owner R 1334 = $  69m
+  FY2031: subs  4.86m rev R 10426 new 1.25m cost R 4032 owner R 1684 = $  84m
+  FY2032: subs  5.25m rev R 11593 new 1.31m cost R 4344 owner R 1974 = $  96m
+  FY2033: subs  5.61m rev R 12772 new 1.36m cost R 4630 owner R 2289 = $ 108m
+  FY2034: subs  5.95m rev R 13940 new 1.40m cost R 4883 owner R 2624 = $ 120m
+  FY2035: subs  6.25m rev R 15072 new 1.43m cost R 5093 owner R 2976 = $ 132m
+  FY2036: subs  6.50m rev R 16142 new 1.44m cost R 5253 owner R 3338 = $ 144m
+  FY2037: subs  6.69m rev R 17124 new 1.43m cost R 5356 owner R 3703 = $ 155m
+  end-year steady owner R3871, end value $1834m = 11.3x, share of value 55%
+  $37.8 a share
+good
+  FY2028: subs  3.62m rev R  7071 new 1.05m cost R 3047 owner R  964 = $  53m
+  FY2029: subs  4.19m rev R  8565 new 1.19m cost R 3564 owner R 1257 = $  68m
+  FY2030: subs  4.78m rev R 10237 new 1.30m cost R 4000 owner R 1691 = $  90m
+  FY2031: subs  5.35m rev R 12023 new 1.39m cost R 4394 owner R 2208 = $ 115m
+  FY2032: subs  5.94m rev R 13938 new 1.50m cost R 4894 owner R 2705 = $ 138m
+  FY2033: subs  6.54m rev R 16014 new 1.60m cost R 5395 owner R 3275 = $ 163m
+  FY2034: subs  7.06m rev R 18146 new 1.63m cost R 5660 owner R 4046 = $ 198m
+  FY2035: subs  7.56m rev R 20283 new 1.69m cost R 6044 owner R 4733 = $ 227m
+  FY2036: subs  8.01m rev R 22462 new 1.74m cost R 6384 owner R 5473 = $ 257m
+  FY2037: subs  8.41m rev R 24642 new 1.76m cost R 6667 owner R 6259 = $ 288m
+  end-year steady owner R6841, end value $3802m = 12.1x, share of value 62%
+  $70.5 a share
+weighted $37.89
+base, churn 22%: $31.6 (vs 37.8); weighted $31.6
+base, churn 16%: $44.0 (vs 37.8); weighted $43.6
+base, cost per new sub +20%: $28.0 (vs 37.8); weighted $28.1
+base, rand falls 5% a year: $32.2 (vs 37.8); weighted $31.8
+base, rand steady for ten years: $48.6 (vs 37.8); weighted $48.0
+base, discount 10%: $43.7 (vs 37.8); weighted $43.9
+base, discount 12%: $33.2 (vs 37.8); weighted $33.2
+base, income per sub flat: $23.3 (vs 37.8); weighted $23.2
+base, income and cost per sub both flat: $30.3 (vs 37.8); weighted $29.7
+base, margin 58%: $33.5 (vs 37.8); weighted $34.0
+base, growth half as fast: $31.0 (vs 37.8); weighted $30.0

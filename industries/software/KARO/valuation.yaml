@@ -1,6 +1,7 @@
 # Input for tools/valuation.py
-# Units: USD millions unless noted (converted from South African rand at ~17.5 ZAR per USD [Assumption]). Price: USD per share.
-# Shares: millions, diluted.
+# Full study FY2014-27, 2026-12-30 (Duet). Reasons: research.md section 8. Cases: data/cases_2026-12-30.py.
+# Units: USD millions, turned from South African rand at 17.80 per dollar (Dec 28-29, 2026) for EVERY year, so growth and
+# returns here are the rand ones. Dollar growth was about 4-5 points a year lower. Price: USD per share. Shares: millions, diluted.
 
 ticker: "KARO"
 name: "Karooooo Ltd."
@@ -8,51 +9,52 @@ industry: "software"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium-high          # Singapore-listed-in-US owner of Cartrack: vehicle tracking and fleet software sold by subscription,
-                           # mainly in South Africa [Reference]; earnings in rand; founder owns most shares
+risk: medium-high          # 72% of monthly income from South Africa, falling rand, founder with 58% and no named successor, controls never checked by an auditor, cash behind profit while it grows
 tailwind: tailwind
-updated: "2026-12-22"
-source: "Webull annual statements FY2022-FY2026 (February years), cash flow FY2025-FY2026 and Q2 FY2027 balance sheet, in ZAR (data.sec.gov blocked from Duet); Webull price"
-notes: "Deep dive 2026-12-22 (Duet thread, foreign tech and comm listings). Fiscal year ends February. Revenue ZAR 2.75B (FY2022) -> 5.48B (FY2026), +19% a year; GAAP operating profit ZAR 1.41B (FY2026, ~26%). Capex ZAR 1.22B (tracking devices fitted in customers' vehicles) runs above D&A (ZAR 1.01B) because subscriber growth needs new devices; capex equal to D&A treated as upkeep. TTM estimated at ~10% above FY2026. High payout of dividends."
+updated: "2026-12-30"
+source: "20-F FY2026 (business, results, owners, tax, controls and accounts read on sec.gov), release for the quarter to Aug 31, 2026, results releases FY2021-25, Cartrack results FY2016-20, calls of May and Oct 2026; Webull price"
+notes: "Full study FY2014-27, 2026-12-30 (Duet): buy $34.53 -> $24.63, Watch, very good business in a hard country, wait. 2.90m subscribers (+18%), about R166 a month each, flat for ten years; operating margin 26-29%; no share pay. A new subscriber costs about R2,800 up front and about 19% leave a year (worked out). Free cash only R100m in the six months to Aug 2026 after R966m of devices, while R752m of dividends went out; net debt R778m with leases. Fair value $37.89 from three weighted cases ($16.2, $37.8, $70.5) that pay for every new subscriber and let the rand fall 2-4.5% a year. Old value used free growth and one exchange rate."
 
 market:
-  price: 58.73  # USD per share
-  price_date: "2026-12-28"
+  price: 58.96  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 30.9
+  diluted_shares_m: 30.8933   # no options or share awards
 
 balance_sheet:
   period: "Q2 FY2027 (31 Aug 2026)"
-  short_term_debt: 51      # ZAR 895M incl. leases / 17.5
-  long_term_debt: 30       # ZAR 531M incl. leases / 17.5
-  lease_liabilities: 0
-  cash: 37                 # ZAR 649M / 17.5
+  short_term_debt: 43.0      # R764.9M: overdraft 714.6, loans 50.4
+  long_term_debt: 21.0       # R373.8M
+  lease_liabilities: 16.1    # R287.2M
+  cash: 36.4                 # R648.5M
   short_term_investments: 0
-  operating_cash_needed: 15
-  minority_interest: 2.5
+  operating_cash_needed: 0   # net debt taken as it stands
+  minority_interest: 4.7     # R43M in the books + about R40M for the 8.5% of Logistics owned by others
   non_operating_assets: 0
 
 history:
-  - {year: 2022, revenue: 157, net_income: 25.7, dividends: 0, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 200, net_income: 34.1, dividends: 19.5, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 240, net_income: 42.2, dividends: 28.9, buybacks_net: 0, d_and_a: 0, capex: 0, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 261, net_income: 52.6, dividends: 35.6, buybacks_net: 0, d_and_a: 43.6, capex: 61.8, sbc: , interest_expense: 0, other_adjustments: 0}
-  - {year: 2026, revenue: 313, net_income: 56.8, dividends: 35.1, buybacks_net: 0, d_and_a: 57.7, capex: 69.7, sbc: , interest_expense: 0, other_adjustments: 0}
+  - {year: 2021, revenue: 128.7, net_income: 17.9, dividends: 0.0, buybacks_net: 0.0, equity_end: 48.0, d_and_a: 22.4, capex: 29.4, sbc: 0}
+  - {year: 2022, revenue: 154.3, net_income: 25.3, dividends: 0.0, buybacks_net: 0.0, equity_end: 120.8, d_and_a: 27.9, capex: 33.5, sbc: 0}
+  - {year: 2023, revenue: 197.0, net_income: 33.6, dividends: 18.6, buybacks_net: 0.0, equity_end: 149.5, d_and_a: 30.6, capex: 35.2, sbc: 0}
+  - {year: 2024, revenue: 236.3, net_income: 41.5, dividends: 28.1, buybacks_net: 1.2, equity_end: 166.4, d_and_a: 36.4, capex: 52.1, sbc: 0}
+  - {year: 2025, revenue: 256.6, net_income: 51.7, dividends: 34.4, buybacks_net: 0.0, equity_end: 179.9, d_and_a: 37.2, capex: 60.7, sbc: 0}
+  - {year: 2026, revenue: 307.8, net_income: 55.8, dividends: 39.0, buybacks_net: 0.0, equity_end: 184.4, d_and_a: 48.9, capex: 68.5, sbc: 0}
 
 assumptions:
-  normalized_owner_earnings: 65  # UNLEVERED. FY2026 operating profit ZAR 1.41B x ~1.1 for TTM ≈ ZAR 1.55B x (1 - 25% tax)
-                                 # ≈ ZAR 1.16B, less ~ZAR 0.02B minority ≈ ZAR 1.14B ≈ $65M; upkeep capex = D&A [Inference]
+  normalized_owner_earnings: 62.5  # [Inference] FY2026 if it only replaced lost subscribers: R1,123M after tax, less 2.5% for tax on moving cash up = R1,095M, + Logistics about R17M net of others' share; = R1,112M
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.25
-  growth_1_5: 0.13               # [Inference] revenue +19% a year in rand FY2022-FY2026; rand tends to weaken
-  growth_6_10: 0.08
-  terminal_growth: 0.03
-  discount_rate: 0.10
+  tax_rate: 0.27
+  growth_1_5: 0.115              # shown for the record only: the value below comes from the subscriber model
+  growth_6_10: 0.07
+  terminal_growth: 0.02
+  discount_rate: 0.11
   reinvestment_roic:
-  payout_ratio: 0.6              # pays most profit as dividends
+  payout_ratio: 0.65
   holding_years: 5
-  exit_ev_oe: 18                 # [Guess]
+  exit_ev_oe: 14
+  intrinsic_value_override: 37.89   # three weighted cases, data/cases_2026-12-30.py
+  expected_return_override: 0.082   # base case held for good; 4.3% weak, 12.3% good
   margin_of_safety: 0.35
   buy_price_override:
