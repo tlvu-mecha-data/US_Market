@@ -2,6 +2,21 @@
 
 
 
+## 2026-12-30 — LKFN and FFIN — second look (Duet): LKFN fair value $49.03 → $44.40, buy $34.32 → $31.08; FFIN unchanged at $24.34 and $17.04
+
+- A different session tried to prove both studies wrong, with City Holding (CHCO) as the yardstick. Full text: `industries/banks/second_look_LKFN_FFIN_2026-12-30.md`.
+- Both are still very good banks: the FDIC's own 2008-12 figures and a second source for 2021-25 agree with the studies.
+- Both studies had too little for bad loans. They used what is written off in good years; the average set aside in 2008-25, bad years in it, is 0.28-0.29% of loans.
+- Both charged growth on capital after bond losses. Regulators count it before them, so growth costs more. Neither gave credit for old bonds coming due at higher rates.
+- FFIN: these cancel. LKFN: they don't, because it earns 10.6% on that capital (FFIN 13.1%, CHCO 15.2%) and its growth has been nearer 4% than 5%.
+- Missed by the LKFN study: core capital after all bond losses is 10.86%, not 12.2%, and the buyback limit was raised to $90M on November 10.
+- Preference: FFIN over LKFN; CHCO is the safest of the three but costs about a quarter more than its fair value. For a very long hold: FFIN about $24 or less after good January results, LKFN about $41, CHCO about $98.
+- Order lists: FDIC and Federal Reserve clear for all three banks. No public list found for Indiana.
+- Lesson: take "normal" loan losses from the yearly charge over a full cycle, not from write-offs in good years.
+- Lesson: check growth against what a bank earns on capital before bond losses. That figure separates these three better than ROA does.
+- To learn from: if LKFN loses under 0.15% of loans a year through 2028 with no single loss above $10M, $49 was right and this was too careful.
+- Review: both on fourth-quarter results, late January 2027.
+
 ## 2026-12-30 — FFIN (First Financial Bankshares) — full study (Duet), small quality list: Watch, excellent bank, buy $17.93 → $17.04, wait
 
 - Two verdicts: an excellent bank, a step riskier than City Holding; at $25.11 (Dec 29 close) wait. Fair value $24.34 (weak $15, good $29), MOS 30% (was 25%). Fair value itself is a sensible price for a very long hold, once the weak loans stop rising.

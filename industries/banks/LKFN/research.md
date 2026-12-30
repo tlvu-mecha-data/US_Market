@@ -4,18 +4,22 @@
 |---|---|
 | Industry | banks (northern Indiana, growing in Indianapolis) |
 | Exchange | Nasdaq: LKFN |
-| Updated | 2026-12-30 (full study, Duet; replaces the Dec 23 short note) |
+| Updated | 2026-12-30 (full study, Duet; replaces the Dec 23 short note), then a second look the same day |
 | How good is the business | **Very good for a bank, a step below City Holding.** Assets grew more than fivefold since 2003 without buying a bank, costs far below other banks, share of home deposits still rising. Its funding is the weaker side |
 | At today's price | **Watch: wait** |
-| Fair value (USD/share) | **$49** (weak case $34, good case $60) |
-| Buy price (USD/share) | **$34.32** (30% below fair value; was $31.60, and $30.74 before the 20%-a-year test was dropped). Price $51.87 on Dec 29, 2026: 6% above fair value |
-| Expected return at $51.87 | about 8.6% a year over five years in the base case |
+| Fair value (USD/share) | **$44.40** (weak case $31, good case $58); the study first said $49.03 |
+| Buy price (USD/share) | **$31.08** (30% below fair value; $34.32 in the first version, $31.60 in the short note). Price $51.87 on Dec 29, 2026: 17% above fair value |
+| Expected return at $51.87 | about 9% a year if held for good; about 6% over five years if the price goes back to fair value |
 | Risk / margin of safety | medium / 30% |
 
 > Labels: **[Fact]** company filing or official page · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. USD millions unless noted. ROA = return on assets: profit divided by everything the bank owns. Per-share figures are after the
 > 3-for-2 split of 2016. Measured the same way as `../CHCO/research.md`, so the two can be compared. Section 8 lists what we could not check.
 > Claude Doc: https://claude.ai/artifact/MfrZTPPGaayuRxfHNmDRG4
+
+> **Corrected the same day by a second look** ([`second_look_LKFN_FFIN_2026-12-30.md`](../second_look_LKFN_FFIN_2026-12-30.md)). Fair value $49.03 → **$44.40**, buy price $34.32 → **$31.08**. Four changes:
+> a full bad year now sits in the loan losses (0.29% of loans, not 0.19%); growth is 4%, not 5%; growth is charged on capital before bond losses; and half the extra income from
+> old bonds coming due is counted. The tables in section 6 show both sets of numbers.
 
 ## 0. The answer in short
 
@@ -25,9 +29,9 @@
 4. **The deposits are not cheap and not small.** 58% are above the federal insured limit and a third belong to schools, towns and counties. Five of those hold about 19% of all deposits. City Holding is far safer here.
 5. **Losses come one big borrower at a time.** One factory loan cost $28.6M in 2025, as much as the nine years before it together.
 6. **Watched loans are rising from a low, not to a high.** 3.56% of loans now; the range since 2016 is 3.0% to 6.2%.
-7. **$51.87 is close to fair, not cheap.** We count $4.04 a share as a normal year, against $4.47 in the last twelve months.
+7. **$51.87 is above fair value.** We count $3.85 a share as a normal year, against $4.47 in the last twelve months.
 
-**Good enough to buy at a fair price?** Yes, at about $49 or less and for a very long hold, though City Holding is the safer of the two. The full margin of safety starts at $34.
+**Good enough to buy at a fair price?** Yes, at about $41 or less and for a very long hold (about 10.5% a year), though City Holding is safer and First Financial of Texas is the better bank. The full margin of safety starts at $31.
 
 ## 1. The business and its advantage
 
@@ -145,7 +149,8 @@ So it is a bad time for the shares and a soft time for its home industry, while 
 
 - Third of these eleven over ten years, 11th of 133 US banks under $10B (`../roa_comparison.md`).
 - **In 2026 the others have caught up.** 1st Source next door earns 2.00%, German American 1.76%, Stock Yards 1.63%. Lakeland's 1.58% is good, no longer outstanding.
-- **Can it keep a good ROA?** Yes, 1.3-1.5% in ordinary years with fair confidence. We use 1.41%, a little under its ten-year average, because costs have risen and losses were light.
+- **Can it keep a good ROA?** Yes, 1.3-1.5% in ordinary years with fair confidence. We use 1.34%, under its ten-year average, because costs have risen and losses were light.
+- **It has slipped a little:** 1.69-1.74% in 2018-19 without one-time items, 1.34-1.57% in 2023-25, while its neighbours rose.
 
 ## 4. Management
 
@@ -161,7 +166,7 @@ David Findlay, 64, came as finance chief in 2000 and has been CEO since 2014. Kr
 | Good years | What they did |
 |---|---|
 | 2012-26 | Grew by opening branches. No purchases. Dividend up every year, from $0.55 (2014) to $2.08 a year now |
-| 2025-26 | First large buybacks: 787,000 shares for $45.6M at about $57.90. **That is above our fair value**, so they added little |
+| 2025-26 | First large buybacks: 787,000 shares for $45.6M at about $57.90. **That is above our fair value**, so they added little. On November 10, 2026 the limit was raised from $60M to $90M, good to April 2027, with about $38M left [Fact: 8-K] |
 
 **Two marks against them.** The wire fraud got past the bank's own checks, though the annual report still called controls effective. And an Elkhart payroll company that failed in 2019 is said to have run a bad-cheque scheme through several banks, Lake City among them. Its bankruptcy trustee sued the bank and four of its officers for helping it; they denied it, and it was settled in 2024 for an undisclosed sum. [Fact: 10-K 2023, releases; Reference: South Bend Tribune] The $4.5M legal charge that year fits it. [Inference]
 
@@ -204,9 +209,10 @@ Loans to directors, officers and their companies were $132M at the end of 2024, 
 | Q3 2026 | One company, already reserved | $2.8M |
 
 The $43.3M borrower turned bad in the second quarter of 2024. The loss was on a $30.6M credit line, backed by stock and unpaid bills. In mid-2025 the company was sold off, and the last $2.0M became a loan to the owner, secured on property. $0.8M has been recovered. [Fact: releases, 10-Q Sep 2026]
+Counted together, six single borrowers caused about 89% of all loan losses since 2018 ($54.6M of $61.5M). [Our sum]
 The lesson: this bank lends up to $40M to one customer under its own limit (the law allows $144M). A $40M loan is 5% of equity. [Fact: 10-K 2025]
 
-**Biggest borrowers and groups.** Names aren't published. The largest groups in March 2026: apartments $760M (14%), farms $444M (8%), RV and boats $243M (4%), industrial buildings $218M, hotels $161M, car dealers $136M, offices $104M. [Fact: deck]
+**Biggest borrowers and groups.** Names aren't published. The largest groups in September 2026: apartments $813M (14%), farms $411M (7%), RV and boats $230M (4%), hotels $187M, industrial buildings $172M, car dealers $134M, offices $117M, senior living $111M. [Fact: Q3 2026 deck]
 Apartments jumped 45% in a year on the balance sheet, but building loans fell by about as much: finished projects moved over. Property let to others, apartments and building loans are about twice the bank's capital [our estimate], under the 300% line regulators watch.
 
 ### Deposits: the part to understand
@@ -226,7 +232,7 @@ Apartments jumped 45% in a year on the balance sheet, but building loans fell by
 
 ### Other points
 
-**Bond losses.** The bonds are worth $214M less than they cost, and those held to the end $31M less. The first is already in book value ($182M after tax, $7.27 a share). The second, about $1 a share, isn't. Capital on the main measure is 14.5%; for the bank itself it was 12.2% in March after taking all bond losses. The loss in book value grew by $55M this year as long rates rose. If the bonds are held, most of it comes back over many years.
+**Bond losses.** The bonds are worth $214M less than they cost, and those held to the end $31M less. The first is already in book value ($182M after tax, $7.27 a share). The second, about $1 a share, isn't. Capital on the main measure is 14.5%; **after taking all bond losses it is 10.86%** (September 2026), and total capital 11.96%, against the 10% regulators call well capitalized. So it has no spare capital to speak of. [Fact: Q3 2026 deck; the last sentence is ours] The loss in book value grew by $55M this year as long rates rose. If the bonds are held, most of it comes back over many years.
 
 **Rates.** Company model, effect on yearly lending income [Fact: 10-Q Sep 2026]
 
@@ -240,7 +246,7 @@ Higher rates help, lower rates hurt. Besides that, about $775M of fixed-rate bus
 
 **Debt.** $101M from the Federal Home Loan Bank. No preferred stock, no bonds of its own. **Shares:** 24.8M in 2015, 24.7M now, so awards were offset.
 
-**Orders.** None. The Federal Reserve is its main regulator, and its public list shows nothing under either name. No order appears in any annual report read.
+**Orders.** None. The Federal Reserve is its main regulator, and its public list shows nothing under either name. The FDIC's list, checked in the second look, shows nothing for Lake City Bank. No order appears in any annual report read.
 
 ### The repo's three gates
 
@@ -252,7 +258,7 @@ Higher rates help, lower rates hurt. Besides that, about $775M of fixed-rate bus
 
 ### What could make this wrong
 
-1. **A large public customer or several big businesses move their money.** Replacing $500M at one point more would cost about $4M a year after tax. A rush would be far worse.
+1. **A large public customer or several big businesses move their money.** Replacing $500M at one point more would cost about $4M a year after tax. A rush would be far worse. Indiana's 2025 property-tax law also slows what towns and schools collect: about $330M less than otherwise in 2026 and $690M in 2028, statewide. [Reference: state estimate]
 2. **A deep factory slump** with two or three loans like the 2024 one in the same year: about $60-85M, half a year's profit before losses or more.
 3. **Rates back near zero.** The margin was 3.07% in 2021. Our weak case.
 4. **Costs keep rising** while Indianapolis stays small.
@@ -269,46 +275,49 @@ Higher rates help, lower rates hurt. Besides that, about $775M of fixed-rate bus
 | Fees | about 50 | 49.5 | |
 | Costs | about 139 | 145.0 | last quarter's rate is 144.5; new branches coming |
 | Profit before losses and tax | 144 | 135.9 | |
-| Bad loans | 4.9 | 10.8 | 0.19% of loans: 0.17% lost a year since 2008 plus a little for growth [Guess] |
+| Bad loans | 4.9 | 16.5 | 0.29% of loans: the average set aside each year in 2008-25, bad years included. The first version had 0.19% ($10.8M) |
 | Tax | 18.5% | 19% | |
-| **Profit** | **113.7** | **101.3** | |
-| Per share | $4.47 | **$4.04** | 25.1M shares |
-| ROA | 1.6% | **1.41%** | below the ten-year average of 1.51% |
+| **Profit** | **113.7** | **96.7** | first version 101.3 |
+| Per share | $4.47 | **$3.85** | 25.1M shares; first version $4.04 |
+| ROA | 1.6% | **1.34%** | below the ten-year average of 1.51% |
 
 **Three cases** (10% yearly discount rate; the bank pays out what growth doesn't need)
 
 | | Weak | **Base** | Good |
 |---|---|---|---|
-| Margin / yearly loan losses | 3.20% / 0.30% | **3.45% / 0.19%** | 3.60% / 0.10% |
-| Normal profit per share | $3.22 | **$4.04** | $4.55 |
-| ROA | 1.12% | **1.41%** | 1.58% |
-| Growth per share, first five years, next five, after | 2.5%, 2.5%, 2% | **5%, 4.5%, 3%** | 6.5%, 5.5%, 3% |
-| Fair value | $34 | **$49** | $60 |
+| Margin / yearly loan losses | 3.20% / 0.35% | **3.45% / 0.29%** | 3.60% / 0.15% |
+| Normal profit per share | $3.13 | **$3.85** | $4.46 |
+| ROA | 1.09% | **1.34%** | 1.55% |
+| Growth per share, first five years, next five, after | 2%, 2%, 2% | **4%, 4%, 3%** | 5.5%, 5%, 3% |
+| Share of the bond income to come that is counted | none | **half** | all |
+| Fair value | $31 | **$44.40** | $58 |
+| First version | $34 | $49.03 | $60 |
+
+Growth is paid for on capital before bond losses ($36.40 a share), as regulators count it. 4% is close to the 3.6-4.2% a year that profit per share has grown since the 2018 tax cut.
 
 **Cross-checks**
 
-- If growth has to be funded on equity before bond losses, as regulators count it, the base case is $44.50.
-- The simple bank formula, (13.8% return on book less 3%) / (10% less 3%), gives 1.54 times book, or $45.
-- At a 9% discount rate the base case is $58.
+- With no credit for bonds coming due: $41.70.
+- The simple bank formula, (13.1% return on book less 3%) / (10% less 3%), gives 1.45 times book, or $42.50.
+- At a 9% discount rate the base case is $52; at 11%, $38.50.
+- City Holding's own inputs on this same method give $105, against $98 in its study, so this method is not the harsh one.
 
-So $44 to $53, and we use **$49**: 12 times normal profit and 1.7 times book.
+So $42 to $45, and we use **$44.40**: 11.5 times normal profit and 1.5 times book.
 
-**Margin of safety: 30%.** City Holding got 25%. Here the money is less sticky, single loans are bigger and the stress test is missed by a little. That gives **$34.32**.
+**Margin of safety: 30%.** City Holding got 25%. Here the money is less sticky, single loans are bigger and the stress test is missed by a little. That gives **$31.08**.
 
-| | Dec 23 note | Now |
-|---|---|---|
-| Fair value | $42.13 | $49.03 |
-| Buy price | $31.60 after the rule change ($30.74 before) | **$34.32** |
-
-The old number was lower because it used a 13.0% return on book and a simpler formula that gives no credit for a few years of faster growth.
+| | Dec 23 note | Study, first version | After the second look |
+|---|---|---|---|
+| Fair value | $42.13 | $49.03 | **$44.40** |
+| Buy price | $31.60 after the rule change ($30.74 before) | $34.32 | **$31.08** |
 
 ## 7. Decision
 
 **Business: very good.** **At $51.87: wait.**
 
-- **At or below $34:** buy after a second look.
-- **$34 to $49:** a fair price for a very good bank, for a very long hold. In this band City Holding below $98 is the safer choice.
-- **Above $49:** wait. At $51.87 the base case gives about 8.6% a year.
+- **At or below $31:** the full margin of safety.
+- **$31 to $41:** a fair price for a very good bank, for a very long hold: 10.5% a year or more in the base case. City Holding below $98 and First Financial (FFIN) below $24 are the better choices.
+- **Above $41:** wait. At $51.87 the base case gives about 9% a year held for good.
 
 **What would raise the value:** a margin above 3.55% and costs under $148M through 2027; Indianapolis deposits above $1B. **What would lower it:** substandard loans above $100M, another single loss over $20M, or public deposits falling.
 
@@ -316,11 +325,11 @@ The old number was lower because it used a 13.0% return on book and a simpler fo
 
 ## 8. Sources read, and what was not checked
 
-**Read:** annual reports for FY2007-25 (all 19 opened; for the older ones only the first part could be read, so ratios and loan causes come from the earnings releases); 10-Q and release for September 2026; June 2026 and Q4 2025 releases; 2026 proxy; April 2026 investor deck; FDIC call reports 2006-26 and branch deposits 2025-26; Federal Reserve order list; Indiana treasurer's report on the public deposit fund; RV shipment reports; Webull prices.
+**Read:** annual reports for FY2007-25 (all 19 opened; for the older ones only the first part could be read, so ratios and loan causes come from the earnings releases); 10-Q and release for September 2026; June 2026 and Q4 2025 releases; 2026 proxy; April and October 2026 investor decks; the 8-K of November 10, 2026; FDIC call reports 2006-26 and branch deposits 2025-26; Federal Reserve and FDIC order lists; Indiana treasurer's report on the public deposit fund; RV shipment reports; Webull prices.
 
 **Not checked**
 
-- The FDIC's order site didn't load, and we found no public list from Indiana's regulator. The Federal Reserve is the main regulator and its list is clear.
+- We found no public order list from Indiana's regulator. The Federal Reserve's and the FDIC's are clear.
 - Names of the biggest borrowers and of the five large public depositors.
 - What share of deposits is uninsured after the state fund in 2026.
 - How the bank tightened its wire checks after 2023, and what the cheque case cost.

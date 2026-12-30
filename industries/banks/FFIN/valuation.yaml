@@ -9,8 +9,8 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-30'
-source: 10-K FY2007-FY2025, 10-Q and release Sep 2026, 2026 proxy (SEC); FDIC call reports 2005-2026; Fed, OCC and Texas order lists; Webull price
-notes: 'Full study 2026-12-30 (Duet). Edited by hand; do not regenerate.
+source: 10-K FY2007-FY2025, 10-Q and release Sep 2026, 2026 proxy (SEC); FDIC call reports 2005-2026; Fed, FDIC, OCC and Texas order lists; Webull price
+notes: 'Full study 2026-12-30 (Duet), value confirmed the same day by a second look (../second_look_LKFN_FFIN_2026-12-30.md): two errors cancel, normal EPS nearer $1.83 with 0.28% loan losses, growth costs more, but old bonds coming due add profit; that method gives $24.30, or $29 at a 9% rate. Edited by hand; do not regenerate.
   Book $12.78 at 2026-09-30 ($1,832.6M, after $489.6M of bond losses). Tangible book $10.59. No preferred, no long-term debt.
   ROA 1.80% a year 2016-25 (without one-time items 1.77%), 1.75% in 2008-12 (1.71%); 4th of 79 US banks of $10-100B.
   Normal EPS $1.90 (last 12 months $2.03): tax-equivalent margin 3.78% on $14.43B of earning assets, fees $138M, costs $322M, loan losses 0.16% of loans, tax 18.3%.

@@ -297,7 +297,7 @@ The old number used a 16% return on book as normal. That matched the last three 
 
 **Not checked**
 
-- The Federal Reserve, FDIC and state order lists. The bank answers to the OCC, whose list was checked; the holding company answers to the Fed.
+- State order lists. The bank answers to the OCC, whose list was checked. The Federal Reserve's and the FDIC's lists were checked on 2026-12-30 and show nothing for City National or City Holding.
 - The biggest borrowers and depositors: not published.
 - Loans to directors and their companies.
 - What was paid for each bank purchase, and how those deals turned out by themselves.

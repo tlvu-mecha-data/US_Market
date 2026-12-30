@@ -4,7 +4,7 @@
 |---|---|
 | Industry | banks (west, central and north Texas; also Conroe, Orange and Bryan in the east) |
 | Exchange | Nasdaq: FFIN (Abilene, Texas; not First Financial Bancorp of Ohio, FFBC) |
-| Updated | 2026-12-30 (full study, Duet; replaces the Dec 18-19 short note) |
+| Updated | 2026-12-30 (full study, Duet; replaces the Dec 18-19 short note), then a second look the same day that kept the value |
 | How good is the business | **Excellent for a bank**, a step riskier than City Holding. ROA of 1.80% a year over ten years and 1.75% through 2008-12, never below 1.5% |
 | At today's price | **Watch: wait** |
 | Fair value (USD/share) | **$24.34** (weak case $15, good case $29) |
@@ -16,6 +16,10 @@
 > Labels: **[Fact]** company filing or official page · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. USD millions unless noted. ROA = return on assets: profit divided by everything the bank owns. Per-share figures are on
 > today's share count basis (after the 2019 split). Section 8 lists what we could not check. Claude Doc: https://claude.ai/artifact/2kfaRakDdk1cX2VuXqRESF
+
+> **Second look, same day** ([`second_look_LKFN_FFIN_2026-12-30.md`](../second_look_LKFN_FFIN_2026-12-30.md)): fair value and buy price hold. Two errors cancel. A full bad year belongs in the loan losses (0.28% of loans, so normal profit is nearer
+> $1.83 than $1.90) and growth costs more capital, but old bonds coming due will add profit. That method gives $24.30, and $29 at a 9% rate. Good news: the weak loans are ordinary against
+> the bank's own past. Bad news: loans grew 11-21% a year in 2022-24, so much of the book is young.
 
 ## 0. The answer in short
 
@@ -193,6 +197,7 @@ The dividend was raised 16% to $0.22 a quarter in 2026: 3.5% at today's price, 4
 
 - Not paying is 0.67% of loans, not growing: business-owned buildings $21M, homes $20M.
 - **The two warning grades are growing:** 3.4% of loans, from 2.5% at the end of 2023 [our sums]. This year's rise in the weak grade is in homes (+$14M), business-owned buildings (+$11M), business loans (+$10M) and a $9.6M loan to a public body.
+- **Against its own past the level is ordinary.** The two grades were 4.5% of loans in 2015, 3.8% in 2016, 3.2-3.4% in 2017-19, 3.8% in 2020, 2.3% in 2022 and 3.1% in 2025. The rise is from a low. [Fact: 10-Ks; added by the second look]
 - **It looks like single borrowers, not a wave.** The tables by year of lending suggest one home loan of about $20M made in 2022 and one business loan of about $23M made in 2025. [Inference] The filings name no one and give no cause.
 - **The 2025 fraud:** $21.55M to one business borrower, fully written off in the third quarter, 8% of the year's profit. The bank says it is a single case. On December 11, 2026 it sued two of its own insurers for not paying a claim, probably this one. [Fact: court docket; the link is our inference] Money back would be a bonus; we count none.
 - **Money set aside** is $113.9M, 1.33% of loans, twice the loans not paying. That is about average.
@@ -230,14 +235,16 @@ It does not count in the regulatory ratio, which is why 20% flatters. One more p
 
 About 7% a year, or 10% without the bond losses. Shares rose from 132M to 143M in ten years, all to pay for bank purchases.
 
+**Spare capital.** Above a careful 12% after bond losses it has about $346M, or $2.42 a share. It is not in our value, because none of it is being paid out. [Our sum, second look]
+
 **Orders.** None found on the bank or its parent. The bank changed from a national to a Texas charter on April 22, 2024, so it now answers to the Federal Reserve and the state.
-The Fed's list (searched December 30) and the OCC's list hold only two bans on former employees: one took a customer's gifts (April 2026, loss about $125,000) and one stole (July 2025). The Texas list has nothing. Two such cases and a record fraud in two years are a mark against controls, even though the auditor passed them. [Inference]
+The Fed's list (searched December 30) and the OCC's list hold only two bans on former employees: one took a customer's gifts (April 2026, loss about $125,000) and one stole (July 2025). The Texas list has nothing, and neither does the FDIC's (checked in the second look; its three hits are other banks). Two such cases and a record fraud in two years are a mark against controls, even though the auditor passed them. [Inference]
 
 ### The repo's three gates
 
 | Gate | Result |
 |---|---|
-| 1. Disqualifiers (fast growth, runnable deposits, open orders, reserve games) | **Pass, with a note:** a third of deposits is uninsured and unsecured |
+| 1. Disqualifiers (fast growth, runnable deposits, open orders, reserve games) | **Pass, with two notes:** a third of deposits is uninsured and unsecured, and loans grew 20.7%, 11.0% and 10.7% in 2022-24, much faster than other banks. The growth was spread over homes, cars and businesses and is now 3.5%, but those loans haven't been through a bad time |
 | 2. Long-term ROA | **Strong.** Middle year 1.76%, ten of ten years above 1.5% |
 | 3. Stress: 10% of loans fail and 30% of that is lost, $256M | **Pass.** One year's profit before losses is $362M, or $347M in a normal year |
 
@@ -294,6 +301,7 @@ Growth of 6% is below the ten-year 8.7%, which had a tax cut in it, and close to
 - The simple bank formula, (14.9% return on book less 3%) / (10% less 3%), gives 1.70 times book, or $21.70. It assumes only 3% growth.
 - City Holding's full study got 12.0 times normal profit. This gets 12.8 for faster growth.
 - At a 9% rate the base case is $29; at 11%, $21.
+- Second look: loan losses of 0.28%, growth of 5.5% paid for on capital before bond losses, and half the bond income still to come: $24.30. Without the bond income, $22.40.
 
 So $22 to $26, and we use $24.34: 12.8 times normal profit and 1.9 times book.
 
@@ -329,7 +337,6 @@ FDIC reports for First Financial Bank (certificate 3066), the main banks of five
 
 - The biggest borrowers and depositors, and the name of the 2025 fraud borrower: not published. We could not open the insurer lawsuit itself.
 - Whether the $20M home loan and $23M business loan are single borrowers: read from tables, not stated.
-- The FDIC's own order list (the FDIC is not this bank's main regulator).
 - Calls: the company doesn't seem to hold quarterly calls. We found no transcript.
 - Proxies before 2026, except part of 2008's.
 - How each bank purchase turned out by itself.

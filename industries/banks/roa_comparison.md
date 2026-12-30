@@ -215,7 +215,7 @@ To refresh: `python3 industries/banks/data/roa_history.py` (downloads, about a m
 | 8 | CHCO | Strong | 1.69% | 1.67% | 1.34% (2017) | 10 of 10 | 1.91% | 1.98% | 1.49% | watch | $73.42 | $123.12 | Duet |
 | 9 | PLBC | Strong | 1.59% | 1.58% | 1.17% (2017) | 10 of 10 | 1.72% | 1.85% | 0.57% | watch | $35.65 | $51.70 | Duet |
 | 10 | CBNK | Uneven | 1.56% | 1.48% | 0.69% (2017) | 8 of 9 | 1.49% | 1.43% |  | too hard |  | $35.19 | Duet |
-| 11 | LKFN | Strong | 1.53% | 1.51% | 1.28% (2017) | 10 of 10 | 1.46% | 1.58% | 1.18% | watch | $30.74 | $52.21 | Duet |
+| 11 | LKFN | Strong | 1.53% | 1.51% | 1.28% (2017) | 10 of 10 | 1.46% | 1.58% | 1.18% | watch | $31.08 | $51.87 | Duet, full study and second look |
 | 12 | UNTY | Strong | 1.51% | 1.51% | 0.97% (2017) | 9 of 10 | 1.74% | 1.99% | 0.55% | watch | $40.88 | $53.37 | Duet |
 | 13 | TSBK | Strong | 1.51% | 1.54% | 1.19% (2016) | 10 of 10 | 1.41% | 1.52% | 0.49% | watch | $29.40 | $41.18 | Duet |
 | 14 | BFC | Strong | 1.50% | 1.46% | 0.87% (2017) | 8 of 9 | 1.66% | 1.76% |  | watch | $57.34 | $117.39 | Duet |

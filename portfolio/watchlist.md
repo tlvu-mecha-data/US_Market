@@ -491,7 +491,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ABCB](../industries/banks/ABCB/research.md) | banks | neutral | $69.58 | 2026-12-28 | $61.46 | **$46.10** | 50.9% above | 13.2% above | 11.2% | 11.0% | P/B 1.13x | 2026-12-22 |
 |  | [CBK](../industries/banks/CBK/research.md) | banks | neutral | $29.93 | 2026-12-28 | $33.03 | **$19.82** | 51.0% above | 9.4% below | — | — | P/B 1.32x | 2026-12-23 |
 |  | [CODA](../industries/aerospace_defense/CODA/research.md) | aerospace_defense | neutral | $9.07 | 2026-12-28 | $8.58 | **$6.00** | 51.1% above | 5.7% above | — | 6.7% | EV/OE 16.4x | 2026-12-22 |
-|  | [LKFN](../industries/banks/LKFN/research.md) | banks | neutral | $51.87 | 2026-12-29 | $49.03 | **$34.32** | 51.1% above | 5.8% above | 14.9% | 6.8% | P/B 1.77x | 2026-12-30 |
 |  | [NATR](../industries/food_household/NATR/research.md) | food_household | neutral | $10.39 | 2026-12-28 | $11.45 | **$6.87** | 51.2% above | 9.3% below | 9.3% | -11.0% | EV/OE 10.8x | 2026-12-24 |
 |  | [JBSS](../industries/food_household/JBSS/research.md) | food_household | neutral | $57.04 | 2026-12-28 | $53.86 | **$37.70** | 51.3% above | 5.9% above | — | 0.8% | EV/OE 13.4x | 2026-12-22 |
 |  | [HOPE](../industries/banks/HOPE/research.md) | banks | neutral | $10.71 | 2026-12-28 | $10.10 | **$7.07** | 51.5% above | 6.1% above | 6.9% | -11.7% | P/B 0.61x | 2026-12-23 |
@@ -718,6 +717,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [BJ](../industries/retail/BJ/research.md) | retail | neutral | $94.23 | 2026-12-28 | $75.32 | **$56.49** | 66.8% above | 25.1% above | 66.2% | 9.4% | EV/OE 23.0x | 2026-12-22 |
 |  | [PLUS](../industries/business_services/PLUS/research.md) | business_services | neutral | $105.83 | 2026-12-28 | $90.61 | **$63.43** | 66.9% above | 16.8% above | 15.5% | 13.3% | EV/OE 19.7x | 2026-12-22 |
 |  | [LULU](../industries/apparel_luxury/LULU/research.md) | apparel_luxury | neutral | $99.08 | 2026-12-28 | $98.95 | **$59.37** | 66.9% above | 0.1% above | 39.6% | 43.7% | EV/OE 13.7x | 2026-12-25 |
+|  | [LKFN](../industries/banks/LKFN/research.md) | banks | neutral | $51.87 | 2026-12-29 | $44.40 | **$31.08** | 66.9% above | 16.8% above | 14.9% | 6.8% | P/B 1.77x | 2026-12-30 |
 |  | [KKR](../industries/asset_managers_brokers/KKR/research.md) | asset_managers_brokers | neutral | $93.94 | 2026-12-28 | $93.78 | **$56.27** | 66.9% above | 0.2% above | 15.0% | 3.8% | EV/OE 25.2x | 2026-12-29 |
 |  | [SAP](../industries/software/SAP/research.md) | software | tailwind | $204.80 | 2026-12-28 | $175.21 | **$122.65** | 67.0% above | 16.9% above | 10.7% | 43.3% | EV/OE 25.4x | 2026-12-22 |
 |  | [VCYT](../industries/life_science_tools/VCYT/research.md) | life_science_tools | tailwind | $33.93 | 2026-12-28 | $31.21 | **$20.29** | 67.2% above | 8.7% above | — | — | EV/OE 27.6x | 2026-12-22 |

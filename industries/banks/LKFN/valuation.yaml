@@ -9,13 +9,13 @@ too_hard_reason: ''
 risk: medium
 tailwind: neutral
 updated: '2026-12-30'
-source: 10-K FY2007-FY2025, 10-Q and release Sep 2026, 2026 proxy, Q1 2026 investor deck (SEC); FDIC call reports and branch data; Federal Reserve order list; Webull price
-notes: 'Full study 2026-12-30 (Duet). Edited by hand; do not regenerate.
+source: 10-K FY2007-FY2025, 10-Q and release Sep 2026, 2026 proxy, Q1 and Q3 2026 investor decks (SEC); FDIC call reports and branch data; Federal Reserve and FDIC order lists; Webull price
+notes: 'Full study 2026-12-30 (Duet), corrected the same day by a second look (../second_look_LKFN_FFIN_2026-12-30.md). Edited by hand; do not regenerate.
   Book $29.3 at 2026-09-30 ($732.0M over about 25.0M shares including directors'' deferred shares); $181.8M of bond losses after tax are already in it. Tangible $29.1. No preferred; FHLB $101M.
   ROA 1.51% a year 2016-25 (1.49% without one-time items), 0.98% in 2008-12; 11th of 133 US banks under $10B.
-  Normal EPS $4.04 (last 12 months $4.47): margin 3.45% on $6.84B of earning assets, fees $49.5M, costs $145M, loan losses 0.19% of loans, tax 19%.
-  Normal ROA 1.41%, below the ten-year average. Normal ROE 13.8% = 4.04 / 29.3. Retention 36% is what 5% growth needs; exit P/B 1.65x = 12 times normal profit.
-  Cases: weak $34, good $60. Margin of safety 30%: 58% of deposits above the FDIC limit, a third public money, single borrowers of $30-40M.'
+  Normal EPS $3.85 (last 12 months $4.47; study $4.04): margin 3.45% on $6.84B of earning assets, fees $49.5M, costs $145M, loan losses 0.29% of loans (average set aside 2008-25; the study had 0.19%), tax 19%.
+  Normal ROA 1.34%, below the ten-year average. Normal ROE 13.1% = 3.85 / 29.3. Fair value $44.40 set by hand: growth 4% is paid for on capital before bond losses ($36.40 a share), and half of the extra income from old bonds coming due is counted (sums in ../data/second_look_2026-12-30.py). At a 9% rate $52. Retention 38% is what 4% growth needs on that capital; exit P/B 1.45x.
+  Cases: weak $31, good $58. Margin of safety 30%: 58% of deposits above the FDIC limit, a third public money, single borrowers of $30-40M.'
 market:
   price: 51.87  # USD per share
   price_date: "2026-12-29"
@@ -35,13 +35,14 @@ history:
 - {year: 2025, revenue: null, net_income: 4.01, dividends: 2.0, buybacks_net: null, equity_end: 30.23}
 financial:
   bvps: 29.3
-  sustainable_roe: 0.138
-  retention: 0.36
-  eps_normalized: 4.04
-  growth_1_5: 0.05
-  growth_6_10: 0.045
+  sustainable_roe: 0.1314
+  retention: 0.38
+  eps_normalized: 3.85
+  growth_1_5: 0.04
+  growth_6_10: 0.04
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.65
+  exit_pb: 1.45
+  intrinsic_value_override: 44.40  # second look: growth charged on capital before bond losses, plus half of the bond income still to come
   holding_years: 5
   margin_of_safety: 0.30
