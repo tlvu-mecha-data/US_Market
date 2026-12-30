@@ -2,6 +2,21 @@
 
 
 
+## 2026-12-30 — ESNT (Essent Group) — full study (Duet), small quality list: Watch, good but not very good business, buy $52.30 → $40.21, wait
+
+- Two verdicts: a good business; at $64.86 (Dec 29 close) wait. Fair value $57.45 (weak $36.15, base $57.30, good $79.07), MOS 30%. About 9% a year at today's price held for good, if we are right. Don't pay full fair value for it.
+- The pick list's rough $70 doesn't hold: it left out the bust charge, the newer loans and the 2030 tax.
+- Why it is good: lowest costs of six mortgage insurers (15% of premiums), most equity ($2.22 per $100 insured against NMI's $1.18), 177% of the Fannie/Freddie capital rule, little debt.
+- Why not very good: the same cover as five others, share of new business down from 18% to 15%, ten lenders bring 59% of it, never through a housing bust.
+- The bust test, same as NMI's: 2006-07 losses at its credit mix leave about 101% of equity after six years (83% with no outside reinsurance); NMI 86%. With no credit for better loans 56%, NMI 11%. The capital rule bites at about 10% in default, NMI 5.5%.
+- Loans of 2022-24 cost 21-27% of premiums so far, NMI's 17-18%. Credit scores explain only about 6% of the gap. Without old gains, claims take 32% of premiums.
+- A normal year is about $5.70 a share, not $7.32: ordinary claims at 25% and a 2008-size bust spread over 30 years. Bermuda's 15% tax takes about $0.40 more from 2030, when its exemption ends.
+- Management: pays out about all profit now, right for a company with more capital than uses, but buys at $58-61, above our value. Title insurer bought in 2023 loses money; Lloyd's and casualty reinsurance since January 2026 about break even. CEO got the maximum bonus with all four measured goals below maximum.
+- Lesson: extra equity in an insurer is real protection, but if a normal year earns under 10% on it, it is worth less than book until it is paid out.
+- Lesson: compare claims by year of writing between rivals before blaming the market for them.
+- To learn from: if loans of 2022-24 settle near 21% and the share count keeps falling 8-10% a year, this was too careful; that is worth about $79.
+- Review: Q4 2026 results, about February 12, 2027.
+
 ## 2026-12-30 — UTMD (Utah Medical Products) — full study (Duet), small quality list: Watch, good but shrinking business, buy $31.13 → $28.09, wait
 
 - Two verdicts: a good business, not a very good one; at $71.40 (Dec 29 close) wait. Fair value $43.21 (weak $29.19, base $42.89, good $65.04), MOS 35%. About 5% a year at today's price if the base case comes true. Don't pay full fair value for it.

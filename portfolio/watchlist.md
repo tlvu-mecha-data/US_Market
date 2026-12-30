@@ -130,7 +130,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FSBW](../industries/banks/FSBW/research.md) | banks | neutral | $38.90 | 2026-12-28 | $44.44 | **$31.11** | 25.1% above | 12.5% below | 13.5% | -0.9% | P/B 0.90x | 2026-12-23 |
 |  | [HMC](../industries/autos/HMC/research.md) | autos | headwind | $35.01 | 2026-12-28 | $46.63 | **$27.98** | 25.1% above | 24.9% below | — | -27.3% | EV/OE 8.1x | 2026-12-22 |
 |  | [WIT](../industries/it_services/WIT/research.md) | it_services | neutral | $2.05 | 2026-12-28 | $2.34 | **$1.64** | 25.2% above | 12.4% below | 16.2% | 4.3% | EV/OE 12.7x | 2026-12-22 |
-|  | [ESNT](../industries/insurance/ESNT/research.md) | insurance | neutral | $65.48 | 2026-12-28 | $80.46 | **$52.30** | 25.2% above | 18.6% below | 16.1% | 11.3% | P/B 1.05x | 2026-12-22 |
 |  | [GAIN](../industries/asset_managers_brokers/GAIN/research.md) | asset_managers_brokers | neutral | $13.89 | 2026-12-28 | $18.48 | **$11.09** | 25.2% above | 24.9% below | 20.4% | 151.1% | P/B 0.85x | 2026-12-24 |
 |  | [ALG](../industries/industrial_machinery/ALG/research.md) | industrial_machinery | tailwind | $143.66 | 2026-12-28 | $176.40 | **$114.66** | 25.3% above | 18.6% below | 13.0% | 6.1% | EV/OE 13.0x | 2026-12-22 |
 |  | [CVSA](../industries/business_services/CVSA/research.md) | business_services | neutral | $113.86 | 2026-12-28 | $129.79 | **$90.85** | 25.3% above | 12.3% below | — | — | EV/OE 15.3x | 2026-12-23 |
@@ -622,6 +621,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CBU](../industries/banks/CBU/research.md) | banks | neutral | $53.52 | 2026-12-28 | $44.31 | **$33.23** | 61.1% above | 20.8% above | 9.8% | 12.3% | P/B 1.38x | 2026-12-22 |
 |  | [MCBS](../industries/banks/MCBS/research.md) | banks | neutral | $30.16 | 2026-12-29 | $28.80 | **$18.72** | 61.1% above | 4.7% above | 18.7% | 15.8% | P/B 1.49x | 2026-12-29 |
 |  | [ATS](../industries/industrial_machinery/ATS/research.md) | industrial_machinery | neutral | $18.21 | 2026-12-28 | $17.39 | **$11.30** | 61.1% above | 4.7% above | 5.2% | -18.7% | EV/OE 15.6x | 2026-12-22 |
+|  | [ESNT](../industries/insurance/ESNT/research.md) | insurance | neutral | $64.86 | 2026-12-29 | $57.45 | **$40.21** | 61.3% above | 12.9% above | 15.9% | 9.5% | P/B 1.04x | 2026-12-30 |
 |  | [BOH](../industries/banks/BOH/research.md) | banks | neutral | $58.77 | 2026-12-28 | $48.57 | **$36.43** | 61.3% above | 21.0% above | 13.0% | 8.2% | P/B 1.56x | 2026-12-22 |
 |  | [SKY](../industries/homebuilders/SKY/research.md) | homebuilders | neutral | $94.03 | 2026-12-28 | $77.66 | **$58.24** | 61.4% above | 21.1% above | 26.1% | 11.3% | EV/OE 21.4x | 2026-12-22 |
 |  | [UBSI](../industries/banks/UBSI/research.md) | banks | neutral | $41.66 | 2026-12-28 | $34.41 | **$25.80** | 61.4% above | 21.1% above | 8.3% | 13.6% | P/B 1.04x | 2026-12-22 |

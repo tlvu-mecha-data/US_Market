@@ -328,7 +328,7 @@ Prices: Webull close 2026-12-29. Fair values are rough and ours [Inference]: nor
 | 6 | West Coast Community (WCCB), bank | good | $0.60B | $56.94 | $53 | 7% above | ROA 1.45%, worst 1.10% (2016), one year missing | ROA about 0.1%, then 0.6% |
 | 7 | 1st Source (SRCE), bank | good | $1.8B | $75.84 | $68 | 12% above | ROA 1.40%, worst 1.08% (2016) | ROA 0.57%, then 0.91% |
 | 8 | Farmer Mac (AGM), farm loan buyer | good | $1.8B | $169.66 | $185 | 8% below | about 15-17% on common equity | not checked |
-| 9 | Essent (ESNT), mortgage insurer | good | $5.7B | $64.86 | $70 | 7% below | ROE 18% middle year, worst 13% | founded 2009 |
+| 9 | Essent (ESNT), mortgage insurer | good, not very good (full study) | $5.7B | $64.86 | $57.45 (full study; first $70) | 13% above | ROE 18% middle year, worst 13% | founded 2009 |
 | 10 | Copa (CPA), airline | good | $6.5B | $158.79 | $138 | 15% above | ROE 27%; lost $607M in 2020 | not checked |
 
 NewMarket and Copa are at the top end of small. ROE is on start-of-year equity; Farmer Mac is an estimate from its write-up. Bank ROA is on average assets.
@@ -344,7 +344,7 @@ NewMarket and Copa are at the top end of small. ROE is on start-of-year equity; 
 6. **West Coast Community** (Santa Cruz, Salinas). _Why it might last:_ 39% of deposits pay no interest; 2.08% on assets last quarter without one-time items. _Main doubt:_ nearly no profit in 2009; $1.35B of $2.56B deposits are uninsured with no collateral; mostly California commercial property.
 7. **1st Source** (Indiana). _Why it might last:_ long-held niches in lending for construction equipment, aircraft and trucks; no bank purchases, fewer shares each few years; problem assets down to 0.81%. _Main doubt:_ the same niches cut returns to 4% on equity in 2009. Today's 2.1% on assets is a peak.
 8. **Farmer Mac.** _Why it might last:_ its federal charter lets it borrow cheaply and almost no one else does its job. _Main doubt:_ fails the little-debt test, with about $32 of assets per $1 of common equity. Weak loans jumped $162M in a quarter to $797M; $8.3M was written off.
-9. **Essent.** _Why it might last:_ one of six US mortgage insurers, $1.6B more capital than required, 9% fewer shares in a year. _Main doubt:_ same as NMI, which a full study called good, not very good: never tested by a housing crash. Loans in default are 2.75%, from 2.29% a year ago.
+9. **Essent.** **Full study done 2026-12-30: good, not very good; wait. Fair value $57, buy price $40.21; not one to buy at full fair value. See `industries/insurance/ESNT/research.md`; it replaces the notes below.** _Why it might last:_ one of six US mortgage insurers, $1.6B more capital than required, 9% fewer shares in a year. _Main doubt:_ same as NMI, which a full study called good, not very good: never tested by a housing crash. Loans in default are 2.75%, from 2.29% a year ago.
 10. **Copa.** _Why it might last:_ its Panama hub links cities too small for direct flights, and it earns more than most airlines. _Main doubt:_ still an airline. Fuel up 62% cut this year's margin goal from 22-24% to 16-17%.
 
 **Very good or close to it, but too dear now** (price 2026-12-29 / rough fair value): Utah Medical $71.40 / $60 (no debt, but shrinking; full study done 2026-12-30: good, not very good, fair value $43.21, buy $28.09, wait), Houlihan Lokey $127.00 / $100, Inter Parfums $122.82 / $92, Karooooo $58.96 / $44, National Beverage $34.11 / $25,

@@ -1,90 +1,39 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. USD millions; price and book value USD/share; shares millions.
+# Full study 2026-12-30 (Duet). Reasons: research.md section 8. Cases: data/cases_2026-12-30.py. Housing-bust test: data/stress_2026-12-30.py.
 ticker: ESNT
 name: Essent Group Ltd.
 industry: insurance
 type: financial
 status: watch
 too_hard_reason: ''
-risk: high
-tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-19
-notes: 'TTM EPS $7.32 (8.7x), book $62.58/share (1.01x). ROE on start-of-year book 12-23% every year 2016-25, but all in a benign housing-credit period (no national house-price fall since it started in
-  2009). Normal ROE 12% to allow for a credit cycle. Checked against the Sept 2026 10-Q: book $62.58/share on 88.8m shares; 9-month EPS $5.71; loss provision rising ($83m in Q3 vs $181m for 9 months); $437m
-  of buybacks in 2026.'
+risk: medium
+tailwind: neutral   # good profits now; late loans rising slowly at all six insurers, home sales lowest since 2010
+updated: '2026-12-30'
+source: "10-Ks FY2013-25 (read by section), 10-Q and supplement Q3 2026, calls Q4 2025-Q3 2026, 2026 proxy; Webull close"
+notes: "Full study 2026-12-30 (Duet): buy $52.30 -> $40.21, Watch, good but not very good business. TTM EPS $7.32, normal about $5.70 with a 2008-size housing bust spread over 30 years (9% on equity). Never through a bust: a repeat of 2006-07 losses at its credit mix leaves about 101% of equity (NMI 86%), and the Fannie/Freddie capital rule would bite at about 10% of loans in default (2.75% now). Lowest costs (15%) and most equity ($2.22 per $100 insured) of six, but loans of 2022-24 cost 21-27% of premiums against NMI's 17-18%. Pays out about all its profit; both years' buybacks near $58-61, above fair value. Bermuda tax exemption ends Dec 31, 2029 (about $40M a year). Title unit loses money; new Lloyd's business about breaks even."
 market:
-  price: 65.48  # USD per share
-  price_date: "2026-12-28"
+  price: 64.86  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 99
-history:
-- year: 2016
-  revenue: null
-  net_income: 2.41
-  dividends: 0
-  buybacks_net: null
-  equity_end: 14.43
-- year: 2017
-  revenue: null
-  net_income: 3.99
-  dividends: 0
-  buybacks_net: null
-  equity_end: 19.71
-- year: 2018
-  revenue: null
-  net_income: 4.77
-  dividends: 0
-  buybacks_net: null
-  equity_end: 24.11
-- year: 2019
-  revenue: null
-  net_income: 5.66
-  dividends: 0.48
-  buybacks_net: null
-  equity_end: 30.34
-- year: 2020
-  revenue: null
-  net_income: 3.88
-  dividends: 0.64
-  buybacks_net: null
-  equity_end: 34.36
-- year: 2021
-  revenue: null
-  net_income: 6.11
-  dividends: 0.72
-  buybacks_net: null
-  equity_end: 38.73
-- year: 2022
-  revenue: null
-  net_income: 7.72
-  dividends: 0.88
-  buybacks_net: null
-  equity_end: 41.44
-- year: 2023
-  revenue: null
-  net_income: 6.5
-  dividends: 1.0
-  buybacks_net: null
-  equity_end: 47.87
-- year: 2024
-  revenue: null
-  net_income: 6.85
-  dividends: 1.12
-  buybacks_net: null
-  equity_end: 53.36
-- year: 2025
-  revenue: null
-  net_income: 6.9
-  dividends: 1.24
-  buybacks_net: null
-  equity_end: 60.31
+  diluted_shares_m: 88.8
+history:   # company reports
+  - {year: 2016, net_income: 222.6, dividends: 0, buybacks_net: 0, equity_end: 1343.8}
+  - {year: 2017, net_income: 379.7, dividends: 0, buybacks_net: -197.7, equity_end: 1940.4}   # includes an 85.1 tax gain; sold 5.0M shares at $39.90
+  - {year: 2018, net_income: 467.4, dividends: 0, buybacks_net: 0, equity_end: 2365.7}
+  - {year: 2019, net_income: 555.7, dividends: 29.6, buybacks_net: 0, equity_end: 2984.8}
+  - {year: 2020, net_income: 413.0, dividends: 70.1, buybacks_net: -440.0, equity_end: 3862.6}   # sold 13.8M shares at $33.25
+  - {year: 2021, net_income: 681.8, dividends: 78.5, buybacks_net: 157.8, equity_end: 4236.1}
+  - {year: 2022, net_income: 831.4, dividends: 93.1, buybacks_net: 92.2, equity_end: 4462.3}   # includes 164.1 (before tax) given back from the COVID reserve
+  - {year: 2023, net_income: 696.4, dividends: 107.9, buybacks_net: 65.6, equity_end: 5102.6}
+  - {year: 2024, net_income: 729.4, dividends: 119.9, buybacks_net: 102.7, equity_end: 5603.7}
+  - {year: 2025, net_income: 690.0, dividends: 122.0, buybacks_net: 576.0, equity_end: 5756.7}
 financial:
-  bvps: 62.58
-  sustainable_roe: 0.12
-  retention: 0.6
-  terminal_growth: 0.03
+  bvps: 62.58              # [Fact] Sep 30, 2026
+  sustainable_roe: 0.09    # [Inference] with a housing bust spread over 30 years; about 8.5% once Bermuda taxes it in 2030
+  retention: 0.28          # [Inference] equity needed behind 2.5% growth
+  terminal_growth: 0.025
   discount_rate: 0.1
-  exit_pb: 1.0
+  exit_pb: 0.95
   holding_years: 5
-  margin_of_safety: 0.35
+  margin_of_safety: 0.30
+  intrinsic_value_override: 57.45   # weighted cases (weak 36.15, base 57.30, good 79.07)
