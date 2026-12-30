@@ -1,4 +1,5 @@
-# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull).
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = declared per share,
+# equity_end = book value per share. All figures after the 3-for-2 split of August 2016. No preferred stock. Fiscal years end Dec 31.
 ticker: LKFN
 name: Lakeland Financial Corporation
 industry: banks
@@ -7,83 +8,40 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: Webull annual income statements and indicators FY2016-FY2025 (company 10-K
-  figures; SEC EDGAR blocked from this workspace); Webull snapshot 2026-12-22
-notes: TTM EPS $4.47, book $29.49/share, price $51.50. Lean pass (Duet consumer mid/small
-  lane, overflow on small financials).
+updated: '2026-12-30'
+source: 10-K FY2007-FY2025, 10-Q and release Sep 2026, 2026 proxy, Q1 2026 investor deck (SEC); FDIC call reports and branch data; Federal Reserve order list; Webull price
+notes: 'Full study 2026-12-30 (Duet). Edited by hand; do not regenerate.
+  Book $29.3 at 2026-09-30 ($732.0M over about 25.0M shares including directors'' deferred shares); $181.8M of bond losses after tax are already in it. Tangible $29.1. No preferred; FHLB $101M.
+  ROA 1.51% a year 2016-25 (1.49% without one-time items), 0.98% in 2008-12; 11th of 133 US banks under $10B.
+  Normal EPS $4.04 (last 12 months $4.47): margin 3.45% on $6.84B of earning assets, fees $49.5M, costs $145M, loan losses 0.19% of loans, tax 19%.
+  Normal ROA 1.41%, below the ten-year average. Normal ROE 13.8% = 4.04 / 29.3. Retention 36% is what 5% growth needs; exit P/B 1.65x = 12 times normal profit.
+  Cases: weak $34, good $60. Margin of safety 30%: 58% of deposits above the FDIC limit, a third public money, single borrowers of $30-40M.'
 market:
-  price: 52.21  # USD per share
-  price_date: "2026-12-28"
+  price: 51.87  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 24.7
+  diluted_shares_m: 25.1
 history:
-- year: 2016
-  revenue: null
-  net_income: 2.05
-  dividends: 0.727
-  buybacks_net: null
-  equity_end: 17.12
-- year: 2017
-  revenue: null
-  net_income: 2.23
-  dividends: 0.85
-  buybacks_net: null
-  equity_end: 18.72
-- year: 2018
-  revenue: null
-  net_income: 3.13
-  dividends: 1.0
-  buybacks_net: null
-  equity_end: 20.76
-- year: 2019
-  revenue: null
-  net_income: 3.38
-  dividends: 1.16
-  buybacks_net: null
-  equity_end: 23.5
-- year: 2020
-  revenue: null
-  net_income: 3.3
-  dividends: 1.2
-  buybacks_net: null
-  equity_end: 26.03
-- year: 2021
-  revenue: null
-  net_income: 3.74
-  dividends: 1.36
-  buybacks_net: null
-  equity_end: 27.86
-- year: 2022
-  revenue: null
-  net_income: 4.04
-  dividends: 1.6
-  buybacks_net: null
-  equity_end: 22.44
-- year: 2023
-  revenue: null
-  net_income: 3.65
-  dividends: 1.84
-  buybacks_net: null
-  equity_end: 25.55
-- year: 2024
-  revenue: null
-  net_income: 3.63
-  dividends: 1.92
-  buybacks_net: null
-  equity_end: 26.81
-- year: 2025
-  revenue: null
-  net_income: 4.01
-  dividends: 2.0
-  buybacks_net: null
-  equity_end: 30.23
+- {year: 2015, revenue: null, net_income: 1.83, dividends: 0.63, buybacks_net: null, equity_end: 15.73}
+- {year: 2016, revenue: null, net_income: 2.05, dividends: 0.73, buybacks_net: null, equity_end: 17.12}
+- {year: 2017, revenue: null, net_income: 2.23, dividends: 0.85, buybacks_net: null, equity_end: 18.72}
+- {year: 2018, revenue: null, net_income: 3.13, dividends: 1.0, buybacks_net: null, equity_end: 20.76}
+- {year: 2019, revenue: null, net_income: 3.38, dividends: 1.16, buybacks_net: null, equity_end: 23.5}
+- {year: 2020, revenue: null, net_income: 3.3, dividends: 1.2, buybacks_net: null, equity_end: 26.03}
+- {year: 2021, revenue: null, net_income: 3.74, dividends: 1.36, buybacks_net: null, equity_end: 27.86}
+- {year: 2022, revenue: null, net_income: 4.04, dividends: 1.6, buybacks_net: null, equity_end: 22.44}
+- {year: 2023, revenue: null, net_income: 3.65, dividends: 1.84, buybacks_net: null, equity_end: 25.55}
+- {year: 2024, revenue: null, net_income: 3.63, dividends: 1.92, buybacks_net: null, equity_end: 26.81}
+- {year: 2025, revenue: null, net_income: 4.01, dividends: 2.0, buybacks_net: null, equity_end: 30.23}
 financial:
-  bvps: 29.49
-  sustainable_roe: 0.13
-  retention: 0.5
+  bvps: 29.3
+  sustainable_roe: 0.138
+  retention: 0.36
+  eps_normalized: 4.04
+  growth_1_5: 0.05
+  growth_6_10: 0.045
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.5
+  exit_pb: 1.65
   holding_years: 5
-  margin_of_safety: 0.25
+  margin_of_safety: 0.30

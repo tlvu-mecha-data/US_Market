@@ -1990,7 +1990,7 @@ ZM, CLS, FLEX and ALAB are over $25B and not in either list yet, so this lane ta
 | FM-195 | ~~HOPE~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $7.07 vs $10.64 (~12.3%/yr) | 2026-12-23 |
 | FM-196 | ~~NBHC~~ | banks | neutral | Duet | done | (replaced Dec 25 by DD-NBHC: Too hard, reference $19.26) Done 2026-12-23 by the consumer mid/small lane: Watch, buy $24.05 vs $30.12 (~14.3%/yr) | 2026-12-23 |
 | FM-197 | ~~CNOB~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $17.31 vs $26.20 (~9.8%/yr) | 2026-12-23 |
-| FM-198 | ~~LKFN~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $30.74 vs $51.50 (~7.3%/yr) | 2026-12-23 |
+| FM-198 | ~~LKFN~~ | banks | neutral | Duet | done | Full study 2026-12-30: very good bank, Watch, fair value $49.03, buy $34.32 (was $31.60; price $51.87) | 2026-12-30 |
 | FM-199 | ~~PEBO~~ | banks | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Watch, buy $23.11 vs $32.06 (~11.6%/yr) | 2026-12-23 |
 | FM-200 | ~~UFCS~~ | insurance | neutral | Duet | done | done 2026-12-23 by the consumer mid/small lane: Too hard (no steady earnings record) | 2026-12-23 |
 | FM-201 | ~~UVE~~ | insurance | neutral | Duet | done | done 2026-12-23: already Too hard since 2026-12-18 (Florida hurricane exposure, see too_hard.md); no new write-up | 2026-12-23 |

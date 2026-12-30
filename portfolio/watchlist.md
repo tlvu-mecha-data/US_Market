@@ -491,6 +491,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ABCB](../industries/banks/ABCB/research.md) | banks | neutral | $69.58 | 2026-12-28 | $61.46 | **$46.10** | 50.9% above | 13.2% above | 11.2% | 11.0% | P/B 1.13x | 2026-12-22 |
 |  | [CBK](../industries/banks/CBK/research.md) | banks | neutral | $29.93 | 2026-12-28 | $33.03 | **$19.82** | 51.0% above | 9.4% below | — | — | P/B 1.32x | 2026-12-23 |
 |  | [CODA](../industries/aerospace_defense/CODA/research.md) | aerospace_defense | neutral | $9.07 | 2026-12-28 | $8.58 | **$6.00** | 51.1% above | 5.7% above | — | 6.7% | EV/OE 16.4x | 2026-12-22 |
+|  | [LKFN](../industries/banks/LKFN/research.md) | banks | neutral | $51.87 | 2026-12-29 | $49.03 | **$34.32** | 51.1% above | 5.8% above | 14.9% | 6.8% | P/B 1.77x | 2026-12-30 |
 |  | [NATR](../industries/food_household/NATR/research.md) | food_household | neutral | $10.39 | 2026-12-28 | $11.45 | **$6.87** | 51.2% above | 9.3% below | 9.3% | -11.0% | EV/OE 10.8x | 2026-12-24 |
 |  | [JBSS](../industries/food_household/JBSS/research.md) | food_household | neutral | $57.04 | 2026-12-28 | $53.86 | **$37.70** | 51.3% above | 5.9% above | — | 0.8% | EV/OE 13.4x | 2026-12-22 |
 |  | [HOPE](../industries/banks/HOPE/research.md) | banks | neutral | $10.71 | 2026-12-28 | $10.10 | **$7.07** | 51.5% above | 6.1% above | 6.9% | -11.7% | P/B 0.61x | 2026-12-23 |
@@ -699,7 +700,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [CPF](../industries/banks/CPF/research.md) | banks | neutral | $32.94 | 2026-12-28 | $28.49 | **$19.94** | 65.2% above | 15.6% above | 12.8% | 0.4% | P/B 1.45x | 2026-12-23 |
 |  | [SAN](../industries/banks/SAN/research.md) | banks | neutral | $11.38 | 2026-12-28 | $10.60 | **$6.89** | 65.2% above | 7.4% above | 12.3% | — | P/B 1.28x | 2026-12-22 |
 |  | [IA](../industries/it_services/IA/research.md) | it_services | tailwind | $24.44 | 2026-12-28 | $22.76 | **$14.79** | 65.2% above | 7.4% above | — | 44.5% | EV/OE 20.6x | 2026-12-22 |
-|  | [LKFN](../industries/banks/LKFN/research.md) | banks | neutral | $52.21 | 2026-12-28 | $42.13 | **$31.60** | 65.2% above | 23.9% above | 14.9% | 6.8% | P/B 1.77x | 2026-12-23 |
 |  | [ZBH](../industries/medical_devices/ZBH/research.md) | medical_devices | tailwind | $106.03 | 2026-12-28 | $91.64 | **$64.15** | 65.3% above | 15.7% above | 5.3% | — | EV/OE 18.9x | 2026-12-22 |
 |  | [GBX](../industries/industrial_machinery/GBX/research.md) | industrial_machinery | headwind | $33.13 | 2026-12-28 | $30.83 | **$20.04** | 65.3% above | 7.5% above | 9.2% | 10.7% | P/B 0.65x | 2026-12-22 |
 |  | [MDT](../industries/medical_devices/MDT/research.md) | medical_devices | tailwind | $93.56 | 2026-12-28 | $80.80 | **$56.56** | 65.4% above | 15.8% above | 8.7% | — | EV/OE 20.1x | 2026-12-22 |

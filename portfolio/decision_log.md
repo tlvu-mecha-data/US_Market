@@ -6759,3 +6759,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: the FDIC's branch data gives a bank's share county by county for any year, which shows whether a local advantage grows or shrinks.
 - To learn from: if losses stay near 0.15% through 2028 and the margin holds above 3.6%, this was too careful; that is worth about $80.
 - Review: Q4 2026 results, about January 20, 2027.
+
+## 2026-12-30 — LKFN (Lakeland Financial) — full study (Duet): Watch, fair value $42.13 → $49.03, buy $31.60 → $34.32, very good bank, wait
+
+- Price $51.87 (Dec 29 close), 6% above fair value. Weak case $34, good $60. MOS 30%, risk medium. About 8.6% a year in the base case.
+- Why very good: ROA 1.51% a year in 2016-25 against 1.16% for US banks of $1-10B, third of eleven rivals. Share of deposits in its older counties rose from 15.5% to 19.7% in ten years with no bank bought.
+- Where the lead comes from: running costs only (0.93 points of assets). Lending margin and fees are below other banks'.
+- Why a step below City Holding: 58% of deposits are above the federal limit against 17%, a third is public money, five public customers hold 19%, and 2008-12 ROA was 0.98% against 1.42%.
+- Why wait: $4.04 a share is normal, not $4.47. Loan losses are light this year and costs are rising.
+- Biggest doubt: big single loans. One factory borrower cost $28.6M in 2025, as much as the nine years before. Substandard loans rose from $50M to $70M this year.
+- Kept money: 12 cents per dollar, under 20. The buybacks at about $58 were above fair value.
+- Two marks on management: an $18M forged wire in 2023, and a settled lawsuit over a customer's cheque scheme.
+- Lesson: ask where the money comes from as well as what it earns. Two banks with a similar ROA can carry very different funding risk.
+- To learn from: if costs stay under $148M and no loan over $20M fails through 2027, this was too careful; about $58 would be fair.
+- Review: Q4 2026 results, late January 2027.
