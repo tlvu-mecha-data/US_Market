@@ -15,7 +15,7 @@
 
 > Labels: **[Fact]** company filing or official page · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. USD millions unless noted. ROA = return on assets: profit divided by everything the bank owns. Per-share figures are on
-> today's share count basis (after the 2019 split). Section 8 lists what we could not check. Claude Doc: see `notes.md`
+> today's share count basis (after the 2019 split). Section 8 lists what we could not check. Claude Doc: https://claude.ai/artifact/2kfaRakDdk1cX2VuXqRESF
 
 ## 0. The answer in short
 

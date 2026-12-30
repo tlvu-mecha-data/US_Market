@@ -12,3 +12,5 @@
 **To check next time:** the two warning grades by quarter (table in the results release), loans not paying, margin (3.78% is our normal), no-interest share of deposits, buybacks under the 7.2M-share limit, the insurer lawsuit (Northern District of Texas, filed Dec 11, 2026), any bank purchase.
 
 - `data/roa_and_cases_2026-12-30.py` makes the ROA table and the three cases.
+
+**Claude Doc:** https://claude.ai/artifact/2kfaRakDdk1cX2VuXqRESF (made 2026-12-30). Read it before changing it, and keep any edits made by hand.
