@@ -6647,3 +6647,16 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a company says "underlying growth", check what it leaves out. SPS's 8-9% leaves out a weak business it still owns; counting it gives ~7%.
 - To learn from: if supplier customers grow again and paid AI helpers sell in 2027, this was too careful; that is worth about $100.
 - Review: October-December 2026 results, mid-February 2027.
+
+## 2026-12-29 — ESP (Espey Mfg. & Electronics) — full study (Duet), small quality list: Watch, good business, buy $29.62 → $27.76, wait
+
+- Two verdicts: a good business, not a very good one; at $43.19 (close Dec 29) wait. Fair value $42.70 (weak $24, base $45, good $62), MOS 35%.
+- Why it looks good: designed the transformers for Virginia and Columbia submarines and says it is the only source for some; the Navy paid ~$11M for its equipment; no debt; $126.7M of orders, 2.7 years of sales; best margin of seven small defense suppliers.
+- Why not at fair value: operating profit was under 8% of sales in six of sixteen years. Gross margin went 31% (2013), 12% (2021), 35% (2026). 28% is assumed; each point is about $2 a share.
+- The biggest doubt: new orders. $2.6M last quarter against $10.5M, and the forecast for this year went from "meet or exceed" last year's in September to "lower" in November. About $15M of orders was announced since.
+- Cash: $40.5M, but customers have paid $28.2M ahead. Running the business tied up 43-64% of sales until fiscal 2023 and 30% now, so about $10M will be needed again.
+- Money: 53 cents per kept dollar, about 30 on a normal year. Shares +27% since 2020 (300,000 to the employee plan at $18.29, 336,000 options), almost no buybacks.
+- Why the number is lower: the old one took a near-record year as normal and grew it at no cost.
+- Lesson: for a contractor paid ahead, compare money tied up with sales over many years. It shows how much of the cash is borrowed from customers.
+- To learn from: if gross margin stays above 32% and orders pass $60M a year, this was too careful; that is worth $60 or more.
+- Review: December quarter results, mid-February 2027.

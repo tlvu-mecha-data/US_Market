@@ -8,7 +8,7 @@ Rules: buy price = intrinsic (fair) value × (1 − margin of safety). Margin of
 return target (the old 20%-a-year test was dropped 2026-12-29). A ✅ is a name to look at again, not yet a buy. ROE uses start-of-year equity; "$ per $1 retained" must be ≥ 20%.
 
 <!-- AUTO_TABLE:START -->
-_Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
+_Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 
 ### Holding
 
@@ -376,7 +376,6 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LFVN](../industries/food_household/LFVN/research.md) | food_household | neutral | $3.59 | 2026-12-28 | $4.17 | **$2.50** | 43.4% above | 14.0% below | 17.2% | — | EV/OE 8.3x | 2026-12-22 |
 |  | [HAPN](../industries/consumer_finance/HAPN/research.md) | consumer_finance | neutral | $14.71 | 2026-12-28 | $15.78 | **$10.26** | 43.4% above | 6.8% below | 10.5% | — | P/B 1.07x | 2026-12-23 |
 |  | [WTFC](../industries/banks/WTFC/research.md) | banks | neutral | $131.30 | 2026-12-28 | $130.81 | **$91.57** | 43.4% above | 0.4% above | 11.3% | 20.3% | P/B 1.29x | 2026-12-22 |
-|  | [ESP](../industries/tech_hardware/ESP/research.md) | tech_hardware | tailwind | $42.50 | 2026-12-28 | $49.37 | **$29.62** | 43.5% above | 13.9% below | — | 56.8% | EV/OE 12.5x | 2026-12-22 |
 |  | [FBP](../industries/banks/FBP/research.md) | banks | neutral | $21.42 | 2026-12-28 | $21.31 | **$14.92** | 43.6% above | 0.5% above | 18.6% | 35.9% | P/B 1.72x | 2026-12-22 |
 |  | [BPOP](../industries/banks/BPOP/research.md) | banks | neutral | $131.46 | 2026-12-28 | $140.80 | **$91.52** | 43.6% above | 6.6% below | 15.2% | 17.1% | P/B 1.33x | 2026-12-22 |
 |  | [CWK](../industries/real_estate/CWK/research.md) | real_estate | neutral | $13.90 | 2026-12-28 | $14.89 | **$9.68** | 43.6% above | 6.6% below | 9.2% | — | EV/OE 15.0x | 2026-12-22 |
@@ -545,6 +544,7 @@ _Generated 2026-12-29 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VNT](../industries/industrial_machinery/VNT/research.md) | industrial_machinery | neutral | $44.58 | 2026-12-28 | $41.00 | **$28.70** | 55.3% above | 8.7% above | 48.3% | -0.7% | EV/OE 15.7x | 2026-12-22 |
 |  | [SARO](../industries/aerospace_defense/SARO/research.md) | aerospace_defense | tailwind | $29.02 | 2026-12-28 | $26.66 | **$18.66** | 55.5% above | 8.8% above | 6.1% | — | EV/OE 21.0x | 2026-12-22 |
 |  | [GCO](../industries/retail/GCO/research.md) | retail | neutral | $29.80 | 2026-12-28 | $31.92 | **$19.15** | 55.6% above | 6.6% below | 5.7% | — | EV/OE 12.1x | 2026-12-22 |
+|  | [ESP](../industries/tech_hardware/ESP/research.md) | tech_hardware | tailwind | $43.19 | 2026-12-29 | $42.70 | **$27.76** | 55.6% above | 1.1% above | 14.7% | — | EV/OE 13.2x | 2026-12-29 |
 |  | [HTHT](../industries/restaurants_leisure/HTHT/research.md) | restaurants_leisure | neutral | $53.49 | 2026-12-28 | $57.24 | **$34.34** | 55.8% above | 6.5% below | — | — | EV/OE 20.9x | 2026-12-22 |
 |  | [HSBC](../industries/banks/HSBC/research.md) | banks | neutral | $78.22 | 2026-12-28 | $71.73 | **$50.21** | 55.8% above | 9.0% above | 11.3% | 15.6% | P/B 1.55x | 2026-12-22 |
 |  | [PBR](../industries/energy/PBR/research.md) | energy | neutral | $16.54 | 2026-12-28 | $17.69 | **$10.62** | 55.8% above | 6.5% below | — | 22.2% | EV/OE 9.0x | 2026-12-22 |
