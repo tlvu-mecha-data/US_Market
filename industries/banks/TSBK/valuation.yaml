@@ -1,4 +1,5 @@
-# Input for tools/valuation.py (Duet, gap queue financials over $300M, 2026-12-23). Per-share history.
+# Input for tools/valuation.py. History is PER SHARE: net_income = diluted EPS as reported, dividends = paid per share (specials included),
+# equity_end = book value per share. No preferred stock since 2013. Fiscal years end Sep 30.
 ticker: TSBK
 name: "Timberland Bancorp, Inc."
 industry: banks
@@ -7,53 +8,43 @@ status: watch
 too_hard_reason: ''
 risk: medium
 tailwind: neutral
-updated: '2026-12-23'
-source: "Webull annual indicators and Dec 23 snapshot; latest company release (see research.md)"
-notes: "Deep dive 2026-12-23 (Duet, gap queue). Book per share from the latest release or Webull. Sustainable ROE 12% [Inference] from the 2020-25 record."
+updated: '2026-12-30'
+source: 10-K FY2006-FY2026, year-end and quarterly releases, Dec 2026 proxy (SEC); FDIC call reports and branch data; FDIC, Federal Reserve and Washington State order lists; Webull price
+notes: 'Full study 2026-12-30 (Duet). Edited by hand; do not regenerate.
+  Book $35.51, tangible $33.54 at 2026-09-30. $5.4M of bond losses before tax ($0.55 a share after tax) are not in book and are deducted. No preferred; $5M borrowed.
+  ROA 1.53% a year FY2016-25 (1.43% without one-time items), 0.20% in FY2008-12; 13th of 133 US banks under $10B over ten years.
+  Normal EPS $3.41 (FY2026 $3.96): margin 3.82% on $1.97B of earning assets, fees $11.7M, costs $49.0M, loan losses 0.30% of loans (a full bad stretch included), tax 20%.
+  Normal ROA 1.29%, below the ten-year average. Normal ROE 9.6% = 3.41 / 35.51, held down by about $5.82 a share of spare capital.
+  Fair value $38.69 set by hand: halfway between all capital locked in ($35.66) and the spare part paid out ($41.72); growth is paid for out of capital (sums in data/roa_and_cases_2026-12-30.py).
+  Cases: weak $27, good $48. Margin of safety 30%: 71% of loans are property, building or land; two borrowers over $40M; losses in 2009-10.'
 market:
-  price: 41.18  # USD per share
-  price_date: "2026-12-28"
+  price: 41.11  # USD per share
+  price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 7.73
+  diluted_shares_m: 7.82
 history:
-- year: 2021
-  net_income: 3.27
-  dividends: null
-  buybacks_net: 0
-  equity_end: 24.76
-- year: 2022
-  net_income: 2.82
-  dividends: null
-  buybacks_net: 0
-  equity_end: 26.58
-- year: 2023
-  net_income: 3.29
-  dividends: null
-  buybacks_net: 0
-  equity_end: 28.76
-- year: 2024
-  net_income: 3.01
-  dividends: null
-  buybacks_net: 0
-  equity_end: 30.83
-- year: 2025
-  net_income: 3.67
-  dividends: null
-  buybacks_net: 0
-  equity_end: 33.29
-- year: 2026
-  net_income: 3.96
-  dividends: null
-  buybacks_net: 0
-  equity_end: 35.51
+- {year: 2015, revenue: null, net_income: 1.17, dividends: 0.24, buybacks_net: null, equity_end: 12.76}
+- {year: 2016, revenue: null, net_income: 1.43, dividends: 0.37, buybacks_net: null, equity_end: 13.95}
+- {year: 2017, revenue: null, net_income: 1.92, dividends: 0.5, buybacks_net: null, equity_end: 15.08}
+- {year: 2018, revenue: null, net_income: 2.22, dividends: 0.6, buybacks_net: null, equity_end: 16.84}
+- {year: 2019, revenue: null, net_income: 2.84, dividends: 0.78, buybacks_net: null, equity_end: 20.54}
+- {year: 2020, revenue: null, net_income: 2.88, dividends: 0.85, buybacks_net: null, equity_end: 22.58}
+- {year: 2021, revenue: null, net_income: 3.27, dividends: 1.03, buybacks_net: null, equity_end: 24.76}
+- {year: 2022, revenue: null, net_income: 2.82, dividends: 0.87, buybacks_net: null, equity_end: 26.58}
+- {year: 2023, revenue: null, net_income: 3.29, dividends: 1.01, buybacks_net: null, equity_end: 28.76}
+- {year: 2024, revenue: null, net_income: 3.01, dividends: 0.95, buybacks_net: null, equity_end: 30.83}
+- {year: 2025, revenue: null, net_income: 3.67, dividends: 1.02, buybacks_net: null, equity_end: 33.29}
+- {year: 2026, revenue: null, net_income: 3.96, dividends: 1.16, buybacks_net: null, equity_end: 35.51}
 financial:
   bvps: 35.51
-  sustainable_roe: 0.115
-  retention: 0.7
-  eps_normalized: 4.08
+  sustainable_roe: 0.096
+  retention: 0.40
+  eps_normalized: 3.41
   growth_1_5: 0.04
+  growth_6_10: 0.035
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.2
+  exit_pb: 1.09
+  intrinsic_value_override: 38.69  # halfway between capital locked in and spare capital paid out, less bond losses not in book
   holding_years: 5
-  margin_of_safety: 0.3
+  margin_of_safety: 0.30

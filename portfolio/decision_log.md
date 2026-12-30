@@ -2,6 +2,22 @@
 
 
 
+## 2026-12-30 — TSBK (Timberland Bancorp) — full study (Duet), small quality list: Watch, good bank one step short of very good, buy $31.47 → $27.08, wait
+
+- Two verdicts: a good bank; at $41.11 (Dec 29 close) wait. Fair value $38.69 (weak $27, good $48), MOS 30%. About 9.6% a year at today's price in the base case. Don't pay full fair value for it.
+- Why it is good: ROA 1.53% a year over FY2016-25 (1.43% without one-time items), best of the steady banks near it, against 1.21% for US banks its size. Low costs, almost no loan losses since 2014, share of its home county 22% to 35%.
+- Why not very good: ROA 0.20% in FY2008-12, two losing years, $16.6M of government money, no dividend for three years, private agreements with its regulators until 2012-13. City, First Financial and Lakeland stayed clearly in profit.
+- The biggest doubt: property. 71% of loans are commercial property, apartments, building or land; apartment building loans grew 79% this year; two borrowers of over $40M.
+- The lead over US banks its size fell from 0.74 points (2019) to 0.05 (nine months of 2026).
+- This year's bad loans: one hotel in Oregon is $3.8M of $8.6M. All weak loans together fell 74%.
+- Kept money earned 13 cents per dollar, because about $6 a share sits as spare capital.
+- Why the number is lower: the old note used $4.08 a share, above the best year ever, with no bad stretch in it. Normal is now $3.41.
+- Takeover mark: neighbours were sold at about 1.5 times tangible book, $50-52 here. Not counted.
+- Lesson: count all weak loans, not only those that stopped paying. The two moved in opposite directions this year.
+- Lesson: for a bank that changed its loan mix, rework the old loss rates on today's mix before using a long average.
+- To learn from: if it starts paying out the spare capital, $42 was right and this was too careful.
+- Review: December-quarter results, late January 2027.
+
 ## 2026-12-30 — WABC (Westamerica Bancorporation) — full study (Duet), small quality list: Watch, good but not very good bank, buy $36.65 → $36.40, wait
 
 - Two verdicts: a good bank; at $52.66 (Dec 29 close) wait. Fair value $52 (weak $35, base $54, good $69), MOS 30%. About 10% a year if held for good. Don't pay full fair value for it.

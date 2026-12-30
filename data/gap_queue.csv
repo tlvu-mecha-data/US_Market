@@ -708,7 +708,7 @@ G-0706,SHOE,SHOE STATION GROUP INC,retail,Apparel retail,Nasdaq,327,$300M-$1B,"1
 G-0707,DRUG,BRIGHT MINDS BIOSCIENCES INC.,pharma_biotech,Pharma and biotech,Nasdaq,326,$300M-$1B,,no,6791673,yes,,,True,Duet,"done (HC small lane, Too hard)"
 G-0708,ZH,Zhihu Inc.,business_services,"Business services (payments, security, other)",NYSE,324,$300M-$1B,548,no,1067394,,,,True,Duet,"done (HC small lane, Too hard)"
 G-0709,TJGC,TJGC GROUP Ltd,media_entertainment,Advertising agencies,Nasdaq,322,$300M-$1B,7,no,3110675,,,,True,Duet tech large,done: Too hard
-G-0710,TSBK,TIMBERLAND BANCORP INC,banks,Banks,Nasdaq,320,$300M-$1B,87,yes,1717920,,,,False,Duet (mid/small financials lane),"done: Watch, buy $29.40 (Duet HC large lane)"
+G-0710,TSBK,TIMBERLAND BANCORP INC,banks,Banks,Nasdaq,320,$300M-$1B,87,yes,1717920,,,,False,Duet (mid/small financials lane),"done: full study 2026-12-30: Watch, buy $27.08"
 G-0711,KYTX,"Kyverna Therapeutics, Inc.",pharma_biotech,Pharma and biotech,Nasdaq,319,$300M-$1B,,no,6871957,yes,,,False,Duet,"done (HC small lane, Too hard)"
 G-0712,SMTI,Sanara MedTech Inc.,medical_devices,Medical devices and supplies,Nasdaq,318,$300M-$1B,112,no,1217332,,,,False,Duet,"done (HC small lane, Too hard)"
 G-0713,ABTC,American Bitcoin Corp.,banks,Specialty and consumer finance,Nasdaq,318,$300M-$1B,271,no,7840524,,,,False,Duet (mid/small financials lane),"done: Too hard, losing money (Duet HC large lane)"

@@ -196,7 +196,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DKS](../industries/retail/DKS/research.md) | retail | neutral | $125.57 | 2026-12-28 | $137.57 | **$96.30** | 30.4% above | 8.7% below | 45.4% | 22.3% | EV/OE 13.3x | 2026-12-22 |
 |  | [FLXS](../industries/building_construction/FLXS/research.md) | building_construction | neutral | $57.02 | 2026-12-28 | $67.11 | **$43.62** | 30.7% above | 15.0% below | 10.7% | — | EV/OE 10.8x | 2026-12-22 |
 |  | [SHBI](../industries/banks/SHBI/research.md) | banks | neutral | $19.53 | 2026-12-28 | $19.92 | **$14.94** | 30.7% above | 1.9% below | 7.6% | 15.2% | P/B 1.05x | 2026-12-23 |
-|  | [TSBK](../industries/banks/TSBK/research.md) | banks | neutral | $41.18 | 2026-12-28 | $44.96 | **$31.47** | 30.8% above | 8.4% below | 11.6% | 4.3% | P/B 1.16x | 2026-12-23 |
 |  | [PFIS](../industries/banks/PFIS/research.md) | banks | neutral | $59.30 | 2026-12-28 | $60.42 | **$45.32** | 30.9% above | 1.9% below | 9.6% | 15.8% | P/B 1.12x | 2026-12-23 |
 |  | [ASB](../industries/banks/ASB/research.md) | banks | neutral | $25.92 | 2026-12-28 | $26.41 | **$19.81** | 30.9% above | 1.9% below | 6.7% | 21.7% | P/B 0.91x | 2026-12-22 |
 |  | [TFC](../industries/banks/TFC/research.md) | banks | neutral | $42.79 | 2026-12-28 | $46.68 | **$32.68** | 30.9% above | 8.3% below | 6.0% | 5.2% | P/B 1.29x | 2026-12-22 |
@@ -497,6 +496,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [FDBC](../industries/banks/FDBC/research.md) | banks | neutral | $58.73 | 2026-12-28 | $51.63 | **$38.72** | 51.7% above | 13.7% above | 12.6% | 18.0% | P/B 1.38x | 2026-12-23 |
 |  | [VMI](../industries/industrial_machinery/VMI/research.md) | industrial_machinery | tailwind | $415.28 | 2026-12-28 | $391.09 | **$273.76** | 51.7% above | 6.2% above | 20.1% | 62.2% | EV/OE 18.5x | 2026-12-22 |
 |  | [FCNCA](../industries/banks/FCNCA/research.md) | banks | neutral | $1,999.53 | 2026-12-28 | $1,881.86 | **$1,317.30** | 51.8% above | 6.3% above | 15.1% | 22.9% | P/B 1.14x | 2026-12-22 |
+|  | [TSBK](../industries/banks/TSBK/research.md) | banks | neutral | $41.11 | 2026-12-29 | $38.69 | **$27.08** | 51.8% above | 6.3% above | 11.6% | 6.2% | P/B 1.16x | 2026-12-30 |
 |  | [TSM](../industries/semiconductors/TSM/research.md) | semiconductors | tailwind | $348.03 | 2026-12-28 | $382.10 | **$229.26** | 51.8% above | 8.9% below | 36.3% | 44.9% | EV/OE 28.3x | 2026-12-18 |
 |  | [OLLI](../industries/retail/OLLI/research.md) | retail | positive | $101.80 | 2026-12-28 | $95.75 | **$67.02** | 51.9% above | 6.3% above | 12.1% | -0.3% | EV/OE 23.9x | 2026-12-22 |
 |  | [NICE](../industries/software/NICE/research.md) | software | neutral | $86.66 | 2026-12-28 | $81.38 | **$56.97** | 52.1% above | 6.5% above | 11.7% | 77.9% | EV/OE 18.4x | 2026-12-24 |
