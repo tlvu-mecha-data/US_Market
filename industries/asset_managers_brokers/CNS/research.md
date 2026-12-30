@@ -14,6 +14,8 @@
 
 > Labels: **[Fact]** company filing, release or call · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. USD millions unless noted; "client money" is what it runs for others. Section 11 lists what we could not read.
+>
+> Plain-English Claude Doc: https://claude.ai/artifact/PQxMU6UhVbY77z9aXF4cfE
 
 ## 0. The answer in short
 
