@@ -15,6 +15,7 @@
 > Labels: **[Fact]** company filing or official page · **[Inference]** ours · **[Reference]** third party, not verified · **[Guess]** an
 > assumption we chose. USD millions unless noted. ROA = return on assets: profit divided by everything the bank owns.
 > Measured the same way as `../CHCO/research.md` and `../LKFN/research.md`. Section 8 lists what we could not check. Sums: `data/roa_and_cases_2026-12-30.py`.
+> Claude Doc: https://claude.ai/artifact/EBayz7F1m9bhqRGVWZZ4oV
 
 ## 0. The answer in short
 
