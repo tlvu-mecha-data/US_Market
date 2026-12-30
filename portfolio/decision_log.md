@@ -6702,3 +6702,17 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: in 2026, look for tariff refunds in every importer's cost of sales before using four-quarter profit.
 - To learn from: if 2027 shows an 8% margin without refunds and volume keeps growing, this was too careful; that is worth $36-40.
 - Review: Q4 2026 results, about late February 2027.
+
+## 2026-12-30 — ODC (Oil-Dri) — full study (Duet), small quality list: Watch, good business, buy $37.25 → $32.58, wait
+
+- Two verdicts: a good business, not a very good one; at $67.59 (close Dec 29) wait. Fair value $46.55 (weak $25, good $65), MOS 30%. Even the good case is below the price.
+- Why it looks good: its own clay for forty years and more, long customer approvals, $74M of cash against $39M of notes, 22-26% on start equity for three years, dividend raised 23 years running.
+- What the profit jump is: from fiscal 2022 to 2026 price per ton rose 45%, cost per ton 27%, tons fell 2%. Tons made are the same as in fiscal 2015.
+- Where it sits: the business half earns 31% before overheads, as in 2017. The store half (litter) earns 14%, against 4-5% before 2020. Back at 5%, the company would earn about $40M, not $68M.
+- Against rivals: near the front now and the only one with more cash than debt; Church & Dwight earned 11-21% on sales all along while Oil-Dri earned 1-9% in 2017-22.
+- Money: Ultra Pet cost $44M in 2024 and earns perhaps 6%. About 30 cents of extra normal profit per dollar kept, helped by pricing.
+- Control: the Jaffee family holds about 70% of the votes with a quarter of the shares.
+- Why the number is lower: growth now pays for itself, cash counts at 70%, and $18M of leases, closing costs and staff promises were missed.
+- Lesson: split a jump in margin by segment. Here half the company only recovered its old margin, and all the doubt sits in the other half.
+- To learn from: if fiscal 2027 shows a 29% gross margin with more tons, this was too careful; that is worth $55-65.
+- Review: second-quarter results, about March 11, 2027.

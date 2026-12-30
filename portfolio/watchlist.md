@@ -904,7 +904,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [POOL](../industries/business_services/POOL/research.md) | business_services | neutral | $198.98 | 2026-12-28 | $156.52 | **$109.57** | 81.6% above | 27.1% above | 55.8% | 5.1% | EV/OE 21.4x | 2026-12-18 |
 |  | [CCL](../industries/restaurants_leisure/CCL/research.md) | restaurants_leisure | neutral | $29.92 | 2026-12-28 | $27.44 | **$16.47** | 81.7% above | 9.0% above | 24.2% | — | EV/OE 15.1x | 2026-12-22 |
 |  | [ERII](../industries/industrial_machinery/ERII/research.md) | industrial_machinery | tailwind | $7.36 | 2026-12-28 | $5.78 | **$4.05** | 81.8% above | 27.3% above | — | 39.1% | EV/OE 20.5x | 2026-12-22 |
-|  | [ODC](../industries/materials/ODC/research.md) | materials | neutral | $67.78 | 2026-12-28 | $53.22 | **$37.25** | 81.9% above | 27.4% above | 18.6% | 57.4% | EV/OE 21.1x | 2026-12-21 |
 |  | [BNL](../industries/real_estate/BNL/research.md) | real_estate | neutral | $18.57 | 2026-12-28 | $13.58 | **$10.19** | 82.3% above | 36.7% above | 4.4% | — | EV/OE 16.3x | 2026-12-23 |
 |  | [ESI](../industries/materials/ESI/research.md) | materials | neutral | $31.46 | 2026-12-28 | $24.65 | **$17.25** | 82.3% above | 27.6% above | 7.7% | -4.2% | EV/OE 22.4x | 2026-12-22 |
 |  | [REXR](../industries/real_estate/REXR/research.md) | real_estate | neutral | $37.78 | 2026-12-28 | $29.57 | **$20.70** | 82.5% above | 27.8% above | 3.0% | — | EV/OE 17.7x | 2026-12-22 |
@@ -1170,6 +1169,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UTI](../industries/business_services/UTI/research.md) | business_services | neutral | $27.00 | 2026-12-28 | $21.71 | **$13.03** | 107.3% above | 24.4% above | 14.5% | 14.5% | EV/OE 25.0x | 2026-12-22 |
 |  | [AON](../industries/insurance/AON/research.md) | insurance | neutral | $330.26 | 2026-12-28 | $212.34 | **$159.25** | 107.4% above | 55.5% above | — | — | EV/OE 25.0x | 2026-12-22 |
 |  | [SRE](../industries/utilities/SRE/research.md) | utilities | tailwind | $79.17 | 2026-12-28 | $54.54 | **$38.18** | 107.4% above | 45.2% above | — | -15.2% | P/B 1.55x | 2026-12-22 |
+|  | [ODC](../industries/materials/ODC/research.md) | materials | neutral | $67.59 | 2026-12-29 | $46.55 | **$32.58** | 107.4% above | 45.2% above | 18.6% | 57.4% | EV/OE 25.3x | 2026-12-30 |
 |  | [EXR](../industries/real_estate/EXR/research.md) | real_estate | neutral | $159.00 | 2026-12-28 | $102.18 | **$76.64** | 107.5% above | 55.6% above | 19.5% | — | EV/OE 21.4x | 2026-12-21 |
 |  | [TRNO](../industries/real_estate/TRNO/research.md) | real_estate | neutral | $65.94 | 2026-12-28 | $42.38 | **$31.78** | 107.5% above | 55.6% above | 7.5% | 170.8% | EV/OE 24.4x | 2026-12-22 |
 |  | [CNQ](../industries/energy/CNQ/research.md) | energy | neutral | $46.13 | 2026-12-28 | $31.76 | **$22.23** | 107.5% above | 45.2% above | — | — | EV/OE 17.4x | 2026-12-22 |
