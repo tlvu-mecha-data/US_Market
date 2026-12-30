@@ -1,93 +1,40 @@
-# Input for tools/valuation.py (Duet mid/small financials lane). History is PER SHARE:
-# net_income = diluted EPS, dividends = DPS, equity_end = book value per share (Webull). USD; price USD/share.
+# Input for tools/valuation.py. USD millions; price and book value USD/share; shares millions.
+# Full study 2026-12-30 (Duet). Reasons: research.md section 8. Cases: data/cases_2026-12-30.py. Farm-crash test: data/stress_2026-12-30.py.
 ticker: AGM
 name: Federal Agricultural Mortgage Corporation (Farmer Mac)
 industry: consumer_finance
 type: financial
 status: watch
 too_hard_reason: ''
-risk: medium
-tailwind: neutral
-updated: '2026-12-22'
-source: Webull annual statements and indicators FY2016-FY2025 (company 10-K figures; SEC EDGAR blocked from this workspace); Webull close 2026-12-22
-notes: 'TTM EPS $18.88 (8.8x), common book $114.02/share (1.45x) after taking out $605m of preferred stock (Webull''s $169.72 includes it), dividend ~$6.40 (3.9%), raised every year 2016-25 ($1.04 to $6.00).
-  Return on common equity about 15-17% (my estimate; Webull''s 12.9-14.9% counts the preferred as equity). Sept 30, 2026: assets $40.0bn against common equity $1.24bn (about 32x). Shares flat at ~10.9m.
-  Price is down 32% from a 52-week high of $244 (Aug 2026) but about where it was a year ago ($171 in Dec 2025); the shares rose from $138 (March) to $244 (August), then fell about 12% the week the Q3 10-Q
-  came out (Nov 6) and kept sliding. The Q3 10-Q shows the provision for losses up 49% from a year earlier to $11.1m, the loss allowance up from $37.8m (Dec 2025) to $48.3m, and a $54m after-tax unrealized
-  loss on bonds in the quarter; EPS dipped to $5.03 from $5.41 in Q2 (Q1-Q3 2026: $4.75, $5.41, $5.03). Common book per share slipped from about $115 (June) to $114 (Sept). So the fall looks like the price
-  giving back a big run-up plus worry about rising credit costs, not a break in earnings (my reading; no Webull news or 8-K).'
+risk: high
+tailwind: neutral   # soft farm patch, easing for grain; data-center and solar lending in a rush
+updated: '2026-12-30'
+source: "10-Ks FY2007-25 (later parts of 2007-24 not readable), 10-Q and release Q3 2026, calls, 2026 proxy, investor day 2026; Webull close"
+notes: "Full study 2026-12-30 (Duet): buy $146.60 -> $113.85, Watch, good but not very good business. TTM EPS $18.87, normal about $17.74. Return on assets 0.56% a year 2016-25 (Farm Credit System about 1.5%), about 0.2% in 2008-12; 16-22% on start-of-year common equity because assets are 32x common equity. 2008: Fannie preferred and Lehman notes took common equity from $19.06 to $0.60 a share. 1980s farm losses today: $0.8-1.2B over six years, equity about flat; with power, telecom and solar losing 5% too, 65% left. Weak farm loans 1.7% (2023) to 4.6%, orchards and vineyards 2.76% late. $624.5M preferred comes first; common book $114.02, not $169.72. Class C has no vote. Next: Q4 results about Feb 19, 2027."
 market:
   price: 169.66  # USD per share
   price_date: "2026-12-29"
   price_source: "Webull close"
-  diluted_shares_m: 10.86
-history:
-- year: 2016
-  revenue: null
-  net_income: 5.97
-  dividends: 1.04
-  buybacks_net: null
-  equity_end: 61.05
-- year: 2017
-  revenue: null
-  net_income: 6.6
-  dividends: 1.44
-  buybacks_net: null
-  equity_end: 66.69
-- year: 2018
-  revenue: null
-  net_income: 8.83
-  dividends: 2.32
-  buybacks_net: null
-  equity_end: 70.54
-- year: 2019
-  revenue: null
-  net_income: 8.69
-  dividends: 2.8
-  buybacks_net: null
-  equity_end: 74.62
-- year: 2020
-  revenue: null
-  net_income: 8.8
-  dividends: 3.2
-  buybacks_net: null
-  equity_end: 92.43
-- year: 2021
-  revenue: null
-  net_income: 10.27
-  dividends: 3.52
-  buybacks_net: null
-  equity_end: 112.73
-- year: 2022
-  revenue: null
-  net_income: 13.87
-  dividends: 3.8
-  buybacks_net: null
-  equity_end: 117.76
-- year: 2023
-  revenue: null
-  net_income: 15.8
-  dividends: 4.4
-  buybacks_net: null
-  equity_end: 130.22
-- year: 2024
-  revenue: null
-  net_income: 16.44
-  dividends: 5.6
-  buybacks_net: null
-  equity_end: 136.72
-- year: 2025
-  revenue: null
-  net_income: 16.62
-  dividends: 6.0
-  buybacks_net: null
-  equity_end: 158.33
+  diluted_shares_m: 10.92
+history:   # company reports; net income to common, common equity without preferred stock
+  - {year: 2015, net_income: 47.4, dividends: 7.0, buybacks_net: 10.5, equity_end: 348.8}
+  - {year: 2016, net_income: 64.2, dividends: 10.9, buybacks_net: 9.1, equity_end: 438.7}
+  - {year: 2017, net_income: 71.3, dividends: 15.2, buybacks_net: 0, equity_end: 503.4}
+  - {year: 2018, net_income: 94.9, dividends: 24.7, buybacks_net: 0, equity_end: 547.8}
+  - {year: 2019, net_income: 93.7, dividends: 29.9, buybacks_net: 0, equity_end: 570.9}
+  - {year: 2020, net_income: 94.9, dividends: 34.3, buybacks_net: 0.2, equity_end: 629.3}
+  - {year: 2021, net_income: 111.4, dividends: 37.9, buybacks_net: 0, equity_end: 729.2}
+  - {year: 2022, net_income: 151.0, dividends: 41.0, buybacks_net: 0, equity_end: 787.4}
+  - {year: 2023, net_income: 172.8, dividends: 47.7, buybacks_net: 0, equity_end: 927.3}
+  - {year: 2024, net_income: 180.4, dividends: 60.9, buybacks_net: 0, equity_end: 1077.9}
+  - {year: 2025, net_income: 182.5, dividends: 65.5, buybacks_net: 12.9, equity_end: 1211.0}
 financial:
-  bvps: 114.02
-  sustainable_roe: 0.15
-  retention: 0.62
+  bvps: 114.02             # [Fact] Sep 30, 2026, without $604.8M of preferred stock
+  sustainable_roe: 0.14    # [Inference] normal year 15.6%, lower on new loans
+  retention: 0.55          # [Inference] equity needed behind growth
   terminal_growth: 0.03
   discount_rate: 0.1
-  exit_pb: 1.4
+  exit_pb: 1.5
   holding_years: 5
-  margin_of_safety: 0.25
+  margin_of_safety: 0.35
+  intrinsic_value_override: 175.16   # weighted cases (weak 100.20, base 200.96, good 286.70, near ruin 15)

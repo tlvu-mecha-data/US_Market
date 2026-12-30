@@ -115,6 +115,7 @@ Backups: EZCORP (EZPW), World Acceptance (WRLD).
 | Backup: EZCORP (EZPW) | $13.69 | $23.38 | 71% above | ~9% | Record pawn year after buying SMG; weak 2017-2023 record |
 | **EZCORP, full study 2026-12-29** | $11.44 | $21.91 | 92% above | ~8% if gold stays | Replaces the rows above: average business, fair value $17.60; a third of FY2026 profit was gold sold for melting; about $1.44 a share at today\'s gold |
 | Backup: World Acceptance (WRLD) | $63.11 | $125.65 | 99% above | ~3% | No growth, ~17.6% charge-offs, buyback-driven |
+| Farmer Mac (AGM) (full study Dec 30) | $113.85 (was $146.60); fair value $175 | $169.66 (Dec 29) | 49% above | ~10% | Government-chartered farm lender: near-Treasury funding, 32x common equity, 0.56% on assets; weak farm loans 1.7% to 4.6% since 2023; lost almost all equity in 2008 on investments |
 
 [Inference] None is a buy today. Synchrony and Regional Management are closest; for the card lenders, the 10% rate cap decides the case, so wait for Congress. Write-ups in each company folder.
 

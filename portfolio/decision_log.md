@@ -2,6 +2,21 @@
 
 
 
+## 2026-12-30 — AGM (Farmer Mac) — full study (Duet), small quality list: Watch, good but not very good business, buy $146.60 → $113.85, wait
+
+- Two verdicts: a good business; at $169.66 (Dec 29 close) wait. Fair value $175.16 (weak $100, base $201, good $287, near ruin $15 at 7%), MOS 35%. About 10% a year at today's price if we are right. Don't pay full fair value for it.
+- Why it is good: one charter from Congress, five-year money at 0.06 points over Treasuries, 16-22% on start-of-year common equity every year 2016-25, farm losses of 0.14% in its whole life, no new shares in ten years.
+- Why not very good: assets are 32 times common equity and earn 0.56% a year (Farm Credit System about 1.5%). The advantage is Congress's to change, and growth now comes from telecom, data centers and solar, where it has no edge.
+- 2008: $106M lost on Fannie Mae preferred stock and Lehman notes, plus swap losses, took common equity from $19.06 to $0.60 a share. Single-name limits are now 10% by rule and 5% by policy, and the cushion over the minimum is $735M against $40M.
+- The farm-crash test: 1980s losses cost $0.8-1.2B over six years and leave equity 99-128% of today's. With power, telecom and solar losing 5% too, 65%. About $1.26B in two years uses up the cushion.
+- Weak farm loans 1.7% (2023), 3.2%, 3.5%, 4.6% now. Orchards and vineyards are 2.76% late, the Southwest 2.61%, loans of 2022-24 2.4-3.0%.
+- A normal year is about $17.74 a share, not $18.87. About 16 cents per kept dollar.
+- $624.5M of preferred stock comes first: common book is $114.02 a share, not the $169.72 data sites show. Class C has no vote.
+- Lesson: for a lender with a government charter, look at return on all assets before praising return on equity.
+- Lesson: company slides give the 1980s land fall as 23%, one year's average. The worst states fell about 60% in five years.
+- To learn from: weak farm loans under 3.5% through 2027 with no telecom or solar loss would mean this was too careful; the base case is about $200.
+- Review: Q4 2026 results, about February 19, 2027.
+
 ## 2026-12-30 — ESNT (Essent Group) — full study (Duet), small quality list: Watch, good but not very good business, buy $52.30 → $40.21, wait
 
 - Two verdicts: a good business; at $64.86 (Dec 29 close) wait. Fair value $57.45 (weak $36.15, base $57.30, good $79.07), MOS 30%. About 9% a year at today's price held for good, if we are right. Don't pay full fair value for it.
