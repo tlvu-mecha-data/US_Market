@@ -1,6 +1,20 @@
 
 
 
+## 2026-12-29 — SFM (Sprouts Farmers Market) — full study (Duet), small quality list: Watch, good but not very good business, buy $40.25 → $35.16, wait
+
+- Two verdicts: a good business; at $48.38 (Dec 29 close) wait. Fair value $54.09 (weak $36.27, base $53.95, good $75.73), MOS 35%. Don't pay full fair value for it.
+- Why it is good: best operating margin of the listed grocers (7.8% in 2025, about 6.6% this year), 23% or more on start-of-year equity since 2017, 18% on all its money with leases counted, no bank loan, 40% fewer shares than in 2015.
+- Why not very good: the margin didn't hold last time. From 2015 to 2019 it added 123 stores and sales rose 57%, but operating profit fell from $229M to $217M.
+- The biggest doubt: visits. Same-store sales went from +11.7% to -0.9% in six quarters, visits -3.3%, and got no better when the comparison got easier. Price cuts start in January under a new CEO, with no size given.
+- New stores: 34% a year on paper; about 4-12% after tax, wear and the sales they take from Sprouts' own older stores [Inference]. No results by year of opening are published.
+- Management: strong repair in 2019-21; slow to react in 2026; bought 63M shares at about $24.50 up to 2023, then 11M at about $95. Bonus depends on profit and same-store sales, not on return on money. The departing CEO enlarged his sale plan in September.
+- Why the number is lower: the old one grew profit 6% a year and charged nothing for new stores.
+- Lesson: for a chain, subtract what new stores take from old ones before believing the return on a new store.
+- Lesson: read the footnote on leases signed but not started. Here $1.18B of rents, up from $0.22B in 2019, is on no balance sheet.
+- To learn from: if visits are growing by mid-2027 with the margin above 6%, $76 was right and this was too careful.
+- Review: Q4 results and the 2027 forecast in late February 2027; then the first quarter after the price cuts, late April or early May 2027.
+
 ## 2026-12-29 — NSSC (Napco Security) — full study (Duet), small quality list: Watch, good but not very good business, buy $16.43 → $19.19, wait
 
 - Two verdicts: a good business; at $31.18 (Dec 29 close) wait. Fair value $27.42 (weak $16.43, base $27.71, good $37.84), MOS 30%.

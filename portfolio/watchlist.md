@@ -104,7 +104,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [ENS](../industries/electrical_equipment/ENS/research.md) | electrical_equipment | tailwind | $129.84 | 2026-12-28 | $151.46 | **$106.02** | 22.5% above | 14.3% below | 13.9% | 27.9% | EV/OE 14.4x | 2026-12-22 |
 |  | [TLK](../industries/telecom_cable/TLK/research.md) | telecom_cable | neutral | $11.42 | 2026-12-28 | $14.34 | **$9.32** | 22.6% above | 20.3% below | — | -16.2% | EV/OE 11.8x | 2026-12-22 |
 |  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $111.47 | 2026-12-28 | $139.91 | **$90.94** | 22.6% above | 20.3% below | 25.1% | — | EV/OE 11.3x | 2026-12-25 |
-|  | [SFM](../industries/retail/SFM/research.md) | retail | neutral | $49.36 | 2026-12-28 | $61.92 | **$40.25** | 22.6% above | 20.3% below | 30.5% | 37.3% | EV/OE 13.3x | 2026-12-18 |
 |  | [NRIM](../industries/banks/NRIM/research.md) | banks | neutral | $21.06 | 2026-12-28 | $22.87 | **$17.15** | 22.8% above | 7.9% below | 16.3% | 35.4% | P/B 1.32x | 2026-12-23 |
 |  | [ZION](../industries/banks/ZION/research.md) | banks | neutral | $56.40 | 2026-12-28 | $70.52 | **$45.84** | 23.0% above | 20.0% below | 13.3% | 12.0% | P/B 1.30x | 2026-12-22 |
 |  | [IDT](../industries/telecom_cable/IDT/research.md) | telecom_cable | headwind | $78.40 | 2026-12-28 | $90.98 | **$63.69** | 23.1% above | 13.8% below | 26.3% | -4.4% | EV/OE 19.1x | 2026-12-21 |
@@ -283,6 +282,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [TCOM](../industries/internet_platforms/TCOM/research.md) | internet_platforms | tailwind | $42.71 | 2026-12-28 | $51.78 | **$31.07** | 37.5% above | 17.5% below | 9.2% | — | EV/OE 12.7x | 2026-12-24 |
 |  | [CPA](../industries/transportation/CPA/research.md) | transportation | neutral | $159.16 | 2026-12-28 | $178.09 | **$115.76** | 37.5% above | 10.6% below | 27.4% | 37.1% | EV/OE 13.8x | 2026-12-22 |
 |  | [EMN](../industries/materials/EMN/research.md) | materials | neutral | $56.32 | 2026-12-28 | $62.99 | **$40.94** | 37.6% above | 10.6% below | — | -0.9% | EV/OE 12.8x | 2026-12-22 |
+|  | [SFM](../industries/retail/SFM/research.md) | retail | neutral | $48.38 | 2026-12-29 | $54.09 | **$35.16** | 37.6% above | 10.6% below | 30.5% | 37.3% | EV/OE 12.5x | 2026-12-29 |
 |  | [UG](../industries/food_household/UG/research.md) | food_household | neutral | $7.91 | 2026-12-28 | $8.21 | **$5.75** | 37.7% above | 3.6% below | — | — | EV/OE 10.2x | 2026-12-23 |
 |  | [LEA](../industries/autos/LEA/research.md) | autos | neutral | $101.84 | 2026-12-28 | $123.22 | **$73.93** | 37.8% above | 17.3% below | 9.6% | 115.4% | EV/OE 11.2x | 2026-12-22 |
 |  | [PLBC](../industries/banks/PLBC/research.md) | banks | neutral | $51.70 | 2026-12-28 | $57.74 | **$37.53** | 37.8% above | 10.5% below | 19.5% | 10.3% | P/B 1.37x | 2026-12-24 |

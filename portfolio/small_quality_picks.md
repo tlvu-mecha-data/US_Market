@@ -212,7 +212,7 @@ Same method on City Holding gives about $106 against $98 in its full study, so e
 |---|---|---|---|---|---|---|---|
 | 1 | Lakeland Financial (LKFN), bank | $1.3B | $51.87 | $54 | 4% below | ROA 1.28% (2017) | ~25.7M to 24.7M |
 | 2 | First Financial Bankshares (FFIN), bank | $3.6B | $25.11 | $24 | 5% above | ROA 1.53% (2023) | 132M (2016) to 143M |
-| 3 | Sprouts Farmers Market (SFM) | $4.5B | $48.38 | $57 | 15% below | ROE 23% (2017) | 150M (2016) to 92M |
+| 3 | Sprouts Farmers Market (SFM) | $4.5B | $48.38 | $54 (full study; first $57) | 11% below | ROE 23% (2017) | 150M (2016) to 92M |
 | 4 | Landstar System (LSTR) | $5.1B | $150.84 | $120 | 26% above | ROE 12% (2025) | 42.2M (2016) to 33.7M |
 | 5 | Cohen & Steers (CNS) | $3.3B | $63.47 | $49 | 30% above | ROE 29% (2025) | 47.4M (2018) to 51.4M |
 | 6 | Community Trust Bancorp (CTBI), bank | $1.1B | $61.23 | $61 | at fair value | ROA 1.21% (2016) | 17.6M (2016) to 18.2M |
@@ -235,7 +235,7 @@ at the large end of small. Landstar and Cohen & Steers cost more than the 25% ab
    The stock is about 1% above its 52-week low. [Fact: release; Webull; repo]
    - Weak point: classified loans up from $253M to $294M in a year, and a borrower's fraud cost $22M in Q3 2025. A former employee was barred for bribery in April 2026
      [Fact: Federal Reserve]; that is about one person, not an order on the bank.
-3. **Sprouts Farmers Market.** 23% or more on equity every year since 2017, almost no debt, new stores paid from its own cash, and shares cut by over a third. Rivals: Natural Grocers 15-27% (2022-26), Kroger
+3. **Sprouts Farmers Market.** **Full study done 2026-12-29: good, not very good; wait. Fair value $54, buy price $35.16. See `industries/retail/SFM/research.md`; it replaces the notes below.** 23% or more on equity every year since 2017, almost no debt, new stores paid from its own cash, and shares cut by over a third. Rivals: Natural Grocers 15-27% (2022-26), Kroger
    12-30% with $15B of net debt, Grocery Outlet about 5% with a big loss year. [Fact: Webull]
    - Industry: bad time. Shoppers are buying less; same-store sales are heading for about -1.7% this year. [Reference: Grocery Dive]
    - Weak point: 2025's 7.8% margin was not normal, prices are being cut from January under a new CEO, and shareholders have sued. Value uses a 5.25% margin; with slower growth and a little less, about $47.

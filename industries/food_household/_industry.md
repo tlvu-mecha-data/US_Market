@@ -233,7 +233,7 @@ of the last 5 fiscal years. Prices intraday 2026-12-18.
 6. **Monster (MNST):** no debt (debt/assets 0.17), net margin ~21%, ROE ~24%, retained ~48c, sales growing; P/E 41.
 7. **Casey's (CASY):** convenience stores with kitchens across the Midwest; ROE 19% every year (worst 16%), EPS +18%/yr
    (5y), 20c per $1 retained. P/E 36.5.
-8. **Sprouts (SFM):** ROE 31% (worst 24%), retained 40c, P/E 9 after falling 49% from its high. Same-store sales slowed from
+8. **Sprouts (SFM):** (Full study 2026-12-29: fair value $54.09, buy price $35.16, wait; see `../retail/SFM/research.md`.) ROE 31% (worst 24%), retained 40c, P/E 9 after falling 49% from its high. Same-store sales slowed from
    11.7% (Q1 2025) to 1.6% (Q4 2025) and the company guided to falling same-store sales for 2026 [Reference: Grocery Dive,
    2026-02-25]. **Closest to a buy price on the numbers**, but the deep dive must decide whether normal earnings are nearer
    2023's ($2.50) or 2025's ($5.30). [Inference]
