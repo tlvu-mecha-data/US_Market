@@ -795,7 +795,6 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [DIOD](../industries/semiconductors/DIOD/research.md) | semiconductors | neutral | $82.23 | 2026-12-28 | $67.88 | **$47.51** | 73.1% above | 21.1% above | — | -19.5% | EV/OE 21.7x | 2026-12-22 |
 |  | [YOU](../industries/software/YOU/research.md) | software | neutral | $58.12 | 2026-12-28 | $47.96 | **$33.57** | 73.1% above | 21.2% above | — | — | EV/OE 29.8x | 2026-12-22 |
 |  | [SF](../industries/asset_managers_brokers/SF/research.md) | asset_managers_brokers | neutral | $64.97 | 2026-12-28 | $53.59 | **$37.52** | 73.2% above | 21.2% above | 11.6% | 9.6% | P/B 1.82x | 2026-12-22 |
-|  | [CNS](../industries/asset_managers_brokers/CNS/research.md) | asset_managers_brokers | neutral | $63.25 | 2026-12-28 | $52.12 | **$36.48** | 73.4% above | 21.4% above | 57.8% | 29.7% | EV/OE 20.3x | 2026-12-22 |
 |  | [UNM](../industries/insurance/UNM/research.md) | insurance | neutral | $78.23 | 2026-12-28 | $69.41 | **$45.12** | 73.4% above | 12.7% above | 12.4% | 1.2% | P/B 1.02x | 2026-12-22 |
 |  | [UVV](../industries/business_services/UVV/research.md) | business_services | headwind | $35.50 | 2026-12-28 | $31.49 | **$20.47** | 73.4% above | 12.7% above | — | -45.0% | EV/OE 10.5x | 2026-12-22 |
 |  | [VSAT](../industries/telecom_cable/VSAT/research.md) | telecom_cable | neutral | $59.72 | 2026-12-28 | $57.39 | **$34.44** | 73.4% above | 4.1% above | — | — | EV/OE 15.7x | 2026-12-22 |
@@ -1022,6 +1021,7 @@ _Generated 2026-12-30 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [KWR](../industries/materials/KWR/research.md) | materials | neutral | $142.08 | 2026-12-28 | $105.78 | **$74.05** | 91.9% above | 34.3% above | — | -24.3% | EV/OE 17.8x | 2026-12-22 |
 |  | [PSO](../industries/media_entertainment/PSO/research.md) | media_entertainment | neutral | $17.11 | 2026-12-28 | $12.73 | **$8.91** | 92.0% above | 34.4% above | 7.6% | — | EV/OE 19.7x | 2026-12-23 |
 |  | [DOO](../industries/autos/DOO/research.md) | autos | neutral | $60.18 | 2026-12-28 | $52.24 | **$31.34** | 92.0% above | 15.2% above | — | -23.0% | EV/OE 15.2x | 2026-12-23 |
+|  | [CNS](../industries/asset_managers_brokers/CNS/research.md) | asset_managers_brokers | neutral | $63.47 | 2026-12-29 | $47.21 | **$33.05** | 92.1% above | 34.4% above | 59.2% | 89.4% | EV/OE 19.9x | 2026-12-30 |
 |  | [NJR](../industries/utilities/NJR/research.md) | utilities | tailwind | $52.08 | 2026-12-28 | $38.72 | **$27.10** | 92.2% above | 34.5% above | 15.3% | 45.8% | P/B 2.02x | 2026-12-22 |
 |  | [OPCH](../industries/healthcare_services/OPCH/research.md) | healthcare_services | tailwind | $31.50 | 2026-12-28 | $23.41 | **$16.39** | 92.2% above | 34.6% above | 15.1% | — | EV/OE 21.9x | 2026-12-22 |
 |  | [HOFT](../industries/building_construction/HOFT/research.md) | building_construction | neutral | $12.10 | 2026-12-28 | $10.49 | **$6.29** | 92.3% above | 15.4% above | — | — | EV/OE 15.6x | 2026-12-22 |

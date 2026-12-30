@@ -6863,3 +6863,18 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: when a self-insured company adds money for old accidents every year, past profit was overstated each time. Add those up over ten years before choosing a normal margin.
 - To learn from: if claims settle under 7% of truck-owner revenue through 2028, this was too careful; that is worth about $104.
 - Review: Q4 2026 results, late January 2027.
+
+## 2026-12-30 — CNS (Cohen & Steers) — full study (Duet), small quality list: Watch, good business just short of very good, buy $36.48 → $33.05, wait
+
+- Two verdicts: a good business, just short of very good; at $63.47 (close Dec 29) wait. Fair value $47.21 (weak $30, base $49, good $60), MOS 30%. About 8% a year at today's price if we are right.
+- Why it looks good: its big US property funds beat the index or a cheap index fund by 1.4-1.8 points a year over ten years after fees, when 85% of such funds fail to. Fee steady near 58 cents per $100 since 2011. No debt in any year since 2007.
+- Against rivals: from 2022 to September 2026 clients took 31% of their money out of Artisan, 17% out of T. Rowe and 37% out of Virtus. Here they added 1%.
+- Why not very good: profit a share $3.26 against $2.79 in 2019, because staff and office costs grew faster than sales (margin 39% to 32% in 2025). 64% of client money is property shares, and four funds bring 45% of sales. In 2007-09 sales fell 52%.
+- The biggest doubt: the money it keeps. Extra dividends came every year in 2010-21 and none since; 13 cents earned per kept dollar. About $122M sits in its own private property fund, which does well for investors and brings almost no fees yet.
+- Normal year: $98B of client money, 34% operating margin after launch costs, $2.92 a share.
+- Fair value itself is not enough yet. It would be if clients stay through a year of falling property shares and the kept money starts to earn or goes back to owners.
+- Why the number is lower: the old note counted $200M of cash in full, took growth as free, and used a Webull profit line for 2025 ($186M) that does not match the 10-K ($178M).
+- Lesson: check a data provider's operating profit against the filing even for the latest year.
+- Lesson: a fund company's "inflows" can be savers putting their own payouts back. After payouts, client money added was about zero even in 2026, the best year since 2021.
+- To learn from: if clients add 3-4% a year through 2028 and the margin passes 36% on plain accounting, this was too careful; that is worth about $60.
+- Review: December client money about January 11, Q4 2026 results in the second half of January 2027.

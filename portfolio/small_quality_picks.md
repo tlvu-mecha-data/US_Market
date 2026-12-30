@@ -214,7 +214,7 @@ Same method on City Holding gives about $106 against $98 in its full study, so e
 | 2 | First Financial Bankshares (FFIN), bank | $3.6B | $25.11 | $24 (full study, held in a second look) | 3% above | ROA 1.53% (2023) | 132M (2016) to 143M |
 | 3 | Sprouts Farmers Market (SFM) | $4.5B | $48.38 | $54 (full study; first $57) | 11% below | ROE 23% (2017) | 150M (2016) to 92M |
 | 4 | Landstar System (LSTR) | $5.1B | $150.84 | $72 (full study; first $120) | 110% above | ROE 12% (2025) | 42.2M (2016) to 33.7M |
-| 5 | Cohen & Steers (CNS); study taken | $3.3B | $63.47 | $49 | 30% above | ROE 29% (2025) | 47.4M (2018) to 51.4M |
+| 5 | Cohen & Steers (CNS) | $3.3B | $63.47 | $47 (full study; first $49) | 34% above | ROE 29% (2025) | 47.4M (2018) to 51.4M |
 | 6 | Community Trust Bancorp (CTBI), bank | $1.1B | $61.23 | $65 (full study; first $61) | 6% below | ROA 1.21% (2016) | 17.6M (2016) to 18.2M |
 | 7 | MetroCity Bankshares (MCBS), bank | $0.87B | $30.16 | $29 (full study; first $35) | 5% above | ROA 1.49% (2023) | ~25.5M to 28.8M |
 | 8 | Boot Barn (BOOT) | $3.9B | $129.50 | $121 (full study; first $118) | 7% above | ROE 16% (FY2018) | 30.4M (FY2022) to 29.9M |
@@ -242,7 +242,7 @@ at the large end of small. Landstar and Cohen & Steers cost more than the 25% ab
 4. **Landstar.** **Full study done 2026-12-30: good, no longer very good; wait. Fair value $72, buy price $46.65. See `industries/transportation/LSTR/research.md`; it replaces the notes below.** Agents and truck owners do the hauling, so it needs almost no equipment. Even in 2025, the bottom of a long freight slump, it earned 12% on equity (18-44% in 2021-24), with net cash and
    20% fewer shares than in 2016. C.H. Robinson has $1.7B of net debt; its profit fell 65% in one year (2023), Landstar's 39%. [Fact: Webull]
    - Weak point: accident claims. They cost $55M in Q3 2026 against $33M a year earlier, $22M of it for old accidents. The stock already prices in a recovery. [Reference: Finviz]
-5. **Cohen & Steers.** Leader in funds of listed property and infrastructure shares. 29% or more on equity every year since 2017, no debt found, money coming in for five quarters to September while most
+5. **Cohen & Steers.** **Full study done 2026-12-30: good, just short of very good; wait. Fair value $47, buy price $33.05. See `industries/asset_managers_brokers/CNS/research.md`; it replaces the notes below.** Leader in funds of listed property and infrastructure shares. 29% or more on equity every year since 2017, no debt found, money coming in for five quarters to September while most
    active managers lose it. Virtus earns about 14% on equity, carries debt and lost a quarter of its client money since 2024. Pays a 4.2% dividend. [Fact: Webull; Reference: StockStory]
    - Weak point: price, and dependence on property shares and interest rates. $633M left in November. Profit per share in 2025 ($2.97) was barely above 2019 ($2.79), and shares are up about 8% since 2018.
 6. **Community Trust (Kentucky, West Virginia).** **Full study done 2026-12-30: good, just short of very good; wait. Fair value $65, buy price $45.46. See `industries/banks/CTBI/research.md`.** ROA 1.42% a year over ten years, never under 1.2%, no loss year, dividend raised every year, share count nearly flat. 1.61% so far in 2026.
@@ -275,7 +275,7 @@ at the large end of small. Landstar and Cohen & Steers cost more than the 25% ab
 ## Third ten (added 2026-12-29; not studies, none called a buy)
 
 Prices: Webull close 2026-12-29. Fair values are rough and ours [Inference]: normal profit less the money growth needs, at the repo's 10% rate, same method as "Ten more". Eight of that list have since
-had full studies: four came out lower than the rough value (Landstar $72 against $120, Lakeland $44 against $54, MetroCity $29 against $35, Sprouts $54 against $57), three a little higher, one the same. **RLI's full study is done (2026-12-30). Full studies of BancFirst, Timberland, Westamerica and, from the list above, Cohen & Steers are taken (Duet, 2026-12-29).** Good names are thinning out: only the first four look like very good businesses.
+had full studies: four came out lower than the rough value (Landstar $72 against $120, Lakeland $44 against $54, MetroCity $29 against $35, Sprouts $54 against $57), three a little higher, one the same. **RLI's full study is done (2026-12-30). Full studies of BancFirst, Timberland and Westamerica are taken (Duet, 2026-12-29). Cohen & Steers from the list above is done (2026-12-30).** Good names are thinning out: only the first four look like very good businesses.
 
 | # | Company | Market value | Price | Fair value (rough) | Price against it | Worst year on file | Share count |
 |---|---|---|---|---|---|---|---|

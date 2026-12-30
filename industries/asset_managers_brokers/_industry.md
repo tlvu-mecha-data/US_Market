@@ -76,6 +76,7 @@ USD millions; FY = last fiscal year in SEC data. ROE on start-of-year equity (n/
 |---|---|---|---|---|---|---|---|
 | TROW (redone 2026-12-24) | active manager | $104 | **$70** | $95.12 | 8.6% | 30% | Profit shrinks in normal markets; clients leave at 3.5% a year |
 | FHI (redone 2026-12-25) | money funds | $60 | **$36** | $59.71 | 7.6% | 30% | Half of sales from money funds; near-zero rates would cost ~40-50% of operating profit |
+| CNS (full study 2026-12-30) | property and preferred funds | $47 | **$33** | $63.47 | 8.1% | 30% | Clients stayed since 2021 and the fee held; costs grew faster than sales; one asset class |
 | AMP (redone 2026-12-25) | advisers + funds + insurer | $578 | **$298** | $484.98 | 7.9% | 30% | Profit at a market high; big adviser teams leaving |
 | HLI | adviser | $125 | **$87** | $128.20 | 9.5% | 30% | Restructuring leader |
 | IBKR | broker | $41 | **$29** | $81.37 | 7.8% | 30% | Best business; 6x book |
@@ -107,3 +108,4 @@ Western Asset SEC probe 2024-25 [Reference]), TPG (ROE 3%), STEP (loss), JEF (lo
 - 2026-12-25 (NCDL deep dive): for a lending fund that listed lately, restate the private years at today's fees before averaging them (NCDL: 8.1% became 6.4%). Track the share of loans the manager itself rates as weak, not only the ones that stopped paying, because reworked loans leave that list. NCDL: buy $8.75 to $7.24.
 - 2026-12-25 (BCSF deep dive): when a lending fund owns joint ventures, add its share of their debt to its own (BCSF: 1.25x shown, about 2.1x in full), and check how much of the bottom layer (its shares in the venture) is left before losses reach its notes. Take a declared special payout out of asset value, and restate loan income for debt that was just refinanced. BCSF: buy $7.66 to $6.80.
 - 2026-12-29 (KKR deep dive): when a manager owns an insurer, read the insurer's own accounts: net profit, money put in by the parent, dividends paid up. KKR showed $1.1B of insurance profit for 2025; Global Atlantic's accounts show a $1.2B net loss and $2.8B put in. Value the insurer apart at a discount, and check what the price is with the insurer at zero.
+- 2026-12-30 (CNS full study): test a fund manager's edge by comparing its big funds with the cheapest index fund after fees over the same dates, not with the company's own count of funds ahead. Check too whether "net inflows" include reinvested payouts: set the payouts against them. And ask what the kept money earns when extra dividends stop.
