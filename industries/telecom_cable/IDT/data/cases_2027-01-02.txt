@@ -1,0 +1,30 @@
+FY2027: operating profit 147, owners' cash profit 96.7 = $3.84 a share; free cash $8.85 a share
+business at today's price 1735 = 18.0x
+New businesses stall, calling fades fast   op FY31 126 FY36 117 | owners FY31 80 | x8.5 | $41.36 | weight 25% | return -6.0%
+Growth slows step by step                  op FY31 195 FY36 241 | owners FY31 126 | x15.2 | $67.04 | weight 45% | return +4.8%
+Near today's pace for five years           op FY31 228 FY36 313 | owners FY31 148 | x18.2 | $78.66 | weight 22% | return +8.6%
+Everything works                           op FY31 275 FY36 426 | owners FY31 179 | x23.9 | $100.37 | weight 8% | return +14.4%
+weighted return +3.7%
+rate 8%: fair $89.73, 30% off $62.81
+rate 9%: fair $75.78, 30% off $53.05
+rate 10%: fair $65.84, 30% off $46.09
+rate 11%: fair $58.41, 30% off $40.88
+rate 12%: fair $52.64, 30% off $36.85
+NEEDED 0 $67.83
+NEEDED 100 $63.86
+NEEDED 268 $57.19
+TAX 0.22 $69.41
+ROI 0.8 $68.88
+ROI 0.25 $62.20
+SHARES 24.85 $66.77
+no minority share $73.93
+middle case, NRS growth 5%: $58.72
+middle case, NRS growth 10%: $62.55
+middle case, NRS growth 15%: $67.41
+middle case, NRS growth 20%: $73.55
+middle case, NRS growth 25%: $81.24
+middle case, calling 0%: $71.00
+middle case, calling -8%: $67.04
+middle case, calling -15%: $65.03
+middle case, calling -25%: $63.46
+middle case, no BOSS Money at all: $67.04 -> $52.75

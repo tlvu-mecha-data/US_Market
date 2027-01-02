@@ -2,6 +2,19 @@
 
 
 
+## 2027-01-02 — IDT (IDT Corporation) — full study (US_Market), asked for by Murphy: Watch, good and improving business, buy $63.69 → $46.09, wait
+
+- Two verdicts: a good business, not a very good one; at $77.71 (Dec 31 close) wait. Fair value $65.84 (new businesses stall $41, growth slows step by step $67, near today's pace $79, everything works $100), MOS 30%. About 4% a year at today's price.
+- Why it is good: operating profit $60M to $121M in four years, gross margin 21.5% to 38.3% since FY2020, $268M of cash without customer money, no debt, 4.2 million shares bought back at about $18.75.
+- Why not very good: calling is fading, IDT owns only 80% of NRS after staff awards, and the ten-year record on kept money is about 16 cents (24 from a weak FY2022, 18 on operating profit).
+- The biggest doubt: NRS. Stores grew 6%, more customers leave, and most of the newest ad jump was bought with OnCore. The company publishes neither number.
+- Control: Howard Jonas has 67.9% of votes with 9.0% of shares. The chief executive's family trust owns 7.2% of NRS directly, a conflict if NRS is ever spun off.
+- Tax: $22.2M paid in FY2026 after under $1.2M a year for 14 years. Old profit-to-cash figures were flattered.
+- Lesson: in a company with several units, grow each one at its own pace. One 10% growth rate over a shrinking unit added about $25 a share.
+- Lesson: check which day of the week the balance sheet falls on when a money transfer business holds cash.
+- To learn from: if NRS still grows 20% or more in FY2028 with store growth back at 8%, this was too careful; $74-81 would be fair.
+- Review: January quarter results, early March 2027.
+
 ## 2027-01-02 — ERII (Energy Recovery) — full study (US_Market), asked for by Murphy: Watch, very good product in an average company, buy $4.05 → $3.06, wait
 
 - Two verdicts: a very good product, an average company; at $6.84 (Dec 31 close) wait, close to Too hard. Fair value $5.10 (weak $2.10, average $4.48, as good as 2024 $7.10, most of the company's own aim $10.04), MOS 40% (was 30%) because sales can halve in a year.
