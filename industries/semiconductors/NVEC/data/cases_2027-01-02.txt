@@ -1,0 +1,33 @@
+weak
+  FY2028: largest  9.5 rest 18.0 sales 27.5 margin 60% owner 13.7
+  FY2032: largest  3.2 rest 18.7 sales 21.9 margin 52% owner  9.4
+  FY2037: largest  3.2 rest 19.7 sales 22.9 margin 52% owner  9.8
+  business $110m, end value 11.1x, 38% of it
+  $31.36 a share; at $79.29 earns 3.7% a year; at $45 6.4%
+base
+  FY2028: largest 10.5 rest 20.5 sales 31.0 margin 60% owner 15.6
+  FY2032: largest 11.8 rest 23.1 sales 34.9 margin 60% owner 17.2
+  FY2037: largest 13.7 rest 26.7 sales 40.4 margin 60% owner 20.0
+  business $211m, end value 13.4x, 49% of it
+  $52.30 a share; at $79.29 earns 7.1% a year; at $45 11.5%
+good
+  FY2028: largest 12.0 rest 23.0 sales 35.0 margin 62% owner 18.2
+  FY2032: largest 14.6 rest 33.7 sales 48.3 margin 64% owner 24.6
+  FY2037: largest 17.7 rest 45.1 sales 62.8 margin 64% owner 32.6
+  business $334m, end value 14.4x, 55% of it
+  $77.60 a share; at $79.29 earns 9.8% a year; at $45 15.9%
+cash and bonds $8.74 a share; weighted $51.08; less 35% $33.20; less 30% $35.75
+discount 9%: base $59.0 weighted $57.6
+discount 11%: base $47.2 weighted $46.1
+base, no growth ever: $41.1 (vs 52.3)
+base, growth 5% a year: $57.8 (vs 52.3)
+base, largest customer gone in two years: $39.6 (vs 52.3)
+base, margin 55%: $48.6 (vs 52.3)
+base, tax 21%: $49.7 (vs 52.3)
+base, sales start at 34: $56.5 (vs 52.3)
+base, sales start at 26: $45.3 (vs 52.3)
+base, sales start at 40: $64.9 (vs 52.3)
+sales 26.3: net income 15.1, per share 3.11, dividend gap -4.3
+sales 30: net income 17.0, per share 3.50, dividend gap -2.4
+sales 33.7: net income 18.9, per share 3.90, dividend gap -0.5
+sales 36: net income 20.1, per share 4.14, dividend gap 0.7

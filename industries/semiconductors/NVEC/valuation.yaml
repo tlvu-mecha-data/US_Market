@@ -7,15 +7,15 @@ industry: "semiconductors"
 type: operating
 status: watch
 too_hard_reason: ""
-risk: medium               # superb niche economics, no debt; but tiny ($400M), a few large customers, defense orders lumpy, sales flat for 10 years, new CEO since Aug 2026, dividend above earnings most years
+risk: medium-high          # one customer 37% of sales with an agreement ending Dec 2027, one small factory, product sales flat for 15 years, new CEO since Aug 2026; offset by no debt and 60% margins
 tailwind: tailwind
-updated: "2026-12-18"
-source: "Webull annual statements FY2017-FY2026 and quarterly Q2 FY2026-Q2 FY2027; Q2 FY2027 (Sep 2026) checked against NVE's 8-K release and 10-Q on sec.gov (2026-10-21); Webull price"
-notes: "Deep dive 2026-12-18 (Duet thread). TTM to Sep 2026: revenue $30.7M, operating income $19.0M, net income $17.9M, EPS $3.69. Q1 FY2027 (Jun 2026) was a record $11.0M quarter (+81%); Q2 fell back to $5.8M (-8% y/y) as one customer rescheduled orders and defense sales dipped. Cash and investments $44.4M, no debt. Dividend $4.00/yr."
+updated: "2027-01-02"
+source: "10-Ks FY2006-26, 10-Qs to Sep 2026, proxies, Abbott agreement amendments and insider filings on sec.gov (full study, research.md); Webull annual statements FY2017-FY2026 and quarterly Q2 FY2026-Q2 FY2027; Q2 FY2027 (Sep 2026) checked against NVE's 8-K release and 10-Q on sec.gov (2026-10-21); Webull price"
+notes: "Full study FY2006-27, 2027-01-02 (US_Market): buy $34.75 -> $33.20, Watch, good not very good, wait. Product sales $26.0M FY2011, $25.2M FY2026. Largest customer (almost surely Abbott) 37% of sales; everyone else fell 18% since FY2022. H1 FY2027 sales +36% but partly orders pulled forward. Dividends 129% of profit since FY2016, paid from $44M of cash and bonds; covered at about $35M of sales. Fair value $51.08 from three weighted cases ($31.4, $52.3, $77.6), $8.74 of it cash and bonds."
 
 market:
-  price: 81.10  # USD per share
-  price_date: "2026-12-28"
+  price: 79.29  # USD per share
+  price_date: "2026-12-31"
   price_source: "Webull close"
   diluted_shares_m: 4.85   # Q2 FY2027 diluted average 4.851M
 
@@ -37,23 +37,20 @@ history:
   - {year: 2019, revenue: 26.47, net_income: 14.51, dividends: 19.37, buybacks_net: -0.22, equity_end: 82.78, d_and_a: 0.71, capex: 0.07, sbc: 0, interest_expense: 0, other_adjustments: 0}
   - {year: 2020, revenue: 25.41, net_income: 14.53, dividends: 19.38, buybacks_net: 0.58, equity_end: 78.00, d_and_a: 0.55, capex: 0.05, sbc: 0, interest_expense: 0, other_adjustments: 0}
   - {year: 2021, revenue: 21.37, net_income: 11.69, dividends: 19.34, buybacks_net: 0.09, equity_end: 70.89, d_and_a: 0.54, capex: 0.06, sbc: 0, interest_expense: 0, other_adjustments: 0}
-  - {year: 2022, revenue: 26.99, net_income: 14.51, dividends: 19.33, buybacks_net: 0.16, equity_end: 64.57, d_and_a: 0.42, capex: 0.48, sbc: 0, interest_expense: 0, other_adjustments: 0}
-  - {year: 2023, revenue: 38.25, net_income: 22.69, dividends: 19.32, buybacks_net: 0.02, equity_end: 67.08, d_and_a: 0.26, capex: 0.94, sbc: 0, interest_expense: 0, other_adjustments: 0}
-  - {year: 2024, revenue: 29.80, net_income: 17.12, dividends: 19.33, buybacks_net: -0.12, equity_end: 65.57, d_and_a: 0.31, capex: 0.02, sbc: 0, interest_expense: 0, other_adjustments: 0}
-  - {year: 2025, revenue: 25.87, net_income: 15.06, dividends: 19.34, buybacks_net: -0.11, equity_end: 62.27, d_and_a: 0.32, capex: 1.26, sbc: 0, interest_expense: 0, other_adjustments: 0}
-  - {year: 2026, revenue: 26.33, net_income: 15.20, dividends: 19.35, buybacks_net: 0.00, equity_end: 58.25, d_and_a: 0.46, capex: 2.19, sbc: 0, interest_expense: 0, other_adjustments: 0}
+  - {year: 2022, revenue: 26.99, net_income: 14.51, dividends: 19.33, buybacks_net: 0.16, equity_end: 64.57, d_and_a: 0.42, capex: 0.48, sbc: 0.082, interest_expense: 0, other_adjustments: 0}
+  - {year: 2023, revenue: 38.25, net_income: 22.69, dividends: 19.32, buybacks_net: 0.02, equity_end: 67.08, d_and_a: 0.26, capex: 0.94, sbc: 0.06, interest_expense: 0, other_adjustments: 0}
+  - {year: 2024, revenue: 29.80, net_income: 17.12, dividends: 19.33, buybacks_net: -0.12, equity_end: 65.57, d_and_a: 0.31, capex: 0.02, sbc: 0.142, interest_expense: 0, other_adjustments: 0}
+  - {year: 2025, revenue: 25.87, net_income: 15.06, dividends: 19.34, buybacks_net: -0.11, equity_end: 62.27, d_and_a: 0.32, capex: 1.26, sbc: 0.152, interest_expense: 0, other_adjustments: 0}
+  - {year: 2026, revenue: 26.33, net_income: 15.20, dividends: 19.35, buybacks_net: 0.00, equity_end: 58.25, d_and_a: 0.46, capex: 2.19, sbc: 0.094, interest_expense: 0, other_adjustments: 0}
 
 assumptions:
-  normalized_owner_earnings: 14.0  # UNLEVERED, interest income excluded (cash is taken out of EV). Normal revenue ~$28M
-                                   # (10-year average $27.9M; range $21.4-38.3M; TTM $30.7M) x 60% operating margin
-                                   # (10-year range 60-67%, average 61.6%) = $16.8M, less ~16% tax = $14.1M. Maintenance capex
-                                   # ~ depreciation (~$0.5M); the 2-year capacity expansion (capex $3.5M FY2025-26) is done.
+  normalized_owner_earnings: 15.6  # [Inference] sales $31M (FY2022-26 and this year's likely $34M average $30M) x 60% margin,
+                                   # less 16% tax. Interest left out. Upkeep spending about equal to depreciation.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
   tax_rate: 0.16
-  growth_1_5: 0.03                 # [Guess] revenue flat 2017-2026 (-0.8%/yr); new products (robotics, implantable medical
-                                   # sensors, low-power isolators) and the added capacity give some hope; record H1 FY2027 +36%
+  growth_1_5: 0.03                 # shown for the record only: the value comes from the three cases
   growth_6_10: 0.03
   terminal_growth: 0.025
   discount_rate: 0.10
@@ -61,5 +58,7 @@ assumptions:
   payout_ratio: 1.0                # [Fact] dividends exceeded net income in 9 of the last 10 years; NVE keeps nothing
   holding_years: 5
   exit_ev_oe: 18                   # [Guess] NVE's P/E was mostly ~17-30 over the decade
-  margin_of_safety: 0.30           # medium risk
+  intrinsic_value_override: 51.08  # three weighted cases, data/cases_2027-01-02.py
+  expected_return_override: 0.071  # base case held for good; 3.7% weak, 9.8% good
+  margin_of_safety: 0.35           # wider than 30%: one customer 37% of sales, agreement ends Dec 2027, new CEO, one factory
   buy_price_override:

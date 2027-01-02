@@ -2,6 +2,19 @@
 
 
 
+## 2027-01-02 — NVEC (NVE Corporation) — full study (US_Market), asked for by Murphy: Watch, good but not very good business, buy $34.75 → $33.20, wait
+
+- Two verdicts: a good business, not a very good one; at $79.29 (Dec 31 close) wait. Fair value $51.08 (weak $31, base $52, good $78), $8.74 of it cash and bonds, MOS 35%. About 7% a year at today's price in the base case.
+- Why it is good: operating margin of about 60% or more in every year since FY2017, no debt, no loss year, tiny share pay, hard to replace inside Abbott's heart implants.
+- Why not very good: product sales were $26.0M in FY2011 and $25.2M in FY2026. Since FY2022 the largest customer grew 44% while everyone else together fell 18%.
+- The biggest doubt: the largest customer, almost surely Abbott, is 37% of sales and its agreement ends December 31, 2027. Losing it in two years takes the base value to $40.
+- This year's jump: six months +36%, but a large customer pulled orders forward into June and September fell 8%. We count on $31M of normal sales, not this year's likely $34M.
+- Dividend: $4.00 a share, 129% of profit since FY2016. Covered at about $35M of sales. $44M of cash and bonds can fill the gap for about ten years at FY2026 sales.
+- Management: fair pay and plain accounts, but the former chief sold 73% of his shares at $101-121.50 in July-September 2026 and the new chief owned none in June.
+- Lesson: when total sales are flat, take out the largest customer and look at the rest.
+- To learn from: if sales stay above $34M for two years without a slump, this was too careful; that is worth about $78.
+- Review: December quarter results, late January 2027.
+
 ## 2026-12-30 — KARO (Karooooo, owner of Cartrack) — full study (Duet), small quality list: Watch, very good business in a hard country, buy $34.53 → $24.63, wait
 
 - Two verdicts: a very good business; at $58.96 (Dec 29 close) wait. Fair value $37.89 (weak $16, base $38, good $70), MOS 35%. About 8% a year in dollars at today's price if we are right.

@@ -248,8 +248,8 @@ Filed in other folders but part of this study: ASML, NVMI, CAMT, ACMR, COHU, VEC
 - **Teradyne (TER):** chip test equipment plus robots; ROE 25–27%, one small loss year, −50% from high, P/E 28.
 - **Cirrus Logic (CRUS):** audio and power chips, mostly for Apple; ROE 16–18%, never a loss, P/E 14 — cheapest quality name,
   but one customer. Deep dive must measure Apple dependence.
-- **NVE (NVEC):** tiny ($0.4B) spintronic sensor maker; net margin 46–57% every year, no debt, pays out most earnings, little
-  growth. Like Utah Medical: deep dive mainly to set a price.
+- **NVE (NVEC):** tiny ($0.4B) spintronic sensor maker; net margin 46–59% every year, no debt, pays out more than it
+  earns. Full study 2027-01-02: product sales flat for 15 years, one customer 37% of sales. Watch, buy $33.20.
 - **Later:** Onto (ONTO, ROE only 10%), Photronics (PLAB, photomasks, P/E 9, −65%, check the Taiwan/China joint ventures),
   Power Integrations (POWI, P/E 56 at a trough), Silicon Motion (SIMO, P/E 17, merger history), Advanced Energy (AEIS).
 - **Watch, not now:** Entegris (debt/assets 0.53 after deals [Inference], P/E 60), Tower (TSEM, P/E 47), Amkor (AMKR, thin margins), Lattice (LSCC,
@@ -293,7 +293,8 @@ AOSL, SITM (3–6 loss years each). [Fact: Webull]
 | ASML | Watch (deep dive 2026-12-18) | $645 (price $1,396.20) | [research](ASML/research.md) |
 | LRCX | Watch (deep dive 2026-12-18) | $103 (price $199.65) | [research](LRCX/research.md) |
 | AVGO | Watch (deep dive 2026-12-18) | $135 (price $389.05) | [research](AVGO/research.md) |
-| TSM, KLAC, AMAT, NVDA, TXN, MPWR, TER, CRUS, NVEC; NVMI, CAMT (filed in industrial_machinery) | Queued for deep dive (Duet) | | |
+| NVEC | Watch (full study 2027-01-02) | $33.20 (price $79.29) | [research](NVEC/research.md) |
+| TSM, KLAC, AMAT, NVDA, TXN, MPWR, TER, CRUS; NVMI, CAMT (filed in industrial_machinery) | Queued for deep dive (Duet) | | |
 | ADI, QCOM, NXPI, ONTO, PLAB, POWI, SIMO, AEIS, MU | Later deep dive | | |
 | AMD, ARM, MCHP, ON, STM, ENTG, TSEM, AMKR, LSCC, RMBS, ALAB, CRDO, SWKS, FORM, KLIC, DIOD, SLAB, ALGM | Watch, not now | | |
 | INTC, GFS, MRVL, MKSI, SMTC, ACMR, VECO, COHU, UCTT, ICHR, AOSL, SITM | Too hard | | |
