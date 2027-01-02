@@ -3,53 +3,54 @@ ticker: "CDRE"
 name: "Cadre Holdings, Inc."
 industry: "aerospace_defense"
 type: operating
-status: watch
-too_hard_reason: ""
-risk: medium               # police and military safety gear; steady but small; growth by debt and stock-funded deals; founder controls; MOS 30%
+status: too_hard
+too_hard_reason: "Governance: several red flags together. CEO's own firm has been paid $13.25M since 2020 on Cadre's deals, share sales and loans; he sold 2.1M shares in 2026, 61% of his shares are pledged; bonuses follow adjusted EBITDA and deals; CFO left. Growth is bought: about 1-2% a year without acquisitions."
+risk: high                 # controlling shareholder with fees and pledges, debt-funded deals, EOD orders lumpy
 tailwind: tailwind
-updated: "2026-12-22"
-source: "Webull annual statements FY2020-FY2025, Q3 2026 balance sheet, 2026-12-22 snapshot. No 10-K read."
-notes: "Lean deep dive 2026-12-22 (Duet fifth pass). Safariland body armor, holsters, bomb disposal suits and gear. IPO Nov 2021. Deals: ~$55M (2022), ~$142M (2024), ~$90M (2025), funded by new shares ($91.8M in 2024) and debt (+$84M in 2024 and 2025). Shares 34.6M (2020) -> 42.9M (Sep 2026). Chairman/CEO Warren Kanders controls the company."
+updated: "2027-01-01"
+source: "SEC EDGAR: 10-K FY2021-FY2025, 10-Q Q1-Q3 2026, 8-K Nov 4 2026 (guidance), S-1 prospectus 2021. Price Webull close 2026-12-31."
+notes: "Full deep dive 2027-01-01 (US_Market), replaces Duet's lean note of 2026-12-22. Buy price is a REFERENCE only while the company is Too hard. FY2020 net income includes a $10.6M tax benefit."
 
 market:
-  price: 32.27  # USD per share
-  price_date: "2026-12-28"
+  price: 30.52  # USD per share
+  price_date: "2026-12-31"
   price_source: "Webull close"
-  diluted_shares_m: 43.4
+  diluted_shares_m: 43.5      # Q3 2026 diluted average 43,468,634; 42,920,853 outstanding 30 Oct 2026
 
 balance_sheet:
-  period: "Q3 2026 (30 Sep 2026)"
+  period: "Q3 2026 (30 Sep 2026), plus Robadair bought for $14.8M cash in October 2026"
   short_term_debt: 20
-  long_term_debt: 349
-  lease_liabilities: 0     # TODO: operating leases from the 10-K
-  cash: 64
+  long_term_debt: 351        # before unamortised issue costs
+  lease_liabilities: 25      # operating leases: 6.7 current + 18.1 long-term
+  cash: 49                   # 63.9 less 14.8 paid for Robadair in October
   short_term_investments: 0
-  operating_cash_needed: 15
+  operating_cash_needed: 15  # 2% of sales
   minority_interest: 0
-  non_operating_assets: 0
+  non_operating_assets: -15  # earn-outs owed to sellers of TYR (9.8) and ICOR (5.5), a debt-like claim
 
 history:
-  - {year: 2020, revenue: 405, net_income: 38, dividends: 0, buybacks_net: 0, equity_end: , d_and_a: 15, capex: 5, sbc: , interest_expense: 24, other_adjustments: 6}
-  - {year: 2021, revenue: 427, net_income: 13, dividends: 13, buybacks_net: -83, equity_end: , d_and_a: 14, capex: 3, sbc: , interest_expense: 16, other_adjustments: 19}
-  - {year: 2022, revenue: 458, net_income: 6, dividends: 12, buybacks_net: -56, equity_end: , d_and_a: 16, capex: 4, sbc: , interest_expense: 6, other_adjustments: 4}
-  - {year: 2023, revenue: 483, net_income: 39, dividends: 12, buybacks_net: 0, equity_end: , d_and_a: 16, capex: 7, sbc: , interest_expense: 5, other_adjustments: 2}
-  - {year: 2024, revenue: 568, net_income: 36, dividends: 14, buybacks_net: -92, equity_end: , d_and_a: 16, capex: 6, sbc: , interest_expense: 8, other_adjustments: 6}
-  - {year: 2025, revenue: 610, net_income: 44, dividends: 15, buybacks_net: -3, equity_end: , d_and_a: 19, capex: 7, sbc: , interest_expense: 12, other_adjustments: 8}
+  - {year: 2020, revenue: 404.6, net_income: 38.5, dividends: 0, buybacks_net: 0, equity_end: 8.9, d_and_a: 14.7, capex: 4.7, sbc: 0, interest_expense: 24.4, other_adjustments: -10.6}
+  - {year: 2021, revenue: 427.3, net_income: 12.7, dividends: 12.8, buybacks_net: -78.6, equity_end: 88.6, d_and_a: 13.7, capex: 2.8, sbc: 0.4, interest_expense: 16.4, other_adjustments: 15}
+  - {year: 2022, revenue: 457.8, net_income: 5.8, dividends: 11.5, buybacks_net: -50.0, equity_end: 165.9, d_and_a: 15.7, capex: 4.5, sbc: 31.9, interest_expense: 6.2, other_adjustments: 18}
+  - {year: 2023, revenue: 482.5, net_income: 38.6, dividends: 12.0, buybacks_net: 2.7, equity_end: 197.2, d_and_a: 15.7, capex: 6.7, sbc: 9.4, interest_expense: 4.5, other_adjustments: 0}
+  - {year: 2024, revenue: 567.6, net_income: 36.1, dividends: 13.9, buybacks_net: -86.5, equity_end: 311.5, d_and_a: 16.4, capex: 5.7, sbc: 8.4, interest_expense: 7.8, other_adjustments: 6}
+  - {year: 2025, revenue: 610.3, net_income: 44.1, dividends: 15.4, buybacks_net: 36.8, equity_end: 317.8, d_and_a: 18.6, capex: 6.9, sbc: 12.2, interest_expense: 12.5, other_adjustments: -4}
 
 assumptions:
-  normalized_owner_earnings: 60    # UNLEVERED. [Inference] net income ~$45M + D&A ~$19M - capex ~$7M - stock pay ~$12M (TODO: 10-K)
-                                   # + after-tax interest ~$12M + ~$3M of deal costs.
+  normalized_owner_earnings: 78    # UNLEVERED (before interest). [Inference] adjusted EBITDA $144M (guidance midpoint 142 + full year of
+                                   # TYR, Alien Gear, Robadair) - stock pay 17 - payroll tax and restructuring 3.5 - maintenance capex 12.5
+                                   # = 111; tax 30% on (111 - 13 of purchased-intangible amortisation) = 29; working capital 4. Range 60-92.
   normalize_years: 1
   maintenance_capex_factor: 1.0
   add_back_interest: false
-  tax_rate: 0.27
-  growth_1_5: 0.06                 # [Inference] police budgets, NATO armor demand, small deals
+  tax_rate: 0.30
+  growth_1_5: 0.05                 # [Inference] own record without deals 1-2%/yr; company aims 3-5% sales plus margin gains; no new deals assumed
   growth_6_10: 0.04
   terminal_growth: 0.025
   discount_rate: 0.10
   reinvestment_roic:
-  payout_ratio: 0.5
+  payout_ratio: 0.9
   holding_years: 5
-  exit_ev_oe: 18                   # [Inference] niche safety brands
-  margin_of_safety: 0.30
+  exit_ev_oe: 16                   # [Inference] niche safety gear, slow organic growth
+  margin_of_safety: 0.40
   buy_price_override:
