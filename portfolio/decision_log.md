@@ -2,6 +2,20 @@
 
 
 
+## 2027-01-02 — ERII (Energy Recovery) — full study (US_Market), asked for by Murphy: Watch, very good product in an average company, buy $4.05 → $3.06, wait
+
+- Two verdicts: a very good product, an average company; at $6.84 (Dec 31 close) wait, close to Too hard. Fair value $5.10 (weak $2.10, average $4.48, as good as 2024 $7.10, most of the company's own aim $10.04), MOS 40% (was 30%) because sales can halve in a year.
+- Why the product is good: 65-70% gross margin in 2021-25, 46-52% of sales before head office, over 40,000 installed, almost no equipment needed.
+- Why the company isn't: 11% a year on start-of-year equity, $105.5M lost on fracking and supermarket cooling in 2021-25, six chiefs since 2011, about 4 cents per kept dollar.
+- 2026: nine-month sales -52% to $32.9M, loss $21.8M. Large plants $4.0M against $33.2M. Backlog over $60M; at least $50M of large plants in sight for 2027 against $82-95M a year in 2022-25.
+- Cooling loss of $14.4M: the company expects to save about $7M a year, not all of it.
+- Buybacks: $108.5M at about $13.46 since November 2024. Now limited by the bank until it passes its loan tests again in 2027.
+- The biggest doubt: whether rivals such as Flowserve's FLEX are taking price. Nobody publishes shares or prices.
+- Lesson: when receivables have just been collected after a collapse in sales, part of the cash belongs to the next upturn.
+- Lesson: check how much of a closed unit's loss the company itself expects to save before adding it back.
+- To learn from: if large plants are back above $80M in 2027-28 with overhead under $57M, this was too careful; about $7 would be fair.
+- Review: Q4 2026 results, late February 2027.
+
 ## 2027-01-02 — NVEC (NVE Corporation) — full study (US_Market), asked for by Murphy: Watch, good but not very good business, buy $34.75 → $33.20, wait
 
 - Two verdicts: a good business, not a very good one; at $79.29 (Dec 31 close) wait. Fair value $51.08 (weak $31, base $52, good $78), $8.74 of it cash and bonds, MOS 35%. About 7% a year at today's price in the base case.
