@@ -914,7 +914,6 @@ Left out: 143 names with a full 10-year deep dive done or claimed by US_Market (
 | 903 | AN | AutoNation, Inc. | retail | 179.00 | 76.80 | +133.1% | 2026-12-28 |
 | 904 | DIOD | Diodes Incorporated | semiconductors | 82.23 | 35.27 | +133.1% | 2026-12-28 |
 | 905 | POR | Portland General Electric Company | utilities | 44.74 | 19.18 | +133.2% | 2026-12-28 |
-| 906 | NVEC | NVE Corporation | semiconductors | 81.10 | 34.75 | +133.4% | 2026-12-28 |
 | 907 | RES | RPC, Inc. | energy | 5.56 | 2.38 | +133.4% | 2026-12-28 |
 | 908 | CBRE | CBRE Group, Inc. | real_estate | 139.98 | 59.97 | +133.4% | 2026-12-28 |
 | 909 | MFG | Mizuho Financial Group (ADR) | banks | 9.36 | 4.00 | +133.7% | 2026-12-28 |
@@ -1498,7 +1497,6 @@ Left out: 143 names with a full 10-year deep dive done or claimed by US_Market (
 | 1487 | ZBH | Zimmer Biomet Holdings, Inc. | medical_devices | 106.03 | 28.01 | +278.5% | 2026-12-28 |
 | 1488 | LWAY | Lifeway Foods, Inc. | food_household | 20.00 | 5.28 | +278.9% | 2026-12-28 |
 | 1489 | MBC | MasterBrand Inc. | building_construction | 5.13 | 1.35 | +279.7% | 2026-12-28 |
-| 1490 | CDRE | Cadre Holdings, Inc. | aerospace_defense | 32.27 | 8.43 | +282.9% | 2026-12-28 |
 | 1491 | DOLE | Dole plc | food_household | 14.02 | 3.66 | +282.9% | 2026-12-28 |
 | 1492 | OSIS | OSI Systems, Inc. | tech_hardware | 186.51 | 48.69 | +283.1% | 2026-12-28 |
 | 1493 | STRW | Strawberry Fields REIT, Inc. | real_estate | 12.30 | 3.21 | +283.4% | 2026-12-28 |

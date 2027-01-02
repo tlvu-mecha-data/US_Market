@@ -7198,3 +7198,15 @@ Murphy asked for them on Dec 23, 2026. Short studies from SEC filings.
 - Lesson: a share count in a proxy can include shares the balance sheet already books as debt.
 - To learn from: if the margin is still above 4.1% through 2027 with losses under 0.2%, this was too careful; about $91 would be fair.
 - Review: Q4 2026 results, late January 2027.
+
+## 2027-01-01 — CDRE (Cadre Holdings) — full study (US_Market): Too hard (governance), reference $10.89 → $11.91
+
+- Fair value $19.84 (weak $10, good $32), margin 40% for high risk. Price $30.52 (close Dec 31), 21.9x owner earnings. Don't buy under either label.
+- Good: trusted armor, holsters and bomb suits; gross margin 37.8% → 42.5% in five years; guidance met or beaten four years running.
+- Why Too hard: the CEO's own firm got $13.25M since 2020 for work on deals, loans and share sales, on top of pay of $6.8M. 61% of his shares are pledged. He sold 2.1M shares in 2026, two thirds within a month of the first buyback being announced. New CFO needed. All disclosed and approved, so this is a judgment, not a finding of dishonesty.
+- Growth without deals was 0.3%, 3.8%, 2.4%, -1.1% and 1.7% (2022 to nine months of 2026). $474M of deals earned about 6% a year after tax at best. About 2 cents per kept dollar since 2023.
+- Lesson: read related party notes for every year since the IPO, not only the latest. One year showed $1M; six years showed $13.25M.
+- Lesson: for a company that buys others, take bought sales out of growth first. Check what "organic" leaves out.
+- Lesson: check the newest 13D for pledged shares; the yearly report was already out of date.
+- To learn from: if profit per share passes $1.50 by 2028 without new shares, this was too careful; about $32 would be fair.
+- Review: Q4 2026 results, about March 10, 2027.
