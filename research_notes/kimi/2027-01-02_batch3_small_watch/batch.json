@@ -1,283 +1,1350 @@
 {
  "made": "2027-01-02",
  "model": "moonshotai/kimi-k3.2-flash",
- "spent": 0.0,
+ "spent": 1.34037,
  "max_market_value_m": 2000,
  "companies": [
   {
    "ticker": "UAN",
    "name": "CVR Partners LP",
    "industry": "materials",
-   "price": 94.0,
-   "price_date": "2026-12-28",
+   "price": 93.78,
+   "price_date": "2026-12-31",
    "buy_price": 67.31,
-   "gap": 0.3966,
-   "market_value_m": 994,
-   "status": "todo"
+   "gap": 0.3933,
+   "market_value_m": 992,
+   "status": "done",
+   "return_tests": "Not enough data",
+   "roe_median": null,
+   "retained_return": 0.6143,
+   "loss_years": 5,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "15.4",
+    "33.7",
+    "332.0",
+    "41.9",
+    "478.1"
+   ],
+   "cost": 0.06617,
+   "tokens_read": 114624,
+   "tokens_written": 26486,
+   "seconds": 131,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2025-12-31",
+     "filed": "2026-02-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1425292/000142529226000011/cvi-20251231.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1425292/000142529226000033/cvi-20260930.htm"
+    }
+   ]
   },
   {
    "ticker": "EPAC",
    "name": "Enerpac Tool Group Corp.",
    "industry": "industrial_machinery",
-   "price": 34.09,
-   "price_date": "2026-12-28",
+   "price": 32.4,
+   "price_date": "2026-12-31",
    "buy_price": 24.29,
-   "gap": 0.4036,
-   "market_value_m": 1779,
-   "status": "todo"
+   "gap": 0.3339,
+   "market_value_m": 1691,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.072,
+   "retained_return": null,
+   "loss_years": 3,
+   "quotes": 15,
+   "quotes_not_found": 1,
+   "figures_not_found": [
+    "119.6",
+    "19.8",
+    "33.7",
+    "96"
+   ],
+   "cost": 0.04067,
+   "tokens_read": 58220,
+   "tokens_written": 19337,
+   "seconds": 108,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-08-31",
+     "filed": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/6955/000000695526000109/epac-20260831.htm"
+    }
+   ]
   },
   {
    "ticker": "TRAK",
    "name": "ReposiTrak, Inc.",
    "industry": "it_services",
-   "price": 5.45,
-   "price_date": "2026-12-28",
+   "price": 5.39,
+   "price_date": "2026-12-31",
    "buy_price": 3.83,
-   "gap": 0.4238,
-   "market_value_m": 103,
-   "status": "todo"
+   "gap": 0.4073,
+   "market_value_m": 102,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.1111,
+   "retained_return": 0.2629,
+   "loss_years": 0,
+   "quotes": 15,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "15.9",
+    "26.4",
+    "26.5",
+    "28.7",
+    "30.9",
+    "31.7",
+    "32.5",
+    "399,000,",
+    "7.21",
+    "8.3",
+    "8.83",
+    "83.7",
+    "85.1",
+    "85.7",
+    "85.8",
+    "99.2"
+   ],
+   "cost": 0.05432,
+   "tokens_read": 71387,
+   "tokens_written": 27421,
+   "seconds": 148,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-06-30",
+     "filed": "2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/50471/000143774926031392/trak20260630_10k.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-11-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/50471/000143774926037248/trak20260930_10q.htm"
+    }
+   ]
   },
   {
    "ticker": "WEYS",
    "name": "Weyco Group, Inc.",
    "industry": "apparel_luxury",
-   "price": 41.84,
-   "price_date": "2026-12-28",
+   "price": 40.35,
+   "price_date": "2026-12-31",
    "buy_price": 29.38,
-   "gap": 0.4242,
-   "market_value_m": 404,
-   "status": "todo"
+   "gap": 0.3734,
+   "market_value_m": 390,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.1024,
+   "retained_return": 0.3504,
+   "loss_years": 1,
+   "quotes": 13,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "18.653",
+    "3.343"
+   ],
+   "cost": 0.03246,
+   "tokens_read": 72709,
+   "tokens_written": 8887,
+   "seconds": 60,
+   "host": "Modal",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2025-12-31",
+     "filed": "2026-03-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/106532/000110465926027690/weys-20251231x10k.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/106532/000110465926123746/weys-20260930x10q.htm"
+    }
+   ]
   },
   {
    "ticker": "GIII",
    "name": "G-III Apparel Group, Ltd.",
    "industry": "apparel_luxury",
-   "price": 26.29,
-   "price_date": "2026-12-28",
+   "price": 25.32,
+   "price_date": "2026-12-31",
    "buy_price": 18.35,
-   "gap": 0.4327,
-   "market_value_m": 1170,
-   "status": "todo"
+   "gap": 0.3798,
+   "market_value_m": 1127,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.0909,
+   "retained_return": 0.127,
+   "loss_years": 1,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "156.6",
+    "263.9",
+    "301.3"
+   ],
+   "cost": 0.05828,
+   "tokens_read": 134850,
+   "tokens_written": 14874,
+   "seconds": 96,
+   "host": "Modal",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-01-31",
+     "filed": "2026-03-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926033891/giii-20260131x10k.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-10-31",
+     "filed": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926136291/giii-20261031x10q.htm"
+    }
+   ]
   },
   {
    "ticker": "LFVN",
    "name": "LifeVantage Corporation",
    "industry": "food_household",
-   "price": 3.59,
-   "price_date": "2026-12-28",
+   "price": 3.47,
+   "price_date": "2026-12-31",
    "buy_price": 2.5,
-   "gap": 0.4337,
-   "market_value_m": 46,
-   "status": "todo"
+   "gap": 0.388,
+   "market_value_m": 44,
+   "status": "done",
+   "return_tests": "Passes",
+   "roe_median": 0.2447,
+   "retained_return": null,
+   "loss_years": 0,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "17.1",
+    "20.1",
+    "23.4",
+    "34.4",
+    "47.4",
+    "48.3",
+    "50.5",
+    "53.2"
+   ],
+   "cost": 0.05732,
+   "tokens_read": 102850,
+   "tokens_written": 22163,
+   "seconds": 105,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-06-30",
+     "filed": "2026-08-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/849146/000119312526371257/lfvn-20260630.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-11-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/849146/000119312526453560/lfvn-20260930.htm"
+    }
+   ]
   },
   {
    "ticker": "INVX",
    "name": "Innovex International",
    "industry": "energy",
-   "price": 21.4,
-   "price_date": "2026-12-28",
+   "price": 21.24,
+   "price_date": "2026-12-31",
    "buy_price": 14.83,
-   "gap": 0.4428,
-   "market_value_m": 1500,
-   "status": "todo"
+   "gap": 0.4322,
+   "market_value_m": 1489,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.036,
+   "retained_return": null,
+   "loss_years": 4,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "110.3",
+    "288.4",
+    "34.9",
+    "81.7"
+   ],
+   "cost": 0.05556,
+   "tokens_read": 119997,
+   "tokens_written": 16314,
+   "seconds": 101,
+   "host": "Modal",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2025-12-31",
+     "filed": "2026-02-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1042893/000119312526067228/invx-20251231.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1042893/000119312526447539/invx-20260930.htm"
+    }
+   ]
   },
   {
    "ticker": "DOLE",
    "name": "Dole plc",
    "industry": "food_household",
-   "price": 14.02,
-   "price_date": "2026-12-28",
+   "price": 14.17,
+   "price_date": "2026-12-31",
    "buy_price": 9.67,
-   "gap": 0.4501,
-   "market_value_m": 1345,
-   "status": "todo"
+   "gap": 0.4654,
+   "market_value_m": 1359,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.0828,
+   "retained_return": 0.4024,
+   "loss_years": 1,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "944,000"
+   ],
+   "cost": 0.06445,
+   "tokens_read": 170959,
+   "tokens_written": 10968,
+   "seconds": 65,
+   "host": "Moonshot AI",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2025-12-31",
+     "filed": "2026-03-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1857475/000185747526000028/dole-20251231.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-11-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1857475/000185747526000094/dole-20260930.htm"
+    }
+   ]
   },
   {
    "ticker": "PMTS",
    "name": "CPI Card Group Inc.",
    "industry": "media_entertainment",
-   "price": 28.34,
-   "price_date": "2026-12-28",
+   "price": 24.76,
+   "price_date": "2026-12-31",
    "buy_price": 19.5,
-   "gap": 0.4537,
-   "market_value_m": 338,
-   "status": "todo"
+   "gap": 0.2697,
+   "market_value_m": 295,
+   "status": "done",
+   "return_tests": "Not enough data",
+   "roe_median": null,
+   "retained_return": 1.8554,
+   "loss_years": 3,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "2,687,921",
+    "20.1",
+    "41.3",
+    "70.5"
+   ],
+   "cost": 0.04325,
+   "tokens_read": 89971,
+   "tokens_written": 13563,
+   "seconds": 89,
+   "host": "Modal",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2025-12-31",
+     "filed": "2026-03-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641614/000110465926023812/pmts-20251231x10k.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641614/000164161426000146/pmts-20260930.htm"
+    }
+   ]
   },
   {
    "ticker": "STRT",
    "name": "Strattec Security Corporation",
    "industry": "autos",
-   "price": 57.83,
-   "price_date": "2026-12-28",
+   "price": 55.88,
+   "price_date": "2026-12-31",
    "buy_price": 39.77,
-   "gap": 0.4542,
-   "market_value_m": 238,
-   "status": "todo"
+   "gap": 0.4051,
+   "market_value_m": 230,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.0665,
+   "retained_return": 0.8368,
+   "loss_years": 3,
+   "quotes": 13,
+   "quotes_not_found": 1,
+   "figures_not_found": [],
+   "cost": 0.02253,
+   "tokens_read": 51688,
+   "tokens_written": 5852,
+   "seconds": 85,
+   "host": "DigitalOcean",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-06-28",
+     "filed": "2026-08-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/933034/000119312526374333/strt-20260628.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-27",
+     "filed": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/933034/000119312526441692/strt-20260927.htm"
+    }
+   ]
   },
   {
    "ticker": "NX",
    "name": "Quanex Building Products",
    "industry": "building_construction",
-   "price": 15.69,
-   "price_date": "2026-12-28",
+   "price": 15.12,
+   "price_date": "2026-12-31",
    "buy_price": 10.77,
-   "gap": 0.4572,
-   "market_value_m": 719,
-   "status": "todo"
+   "gap": 0.4039,
+   "market_value_m": 693,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.0666,
+   "retained_return": -0.3485,
+   "loss_years": 2,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "114.25",
+    "118.52",
+    "129.32",
+    "20.37",
+    "22.1",
+    "24.2",
+    "44.7",
+    "552.0",
+    "68.6",
+    "781.58",
+    "84.4",
+    "93.57"
+   ],
+   "cost": 0.04342,
+   "tokens_read": 72463,
+   "tokens_written": 18180,
+   "seconds": 104,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-10-31",
+     "filed": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1423221/000142322126000118/nx-20261031.htm"
+    }
+   ]
   },
   {
    "ticker": "MXC",
    "name": "Mexco Energy Corporation",
    "industry": "energy",
    "price": 8.94,
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-31",
    "buy_price": 6.07,
-   "gap": 0.4737,
+   "gap": 0.4728,
    "market_value_m": 19,
-   "status": "todo"
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.0442,
+   "retained_return": 0.2203,
+   "loss_years": 4,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "15.8",
+    "19.4",
+    "19.9",
+    "24.3",
+    "26.7",
+    "3,167,500,",
+    "37.3",
+    "53,500"
+   ],
+   "cost": 0.04798,
+   "tokens_read": 62044,
+   "tokens_written": 24578,
+   "seconds": 129,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-03-31",
+     "filed": "2026-06-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/66418/000149315226030386/form10-k.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-11-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/66418/000149315226051493/form10-q.htm"
+    }
+   ]
   },
   {
    "ticker": "NGVC",
    "name": "Natural Grocers by Vitamin Cottage, Inc.",
    "industry": "retail",
-   "price": 28.71,
-   "price_date": "2026-12-28",
+   "price": 27.42,
+   "price_date": "2026-12-31",
    "buy_price": 19.34,
-   "gap": 0.4845,
-   "market_value_m": 668,
-   "status": "todo"
+   "gap": 0.4178,
+   "market_value_m": 638,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.1383,
+   "retained_return": 1.0054,
+   "loss_years": 0,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "24.1",
+    "34.3",
+    "60.9"
+   ],
+   "cost": 0.0394,
+   "tokens_read": 77225,
+   "tokens_written": 13546,
+   "seconds": 87,
+   "host": "Modal",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-09-30",
+     "filed": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1547459/000143774926039368/ngvc20260930_10k.htm"
+    }
+   ]
   },
   {
    "ticker": "CRTO",
    "name": "Criteo S.A.",
    "industry": "media_entertainment",
-   "price": 26.53,
-   "price_date": "2026-12-28",
+   "price": 26.55,
+   "price_date": "2026-12-31",
    "buy_price": 17.69,
-   "gap": 0.4994,
-   "market_value_m": 1454,
-   "status": "todo"
+   "gap": 0.5008,
+   "market_value_m": 1455,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.102,
+   "retained_return": null,
+   "loss_years": 0,
+   "quotes": 12,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "208.5",
+    "309.5",
+    "502.2"
+   ],
+   "cost": 0.05301,
+   "tokens_read": 137618,
+   "tokens_written": 9785,
+   "seconds": 63,
+   "host": "Modal",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2025-12-31",
+     "filed": "2026-02-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1576427/000157642726000014/crto-20251231.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1576427/000157642726000107/crto-20260930.htm"
+    }
+   ]
   },
   {
    "ticker": "CODA",
    "name": "Coda Octopus Group",
    "industry": "aerospace_defense",
-   "price": 9.07,
-   "price_date": "2026-12-28",
+   "price": 9.15,
+   "price_date": "2026-12-31",
    "buy_price": 6.0,
-   "gap": 0.5107,
-   "market_value_m": 102,
-   "status": "todo"
+   "gap": 0.525,
+   "market_value_m": 103,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.1092,
+   "retained_return": -0.0269,
+   "loss_years": 0,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "19.9",
+    "34.5"
+   ],
+   "cost": 0.04393,
+   "tokens_read": 104992,
+   "tokens_written": 10474,
+   "seconds": 73,
+   "host": "Modal",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2025-10-31",
+     "filed": "2026-01-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1334325/000149315226004135/form10-k.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-07-31",
+     "filed": "2026-09-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1334325/000149315226042475/form10-q.htm"
+    }
+   ]
   },
   {
    "ticker": "JBSS",
    "name": "John B. Sanfilippo & Son, Inc.",
    "industry": "food_household",
-   "price": 57.04,
-   "price_date": "2026-12-28",
+   "price": 57.13,
+   "price_date": "2026-12-31",
    "buy_price": 37.7,
-   "gap": 0.513,
-   "market_value_m": 672,
-   "status": "todo"
+   "gap": 0.5154,
+   "market_value_m": 673,
+   "status": "done",
+   "return_tests": "Passes",
+   "roe_median": 0.1944,
+   "retained_return": 0.3876,
+   "loss_years": 0,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [],
+   "cost": 0.03397,
+   "tokens_read": 78081,
+   "tokens_written": 8900,
+   "seconds": 64,
+   "host": "Modal",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-06-25",
+     "filed": "2026-08-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/880117/000119312526356919/jbss-20260625.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-24",
+     "filed": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/880117/000119312526436164/jbss-20260924.htm"
+    }
+   ]
   },
   {
    "ticker": "SMP",
    "name": "Standard Motor Products, Inc.",
    "industry": "autos",
-   "price": 41.2,
-   "price_date": "2026-12-28",
+   "price": 39.63,
+   "price_date": "2026-12-31",
    "buy_price": 27.18,
-   "gap": 0.5159,
-   "market_value_m": 926,
-   "status": "todo"
+   "gap": 0.4581,
+   "market_value_m": 891,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.0934,
+   "retained_return": -0.1086,
+   "loss_years": 0,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "18.7",
+    "229.3",
+    "288.9",
+    "540.8",
+    "57.7"
+   ],
+   "cost": 0.0556,
+   "tokens_read": 101450,
+   "tokens_written": 21084,
+   "seconds": 104,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2025-12-31",
+     "filed": "2026-02-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/93389/000009338926000012/smp-20251231.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/93389/000009338926000100/smp-20260930.htm"
+    }
+   ]
   },
   {
    "ticker": "BSET",
    "name": "Bassett Furniture Industries, Incorporated",
    "industry": "building_construction",
-   "price": 18.22,
-   "price_date": "2026-12-28",
+   "price": 17.1,
+   "price_date": "2026-12-31",
    "buy_price": 11.89,
-   "gap": 0.5322,
-   "market_value_m": 171,
-   "status": "todo"
+   "gap": 0.4382,
+   "market_value_m": 160,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.0397,
+   "retained_return": null,
+   "loss_years": 4,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "1.88",
+    "15.13",
+    "6.83",
+    "8.96",
+    "82.7",
+    "9.09"
+   ],
+   "cost": 0.04653,
+   "tokens_read": 78592,
+   "tokens_written": 19126,
+   "seconds": 99,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2025-11-29",
+     "filed": "2026-02-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/10329/000143774926003189/bset20251129d_10k.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-08-29",
+     "filed": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/10329/000143774926031602/bset20260829_10q.htm"
+    }
+   ]
   },
   {
    "ticker": "MOV",
    "name": "Movado Group, Inc.",
    "industry": "apparel_luxury",
-   "price": 26.32,
-   "price_date": "2026-12-28",
+   "price": 26.02,
+   "price_date": "2026-12-31",
    "buy_price": 17.11,
-   "gap": 0.5382,
-   "market_value_m": 595,
-   "status": "todo"
+   "gap": 0.5207,
+   "market_value_m": 588,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.0805,
+   "retained_return": null,
+   "loss_years": 2,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "46.2",
+    "47.7",
+    "84.6"
+   ],
+   "cost": 0.05721,
+   "tokens_read": 104600,
+   "tokens_written": 21635,
+   "seconds": 128,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-01-31",
+     "filed": "2026-03-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/72573/000119312526115298/mov-20260131.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-10-31",
+     "filed": "2026-11-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/72573/000119312526473574/mov-20261031.htm"
+    }
+   ]
   },
   {
    "ticker": "APOG",
    "name": "Apogee Enterprises, Inc.",
    "industry": "materials",
-   "price": 43.27,
-   "price_date": "2026-12-28",
+   "price": 41.21,
+   "price_date": "2026-12-31",
    "buy_price": 28.07,
-   "gap": 0.5413,
-   "market_value_m": 931,
-   "status": "todo"
+   "gap": 0.4681,
+   "market_value_m": 887,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.1468,
+   "retained_return": null,
+   "loss_years": 0,
+   "quotes": 15,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "95.2"
+   ],
+   "cost": 0.037,
+   "tokens_read": 83349,
+   "tokens_written": 10013,
+   "seconds": 73,
+   "host": "Modal",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-02-28",
+     "filed": "2026-04-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/6845/000000684526000023/apog-20260228.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-08-29",
+     "filed": "2026-10-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/6845/000000684526000103/apog-20260829.htm"
+    }
+   ]
   },
   {
    "ticker": "MCFT",
    "name": "MasterCraft Boat Holdings, Inc.",
    "industry": "restaurants_leisure",
-   "price": 21.54,
-   "price_date": "2026-12-28",
+   "price": 21.0,
+   "price_date": "2026-12-31",
    "buy_price": 13.89,
-   "gap": 0.5509,
-   "market_value_m": 521,
-   "status": "todo"
+   "gap": 0.5119,
+   "market_value_m": 508,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.4066,
+   "retained_return": -0.1375,
+   "loss_years": 2,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "123.9",
+    "169,054",
+    "216.3"
+   ],
+   "cost": 0.06733,
+   "tokens_read": 104799,
+   "tokens_written": 30020,
+   "seconds": 141,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-06-30",
+     "filed": "2026-09-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1638290/000119312526387432/mcft-20260630.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-10-04",
+     "filed": "2026-11-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1638290/000119312526454931/mcft-20261004.htm"
+    }
+   ]
   },
   {
    "ticker": "OXM",
    "name": "Oxford Industries, Inc.",
    "industry": "apparel_luxury",
-   "price": 23.74,
-   "price_date": "2026-12-28",
+   "price": 23.14,
+   "price_date": "2026-12-31",
    "buy_price": 15.29,
-   "gap": 0.5524,
-   "market_value_m": 356,
-   "status": "todo"
+   "gap": 0.5134,
+   "market_value_m": 347,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.1556,
+   "retained_return": -0.1377,
+   "loss_years": 2,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "29.7"
+   ],
+   "cost": 0.05659,
+   "tokens_read": 128705,
+   "tokens_written": 14984,
+   "seconds": 189,
+   "host": "DigitalOcean",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-01-31",
+     "filed": "2026-03-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000026/oxm-20260131.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-10-31",
+     "filed": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000108/oxm-20261031.htm"
+    }
+   ]
   },
   {
    "ticker": "GCO",
    "name": "Genesco Inc.",
    "industry": "retail",
-   "price": 29.8,
-   "price_date": "2026-12-28",
+   "price": 30.72,
+   "price_date": "2026-12-31",
    "buy_price": 19.15,
-   "gap": 0.5559,
-   "market_value_m": 321,
-   "status": "todo"
+   "gap": 0.6042,
+   "market_value_m": 331,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": -0.0017,
+   "retained_return": null,
+   "loss_years": 5,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "15.5",
+    "21.3",
+    "4.11",
+    "524",
+    "524.2",
+    "623",
+    "623.1",
+    "89.5"
+   ],
+   "cost": 0.04832,
+   "tokens_read": 89574,
+   "tokens_written": 17981,
+   "seconds": 97,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2026-01-31",
+     "filed": "2026-03-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/18498/000119312526123492/gco-20260131.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-10-31",
+     "filed": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/18498/000119312526492813/gco-20261031.htm"
+    }
+   ]
   },
   {
    "ticker": "LXU",
    "name": "LSB Industries Inc",
    "industry": "materials",
-   "price": 10.0,
-   "price_date": "2026-12-28",
+   "price": 9.78,
+   "price_date": "2026-12-31",
    "buy_price": 6.4,
-   "gap": 0.5617,
-   "market_value_m": 724,
-   "status": "todo"
+   "gap": 0.5281,
+   "market_value_m": 708,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.0064,
+   "retained_return": 0.0998,
+   "loss_years": 5,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "868.9"
+   ],
+   "cost": 0.05579,
+   "tokens_read": 95536,
+   "tokens_written": 22715,
+   "seconds": 118,
+   "host": "Fireworks",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2025-12-31",
+     "filed": "2026-02-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/60714/000119312526076810/lxu-20251231.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/60714/000119312526437807/lxu-20260930.htm"
+    }
+   ]
   },
   {
    "ticker": "ANDE",
    "name": "The Andersons, Inc.",
    "industry": "food_household",
-   "price": 42.11,
-   "price_date": "2026-12-28",
+   "price": 44.04,
+   "price_date": "2026-12-31",
    "buy_price": 26.93,
-   "gap": 0.5636,
-   "market_value_m": 1446,
-   "status": "todo"
+   "gap": 0.6354,
+   "market_value_m": 1512,
+   "status": "done",
+   "return_tests": "Fails",
+   "roe_median": 0.0625,
+   "retained_return": 0.2553,
+   "loss_years": 0,
+   "quotes": 14,
+   "quotes_not_found": 0,
+   "figures_not_found": [
+    "110.3",
+    "190.3",
+    "56.1"
+   ],
+   "cost": 0.01653,
+   "tokens_read": 79166,
+   "tokens_written": 13374,
+   "seconds": 197,
+   "host": "DigitalOcean",
+   "reports": [
+    {
+     "form": "10-K",
+     "period": "2025-12-31",
+     "filed": "2026-02-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/821026/000082102626000010/ande-20251231.htm"
+    },
+    {
+     "form": "10-Q",
+     "period": "2026-09-30",
+     "filed": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/821026/000082102626000147/ande-20260930.htm"
+    }
+   ]
   }
+ ],
+ "rankings": [
+  [
+   {
+    "ticker": "EPAC",
+    "good": "Branded tools, 26.1% segment margin, asset-light model, 26.2% ROE, low customer concentration.",
+    "worry": "SFE debt-funded acquisition lacks disclosed standalone earnings; service sales and margins weakened.",
+    "newest": "Mixed: FY26 sales +5.7%, operating profit $129.2M versus $133.5M; service organic -12%."
+   },
+   {
+    "ticker": "NGVC",
+    "good": "Profitable niche retailer, 22.2% ROE, minimal funded debt, differentiated product standards.",
+    "worry": "Thin margins, negative transactions, 70% UNFI reliance, family control and weak minority protections.",
+    "newest": "Mixed: FY26 sales +1.8%, EPS $2.03; comps 1.5%, transactions -0.6%."
+   },
+   {
+    "ticker": "JBSS",
+    "good": "Vertical nut integration, decade without losses, 19.4% median ROE, strong cash generation.",
+    "worry": "Walmart/Target concentration, commodity risk, heavy expansion and dividends exceeding free cash flow.",
+    "newest": "Worse: Q1 sales -3.5%, operating income -28%, net income -29%, margin 6.7%."
+   },
+   {
+    "ticker": "WEYS",
+    "good": "Debt-free, $95M cash/securities, Florsheim brand resilience, consistent dividends and special distributions.",
+    "worry": "Narrow moat, 10% median ROE, tariff exposure and profit flattered by refunds.",
+    "newest": "Mixed: Q3 sales +5%; excluding refunds, operating income about $10.4M versus $8.1M."
+   },
+   {
+    "ticker": "CODA",
+    "good": "Debt-free, $31.7M cash, niche sonar technology, high gross margins and defense niches.",
+    "worry": "Lumpy orders, shrinking core Marine Technology, low ROE and weak retained-capital returns.",
+    "newest": "Mixed: latest quarter revenue +9.2%, net income +8.3%; Marine Technology revenue -15.2%."
+   },
+   {
+    "ticker": "APOG",
+    "good": "Specification brands, proprietary coatings, 14.7% median ROE and improving latest operating margins.",
+    "worry": "Cyclical construction, fixed-price contracts, debt-funded acquisitions and UW Solutions losses.",
+    "newest": "Mixed: Q2 sales +9.2%, operating income +25%; GAAP EPS fell to $1.07."
+   },
+   {
+    "ticker": "TRAK",
+    "good": "99% recurring SaaS revenue, 85.8% gross margin, no bank debt, plausible switching costs.",
+    "worry": "SPAR loans/equity create related-party conflicts; core revenue shrinking and earnings quality weak.",
+    "newest": "Worse: Q1 revenue -3.1%, operating income -12.3%, net income -15.9%, operating cash flow negative."
+   },
+   {
+    "ticker": "MOV",
+    "good": "Debt-free, $207M cash, recognizable Movado brand and improving recent gross margins.",
+    "worry": "58% licensed sales, expiring licenses, weak owned brands, Dubai restatement and SEC inquiry.",
+    "newest": "Mixed: Q3 sales +6.5%, operating income +46%; $5M early shipments flattered growth."
+   },
+   {
+    "ticker": "STRT",
+    "good": "Debt-free, $112M cash, platform incumbency and fiscal 2026 margin improvement.",
+    "worry": "64% Detroit-three concentration, thin margins, Mexico exposure and weak latest quarter.",
+    "newest": "Worse: Q1 sales -3.4%, operating income -39%, attributable net income -43%."
+   },
+   {
+    "ticker": "DOLE",
+    "good": "Global DOLE brand, tropical logistics scale, portfolio pruning and reduced net debt.",
+    "worry": "Commodity thin margins, low ROE, weather/disease, one-off-heavy earnings and cash conversion.",
+    "newest": "Mixed: Q3 revenue +3.8%, Adjusted EBITDA +4.1%; nine-month Adjusted EBITDA fell 6.7%."
+   },
+   {
+    "ticker": "UAN",
+    "good": "Pet-coke cost advantage, farm-belt logistics and strong 2025 price-driven returns.",
+    "worry": "Commodity cyclicality, Icahn control, 2028 debt wall, lawsuits and reserve-supported payouts.",
+    "newest": "Worse: Q3 sales -10.6%, operating loss $3.6M, net loss $10.7M; distribution cut."
+   },
+   {
+    "ticker": "INVX",
+    "good": "Low debt, engineered tool reliability niches and improving underlying quarterly margins.",
+    "worry": "Cyclical demand, serial acquisitions, low ROE, willful patent verdict and seller exits.",
+    "newest": "Mixed: Q3 revenue +10%, adjusted EBITDA +27%; GAAP EPS fell to $0.37."
+   },
+   {
+    "ticker": "CRTO",
+    "good": "Debt-free balance sheet, commerce-data scale and retailer integrations; substantial buybacks.",
+    "worry": "Core and Retail Media shrinking, client scope cuts, rising capex and goodwill risk.",
+    "newest": "Worse: Q3 revenue -11%, operating income -59%, net income -85%; nine-month FCF roughly zero."
+   },
+   {
+    "ticker": "MXC",
+    "good": "Royalty interests avoid operating costs, minimal bank debt and high insider ownership.",
+    "worry": "Tiny price-taking business, low ROE, reserve depletion, acquisition spending and 88-year-old CEO succession.",
+    "newest": "Better: Q3 revenue +30%, net income +37%, but oil-price-led and six-month volumes fell."
+   },
+   {
+    "ticker": "ANDE",
+    "good": "Grain storage scale, full ethanol plant ownership and improving attributable ethanol earnings.",
+    "worry": "$915M debt-funded Harvestone deal, 45Z dependence, negative operating cash flow and working-capital leverage.",
+    "newest": "Mixed: Q3 attributable net income $46.4M versus $20.1M; nine-month operating cash flow -$30M."
+   },
+   {
+    "ticker": "LXU",
+    "good": "Industrial cost-pass-through contracts, logistics locations and strong latest quarterly margins.",
+    "worry": "Commodity cyclicality, 2028 secured debt, CCS permit/capex risk and shareholder-unfriendly CEO awards.",
+    "newest": "Better: Q3 sales +2%, operating income +72%, net income +130%; volumes fell 13%."
+   },
+   {
+    "ticker": "OXM",
+    "good": "Recognizable lifestyle brands, 60% gross margins and predominantly direct-to-consumer distribution.",
+    "worry": "Brand sales declines, fixed store costs, Johnny Was write-downs and refund-flattered profits.",
+    "newest": "Worse: Q3 sales -4.4%, underlying operating loss widened; Lilly Pulitzer sales fell 17%."
+   },
+   {
+    "ticker": "PMTS",
+    "good": "Card@Once installed-base niche, high-margin Integrated Paytech and rapid 2026 debt reduction.",
+    "worry": "10% secured debt, negative equity, customer/chip concentration and acquisition-flattered growth.",
+    "newest": "Mixed: Q3 sales +14.8%, operating income +20%; nine-month profit benefited from tariff refunds."
+   },
+   {
+    "ticker": "NX",
+    "good": "Extruded Solutions earns 14% margins; debt and interest expense are declining.",
+    "worry": "Tyman value destruction, housing downturn, 2029 debt wall and further impairment risk.",
+    "newest": "Mixed: FY26 sales +2.6%, net income $49.5M, but underlying segment profits mostly declined."
+   },
+   {
+    "ticker": "GIII",
+    "good": "Owned-brand mix rising, Karl Lagerfeld growth and substantial historical buybacks.",
+    "worry": "License cliff, loss-making Marc Jacobs, debt draw, PVH litigation and material weakness.",
+    "newest": "Worse: Q3 sales -5.7%, operating profit -33%, net income -50%; Marc Jacobs lost $20.8M."
+   },
+   {
+    "ticker": "MCFT",
+    "good": "MasterCraft brand equity, exclusive dealers and debt-free balance sheet.",
+    "worry": "Dilutive Marine Products merger, integration losses, prior write-offs and dealer repurchase exposure.",
+    "newest": "Mixed: latest quarter sales +123%, operating income +217%, but acquired mix cut gross margin."
+   },
+   {
+    "ticker": "SMP",
+    "good": "Aftermarket catalog breadth, Nissens gross-margin improvement and reduced net debt.",
+    "worry": "Uninsured asbestos, 54% customer concentration, factoring reliance and unremediated material weakness.",
+    "newest": "Mixed: Q3 sales +1.8%, continuing EPS $1.42 versus $1.32; asbestos losses persist."
+   },
+   {
+    "ticker": "BSET",
+    "good": "Debt-free bank balance sheet, wholesale profitability and longstanding Bassett brand.",
+    "worry": "Break-even retail stores, low ROE, shrinking backlogs and dividends exceeding free cash flow.",
+    "newest": "Mixed: Q3 sales +3.4%; excluding tariff refunds, operating income about $1.83M versus $0.59M."
+   },
+   {
+    "ticker": "LFVN",
+    "good": "High gross margins, zero drawn debt and upfront customer payments.",
+    "worry": "MLM attrition, expired Protandim patents, shrinking revenue and dilution despite buybacks.",
+    "newest": "Worse: Q1 revenue -22%, operating loss $0.14M, net loss $0.20M; active accounts -19%."
+   },
+   {
+    "ticker": "GCO",
+    "good": "Journeys scale and occasional comparable-sales recovery; minimal year-end funded debt.",
+    "worry": "No moat, heavy leases, five loss years, CFO churn and one-off-dependent profits.",
+    "newest": "Mixed: Q3 sales -3%, operating income $15.4M versus $8.6M; nine-month underlying results loss-making."
+   }
+  ],
+  [
+   {
+    "ticker": "JBSS",
+    "good": "Vertical integration, decade without losses, 19.4% median ROE and strong cash generation.",
+    "worry": "Walmart concentration, private-label bargaining power, expansion returns and sharp latest-quarter margin decline.",
+    "newest": "Worse: quarterly EPS fell to $1.11 from $1.59; operating margin dropped to 6.7%."
+   },
+   {
+    "ticker": "EPAC",
+    "good": "Strong IT&S brand margins, asset-light assembly, low customer concentration and recent 20%+ ROE.",
+    "worry": "SFE purchase leverage dwarfs equity while standalone acquisition earnings remain undisclosed.",
+    "newest": "Mixed: annual organic sales rose 4%, but operating margin fell to 19.8% from 21.6%."
+   },
+   {
+    "ticker": "NGVC",
+    "good": "Profitable niche standards, recent 20%+ ROE and almost no funded debt.",
+    "worry": "Thin margins, UNFI concentration, negative transactions and strong family-control shareholder restrictions.",
+    "newest": "Flat: no newer quarter; fiscal-2026 EPS rose slightly to $2.03 from $2.00."
+   },
+   {
+    "ticker": "WEYS",
+    "good": "Debt-free balance sheet, durable Florsheim franchise and consistent shareholder distributions.",
+    "worry": "Headline recovery relies on tariff refunds; other brands weaken and revenue remains below 2014.",
+    "newest": "Mixed: Q3 EPS reached $1.19, but underlying nine-month operating profit rose only modestly."
+   },
+   {
+    "ticker": "TRAK",
+    "good": "Exceptional recurring SaaS mix, high margins, no bank debt and reasonable core ROE.",
+    "worry": "Related-party SPAR lending and equity exposure threaten capital while core recurring revenue contracts.",
+    "newest": "Worse: quarterly revenue fell 3.1%, net income fell 15.9% and operating cash flow turned negative."
+   },
+   {
+    "ticker": "APOG",
+    "good": "Established building-product brands, long dividend history and profitable higher-margin surface businesses.",
+    "worry": "Cyclical construction exposure, debt-funded acquisitions, UW losses and declining underlying segment returns.",
+    "newest": "Mixed: quarterly operating income rose to $33.5 million, but GAAP EPS slipped to $1.07."
+   },
+   {
+    "ticker": "MOV",
+    "good": "Debt-free with substantial cash, improving margins and strong recent free-cash-flow recovery.",
+    "worry": "Licensed-brand dependence, expiring licenses, family control and unresolved SEC scrutiny after restatement.",
+    "newest": "Better: quarterly revenue rose 6.5% and EPS increased to $0.56 from $0.42."
+   },
+   {
+    "ticker": "CODA",
+    "good": "Differentiated sonar niches, high gross margins and a large debt-free cash balance.",
+    "worry": "Low retained-capital returns, lumpy orders and shrinking core Marine Technology profitability.",
+    "newest": "Mixed: quarterly revenue rose 9.2% and net income 8.3%, but Marine operating profit fell sharply."
+   },
+   {
+    "ticker": "STRT",
+    "good": "Platform certification creates switching friction; balance sheet now has cash and no borrowings.",
+    "worry": "Sixty-four-percent OEM concentration, thin margins and production sensitivity undermine durable returns.",
+    "newest": "Worse: quarterly sales fell 3.4%, attributable net income dropped 43% and EPS fell to $1.19."
+   },
+   {
+    "ticker": "OXM",
+    "good": "Recognizable Tommy Bahama and Lilly Pulitzer brands with historically strong gross margins.",
+    "worry": "Brand erosion, high fixed costs, failed Johnny Was acquisition and leveraged buyback history.",
+    "newest": "Worse: Q3 sales fell 4.4%, underlying losses widened and Lilly sales dropped 17%."
+   },
+   {
+    "ticker": "MCFT",
+    "good": "Valuable MasterCraft brand and clean balance sheet with no debt.",
+    "worry": "Poor acquisition record, 49% dilution and large integration bet in unfamiliar categories.",
+    "newest": "Better: quarterly sales rose 123% and operating income reached $12 million, though acquisition-driven."
+   },
+   {
+    "ticker": "SMP",
+    "good": "Broad aftermarket catalog, parts coverage and thermal franchises provide modest switching friction.",
+    "worry": "Uninsured asbestos liabilities, customer concentration, factoring dependence and unremediated control weakness.",
+    "newest": "Mixed: continuing EPS rose to $1.42 from $1.32, but total net income relied on smaller asbestos charges."
+   },
+   {
+    "ticker": "DOLE",
+    "good": "Global DOLE brand, tropical logistics and portfolio pruning reducing net debt.",
+    "worry": "Commodity margins, weak cash conversion, one-off-heavy earnings and extreme Fresh Fruit goodwill valuation headroom.",
+    "newest": "Mixed: quarterly adjusted EBITDA rose 4.1%, but nine-month adjusted EBITDA fell from $322.7 million to $301.1 million."
+   },
+   {
+    "ticker": "UAN",
+    "good": "Coffeyville pet-coke cost advantage and strong mid-cycle spreads can generate substantial cash.",
+    "worry": "Price-taking cyclicality, June 2028 debt wall, lawsuits and unusually conflicted Icahn-controlled governance.",
+    "newest": "Worse: Q3 swung to a $10.7 million net loss from $43.1 million income amid turnaround costs."
+   },
+   {
+    "ticker": "ANDE",
+    "good": "Grain logistics footprint and full ethanol ownership support stronger attributable earnings.",
+    "worry": "Credit-dependent profits, weak cash flow and $915 million debt-financed expansion into commodity ethanol.",
+    "newest": "Better: Q3 EPS rose to $1.36 from $0.59, though credits supplied roughly 54% of pretax income."
+   },
+   {
+    "ticker": "PMTS",
+    "good": "Card@Once has installed-base switching costs and integrated paytech earns attractive gross margins.",
+    "worry": "Persistent negative equity, 10% secured debt, supplier concentration and acquisition-flattered margins.",
+    "newest": "Better: Q3 revenue rose 14.8% and net income more than doubled, partly from lower taxes."
+   },
+   {
+    "ticker": "CRTO",
+    "good": "Commerce data and retailer integrations remain useful assets; balance sheet has net cash.",
+    "worry": "Double-digit revenue erosion, customer scope cuts, rising capex and near-zero recent free cash flow.",
+    "newest": "Worse: Q3 revenue fell 11%, operating income dropped 59% and net income fell 85%."
+   },
+   {
+    "ticker": "INVX",
+    "good": "Downhole qualification stickiness and strong current liquidity with minimal debt.",
+    "worry": "Serial-acquisition dilution, declining pro-forma revenue and willful patent verdict exposure.",
+    "newest": "Mixed: Q3 revenue rose 10% and adjusted EBITDA improved, but GAAP net income fell 33%."
+   },
+   {
+    "ticker": "GIII",
+    "good": "Owned brands now exceed half sales and prior debt repayment created flexibility.",
+    "worry": "Expiring license cliff, loss-making Marc Jacobs acquisition, PVH litigation and material control weakness.",
+    "newest": "Worse: Q3 sales fell 5.7%, operating profit dropped 33% and EPS fell to $0.92."
+   },
+   {
+    "ticker": "LXU",
+    "good": "Industrial contract pass-throughs and regional logistics offer limited stability; recent pricing improved.",
+    "worry": "Commodity spreads, 2028 secured debt maturity, CCS permit risk and shareholder-unfriendly CEO awards.",
+    "newest": "Better: Q3 gross profit rose 69% and net income reached $16.3 million, but volumes fell 13%."
+   },
+   {
+    "ticker": "NX",
+    "good": "Extruded Solutions remains profitable and management has reduced total debt.",
+    "worry": "Tyman value destruction, heavy interest burden, weak Hardware returns and further impairment risk.",
+    "newest": "Flat: no newer quarter; fiscal-2026 net income was $49.5 million, aided by accounting corrections."
+   },
+   {
+    "ticker": "BSET",
+    "good": "Recognizable furniture brand, wholesale profitability and no drawn bank borrowings.",
+    "worry": "Break-even retail stores, shrinking backlogs, tariff-flattered margins and dividends exceeding free cash flow.",
+    "newest": "Mixed: Q3 sales rose 3.4% and EPS to $0.24, but tariff refunds materially helped profit."
+   },
+   {
+    "ticker": "MXC",
+    "good": "Some royalty interests avoid operating costs and insiders own nearly half the company.",
+    "worry": "Tiny price-taking business, commodity dependence, aggressive spending and unresolved succession at 88-year-old CEO.",
+    "newest": "Better: Q3 revenue rose 30% and net income increased 37%, driven primarily by higher oil prices."
+   },
+   {
+    "ticker": "GCO",
+    "good": "Journeys retains youth-footwear scale and Johnston & Murphy is a recognizable owned brand.",
+    "worry": "Severe lease fixed costs, mall exposure, management turnover and underlying losses hidden by refunds.",
+    "newest": "Worse: nine-month sales fell 1.3%; removing tariff and litigation benefits reveals an operating loss."
+   },
+   {
+    "ticker": "LFVN",
+    "good": "Debt-free balance sheet and high gross margins provide limited near-term financial flexibility.",
+    "worry": "Collapsing consultant network, expired core patents, fad-driven products and losses with continued payouts.",
+    "newest": "Worse: quarterly revenue fell 22%, active accounts dropped 19% and results swung to a net loss."
+   }
+  ]
  ]
 }

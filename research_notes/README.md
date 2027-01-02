@@ -26,3 +26,7 @@ tested on banks, insurers, property or foreign companies, so `pick` leaves them 
 
 The program was rebuilt on 2027-01-02, because the first version stayed on the owner's PC. Its instructions to Kimi are
 therefore new, with the same headings; batches 1 and 2 used the first version.
+
+First real run: batch 3, 2027-01-02, 25 companies for $1.34. Run about 8 companies at once; some answers take several minutes, so
+a run can be stopped and started again. A call that is stopped midway still costs money that `batch.json` doesn't count: compare
+`spent` with the usage on OpenRouter.

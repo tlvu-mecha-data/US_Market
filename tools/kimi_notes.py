@@ -43,7 +43,8 @@ warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
 API = os.environ.get("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1")
 MODEL = "moonshotai/kimi-k3.2-flash"
-MAX_OUT = 16000          # tokens Kimi may write, thinking included
+MAX_OUT = 32000          # tokens Kimi may write, thinking included (16,000 cut off the first real run)
+EFFORT = "high"          # how long Kimi thinks; its default is "max"
 MAX_CHARS = 900_000      # longest report text sent
 NOTES = ROOT / "research_notes" / "kimi"
 # Kimi is not tested on financial companies or property; they need other measures (P/B, ROA, FFO).
@@ -317,7 +318,8 @@ class Kimi:
             self.reserved += most
         cost = most       # if we never learn the cost (timeout), count the most it could be
         try:
-            body = {"model": MODEL, "max_tokens": MAX_OUT, "temperature": 0.2, "usage": {"include": True},
+            body = {"model": MODEL, "max_tokens": MAX_OUT, "temperature": 0.2, "reasoning": {"effort": EFFORT},
+                    "usage": {"include": True},
                     "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
             if as_json:
                 body["response_format"] = {"type": "json_object"}
@@ -438,7 +440,7 @@ def build(a) -> None:
                    f"${c['market_value_m']:,}M | {cell(w['good'])} | {cell(w['worry'])} | {cell(w['newest'])} | "
                    f"{c['return_tests']} | {', '.join(str(p[t]) for p in pos)} |")
     dates = sorted({c["price_date"] for c in cs.values()})
-    out += ["", f"Prices: our watchlist, {dates[0]} to {dates[-1]}. Return tests: median ROE on start-of-year equity of at least "
+    out += ["", f"Prices: closes of {dates[0]} to {dates[-1]}. Return tests: median ROE on start-of-year equity of at least "
             "15%, and 20 cents of yearly profit per $1 kept; they set the reading order only.",
             "", f"Cost of the batch: ${b['spent']:.2f}. Quotes: {sum(c['quotes'] for c in cs.values())}, of which "
             f"{sum(c['quotes_not_found'] for c in cs.values())} not found word for word.", ""]
