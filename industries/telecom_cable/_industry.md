@@ -72,7 +72,7 @@ FCF = cash from operations minus capex, FY2025 [Fact, Webull cash flow]. FCF yie
 | Comcast (CMCSA) | $26.23 | $5.39 | $3.15 | 8.3 | 22% | $19.2B (incl. Versant) | ~18-20% | 5.0% | $87B (Q3 2026) |
 | Charter (CHTR) | $174.92 | $36.20 | $9.69 | 18.0 | 25% | $4.4B (Q3 2026 alone: $0.7B) | n/m | none | $110B + Cox's stake |
 | America Movil (AMX, ADR) | $24.82 | $1.52 | $1.68 | 14.8 | 19% | n/a | n/a | 2.4% | high, in pesos |
-| IDT (IDT, FY to July) | $79.14 | $3.46 | $3.69 | 21.5 | 23% | $68M (FY26) | ~3.5% | 0.4% | none; $272M cash |
+| IDT (IDT, FY to July) | $77.71 (Dec 31) | $3.46 | $3.69 | 21.1 | 28% on start-of-year equity | $68M (FY26) | ~3.5% | 0.4% | none; $268M cash |
 | Spok (SPOK) | $10.91 | $0.75 | $0.89 | 12.3 | 11% | $25M | ~11% | 11.5% | none; $30M cash |
 | Calix (CALX) | $36.05 | $0.26 | $0.69 | 52.6 | 2% | ~$120M [Inference] | ~5% | none | none |
 | TDS (TDS) | $35.19 | -$0.66 | $4.10 (gains) | n/m | -0.1% | negative | n/m | 0.5% | $678M (mostly Array) |
@@ -88,7 +88,7 @@ was a loss [Reference, Benzinga], so its TTM figures are messy. AMX reports in M
 - AT&T: EPS swung from -$0.75 to $3.05 through the WarnerMedia spin-off and write-offs; adjusted EPS is lower than in 2021. Fails.
 - Comcast: $2.28 to $5.39 on about $12 kept: 27 cents on GAAP, about 7 cents on TTM EPS. Borderline to fail.
 - Charter: $15.40 to $36.20 on about $156 kept (no dividend, all buybacks): about **13 cents**, and TTM EPS is lower. Fails.
-- IDT (FY2022 to FY2026): $1.03 to $3.46 on about $10 kept: about **24 cents**. Passes on a small base.
+- IDT (FY2022 to FY2026): $1.03 to $3.46 on about $10 kept: about **24 cents**, from a weak start year. On operating profit about 18, over ten years about 16. Borderline (full study 2027-01-02).
 - Spok: pays out more than it earns, so nothing is kept; the test does not apply.
 
 ## 4. Verdict and picks for deep dives
@@ -120,8 +120,8 @@ only; each deep dive sets the real buy price.
    buy about $10 vs $24.82 [Inference, rough]. Risks: peso and real, Slim family control, Mexican regulation.
 7. **IDT (IDT):** small; prepaid calling (flat to shrinking) funds three growing units: NRS (point-of-sale for corner stores,
    revenue +24%), BOSS Money (remittances, +21%) and net2phone (business phones, +11%) [Fact, FY2026 release]. No debt, $272M
-   cash. Owner earnings ~$3.40/share, growth ~10%. Rough buy about **$45** (incl. ~$11 cash) vs $79.14; expected ~15%/yr. The
-   Jonas family controls the vote. Best small/mid name here.
+   cash. **Full study 2027-01-02: Watch, fair value $65.84, buy $46.09** vs $77.71; expected ~4%/yr. IDT owns only 80% of NRS after
+   staff awards, and the Jonas family has 68% of votes. Best small/mid name here.
 8. **Spok (SPOK):** hospital paging plus clinical messaging software; no debt; the $1.25 dividend (11.5% yield) is more than free
    cash flow; paging units fall ~7% a year (634,000 units), software bookings -28% in Q3 2026 [Fact, Q3 2026 release]. Rough buy
    about $5.40 vs $10.91 (expected ~8%/yr). A melting ice cube with a big dividend.
@@ -133,7 +133,7 @@ only; each deep dive sets the real buy price.
     (~15M shares in 2026). A sum-of-parts special situation, not a compounder; the parts may be worth about 20% more than the
     price [Inference, rough]. No 20%-a-year buy price yet.
 
-Closest to a buy price: Comcast (about 16% away). The wireless carriers need falls of about 45-60%; IDT about 43%.
+Closest to a buy price: Comcast (about 16% away). The wireless carriers need falls of about 45-60%; IDT about 41%.
 
 ## 5. Watch, not now
 

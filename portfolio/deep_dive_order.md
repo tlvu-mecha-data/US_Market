@@ -141,7 +141,6 @@ Left out: 143 names with a full 10-year deep dive done or claimed by US_Market (
 | 130 | BFST | Business First Bancshares, Inc. | banks | 28.12 | 19.03 | +47.7% | 2026-12-28 |
 | 131 | PGR | The Progressive Corporation | insurance | 231.10 | 156.31 | +47.8% | 2026-12-28 |
 | 132 | BAC | Bank of America Corporation | banks | 47.23 | 31.93 | +47.9% | 2026-12-28 |
-| 133 | IDT | IDT Corporation | telecom_cable | 78.40 | 53.00 | +47.9% | 2026-12-28 |
 | 134 | INDB | Independent Bank Corp. | banks | 69.71 | 47.10 | +48.0% | 2026-12-28 |
 | 135 | BOOT | Boot Barn Holdings, Inc. | retail | 133.79 | 90.33 | +48.1% | 2026-12-28 |
 | 136 | HLI | Houlihan Lokey, Inc. | asset_managers_brokers | 128.69 | 86.87 | +48.1% | 2026-12-28 |

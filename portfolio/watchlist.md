@@ -103,7 +103,6 @@ _Generated 2027-01-02 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [LOPE](../industries/business_services/LOPE/research.md) | business_services | neutral | $111.47 | 2026-12-28 | $139.91 | **$90.94** | 22.6% above | 20.3% below | 25.1% | — | EV/OE 11.3x | 2026-12-25 |
 |  | [NRIM](../industries/banks/NRIM/research.md) | banks | neutral | $21.06 | 2026-12-28 | $22.87 | **$17.15** | 22.8% above | 7.9% below | 16.3% | 35.4% | P/B 1.32x | 2026-12-23 |
 |  | [ZION](../industries/banks/ZION/research.md) | banks | neutral | $56.40 | 2026-12-28 | $70.52 | **$45.84** | 23.0% above | 20.0% below | 13.3% | 12.0% | P/B 1.30x | 2026-12-22 |
-|  | [IDT](../industries/telecom_cable/IDT/research.md) | telecom_cable | headwind | $78.40 | 2026-12-28 | $90.98 | **$63.69** | 23.1% above | 13.8% below | 26.3% | -4.4% | EV/OE 19.1x | 2026-12-21 |
 |  | [TUYA](../industries/software/TUYA/research.md) | software | neutral | $1.47 | 2026-12-28 | $1.99 | **$1.19** | 23.1% above | 26.1% below | -23.4% | — | EV/OE -0.7x | 2026-12-24 |
 |  | [FHB](../industries/banks/FHB/research.md) | banks | neutral | $21.39 | 2026-12-28 | $23.16 | **$17.37** | 23.1% above | 7.6% below | 10.0% | 19.3% | P/B 0.92x | 2026-12-22 |
 |  | [LMB](../industries/building_construction/LMB/research.md) | building_construction | tailwind | $55.61 | 2026-12-28 | $64.51 | **$45.15** | 23.2% above | 13.8% below | 21.3% | 48.5% | EV/OE 17.4x | 2026-12-22 |
@@ -734,6 +733,7 @@ _Generated 2027-01-02 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [UTHR](../industries/pharma_biotech/UTHR/research.md) | pharma_biotech | neutral | $561.69 | 2026-12-28 | $514.08 | **$334.15** | 68.1% above | 9.3% above | 18.7% | 24.7% | EV/OE 19.4x | 2026-12-21 |
 |  | [WASH](../industries/banks/WASH/research.md) | banks | neutral | $32.77 | 2026-12-28 | $27.82 | **$19.47** | 68.3% above | 17.8% above | 7.0% | -17.4% | P/B 1.18x | 2026-12-23 |
 |  | [HBB](../industries/building_construction/HBB/research.md) | building_construction | neutral | $27.60 | 2026-12-29 | $25.20 | **$16.38** | 68.5% above | 9.5% above | 21.7% | 3.1% | EV/OE 12.6x | 2026-12-30 |
+|  | [IDT](../industries/telecom_cable/IDT/research.md) | telecom_cable | headwind | $77.71 | 2026-12-31 | $65.84 | **$46.09** | 68.6% above | 18.0% above | 26.6% | -4.4% | EV/OE 17.9x | 2027-01-02 |
 |  | [BNY](../industries/asset_managers_brokers/BNY/research.md) | asset_managers_brokers | neutral | $142.05 | 2026-12-28 | $120.34 | **$84.23** | 68.6% above | 18.0% above | 9.4% | 16.4% | P/B 2.43x | 2026-12-22 |
 |  | [RY](../industries/banks/RY/research.md) | banks | neutral | $182.86 | 2026-12-28 | $144.47 | **$108.35** | 68.8% above | 26.6% above | 15.0% | 8.9% | P/B 2.63x | 2026-12-22 |
 |  | [DINO](../industries/energy/DINO/research.md) | energy | headwind | $88.66 | 2026-12-28 | $87.48 | **$52.49** | 68.9% above | 1.3% above | 15.9% | — | EV/OE 10.7x | 2026-12-22 |
