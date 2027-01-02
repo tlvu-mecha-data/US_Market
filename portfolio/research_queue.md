@@ -2976,3 +2976,4 @@ Murphy (2026-12-23): every company already at its buy price gets a really deep d
 Watch names only (Murphy, Dec 24). Made: 16 on Dec 24, 11 on Dec 25 (BIDU ... SPOT), 11 on Dec 26 (NOK, TYL, SNDK, MRVL, CDNS, FFIV, HPQ, GEN, KT, ZBRA, MCHP); then the shared limit of 100 a day was reached. 29 Watch Docs still owed, closest to buy first; restart at LITE after 2026-12-27 00:00 UTC:
 LITE, COHR, TWLO, FTNT, FDXF, MTCH, DOCU, EBAY, DELL, HPE, MTSI, JBL, VRSN, ASX, CHT, SUNB, VSAT, SHOP, IOT, GLW, WDC, PANW, STX, OKTA, VOD, CIEN, ARM, AKAM, P
 | DD-CPA | CPA | transportation | neutral | Duet | in progress | Full study of 2005-26 (small quality list, replaces row IMS-186's Dec 22 note) | 2026-12-30 |
+| DD-CDRE | CDRE | aerospace_defense | tailwind | US_Market | in progress | Full study asked for by Murphy 2027-01-01 (replaces row IM-174's Dec 22 note; taken out of Duet's list in deep_dive_order.md) | 2027-01-01 |
