@@ -21,10 +21,13 @@ Made 2027-01-01. Both read the same five annual reports (10-Ks). Claude's notes 
 - **AYI in Mexico:** 49% of products come from its own plants there, 52% including outside makers.
 - **BLBD deal costs:** the report gives both $7.2M (old Blue Bird only) and $7.8M (total).
 
-## Faults in our own code
-- BLBD's table shows $3M of buybacks for 2026. The report says $42.1M under the buyback programme plus $2.7M tied to stock awards.
-- The checker throws out some correct facts when a report is written in thousands.
-- NVR's closing warning about unknown numbers is a false alarm. Those are fact labels, not numbers.
+## Faults found, and what was fixed (code fixed 2027-01-01, drafts not yet rerun)
+- **Dropped facts:** every fact collected but not used is now listed at the end of each draft, so BLBD's order backlog shows up.
+- **Correct facts thrown out:** reports written in thousands confused the checker. On the saved facts, 48 thrown-out facts now pass (NVR 18, BLBD 14, ALG 10, INTU 6), including NVR's $76M of lot deposit losses.
+- **Lawsuits:** code now searches the report for warning words such as "class action". It finds INTU's two shareholder lawsuits.
+- **No more verdicts:** the local AI now lists questions to check instead of saying "look deeper". The result of our return tests is printed at the top. It sets the reading order only and never drops a company.
+- **NVR's false alarm** about unknown numbers is gone.
+- **BLBD buybacks:** the table shows $3M, but the report says $42.1M plus $2.7M tied to stock awards. Correction: this is not our code. Blue Bird labelled the $42.1M as preferred stock in its SEC data. The table still shows $3M, but the lines printed in the report now appear under it.
 
 ## Order for deep dives (research order, not a buy list)
 1. **INTU**: strongest business of the five; the question is AI, plus the two lawsuits.
