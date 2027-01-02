@@ -15,7 +15,7 @@ Made 2027-01-02. Written by the rented AI (moonshotai/kimi-k3.2-flash) from each
 
 What was checked: the program looked for the quotes and figures of all 49 notes in the filings. 675 of 679 quotes are word for word; the other four are listed in their notes (LOCO, VTOL, RVLV, GLP). Figures it couldn't find are listed under each note: mostly Kimi's own sums, not each one checked. Claude then compared the newest-quarter figures of OFLX, CTS, EBF, MPTI and BELFA, and the accounting problems above, with the reports. They matched. The other notes had only the program's check.
 
-PAHC (Phibro) is missing: Kimi's answer ran too long four times. BELFA and EE are larger than the $2 billion limit, because the program missed one of their share classes when it chose them; the market values below are corrected.
+PAHC (Phibro) is missing: Kimi's answer ran too long three times. BELFA and EE are larger than the $2 billion limit, because the program missed one of their share classes when it chose them; the market values below are corrected.
 
 ## Reading order
 
