@@ -487,7 +487,6 @@ Left out: 143 names with a full 10-year deep dive done or claimed by US_Market (
 | 476 | RYAAY | Ryanair Holdings plc (ADR) | transportation | 59.45 | 32.73 | +81.6% | 2026-12-28 |
 | 477 | TLK | PT Telkom Indonesia (Persero) Tbk | telecom_cable | 11.42 | 6.29 | +81.7% | 2026-12-28 |
 | 478 | GFF | Griffon Corporation | conglomerates | 94.79 | 52.16 | +81.7% | 2026-12-28 |
-| 479 | ERII | Energy Recovery Inc. | industrial_machinery | 7.36 | 4.05 | +81.8% | 2026-12-28 |
 | 480 | PLNT | Planet Fitness, Inc. | restaurants_leisure | 55.46 | 30.50 | +81.8% | 2026-12-28 |
 | 481 | AMTM | Amentum Holdings, Inc. | business_services | 24.78 | 13.63 | +81.8% | 2026-12-28 |
 | 482 | WLFC | Willis Lease Finance Corporation | business_services | 39.92 | 21.95 | +81.9% | 2026-12-28 |

@@ -897,7 +897,6 @@ _Generated 2027-01-02 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [VTEX](../industries/software/VTEX/research.md) | software | neutral | $3.07 | 2026-12-28 | $2.82 | **$1.69** | 81.5% above | 8.9% above | -2.0% | — | EV/OE 20.6x | 2026-12-25 |
 |  | [POOL](../industries/business_services/POOL/research.md) | business_services | neutral | $198.98 | 2026-12-28 | $156.52 | **$109.57** | 81.6% above | 27.1% above | 55.8% | 5.1% | EV/OE 21.4x | 2026-12-18 |
 |  | [CCL](../industries/restaurants_leisure/CCL/research.md) | restaurants_leisure | neutral | $29.92 | 2026-12-28 | $27.44 | **$16.47** | 81.7% above | 9.0% above | 24.2% | — | EV/OE 15.1x | 2026-12-22 |
-|  | [ERII](../industries/industrial_machinery/ERII/research.md) | industrial_machinery | tailwind | $7.36 | 2026-12-28 | $5.78 | **$4.05** | 81.8% above | 27.3% above | — | 39.1% | EV/OE 20.5x | 2026-12-22 |
 |  | [BNL](../industries/real_estate/BNL/research.md) | real_estate | neutral | $18.57 | 2026-12-28 | $13.58 | **$10.19** | 82.3% above | 36.7% above | 4.4% | — | EV/OE 16.3x | 2026-12-23 |
 |  | [ESI](../industries/materials/ESI/research.md) | materials | neutral | $31.46 | 2026-12-28 | $24.65 | **$17.25** | 82.3% above | 27.6% above | 7.7% | -4.2% | EV/OE 22.4x | 2026-12-22 |
 |  | [REXR](../industries/real_estate/REXR/research.md) | real_estate | neutral | $37.78 | 2026-12-28 | $29.57 | **$20.70** | 82.5% above | 27.8% above | 3.0% | — | EV/OE 17.7x | 2026-12-22 |
@@ -1304,6 +1303,7 @@ _Generated 2027-01-02 by `tools/portfolio.py`. Do not edit between the markers._
 |  | [RL](../industries/apparel_luxury/RL/research.md) | apparel_luxury | neutral | $383.96 | 2026-12-28 | $245.77 | **$172.04** | 123.2% above | 56.2% above | 27.4% | — | EV/OE 27.4x | 2026-12-21 |
 |  | [CHD](../industries/food_household/CHD/research.md) | food_household | neutral | $108.43 | 2026-12-28 | $69.35 | **$48.54** | 123.4% above | 56.4% above | 18.8% | -3.4% | EV/OE 26.8x | 2026-12-22 |
 |  | [IEX](../industries/industrial_machinery/IEX/research.md) | industrial_machinery | neutral | $230.97 | 2026-12-28 | $147.62 | **$103.34** | 123.5% above | 56.5% above | — | 4.2% | EV/OE 28.0x | 2026-12-22 |
+|  | [ERII](../industries/industrial_machinery/ERII/research.md) | industrial_machinery | tailwind | $6.84 | 2026-12-31 | $5.10 | **$3.06** | 123.5% above | 34.1% above | 11.0% | -8.8% | EV/OE 15.1x | 2027-01-02 |
 |  | [BWAY](../industries/medical_devices/BWAY/research.md) | medical_devices | neutral | $10.00 | 2026-12-28 | $7.45 | **$4.47** | 123.8% above | 34.3% above | — | — | EV/OE 47.3x | 2026-12-23 |
 |  | [RLI](../industries/insurance/RLI/research.md) | insurance | headwind | $61.85 | 2026-12-29 | $39.46 | **$27.62** | 123.9% above | 56.7% above | 29.8% | 34.8% | P/B 3.85x | 2026-12-30 |
 |  | [VRTX](../industries/pharma_biotech/VRTX/research.md) | pharma_biotech | neutral | $522.51 | 2026-12-28 | $333.26 | **$233.28** | 124.0% above | 56.8% above | 21.4% | 14.7% | EV/OE 33.2x | 2026-12-21 |
