@@ -1,121 +1,236 @@
 # NVEC — NVE Corporation
 
-> **Current buy price: $34.75** (2026-12-29: fair value $49.65 less a 30% margin of safety). The owner dropped the old 20%-a-year return test that day, so any price or decision below that rests on it is history. Figures: `valuation.md`. <!-- buy-price-rule-2026-12-29 -->
+| | |
+|---|---|
+| Industry | semiconductors (tiny magnetic sensors and signal isolators, own small factory in Minnesota) |
+| Exchange | Nasdaq |
+| Updated | 2027-01-02 (full study of FY2006–27, US_Market). Years end in March: FY2026 ended March 31, 2026 |
+| Status | Watch |
+| How good is the business | **Good, not very good.** Superb margins, no debt, honest books. But product sales have not grown in 15 years and one customer is 37% of sales |
+| At today's price | **Wait.** $79.29 (Webull close, 2026-12-31) is about 55% above what we think it is worth |
+| Fair value (USD/share) | **$51.08** (weak $31, base $52, good $78). $8.74 of it is cash and bonds |
+| Buy price (USD/share) | **$33.20** (fair value less 35%; was $34.75) |
+| Risk / margin of safety | Medium-high / 35% |
+| Return on start-of-year equity | 24.4% in FY2026, 25.7% average over five years. About three quarters of the equity is cash and bonds; the business itself earns about 100% a year on the money it uses |
+| $ earned per $1 kept | **Two different periods.** FY2010–14 it kept $58M and earned about **2 cents** per dollar: fails badly. Since FY2016 it has kept nothing and paid out 129% of profit, so the test no longer applies |
+
+> Labels: **[Fact]** company filings on sec.gov · **[Inference]** ours · **[Reference]** third party or call summaries, not verified · **[Guess]**. $ million unless said.
+> Model: `data/cases_2027-01-02.py` (results in the `.txt` beside it). Replaces the lean pass of 2026-12-18.
+
+## 1. The business
+
+**What it is.** NVE makes very small chips that sense magnetism. It has 42 employees and one 21,000 square foot leased building near Minneapolis. [Fact: 10-K FY2026]
+
+| Product | What it does | Who buys |
+|---|---|---|
+| **Custom medical sensors** | A tiny switch a doctor can operate with a magnet from outside the body, replacing mechanical switches | Abbott (implanted heart devices); hearing aid makers in the past |
+| **Standard sensors** | Tell a machine where a part is and how fast it turns | Factories and robots, mostly through distributors such as Digi-Key |
+| **Couplers (isolators)** | Pass a signal between two circuits without an electrical connection | Factory equipment, power equipment |
+| **Defense parts and paid research** | Small, irregular orders. Research contracts were 4% of sales | US defense industry |
+
+NVE does not publish how much each product brings in. That is the biggest gap in what an owner can see. [Fact]
+
+**How it makes money.** Each wafer holds thousands of parts. NVE adds its magnetic layer itself; wafers and most packaging are bought in, mainly from Asia. In FY2026 each $1.00 of sales cost 21 cents to make, 12 cents of research and 6 cents of selling and office cost. **60 cents was operating profit.** [Fact]
+
+**What is the advantage?**
+1. **Know-how since 1989** and more than 50 US patents. The parts are smaller and use less power than most others, which matters inside a body. [Fact and company claim]
+2. **Hard to replace in a medical device.** Abbott's heart-device unit has bought under the same agreement since January 2006, and it accepted higher prices for 2024, 2025, 2026 and 2027. A customer that does that four years running has no easy second choice. [Fact: agreement amendments 10, 11 and 12; the conclusion is ours]
+3. **Too small to fight over.** A $25M product line is not worth a giant's effort. [Inference]
+
+**Will it last ten years?** In the implants it is in today, probably. Elsewhere we are less sure. NVE itself says rivals "may be narrowing or eliminating our performance advantages" and that price pressure is growing. [Fact: 10-K FY2026] Littelfuse (2025) and Infineon (December 2026) now sell tiny magnetic switches of the same type for medical wearables. Infineon's uses about 7 billionths of an amp. [Reference: News-Medical, All About Circuits] Texas Instruments, Analog Devices and others dominate isolators.
+
+**Can it build on it? It has not for 15 years.** It spent $48M on research in FY2012–26. Product sales were $26.0M in FY2011 and $25.2M in FY2026, even after several price rises, so the number of parts sold per year has probably fallen. [Fact; the last point is ours]
+
+## 2. The customer question
+
+| $M | FY2022 | FY2023 | FY2024 | FY2025 | FY2026 |
+|---|---|---|---|---|---|
+| Largest customer, share of sales | 25% | 22% | 23% | 35% | **37%** |
+| Largest customer, in dollars | 6.7 | 8.4 | 6.9 | 9.1 | 9.7 |
+| **Everyone else** | 20.2 | 29.8 | 22.9 | 16.8 | **16.6** |
+| Total sales | 27.0 | 38.3 | 29.8 | 25.9 | 26.3 |
+
+[Shares and totals are Fact; dollars are our arithmetic, rounded]
+
+- **Flat total sales hide a shrinking rest.** Since FY2022 the largest customer grew 44%. Everyone else together fell 18%.
+- **The largest customer is almost surely Abbott.** NVE does not name it in the table, but Abbott is the only customer still named in the report. [Inference]
+- **The agreement with Abbott ends December 31, 2027.** The latest extension was for two years instead of one, which is good. It also says both sides will "work on stabilizing the costs", which reads like an end to easy price rises. [Fact for the words; our reading]
+- **It has lost large customers before.** In FY2015 four customers were 62% of sales. Avago (now Broadcom), which sold NVE's couplers under its own name, dropped off after its agreement ended in June 2016. Sonova (hearing aids) was named in nearly every report from FY2009 to FY2024 and is gone from the FY2025 and FY2026 reports. [Fact that they are gone; NVE gives no reason]
+
+## 3. Good years and bad
+
+| FY | Sales | of which products | Gross margin | Operating profit | Margin | Net income | Per share | Return on start equity | Dividends | Cash and bonds |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2006 | 12.2 | 8.3 | 49% | 2.5 | 20% | 1.8 | $0.39 | | 0 | 10.9 |
+| 2007 | 16.5 | 14.4 | 65% | 6.5 | 40% | 4.8 | $1.00 | 28% | 0 | 18.3 |
+| 2008 | 20.5 | 18.5 | 67% | 10.0 | 49% | 7.2 | $1.51 | 30% | 0 | 24.7 |
+| 2009 | 23.4 | 19.7 | 71% | 13.3 | 57% | 9.8 | $2.04 | 31% | 0 | 34.3 |
+| 2010 | 28.1 | 22.7 | 70% | 16.3 | 58% | 12.0 | $2.47 | 29% | 0 | 49.5 |
+| 2011 | 31.2 | 26.0 | 69% | 17.7 | 57% | 13.4 | $2.76 | 24% | 0 | 62.2 |
+| 2012 | 28.6 | 25.2 | 67% | 14.3 | 50% | 11.4 | $2.34 | 16% | 0 | 73.5 |
+| 2013 | 27.0 | 24.4 | 74% | 15.2 | 56% | 11.8 | $2.43 | 15% | 0 | 85.3 |
+| 2014 | 25.9 | 25.5 | 78% | 14.4 | 55% | 11.1 | $2.29 | 12% | 0 | 95.6 |
+| 2015 | 30.6 | 29.9 | 80% | 19.3 | 63% | 14.4 | $2.95 | 14% | 10.0 | 100.5 |
+| 2016 | 27.7 | 24.4 | 76% | 16.3 | 59% | 12.3 | $2.53 | 11% | 19.4 | 92.9 |
+| 2017 | 28.3 | 26.2 | 79% | 17.4 | 62% | 12.9 | $2.68 | 13% | 19.3 | 84.6 |
+| 2018 | 29.9 | | 79% | 18.5 | 62% | 13.9 | $2.87 | 15% | 19.4 | 78.4 |
+| 2019 | 26.5 | | 80% | 15.9 | 60% | 14.5 | $2.99 | 17% | 19.4 | 74.3 |
+| 2020 | 25.4 | | 81% | 15.5 | 61% | 14.5 | $3.00 | 18% | 19.4 | 70.8 |
+| 2021 | 21.4 | | 81% | 12.7 | 60% | 11.7 | $2.42 | 15% | 19.3 | 65.2 |
+| 2022 | 27.0 | | 77% | 16.3 | 60% | 14.5 | $3.00 | 20% | 19.3 | 55.6 |
+| 2023 | 38.3 | | 79% | 25.6 | 67% | 22.7 | $4.70 | 35% | 19.3 | 53.3 |
+| 2024 | 29.8 | | 77% | 18.5 | 62% | 17.1 | $3.54 | 26% | 19.3 | 53.0 |
+| 2025 | 25.9 | 24.6 | 84% | 16.0 | 62% | 15.1 | $3.11 | 23% | 19.3 | 48.0 |
+| 2026 | 26.3 | 25.2 | 79% | 15.9 | 60% | 15.2 | $3.14 | 24% | 19.3 | 43.5 |
+| 6 months to Sep 2026 | 16.9 | 16.3 | 80% | 10.5 | 62% | 9.6 | $1.97 | | 9.7 | 44.4 |
+
+[Fact: 10-Ks FY2006–26, 10-Q September 2026. Blank = not pulled]
+
+- **Two lives.** To FY2011 sales more than doubled. Since then they have moved between $21M and $38M with no direction.
+- **Very tough in bad years.** When sales fell 22% in FY2024 the margin was still 62%; in the low year, FY2021 (Covid), it was 60%.
+- **The good year was a shortage.** FY2023 (+42%) came when buyers could not get ordinary chips. Sales then fell 22% and 13%. The company called FY2023 the "stage for continued growth". [Fact: 2023 letter]
+- **Some of the profit growth is lower tax.** Operating profit rose from $14.4M to $15.9M between FY2014 and FY2026; net income rose far more because the tax rate fell from about a third to about 15%. [Fact]
+- **FY2026 was weaker than it looks.** Gross margin fell from 84% to 79%. Profit held only because research was cut 13% and office costs 18%, partly by moving people to production. A one-time $1.07M factory tax credit also helped. [Fact]
+
+**This year: a real jump, with one catch.**
+
+| Quarter | Jun 25 | Sep 25 | Dec 25 | Mar 26 | Jun 26 | Sep 26 |
+|---|---|---|---|---|---|---|
+| Sales | 6.1 | 6.3 | 6.2 | 7.7 | **11.0** | 5.8 |
+| Operating profit | 3.8 | 3.7 | 3.7 | 4.7 | 7.3 | 3.2 |
+
+[Fact. Mar 26 is the year less nine months]
+
+- **What drove it:** products, not research (+35% in the six months). Defense and other sales both rose, direct and through distributors. Net income went from $6.9M to $9.6M, helped a little by lower tax. [Fact: 10-Q]
+- June was a record. In September sales fell 8%: a customer's stock needs changed for a time, so it moved its orders, and defense sales dropped. [Fact: 10-Q]
+- On the October call management said a large medical customer's orders had been **pulled forward into June**. So look at the two quarters together: $16.9M, up 36%. It expects the second half to be about the same as the first. [Reference: MarketBeat and Quartr summaries]
+- That would make about **$34M for FY2027**, second only to FY2023. Distributor sales are rising and robotics is the strongest market. [Reference]
+- **Does it last? Part of it, we think.** We count on $31M of normal sales, 18% above FY2026 but below this year's pace. We cannot yet tell growth from another restocking. The same pattern came in FY2011, FY2015 and FY2023, and each time sales fell the next year.
+
+## 4. Against others
+
+| Latest year | **NVE** | Allegro (sensors) | Power Integrations (isolated power chips) | Texas Instruments | Monolithic Power | Cirrus Logic |
+|---|---|---|---|---|---|---|
+| Sales, $M | **26** | 890 | 444 | much larger | much larger | much larger |
+| Operating margin | **60%** | 2% | 2% | | | |
+| Net margin, 5-year average | **57%** | 8% | 15% | 36% | 32% | 16% |
+| Return on start equity, 5-year average | **26%** | 10% | 11% | 50% | 36% | 18% |
+| Worst fall in profit per share, peak to low | −34% | to a loss | −88% | −45% | −60% | −63% |
+| Loss years | **none** | 2 | none | none | none | none |
+| Profit per share growth, 5 years | 5% | to a loss | −20% | −2% | 30% | 17% |
+| Debt to assets | **4%, all lease and bills** | 33% | 13% | 53% | 16% | 14% |
+| Price to last 12 months' profit | 21 | 206 | 56 | 37 | 82 | 14 |
+
+[Allegro and Power Integrations sales and margins: Fact, SEC data. The rest: Reference, Webull, December 18, 2026, `../data/peer_metrics_2026-12-18.csv`; NVE's price ratio is at $79.29]
+
+- **No one in the group comes close on margin or on steadiness.** That part of NVE is truly special.
+- **But Allegro's sales rose from $650M to $890M in six years while NVE's stood still.** The market for magnetic sensors grew and NVE did not take a share of it.
+- **A fair comparison of small niche makers:** iRadimed, another tiny medical supplier with no debt, grew from $39M to $84M of sales in the same six years.
+
+## 5. What it did with the money
+
+| | FY2010–14: kept it | FY2016–26: paid it out |
+|---|---|---|
+| Net income | 59.7 | 164.5 |
+| Dividends | 0 | 212.9 |
+| Share of profit paid out | 0% (and $1.3M of buybacks) | **129%** |
+| Profit per share, start → end | $2.04 → $2.29 | $2.95 → $3.14 |
+
+- **The hoarding years were poor.** The money went into bonds and the return on equity sank from 31% to 12%.
+- **Then the board did the right thing.** It could not use the money, so since early 2015 it has paid $1.00 a quarter, every quarter. That is what rule 5 asks for.
+- **Buybacks are almost nothing:** about $1.0M since FY2017. Share count has been 4.8 million for 15 years. Share pay is tiny: $94,000 in FY2026. No purchases of companies. [Fact]
+- **An owner from March 2016 to March 2026 earned about 8% a year,** nearly all of it dividends. [Our arithmetic: $56.5 to $65.5 plus $40 of dividends]
+
+**Is the $4.00 dividend safe?** It costs $19.4M a year.
+
+| If yearly sales are | Net income | Short by |
+|---|---|---|
+| 26 (FY2026) | 15 | 4.3 a year |
+| 30 | 17 | 2.4 |
+| 34 (this year, if the forecast holds) | 19 | 0.5 |
+| 35 or more | 20 | covered |
+
+[Our estimate, 60.5% margin, 15% tax] At FY2026 sales the $44M of cash and bonds would fill the gap for about ten years. **So no cut is forced soon, but each year of it makes the company smaller.** We value the business on what it earns, not on the dividend. The board says the dividend can be changed at any time and that it "may require increased earnings". [Fact]
+
+## 6. Management
+
+**Pete Eames, 50, took over as chief on August 6, 2026.** A physicist, with NVE since 2003; ran research, defense products and the factory expansion. **Dan Baker, 68, chief for 25 years, is now chairman.** [Fact]
+
+**For them:**
+- Pay is modest: Baker $586,000 in FY2026, Eames starts at $260,000 plus a small share of operating profit. No big exit payments, perks or dealings with insiders.
+- No debt, no deals, clean audits, plain accounts. Nothing in "adjusted" numbers.
+- Every director but the chief and the former chief is independent. Two bring medical device contacts (Medtronic, Demant).
+
+**Against them:**
 
 | | |
 |---|---|
-| Industry | semiconductors (spintronic sensors and signal isolators, tiny niche maker) |
-| Exchange | NASDAQ |
-| Updated | 2026-12-18 |
-| Status | Watch |
-| Intrinsic value | $50 (includes ~$9 a share of cash and bonds) |
-| Buy price | **$35** (price $83.12, Webull 2026-12-18 intraday; close 2026-12-17 $84.34) |
-| Risk / margin of safety | Medium / 30% (no debt, superb margins; but tiny, a few big customers, lumpy defense orders, flat sales, new CEO) |
-| ROE on start-of-year equity (5y avg) | 25.7% (FY2022–26: 20%, 35%, 25%, 23%, 24%). Equity is ~75% cash and bonds; on operating assets alone the return is over 100% |
-| $ earned per $1 retained | n/a: NVE kept nothing. Dividends were 117% of net income on average FY2017–26; equity fell from $93M to $58M |
+| **The former chief sold most of his shares** | After options, Baker held 66,303 shares in late July 2026. By September 8 he had sold 48,371 of them, **73%**, at $101 to $121.50. The price is now $79. He had just retired, so some selling is natural, but the chairman did not want to keep them at that price |
+| **The new chief owned no shares** | None on June 12, 2026, after 23 years there. We found no purchase since. Other staff get no share options |
+| **All directors and officers together had 2.1%** before Baker sold | Nobody running it has much of their own money in it |
+| **Letters are always sunny** | "Stage for continued growth" (2023), then two years of falling sales. "The industry is recovering" (2024), then −13%. They rarely say plainly that sales have not grown since 2011 |
+| **Finance staff changes** | Four people held the top finance job between October 2021 and May 2023. The present one is 40 and is paid $120,000. The auditor does not have to check internal controls, because NVE is small. No errors or restatements found |
+| **Little detail for owners** | No sales by product. The largest customer is not named |
 
-> Labels: **[Fact]** with a source in company filings · **[Inference]** our own reasoning · **[Reference]** third party, not verified · **[Guess]**.
-> Deep dive done in Duet (2026-12-18). Lean pass. **Numbers:** yearly figures are Webull's annual statements (fiscal year ends
-> 31 March; FY2026 = Apr 2025–Mar 2026). Q2 FY2027 (quarter to 30 Sep 2026) revenue, net income, EPS, cash and investments were
-> checked against NVE's 8-K earnings release and 10-Q on sec.gov (filed 2026-10-21) and match.
+## 7. Balance sheet and main risks
 
-## 0. Thesis summary
+**As safe as they come.** September 30, 2026: $44.4M of cash and good bonds, no borrowing, $1.9M of total liabilities. Inventory is $6.9M, more than a year of production cost, but it was built on purpose during the shortages and has started to fall. [Fact]
 
-- **How it makes money:** designs and makes tiny magnetic ("spintronic") sensors and signal isolators in its own small fab in
-  Minnesota. The chips go into factory automation, robotics, medical devices (including implants) and defense systems. Sold
-  direct and through distributors; a few large customers are a big share of revenue. [Fact: 10-Q Q2 FY2027; Reference: Q1 FY2027 call]
-- **Why it is great:** gross margin ~78%, operating margin 60–67% every year for 10 years, net margin 46–59%, no debt, almost no
-  capex. One of the most profitable small businesses we have seen. [Fact: Webull]
-- **Why it is not a compounder:** revenue was $28.3M in FY2017 and $26.3M in FY2026, flat for a decade (peak $38.3M in FY2023).
-  NVE pays out everything plus more: $4.00 a share dividend every year (FY2023 $5.00), above earnings in 9 of 10 years, so its
-  cash pile fell from $85M to $44M. [Fact: Webull]
-- **Now:** record H1 FY2027 (+36% revenue, +39% net income), with a record $11.0M June quarter, then September fell back to
-  $5.8M (−8% y/y) as one customer rescheduled orders and defense sales dipped. Long-time CEO Dan Baker retired Aug 2026; Pete
-  Eames took over. [Fact: 8-K/10-Q Oct 2026; Reference: Q1 call]
-- **Valuation:** normal owner earnings ~$14M vs EV ~$361M (26×, 3.9% yield). Intrinsic ~$50, buy price **$35**. Expected
-  return at $83 is about 0.5% a year (dividend yield 4.8% minus a falling multiple). **Watch.**
-
-## 1. How the business makes money
-
-### 1.1 Products, customers
-Two product families: **sensors** (detect magnetic fields, position, motion; used in robots, motors, medical implants) and
-**isolators** (pass digital signals across an electrical barrier in power and factory equipment). Contract R&D for government
-is ~2–3% of revenue. New products: wafer-level sensors for implantable medical devices (launched Jul 2026), more precise
-robotics sensors and lower-power isolators in development. [Reference: Q1 FY2027 call summary; Fact: 10-Q revenue split]
-
-### 1.2 Revenue and profit (USD millions, Webull, fiscal year ends March)
-
-| FY | Revenue | Operating income | Op. margin | Net income | ROE (start equity) | Dividends | Cash + investments (end) |
-|---|---|---|---|---|---|---|---|
-| 2017 | 28.3 | 17.4 | 61.6% | 12.9 | — | 19.3 | 84.6 |
-| 2018 | 29.9 | 18.5 | 61.8% | 13.9 | 15.0% | 19.4 | 78.4 |
-| 2019 | 26.5 | 15.9 | 60.2% | 14.5 | 16.8% | 19.4 | 74.3 |
-| 2020 | 25.4 | 15.5 | 61.1% | 14.5 | 17.6% | 19.4 | 70.8 |
-| 2021 | 21.4 | 12.7 | 59.6% | 11.7 | 15.0% | 19.3 | 65.1 |
-| 2022 | 27.0 | 16.3 | 60.5% | 14.5 | 20.5% | 19.3 | 55.6 |
-| 2023 | 38.3 | 25.6 | 67.0% | 22.7 | 35.1% | 19.3 | 53.3 |
-| 2024 | 29.8 | 18.5 | 62.1% | 17.1 | 25.5% | 19.3 | 53.0 |
-| 2025 | 25.9 | 16.0 | 61.8% | 15.1 | 23.0% | 19.3 | 48.0 |
-| 2026 | 26.3 | 15.9 | 60.5% | 15.2 | 24.4% | 19.3 | 43.5 |
-| TTM Sep 2026 | 30.7 | 19.0 | 61.6% | 17.9 | — | 19.4 | 44.4 |
-
-Tax rate dropped from ~31–32% (FY2017) to ~15–17% after US tax reform, which is why net income rose while operating income did
-not. Interest income on the cash pile is ~$1.9M a year pre-tax. [Fact: Webull; Inference]
-
-## 2. Quality tests
-
-- **ROE on start-of-year equity:** 15–35%, 5-year average 25.7%. Low only because ~$44M of the $58M equity is cash and bonds.
-  Operating assets (inventory, receivables, plant) are ~$15M and earn ~$14M after tax. [Inference]
-- **Retained earnings test:** cannot be applied. NVE retained −$41M over FY2017–26 (dividends $193M vs net income $152M). The
-  rule wants a company to pay out money it cannot use well, and NVE does exactly that. But the dividend is only safe if earnings
-  reach ~$19.4M a year; TTM is $17.9M and FY2026 was $15.2M. If sales stay flat, a dividend cut is likely within a few years
-  once cash runs lower. [Inference]
-- **Balance sheet:** no debt; liabilities $1.9M. [Fact: 10-Q]
-- **Capital spending:** a 2-year capacity expansion cost ~$3.5M (FY2025–26) and is finished; FY2027 capex "significantly less".
-  [Fact: 10-Q]
-- **Stock compensation:** small, $0.26M in H1 FY2027 (director options). Share count flat at ~4.84M for 10 years. [Fact: 10-Q; Webull]
-
-## 3. Moat and risks
-
-- **Moat [Inference]:** NVE pioneered spintronic sensors and holds the process know-how; parts get designed into long-life
-  medical and industrial products where a switch costs requalification. The 60%+ margin over a decade is the evidence.
-- **Biggest risks:**
-  1. Customer concentration: "several large customers" are a significant share of revenue (not named in the 10-Q). One
-     customer's rescheduling moved a quarter by −8% y/y. [Fact: 10-Q]
-  2. No growth: 10 years flat. The market for its parts is small, and larger isolator makers (Analog Devices, TI, Silicon Labs)
-     compete. [Fact: Webull; Inference]
-  3. Defense orders swing with government procurement. [Fact: 10-Q]
-  4. Key people: a tiny team; CEO change Aug 2026 after many years under Dan Baker (stays chairman). [Reference: Q1 call]
-  5. Dividend above earnings; a cut could hurt the price. [Inference]
-  6. Very small ($0.4B) and thinly traded. [Fact: Webull snapshot]
-- **Red flags:** none found. Clean, conservative accounting; no legal proceedings. [Fact: 10-Q]
-
-## 4. Valuation
-
-Normal owner earnings **$14.0M** (unlevered, interest income excluded because cash is taken out of EV): revenue ~$28M (10-year
-average $27.9M) × 60% operating margin = $16.8M, less ~16% tax. Maintenance capex ≈ depreciation. EV = market cap $403M − excess
-cash $22M − long-term bonds $21M = **$361M → 25.8× OE**. Growth assumed 3% a year (record H1 FY2027 and new products, against
-a decade of none); exit at 18× after 5 years; 100% of owner earnings paid out. Full output: `valuation.md`.
-
-| Item | Value |
+| Ways to lose money | How bad (base case $52) |
 |---|---|
-| Intrinsic value | $49.65 |
-| After 30% margin of safety | $34.75 |
-| Highest price for 20% a year | $42.29 |
-| **Buy price** | **$35** |
-| Price now | $83.12 (139% above) |
-| Expected return at today's price | ~0.5% a year |
+| **1. Abbott leaves or redesigns.** One letter at the end of 2027 decides a third of sales | $40 if all of it goes in two years |
+| **2. Sales never grow** | $41 |
+| **3. This year was only restocking:** sales start from $26M, not $31M | $45 |
+| **4. Cheaper rivals push prices down:** margin 55%, not 60% | $49 |
+| **5. Tax breaks end:** 21%, not 16% | $50 |
+| **6. One building, old machines.** Some equipment is no longer made; many wafers have one supplier | Not in our value |
+| **7. Paying too much.** The price went from $65 in March to $132 and back to $79 in nine months | The biggest risk today |
 
-**What would prove me wrong:** if new products lift normal revenue to ~$40M (OE ~$21M), the 20%-return price rises to only
-about $59, still well below today. [Inference: scaled from the model]
+**About that price jump.** At March 31, 2026 the largest owner was Defiance ETFs, which runs quantum computing funds, with 12%. [Fact: proxy] NVE's technology has the word "spin" in it, but we found no quantum product or quantum sales in its reports. Two careful small-company investors, Royce and Kayne Anderson, were selling in the same months. [Fact: 13G filings] So part of today's price may rest on a theme and not on profit. [Inference]
 
-## 5. Decision
+## 8. Fair value
 
-**Watch, buy price $35.** A wonderful tiny business at a full price. Revisit if the stock falls toward $40–45 with sales
-growing, or after a dividend cut sells it off.
+**We count the largest customer and everyone else apart.** Interest on the bonds is left out of profit; the cash and bonds are added at the end. New sales need 35 cents of stock and unpaid bills per dollar.
 
-Review on: Q3 FY2027 results (late Jan 2027) and the FY2027 10-K (May 2027).
+| Case | Chance [Guess] | Sales next year | Largest customer | Everyone else | Operating margin | Worth |
+|---|---|---|---|---|---|---|
+| Weak | 30% | $27.5M | loses two thirds by FY2031 | +1% a year | 60% → 52% | $31.4 |
+| Base | 50% | $31.0M | +3% a year | +3% a year | 60% | $52.3 |
+| Good | 20% | $35.0M | +5%, then +4% | +10%, then +6% | 62% → 64% | $77.6 |
 
-## TODO
-- Read the FY2026 10-K for customer concentration (named customers and %), distributor share and end-market split.
-- Check the new CEO's background and any change in dividend policy.
+- **Why $31M and not this year's $34M?** The average of FY2022–26 plus this year's likely $34M is $30M. Every jump so far was followed by a fall.
+- **Discount rate 10%.** At 9% fair value is $57.6, at 11% $46.1. Tax 16%.
+- **Fair value $51.08. Buy price $33.20**, 35% below. Wider than the usual 30% because one customer is 37% of sales with an agreement that ends in twelve months, the chief is new, and there is one factory.
+- **Second check:** fair value is about 13 times this year's likely profit, or about 12 times with the cash taken out. That is modest for these margins and about right for a business that does not grow. At March year ends of the last ten years the market paid 17 to 33 times.
+
+**At $79.29** the business, without its cash, costs about 22 times normal profit after tax. Held for good you would earn about **7% a year** in the base case, 4% in the weak one, 10% in the good one.
+
+**Would fair value itself be a sensible price?** Not for this one. A business that does not grow gives you no second chance if you pay up. Near $45 you would earn about 11% in the base case; we would want the new Abbott agreement signed first.
+
+**Why almost the same as the $49.65 of December 18?** Higher normal sales ($31M, not $28M) add to the value; the chance of losing the big customer takes most of it back. The buy price falls because the margin is wider.
+
+## 9. Decision
+
+**Watch. A good business that is not growing, at a price that expects growth.**
+
+- **Would raise the value:** two years of sales above $34M without a slump after; "everyone else" back above $25M; Abbott signed beyond 2027; the new chief buying shares.
+- **Would lower it:** no Abbott extension by about December 2027; the largest customer above 40%; gross margin under 75%; a dividend kept up by running down the bonds.
+- **Lasting lesson:** when total sales are flat, take out the largest customer and look at the rest.
+- **Next look:** results for the December quarter, late January 2027. Does $16.9M for the half year look on track? Then the FY2027 report in May for the customer table.
+
+## 10. Not checked
+
+- Sales by product, and how many parts are sold: NVE does not publish them.
+- Whether the largest customer is Abbott: our conclusion, not stated by the company.
+- Why Sonova is no longer named.
+- The calls of July and October 2026 were read as summaries, not word for word.
+- How many NVE shares the quantum funds hold today. The 12% is from March 31, 2026.
+- NVE's share of any market; no figure found that we trust.
+
+## Sources
+
+- NVE on sec.gov: 10-Ks FY2006–26 (business, customers, results, accounts; the FY2026 one in full), 10-Qs to September 30, 2026, proxies (2026 in detail), yearly letters to shareholders 2021–26, Abbott agreement amendments 10, 11 and 12, Sonova amendments, notices of finance chief and auditor changes, Form 4s of 2026, 13G filings of 2025–26.
+- Call summaries: [October 2026, MarketBeat](https://www.marketbeat.com/instant-alerts/transcript-nve-q2-earnings-call-highlights-2026-10-21/), [October 2026, Quartr](https://quartr.com/events/nve-corporation-nvec-q2-2027_ozK97Am9), [July 2026, Motley Fool](https://www.fool.com/earnings/call-transcripts/2026/07/22/nve-nvec-q1-2027-earnings-call-transcript/), [January 2026, AOL](https://www.aol.com/finance/nve-nvec-q3-2026-earnings-150422610.html).
+- Rivals: [Infineon switch](https://allaboutcircuits.com/news/infineon-spins-low-power-magnetic-switch-health-consumer-designs), [Littelfuse switches](https://www.news-medical.net/whitepaper/20260226/Ultra-low-power-TMR-switches-for-reliable-CGM-activation.aspx).
+- Price: Webull close December 31, 2026. Older prices: Yahoo Finance month ends.
+- Kimi's first notes (2027-01-01) were used only as leads; its main numbers matched the 10-K.

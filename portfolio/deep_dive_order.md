@@ -913,7 +913,6 @@ Left out: 143 names with a full 10-year deep dive done or claimed by US_Market (
 | 903 | AN | AutoNation, Inc. | retail | 179.00 | 76.80 | +133.1% | 2026-12-28 |
 | 904 | DIOD | Diodes Incorporated | semiconductors | 82.23 | 35.27 | +133.1% | 2026-12-28 |
 | 905 | POR | Portland General Electric Company | utilities | 44.74 | 19.18 | +133.2% | 2026-12-28 |
-| 906 | NVEC | NVE Corporation | semiconductors | 81.10 | 34.75 | +133.4% | 2026-12-28 |
 | 907 | RES | RPC, Inc. | energy | 5.56 | 2.38 | +133.4% | 2026-12-28 |
 | 908 | CBRE | CBRE Group, Inc. | real_estate | 139.98 | 59.97 | +133.4% | 2026-12-28 |
 | 909 | MFG | Mizuho Financial Group (ADR) | banks | 9.36 | 4.00 | +133.7% | 2026-12-28 |
