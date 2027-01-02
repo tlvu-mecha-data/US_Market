@@ -1,0 +1,283 @@
+{
+ "made": "2027-01-02",
+ "model": "moonshotai/kimi-k3.2-flash",
+ "spent": 0.0,
+ "max_market_value_m": 2000,
+ "companies": [
+  {
+   "ticker": "UAN",
+   "name": "CVR Partners LP",
+   "industry": "materials",
+   "price": 94.0,
+   "price_date": "2026-12-28",
+   "buy_price": 67.31,
+   "gap": 0.3966,
+   "market_value_m": 994,
+   "status": "todo"
+  },
+  {
+   "ticker": "EPAC",
+   "name": "Enerpac Tool Group Corp.",
+   "industry": "industrial_machinery",
+   "price": 34.09,
+   "price_date": "2026-12-28",
+   "buy_price": 24.29,
+   "gap": 0.4036,
+   "market_value_m": 1779,
+   "status": "todo"
+  },
+  {
+   "ticker": "TRAK",
+   "name": "ReposiTrak, Inc.",
+   "industry": "it_services",
+   "price": 5.45,
+   "price_date": "2026-12-28",
+   "buy_price": 3.83,
+   "gap": 0.4238,
+   "market_value_m": 103,
+   "status": "todo"
+  },
+  {
+   "ticker": "WEYS",
+   "name": "Weyco Group, Inc.",
+   "industry": "apparel_luxury",
+   "price": 41.84,
+   "price_date": "2026-12-28",
+   "buy_price": 29.38,
+   "gap": 0.4242,
+   "market_value_m": 404,
+   "status": "todo"
+  },
+  {
+   "ticker": "GIII",
+   "name": "G-III Apparel Group, Ltd.",
+   "industry": "apparel_luxury",
+   "price": 26.29,
+   "price_date": "2026-12-28",
+   "buy_price": 18.35,
+   "gap": 0.4327,
+   "market_value_m": 1170,
+   "status": "todo"
+  },
+  {
+   "ticker": "LFVN",
+   "name": "LifeVantage Corporation",
+   "industry": "food_household",
+   "price": 3.59,
+   "price_date": "2026-12-28",
+   "buy_price": 2.5,
+   "gap": 0.4337,
+   "market_value_m": 46,
+   "status": "todo"
+  },
+  {
+   "ticker": "INVX",
+   "name": "Innovex International",
+   "industry": "energy",
+   "price": 21.4,
+   "price_date": "2026-12-28",
+   "buy_price": 14.83,
+   "gap": 0.4428,
+   "market_value_m": 1500,
+   "status": "todo"
+  },
+  {
+   "ticker": "DOLE",
+   "name": "Dole plc",
+   "industry": "food_household",
+   "price": 14.02,
+   "price_date": "2026-12-28",
+   "buy_price": 9.67,
+   "gap": 0.4501,
+   "market_value_m": 1345,
+   "status": "todo"
+  },
+  {
+   "ticker": "PMTS",
+   "name": "CPI Card Group Inc.",
+   "industry": "media_entertainment",
+   "price": 28.34,
+   "price_date": "2026-12-28",
+   "buy_price": 19.5,
+   "gap": 0.4537,
+   "market_value_m": 338,
+   "status": "todo"
+  },
+  {
+   "ticker": "STRT",
+   "name": "Strattec Security Corporation",
+   "industry": "autos",
+   "price": 57.83,
+   "price_date": "2026-12-28",
+   "buy_price": 39.77,
+   "gap": 0.4542,
+   "market_value_m": 238,
+   "status": "todo"
+  },
+  {
+   "ticker": "NX",
+   "name": "Quanex Building Products",
+   "industry": "building_construction",
+   "price": 15.69,
+   "price_date": "2026-12-28",
+   "buy_price": 10.77,
+   "gap": 0.4572,
+   "market_value_m": 719,
+   "status": "todo"
+  },
+  {
+   "ticker": "MXC",
+   "name": "Mexco Energy Corporation",
+   "industry": "energy",
+   "price": 8.94,
+   "price_date": "2026-12-28",
+   "buy_price": 6.07,
+   "gap": 0.4737,
+   "market_value_m": 19,
+   "status": "todo"
+  },
+  {
+   "ticker": "NGVC",
+   "name": "Natural Grocers by Vitamin Cottage, Inc.",
+   "industry": "retail",
+   "price": 28.71,
+   "price_date": "2026-12-28",
+   "buy_price": 19.34,
+   "gap": 0.4845,
+   "market_value_m": 668,
+   "status": "todo"
+  },
+  {
+   "ticker": "CRTO",
+   "name": "Criteo S.A.",
+   "industry": "media_entertainment",
+   "price": 26.53,
+   "price_date": "2026-12-28",
+   "buy_price": 17.69,
+   "gap": 0.4994,
+   "market_value_m": 1454,
+   "status": "todo"
+  },
+  {
+   "ticker": "CODA",
+   "name": "Coda Octopus Group",
+   "industry": "aerospace_defense",
+   "price": 9.07,
+   "price_date": "2026-12-28",
+   "buy_price": 6.0,
+   "gap": 0.5107,
+   "market_value_m": 102,
+   "status": "todo"
+  },
+  {
+   "ticker": "JBSS",
+   "name": "John B. Sanfilippo & Son, Inc.",
+   "industry": "food_household",
+   "price": 57.04,
+   "price_date": "2026-12-28",
+   "buy_price": 37.7,
+   "gap": 0.513,
+   "market_value_m": 672,
+   "status": "todo"
+  },
+  {
+   "ticker": "SMP",
+   "name": "Standard Motor Products, Inc.",
+   "industry": "autos",
+   "price": 41.2,
+   "price_date": "2026-12-28",
+   "buy_price": 27.18,
+   "gap": 0.5159,
+   "market_value_m": 926,
+   "status": "todo"
+  },
+  {
+   "ticker": "BSET",
+   "name": "Bassett Furniture Industries, Incorporated",
+   "industry": "building_construction",
+   "price": 18.22,
+   "price_date": "2026-12-28",
+   "buy_price": 11.89,
+   "gap": 0.5322,
+   "market_value_m": 171,
+   "status": "todo"
+  },
+  {
+   "ticker": "MOV",
+   "name": "Movado Group, Inc.",
+   "industry": "apparel_luxury",
+   "price": 26.32,
+   "price_date": "2026-12-28",
+   "buy_price": 17.11,
+   "gap": 0.5382,
+   "market_value_m": 595,
+   "status": "todo"
+  },
+  {
+   "ticker": "APOG",
+   "name": "Apogee Enterprises, Inc.",
+   "industry": "materials",
+   "price": 43.27,
+   "price_date": "2026-12-28",
+   "buy_price": 28.07,
+   "gap": 0.5413,
+   "market_value_m": 931,
+   "status": "todo"
+  },
+  {
+   "ticker": "MCFT",
+   "name": "MasterCraft Boat Holdings, Inc.",
+   "industry": "restaurants_leisure",
+   "price": 21.54,
+   "price_date": "2026-12-28",
+   "buy_price": 13.89,
+   "gap": 0.5509,
+   "market_value_m": 521,
+   "status": "todo"
+  },
+  {
+   "ticker": "OXM",
+   "name": "Oxford Industries, Inc.",
+   "industry": "apparel_luxury",
+   "price": 23.74,
+   "price_date": "2026-12-28",
+   "buy_price": 15.29,
+   "gap": 0.5524,
+   "market_value_m": 356,
+   "status": "todo"
+  },
+  {
+   "ticker": "GCO",
+   "name": "Genesco Inc.",
+   "industry": "retail",
+   "price": 29.8,
+   "price_date": "2026-12-28",
+   "buy_price": 19.15,
+   "gap": 0.5559,
+   "market_value_m": 321,
+   "status": "todo"
+  },
+  {
+   "ticker": "LXU",
+   "name": "LSB Industries Inc",
+   "industry": "materials",
+   "price": 10.0,
+   "price_date": "2026-12-28",
+   "buy_price": 6.4,
+   "gap": 0.5617,
+   "market_value_m": 724,
+   "status": "todo"
+  },
+  {
+   "ticker": "ANDE",
+   "name": "The Andersons, Inc.",
+   "industry": "food_household",
+   "price": 42.11,
+   "price_date": "2026-12-28",
+   "buy_price": 26.93,
+   "gap": 0.5636,
+   "market_value_m": 1446,
+   "status": "todo"
+  }
+ ]
+}
