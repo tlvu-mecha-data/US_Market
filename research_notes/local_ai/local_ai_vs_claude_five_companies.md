@@ -1,3 +1,28 @@
+# Rented AI (Kimi K3.2 Flash) vs Claude and the local AI: NVR, AYI, ALG, BLBD, INTU
+
+Made 2027-01-01. Kimi read each whole annual report (10-K) in one go and never saw Claude's notes. No valuation and no buy price. Full notes: `<ticker>\kimi.md`.
+
+## Result: good enough for the first judgment
+- **Same order as Claude:** INTU, NVR, AYI, BLBD, ALG. The order only says what to study first; it drops no company.
+- **Accurate where checked:** 68 quotes. 63 matched word for word and the other 5 are in the report with small joins or punctuation changes. A code check found no figure in the notes that was unexplained: the few not printed in the reports are sums, percentages or numbers from our own table.
+- **Cost:** $0.16 for all five plus the rankings, about 3 cents and one minute each.
+
+| | Caught what the local AI missed? | New points not in Claude's notes |
+|---|---|---|
+| **INTU** | Yes: both shareholder lawsuits; customers +3% vs revenue per customer +15% | Cash taxes fell from $1,408M to $281M, which flatters cash flow; about $2bn of tax due in fiscal 2027 |
+| **NVR** | Yes: housing demand and mortgage rates ranked first | Allowance for lost lot deposits rose from $58.6M to $111.0M; more money going into joint ventures |
+| **AYI** | Yes: growth came from buying QSC, and last year's charges flatter the comparison | The CEO set up a share-selling plan in July 2026 |
+| **BLBD** | Yes: backlog 4,800 to 2,670; $248.2M of growth came from Micro Bird | Micro Bird was left out of the controls check; $108.9M of sales to affiliated companies in six months |
+| **ALG** | Yes: fails both return tests; vegetation profit -59% | Reserve for stock it may not sell rose from $8.3M to $19.8M while sales fell |
+
+## Weak points
+- **Ignore its one-line label.** It said "Study later" for INTU, then ranked INTU first. Use the ranking.
+- **Five companies is a small test,** and the ranking was made by comparing only these five.
+- It reads only the annual report. It does not know rivals' reports, the proxy statement or news.
+- Claude checked the key points and a sample of figures, not every line.
+
+---
+
 # Local AI vs Claude: NVR, AYI, ALG, BLBD, INTU
 
 Made 2027-01-01. Both read the same five annual reports (10-Ks). Claude's notes were saved before any local AI draft existed. Where the two disagreed, the report text decided. Claude did not re-check every line of the drafts. No valuation and no buy price.

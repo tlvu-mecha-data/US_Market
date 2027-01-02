@@ -7,7 +7,8 @@ Made 2027-01-01 (run date). Written by the rented AI (Kimi K3.2 Flash) from each
 - **Most of these are ordinary businesses.** Only NVEC passes our return tests, and its sales have not grown. (It pays out almost all its profit, so the retained earnings test says little about it.) CDRE has too few years of data to judge.
 - **The top of the list is steady.** Kimi ranked the group twice, with the notes in opposite order. The first three were the same both times, and the next three moved by two places at most. Around the middle the order is loose: PRSU came 7th once and 21st once.
 
-- **Claude would study ERII, NVEC and CDRE first.**
+- **Correction, later the same evening: do not study ERII first.** This list came from 2025 annual reports. Our own earlier write-up already says ERII fell to a loss in 2026: third-quarter sales down 65% to $11.2M and a nine-month loss of $21.8M, as large desalination projects stopped. Check newer quarters in the repo write-up before using any place on this list.
+- **All 25 cost more than our buy price** (23% to 224% above, Dec 28-29 prices). The closest are LMB (23%), CNMD (28%), HLIO (38%), OMCL (39%) and TILE (44%).
 
 ## Reading order
 
