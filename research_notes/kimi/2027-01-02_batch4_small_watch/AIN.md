@@ -1,0 +1,97 @@
+## AIN — Albany International Corp. (UNVERIFIED, rented AI)
+
+> Written by moonshotai/kimi-k3.2-flash on 2027-01-02 from the [10-K for 2025-12-31](https://www.sec.gov/Archives/edgar/data/819793/000162828026012906/ain-20251231.htm) and the [10-Q for 2026-09-30](https://www.sec.gov/Archives/edgar/data/819793/000162828026068150/ain-20260930.htm). Not checked by Claude. Not a buy signal.
+
+### Verdict
+Albany combines a high-margin, consumable paper-machine-clothing business with a much less predictable aerospace-composites business. [Inference] Machine Clothing has the stronger moat and cash-generation record, but consolidated returns have been ordinary—median ROE of 11.9%—and the retained-earnings test fails at -$0.02 of yearly profit per $1 kept. The main reason to study it is whether Machine Clothing can keep funding the company while Albany proves that the renegotiated CH-53K contract can produce cash rather than merely favorable accounting adjustments. Confidence: high.
+
+### How it makes money
+- **Machine Clothing (MC):** Custom-designed consumable fabrics and belts for paper, tissue, packaging, pulp and industrial processes. Paper machine clothing is over 80% of segment revenue. In 2025 MC generated $708.1 million of revenue, 59.9% of consolidated sales, and $156.2 million of operating income at a 22.1% margin, despite revenue falling 5.6%.
+- **Albany Engineered Composites (AEC):** Composite fan blades and cases, airframe parts and other components for commercial and defense aerospace. Revenue was $474.7 million in 2025, with a $145.1 million operating loss. LEAP fan blades and cases are supplied exclusively through Albany Safran Composites, which is 90% owned by Albany and 10% by Safran, under a cost-plus-fee contract.
+- AEC’s other important programs include CH-53K, F-35, JASSM, Boeing 787 and Boeing waste tanks. Approximately 35% of 2025 AEC revenue related to U.S. government contracts or programs. Cost-plus-fee arrangements supplied about 39% of AEC revenue in 2025; much of the remainder is fixed-price work where Albany bears cost-estimate risk.
+- [Inference] Economically, MC is the cash engine and AEC is the source of both potential growth and large earnings volatility. AEC’s 2025 loss was not simply weak demand: contract-estimate revisions reduced AEC revenue by $69.1 million and operating income by $165.8 million.
+
+### Moat and rivals
+- [Inference] MC’s moat rests on customization for each machine and paper grade, application engineering, customer-specific process knowledge, technical service and the cost of a fabric failure relative to its purchase price. These support customer retention, but do not prevent price pressure or volume decline.
+- MC’s competitive position is strongest in packaging and tissue and weaker in publication grades. Rivals include other paper-machine-clothing producers, Chinese domestic suppliers favored by some Chinese customers, and competitors that can bundle fabrics with paper machines and aftermarket services.
+- [Inference] AEC’s strongest moat is proprietary 3D-woven composite technology and its exclusive LEAP position, reinforced by qualification requirements and long customer relationships. The LEAP contract is cost-plus-fee, which reduces input-cost risk but also limits the margin upside implied by that protection.
+- The moat is much narrower outside LEAP. The filing explicitly says non-LEAP parts such as F-35 airframe components, Boeing 787 frames and CH-53K assemblies can be made by other suppliers, and several important programs are covered by short-term purchase orders or agreements of one to four years.
+- Safran is both a major customer and a 10% owner of ASC. Safran also holds an option to purchase Albany’s remaining ASC interest following specified bankruptcy, performance-default or sale-to-a-competitor events.
+
+### What really happened this year
+- Consolidated revenue fell 3.9% to $1,182.8 million. Gross margin dropped from 32.6% to 20.6%, operating income of $131.4 million in 2024 became a $36.1 million operating loss, and net loss attributable to the company was $57.3 million, or $1.94 per share.
+- The dominant event was AEC’s contract re-estimation, not a collapse in consolidated volume. Negative cumulative profitability adjustments totaled $165.8 million, including $155.9 million for CH-53K; $147.3 million of the CH-53K effect was recognized in Q3. The CH-53K adjustment included a $98.0 million loss-reserve adjustment and represented estimated losses over the remaining eight-year program life.
+- [Inference] These charges should not be dismissed as irrelevant one-offs: they represent real expected contract economics. Equally, 2025’s reported loss is not a clean measure of recurring annual earnings because it includes the full catch-up effect of revised lifetime estimates.
+- Other items separating normal operations from reported results include $13.7 million of restructuring expense, $15.1 million of net foreign-currency transaction losses, a $1.6 million gain on selling Arcari and a $4.8 million income-tax benefit on a $61.8 million pretax loss. The effective tax rate was 7.8%, versus 24.8% in 2024.
+- MC also weakened underneath the AEC headline: revenue declined 5.6%, gross margin slipped from 46.1% to 45.7%, and operating income fell 14.9% to $156.2 million. Asia—especially China—site consolidations, equipment downtime and pricing were cited.
+- Operating cash flow was $152.5 million, down from $218.4 million, but included a $139.7 million non-cash contract-loss-provision add-back. Capital expenditures and purchased software totaled $71.5 million, leaving roughly $81 million before financing flows. [Inference] That cash generation was inadequate to cover the year’s capital returns without additional borrowing.
+- Albany paid $32.5 million of dividends and repurchased 2.84 million shares for $187.9 million. Long-term debt rose from $318.5 million to $455.7 million, cash ended at $112.4 million, and company shareholders’ equity fell from $943.5 million to $726.2 million.
+
+### Newest quarter
+The newest report is Q3 2026, ended September 30, 2026.
+
+- Consolidated revenue rose 33.7% to $349.5 million from $261.4 million. Gross margin recovered to 40.2% from -19.1%, operating income was $59.4 million versus a $116.5 million loss, and net income attributable to the company was $41.7 million versus a $97.8 million loss. Diluted EPS was $1.46 versus -$3.37.
+- [Inference] The rebound is not a clean run-rate comparison. Q3 2025 included $147.3 million of negative CH-53K gross-profit adjustments, while Q3 2026 included a $44.4 million reversal following contract renegotiation. Revenue comparisons similarly reflect $46.0 million of negative adjustments in the prior-year quarter versus an $11.6 million reversal in 2026.
+- Current-quarter results also absorbed $11.0 million of catch-up depreciation and amortization after the Salt Lake City assets were removed from held-for-sale classification. Cumulative contract-profitability changes increased Q3 operating income by $37.9 million, including that depreciation catch-up effect.
+- AEC revenue rose to $179.7 million from $86.5 million and operating income was $43.3 million versus a $148.0 million loss. Higher LEAP and other program activity helped, but the contract adjustments dominate the year-over-year swing.
+- MC moved in the opposite direction: revenue fell 2.9% to $169.8 million, gross margin declined from 46.9% to 44.4%, and operating income fell 27.7% to $31.2 million. Operating margin dropped from 24.6% to 18.3%, with lower Americas demand, under-absorbed production costs and restructuring expense of $6.8 million versus $2.0 million.
+- Cash conversion remains a concern. Nine-month operating cash flow fell to $51.6 million from $78.8 million, working capital consumed $42.5 million, and the cash-flow statement included a $52.5 million contract-loss-provision recovery adjustment. Nine-month capital expenditures and software purchases were $33.3 million.
+- The planned sale of the Amelia Earhart Drive facility was abandoned after new business wins, a renegotiated Boeing 787 contract and amended CH-53K terms with Sikorsky. Assets and liabilities returned to their normal balance-sheet lines.
+- At September 30, debt was $422.1 million and cash $79.1 million; leverage was 1.68x and interest coverage 7.68x, with covenant compliance reported. Remaining performance obligations longer than one year were $877.4 million, versus $1.1 billion a year earlier. No shares were repurchased in the first nine months of 2026.
+
+### Management and capital allocation
+- CEO Gunnar Kleveland joined in 2023. CFO Willard Station and Controller/Chief Accounting Officer Sean Valashinas both joined in 2025, but Valashinas signed the Q3 2026 report as Acting CFO, Controller and Chief Accounting Officer. [Inference] The documents do not explain Station’s status, so finance-leadership continuity needs checking.
+- The 2025 buyback was poorly aligned with balance-sheet conservatism: [Inference] Albany spent $187.9 million on repurchases while reporting a loss, paying $32.5 million of dividends and increasing debt by $137.1 million. Repurchases stopped in 2026, and $76.7 million remained authorized at September 30.
+- The retained-earnings record is weak: the supplied test fails, and 2025’s loss plus buybacks reduced equity substantially. Median ROE over the period was 11.9%, with only 2019 exceeding 20%.
+- Stock-based compensation is a real cost: $10.1 million was recorded in 2025, up from $4.7 million in 2024. Buybacks have more than offset share issuance, with diluted weighted-average shares falling from 32.3 million in 2019 to 29.6 million in 2025 and 28.6 million in Q3 2026.
+- [Inference] Management’s decision to retain the Salt Lake City operation after renegotiating CH-53K is more promising than an outright exit only if the revised contract produces cash and acceptable margins. The Q3 accounting reversal alone does not establish that.
+- Heimbach integration and MC footprint rationalization remain multi-year efforts. Management expects further restructuring into 2026, and New Business Ventures is not expected to produce meaningful revenue growth until 2027.
+
+### Risks, most serious first
+1. **Fixed-price contract and estimate risk:** AEC’s cost-to-cost accounting can move revenue and profit sharply when labor, material, scrap or overhead assumptions change. CH-53K has already moved from a large loss reserve to a favorable renegotiation adjustment; further revisions remain possible.
+2. **MC structural and regional pressure:** Publication paper demand is expected to keep declining, Chinese customers show domestic-sourcing preference, and packaging growth is not immune to lighter-weight packaging and customer consolidation. MC’s Q3 margin deterioration shows that its cash engine is not immune to volume and absorption pressure.
+3. **Customer and program concentration:** Safran represented about 37% of AEC revenue and 15% of consolidated revenue in 2025. LEAP has no minimum purchase quantity, and the supply agreement contains default events that could permit termination.
+4. **Cash conversion and refinancing:** Nine-month 2026 operating cash flow declined despite reported profits, while receivables, contract assets and inventories rose. The revolving facility matures in August 2028, with no principal payments due before then; $422.1 million was outstanding at Q3 2026.
+5. **Execution at retained Salt Lake City operations:** Staffing, training, labor content and scrap were central to the original CH-53K loss. Retaining the facility keeps that operational exposure with Albany.
+6. **Supply-chain concentration:** LEAP carbon fiber and resin rely on single suppliers under Safran-related contracts. Qualifying alternatives can be lengthy, expensive and uncertain.
+7. **Tariffs, currency and global operations:** Imports, cross-border manufacturing and nonfunctional-currency balances create cost and earnings volatility. A hypothetical 10% currency move was estimated to affect income-statement balances by about $21.5 million at Q3 2026.
+8. **Pension, tax-asset and goodwill assumptions:** Pension plans were underfunded by $42.7 million at year-end 2025, excluding $26.9 million of other postretirement obligations. Heimbach’s $16.5 million net deferred tax asset could require a valuation allowance, and goodwill was $182.0 million at Q3 2026 with no impairment recorded.
+
+### Red flags
+- **Earnings quality:** Both the 2025 loss and Q3 2026 rebound were heavily shaped by cumulative contract-estimate changes. [Inference] Reported margins should not be extrapolated without separating underlying production performance from these adjustments.
+- **Capital allocation:** Large 2025 buybacks coincided with higher debt and negative earnings; the retained-earnings test fails.
+- **Customer concentration and related-party overlap:** Safran is simultaneously customer, 10% joint-venture owner and holder of specified purchase rights over Albany’s ASC interest. Safran also leased manufacturing space from AEC for $1.0 million annually in 2024 and 2025.
+- **Debt terms:** The credit agreement caps leverage at 3.75x, or 4.25x after a significant acquisition, and requires interest coverage above 3.0x. Dividends become restricted if leverage exceeds 3.50x. Current ratios provide headroom, but the entire facility matures in 2028.
+- **Controls and finance staffing:** KPMG gave unqualified opinions on financial statements and internal controls, and no restatement is indicated. Nevertheless, the company itself flags risks from consolidating corporate functions in New Hampshire and from its cloud ERP upgrade; the Q3 signature by an Acting CFO also warrants explanation.
+- **Asbestos litigation:** Albany was defending 3,662 claims at September 30, 2026. Historical resolution costs have been almost entirely insurer-funded and approximately $140 million of coverage is reported as remaining, but future claims and coverage availability cannot be guaranteed.
+- **Dilution and equity awards:** About 1.34 million shares remained available under equity compensation plans at year-end 2025, in addition to specified unvested performance awards. This is modest relative to recent buybacks but remains a real compensation cost.
+- No pledged shares or material defaults are disclosed in the supplied reports.
+
+### Questions to check next
+- What are the exact amended CH-53K price, quantity, escalation and termination terms, and what margin and cash flow does management now expect over the remaining contract life?
+- How much of Q3’s $44.4 million gross-profit reversal and $11.6 million revenue reversal will convert into cash collections, and when?
+- Why was Willard Station no longer signing as CFO by October 2026, and is the Acting CFO arrangement temporary?
+- Can MC stabilize Americas volumes and margins after restructuring, and what are its underlying earnings excluding currency revaluation and restructuring?
+- What caused nine-month working-capital outflows, particularly inventory growth and higher receivables, and what cash conversion is expected for full-year 2026?
+- What is the refinancing plan for the revolver maturing in August 2028, and how much debt reduction is prioritized over renewed buybacks?
+- What are the cash costs and customer obligations if Albany retains Salt Lake City but later exits additional structures-assembly work?
+- Does Heimbach’s deferred tax asset remain supportable given MC’s weaker revenue and continuing restructuring?
+
+### Evidence
+- **MC consumables mix:** Paper machine clothing dominates the segment’s product revenue. "PMC product revenues accounted for more than 80% of MC’s segment Net revenues."
+- **LEAP exclusivity:** ASC holds the exclusive LEAP supply position. "AEC, through ASC, is the exclusive supplier to the LEAP program of advanced composite fan blades and fan cases under a long-term supply contract."
+- **Contract-estimate losses:** Lifetime contract revisions drove the 2025 earnings collapse. "In 2025, the Company recorded negative cumulative adjustments to the estimated profitability of long-term contracts in the amount of $165.8 million, primarily related to our CH-53K, Boeing waste tank, F-35, and Joint Strike Fighter programs."
+- **CH-53K loss reserve:** The largest adjustment covered the remaining program life. "This adjustment represents the estimated full loss anticipated over the remaining eight year life of the program, and we are engaging with our CH-53K customer to discuss potential solutions."
+- **MC deterioration:** The cash-generating segment also declined in 2025. "Operating income decreased $27.4 million or 14.9% as compared to 2024, primarily as a result of gross profit declines and increased SG&A costs."
+- **Buybacks:** Capital returns were substantial despite the loss year. "In total, the Company repurchased 2,841,036 shares in 2025 for a total cost of $187.9 million."
+- **Debt increase:** Borrowing funded part of the capital-return program. "Under our $800 million unsecured credit agreement, $455.7 million of borrowings were outstanding as of December 31, 2025."
+- **Safran concentration:** LEAP dependence is substantial and lacks a volume floor. "Although we are an exclusive supplier of such parts, and although this is a cost-plus-fee arrangement, our customer is not obligated to purchase any minimum quantity of parts, and cancellation or significant reduction in demand for the LEAP program would have a material adverse impact on AEC’s Net revenues and profitability."
+- **Q3 rebound driver:** The year-over-year improvement largely reflects reversed CH-53K adjustments. "The increase in gross profit of $190.3 million for the three months ended September 30, 2026, as compared to the three months ended September 30, 2025, was primarily driven by negative CH-53K program adjustments of $147.3 million recorded in the prior year period compared to the reversal of $44.4 million of these adjustments in the current year period due to the contract renegotiation."
+- **MC Q3 weakness:** The core segment’s profit declined despite the consolidated rebound. "Operating income for the three months ended September 30, 2026 decreased $11.9 million or 27.7% as compared to the three months ended September 30, 2025, primarily as a result of gross profit declines and higher restructuring costs."
+- **Cash conversion:** Nine-month operating cash flow moved opposite to reported profit. "Net cash provided by operating activities during the nine months ended September 30, 2026 was $51.6 million, compared to $78.8 million in the nine months ended September 30, 2025."
+- **Sale abandoned:** Albany retained the Salt Lake City operation after contract changes. "This decision was made following new business wins, a renegotiated contract for the Boeing 787 program, and amended contract terms with Sikorsky, a Lockheed Martin Company, on the CH-53K program."
+- **Controls:** The annual auditor reported effective internal control. "In our opinion, the Company maintained, in all material respects, effective internal control over financial reporting as of December 31, 2025, based on criteria established in Internal Control – Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission."
+
+Checks: 13 quotes, 0 not found word for word.
+
+Cost $0.042, 115340 tokens read, 6267 written, 42 s, host Modal.
